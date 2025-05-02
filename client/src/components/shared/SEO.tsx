@@ -8,6 +8,11 @@ interface SEOProps {
   ogImage?: string;
   ogType?: "website" | "article";
   twitterCard?: "summary" | "summary_large_image";
+  structuredData?: object; // For JSON-LD structured data
+  alternateLanguages?: Array<{ hrefLang: string; href: string }>;
+  noIndex?: boolean; // Control indexing of specific pages
+  publishedTime?: string; // For articles, publication time
+  modifiedTime?: string; // For articles, last update time
 }
 
 export function SEO({
@@ -18,6 +23,11 @@ export function SEO({
   ogImage = "/og-image.jpg", // Default OG image
   ogType = "website",
   twitterCard = "summary_large_image",
+  structuredData,
+  alternateLanguages = [],
+  noIndex = false,
+  publishedTime,
+  modifiedTime,
 }: SEOProps) {
   // Prepare the full title with company name
   const fullTitle = `${title} | Accurate Management System`;
@@ -31,6 +41,9 @@ export function SEO({
     : "";
   const canonical = canonicalUrl || currentUrl;
 
+  // Determine robots content based on noIndex
+  const robotsContent = noIndex ? "noindex, nofollow" : "index, follow";
+
   return (
     <Helmet>
       {/* Basic meta tags */}
@@ -41,12 +54,30 @@ export function SEO({
       {/* Canonical URL */}
       <link rel="canonical" href={canonical} />
       
+      {/* Alternate language links */}
+      {alternateLanguages.map((lang) => (
+        <link 
+          key={lang.hrefLang}
+          rel="alternate" 
+          hrefLang={lang.hrefLang} 
+          href={lang.href} 
+        />
+      ))}
+      
       {/* Open Graph tags for social sharing */}
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
       <meta property="og:type" content={ogType} />
       <meta property="og:url" content={canonical} />
       {ogImage && <meta property="og:image" content={ogImage} />}
+      
+      {/* Article specific Open Graph tags */}
+      {ogType === "article" && publishedTime && (
+        <meta property="article:published_time" content={publishedTime} />
+      )}
+      {ogType === "article" && modifiedTime && (
+        <meta property="article:modified_time" content={modifiedTime} />
+      )}
       
       {/* Twitter card tags */}
       <meta name="twitter:card" content={twitterCard} />
@@ -55,9 +86,16 @@ export function SEO({
       {ogImage && <meta name="twitter:image" content={ogImage} />}
       
       {/* Additional SEO-friendly tags */}
-      <meta name="robots" content="index, follow" />
+      <meta name="robots" content={robotsContent} />
       <meta name="language" content="English" />
       <meta name="author" content="Accurate Management System" />
+      
+      {/* JSON-LD structured data */}
+      {structuredData && (
+        <script type="application/ld+json">
+          {JSON.stringify(structuredData)}
+        </script>
+      )}
     </Helmet>
   );
 }
