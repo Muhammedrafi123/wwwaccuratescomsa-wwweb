@@ -1,11 +1,20 @@
-import { SVGProps, useEffect, useRef } from "react";
+import { SVGProps, useEffect, useRef, useState } from "react";
+import { useReducedMotion } from "@/hooks/use-reduced-motion";
 
 export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
   const svgRef = useRef<SVGSVGElement>(null);
+  const prefersReducedMotion = useReducedMotion();
+  const [animationsEnabled, setAnimationsEnabled] = useState(false);
+  const animationsRef = useRef<Animation[]>([]);
 
-  useEffect(() => {
+  // Initialize animations with optimization
+  const initializeAnimations = () => {
     if (!svgRef.current) return;
     
+    // Clean up any existing animations
+    animationsRef.current.forEach(animation => animation.cancel());
+    animationsRef.current = [];
+
     // These elements will float up and down
     const floatingElements = svgRef.current.querySelectorAll('#floating-element');
     // These elements will pulse
@@ -13,14 +22,14 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
     // These elements will rotate
     const rotatingElements = svgRef.current.querySelectorAll('#rotating-element');
     
-    // Float animation
+    // Float animation - using lightweight transform
     floatingElements.forEach((element, index) => {
-      const delay = index * 0.5;
-      const duration = 3 + Math.random() * 2;
+      const delay = index * 0.2; // Reduced delay for faster initial rendering
+      const duration = 3 + (index % 2) * 0.5; // Simplified calculation with less randomness
       
-      element.animate([
+      const animation = element.animate([
         { transform: 'translateY(0px)' },
-        { transform: 'translateY(-10px)' },
+        { transform: 'translateY(-8px)' },
         { transform: 'translateY(0px)' }
       ], {
         duration: duration * 1000,
@@ -28,31 +37,35 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
         easing: 'ease-in-out',
         delay: delay * 1000
       });
+      
+      animationsRef.current.push(animation);
     });
     
-    // Pulse animation
+    // Pulse animation - using transform for better performance
     pulsingElements.forEach((element, index) => {
-      const delay = index * 0.3;
+      const delay = index * 0.15; // Reduced delay
       
-      element.animate([
+      const animation = element.animate([
         { transform: 'scale(1)' },
-        { transform: 'scale(1.1)' },
+        { transform: 'scale(1.08)' }, // Reduced scale for lighter animation
         { transform: 'scale(1)' }
       ], {
-        duration: 2000,
+        duration: 2500,
         iterations: Infinity,
         easing: 'ease-in-out',
         delay: delay * 1000
       });
+      
+      animationsRef.current.push(animation);
     });
     
-    // Rotate animation
+    // Rotate animation - simpler animation with less variance
     rotatingElements.forEach((element, index) => {
-      const delay = index * 0.4;
+      const delay = index * 0.2; // Reduced delay
       const clockwise = index % 2 === 0;
-      const duration = 6 + Math.random() * 4;
+      const duration = 6; // Fixed duration for predictability
       
-      element.animate([
+      const animation = element.animate([
         { transform: 'rotate(0deg)' },
         { transform: clockwise ? 'rotate(360deg)' : 'rotate(-360deg)' }
       ], {
@@ -61,8 +74,48 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
         easing: 'linear',
         delay: delay * 1000
       });
+      
+      animationsRef.current.push(animation);
     });
-  }, []);
+  };
+
+  useEffect(() => {
+    if (!svgRef.current) return;
+    
+    // Don't run animations if user prefers reduced motion
+    if (prefersReducedMotion) {
+      return;
+    }
+    
+    // Use IntersectionObserver to only animate when in viewport
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setAnimationsEnabled(true);
+            initializeAnimations();
+          } else {
+            // Pause animations when not visible to save resources
+            animationsRef.current.forEach(anim => anim.pause());
+          }
+        });
+      },
+      { threshold: 0.1 } // Start when at least 10% is visible
+    );
+    
+    observer.observe(svgRef.current);
+    
+    // Fallback for browsers that don't support IntersectionObserver
+    if (!('IntersectionObserver' in window)) {
+      setAnimationsEnabled(true);
+      initializeAnimations();
+    }
+    
+    return () => {
+      observer.disconnect();
+      animationsRef.current.forEach(animation => animation.cancel());
+    };
+  }, [prefersReducedMotion]);
 
   return (
     <svg
