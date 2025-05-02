@@ -8,12 +8,12 @@ import { CalendarIcon, Clock, ArrowRight } from "lucide-react";
 // Sample blog posts structure - in production this would come from an API
 const BLOG_POSTS = [
   {
-    id: "odoo-implementation-guide",
-    title: "Complete Guide to Successful Odoo Implementation",
-    excerpt: "Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process.",
+    id: "management-system-implementation-guide",
+    title: "Complete Guide to Successful Management System Implementation",
+    excerpt: "Implementing a management system can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process.",
     date: "2023-05-15",
     readTime: "8 min read",
-    category: "ERP Implementation"
+    category: "Implementation"
   },
   {
     id: "zatca-compliance",
@@ -24,25 +24,25 @@ const BLOG_POSTS = [
     category: "Compliance"
   },
   {
-    id: "odoo-customization",
-    title: "Customizing Odoo for Saudi Arabian Business Requirements",
-    excerpt: "Learn how to tailor Odoo to meet specific business needs in Saudi Arabia, with insights into localization and compliance considerations.",
+    id: "system-customization",
+    title: "Customizing Management Systems for Saudi Arabian Business Requirements",
+    excerpt: "Learn how to tailor management systems to meet specific business needs in Saudi Arabia, with insights into localization and compliance considerations.",
     date: "2023-07-10",
     readTime: "7 min read",
     category: "Customization"
   },
   {
-    id: "erp-selection",
-    title: "Choosing the Right ERP for Your Business: Key Factors to Consider",
-    excerpt: "Selecting an ERP system is a critical decision for any business. This article outlines the essential factors to evaluate before making your choice.",
+    id: "system-selection",
+    title: "Choosing the Right Management System for Your Business: Key Factors to Consider",
+    excerpt: "Selecting a management system is a critical decision for any business. This article outlines the essential factors to evaluate before making your choice.",
     date: "2023-08-05",
     readTime: "5 min read",
-    category: "ERP Selection"
+    category: "System Selection"
   },
   {
-    id: "odoo-rental-management",
-    title: "Optimizing Equipment Rental Operations with Odoo",
-    excerpt: "Discover how Odoo's rental management solution can streamline your equipment rental business and improve operational efficiency.",
+    id: "rental-management",
+    title: "Optimizing Equipment Rental Operations with Management Systems",
+    excerpt: "Discover how our rental management solutions can streamline your equipment rental business and improve operational efficiency.",
     date: "2023-09-18",
     readTime: "9 min read",
     category: "Solutions"
@@ -60,10 +60,10 @@ const BLOG_POSTS = [
 // Blog categories for filtering
 const CATEGORIES = [
   "All",
-  "ERP Implementation",
+  "Implementation",
   "Compliance",
   "Customization",
-  "ERP Selection",
+  "System Selection",
   "Solutions",
   "Digital Transformation"
 ];
@@ -79,8 +79,8 @@ export default function Blog() {
   return (
     <>
       <Helmet>
-        <title>Blog | Accurates</title>
-        <meta name="description" content="Stay updated with the latest insights on ERP implementation, Odoo customization, and business technology trends in Saudi Arabia." />
+        <title>Blog | Accurate Management System</title>
+        <meta name="description" content="Stay updated with the latest insights on management system implementation, customization, and business technology trends in Saudi Arabia." />
       </Helmet>
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
@@ -91,7 +91,7 @@ export default function Blog() {
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-4xl font-bold mb-8">Our Blog</h1>
               <p className="text-lg mb-6">
-                Insights, tips, and updates on ERP implementation, Odoo customization, and business technology trends in Saudi Arabia.
+                Insights, tips, and updates on management system implementation, customization, and business technology trends in Saudi Arabia.
               </p>
             </div>
           </div>
@@ -167,7 +167,7 @@ export default function Blog() {
           <div className="container mx-auto px-4 text-center max-w-2xl">
             <h2 className="text-3xl font-bold mb-4">Subscribe to Our Newsletter</h2>
             <p className="text-neutral-800 mb-8">
-              Stay updated with the latest ERP insights, ZATCA compliance updates, and technology trends.
+              Stay updated with the latest management system insights, ZATCA compliance updates, and technology trends.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <input 
