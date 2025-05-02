@@ -147,7 +147,7 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
           />
           <circle cx="190" cy="280" r="5" fill="#5F42FF" />
         </g>
-        <g filter="url(#filter2_d)">
+        <g filter="url(#filter2_d)" id="floating-element">
           <rect
             x="350"
             y="150"
@@ -219,7 +219,7 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
             fill="#E2E8F0"
           />
         </g>
-        <g filter="url(#filter4_d)">
+        <g filter="url(#filter4_d)" id="pulsing-element">
           <circle cx="300" cy="230" r="30" fill="#28A745" fillOpacity="0.2" />
           <path
             d="M300 210V250M280 230H320"
@@ -229,7 +229,7 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
             strokeLinejoin="round"
           />
         </g>
-        <g filter="url(#filter5_d)">
+        <g filter="url(#filter5_d)" id="pulsing-element">
           <circle cx="190" cy="200" r="25" fill="#5F42FF" fillOpacity="0.2" />
           <path
             d="M180 200H200M190 190V210"
@@ -252,6 +252,7 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
           strokeWidth="3"
           strokeLinecap="round"
           strokeLinejoin="round"
+          id="rotating-element"
         />
         <path
           d="M440 230L450 240L460 230"
@@ -260,9 +261,9 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
           strokeLinecap="round"
           strokeLinejoin="round"
         />
-        <circle cx="240" cy="390" r="10" fill="#5F42FF" fillOpacity="0.2" />
-        <circle cx="380" cy="120" r="8" fill="#28A745" fillOpacity="0.2" />
-        <circle cx="400" cy="400" r="12" fill="#28A745" fillOpacity="0.2" />
+        <circle cx="240" cy="390" r="10" fill="#5F42FF" fillOpacity="0.2" id="floating-element" />
+        <circle cx="380" cy="120" r="8" fill="#28A745" fillOpacity="0.2" id="floating-element" />
+        <circle cx="400" cy="400" r="12" fill="#28A745" fillOpacity="0.2" id="pulsing-element" />
       </g>
       <defs>
         <filter
