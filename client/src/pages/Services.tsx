@@ -1,4 +1,3 @@
-import { Helmet } from "react-helmet";
 import { 
   ConsultationIcon, 
   CustomizationIcon, 
@@ -8,6 +7,7 @@ import {
   SupportIcon
 } from "@/assets/svg/ServiceIcons";
 import BlobShape from "@/assets/svg/BlobShape";
+import { SEO } from "@/components/shared/SEO";
 
 const servicesData = [
   {
@@ -57,10 +57,12 @@ const servicesData = [
 export default function Services() {
   return (
     <>
-      <Helmet>
-        <title>Services | Accurate Management System</title>
-        <meta name="description" content="Explore our comprehensive management services including consultation, implementation, customization, migration, and support." />
-      </Helmet>
+      <SEO 
+        title="Services"
+        description="Explore our comprehensive management services including consultation, implementation, customization, migration, and support for businesses in Saudi Arabia."
+        keywords={["management services", "system consultation", "implementation", "customization", "migration", "training", "support", "Aramco Ariba", "Saudi Arabia"]}
+        ogType="website"
+      />
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
           <div className="absolute top-0 right-0 -z-10 opacity-20">

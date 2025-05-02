@@ -1,14 +1,16 @@
 import { CheckIcon } from "@/assets/svg/ServiceIcons";
 import BlobShape from "@/assets/svg/BlobShape";
-import { Helmet } from "react-helmet";
+import { SEO } from "@/components/shared/SEO";
 
 export default function About() {
   return (
     <>
-      <Helmet>
-        <title>About Us | Accurate Management System</title>
-        <meta name="description" content="Learn about Accurate Management System, a leading management system consultant in Saudi Arabia." />
-      </Helmet>
+      <SEO
+        title="About Us"
+        description="Learn about Accurate Management System, a leading management system consultant in Saudi Arabia with 12+ years of experience."
+        keywords={["about Accurate", "management system consultant", "Saudi Arabia", "business solutions", "IT consulting", "company history"]}
+        ogType="website"
+      />
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
           <div className="absolute top-0 right-0 -z-10 opacity-20">
