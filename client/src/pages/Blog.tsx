@@ -1,0 +1,185 @@
+import { Helmet } from "react-helmet";
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import BlobShape from "@/assets/svg/BlobShape";
+import { CalendarIcon, Clock, ArrowRight } from "lucide-react";
+
+// Sample blog posts structure - in production this would come from an API
+const BLOG_POSTS = [
+  {
+    id: "odoo-implementation-guide",
+    title: "Complete Guide to Successful Odoo Implementation",
+    excerpt: "Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process.",
+    date: "2023-05-15",
+    readTime: "8 min read",
+    category: "ERP Implementation"
+  },
+  {
+    id: "zatca-compliance",
+    title: "ZATCA E-Invoicing: What Saudi Businesses Need to Know",
+    excerpt: "Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about compliance.",
+    date: "2023-06-22",
+    readTime: "6 min read",
+    category: "Compliance"
+  },
+  {
+    id: "odoo-customization",
+    title: "Customizing Odoo for Saudi Arabian Business Requirements",
+    excerpt: "Learn how to tailor Odoo to meet specific business needs in Saudi Arabia, with insights into localization and compliance considerations.",
+    date: "2023-07-10",
+    readTime: "7 min read",
+    category: "Customization"
+  },
+  {
+    id: "erp-selection",
+    title: "Choosing the Right ERP for Your Business: Key Factors to Consider",
+    excerpt: "Selecting an ERP system is a critical decision for any business. This article outlines the essential factors to evaluate before making your choice.",
+    date: "2023-08-05",
+    readTime: "5 min read",
+    category: "ERP Selection"
+  },
+  {
+    id: "odoo-rental-management",
+    title: "Optimizing Equipment Rental Operations with Odoo",
+    excerpt: "Discover how Odoo's rental management solution can streamline your equipment rental business and improve operational efficiency.",
+    date: "2023-09-18",
+    readTime: "9 min read",
+    category: "Solutions"
+  },
+  {
+    id: "digital-transformation",
+    title: "Digital Transformation: The Journey to Business Efficiency",
+    excerpt: "Explore how businesses in Saudi Arabia are embracing digital transformation to improve efficiency, reduce costs, and enhance customer experience.",
+    date: "2023-10-30",
+    readTime: "10 min read",
+    category: "Digital Transformation"
+  }
+];
+
+// Blog categories for filtering
+const CATEGORIES = [
+  "All",
+  "ERP Implementation",
+  "Compliance",
+  "Customization",
+  "ERP Selection",
+  "Solutions",
+  "Digital Transformation"
+];
+
+export default function Blog() {
+  const [activeCategory, setActiveCategory] = useState("All");
+  
+  // Filter posts based on selected category
+  const filteredPosts = activeCategory === "All" 
+    ? BLOG_POSTS 
+    : BLOG_POSTS.filter(post => post.category === activeCategory);
+
+  return (
+    <>
+      <Helmet>
+        <title>Blog | Accurates</title>
+        <meta name="description" content="Stay updated with the latest insights on ERP implementation, Odoo customization, and business technology trends in Saudi Arabia." />
+      </Helmet>
+      <main>
+        <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
+          <div className="absolute top-0 right-0 -z-10 opacity-20">
+            <BlobShape className="w-96 h-96 text-primary" />
+          </div>
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto text-center">
+              <h1 className="text-4xl font-bold mb-8">Our Blog</h1>
+              <p className="text-lg mb-6">
+                Insights, tips, and updates on ERP implementation, Odoo customization, and business technology trends in Saudi Arabia.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            {/* Category filters */}
+            <div className="mb-12 flex flex-wrap gap-2 justify-center">
+              {CATEGORIES.map((category) => (
+                <Button
+                  key={category}
+                  variant={activeCategory === category ? "default" : "outline"}
+                  className={`rounded-full ${activeCategory === category ? "" : "hover:bg-primary/5 border-primary text-primary"}`}
+                  onClick={() => setActiveCategory(category)}
+                >
+                  {category}
+                </Button>
+              ))}
+            </div>
+
+            {/* Blog posts grid */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {filteredPosts.map((post) => (
+                <Card key={post.id} className="overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                  <CardContent className="p-6">
+                    <div className="flex items-center justify-between mb-3 text-sm text-gray-500">
+                      <div className="flex items-center">
+                        <CalendarIcon className="h-4 w-4 mr-1" />
+                        <span>{post.date}</span>
+                      </div>
+                      <div className="flex items-center">
+                        <Clock className="h-4 w-4 mr-1" />
+                        <span>{post.readTime}</span>
+                      </div>
+                    </div>
+                    <h3 className="text-xl font-semibold mb-3 line-clamp-2">{post.title}</h3>
+                    <div className="mb-2">
+                      <span className="inline-block bg-primary/10 text-primary text-xs px-2 py-1 rounded-full">
+                        {post.category}
+                      </span>
+                    </div>
+                    <p className="text-gray-600 mb-4 line-clamp-3">{post.excerpt}</p>
+                    <Button variant="link" className="p-0 text-primary flex items-center">
+                      Read More <ArrowRight className="ml-1 h-4 w-4" />
+                    </Button>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+
+            {/* Empty state */}
+            {filteredPosts.length === 0 && (
+              <div className="text-center py-12">
+                <h3 className="text-xl font-semibold mb-2">No articles found</h3>
+                <p className="text-gray-600">No articles found for the selected category. Please try another category.</p>
+              </div>
+            )}
+
+            {/* Pagination placeholder */}
+            <div className="flex justify-center mt-12">
+              <Button variant="outline" className="rounded-full mx-1 w-10 h-10 p-0 flex items-center justify-center">1</Button>
+              <Button variant="outline" className="rounded-full mx-1 w-10 h-10 p-0 flex items-center justify-center">2</Button>
+              <Button variant="outline" className="rounded-full mx-1 w-10 h-10 p-0 flex items-center justify-center">
+                <ArrowRight className="h-4 w-4" />
+              </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* Newsletter subscription */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4 text-center max-w-2xl">
+            <h2 className="text-3xl font-bold mb-4">Subscribe to Our Newsletter</h2>
+            <p className="text-neutral-800 mb-8">
+              Stay updated with the latest ERP insights, ZATCA compliance updates, and technology trends.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <input 
+                type="email" 
+                placeholder="Your email address" 
+                className="flex h-10 w-full rounded-full border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+              />
+              <Button className="rounded-full">Subscribe</Button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}

@@ -1,0 +1,190 @@
+import { Helmet } from "react-helmet";
+import { CheckIcon } from "@/assets/svg/ServiceIcons";
+import { ZatcaIllustration, RentalIllustration } from "@/assets/svg/SolutionIllustrations";
+import BlobShape from "@/assets/svg/BlobShape";
+
+export default function Solutions() {
+  return (
+    <>
+      <Helmet>
+        <title>Solutions | Accurates</title>
+        <meta name="description" content="Discover our specialized Odoo-based solutions including ZATCA E-Invoicing and Equipment Rental Management for businesses in Saudi Arabia." />
+      </Helmet>
+      <main>
+        <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
+          <div className="absolute top-0 right-0 -z-10 opacity-20">
+            <BlobShape className="w-96 h-96 text-primary" />
+          </div>
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto text-center">
+              <h1 className="text-4xl font-bold mb-8">Our Solutions</h1>
+              <p className="text-lg mb-6">
+                Specialized software solutions designed to address specific business needs in Saudi Arabia, built on the powerful Odoo platform.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="zatca" className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="flex flex-col lg:flex-row gap-12">
+              <div className="lg:w-1/3">
+                <ZatcaIllustration className="w-full h-auto" />
+              </div>
+              <div className="lg:w-2/3">
+                <h2 className="text-3xl font-bold mb-6 text-primary">ZATCA E-Invoicing Solution</h2>
+                <p className="text-lg mb-6">
+                  Ensure your business meets all regulatory requirements with our ZATCA e-Invoicing and ZATCA approved software solutions. Our software is fully compliant with Phase II of ZATCA regulations, designed to simplify your invoicing process and ensure seamless compliance for businesses across Saudi Arabia.
+                </p>
+                
+                <h3 className="text-xl font-semibold mb-4">Key Features:</h3>
+                <ul className="space-y-4 mb-8">
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <CheckIcon className="h-4 w-4 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold">Seamless Integration</h4>
+                      <p>Integrate seamlessly with your existing ERP or POS systems, reducing disruption and ensuring quick adoption.</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <CheckIcon className="h-4 w-4 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold">Saudi Cloud Hosting</h4>
+                      <p>Enjoy peace of mind knowing your e-invoice data is stored securely on cloud servers located in Saudi Arabia.</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <CheckIcon className="h-4 w-4 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold">QR Code Generation</h4>
+                      <p>Automatically generate compliant QR codes for all your invoices as required by ZATCA regulations.</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <CheckIcon className="h-4 w-4 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold">XML Invoice Compliance</h4>
+                      <p>Generate and store XML format invoices that fully comply with ZATCA technical specifications.</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="rental" className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="flex flex-col lg:flex-row gap-12">
+              <div className="lg:w-2/3 order-2 lg:order-1">
+                <h2 className="text-3xl font-bold mb-6 text-secondary">Equipment Rental Management</h2>
+                <p className="text-lg mb-6">
+                  For a hassle-free Equipment Rental Management solution designed specially for the Saudi Arabian rental business model.
+                </p>
+                
+                <div className="grid md:grid-cols-2 gap-8 mb-8">
+                  <div>
+                    <h3 className="text-xl font-semibold mb-4">What We Have:</h3>
+                    <ul className="space-y-2">
+                      <li className="flex items-center">
+                        <CheckIcon className="h-5 w-5 text-secondary mr-2" />
+                        <span>International Software</span>
+                      </li>
+                      <li className="flex items-center">
+                        <CheckIcon className="h-5 w-5 text-secondary mr-2" />
+                        <span>User Friendly</span>
+                      </li>
+                      <li className="flex items-center">
+                        <CheckIcon className="h-5 w-5 text-secondary mr-2" />
+                        <span>Any device Compatible</span>
+                      </li>
+                      <li className="flex items-center">
+                        <CheckIcon className="h-5 w-5 text-secondary mr-2" />
+                        <span>Cloud-based SaaS solution</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold mb-4">What You Get:</h3>
+                    <ul className="space-y-2">
+                      <li className="flex items-center">
+                        <CheckIcon className="h-5 w-5 text-secondary mr-2" />
+                        <span>Boost your business</span>
+                      </li>
+                      <li className="flex items-center">
+                        <CheckIcon className="h-5 w-5 text-secondary mr-2" />
+                        <span>All data in one place</span>
+                      </li>
+                      <li className="flex items-center">
+                        <CheckIcon className="h-5 w-5 text-secondary mr-2" />
+                        <span>Maximize your productivity</span>
+                      </li>
+                      <li className="flex items-center">
+                        <CheckIcon className="h-5 w-5 text-secondary mr-2" />
+                        <span>Measure your progress</span>
+                      </li>
+                      <li className="flex items-center">
+                        <CheckIcon className="h-5 w-5 text-secondary mr-2" />
+                        <span>Delegate your jobs</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                
+                <h3 className="text-xl font-semibold mb-4">Key Features:</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <CheckIcon className="h-5 w-5 text-secondary mr-2 mt-0.5" />
+                    <div>
+                      <span className="font-medium">Mobilization & Demobilization:</span>
+                      <span> Streamline mobilization and demobilization processes effectively.</span>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckIcon className="h-5 w-5 text-secondary mr-2 mt-0.5" />
+                    <div>
+                      <span className="font-medium">Checklist Validation:</span>
+                      <span> Ensure accuracy and compliance through checklist validation.</span>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckIcon className="h-5 w-5 text-secondary mr-2 mt-0.5" />
+                    <div>
+                      <span className="font-medium">Invoice Automation:</span>
+                      <span> Effortlessly streamline your invoicing processes with automation.</span>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckIcon className="h-5 w-5 text-secondary mr-2 mt-0.5" />
+                    <div>
+                      <span className="font-medium">Timesheet Generation:</span>
+                      <span> Efficient timesheet generation for better workforce management.</span>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckIcon className="h-5 w-5 text-secondary mr-2 mt-0.5" />
+                    <div>
+                      <span className="font-medium">Certificate Expiry Reminders:</span>
+                      <span> Stay ahead of certificate expirations with timely reminders.</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div className="lg:w-1/3 order-1 lg:order-2">
+                <RentalIllustration className="w-full h-auto" />
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}
