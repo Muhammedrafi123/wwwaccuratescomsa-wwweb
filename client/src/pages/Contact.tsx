@@ -61,8 +61,8 @@ export default function Contact() {
   return (
     <>
       <Helmet>
-        <title>Contact Us | Accurates</title>
-        <meta name="description" content="Get in touch with Accurates, your trusted ERP implementation consultant in Saudi Arabia." />
+        <title>Contact Us | Accurate Management System</title>
+        <meta name="description" content="Get in touch with Accurate Management System, your trusted management system consultant in Saudi Arabia." />
       </Helmet>
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
@@ -73,7 +73,7 @@ export default function Contact() {
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-4xl font-bold mb-8">Contact Us</h1>
               <p className="text-lg mb-6">
-                We'd love to hear from you. Get in touch with our team to discuss how we can help your business grow with our ERP solutions.
+                We'd love to hear from you. Get in touch with our team to discuss how we can help your business grow with our management system solutions.
               </p>
             </div>
           </div>
@@ -101,7 +101,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h3 className="font-medium text-lg">Email Us</h3>
-                      <p className="text-neutral-700">info@accurates.com.sa</p>
+                      <p className="text-neutral-700">info@accurate.com.sa</p>
                     </div>
                   </div>
                   
