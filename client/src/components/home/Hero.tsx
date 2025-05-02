@@ -2,7 +2,6 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import HeroIllustration from "@/assets/svg/HeroIllustration";
-import OdooLogo from "@/assets/svg/OdooLogo";
 
 export default function Hero() {
   return (
@@ -17,15 +16,9 @@ export default function Hero() {
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-4">
               Your Trusted Management System Consultant in Saudi Arabia
             </h1>
-            <p className="text-lg text-neutral-800 mb-4">
+            <p className="text-lg text-neutral-800 mb-8">
               Accurate Management System with 12+ years of expertise providing tailored management solutions.
             </p>
-            <div className="mb-8 flex flex-col items-start gap-2">
-              <p className="text-base font-medium text-neutral-700">Official Partner of</p>
-              <div className="w-48 h-auto">
-                <OdooLogo className="w-full h-full" aria-label="Animated Odoo logo" />
-              </div>
-            </div>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" className="rounded-full shadow-lg">
                 <Link href="/contact">Contact Us</Link>
