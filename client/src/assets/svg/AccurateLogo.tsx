@@ -1,6 +1,6 @@
 import { SVGProps } from "react";
 
-export default function AccuratesLogo(props: SVGProps<SVGSVGElement>) {
+export default function AccurateLogo(props: SVGProps<SVGSVGElement>) {
   return (
     <svg
       viewBox="0 0 200 40"

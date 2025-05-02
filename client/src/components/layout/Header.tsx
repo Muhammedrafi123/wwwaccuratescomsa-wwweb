@@ -3,7 +3,7 @@ import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import AccuratesLogo from "@/assets/svg/AccuratesLogo";
+import AccurateLogo from "@/assets/svg/AccurateLogo";
 
 const navItems = [
   { label: "Home", href: "/" },
@@ -29,7 +29,7 @@ export default function Header() {
       <div className="container mx-auto px-4 py-3">
         <div className="flex justify-between items-center">
           <Link href="/" className="flex items-center">
-            <AccuratesLogo className="h-10 w-auto text-primary" />
+            <AccurateLogo className="h-10 w-auto text-primary" />
           </Link>
           
           <div className="hidden md:flex space-x-6 items-center">
@@ -59,7 +59,7 @@ export default function Header() {
             </SheetTrigger>
             <SheetContent className="py-8">
               <div className="flex items-center justify-between mb-8">
-                <AccuratesLogo className="h-8 w-auto text-primary" />
+                <AccurateLogo className="h-8 w-auto text-primary" />
                 <Button variant="ghost" size="icon" onClick={() => setMobileMenuOpen(false)}>
                   <X className="h-5 w-5" />
                 </Button>

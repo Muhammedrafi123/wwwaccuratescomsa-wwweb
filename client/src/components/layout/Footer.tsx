@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Twitter, Linkedin, Mail, MapPin, Phone } from "lucide-react";
-import AccuratesLogo from "@/assets/svg/AccuratesLogo";
+import AccurateLogo from "@/assets/svg/AccurateLogo";
 
 export default function Footer() {
   return (
@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           <div>
             <div className="flex items-center mb-4">
-              <AccuratesLogo className="h-8 w-auto text-white" />
+              <AccurateLogo className="h-8 w-auto text-white" />
             </div>
             <p className="text-neutral-300 mb-4">
               Your Trusted Management System Consultant in Saudi Arabia. We are a team of passionate people whose goal is to improve everyone's life through our services.
@@ -39,11 +39,11 @@ export default function Footer() {
           <div>
             <h3 className="text-xl font-bold mb-4">Services</h3>
             <ul className="space-y-2">
-              <li><Link href="/services#consultation" className="text-neutral-300 hover:text-white transition">Odoo Consultation</Link></li>
-              <li><Link href="/services#implementation" className="text-neutral-300 hover:text-white transition">Odoo Implementation</Link></li>
-              <li><Link href="/services#customization" className="text-neutral-300 hover:text-white transition">Odoo Customization</Link></li>
-              <li><Link href="/services#migration" className="text-neutral-300 hover:text-white transition">Odoo Migration</Link></li>
-              <li><Link href="/services#training" className="text-neutral-300 hover:text-white transition">Odoo Training & Support</Link></li>
+              <li><Link href="/services#consultation" className="text-neutral-300 hover:text-white transition">Consultation</Link></li>
+              <li><Link href="/services#implementation" className="text-neutral-300 hover:text-white transition">Implementation</Link></li>
+              <li><Link href="/services#customization" className="text-neutral-300 hover:text-white transition">Customization</Link></li>
+              <li><Link href="/services#migration" className="text-neutral-300 hover:text-white transition">Migration</Link></li>
+              <li><Link href="/services#training" className="text-neutral-300 hover:text-white transition">Training & Support</Link></li>
             </ul>
           </div>
           
