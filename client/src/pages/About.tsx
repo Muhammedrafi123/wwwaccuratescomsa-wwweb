@@ -6,8 +6,8 @@ export default function About() {
   return (
     <>
       <Helmet>
-        <title>About Us | Accurates</title>
-        <meta name="description" content="Learn about Accurates, a leading ERP implementation consultant and an official Odoo partner in Saudi Arabia." />
+        <title>About Us | Accurate Management System</title>
+        <meta name="description" content="Learn about Accurate Management System, a leading management system consultant in Saudi Arabia." />
       </Helmet>
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
@@ -16,9 +16,9 @@ export default function About() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <h1 className="text-4xl font-bold text-center mb-8">Your Trusted ERP Implementation Consultant in Saudi Arabia</h1>
+              <h1 className="text-4xl font-bold text-center mb-8">Your Trusted Management System Consultant in Saudi Arabia</h1>
               <p className="text-lg mb-6">
-                Welcome to Accurates, a leading ERP implementation consultant and an official Odoo partner in Saudi Arabia. Since our inception, we have been dedicated to helping businesses unlock their true potential through tailored software solutions.
+                Welcome to Accurate Management System, a leading management system consultant in Saudi Arabia. Since our inception, we have been dedicated to helping businesses unlock their true potential through tailored software solutions.
               </p>
             </div>
           </div>
@@ -30,14 +30,14 @@ export default function About() {
               <div className="bg-white p-8 rounded-xl shadow-md">
                 <h2 className="text-2xl font-bold mb-4 text-primary">Our Mission</h2>
                 <p className="mb-4">
-                  At Accurates, our mission is to empower businesses by providing them with the tools they need to grow, adapt, and succeed. As a trusted Odoo ERP implementation company, we specialize in offering customized software solutions that are designed to streamline business processes and maximize productivity.
+                  At Accurate Management System, our mission is to empower businesses by providing them with the tools they need to grow, adapt, and succeed. We specialize in offering customized management solutions that are designed to streamline business processes and maximize productivity.
                 </p>
               </div>
 
               <div className="bg-white p-8 rounded-xl shadow-md">
                 <h2 className="text-2xl font-bold mb-4 text-secondary">Our Vision</h2>
                 <p className="mb-4">
-                  Our vision is to be the leading ERP implementation partner for businesses across Saudi Arabia. We believe in creating software solutions that not only simplify day-to-day operations but also foster innovation and growth.
+                  Our vision is to be the leading management system partner for businesses across Saudi Arabia. We believe in creating software solutions that not only simplify day-to-day operations but also foster innovation and growth.
                 </p>
               </div>
             </div>
@@ -49,21 +49,21 @@ export default function About() {
             <h2 className="text-3xl font-bold text-center mb-12">What We Offer</h2>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <h3 className="text-xl font-semibold mb-4">ERP Implementation Consulting</h3>
+                <h3 className="text-xl font-semibold mb-4">Management System Consulting</h3>
                 <p>
-                  Our experienced ERP implementation consultants work with you to assess your business needs, recommend the right solutions, and guide you through the entire implementation process.
+                  Our experienced consultants work with you to assess your business needs, recommend the right solutions, and guide you through the entire implementation process.
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <h3 className="text-xl font-semibold mb-4">Odoo Customization</h3>
+                <h3 className="text-xl font-semibold mb-4">System Customization</h3>
                 <p>
-                  We provide full customization services for Odoo, ensuring that the system fits seamlessly into your existing processes and helps optimize workflow.
+                  We provide full customization services, ensuring that our systems fit seamlessly into your existing processes and help optimize workflow.
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <h3 className="text-xl font-semibold mb-4">Odoo Training & Support</h3>
+                <h3 className="text-xl font-semibold mb-4">Training & Support</h3>
                 <p>
-                  We offer comprehensive training sessions to get your team comfortable with Odoo and provide ongoing support to help you troubleshoot any issues that arise.
+                  We offer comprehensive training sessions to get your team comfortable with our systems and provide ongoing support to help you troubleshoot any issues that arise.
                 </p>
               </div>
             </div>
@@ -81,7 +81,7 @@ export default function About() {
                 <div>
                   <h3 className="text-xl font-semibold mb-2">Client-Centric</h3>
                   <p>
-                    At Accurates, our clients come first. We take the time to understand your business needs and offer solutions that truly add value.
+                    At Accurate Management System, our clients come first. We take the time to understand your business needs and offer solutions that truly add value.
                   </p>
                 </div>
               </div>

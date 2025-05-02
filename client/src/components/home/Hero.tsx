@@ -14,10 +14,10 @@ export default function Hero() {
         <div className="flex flex-col md:flex-row items-center">
           <div className="md:w-1/2 mb-10 md:mb-0">
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-4">
-              Your Trusted ERP Implementation Consultant in Saudi Arabia
+              Your Trusted Management System Consultant in Saudi Arabia
             </h1>
             <p className="text-lg text-neutral-800 mb-8">
-              Accurates is an official Odoo partner with 12+ years of expertise providing tailored ERP solutions.
+              Accurate Management System with 12+ years of expertise providing tailored management solutions.
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" className="rounded-full shadow-lg">
