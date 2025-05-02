@@ -1,8 +1,72 @@
-import { SVGProps } from "react";
+import { SVGProps, useEffect, useRef } from "react";
 
 export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
+  const svgRef = useRef<SVGSVGElement>(null);
+
+  useEffect(() => {
+    if (!svgRef.current) return;
+    
+    // These elements will float up and down
+    const floatingElements = svgRef.current.querySelectorAll('#floating-element');
+    // These elements will pulse
+    const pulsingElements = svgRef.current.querySelectorAll('#pulsing-element');
+    // These elements will rotate
+    const rotatingElements = svgRef.current.querySelectorAll('#rotating-element');
+    
+    // Float animation
+    floatingElements.forEach((element, index) => {
+      const delay = index * 0.5;
+      const duration = 3 + Math.random() * 2;
+      
+      element.animate([
+        { transform: 'translateY(0px)' },
+        { transform: 'translateY(-10px)' },
+        { transform: 'translateY(0px)' }
+      ], {
+        duration: duration * 1000,
+        iterations: Infinity,
+        easing: 'ease-in-out',
+        delay: delay * 1000
+      });
+    });
+    
+    // Pulse animation
+    pulsingElements.forEach((element, index) => {
+      const delay = index * 0.3;
+      
+      element.animate([
+        { transform: 'scale(1)' },
+        { transform: 'scale(1.1)' },
+        { transform: 'scale(1)' }
+      ], {
+        duration: 2000,
+        iterations: Infinity,
+        easing: 'ease-in-out',
+        delay: delay * 1000
+      });
+    });
+    
+    // Rotate animation
+    rotatingElements.forEach((element, index) => {
+      const delay = index * 0.4;
+      const clockwise = index % 2 === 0;
+      const duration = 6 + Math.random() * 4;
+      
+      element.animate([
+        { transform: 'rotate(0deg)' },
+        { transform: clockwise ? 'rotate(360deg)' : 'rotate(-360deg)' }
+      ], {
+        duration: duration * 1000,
+        iterations: Infinity,
+        easing: 'linear',
+        delay: delay * 1000
+      });
+    });
+  }, []);
+
   return (
     <svg
+      ref={svgRef}
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 600 500"
       fill="none"
@@ -13,7 +77,7 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
           d="M300 420C388.366 420 460 348.366 460 260C460 171.634 388.366 100 300 100C211.634 100 140 171.634 140 260C140 348.366 211.634 420 300 420Z"
           fill="#E8F9EE"
         />
-        <g filter="url(#filter0_d)">
+        <g filter="url(#filter0_d)" id="floating-element">
           <rect
             x="220"
             y="180"
@@ -62,7 +126,7 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
             strokeLinejoin="round"
           />
         </g>
-        <g filter="url(#filter1_d)">
+        <g filter="url(#filter1_d)" id="floating-element">
           <path
             d="M160 280C160 271.716 166.716 265 175 265H205C213.284 265 220 271.716 220 280V330C220 338.284 213.284 345 205 345H175C166.716 345 160 338.284 160 330V280Z"
             fill="white"
