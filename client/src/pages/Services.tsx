@@ -58,8 +58,8 @@ export default function Services() {
   return (
     <>
       <Helmet>
-        <title>Services | Accurates</title>
-        <meta name="description" content="Explore our comprehensive Odoo ERP services including consultation, implementation, customization, migration, and support." />
+        <title>Services | Accurate Management System</title>
+        <meta name="description" content="Explore our comprehensive management services including consultation, implementation, customization, migration, and support." />
       </Helmet>
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
@@ -68,9 +68,9 @@ export default function Services() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl font-bold mb-8">Comprehensive Odoo ERP Services</h1>
+              <h1 className="text-4xl font-bold mb-8">Comprehensive Management Services</h1>
               <p className="text-lg mb-6">
-                Our complete range of professional Odoo services is designed to help businesses implement, customize, and optimize their ERP solutions for maximum efficiency and growth.
+                Our complete range of professional services is designed to help businesses implement, customize, and optimize their management solutions for maximum efficiency and growth.
               </p>
             </div>
           </div>
@@ -106,7 +106,7 @@ export default function Services() {
             <div className="bg-white p-8 rounded-xl shadow-md max-w-2xl mx-auto">
               <h3 className="text-xl font-semibold mb-4">Aramco Ariba Integration</h3>
               <p>
-                We provide specialized integration services for connecting your ERP system with Aramco's Ariba platform, ensuring seamless business transactions and process automation with one of Saudi Arabia's largest companies.
+                We provide specialized integration services for connecting your management system with Aramco's Ariba platform, ensuring seamless business transactions and process automation with one of Saudi Arabia's largest companies.
               </p>
             </div>
           </div>

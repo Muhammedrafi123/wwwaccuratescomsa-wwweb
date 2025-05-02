@@ -7,8 +7,8 @@ export default function Solutions() {
   return (
     <>
       <Helmet>
-        <title>Solutions | Accurates</title>
-        <meta name="description" content="Discover our specialized Odoo-based solutions including ZATCA E-Invoicing and Equipment Rental Management for businesses in Saudi Arabia." />
+        <title>Solutions | Accurate Management System</title>
+        <meta name="description" content="Discover our specialized solutions including ZATCA E-Invoicing and Equipment Rental Management for businesses in Saudi Arabia." />
       </Helmet>
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
@@ -19,7 +19,7 @@ export default function Solutions() {
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-4xl font-bold mb-8">Our Solutions</h1>
               <p className="text-lg mb-6">
-                Specialized software solutions designed to address specific business needs in Saudi Arabia, built on the powerful Odoo platform.
+                Specialized software solutions designed to address specific business needs in Saudi Arabia, built on powerful management platforms.
               </p>
             </div>
           </div>

@@ -92,7 +92,7 @@ export default function About() {
                 <div>
                   <h3 className="text-xl font-semibold mb-2">Industry Expertise</h3>
                   <p>
-                    With years of experience and numerous successful Odoo ERP implementations, we bring unparalleled expertise and industry knowledge to every project.
+                    With years of experience and numerous successful management system implementations, we bring unparalleled expertise and industry knowledge to every project.
                   </p>
                 </div>
               </div>
