@@ -12,7 +12,7 @@ export default function Footer() {
               <AccuratesLogo className="h-8 w-auto text-white" />
             </div>
             <p className="text-neutral-300 mb-4">
-              Your Trusted ERP Implementation Consultant in Saudi Arabia. We are a team of passionate people whose goal is to improve everyone's life through our services.
+              Your Trusted Management System Consultant in Saudi Arabia. We are a team of passionate people whose goal is to improve everyone's life through our services.
             </p>
             <div className="flex space-x-4">
               <a href="https://twitter.com" className="text-white hover:text-primary transition" aria-label="Twitter">
@@ -56,7 +56,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start">
                 <Mail className="h-5 w-5 text-primary mr-3 mt-0.5" />
-                <span className="text-neutral-300">info@accurates.com.sa</span>
+                <span className="text-neutral-300">info@accurate.com.sa</span>
               </li>
               <li className="flex items-start">
                 <Phone className="h-5 w-5 text-primary mr-3 mt-0.5" />
@@ -67,7 +67,7 @@ export default function Footer() {
         </div>
         
         <div className="border-t border-neutral-700 pt-8 text-center">
-          <p className="text-neutral-400">&copy; {new Date().getFullYear()} Accurates. All rights reserved.</p>
+          <p className="text-neutral-400">&copy; {new Date().getFullYear()} Accurate Management System. All rights reserved.</p>
         </div>
       </div>
     </footer>

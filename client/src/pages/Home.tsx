@@ -11,8 +11,8 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>Accurates | Your Trusted ERP Implementation Consultant in Saudi Arabia</title>
-        <meta name="description" content="Accurates is an official Odoo partner with 12+ years of expertise providing tailored ERP solutions in Saudi Arabia." />
+        <title>Accurate Management System | Your Trusted Management System Consultant in Saudi Arabia</title>
+        <meta name="description" content="Accurate Management System with 12+ years of expertise providing tailored management solutions in Saudi Arabia." />
       </Helmet>
       <main>
         <Hero />
