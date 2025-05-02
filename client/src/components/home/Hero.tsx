@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import HeroIllustration from "@/assets/svg/HeroIllustration";
+import OdooLogo from "@/assets/svg/OdooLogo";
 
 export default function Hero() {
   return (
