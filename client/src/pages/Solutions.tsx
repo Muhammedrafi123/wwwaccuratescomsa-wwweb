@@ -1,15 +1,17 @@
-import { Helmet } from "react-helmet";
 import { CheckIcon } from "@/assets/svg/ServiceIcons";
 import { ZatcaIllustration, RentalIllustration } from "@/assets/svg/SolutionIllustrations";
 import BlobShape from "@/assets/svg/BlobShape";
+import { SEO } from "@/components/shared/SEO";
 
 export default function Solutions() {
   return (
     <>
-      <Helmet>
-        <title>Solutions | Accurate Management System</title>
-        <meta name="description" content="Discover our specialized solutions including ZATCA E-Invoicing and Equipment Rental Management for businesses in Saudi Arabia." />
-      </Helmet>
+      <SEO
+        title="Solutions"
+        description="Discover our specialized solutions including ZATCA E-Invoicing and Equipment Rental Management for businesses in Saudi Arabia."
+        keywords={["ZATCA E-Invoicing", "Equipment Rental Management", "Saudi Arabia", "e-invoice", "business solutions", "rental software", "ZATCA compliance", "QR code generation"]}
+        ogType="website"
+      />
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
           <div className="absolute top-0 right-0 -z-10 opacity-20">

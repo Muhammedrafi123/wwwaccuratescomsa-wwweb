@@ -1,9 +1,9 @@
-import { Helmet } from "react-helmet";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import BlobShape from "@/assets/svg/BlobShape";
 import { CalendarIcon, Clock, ArrowRight } from "lucide-react";
+import { SEO } from "@/components/shared/SEO";
 
 // Sample blog posts structure - in production this would come from an API
 const BLOG_POSTS = [
@@ -78,10 +78,12 @@ export default function Blog() {
 
   return (
     <>
-      <Helmet>
-        <title>Blog | Accurate Management System</title>
-        <meta name="description" content="Stay updated with the latest insights on management system implementation, customization, and business technology trends in Saudi Arabia." />
-      </Helmet>
+      <SEO
+        title="Blog"
+        description="Stay updated with the latest insights on management system implementation, customization, and business technology trends in Saudi Arabia."
+        keywords={["management blog", "business technology", "ZATCA compliance", "digital transformation", "Saudi Arabia", "ERP implementation", "management system", "technology trends"]}
+        ogType="website"
+      />
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
           <div className="absolute top-0 right-0 -z-10 opacity-20">

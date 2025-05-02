@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { Helmet } from "react-helmet";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
@@ -11,6 +10,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Mail, Phone, MapPin } from "lucide-react";
 import BlobShape from "@/assets/svg/BlobShape";
 import { apiRequest } from "@/lib/queryClient";
+import { SEO } from "@/components/shared/SEO";
 
 const contactFormSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
@@ -60,10 +60,12 @@ export default function Contact() {
 
   return (
     <>
-      <Helmet>
-        <title>Contact Us | Accurate Management System</title>
-        <meta name="description" content="Get in touch with Accurate Management System, your trusted management system consultant in Saudi Arabia." />
-      </Helmet>
+      <SEO
+        title="Contact Us"
+        description="Get in touch with Accurate Management System, your trusted management system consultant in Saudi Arabia. Contact us for inquiries, support, or to schedule a consultation."
+        keywords={["contact", "Saudi Arabia", "Riyadh", "management consultant", "get in touch", "business inquiry", "contact form"]}
+        ogType="website"
+      />
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
           <div className="absolute top-0 right-0 -z-10 opacity-20">
