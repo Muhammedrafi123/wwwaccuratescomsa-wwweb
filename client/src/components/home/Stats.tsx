@@ -8,10 +8,10 @@ interface Stat {
 }
 
 const stats: Stat[] = [
-  { value: 12, text: "Years Experience", color: "text-primary", suffix: "+" },
-  { value: 100, text: "Successful Projects", color: "text-secondary", suffix: "+" },
-  { value: 100, text: "Happy Clients", color: "text-accent", suffix: "+" },
-  { value: 15, text: "Team Members", color: "text-primary", suffix: "+" },
+  { value: 12, text: "Years of ERP Experience", color: "text-primary", suffix: "+" },
+  { value: 100, text: "Odoo Projects Nationwide", color: "text-secondary", suffix: "+" },
+  { value: 100, text: "Satisfied Clients", color: "text-accent", suffix: "+" },
+  { value: 3, text: "Saudi Arabia Locations", color: "text-primary", suffix: "" },
 ];
 
 export default function Stats() {

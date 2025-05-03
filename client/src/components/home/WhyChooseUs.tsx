@@ -9,28 +9,28 @@ import {
 const reasons = [
   {
     icon: PartnerIcon,
-    title: "Official Odoo Partner",
-    description: "We are an official Odoo partner, ensuring top-quality service and expertise."
+    title: "Certified Odoo Silver Partner",
+    description: "As a certified Odoo Silver Partner in Saudi Arabia, we deliver official, endorsed solutions with direct Odoo support access."
   },
   {
     icon: BusinessFocusIcon,
-    title: "Core Business Focus",
-    description: "Odoo is our core business focus; we do not engage in any side businesses."
+    title: "Saudi Arabia Location Advantage",
+    description: "With offices in Dammam, Riyadh, and Jeddah, we provide local support and expertise across the Kingdom."
   },
   {
     icon: ExperienceIcon,
-    title: "10+ Years Experience",
-    description: "Our team boasts over 10 years of experience in Odoo implementation and support."
+    title: "12+ Years ERP Experience",
+    description: "Our team brings over 12 years of specialized ERP implementation experience to every project."
   },
   {
     icon: CustomerSatisfactionIcon,
-    title: "Customer Satisfaction",
-    description: "Customer satisfaction and exceptional customer service are our top priorities."
+    title: "ZATCA-Compliant Solutions",
+    description: "We are leaders in delivering ZATCA-compliant e-invoicing solutions for Saudi businesses."
   },
   {
     icon: CustomersIcon,
-    title: "100+ Customers",
-    description: "Active since 2017 with over 100 customers in the Kingdom."
+    title: "Multilingual Expert Support",
+    description: "Our Arabic and English-speaking consultants provide seamless communication and localized support."
   }
 ];
 
@@ -39,9 +39,9 @@ export default function WhyChooseUs() {
     <section className="py-16 bg-gray-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4">Why Choose Accurates?</h2>
+          <h2 className="text-3xl font-bold mb-4">Why Choose Saudi Arabia's Trusted Odoo Partner?</h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
-            We are committed to providing exceptional ERP solutions and services that transform businesses.
+            As a Certified Odoo Silver Partner in Saudi Arabia, we provide expert ERP solutions tailored to local business requirements with official Odoo certification.
           </p>
         </div>
         
