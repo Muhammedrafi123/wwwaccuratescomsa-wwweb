@@ -1,3 +1,4 @@
+
 import { SVGProps } from "react";
 
 export default function AccurateLogo(props: SVGProps<SVGSVGElement>) {
@@ -13,7 +14,14 @@ export default function AccurateLogo(props: SVGProps<SVGSVGElement>) {
       <rect x="10" y="24" width="25" height="5" fill="#00B398" />
       
       {/* Accurate text */}
-      <text x="45" y="26" fontFamily="Arial" fontWeight="bold" fontSize="16" fill="#333333">
+      <text 
+        x="45" 
+        y="26" 
+        fontFamily="Arial" 
+        fontWeight="bold" 
+        fontSize="16" 
+        fill="currentColor"
+      >
         Accurate
       </text>
     </svg>
