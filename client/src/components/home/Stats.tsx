@@ -7,11 +7,11 @@ interface Stat {
   suffix: string;
 }
 
-const stats: Stat[] = [
-  { value: 12, text: "Years as Odoo Partner", color: "text-primary", suffix: "+" },
-  { value: 100, text: "Odoo Implementations", color: "text-secondary", suffix: "+" },
-  { value: 100, text: "Happy Clients", color: "text-primary", suffix: "+" },
-  { value: 15, text: "Certified Odoo Experts", color: "text-accent", suffix: "+" },
+const getStats = (language: string): Stat[] => [
+  { value: 12, text: language === 'en' ? "Years as Odoo Partner" : "سنوات كشريك أودو", color: "text-primary", suffix: "+" },
+  { value: 100, text: language === 'en' ? "Odoo Implementations" : "تطبيقات أودو", color: "text-secondary", suffix: "+" },
+  { value: 100, text: language === 'en' ? "Happy Clients" : "عميل سعيد", color: "text-primary", suffix: "+" },
+  { value: 15, text: language === 'en' ? "Certified Odoo Experts" : "خبير أودو معتمد", color: "text-accent", suffix: "+" },
 ];
 
 export default function Stats() {
@@ -68,9 +68,13 @@ export default function Stats() {
     <section id="stats-section" className="py-16 bg-gradient-to-r from-secondary/10 to-primary/10">
       <div className="container mx-auto px-4">
         <div className="text-center mb-10">
-          <h2 className="text-3xl font-bold mb-4">Certified Odoo Silver Partner</h2>
+          <h2 className="text-3xl font-bold mb-4">
+            {language === 'en' ? "Certified Odoo Silver Partner" : "شريك أودو الفضي المعتمد"}
+          </h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
-            With over a decade of experience implementing Odoo ERP solutions in Saudi Arabia, our team delivers customized, ZATCA-compliant systems for businesses across the Kingdom.
+            {language === 'en' 
+              ? "With over a decade of experience implementing Odoo ERP solutions in Saudi Arabia, our team delivers customized, ZATCA-compliant systems for businesses across the Kingdom."
+              : "مع خبرة تزيد عن عقد في تنفيذ حلول أودو ERP في المملكة العربية السعودية، يقدم فريقنا أنظمة مخصصة متوافقة مع هيئة الزكاة والضريبة والجمارك للشركات في جميع أنحاء المملكة."}
           </p>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
