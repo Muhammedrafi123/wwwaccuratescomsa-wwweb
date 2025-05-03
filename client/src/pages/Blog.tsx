@@ -8,52 +8,52 @@ import { SEO } from "@/components/shared/SEO";
 // Sample blog posts structure - in production this would come from an API
 const BLOG_POSTS = [
   {
-    id: "management-system-implementation-guide",
-    title: "Complete Guide to Successful Management System Implementation",
-    excerpt: "Implementing a management system can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process.",
+    id: "odoo-implementation-guide",
+    title: "Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia",
+    excerpt: "Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners.",
     date: "2023-05-15",
     readTime: "8 min read",
-    category: "Implementation"
+    category: "Odoo Implementation"
   },
   {
-    id: "zatca-compliance",
-    title: "ZATCA E-Invoicing: What Saudi Businesses Need to Know",
-    excerpt: "Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about compliance.",
+    id: "zatca-compliance-odoo",
+    title: "ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know",
+    excerpt: "Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo.",
     date: "2023-06-22",
     readTime: "6 min read",
-    category: "Compliance"
+    category: "ZATCA Compliance"
   },
   {
-    id: "system-customization",
-    title: "Customizing Management Systems for Saudi Arabian Business Requirements",
-    excerpt: "Learn how to tailor management systems to meet specific business needs in Saudi Arabia, with insights into localization and compliance considerations.",
+    id: "odoo-customization",
+    title: "Customizing Odoo for Saudi Arabian Business Requirements",
+    excerpt: "Learn how to tailor Odoo to meet specific business needs in Saudi Arabia, with insights into Arabic localization and compliance considerations from Odoo Silver Partners.",
     date: "2023-07-10",
     readTime: "7 min read",
-    category: "Customization"
+    category: "Odoo Customization"
   },
   {
-    id: "system-selection",
-    title: "Choosing the Right Management System for Your Business: Key Factors to Consider",
-    excerpt: "Selecting a management system is a critical decision for any business. This article outlines the essential factors to evaluate before making your choice.",
+    id: "odoo-modules-guide",
+    title: "Essential Odoo Modules for Saudi Businesses: A Comprehensive Guide",
+    excerpt: "Selecting the right Odoo modules is critical for business success. This article outlines the essential modules Saudi businesses should consider for their Odoo implementation.",
     date: "2023-08-05",
     readTime: "5 min read",
-    category: "System Selection"
+    category: "Odoo Modules"
   },
   {
-    id: "rental-management",
-    title: "Optimizing Equipment Rental Operations with Management Systems",
-    excerpt: "Discover how our rental management solutions can streamline your equipment rental business and improve operational efficiency.",
+    id: "odoo-rental-management",
+    title: "Optimizing Equipment Rental Operations with Odoo in Saudi Arabia",
+    excerpt: "Discover how our Odoo-based rental management solutions can streamline your equipment rental business and improve operational efficiency with Arabic support.",
     date: "2023-09-18",
     readTime: "9 min read",
-    category: "Solutions"
+    category: "Industry Solutions"
   },
   {
-    id: "digital-transformation",
-    title: "Digital Transformation: The Journey to Business Efficiency",
-    excerpt: "Explore how businesses in Saudi Arabia are embracing digital transformation to improve efficiency, reduce costs, and enhance customer experience.",
+    id: "odoo-arabic-support",
+    title: "Arabic Support in Odoo: Features and Best Practices for Saudi Businesses",
+    excerpt: "Explore how businesses in Saudi Arabia can fully leverage Odoo's Arabic language support, right-to-left interface, and localized features for maximum efficiency.",
     date: "2023-10-30",
     readTime: "10 min read",
-    category: "Digital Transformation"
+    category: "Arabic Support"
   }
 ];
 

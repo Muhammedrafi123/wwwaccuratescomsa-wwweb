@@ -131,8 +131,27 @@ export default function About() {
 
         <section className="py-16 bg-gray-50 text-center">
           <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-bold mb-6">Our Odoo Implementation Highlights</h2>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mb-10">
+              <div className="bg-white p-6 rounded-xl shadow-md">
+                <div className="text-4xl font-bold text-primary mb-2">12+</div>
+                <div className="text-sm text-gray-600">Years of Odoo Experience</div>
+              </div>
+              <div className="bg-white p-6 rounded-xl shadow-md">
+                <div className="text-4xl font-bold text-primary mb-2">100+</div>
+                <div className="text-sm text-gray-600">Successful Odoo Projects</div>
+              </div>
+              <div className="bg-white p-6 rounded-xl shadow-md">
+                <div className="text-4xl font-bold text-primary mb-2">50+</div>
+                <div className="text-sm text-gray-600">Certified Odoo Experts</div>
+              </div>
+              <div className="bg-white p-6 rounded-xl shadow-md">
+                <div className="text-4xl font-bold text-primary mb-2">3</div>
+                <div className="text-sm text-gray-600">Offices Across KSA</div>
+              </div>
+            </div>
             <p className="text-xl font-medium max-w-3xl mx-auto">
-              We are a team of passionate people whose goal is to improve everyone's life. Our services are designed for small to medium size companies.
+              As your Odoo Silver Partner in Saudi Arabia, we're committed to delivering ERP solutions that drive real business growth for companies of all sizes across the Kingdom.
             </p>
           </div>
         </section>
