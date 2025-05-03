@@ -10,16 +10,12 @@ export default function CallToAction() {
           Contact Saudi Arabia's Certified Odoo Silver Partner today and discover how our tailored ERP solutions can help your business grow with ZATCA-compliant systems.
         </p>
         <div className="flex flex-wrap justify-center gap-4">
-          <Link href="/contact">
-            <Button size="lg" variant="default" className="bg-white text-primary hover:bg-gray-100 rounded-full shadow-lg">
-              Schedule a Free Consultation
-            </Button>
-          </Link>
-          <Link href="/contact">
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 rounded-full">
-              Learn About Odoo Solutions
-            </Button>
-          </Link>
+          <a href="/contact" className="inline-block px-8 py-3 bg-white text-primary hover:bg-gray-100 rounded-full font-medium text-lg shadow-lg transition duration-300">
+            Schedule a Free Consultation
+          </a>
+          <a href="/contact" className="inline-block px-8 py-3 border-2 border-white text-white hover:bg-white/10 rounded-full font-medium text-lg transition duration-300">
+            Learn About Odoo Solutions
+          </a>
         </div>
       </div>
     </section>
