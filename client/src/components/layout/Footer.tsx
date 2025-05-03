@@ -2,25 +2,41 @@ import { Link } from "wouter";
 import { Twitter, Linkedin, Mail, MapPin, Phone, Facebook, Instagram, Youtube } from "lucide-react";
 import { SiQuora } from "react-icons/si";
 import AccurateLogo from "@/assets/svg/AccurateLogo";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function Footer() {
+  const { language } = useLanguage();
+  
   return (
     <footer className="bg-neutral-800 text-white pt-16 pb-8">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
-          <div>
-            <div className="flex items-center mb-4">
+          <div className={language === 'ar' ? 'text-right' : ''}>
+            <div className={`flex items-center mb-4 ${language === 'ar' ? 'justify-end' : ''}`}>
               <AccurateLogo className="h-8 w-auto text-white" />
             </div>
             <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white text-xs font-semibold px-2 py-1 rounded-lg inline-flex items-center mb-4">
-              <span className="mr-1">Certified</span>
-              <span className="font-bold">Odoo</span>
-              <span className="ml-1">Silver Partner</span>
+              {language === 'en' ? (
+                <>
+                  <span className="mr-1">Certified</span>
+                  <span className="font-bold">Odoo</span>
+                  <span className="ml-1">Silver Partner</span>
+                </>
+              ) : (
+                <>
+                  <span className="ml-1">شريك</span>
+                  <span className="font-bold mx-1">أودو</span>
+                  <span className="mr-1">الفضي المعتمد</span>
+                </>
+              )}
             </div>
             <p className="text-neutral-300 mb-4">
-              Saudi Arabia's Trusted Odoo ERP Consultant specializing in ZATCA-compliant solutions. With presence in Dammam, Riyadh, and across Saudi Arabia, we provide expert Odoo implementation services throughout the Kingdom.
+              {language === 'en' 
+                ? "Saudi Arabia's Trusted Odoo ERP Consultant specializing in ZATCA-compliant solutions. With presence in Dammam, Riyadh, and across Saudi Arabia, we provide expert Odoo implementation services throughout the Kingdom."
+                : "مستشار أودو ERP الموثوق به في المملكة العربية السعودية متخصص في الحلول المتوافقة مع هيئة الزكاة والضريبة والجمارك. مع وجودنا في الدمام والرياض وفي جميع أنحاء المملكة العربية السعودية، نقدم خدمات تنفيذ أودو الخبيرة في جميع أنحاء المملكة."
+              }
             </p>
-            <div className="flex flex-wrap gap-4 mb-4">
+            <div className={`flex flex-wrap gap-4 mb-4 ${language === 'ar' ? 'justify-end' : ''}`}>
               <a href="https://www.facebook.com/AccuratesSA" className="text-white hover:text-primary transition" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
                 <Facebook className="h-5 w-5" />
               </a>
@@ -42,42 +58,75 @@ export default function Footer() {
             </div>
           </div>
           
-          <div>
-            <h3 className="text-xl font-bold mb-4">Quick Links</h3>
+          <div className={language === 'ar' ? 'text-right' : ''}>
+            <h3 className="text-xl font-bold mb-4">
+              {language === 'en' ? 'Quick Links' : 'روابط سريعة'}
+            </h3>
             <ul className="space-y-2">
-              <li><Link href="/" className="text-neutral-300 hover:text-white transition">Home</Link></li>
-              <li><Link href="/about" className="text-neutral-300 hover:text-white transition">About Us</Link></li>
-              <li><Link href="/services" className="text-neutral-300 hover:text-white transition">Services</Link></li>
-              <li><Link href="/solutions" className="text-neutral-300 hover:text-white transition">Solutions</Link></li>
-              <li><Link href="/blog" className="text-neutral-300 hover:text-white transition">Blog</Link></li>
-              <li><Link href="/contact" className="text-neutral-300 hover:text-white transition">Contact</Link></li>
+              <li><Link href="/" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Home' : 'الرئيسية'}
+              </Link></li>
+              <li><Link href="/about" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'About Us' : 'من نحن'}
+              </Link></li>
+              <li><Link href="/services" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Services' : 'خدماتنا'}
+              </Link></li>
+              <li><Link href="/solutions" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Solutions' : 'الحلول'}
+              </Link></li>
+              <li><Link href="/blog" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Blog' : 'المدونة'}
+              </Link></li>
+              <li><Link href="/contact" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Contact' : 'اتصل بنا'}
+              </Link></li>
             </ul>
           </div>
           
-          <div>
-            <h3 className="text-xl font-bold mb-4">Odoo Services</h3>
+          <div className={language === 'ar' ? 'text-right' : ''}>
+            <h3 className="text-xl font-bold mb-4">
+              {language === 'en' ? 'Odoo Services' : 'خدمات أودو'}
+            </h3>
             <ul className="space-y-2">
-              <li><Link href="/services#consultation" className="text-neutral-300 hover:text-white transition">Odoo Consultation</Link></li>
-              <li><Link href="/services#implementation" className="text-neutral-300 hover:text-white transition">Odoo Implementation</Link></li>
-              <li><Link href="/services#customization" className="text-neutral-300 hover:text-white transition">Odoo Customization</Link></li>
-              <li><Link href="/services#zatca" className="text-neutral-300 hover:text-white transition">ZATCA E-Invoicing</Link></li>
-              <li><Link href="/services#training" className="text-neutral-300 hover:text-white transition">Odoo Training & Support</Link></li>
+              <li><Link href="/services#consultation" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Odoo Consultation' : 'استشارات أودو'}
+              </Link></li>
+              <li><Link href="/services#implementation" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Odoo Implementation' : 'تنفيذ أودو'}
+              </Link></li>
+              <li><Link href="/services#customization" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Odoo Customization' : 'تخصيص أودو'}
+              </Link></li>
+              <li><Link href="/services#zatca" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'ZATCA E-Invoicing' : 'الفوترة الإلكترونية'}
+              </Link></li>
+              <li><Link href="/services#training" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Odoo Training & Support' : 'تدريب ودعم أودو'}
+              </Link></li>
             </ul>
           </div>
           
-          <div>
-            <h3 className="text-xl font-bold mb-4">Contact Us</h3>
+          <div className={language === 'ar' ? 'text-right' : ''}>
+            <h3 className="text-xl font-bold mb-4">
+              {language === 'en' ? 'Contact Us' : 'اتصل بنا'}
+            </h3>
             <ul className="space-y-3">
-              <li className="flex items-start">
-                <MapPin className="h-5 w-5 text-primary mr-3 mt-0.5" />
-                <span className="text-neutral-300">3rd Floor, Bldg No 2869<br/>King Faisal St, At Tubayshi<br/>Ad Dammam, Saudi Arabia</span>
+              <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <MapPin className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                <span className="text-neutral-300">
+                  {language === 'en'
+                    ? "3rd Floor, Bldg No 2869\nKing Faisal St, At Tubayshi\nAd Dammam, Saudi Arabia"
+                    : "الطابق الثالث، مبنى رقم 2869\nشارع الملك فيصل، الطبيشي\nالدمام، المملكة العربية السعودية"
+                  }
+                </span>
               </li>
-              <li className="flex items-start">
-                <Mail className="h-5 w-5 text-primary mr-3 mt-0.5" />
+              <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <Mail className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
                 <span className="text-neutral-300">info@accurates.com.sa</span>
               </li>
-              <li className="flex items-start">
-                <Phone className="h-5 w-5 text-primary mr-3 mt-0.5" />
+              <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <Phone className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
                 <span className="text-neutral-300">+966 53 263 03</span>
               </li>
             </ul>
@@ -107,12 +156,25 @@ export default function Footer() {
               </a>
             </div>
           </div>
-          <p className="text-neutral-400 mb-2">&copy; {new Date().getFullYear()} Accurate Management System. All rights reserved.</p>
+          <p className="text-neutral-400 mb-2">
+            &copy; {new Date().getFullYear()} Accurate Management System. 
+            {language === 'en' ? ' All rights reserved.' : ' جميع الحقوق محفوظة.'}
+          </p>
           <div className="flex items-center justify-center">
             <p className="text-neutral-400 text-sm">
-              Certified <span className="text-purple-400 font-medium">Odoo</span> Silver Partner in Saudi Arabia 
-              <span className="px-2">•</span> 
-              ZATCA-Compliant E-Invoicing Solutions
+              {language === 'en' ? (
+                <>
+                  Certified <span className="text-purple-400 font-medium">Odoo</span> Silver Partner in Saudi Arabia 
+                  <span className="px-2">•</span> 
+                  ZATCA-Compliant E-Invoicing Solutions
+                </>
+              ) : (
+                <>
+                  شريك <span className="text-purple-400 font-medium">أودو</span> الفضي المعتمد في المملكة العربية السعودية
+                  <span className="px-2">•</span> 
+                  حلول الفوترة الإلكترونية المتوافقة مع هيئة الزكاة والضريبة والجمارك
+                </>
+              )}
             </p>
           </div>
         </div>
