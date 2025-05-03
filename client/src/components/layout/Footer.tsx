@@ -18,7 +18,7 @@ export default function Footer() {
               <span className="ml-1">Silver Partner</span>
             </div>
             <p className="text-neutral-300 mb-4">
-              Saudi Arabia's Trusted Odoo ERP Consultant specializing in ZATCA-compliant solutions. With offices in Dammam, Riyadh, and Jeddah, we provide expert Odoo implementation services across the Kingdom.
+              Saudi Arabia's Trusted Odoo ERP Consultant specializing in ZATCA-compliant solutions. With presence in Dammam, Riyadh, and across Saudi Arabia, we provide expert Odoo implementation services throughout the Kingdom.
             </p>
             <div className="flex flex-wrap gap-4 mb-4">
               <a href="https://www.facebook.com/AccuratesSA" className="text-white hover:text-primary transition" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
