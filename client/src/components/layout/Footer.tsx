@@ -72,7 +72,14 @@ export default function Footer() {
         </div>
         
         <div className="border-t border-neutral-700 pt-8 text-center">
-          <p className="text-neutral-400">&copy; {new Date().getFullYear()} Accurate Management System. All rights reserved.</p>
+          <p className="text-neutral-400 mb-2">&copy; {new Date().getFullYear()} Accurate Management System. All rights reserved.</p>
+          <div className="flex items-center justify-center">
+            <p className="text-neutral-400 text-sm">
+              Certified <span className="text-purple-400 font-medium">Odoo</span> Silver Partner in Saudi Arabia 
+              <span className="px-2">•</span> 
+              ZATCA-Compliant E-Invoicing Solutions
+            </p>
+          </div>
         </div>
       </div>
     </footer>
