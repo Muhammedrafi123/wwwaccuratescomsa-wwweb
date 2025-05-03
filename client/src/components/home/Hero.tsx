@@ -19,36 +19,9 @@ export default function Hero() {
             <h2 className="text-xl md:text-2xl text-neutral-700 font-medium mb-6">
               Certified Odoo Silver Partner Delivering ERP Excellence in Dammam, Riyadh, and Across Saudi Arabia
             </h2>
-            <div className="mb-8 space-y-3">
-              <div className="flex items-start gap-2">
-                <span className="text-primary text-xl">✅</span>
-                <p className="text-neutral-800">Certified Odoo Silver Partner in Saudi Arabia</p>
-              </div>
-              <div className="flex items-start gap-2">
-                <span className="text-primary text-xl">✅</span>
-                <p className="text-neutral-800">Located in Key Saudi Cities: Dammam, Riyadh, and Jeddah</p>
-              </div>
-              <div className="flex items-start gap-2">
-                <span className="text-primary text-xl">✅</span>
-                <p className="text-neutral-800">Over 12 Years of Specialized ERP Implementation Experience</p>
-              </div>
-              <div className="flex items-start gap-2">
-                <span className="text-primary text-xl">✅</span>
-                <p className="text-neutral-800">Successfully Completed 100+ Odoo Projects Nationwide</p>
-              </div>
-              <div className="flex items-start gap-2">
-                <span className="text-primary text-xl">✅</span>
-                <p className="text-neutral-800">Multilingual (Arabic & English) Expert Team for Localized Support</p>
-              </div>
-              <div className="flex items-start gap-2">
-                <span className="text-primary text-xl">✅</span>
-                <p className="text-neutral-800">Leaders in ZATCA-Compliant E-Invoicing Solutions</p>
-              </div>
-              <div className="flex items-start gap-2">
-                <span className="text-primary text-xl">✅</span>
-                <p className="text-neutral-800">Trusted ERP Consultants for Saudi Industry Leaders</p>
-              </div>
-            </div>
+            <p className="text-lg mb-8 text-neutral-800">
+              Transform your business with our comprehensive Odoo ERP solutions, featuring industry-leading ZATCA compliance, Arabic language support, and expert implementation services from Saudi Arabia's trusted Odoo experts.
+            </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" className="rounded-full shadow-lg">
                 <Link href="/contact">Schedule a Free Consultation</Link>

@@ -23,6 +23,11 @@ const reasons = [
     description: "Our team brings over 12 years of specialized Odoo implementation experience to every project in Saudi Arabia."
   },
   {
+    icon: CustomersIcon,
+    title: "100+ Successful Odoo Projects",
+    description: "We've successfully implemented over 100 Odoo projects nationwide, serving businesses of all sizes across various industries in Saudi Arabia."
+  },
+  {
     icon: CustomerSatisfactionIcon,
     title: "ZATCA-Compliant Odoo Solutions",
     description: "We are leaders in delivering ZATCA-compliant Odoo e-invoicing solutions with full Saudi tax authority approval."
@@ -31,6 +36,11 @@ const reasons = [
     icon: CustomersIcon,
     title: "Multilingual Odoo Support",
     description: "Our Arabic and English-speaking Odoo consultants provide seamless technical support and training across Saudi Arabia."
+  },
+  {
+    icon: BusinessFocusIcon,
+    title: "Trusted by Industry Leaders",
+    description: "Major Saudi businesses and organizations rely on our Odoo expertise for their mission-critical ERP implementation needs."
   }
 ];
 
