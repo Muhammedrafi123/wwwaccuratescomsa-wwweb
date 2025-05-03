@@ -13,11 +13,6 @@ const reasons = [
     description: "As a certified Odoo Silver Partner in Saudi Arabia, we deliver official, endorsed solutions with direct Odoo support access."
   },
   {
-    icon: BusinessFocusIcon,
-    title: "Saudi Arabia Location Advantage",
-    description: "With offices in Dammam, Riyadh, and Jeddah, we provide local support and expertise across the Kingdom."
-  },
-  {
     icon: ExperienceIcon,
     title: "12+ Years Odoo Expertise",
     description: "Our team brings over 12 years of specialized Odoo implementation experience to every project in Saudi Arabia."
