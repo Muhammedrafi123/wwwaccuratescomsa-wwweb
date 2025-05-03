@@ -7,9 +7,20 @@ export default function Solutions() {
   return (
     <>
       <SEO
-        title="Solutions"
-        description="Discover our specialized solutions including ZATCA E-Invoicing and Equipment Rental Management for businesses in Saudi Arabia."
-        keywords={["ZATCA E-Invoicing", "Equipment Rental Management", "Saudi Arabia", "e-invoice", "business solutions", "rental software", "ZATCA compliance", "QR code generation"]}
+        title="Odoo Solutions - ZATCA E-Invoicing & Rental Management"
+        description="Discover our specialized Odoo solutions including ZATCA-compliant E-Invoicing and Equipment Rental Management built by certified Odoo Silver Partners in Saudi Arabia."
+        keywords={[
+          "Odoo ZATCA E-Invoicing", 
+          "Odoo Equipment Rental", 
+          "Odoo Saudi Arabia", 
+          "ZATCA e-invoice Odoo", 
+          "Odoo rental software", 
+          "ZATCA compliance Odoo", 
+          "QR code Odoo Saudi", 
+          "Odoo XML Invoice KSA",
+          "Odoo Silver Partner Saudi",
+          "Odoo solutions Riyadh"
+        ]}
         ogType="website"
       />
       <main>
@@ -19,10 +30,17 @@ export default function Solutions() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl font-bold mb-8">Our Solutions</h1>
+              <h1 className="text-4xl font-bold mb-8">Our Odoo Solutions</h1>
               <p className="text-lg mb-6">
-                Specialized software solutions designed to address specific business needs in Saudi Arabia, built on powerful management platforms.
+                Specialized Odoo-based solutions designed and implemented by Certified Odoo Silver Partners to address specific business needs across Saudi Arabia.
               </p>
+              <div className="flex justify-center mb-6">
+                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
+                  <span className="mr-1 font-medium">Certified</span>
+                  <span className="font-bold text-xl mx-1">Odoo</span>
+                  <span className="ml-1 font-medium">Silver Partner</span>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -34,9 +52,9 @@ export default function Solutions() {
                 <ZatcaIllustration className="w-full h-auto" />
               </div>
               <div className="lg:w-2/3">
-                <h2 className="text-3xl font-bold mb-6 text-primary">ZATCA E-Invoicing Solution</h2>
+                <h2 className="text-3xl font-bold mb-6 text-primary">Odoo ZATCA E-Invoicing Solution</h2>
                 <p className="text-lg mb-6">
-                  Ensure your business meets all regulatory requirements with our ZATCA e-Invoicing and ZATCA approved software solutions. Our software is fully compliant with Phase II of ZATCA regulations, designed to simplify your invoicing process and ensure seamless compliance for businesses across Saudi Arabia.
+                  Ensure your business meets all regulatory requirements with our Odoo-based ZATCA e-Invoicing solution. Built by Certified Odoo Silver Partners, our solution is fully compliant with Phase II of ZATCA regulations, designed to simplify your invoicing process and ensure seamless tax compliance for businesses across Saudi Arabia.
                 </p>
                 
                 <h3 className="text-xl font-semibold mb-4">Key Features:</h3>
@@ -87,30 +105,30 @@ export default function Solutions() {
           <div className="container mx-auto px-4">
             <div className="flex flex-col lg:flex-row gap-12">
               <div className="lg:w-2/3 order-2 lg:order-1">
-                <h2 className="text-3xl font-bold mb-6 text-secondary">Equipment Rental Management</h2>
+                <h2 className="text-3xl font-bold mb-6 text-secondary">Odoo Equipment Rental Management</h2>
                 <p className="text-lg mb-6">
-                  For a hassle-free Equipment Rental Management solution designed specially for the Saudi Arabian rental business model.
+                  Our specially customized Odoo-based Equipment Rental Management solution is designed for Saudi equipment rental companies. Developed by Certified Odoo Silver Partners with deep knowledge of local business requirements.
                 </p>
                 
                 <div className="grid md:grid-cols-2 gap-8 mb-8">
                   <div>
-                    <h3 className="text-xl font-semibold mb-4">What We Have:</h3>
+                    <h3 className="text-xl font-semibold mb-4">Odoo Advantages:</h3>
                     <ul className="space-y-2">
                       <li className="flex items-center">
                         <CheckIcon className="h-5 w-5 text-secondary mr-2" />
-                        <span>International Software</span>
+                        <span>Odoo Enterprise Features</span>
                       </li>
                       <li className="flex items-center">
                         <CheckIcon className="h-5 w-5 text-secondary mr-2" />
-                        <span>User Friendly</span>
+                        <span>Arabic Localization</span>
                       </li>
                       <li className="flex items-center">
                         <CheckIcon className="h-5 w-5 text-secondary mr-2" />
-                        <span>Any device Compatible</span>
+                        <span>ZATCA Compliant Invoicing</span>
                       </li>
                       <li className="flex items-center">
                         <CheckIcon className="h-5 w-5 text-secondary mr-2" />
-                        <span>Cloud-based SaaS solution</span>
+                        <span>Saudi Cloud Hosting</span>
                       </li>
                     </ul>
                   </div>

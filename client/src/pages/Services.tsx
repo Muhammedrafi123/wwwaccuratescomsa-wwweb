@@ -58,9 +58,20 @@ export default function Services() {
   return (
     <>
       <SEO 
-        title="Services"
-        description="Explore our comprehensive management services including consultation, implementation, customization, migration, and support for businesses in Saudi Arabia."
-        keywords={["management services", "system consultation", "implementation", "customization", "migration", "training", "support", "Aramco Ariba", "Saudi Arabia"]}
+        title="Odoo ERP Services in Saudi Arabia"
+        description="Explore our comprehensive Odoo services including consultation, implementation, ZATCA integration, customization, migration, and Arabic support for businesses across Saudi Arabia."
+        keywords={[
+          "Odoo services Saudi Arabia", 
+          "Odoo ERP implementation", 
+          "ZATCA e-invoicing Odoo", 
+          "Odoo Silver Partner",
+          "Odoo consulting Riyadh", 
+          "Odoo consulting Dammam", 
+          "Odoo consulting Jeddah", 
+          "Odoo migration Saudi", 
+          "Odoo training Arabic", 
+          "Odoo support KSA"
+        ]}
         ogType="website"
       />
       <main>
@@ -70,10 +81,17 @@ export default function Services() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl font-bold mb-8">Comprehensive Management Services</h1>
+              <h1 className="text-4xl font-bold mb-8">Odoo ERP Services in Saudi Arabia</h1>
               <p className="text-lg mb-6">
-                Our complete range of professional services is designed to help businesses implement, customize, and optimize their management solutions for maximum efficiency and growth.
+                As a Certified Odoo Silver Partner, we offer a complete range of Odoo services from our offices in Dammam, Riyadh, and Jeddah, helping Saudi businesses implement, customize, and optimize their Odoo ERP solutions.
               </p>
+              <div className="flex justify-center mb-6">
+                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
+                  <span className="mr-1 font-medium">Certified</span>
+                  <span className="font-bold text-xl mx-1">Odoo</span>
+                  <span className="ml-1 font-medium">Silver Partner</span>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -104,12 +122,20 @@ export default function Services() {
 
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-bold mb-8">Other Services</h2>
-            <div className="bg-white p-8 rounded-xl shadow-md max-w-2xl mx-auto">
-              <h3 className="text-xl font-semibold mb-4">Aramco Ariba Integration</h3>
-              <p>
-                We provide specialized integration services for connecting your management system with Aramco's Ariba platform, ensuring seamless business transactions and process automation with one of Saudi Arabia's largest companies.
-              </p>
+            <h2 className="text-3xl font-bold mb-8">Specialized Odoo Services for Saudi Arabia</h2>
+            <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+              <div className="bg-white p-8 rounded-xl shadow-md">
+                <h3 className="text-xl font-semibold mb-4">ZATCA-Compliant E-Invoicing</h3>
+                <p>
+                  Our Odoo solutions are fully compliant with the Zakat, Tax and Customs Authority (ZATCA) requirements for e-invoicing in Saudi Arabia. We implement proper QR codes, electronic signatures, and XML validation to ensure your business meets all regulatory requirements.
+                </p>
+              </div>
+              <div className="bg-white p-8 rounded-xl shadow-md">
+                <h3 className="text-xl font-semibold mb-4">Aramco Ariba Integration</h3>
+                <p>
+                  We provide specialized integration services for connecting your Odoo ERP with Aramco's Ariba platform, ensuring seamless business transactions and process automation with one of Saudi Arabia's largest companies.
+                </p>
+              </div>
             </div>
           </div>
         </section>
