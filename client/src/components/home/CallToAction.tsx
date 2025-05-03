@@ -11,10 +11,10 @@ export default function CallToAction() {
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <Button asChild size="lg" variant="secondary" className="bg-white text-primary hover:bg-gray-100 rounded-full shadow-lg">
-            <Link href="/contact">Schedule a Free Consultation</Link>
+            <Link href="/contact" className="text-primary">Schedule a Free Consultation</Link>
           </Button>
           <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white/10 rounded-full">
-            <Link href="/contact">Learn About Odoo Solutions</Link>
+            <Link href="/contact" className="text-white">Learn About Odoo Solutions</Link>
           </Button>
         </div>
       </div>
