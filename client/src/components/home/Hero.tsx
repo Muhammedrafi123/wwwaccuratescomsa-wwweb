@@ -2,37 +2,43 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import HeroIllustration from "@/assets/svg/HeroIllustration";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function Hero() {
+  const { t, language } = useLanguage();
+  
   return (
     <section className="relative overflow-hidden bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
-      <div className="absolute top-0 right-0 -z-10 opacity-20">
+      <div className={`absolute ${language === 'ar' ? 'left-0' : 'right-0'} top-0 -z-10 opacity-20`}>
         <BlobShape className="w-96 h-96 text-primary" />
       </div>
       
       <div className="container mx-auto px-4 py-16 md:py-24">
         <div className="flex flex-col md:flex-row items-center">
-          <div className="md:w-1/2 mb-10 md:mb-0">
+          <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'md:order-2' : ''}`}>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-3">
-              Official Odoo Partner in Saudi Arabia
+              {t('hero.title')}
             </h1>
             <h2 className="text-xl md:text-2xl text-neutral-700 font-medium mb-6">
-              Certified Odoo Silver Partner Delivering ERP Excellence in Dammam, Riyadh, and Across Saudi Arabia
+              {t('hero.subtitle')}
             </h2>
             <p className="text-lg mb-8 text-neutral-800">
-              Transform your business with our comprehensive Odoo ERP solutions, featuring industry-leading ZATCA compliance, Arabic language support, and expert implementation services from Saudi Arabia's trusted Odoo experts.
+              {language === 'en' ? 
+                "Transform your business with our comprehensive Odoo ERP solutions, featuring industry-leading ZATCA compliance, Arabic language support, and expert implementation services from Saudi Arabia's trusted Odoo experts." :
+                "حوّل عملك مع حلول أودو ERP الشاملة، تتميز بالتوافق مع هيئة الزكاة والضريبة والجمارك وبدعم اللغة العربية وخدمات تنفيذ من خبراء أودو الموثوق بهم في المملكة العربية السعودية."
+              }
             </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" className="rounded-full shadow-lg">
-                <Link href="/contact">Schedule a Free Consultation</Link>
+                <Link href="/contact">{t('hero.button.consultation')}</Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="rounded-full border-primary text-primary hover:bg-primary/5">
-                <Link href="/about">Learn More</Link>
+                <Link href="/about">{t('hero.button.learn')}</Link>
               </Button>
             </div>
           </div>
-          <div className="md:w-1/2 flex justify-center">
-            <HeroIllustration className="w-full max-w-xl h-auto rounded-xl shadow-lg" />
+          <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'md:order-1' : ''}`}>
+            <HeroIllustration className={`w-full max-w-xl h-auto rounded-xl shadow-lg ${language === 'ar' ? 'rtl-mirror' : ''}`} />
           </div>
         </div>
       </div>
