@@ -1,5 +1,6 @@
 import { Link } from "wouter";
-import { Twitter, Linkedin, Mail, MapPin, Phone } from "lucide-react";
+import { Twitter, Linkedin, Mail, MapPin, Phone, Facebook, Instagram, Youtube } from "lucide-react";
+import { SiQuora } from "react-icons/si";
 import AccurateLogo from "@/assets/svg/AccurateLogo";
 
 export default function Footer() {
@@ -19,12 +20,24 @@ export default function Footer() {
             <p className="text-neutral-300 mb-4">
               Saudi Arabia's Trusted Odoo ERP Consultant specializing in ZATCA-compliant solutions. With offices in Dammam, Riyadh, and Jeddah, we provide expert Odoo implementation services across the Kingdom.
             </p>
-            <div className="flex space-x-4">
-              <a href="https://twitter.com" className="text-white hover:text-primary transition" aria-label="Twitter">
+            <div className="flex flex-wrap gap-4 mb-4">
+              <a href="https://www.facebook.com/AccuratesSA" className="text-white hover:text-primary transition" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                <Facebook className="h-5 w-5" />
+              </a>
+              <a href="https://x.com/Accurates_SA" className="text-white hover:text-primary transition" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
                 <Twitter className="h-5 w-5" />
               </a>
-              <a href="https://linkedin.com" className="text-white hover:text-primary transition" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/company/accurate-management-system/" className="text-white hover:text-primary transition" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
                 <Linkedin className="h-5 w-5" />
+              </a>
+              <a href="https://www.instagram.com/accurates_sa/" className="text-white hover:text-primary transition" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                <Instagram className="h-5 w-5" />
+              </a>
+              <a href="https://www.youtube.com/@AccuratesSA" className="text-white hover:text-primary transition" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                <Youtube className="h-5 w-5" />
+              </a>
+              <a href="http://quora.com/profile/Accurates" className="text-white hover:text-primary transition" aria-label="Quora" target="_blank" rel="noopener noreferrer">
+                <SiQuora className="h-5 w-5" />
               </a>
             </div>
           </div>
@@ -72,6 +85,28 @@ export default function Footer() {
         </div>
         
         <div className="border-t border-neutral-700 pt-8 text-center">
+          <div className="flex justify-center mb-6">
+            <div className="flex gap-6">
+              <a href="https://www.facebook.com/AccuratesSA" className="text-neutral-400 hover:text-primary transition" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                <Facebook className="h-5 w-5" />
+              </a>
+              <a href="https://x.com/Accurates_SA" className="text-neutral-400 hover:text-primary transition" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+                <Twitter className="h-5 w-5" />
+              </a>
+              <a href="https://www.linkedin.com/company/accurate-management-system/" className="text-neutral-400 hover:text-primary transition" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                <Linkedin className="h-5 w-5" />
+              </a>
+              <a href="https://www.instagram.com/accurates_sa/" className="text-neutral-400 hover:text-primary transition" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                <Instagram className="h-5 w-5" />
+              </a>
+              <a href="https://www.youtube.com/@AccuratesSA" className="text-neutral-400 hover:text-primary transition" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                <Youtube className="h-5 w-5" />
+              </a>
+              <a href="http://quora.com/profile/Accurates" className="text-neutral-400 hover:text-primary transition" aria-label="Quora" target="_blank" rel="noopener noreferrer">
+                <SiQuora className="h-5 w-5" />
+              </a>
+            </div>
+          </div>
           <p className="text-neutral-400 mb-2">&copy; {new Date().getFullYear()} Accurate Management System. All rights reserved.</p>
           <div className="flex items-center justify-center">
             <p className="text-neutral-400 text-sm">
