@@ -8,9 +8,9 @@ interface Stat {
 }
 
 const stats: Stat[] = [
-  { value: 12, text: "Years as Odoo Experts", color: "text-primary", suffix: "+" },
+  { value: 12, text: "Years as Odoo Partner", color: "text-primary", suffix: "+" },
   { value: 100, text: "Odoo Implementations", color: "text-secondary", suffix: "+" },
-  { value: 100, text: "Saudi Business Clients", color: "text-accent", suffix: "+" },
+  { value: 15, text: "Certified Odoo Experts", color: "text-accent", suffix: "+" },
   { value: 3, text: "Offices Across KSA", color: "text-primary", suffix: "" },
 ];
 
