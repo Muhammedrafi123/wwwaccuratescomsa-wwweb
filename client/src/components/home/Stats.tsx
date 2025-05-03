@@ -8,10 +8,10 @@ interface Stat {
 }
 
 const stats: Stat[] = [
-  { value: 12, text: "Years of ERP Experience", color: "text-primary", suffix: "+" },
-  { value: 100, text: "Odoo Projects Nationwide", color: "text-secondary", suffix: "+" },
-  { value: 100, text: "Satisfied Clients", color: "text-accent", suffix: "+" },
-  { value: 3, text: "Saudi Arabia Locations", color: "text-primary", suffix: "" },
+  { value: 12, text: "Years as Odoo Experts", color: "text-primary", suffix: "+" },
+  { value: 100, text: "Odoo Implementations", color: "text-secondary", suffix: "+" },
+  { value: 100, text: "Saudi Business Clients", color: "text-accent", suffix: "+" },
+  { value: 3, text: "Offices Across KSA", color: "text-primary", suffix: "" },
 ];
 
 export default function Stats() {
@@ -67,6 +67,12 @@ export default function Stats() {
   return (
     <section id="stats-section" className="py-16 bg-gradient-to-r from-secondary/10 to-primary/10">
       <div className="container mx-auto px-4">
+        <div className="text-center mb-10">
+          <h2 className="text-3xl font-bold mb-4">Certified Odoo Silver Partner</h2>
+          <p className="text-neutral-800 max-w-2xl mx-auto">
+            With over a decade of experience implementing Odoo ERP solutions in Saudi Arabia, our team delivers customized, ZATCA-compliant systems for businesses across the Kingdom.
+          </p>
+        </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           {stats.map((stat, index) => (
             <div key={index} className="text-center">

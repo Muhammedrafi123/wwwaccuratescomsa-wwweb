@@ -61,8 +61,8 @@ export default function Solutions() {
           
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="bg-gradient-to-r from-secondary to-blue-500 text-white p-6">
-              <h3 className="text-2xl font-bold mb-2">Equipment Rental Management</h3>
-              <p className="opacity-90">Specialized for the Saudi Arabian rental business model</p>
+              <h3 className="text-2xl font-bold mb-2">Odoo Equipment Rental Management</h3>
+              <p className="opacity-90">Specialized Odoo solution for Saudi Arabian rental businesses</p>
             </div>
             <div className="p-6">
               <div className="mb-6 flex flex-col md:flex-row items-center">
@@ -71,29 +71,29 @@ export default function Solutions() {
                 </div>
                 <div className="md:w-2/3 md:pl-6">
                   <p className="text-neutral-800">
-                    For a hassle-free Equipment Rental Management solution designed specially for the Saudi Arabian rental business model.
+                    Our Odoo-based Equipment Rental Management system is custom-developed for Saudi Arabian rental companies with multi-location support and full Arabic localization.
                   </p>
                 </div>
               </div>
 
               <div className="mb-5">
-                <h4 className="font-semibold mb-2">What We Have:</h4>
+                <h4 className="font-semibold mb-2">Odoo Advantages:</h4>
                 <ul className="grid grid-cols-2 gap-2">
                   <li className="flex items-center">
                     <CheckIcon className="h-5 w-5 text-primary mr-2" />
-                    <span>International Software</span>
+                    <span>Official Odoo Partner</span>
                   </li>
                   <li className="flex items-center">
                     <CheckIcon className="h-5 w-5 text-primary mr-2" />
-                    <span>User Friendly</span>
+                    <span>Arabic Support</span>
                   </li>
                   <li className="flex items-center">
                     <CheckIcon className="h-5 w-5 text-primary mr-2" />
-                    <span>Any device Compatible</span>
+                    <span>ZATCA Compliant</span>
                   </li>
                   <li className="flex items-center">
                     <CheckIcon className="h-5 w-5 text-primary mr-2" />
-                    <span>Cloud-based SaaS</span>
+                    <span>Cloud or On-Premise</span>
                   </li>
                 </ul>
               </div>
@@ -103,15 +103,19 @@ export default function Solutions() {
                 <ul className="space-y-2">
                   <li className="flex items-start">
                     <CheckIcon className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Mobilization & Demobilization: Streamline processes effectively</span>
+                    <span>Odoo Fleet Management: Specially configured for rental equipment</span>
                   </li>
                   <li className="flex items-start">
                     <CheckIcon className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Invoice Automation: Effortlessly streamline invoicing processes</span>
+                    <span>SAR Invoice Automation: With built-in ZATCA compliance</span>
                   </li>
                   <li className="flex items-start">
                     <CheckIcon className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Certificate Expiry Reminders: Stay ahead with timely alerts</span>
+                    <span>Multi-branch Operations: Manage rentals across all Saudi locations</span>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckIcon className="h-5 w-5 text-primary mr-2 mt-0.5" />
+                    <span>Arabic Documentation: Fully localized contract generation</span>
                   </li>
                 </ul>
               </div>
