@@ -7,21 +7,24 @@ import AccurateLogo from "@/assets/svg/AccurateLogo";
 import LanguageSwitcher from "@/components/shared/LanguageSwitcher";
 import { useLanguage } from "@/contexts/LanguageContext";
 
-const getNavItems = (t: (key: string) => string) => [
-  { label: t('nav.home'), href: "/" },
-  { label: t('nav.about'), href: "/about" },
-  { label: t('nav.services'), href: "/services" },
-  { label: t('nav.solutions'), href: "/solutions" },
-  { label: t('nav.blog'), href: "/blog" },
-  { label: t('nav.contact'), href: "/contact" }
-];
+type NavItem = {
+  label: string;
+  href: string;
+};
 
 export default function Header() {
   const [location] = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { t, language } = useLanguage();
   
-  const navItems = getNavItems(t);
+  const navItems: NavItem[] = [
+    { label: t('nav.home'), href: "/" },
+    { label: t('nav.about'), href: "/about" },
+    { label: t('nav.services'), href: "/services" },
+    { label: t('nav.solutions'), href: "/solutions" },
+    { label: t('nav.blog'), href: "/blog" },
+    { label: t('nav.contact'), href: "/contact" }
+  ];
 
   const isActive = (path: string) => {
     if (path === "/" && location === "/") return true;
