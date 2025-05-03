@@ -7,17 +7,17 @@ export default function Solutions() {
     <section className="py-16 bg-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4">Our Solutions</h2>
+          <h2 className="text-3xl font-bold mb-4">Specialized Odoo Solutions for Saudi Arabia</h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
-            Discover our specialized solutions designed to address specific business needs in Saudi Arabia.
+            As leaders in ZATCA-compliant e-invoicing and industry-specific solutions, we deliver specialized Odoo implementations tailored for Saudi businesses.
           </p>
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="gradient-primary text-white p-6">
-              <h3 className="text-2xl font-bold mb-2">ZATCA E-Invoicing Solution</h3>
-              <p className="opacity-90">Fully compliant with Phase II of ZATCA regulations</p>
+              <h3 className="text-2xl font-bold mb-2">Odoo ZATCA E-Invoicing Solution</h3>
+              <p className="opacity-90">Fully compliant Odoo implementation for Phase II of ZATCA regulations</p>
             </div>
             <div className="p-6">
               <div className="mb-6 flex flex-col md:flex-row items-center">
@@ -26,22 +26,26 @@ export default function Solutions() {
                 </div>
                 <div className="md:w-2/3 md:pl-6">
                   <p className="text-neutral-800 mb-6">
-                    Ensure your business meets all regulatory requirements with our ZATCA e-Invoicing and ZATCA approved software solutions. Our software is fully compliant with Phase II of ZATCA regulations, designed to simplify your invoicing process.
+                    As a Certified Odoo Silver Partner, our ZATCA e-Invoicing solution ensures your business meets all Saudi regulatory requirements with ZATCA-approved implementation. Our Odoo modules are fully compliant with Phase II regulations, offering complete e-invoicing integration.
                   </p>
                 </div>
               </div>
               <ul className="space-y-3">
                 <li className="flex items-start">
                   <CheckIcon className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                  <span>Seamless Integration with existing ERP or POS systems</span>
+                  <span>Native Odoo integration with complete ZATCA compliance</span>
                 </li>
                 <li className="flex items-start">
                   <CheckIcon className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                  <span>Saudi Cloud Hosting for secure e-invoice data storage</span>
+                  <span>Saudi-hosted cloud infrastructure with local data residency</span>
                 </li>
                 <li className="flex items-start">
                   <CheckIcon className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                  <span>QR code generation and XML invoice compliance</span>
+                  <span>Automatic QR code generation and XML e-invoice validation</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mr-2 mt-0.5" />
+                  <span>Multilingual (Arabic/English) interface and reporting</span>
                 </li>
               </ul>
               <div className="mt-6">
