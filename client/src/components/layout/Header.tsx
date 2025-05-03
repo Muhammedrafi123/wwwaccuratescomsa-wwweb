@@ -4,19 +4,24 @@ import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import AccurateLogo from "@/assets/svg/AccurateLogo";
+import LanguageSwitcher from "@/components/shared/LanguageSwitcher";
+import { useLanguage } from "@/contexts/LanguageContext";
 
-const navItems = [
-  { label: "Home", href: "/" },
-  { label: "About Us", href: "/about" },
-  { label: "Services", href: "/services" },
-  { label: "Solutions", href: "/solutions" },
-  { label: "Blog", href: "/blog" },
-  { label: "Contact", href: "/contact" }
+const getNavItems = (t: (key: string) => string) => [
+  { label: t('nav.home'), href: "/" },
+  { label: t('nav.about'), href: "/about" },
+  { label: t('nav.services'), href: "/services" },
+  { label: t('nav.solutions'), href: "/solutions" },
+  { label: t('nav.blog'), href: "/blog" },
+  { label: t('nav.contact'), href: "/contact" }
 ];
 
 export default function Header() {
   const [location] = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { t, language } = useLanguage();
+  
+  const navItems = getNavItems(t);
 
   const isActive = (path: string) => {
     if (path === "/" && location === "/") return true;
@@ -39,32 +44,41 @@ export default function Header() {
             </div>
           </div>
           
-          <div className="hidden md:flex space-x-6 items-center">
-            {navItems.map((item) => (
-              <Link 
-                key={item.href} 
-                href={item.href}
-                className={`font-medium transition-colors ${
-                  isActive(item.href)
-                    ? "text-primary"
-                    : "text-neutral-800 hover:text-primary"
-                }`}
-              >
-                {item.label}
-              </Link>
-            ))}
-            <Button asChild className="rounded-full">
-              <Link href="/contact">Consult with Odoo Expert</Link>
-            </Button>
+          <div className="hidden md:flex items-center">
+            <div className="flex space-x-6 items-center mr-4">
+              {navItems.map((item) => (
+                <Link 
+                  key={item.href} 
+                  href={item.href}
+                  className={`font-medium transition-colors ${
+                    isActive(item.href)
+                      ? "text-primary"
+                      : "text-neutral-800 hover:text-primary"
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+            
+            <div className="flex items-center">
+              <LanguageSwitcher />
+              <Button asChild className="rounded-full ml-4">
+                <Link href="/contact">{t('hero.button.consultation')}</Link>
+              </Button>
+            </div>
           </div>
           
           <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
-            <SheetTrigger asChild className="md:hidden">
-              <Button variant="ghost" size="icon" aria-label="Toggle menu">
-                <Menu className="h-6 w-6" />
-              </Button>
-            </SheetTrigger>
-            <SheetContent className="py-8">
+            <div className="md:hidden flex items-center">
+              <LanguageSwitcher />
+              <SheetTrigger asChild>
+                <Button variant="ghost" size="icon" aria-label="Toggle menu">
+                  <Menu className="h-6 w-6" />
+                </Button>
+              </SheetTrigger>
+            </div>
+            <SheetContent className={`py-8 ${language === 'ar' ? 'right-auto left-0' : ''}`}>
               <div className="flex items-center justify-between mb-8">
                 <div className="flex items-center">
                   <AccurateLogo className="h-8 w-auto text-primary" />
@@ -95,7 +109,7 @@ export default function Header() {
                 ))}
                 <Button asChild className="rounded-full w-full mt-2">
                   <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
-                    Consult with Odoo Expert
+                    {t('hero.button.consultation')}
                   </Link>
                 </Button>
               </nav>
