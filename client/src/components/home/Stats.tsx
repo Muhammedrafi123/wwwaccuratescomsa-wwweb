@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 interface Stat {
   value: number;
@@ -7,14 +8,16 @@ interface Stat {
   suffix: string;
 }
 
-const getStats = (language: string): Stat[] => [
-  { value: 12, text: language === 'en' ? "Years as Odoo Partner" : "سنوات كشريك أودو", color: "text-primary", suffix: "+" },
-  { value: 100, text: language === 'en' ? "Odoo Implementations" : "تطبيقات أودو", color: "text-secondary", suffix: "+" },
-  { value: 100, text: language === 'en' ? "Happy Clients" : "عميل سعيد", color: "text-primary", suffix: "+" },
-  { value: 15, text: language === 'en' ? "Certified Odoo Experts" : "خبير أودو معتمد", color: "text-accent", suffix: "+" },
-];
-
 export default function Stats() {
+  const { language } = useLanguage();
+  
+  const stats: Stat[] = [
+    { value: 12, text: language === 'en' ? "Years as Odoo Partner" : "سنوات كشريك أودو", color: "text-primary", suffix: "+" },
+    { value: 100, text: language === 'en' ? "Odoo Implementations" : "تطبيقات أودو", color: "text-secondary", suffix: "+" },
+    { value: 100, text: language === 'en' ? "Happy Clients" : "عميل سعيد", color: "text-primary", suffix: "+" },
+    { value: 15, text: language === 'en' ? "Certified Odoo Experts" : "خبير أودو معتمد", color: "text-accent", suffix: "+" },
+  ];
+  
   const [counters, setCounters] = useState<number[]>(stats.map(() => 0));
   const [isInView, setIsInView] = useState(false);
 
@@ -43,7 +46,6 @@ export default function Stats() {
     if (!isInView) return;
 
     const duration = 2000; // Animation duration in ms
-    const interval = 20; // Update interval in ms
     const startTime = performance.now();
 
     const animateCounters = (timestamp: number) => {
@@ -62,7 +64,7 @@ export default function Stats() {
     };
 
     requestAnimationFrame(animateCounters);
-  }, [isInView]);
+  }, [isInView, stats]);
 
   return (
     <section id="stats-section" className="py-16 bg-gradient-to-r from-secondary/10 to-primary/10">

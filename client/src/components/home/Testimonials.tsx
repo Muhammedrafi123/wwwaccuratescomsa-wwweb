@@ -2,32 +2,42 @@ import { Star } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 interface TestimonialData {
   quote: string;
+  quoteAr: string;
   name: string;
   title: string;
+  titleAr: string;
 }
 
 const testimonialData: TestimonialData[] = [
   {
     quote: "We are extremely satisfied with the after-sales support provided by Accurate Management System. After transitioning from another service provider, we have experienced a significant improvement in the quality of support and service. We are now collaborating with Accurate on our new projects and are impressed with the professionalism and efficiency. We highly recommend Accurate Management System to other companies seeking reliable and innovative solutions.",
+    quoteAr: "نحن راضون تمامًا عن خدمة ما بعد البيع التي تقدمها شركة أكيوريت لأنظمة الإدارة. بعد الانتقال من مزود خدمة آخر، لاحظنا تحسنًا كبيرًا في جودة الدعم والخدمة. نحن الآن نتعاون مع أكيوريت في مشاريعنا الجديدة وقد أعجبنا بالاحترافية والكفاءة. نوصي بشدة بأكيوريت لأنظمة الإدارة للشركات الأخرى التي تبحث عن حلول موثوقة ومبتكرة.",
     name: "Ahmed Shkoukani",
-    title: "Group Finance Director, Tanajib Group, Saudi Arabia"
+    title: "Group Finance Director, Tanajib Group, Saudi Arabia",
+    titleAr: "مدير المالية للمجموعة، مجموعة تناجيب، المملكة العربية السعودية"
   },
   {
     quote: "Accurate Management System has greatly improved our business operations with its ERP solution. It helps manage all aspects of company operations across multiple companies efficiently. Their expertise in multi-company management has streamlined our processes and improved decision-making. The team is professional, supportive, and always available when needed. We are happy with their service and would recommend Accurate to businesses looking for reliable ERP system.",
+    quoteAr: "لقد حسّن نظام أكيوريت للإدارة بشكل كبير عمليات أعمالنا من خلال حل تخطيط موارد المؤسسات. يساعد في إدارة جميع جوانب عمليات الشركة عبر شركات متعددة بكفاءة. خبرتهم في إدارة الشركات المتعددة ساهمت في تبسيط عملياتنا وتحسين اتخاذ القرارات. الفريق محترف وداعم ومتاح دائمًا عند الحاجة. نحن سعداء بخدمتهم ونوصي بأكيوريت للشركات التي تبحث عن نظام موثوق لتخطيط موارد المؤسسات.",
     name: "Sirajudheen Thambi",
-    title: "General Manager, Industrial Technology Co. Ltd, Saudi Arabia"
+    title: "General Manager, Industrial Technology Co. Ltd, Saudi Arabia",
+    titleAr: "المدير العام، شركة التكنولوجيا الصناعية المحدودة، المملكة العربية السعودية"
   },
   {
     quote: "I was very pleased with the work and efforts provided. They really have the ground level of understanding of the systems I was working with. I will definitely hire them again.",
+    quoteAr: "كنت سعيدًا جدًا بالعمل والجهود المقدمة. لديهم حقًا مستوى أساسي من فهم الأنظمة التي كنت أعمل معها. سأستعين بهم مرة أخرى بالتأكيد.",
     name: "Daniel Santiago",
-    title: "Owner, Finally Good IT, USA"
+    title: "Owner, Finally Good IT, USA",
+    titleAr: "المالك، فاينالي جود آي تي، الولايات المتحدة الأمريكية"
   }
 ];
 
 export default function Testimonials() {
+  const { language } = useLanguage();
   const [activeIndex, setActiveIndex] = useState(0);
   const [isAnimating, setIsAnimating] = useState(false);
   
@@ -55,33 +65,45 @@ export default function Testimonials() {
     <section className="py-16 bg-gray-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4">What Our Clients Say About Our Odoo Services</h2>
+          <h2 className="text-3xl font-bold mb-4">
+            {language === 'en' 
+              ? "What Our Clients Say About Our Odoo Services" 
+              : "ماذا يقول عملاؤنا عن خدمات أودو لدينا"}
+          </h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
-            Hear from businesses who have transformed their operations with our Odoo ERP solutions.
+            {language === 'en'
+              ? "Hear from businesses who have transformed their operations with our Odoo ERP solutions."
+              : "اسمع من الشركات التي حولت عملياتها باستخدام حلول أودو ERP الخاصة بنا."
+            }
           </p>
         </div>
         
         <div className="max-w-4xl mx-auto relative">
           <div className="bg-white rounded-xl shadow-md p-8 md:p-10 min-h-[280px] md:min-h-[320px]">
-            <div className="flex items-center mb-4">
+            <div className={`flex items-center mb-4 ${language === 'ar' ? 'justify-right' : ''}`}>
               {[...Array(5)].map((_, i) => (
                 <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
               ))}
             </div>
             
-            <div className="animate-fadeIn">
+            <div className={`animate-fadeIn ${language === 'ar' ? 'text-right' : ''}`}>
               <p className="text-neutral-800 mb-6 text-lg">
-                "{testimonialData[activeIndex].quote}"
+                "{language === 'en' ? testimonialData[activeIndex].quote : testimonialData[activeIndex].quoteAr}"
               </p>
               <div className="flex flex-col">
                 <p className="font-semibold text-lg">{testimonialData[activeIndex].name}</p>
-                <p className="text-neutral-600">{testimonialData[activeIndex].title}</p>
+                <p className="text-neutral-600">
+                  {language === 'en' ? testimonialData[activeIndex].title : testimonialData[activeIndex].titleAr}
+                </p>
               </div>
             </div>
             
-            <div className="mt-8 pt-6 border-t border-gray-100 flex justify-between items-center">
+            <div className={`mt-8 pt-6 border-t border-gray-100 flex justify-between items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
               <p className="text-primary font-medium hidden md:block">
-                Trusted by leading businesses across Saudi Arabia for Odoo ERP excellence
+                {language === 'en'
+                  ? "Trusted by leading businesses across Saudi Arabia for Odoo ERP excellence"
+                  : "موثوق به من قبل الشركات الرائدة في جميع أنحاء المملكة العربية السعودية للتميز في أودو ERP"
+                }
               </p>
               <div className="flex gap-2 mx-auto md:mx-0">
                 {testimonialData.map((_, index) => (
@@ -91,19 +113,21 @@ export default function Testimonials() {
                     className={`w-3 h-3 rounded-full ${
                       index === activeIndex ? "bg-primary" : "bg-gray-300"
                     }`}
-                    aria-label={`Go to testimonial ${index + 1}`}
+                    aria-label={language === 'en' 
+                      ? `Go to testimonial ${index + 1}` 
+                      : `الانتقال إلى الشهادة ${index + 1}`}
                   />
                 ))}
               </div>
             </div>
           </div>
           
-          <div className="flex justify-between mt-4">
+          <div className={`flex justify-between mt-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
             <Button 
               variant="outline" 
               size="icon" 
               className="rounded-full"
-              onClick={handlePrev}
+              onClick={language === 'ar' ? handleNext : handlePrev}
               disabled={isAnimating}
             >
               <ChevronLeft className="h-4 w-4" />
@@ -112,7 +136,7 @@ export default function Testimonials() {
               variant="outline" 
               size="icon" 
               className="rounded-full"
-              onClick={handleNext}
+              onClick={language === 'ar' ? handlePrev : handleNext}
               disabled={isAnimating}
             >
               <ChevronRight className="h-4 w-4" />
