@@ -61,9 +61,19 @@ export default function Contact() {
   return (
     <>
       <SEO
-        title="Contact Us"
-        description="Get in touch with Accurate Management System, your trusted management system consultant in Saudi Arabia. Contact us for inquiries, support, or to schedule a consultation."
-        keywords={["contact", "Saudi Arabia", "Riyadh", "management consultant", "get in touch", "business inquiry", "contact form"]}
+        title="Contact Your Odoo Partner in Saudi Arabia"
+        description="Get in touch with Accurate Management System, your trusted Odoo Silver Partner in Saudi Arabia with offices in Dammam, Riyadh, and Jeddah. Contact us for Odoo inquiries, support, or to schedule a consultation."
+        keywords={[
+          "Odoo Partner Saudi Arabia", 
+          "Odoo consultant contact", 
+          "Odoo support Saudi", 
+          "ZATCA e-invoicing contact", 
+          "Odoo ERP Riyadh", 
+          "Odoo ERP Dammam", 
+          "Odoo ERP Jeddah", 
+          "Arabic Odoo support", 
+          "Odoo implementation KSA"
+        ]}
         ogType="website"
       />
       <main>
@@ -73,10 +83,17 @@ export default function Contact() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl font-bold mb-8">Contact Us</h1>
+              <h1 className="text-4xl font-bold mb-8">Contact Your Odoo Partner in Saudi Arabia</h1>
               <p className="text-lg mb-6">
-                We'd love to hear from you. Get in touch with our team to discuss how we can help your business grow with our management system solutions.
+                We'd love to hear from you. As a Certified Odoo Silver Partner, our team of Odoo specialists is ready to discuss how we can help your business grow with tailored Odoo ERP solutions.
               </p>
+              <div className="flex justify-center mb-6">
+                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
+                  <span className="mr-1 font-medium">Certified</span>
+                  <span className="font-bold text-xl mx-1">Odoo</span>
+                  <span className="ml-1 font-medium">Silver Partner</span>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -92,8 +109,12 @@ export default function Contact() {
                       <MapPin className="h-5 w-5 text-primary" />
                     </div>
                     <div>
-                      <h3 className="font-medium text-lg">Our Location</h3>
-                      <p className="text-neutral-700">Riyadh, Saudi Arabia</p>
+                      <h3 className="font-medium text-lg">Our Locations</h3>
+                      <div className="text-neutral-700">
+                        <p>Dammam, Saudi Arabia</p>
+                        <p>Riyadh, Saudi Arabia</p>
+                        <p>Jeddah, Saudi Arabia</p>
+                      </div>
                     </div>
                   </div>
                   
@@ -135,7 +156,8 @@ export default function Contact() {
 
               <div className="lg:w-2/3">
                 <div className="bg-white rounded-xl shadow-md p-8">
-                  <h2 className="text-2xl font-bold mb-6">Send us a Message</h2>
+                  <h2 className="text-2xl font-bold mb-4">Contact Your Odoo Experts</h2>
+                  <p className="mb-6 text-neutral-700">Our certified Odoo consultants are ready to help with your ERP implementation, customization, or ZATCA compliance needs.</p>
                   <Form {...form}>
                     <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
