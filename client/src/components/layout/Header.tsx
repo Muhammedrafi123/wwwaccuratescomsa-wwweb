@@ -28,9 +28,16 @@ export default function Header() {
     <header className="sticky top-0 z-50 bg-white shadow-sm">
       <div className="container mx-auto px-4 py-3">
         <div className="flex justify-between items-center">
-          <Link href="/" className="flex items-center">
-            <AccurateLogo className="h-10 w-auto text-primary" />
-          </Link>
+          <div className="flex items-center">
+            <Link href="/" className="flex items-center">
+              <AccurateLogo className="h-10 w-auto text-primary" />
+            </Link>
+            <div className="hidden sm:flex ml-3 bg-gradient-to-r from-purple-600 to-purple-800 text-white text-xs font-semibold px-2 py-1 rounded-lg items-center">
+              <span className="mr-1">Certified</span>
+              <span className="font-bold">Odoo</span>
+              <span className="ml-1">Silver Partner</span>
+            </div>
+          </div>
           
           <div className="hidden md:flex space-x-6 items-center">
             {navItems.map((item) => (
@@ -47,7 +54,7 @@ export default function Header() {
               </Link>
             ))}
             <Button asChild className="rounded-full">
-              <Link href="/contact">Get Started</Link>
+              <Link href="/contact">Consult with Odoo Expert</Link>
             </Button>
           </div>
           
@@ -59,7 +66,14 @@ export default function Header() {
             </SheetTrigger>
             <SheetContent className="py-8">
               <div className="flex items-center justify-between mb-8">
-                <AccurateLogo className="h-8 w-auto text-primary" />
+                <div className="flex items-center">
+                  <AccurateLogo className="h-8 w-auto text-primary" />
+                  <div className="flex ml-2 bg-gradient-to-r from-purple-600 to-purple-800 text-white text-xs font-semibold px-2 py-1 rounded-lg items-center">
+                    <span className="mr-1">Certified</span>
+                    <span className="font-bold">Odoo</span>
+                    <span className="ml-1">Silver Partner</span>
+                  </div>
+                </div>
                 <Button variant="ghost" size="icon" onClick={() => setMobileMenuOpen(false)}>
                   <X className="h-5 w-5" />
                 </Button>
@@ -81,7 +95,7 @@ export default function Header() {
                 ))}
                 <Button asChild className="rounded-full w-full mt-2">
                   <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
-                    Get Started
+                    Consult with Odoo Expert
                   </Link>
                 </Button>
               </nav>

@@ -11,8 +11,13 @@ export default function Footer() {
             <div className="flex items-center mb-4">
               <AccurateLogo className="h-8 w-auto text-white" />
             </div>
+            <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white text-xs font-semibold px-2 py-1 rounded-lg inline-flex items-center mb-4">
+              <span className="mr-1">Certified</span>
+              <span className="font-bold">Odoo</span>
+              <span className="ml-1">Silver Partner</span>
+            </div>
             <p className="text-neutral-300 mb-4">
-              Your Trusted Management System Consultant in Saudi Arabia. We are a team of passionate people whose goal is to improve everyone's life through our services.
+              Saudi Arabia's Trusted Odoo ERP Consultant specializing in ZATCA-compliant solutions. With offices in Dammam, Riyadh, and Jeddah, we provide expert Odoo implementation services across the Kingdom.
             </p>
             <div className="flex space-x-4">
               <a href="https://twitter.com" className="text-white hover:text-primary transition" aria-label="Twitter">
@@ -37,13 +42,13 @@ export default function Footer() {
           </div>
           
           <div>
-            <h3 className="text-xl font-bold mb-4">Services</h3>
+            <h3 className="text-xl font-bold mb-4">Odoo Services</h3>
             <ul className="space-y-2">
-              <li><Link href="/services#consultation" className="text-neutral-300 hover:text-white transition">Consultation</Link></li>
-              <li><Link href="/services#implementation" className="text-neutral-300 hover:text-white transition">Implementation</Link></li>
-              <li><Link href="/services#customization" className="text-neutral-300 hover:text-white transition">Customization</Link></li>
-              <li><Link href="/services#migration" className="text-neutral-300 hover:text-white transition">Migration</Link></li>
-              <li><Link href="/services#training" className="text-neutral-300 hover:text-white transition">Training & Support</Link></li>
+              <li><Link href="/services#consultation" className="text-neutral-300 hover:text-white transition">Odoo Consultation</Link></li>
+              <li><Link href="/services#implementation" className="text-neutral-300 hover:text-white transition">Odoo Implementation</Link></li>
+              <li><Link href="/services#customization" className="text-neutral-300 hover:text-white transition">Odoo Customization</Link></li>
+              <li><Link href="/services#zatca" className="text-neutral-300 hover:text-white transition">ZATCA E-Invoicing</Link></li>
+              <li><Link href="/services#training" className="text-neutral-300 hover:text-white transition">Odoo Training & Support</Link></li>
             </ul>
           </div>
           
