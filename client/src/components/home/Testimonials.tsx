@@ -1,63 +1,36 @@
 import { Star } from "lucide-react";
 
-interface TestimonialProps {
-  quote: string;
-  name: string;
-  title: string;
-}
-
-const testimonials: TestimonialProps[] = [
-  {
-    quote: "Accurates transformed our operations with their Odoo implementation. Their team's expertise and support made the transition seamless. Our efficiency has improved dramatically.",
-    name: "Abdullah Al-Otaibi",
-    title: "Operations Manager, Manufacturing Company"
-  },
-  {
-    quote: "The ZATCA e-invoicing solution from Accurates saved us countless hours of compliance work. Their system integrated perfectly with our existing setup and their support team is always available.",
-    name: "Fatima Al-Harbi",
-    title: "Finance Director, Retail Chain"
-  }
-];
-
-function Testimonial({ quote, name, title }: TestimonialProps) {
-  return (
-    <div className="bg-white rounded-xl shadow-md p-8">
-      <div className="flex items-center mb-4">
-        {[...Array(5)].map((_, i) => (
-          <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
-        ))}
-      </div>
-      <p className="text-neutral-800 mb-6">"{quote}"</p>
-      <div className="flex items-center">
-        <div>
-          <p className="font-semibold">{name}</p>
-          <p className="text-sm text-neutral-600">{title}</p>
-        </div>
-      </div>
-    </div>
-  );
-}
-
 export default function Testimonials() {
   return (
-    <section className="py-16 bg-white">
+    <section className="py-16 bg-gray-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4">What Our Clients Say</h2>
+          <h2 className="text-3xl font-bold mb-4">What Our Clients Say About Our Odoo Services</h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
-            Hear from businesses who have transformed their operations with our ERP solutions.
+            Hear from businesses who have transformed their operations with our Odoo ERP solutions.
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {testimonials.map((testimonial, index) => (
-            <Testimonial
-              key={index}
-              quote={testimonial.quote}
-              name={testimonial.name}
-              title={testimonial.title}
-            />
-          ))}
+        <div className="max-w-4xl mx-auto">
+          <div className="bg-white rounded-xl shadow-md p-8 md:p-10">
+            <div className="flex items-center mb-4">
+              {[...Array(5)].map((_, i) => (
+                <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
+              ))}
+            </div>
+            <p className="text-neutral-800 mb-6 text-lg">
+              "We are extremely satisfied with the after-sales support provided by Accurate Management System. After transitioning from another service provider, we have experienced a significant improvement in the quality of support and service. We are now collaborating with Accurate on our new projects and are impressed with the professionalism and efficiency. We highly recommend Accurate Management System to other companies seeking reliable and innovative solutions."
+            </p>
+            <div className="flex flex-col">
+              <p className="font-semibold text-lg">Ahmed Shkoukani</p>
+              <p className="text-neutral-600">Group Finance Director, Tanajib Group, Saudi Arabia</p>
+            </div>
+            <div className="mt-6 pt-6 border-t border-gray-100">
+              <p className="text-primary font-medium">
+                Trusted by leading businesses across Saudi Arabia for Odoo ERP excellence
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
