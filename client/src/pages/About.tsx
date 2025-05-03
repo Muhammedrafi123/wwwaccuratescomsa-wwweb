@@ -6,9 +6,18 @@ export default function About() {
   return (
     <>
       <SEO
-        title="About Us"
-        description="Learn about Accurate Management System, a leading management system consultant in Saudi Arabia with 12+ years of experience."
-        keywords={["about Accurate", "management system consultant", "Saudi Arabia", "business solutions", "IT consulting", "company history"]}
+        title="About Accurate - Certified Odoo Silver Partner"
+        description="Learn about Accurate Management System, a certified Odoo Silver Partner in Saudi Arabia with 12+ years of Odoo implementation experience across Dammam, Riyadh, and Jeddah."
+        keywords={[
+          "Odoo Silver Partner", 
+          "Odoo Saudi Arabia", 
+          "Odoo consultants Dammam", 
+          "Odoo consultants Riyadh",
+          "Odoo consultants Jeddah", 
+          "ZATCA compliant Odoo", 
+          "Odoo Arabic support", 
+          "Odoo ERP Saudi"
+        ]}
         ogType="website"
       />
       <main>
@@ -18,10 +27,17 @@ export default function About() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <h1 className="text-4xl font-bold text-center mb-8">Your Trusted Management System Consultant in Saudi Arabia</h1>
+              <h1 className="text-4xl font-bold text-center mb-8">Your Trusted Odoo Silver Partner in Saudi Arabia</h1>
               <p className="text-lg mb-6">
-                Welcome to Accurate Management System, a leading management system consultant in Saudi Arabia. Since our inception, we have been dedicated to helping businesses unlock their true potential through tailored software solutions.
+                Welcome to Accurate Management System, a Certified Odoo Silver Partner serving businesses across Saudi Arabia from our offices in Dammam, Riyadh, and Jeddah. With over 12 years of specialized Odoo ERP experience, we've successfully implemented 100+ Odoo solutions for Saudi businesses of all sizes.
               </p>
+              <div className="flex justify-center my-6">
+                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
+                  <span className="mr-1 font-medium">Certified</span>
+                  <span className="font-bold text-xl mx-1">Odoo</span>
+                  <span className="ml-1 font-medium">Silver Partner</span>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -48,24 +64,24 @@ export default function About() {
 
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-bold text-center mb-12">What We Offer</h2>
+            <h2 className="text-3xl font-bold text-center mb-12">Our Odoo Services in Saudi Arabia</h2>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <h3 className="text-xl font-semibold mb-4">Management System Consulting</h3>
+                <h3 className="text-xl font-semibold mb-4">Odoo ERP Consulting</h3>
                 <p>
-                  Our experienced consultants work with you to assess your business needs, recommend the right solutions, and guide you through the entire implementation process.
+                  Our certified Odoo consultants work with you to assess your business needs, recommend the right Odoo modules, and guide you through the entire implementation process with Saudi-specific customizations.
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <h3 className="text-xl font-semibold mb-4">System Customization</h3>
+                <h3 className="text-xl font-semibold mb-4">Odoo ZATCA Integration</h3>
                 <p>
-                  We provide full customization services, ensuring that our systems fit seamlessly into your existing processes and help optimize workflow.
+                  We provide fully ZATCA-compliant Odoo customization services, ensuring that your e-invoicing system meets all Saudi tax authority requirements with proper QR codes and XML validation.
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <h3 className="text-xl font-semibold mb-4">Training & Support</h3>
+                <h3 className="text-xl font-semibold mb-4">Arabic Odoo Support</h3>
                 <p>
-                  We offer comprehensive training sessions to get your team comfortable with our systems and provide ongoing support to help you troubleshoot any issues that arise.
+                  We offer bilingual (Arabic/English) Odoo training and ongoing technical support from our local offices in Dammam, Riyadh, and Jeddah, ensuring your team gets maximum value from your Odoo implementation.
                 </p>
               </div>
             </div>
@@ -74,16 +90,16 @@ export default function About() {
 
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-bold text-center mb-12">Our Commitment</h2>
+            <h2 className="text-3xl font-bold text-center mb-12">Our Odoo Partnership Commitment</h2>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="flex items-start">
                 <div className="mr-4 bg-green-100 p-3 rounded-full">
                   <CheckIcon className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">Client-Centric</h3>
+                  <h3 className="text-xl font-semibold mb-2">Official Odoo Expertise</h3>
                   <p>
-                    At Accurate Management System, our clients come first. We take the time to understand your business needs and offer solutions that truly add value.
+                    As a Certified Odoo Silver Partner, we maintain the highest levels of technical certification and ongoing training directly from Odoo to deliver superior implementations.
                   </p>
                 </div>
               </div>
@@ -92,9 +108,9 @@ export default function About() {
                   <CheckIcon className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">Industry Expertise</h3>
+                  <h3 className="text-xl font-semibold mb-2">Saudi Arabia Specialists</h3>
                   <p>
-                    With years of experience and numerous successful management system implementations, we bring unparalleled expertise and industry knowledge to every project.
+                    With 12+ years of Odoo implementation experience across Saudi Arabia, we bring unparalleled local expertise in ZATCA regulations, Arabic localization, and Saudi business requirements.
                   </p>
                 </div>
               </div>
@@ -103,9 +119,9 @@ export default function About() {
                   <CheckIcon className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">Quality & Reliability</h3>
+                  <h3 className="text-xl font-semibold mb-2">Local Support Network</h3>
                   <p>
-                    We pride ourselves on delivering high-quality, reliable software solutions that meet the needs of modern businesses.
+                    With offices in Dammam, Riyadh, and Jeddah, we provide truly local Odoo support with Arabic-speaking consultants and technicians throughout the Kingdom.
                   </p>
                 </div>
               </div>

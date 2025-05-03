@@ -11,9 +11,20 @@ export default function Home() {
   return (
     <>
       <SEO 
-        title="Official Odoo Partner in Saudi Arabia | Accurate Management System"
-        description="Certified Odoo Silver Partner in Dammam, Riyadh & Jeddah. Over 12 years of ERP experience with 100+ successful Odoo implementations across Saudi Arabia."
-        keywords={["Odoo Partner Saudi Arabia", "ERP Solutions Dammam", "Odoo Consultant Riyadh", "ZATCA E-Invoicing", "Odoo Silver Partner", "Arabic ERP Support", "Odoo Implementation KSA"]}
+        title="Official Odoo Silver Partner in Saudi Arabia | ZATCA-Compliant Solutions"
+        description="Certified Odoo Silver Partner in Dammam, Riyadh & Jeddah. 12+ years of specialized Odoo ERP experience with 100+ successful implementations and ZATCA-compliant e-invoicing across Saudi Arabia."
+        keywords={[
+          "Odoo Partner Saudi Arabia", 
+          "Odoo Dammam", 
+          "Odoo Riyadh", 
+          "Odoo Jeddah", 
+          "ZATCA E-Invoicing Odoo", 
+          "Odoo Silver Partner KSA", 
+          "Arabic Odoo Support", 
+          "Odoo Implementation Saudi", 
+          "Odoo ERP Arabic",
+          "ZATCA Compliant Odoo"
+        ]}
         ogType="website"
       />
       <main>

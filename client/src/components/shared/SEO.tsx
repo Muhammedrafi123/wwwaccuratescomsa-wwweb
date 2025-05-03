@@ -29,8 +29,8 @@ export function SEO({
   publishedTime,
   modifiedTime,
 }: SEOProps) {
-  // Prepare the full title with company name
-  const fullTitle = `${title} | Accurate Management System`;
+  // Prepare the full title with company name and Odoo partnership
+  const fullTitle = `${title} | Accurate - Certified Odoo Silver Partner in Saudi Arabia`;
   
   // Join keywords
   const keywordsString = keywords.join(", ");
@@ -88,7 +88,10 @@ export function SEO({
       {/* Additional SEO-friendly tags */}
       <meta name="robots" content={robotsContent} />
       <meta name="language" content="English" />
-      <meta name="author" content="Accurate Management System" />
+      <meta name="author" content="Accurate Management System - Odoo Silver Partner" />
+      <meta name="geo.region" content="SA" />
+      <meta name="geo.placename" content="Riyadh, Dammam, Jeddah" />
+      <meta name="geo.position" content="24.7136;46.6753" />
       
       {/* JSON-LD structured data */}
       {structuredData && (
