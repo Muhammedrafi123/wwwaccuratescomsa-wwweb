@@ -70,15 +70,15 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start">
                 <MapPin className="h-5 w-5 text-primary mr-3 mt-0.5" />
-                <span className="text-neutral-300">Riyadh, Saudi Arabia</span>
+                <span className="text-neutral-300">3rd Floor, Bldg No 2869<br/>King Faisal St, At Tubayshi<br/>Ad Dammam, Saudi Arabia</span>
               </li>
               <li className="flex items-start">
                 <Mail className="h-5 w-5 text-primary mr-3 mt-0.5" />
-                <span className="text-neutral-300">info@accurate.com.sa</span>
+                <span className="text-neutral-300">info@accurates.com.sa</span>
               </li>
               <li className="flex items-start">
                 <Phone className="h-5 w-5 text-primary mr-3 mt-0.5" />
-                <span className="text-neutral-300">+966 XXXXXXXX</span>
+                <span className="text-neutral-300">+966 53 263 03</span>
               </li>
             </ul>
           </div>
