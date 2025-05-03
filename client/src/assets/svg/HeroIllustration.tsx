@@ -22,12 +22,6 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
     // These elements will rotate
     const rotatingElements = svgRef.current.querySelectorAll('#rotating-element');
     
-    // Odoo logo elements
-    const firstO = svgRef.current.querySelector('#odoo-first-o');
-    const letterD = svgRef.current.querySelector('#odoo-d');
-    const secondO = svgRef.current.querySelector('#odoo-second-o');
-    const thirdO = svgRef.current.querySelector('#odoo-third-o');
-    
     // Float animation - using lightweight transform
     floatingElements.forEach((element, index) => {
       const delay = index * 0.2; // Reduced delay for faster initial rendering
@@ -83,61 +77,6 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
       
       animationsRef.current.push(animation);
     });
-    
-    // Odoo logo animations
-    if (firstO) {
-      // Pulsing animation for first O (purple)
-      const pulseAnimation = firstO.animate([
-        { opacity: 0.8, transform: 'scale(0.95)' },
-        { opacity: 1, transform: 'scale(1.05)' },
-        { opacity: 0.8, transform: 'scale(0.95)' }
-      ], {
-        duration: 2000,
-        iterations: Infinity,
-        easing: 'ease-in-out'
-      });
-      animationsRef.current.push(pulseAnimation);
-    }
-    
-    // Animated sequential reveal of other letters
-    if (letterD) {
-      const fadeInAnimation = letterD.animate([
-        { opacity: 0, transform: 'translateY(10px)' },
-        { opacity: 1, transform: 'translateY(0)' }
-      ], {
-        duration: 600,
-        fill: 'forwards',
-        easing: 'ease-out',
-        delay: 400
-      });
-      animationsRef.current.push(fadeInAnimation);
-    }
-    
-    if (secondO) {
-      const fadeInAnimation = secondO.animate([
-        { opacity: 0, transform: 'translateY(10px)' },
-        { opacity: 1, transform: 'translateY(0)' }
-      ], {
-        duration: 600,
-        fill: 'forwards',
-        easing: 'ease-out',
-        delay: 700
-      });
-      animationsRef.current.push(fadeInAnimation);
-    }
-    
-    if (thirdO) {
-      const fadeInAnimation = thirdO.animate([
-        { opacity: 0, transform: 'translateY(10px)' },
-        { opacity: 1, transform: 'translateY(0)' }
-      ], {
-        duration: 600,
-        fill: 'forwards',
-        easing: 'ease-out',
-        delay: 1000
-      });
-      animationsRef.current.push(fadeInAnimation);
-    }
   };
 
   useEffect(() => {
@@ -375,51 +314,6 @@ export default function HeroIllustration(props: SVGProps<SVGSVGElement>) {
           strokeLinecap="round"
           strokeLinejoin="round"
         />
-        
-        {/* Odoo Text Group - Added for animation */}
-        <g id="odoo-text" transform="translate(200, 340)">
-          {/* First 'o' in purple */}
-          <circle 
-            id="odoo-first-o" 
-            cx="25" 
-            cy="25" 
-            r="20" 
-            fill="#875A7B" 
-            aria-label="The first O in Odoo"
-          />
-          <circle cx="25" cy="25" r="12" fill="white" />
-          
-          {/* 'd' letter */}
-          <g id="odoo-d" opacity="0">
-            <circle cx="65" cy="25" r="20" fill="#787878" />
-            <circle cx="65" cy="25" r="12" fill="white" />
-            <rect x="65" y="5" width="8" height="20" fill="#787878" />
-          </g>
-          
-          {/* Second 'o' */}
-          <circle 
-            id="odoo-second-o" 
-            cx="105" 
-            cy="25" 
-            r="20" 
-            fill="#787878" 
-            aria-label="The second O in Odoo"
-            opacity="0"
-          />
-          <circle cx="105" cy="25" r="12" fill="white" />
-          
-          {/* Third 'o' */}
-          <circle 
-            id="odoo-third-o" 
-            cx="145" 
-            cy="25" 
-            r="20" 
-            fill="#787878" 
-            aria-label="The third O in Odoo"
-            opacity="0"
-          />
-          <circle cx="145" cy="25" r="12" fill="white" />
-        </g>
         <circle cx="240" cy="390" r="10" fill="#5F42FF" fillOpacity="0.2" id="floating-element" />
         <circle cx="380" cy="120" r="8" fill="#28A745" fillOpacity="0.2" id="floating-element" />
         <circle cx="400" cy="400" r="12" fill="#28A745" fillOpacity="0.2" id="pulsing-element" />
