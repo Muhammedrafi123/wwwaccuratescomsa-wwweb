@@ -5,47 +5,47 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 20 14.3% 4.1%;
+    --foreground: 0 0% 56%; /* #8F8F8F text color */
     --muted: 60 4.8% 95.9%;
-    --muted-foreground: 25 5.3% 44.7%;
+    --muted-foreground: 0 0% 56%;
     --popover: 0 0% 100%;
-    --popover-foreground: 20 14.3% 4.1%;
+    --popover-foreground: 0 0% 56%;
     --card: 0 0% 100%;
-    --card-foreground: 20 14.3% 4.1%;
+    --card-foreground: 0 0% 56%;
     --border: 20 5.9% 90%;
     --input: 20 5.9% 90%;
-    --primary: 142 70% 45%; /* Adjusted for Accurates' green */
+    --primary: 169 70% 37%; /* #1EA18C primary color */
     --primary-foreground: 0 0% 100%;
-    --secondary: 252 90% 63%; /* Purple accent color */
+    --secondary: 299 22% 37%; /* #714B67 secondary color */
     --secondary-foreground: 0 0% 100%;
-    --accent: 185 100% 50%; /* Cyan accent color */
+    --accent: 169 70% 37%; /* Match primary */
     --accent-foreground: 0 0% 100%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 60 9.1% 97.8%;
-    --ring: 142 70% 45%; /* Match primary for focus rings */
+    --ring: 169 70% 37%; /* Match primary for focus rings */
     --radius: 0.75rem; /* Slightly more rounded */
   }
 
   .dark {
     --background: 240 10% 3.9%;
-    --foreground: 0 0% 98%;
+    --foreground: 0 0% 56%; /* #8F8F8F text color */
     --muted: 240 3.7% 15.9%;
-    --muted-foreground: 240 5% 64.9%;
+    --muted-foreground: 0 0% 56%;
     --popover: 240 10% 3.9%;
-    --popover-foreground: 0 0% 98%;
+    --popover-foreground: 0 0% 56%;
     --card: 240 10% 3.9%;
-    --card-foreground: 0 0% 98%;
+    --card-foreground: 0 0% 56%;
     --border: 240 3.7% 15.9%;
     --input: 240 3.7% 15.9%;
-    --primary: 142 70% 45%;
+    --primary: 169 70% 37%; /* #1EA18C primary color */
     --primary-foreground: 0 0% 100%;
-    --secondary: 252 90% 63%;
+    --secondary: 299 22% 37%; /* #714B67 secondary color */
     --secondary-foreground: 0 0% 100%;
-    --accent: 185 100% 50%;
+    --accent: 169 70% 37%; /* Match primary */
     --accent-foreground: 0 0% 100%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --ring: 142 70% 45%;
+    --ring: 169 70% 37%; /* Match primary for focus rings */
   }
 }
 
@@ -69,7 +69,7 @@
 }
 
 .gradient-bg {
-  @apply bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee];
+  @apply bg-gradient-to-r from-[#f5f2f7] to-[#e8f5f2];
 }
 
 .card-hover {
