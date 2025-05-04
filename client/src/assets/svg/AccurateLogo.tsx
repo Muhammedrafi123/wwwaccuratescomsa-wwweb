@@ -10,8 +10,8 @@ export default function AccurateLogo(props: SVGProps<SVGSVGElement>) {
       {...props}
     >
       {/* Two horizontal bars */}
-      <rect x="0" y="60" width="120" height="20" fill="#009688" />
-      <rect x="0" y="120" width="120" height="20" fill="#009688" />
+      <rect x="0" y="60" width="120" height="30" fill="#00A88E" />
+      <rect x="0" y="110" width="120" height="30" fill="#00A88E" />
       
       {/* Text "accurate" */}
       <text
