@@ -35,7 +35,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm">
       <div className="container mx-auto px-6 py-4">
-        <div className="flex justify-between items-center">
+        <div className="flex justify-between items-center gap-4">
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
               <img src={accurateLogo} alt="Accurate Logo" className="h-32 w-auto" />
@@ -48,12 +48,12 @@ export default function Header() {
           </div>
           
           <div className="hidden md:flex items-center">
-            <div className="flex space-x-4 items-center mr-3">
+            <div className="flex space-x-2 items-center mr-2">
               {navItems.map((item) => (
                 <Link 
                   key={item.href} 
                   href={item.href}
-                  className={`text-sm font-medium uppercase tracking-wide transition-colors ${
+                  className={`text-xs font-medium uppercase tracking-wide px-1.5 py-1 transition-colors ${
                     isActive(item.href)
                       ? "text-primary"
                       : "text-neutral-800 hover:text-primary"
@@ -66,7 +66,7 @@ export default function Header() {
             
             <div className="flex items-center">
               <LanguageSwitcher />
-              <Button asChild className="rounded-full ml-3 py-1 px-3 text-sm">
+              <Button asChild className="rounded-full ml-2 h-8 py-0 px-3 text-xs">
                 <Link href="/contact">{t('hero.button.consultation')}</Link>
               </Button>
             </div>

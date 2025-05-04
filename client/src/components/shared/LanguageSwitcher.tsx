@@ -44,7 +44,7 @@ export default function LanguageSwitcher() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="icon" className="rounded-full">
+        <Button variant="ghost" size="icon" className="rounded-full h-8 w-8">
           {language === 'en' ? <UKFlag /> : <SaudiFlag />}
         </Button>
       </DropdownMenuTrigger>
