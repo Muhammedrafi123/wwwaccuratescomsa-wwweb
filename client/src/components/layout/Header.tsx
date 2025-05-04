@@ -34,7 +34,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm">
-      <div className="container mx-auto px-4 py-6">
+      <div className="container mx-auto px-6 py-4">
         <div className="flex justify-between items-center">
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
@@ -48,12 +48,12 @@ export default function Header() {
           </div>
           
           <div className="hidden md:flex items-center">
-            <div className="flex space-x-6 items-center mr-4">
+            <div className="flex space-x-4 items-center mr-3">
               {navItems.map((item) => (
                 <Link 
                   key={item.href} 
                   href={item.href}
-                  className={`font-medium transition-colors ${
+                  className={`text-sm font-medium uppercase tracking-wide transition-colors ${
                     isActive(item.href)
                       ? "text-primary"
                       : "text-neutral-800 hover:text-primary"
@@ -66,7 +66,7 @@ export default function Header() {
             
             <div className="flex items-center">
               <LanguageSwitcher />
-              <Button asChild className="rounded-full ml-4">
+              <Button asChild className="rounded-full ml-3 py-1 px-3 text-sm">
                 <Link href="/contact">{t('hero.button.consultation')}</Link>
               </Button>
             </div>
