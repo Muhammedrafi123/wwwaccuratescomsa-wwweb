@@ -40,7 +40,7 @@ export default function Header() {
             <Link href="/" className="flex items-center">
               <AccurateLogo className="h-10 w-auto text-primary" />
             </Link>
-            <div className="hidden sm:flex ml-3 bg-gradient-to-r from-purple-600 to-purple-800 text-white text-xs font-semibold px-2 py-1 rounded-lg items-center">
+            <div className="hidden sm:flex ml-3 bg-gradient-to-r from-secondary to-secondary/80 text-white text-xs font-semibold px-2 py-1 rounded-lg items-center">
               <span className="mr-1">Certified</span>
               <span className="font-bold">Odoo</span>
               <span className="ml-1">Silver Partner</span>
@@ -85,7 +85,7 @@ export default function Header() {
               <div className="flex items-center justify-between mb-8">
                 <div className="flex items-center">
                   <AccurateLogo className="h-8 w-auto text-primary" />
-                  <div className="flex ml-2 bg-gradient-to-r from-purple-600 to-purple-800 text-white text-xs font-semibold px-2 py-1 rounded-lg items-center">
+                  <div className="flex ml-2 bg-gradient-to-r from-secondary to-secondary/80 text-white text-xs font-semibold px-2 py-1 rounded-lg items-center">
                     <span className="mr-1">Certified</span>
                     <span className="font-bold">Odoo</span>
                     <span className="ml-1">Silver Partner</span>
