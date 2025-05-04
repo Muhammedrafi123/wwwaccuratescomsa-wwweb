@@ -34,13 +34,13 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm">
-      <div className="container mx-auto px-4 py-4">
+      <div className="container mx-auto px-4 py-6">
         <div className="flex justify-between items-center">
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
-              <img src={accurateLogo} alt="Accurate Logo" className="h-16 w-auto" />
+              <img src={accurateLogo} alt="Accurate Logo" className="h-32 w-auto" />
             </Link>
-            <div className="hidden sm:flex ml-3 bg-gradient-to-r from-secondary to-secondary/80 text-white text-xs font-semibold px-2 py-1 rounded-lg items-center">
+            <div className="hidden sm:flex ml-4 bg-gradient-to-r from-secondary to-secondary/80 text-white text-sm font-semibold px-3 py-2 rounded-lg items-center">
               <span className="mr-1">Certified</span>
               <span className="font-bold">Odoo</span>
               <span className="ml-1">Silver Partner</span>
@@ -84,8 +84,8 @@ export default function Header() {
             <SheetContent className={`py-8 ${language === 'ar' ? 'right-auto left-0' : ''}`}>
               <div className="flex items-center justify-between mb-8">
                 <div className="flex items-center">
-                  <img src={accurateLogo} alt="Accurate Logo" className="h-12 w-auto" />
-                  <div className="flex ml-2 bg-gradient-to-r from-secondary to-secondary/80 text-white text-xs font-semibold px-2 py-1 rounded-lg items-center">
+                  <img src={accurateLogo} alt="Accurate Logo" className="h-20 w-auto" />
+                  <div className="flex ml-3 bg-gradient-to-r from-secondary to-secondary/80 text-white text-sm font-semibold px-3 py-2 rounded-lg items-center">
                     <span className="mr-1">Certified</span>
                     <span className="font-bold">Odoo</span>
                     <span className="ml-1">Silver Partner</span>
