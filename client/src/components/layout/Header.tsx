@@ -3,7 +3,7 @@ import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import AccurateLogo from "@/assets/svg/AccurateLogo";
+import accurateLogo from "@/assets/images/accurate-logo.png";
 import LanguageSwitcher from "@/components/shared/LanguageSwitcher";
 import { useLanguage } from "@/contexts/LanguageContext";
 
@@ -38,7 +38,7 @@ export default function Header() {
         <div className="flex justify-between items-center">
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
-              <AccurateLogo className="h-10 w-auto text-primary" />
+              <img src={accurateLogo} alt="Accurate Logo" className="h-10 w-auto" />
             </Link>
             <div className="hidden sm:flex ml-3 bg-gradient-to-r from-secondary to-secondary/80 text-white text-xs font-semibold px-2 py-1 rounded-lg items-center">
               <span className="mr-1">Certified</span>
@@ -84,7 +84,7 @@ export default function Header() {
             <SheetContent className={`py-8 ${language === 'ar' ? 'right-auto left-0' : ''}`}>
               <div className="flex items-center justify-between mb-8">
                 <div className="flex items-center">
-                  <AccurateLogo className="h-8 w-auto text-primary" />
+                  <img src={accurateLogo} alt="Accurate Logo" className="h-8 w-auto" />
                   <div className="flex ml-2 bg-gradient-to-r from-secondary to-secondary/80 text-white text-xs font-semibold px-2 py-1 rounded-lg items-center">
                     <span className="mr-1">Certified</span>
                     <span className="font-bold">Odoo</span>
