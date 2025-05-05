@@ -1,5 +1,62 @@
 import { SVGProps } from "react";
 
+export function ManufacturingIllustration(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 300 200"
+      fill="none"
+      {...props}
+    >
+      <rect width="300" height="200" rx="10" fill="#1ea18c" />
+      <path
+        fillRule="evenodd"
+        clipRule="evenodd"
+        d="M150 180C171.539 180 189 162.539 189 141C189 119.461 171.539 102 150 102C128.461 102 111 119.461 111 141C111 162.539 128.461 180 150 180Z"
+        fill="#168f7c"
+      />
+      
+      {/* Factory icon */}
+      <rect x="110" y="50" width="80" height="60" rx="4" fill="white" />
+      <rect x="130" y="30" width="40" height="20" rx="2" fill="white" />
+      <rect x="140" y="20" width="20" height="10" rx="1" fill="white" />
+      
+      {/* Windows */}
+      <rect x="120" y="65" width="15" height="12" rx="1" fill="#e6f7f4" />
+      <rect x="142.5" y="65" width="15" height="12" rx="1" fill="#e6f7f4" />
+      <rect x="165" y="65" width="15" height="12" rx="1" fill="#e6f7f4" />
+      
+      {/* Door */}
+      <rect x="142.5" y="85" width="15" height="25" rx="1" fill="#714B67" />
+      
+      {/* Gears */}
+      <circle cx="220" cy="60" r="20" fill="white" />
+      <circle cx="220" cy="60" r="15" fill="#dff5f0" />
+      <circle cx="220" cy="60" r="5" fill="#714B67" />
+      
+      <path
+        d="M220 45V50M235 60H230M220 75V70M205 60H210M230 50L227 53M230 70L227 67M210 70L213 67M210 50L213 53"
+        stroke="#714B67"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+      
+      {/* Manufacturing elements */}
+      <path
+        d="M80 140H220"
+        stroke="white"
+        strokeWidth="4"
+        strokeLinecap="round"
+      />
+      
+      <rect x="100" y="130" width="15" height="10" rx="1" fill="white" />
+      <rect x="130" y="130" width="15" height="10" rx="1" fill="white" />
+      <rect x="160" y="130" width="15" height="10" rx="1" fill="white" />
+      <rect x="190" y="130" width="15" height="10" rx="1" fill="white" />
+    </svg>
+  );
+}
+
 export function ZatcaIllustration(props: SVGProps<SVGSVGElement>) {
   return (
     <svg

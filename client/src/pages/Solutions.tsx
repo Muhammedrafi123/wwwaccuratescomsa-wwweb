@@ -41,6 +41,44 @@ export default function Solutions() {
                   <span className="ml-1 font-medium">Silver Partner</span>
                 </div>
               </div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+                <Link href="/solutions/manufacturing">
+                  <div className="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow cursor-pointer">
+                    <div className="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <ManufacturingIllustration className="w-10 h-10 text-primary" />
+                    </div>
+                    <h3 className="text-xl font-semibold mb-2">Manufacturing Management</h3>
+                    <p className="text-gray-600 text-sm">
+                      End-to-end production management system that streamlines manufacturing operations
+                    </p>
+                  </div>
+                </Link>
+                
+                <Link href="#zatca">
+                  <div className="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow cursor-pointer">
+                    <div className="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <ZatcaIllustration className="w-10 h-10" />
+                    </div>
+                    <h3 className="text-xl font-semibold mb-2">ZATCA E-Invoicing</h3>
+                    <p className="text-gray-600 text-sm">
+                      Fully compliant electronic invoicing solution that meets all ZATCA requirements
+                    </p>
+                  </div>
+                </Link>
+                
+                <Link href="#rental">
+                  <div className="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow cursor-pointer">
+                    <div className="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <RentalIllustration className="w-10 h-10" />
+                    </div>
+                    <h3 className="text-xl font-semibold mb-2">Equipment Rental</h3>
+                    <p className="text-gray-600 text-sm">
+                      Specialized solution for equipment rental businesses in Saudi Arabia
+                    </p>
+                  </div>
+                </Link>
+              </div>
             </div>
           </div>
         </section>
