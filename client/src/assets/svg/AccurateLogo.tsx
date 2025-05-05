@@ -17,7 +17,7 @@ export default function AccurateLogo(props: SVGProps<SVGSVGElement>) {
       <text
         x="160"
         y="120"
-        fill="#333333"
+        fill="currentColor"
         fontSize="110"
         fontWeight="700"
         fontFamily="Inter, system-ui, -apple-system, sans-serif"
