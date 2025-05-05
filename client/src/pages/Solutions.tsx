@@ -1,6 +1,7 @@
 import { CheckIcon } from "@/assets/svg/ServiceIcons";
-import { ZatcaIllustration, RentalIllustration } from "@/assets/svg/SolutionIllustrations";
+import { ZatcaIllustration, RentalIllustration, ManufacturingIllustration } from "@/assets/svg/SolutionIllustrations";
 import BlobShape from "@/assets/svg/BlobShape";
+import { Link } from "wouter";
 import { SEO } from "@/components/shared/SEO";
 
 export default function Solutions() {

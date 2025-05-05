@@ -1,8 +1,14 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
-import { Menu, X } from "lucide-react";
+import { Menu, X, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { 
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import accurateLogo from "@/assets/images/accurate-logo.png";
 import LanguageSwitcher from "@/components/shared/LanguageSwitcher";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -50,17 +56,50 @@ export default function Header() {
           <div className="hidden md:flex items-center">
             <div className="flex space-x-2 items-center mr-2">
               {navItems.map((item) => (
-                <Link 
-                  key={item.href} 
-                  href={item.href}
-                  className={`text-xs font-medium uppercase tracking-wide px-1.5 py-1 transition-colors ${
-                    isActive(item.href)
-                      ? "text-primary"
-                      : "text-neutral-800 hover:text-primary"
-                  }`}
-                >
-                  {item.label}
-                </Link>
+                item.href === "/solutions" ? (
+                  <DropdownMenu key={item.href}>
+                    <DropdownMenuTrigger className={`flex items-center text-xs font-medium uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                      isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
+                    }`}>
+                      {item.label}
+                      <ChevronDown className="ml-1 h-3 w-3" />
+                    </DropdownMenuTrigger>
+                    <DropdownMenuContent>
+                      <DropdownMenuItem asChild>
+                        <Link href="/solutions" className="w-full cursor-pointer">
+                          All Solutions
+                        </Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuItem asChild>
+                        <Link href="/solutions/manufacturing" className="w-full cursor-pointer">
+                          Manufacturing
+                        </Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuItem asChild>
+                        <Link href="/solutions#zatca" className="w-full cursor-pointer">
+                          ZATCA E-Invoicing
+                        </Link>
+                      </DropdownMenuItem>
+                      <DropdownMenuItem asChild>
+                        <Link href="/solutions#rental" className="w-full cursor-pointer">
+                          Equipment Rental
+                        </Link>
+                      </DropdownMenuItem>
+                    </DropdownMenuContent>
+                  </DropdownMenu>
+                ) : (
+                  <Link 
+                    key={item.href} 
+                    href={item.href}
+                    className={`text-xs font-medium uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                      isActive(item.href)
+                        ? "text-primary"
+                        : "text-neutral-800 hover:text-primary"
+                    }`}
+                  >
+                    {item.label}
+                  </Link>
+                )
               ))}
             </div>
             
@@ -97,18 +136,57 @@ export default function Header() {
               </div>
               <nav className="flex flex-col space-y-6">
                 {navItems.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className={`text-lg font-medium transition-colors ${
-                      isActive(item.href)
-                        ? "text-primary"
-                        : "text-neutral-800 hover:text-primary"
-                    }`}
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    {item.label}
-                  </Link>
+                  item.href === "/solutions" ? (
+                    <div key={item.href} className="space-y-3">
+                      <Link
+                        href={item.href}
+                        className={`text-lg font-medium transition-colors ${
+                          isActive(item.href)
+                            ? "text-primary"
+                            : "text-neutral-800 hover:text-primary"
+                        }`}
+                        onClick={() => setMobileMenuOpen(false)}
+                      >
+                        {item.label}
+                      </Link>
+                      <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                        <Link
+                          href="/solutions/manufacturing"
+                          className="block text-base text-neutral-600 hover:text-primary"
+                          onClick={() => setMobileMenuOpen(false)}
+                        >
+                          Manufacturing
+                        </Link>
+                        <Link
+                          href="/solutions#zatca"
+                          className="block text-base text-neutral-600 hover:text-primary"
+                          onClick={() => setMobileMenuOpen(false)}
+                        >
+                          ZATCA E-Invoicing
+                        </Link>
+                        <Link
+                          href="/solutions#rental"
+                          className="block text-base text-neutral-600 hover:text-primary"
+                          onClick={() => setMobileMenuOpen(false)}
+                        >
+                          Equipment Rental
+                        </Link>
+                      </div>
+                    </div>
+                  ) : (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      className={`text-lg font-medium transition-colors ${
+                        isActive(item.href)
+                          ? "text-primary"
+                          : "text-neutral-800 hover:text-primary"
+                      }`}
+                      onClick={() => setMobileMenuOpen(false)}
+                    >
+                      {item.label}
+                    </Link>
+                  )
                 ))}
                 <Button asChild className="rounded-full w-full mt-2">
                   <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
