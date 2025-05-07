@@ -108,7 +108,7 @@ export default function About() {
                   <CheckIcon className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">Saudi Arabia Specialists</h3>
+                  <h3 className="text-xl font-black text-[#000000] mb-2">Saudi Arabia Specialists</h3>
                   <p>
                     With 12+ years of Odoo implementation experience across Saudi Arabia, we bring unparalleled local expertise in ZATCA regulations, Arabic localization, and Saudi business requirements.
                   </p>
@@ -119,7 +119,7 @@ export default function About() {
                   <CheckIcon className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">Local Support Network</h3>
+                  <h3 className="text-xl font-black text-[#000000] mb-2">Local Support Network</h3>
                   <p>
                     With offices in Dammam, Riyadh, and Jeddah, we provide truly local Odoo support with Arabic-speaking consultants and technicians throughout the Kingdom.
                   </p>
@@ -131,22 +131,22 @@ export default function About() {
 
         <section className="py-16 bg-gray-50 text-center">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-bold mb-6">Our Odoo Implementation Highlights</h2>
+            <h2 className="text-3xl font-black text-[#000000] mb-6">Our Odoo Implementation Highlights</h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mb-10">
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <div className="text-4xl font-bold text-primary mb-2">12+</div>
+                <div className="text-4xl font-black text-primary mb-2">12+</div>
                 <div className="text-sm text-gray-600">Years of Odoo Experience</div>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <div className="text-4xl font-bold text-primary mb-2">100+</div>
+                <div className="text-4xl font-black text-primary mb-2">100+</div>
                 <div className="text-sm text-gray-600">Successful Odoo Projects</div>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <div className="text-4xl font-bold text-primary mb-2">50+</div>
+                <div className="text-4xl font-black text-primary mb-2">50+</div>
                 <div className="text-sm text-gray-600">Certified Odoo Experts</div>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <div className="text-4xl font-bold text-primary mb-2">3</div>
+                <div className="text-4xl font-black text-primary mb-2">3</div>
                 <div className="text-sm text-gray-600">Offices Across KSA</div>
               </div>
             </div>

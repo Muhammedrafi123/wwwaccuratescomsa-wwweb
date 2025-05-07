@@ -81,7 +81,7 @@ export default function Services() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl font-bold mb-8">Odoo ERP Services in Saudi Arabia</h1>
+              <h1 className="text-4xl font-black text-[#000000] mb-8">Odoo ERP Services in Saudi Arabia</h1>
               <p className="text-lg mb-6">
                 As a Certified Odoo Silver Partner, we offer a complete range of Odoo services from our offices in Dammam, Riyadh, and Jeddah, helping Saudi businesses implement, customize, and optimize their Odoo ERP solutions.
               </p>
@@ -111,7 +111,7 @@ export default function Services() {
                     <service.icon className="w-8 h-8 md:w-12 md:h-12 text-primary" />
                   </div>
                   <div>
-                    <h2 className="text-2xl font-bold mb-4 text-center md:text-left">{service.title}</h2>
+                    <h2 className="text-2xl font-black text-[#000000] mb-4 text-center md:text-left">{service.title}</h2>
                     <p className="mb-4">{service.description}</p>
                   </div>
                 </div>
