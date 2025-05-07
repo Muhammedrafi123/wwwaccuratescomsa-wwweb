@@ -122,16 +122,16 @@ export default function Services() {
 
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-bold mb-8">Specialized Odoo Services for Saudi Arabia</h2>
+            <h2 className="text-3xl font-black text-[#000000] mb-8">Specialized Odoo Services for Saudi Arabia</h2>
             <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
               <div className="bg-white p-8 rounded-xl shadow-md">
-                <h3 className="text-xl font-semibold mb-4">ZATCA-Compliant E-Invoicing</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">ZATCA-Compliant E-Invoicing</h3>
                 <p>
                   Our Odoo solutions are fully compliant with the Zakat, Tax and Customs Authority (ZATCA) requirements for e-invoicing in Saudi Arabia. We implement proper QR codes, electronic signatures, and XML validation to ensure your business meets all regulatory requirements.
                 </p>
               </div>
               <div className="bg-white p-8 rounded-xl shadow-md">
-                <h3 className="text-xl font-semibold mb-4">Aramco Ariba Integration</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">Aramco Ariba Integration</h3>
                 <p>
                   We provide specialized integration services for connecting your Odoo ERP with Aramco's Ariba platform, ensuring seamless business transactions and process automation with one of Saudi Arabia's largest companies.
                 </p>
