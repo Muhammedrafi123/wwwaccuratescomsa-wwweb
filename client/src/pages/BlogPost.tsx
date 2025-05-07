@@ -1,279 +1,269 @@
-import { ArrowLeft, Share2 } from "lucide-react";
+import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import { Separator } from "@/components/ui/separator";
-import { useLocation } from "wouter";
-import { SEO } from "@/components/shared/SEO";
-import { Card, CardContent } from "@/components/ui/card";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { useLanguage } from "@/contexts/LanguageContext";
+import { ArrowLeft, Calendar, Clock, Share2 } from "lucide-react";
 import PatternBackground from "@/assets/svg/PatternBackground";
 import OdooBenefitsChart from "@/assets/svg/OdooBenefitsChart";
 import OdooFeaturesDiagram from "@/assets/svg/OdooFeaturesDiagram";
 
 export default function BlogPost() {
-  const [location] = useLocation();
-  const { t, language } = useLanguage();
-  
-  // In a real application, you would fetch the blog post data based on the URL
-  // For demo purposes, we'll hardcode the content for the implementation blog post
-  
   return (
     <>
       <SEO
-        title="Odoo ERP Implementation Services in Saudi Arabia | Accurate"
-        description="Streamline your business operations with Odoo ERP implementation services from certified Odoo Silver Partners in Saudi Arabia. Learn about benefits, features, and industries leveraging Odoo."
+        title="Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia"
+        description="Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners."
         keywords={[
-          "Odoo ERP implementation Saudi Arabia", 
-          "Odoo Silver Partner Saudi", 
-          "Odoo implementation services", 
-          "ERP implementation Dammam",
-          "Odoo ERP consultants Riyadh",
-          "Odoo business solutions Jeddah", 
-          "Saudi Arabia Odoo partners",
-          "Arabic Odoo implementation"
+          "Odoo implementation Saudi Arabia", 
+          "Odoo ERP guide", 
+          "Odoo Silver Partner", 
+          "Saudi businesses Odoo", 
+          "Odoo deployment steps", 
+          "Odoo customization Saudi", 
+          "Arabic Odoo implementation", 
+          "ZATCA compliance Odoo", 
+          "Odoo Dammam Riyadh Jeddah"
         ]}
         ogType="article"
-        publishedTime="2023-05-15T09:00:00+03:00"
       />
       <main className="pb-16">
-        {/* Hero section */}
-        <section className="relative bg-[#0c2340] text-white py-20">
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0c2340]/90 to-[#0c2340]/70">
-            <div className="absolute inset-0 opacity-10">
-              <PatternBackground className="w-full h-full text-white" />
-            </div>
+        {/* Hero Section */}
+        <section className="relative py-20 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
+          <div className="absolute inset-0 opacity-10">
+            <PatternBackground className="w-full h-full" />
           </div>
           <div className="container mx-auto px-4 relative z-10">
-            <div className="max-w-4xl mx-auto text-center">
-              <div className="mb-8 text-sm flex justify-center">
-                <span className="bg-primary/20 text-primary px-3 py-1 rounded-full">
-                  Odoo / Implementation / Business Solutions
+            <div className="max-w-3xl mx-auto">
+              <Link href="/blog">
+                <Button variant="outline" className="mb-6 rounded-full" size="sm">
+                  <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
+                </Button>
+              </Link>
+              
+              <div className="flex items-center gap-4 mb-4">
+                <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-semibold">
+                  Odoo Implementation
                 </span>
+                <div className="flex items-center text-gray-500 text-sm">
+                  <Calendar className="h-4 w-4 mr-1" />
+                  <span>May 15, 2023</span>
+                </div>
+                <div className="flex items-center text-gray-500 text-sm">
+                  <Clock className="h-4 w-4 mr-1" />
+                  <span>8 min read</span>
+                </div>
               </div>
-              <h1 className="text-4xl md:text-5xl font-black mb-4">
-                Odoo ERP Implementation Services in Saudi Arabia: Streamline Your Business
+              
+              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-6">
+                Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia
               </h1>
-              <div className="flex items-center justify-center text-sm text-gray-300 space-x-4 mt-8">
-                <span>Published: May 15, 2023</span>
-                <span>•</span>
-                <span>10 min read</span>
+              
+              <p className="text-xl text-gray-700 mb-6">
+                Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners.
+              </p>
+              
+              <div className="flex items-center gap-3 mt-6">
+                <Button variant="outline" className="rounded-full" size="sm">
+                  <Share2 className="h-4 w-4 mr-2" /> Share
+                </Button>
               </div>
             </div>
           </div>
         </section>
-
-        {/* Content section */}
+        
+        {/* Blog Content */}
         <section className="py-12">
           <div className="container mx-auto px-4">
-            <div className="flex flex-col md:flex-row gap-8">
-              {/* Main content */}
-              <div className="w-full md:w-8/12">
-                <Link href="/blog" className="inline-flex items-center text-primary mb-6 hover:underline">
-                  <ArrowLeft className="h-4 w-4 mr-2" />
-                  Back to all articles
-                </Link>
-                
-                <div className="prose prose-lg max-w-none">
-                  <p>
-                    In today's competitive business landscape, implementing the right Enterprise Resource Planning (ERP) system is crucial for businesses aiming to streamline operations, improve efficiency, and drive growth. As <strong className="font-black">Certified Odoo Silver Partners in Saudi Arabia</strong>, Accurate Management System specializes in providing comprehensive Odoo ERP implementation services tailored to the unique needs of businesses across Saudi Arabia, including Dammam, Riyadh, and Jeddah.
-                  </p>
-
-                  <p>
-                    Our team of Odoo experts combines deep technical knowledge with business acumen to deliver customized ERP solutions that align with your strategic objectives. Whether you're a small business looking to streamline operations or a large enterprise seeking to integrate complex business processes, our Odoo implementation services provide the foundation for digital transformation and sustainable growth.
-                  </p>
-
-                  <h2 className="text-2xl font-black text-[#000000] mt-8 mb-4">Why Choose Odoo ERP?</h2>
-                  <p>
-                    Odoo stands out as a highly flexible, modular, and comprehensive ERP solution that can be tailored to meet the specific requirements of businesses across various industries. Unlike other ERP systems that might be overly complex or prohibitively expensive, Odoo offers a balanced approach with:
-                  </p>
-                  <ul>
-                    <li><strong className="font-black">Scalability:</strong> Easily expand your ERP system as your business grows without disrupting existing operations</li>
-                    <li><strong className="font-black">Integration:</strong> Seamlessly connect with third-party applications and services to create a cohesive business ecosystem</li>
-                    <li><strong className="font-black">User-friendly interface:</strong> Intuitive design reduces the learning curve and increases user adoption</li>
-                    <li><strong className="font-black">Arabic language support:</strong> Full Arabic localization including right-to-left interface for Saudi businesses</li>
-                    <li><strong className="font-black">Cost-effectiveness:</strong> Modular approach allows you to pay only for what you need</li>
-                  </ul>
-
-                  <h2 className="text-2xl font-black text-[#000000] mt-8 mb-4">Benefits of Odoo ERP Implementation</h2>
-                  <div className="my-8">
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                      <div className="border border-gray-200 rounded-lg p-4 bg-gray-50">
-                        <h3 className="font-black mb-2">Efficiency and Productivity</h3>
-                        <p className="text-gray-700 text-sm">Streamline workflows and automate routine tasks to boost productivity and reduce operational costs across your organization.</p>
-                      </div>
-                      <div className="border border-gray-200 rounded-lg p-4 bg-gray-50">
-                        <h3 className="font-black mb-2">Data-Driven Decision Making</h3>
-                        <p className="text-gray-700 text-sm">Gain real-time insights through integrated analytics and reporting for more informed strategic planning and decision making.</p>
-                      </div>
-                      <div className="border border-gray-200 rounded-lg p-4 bg-gray-50">
-                        <h3 className="font-black mb-2">Enhanced Collaboration</h3>
-                        <p className="text-gray-700 text-sm">Facilitate seamless communication and collaboration across departments with a unified platform and shared data sources.</p>
-                      </div>
-                      <div className="border border-gray-200 rounded-lg p-4 bg-gray-50">
-                        <h3 className="font-black mb-2">Regulatory Compliance</h3>
-                        <p className="text-gray-700 text-sm">Stay compliant with local regulations including ZATCA e-invoicing requirements with our regularly updated compliance modules.</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="my-8">
-                    <div className="bg-gray-50 border border-gray-200 rounded-lg p-6">
-                      <h3 className="text-xl font-black text-[#000000] mb-4 text-center">Benefits of Odoo ERP Implementation</h3>
-                      <OdooBenefitsChart 
-                        className="w-full max-w-md mx-auto rounded-lg shadow-sm"
-                      />
-                    </div>
-                  </div>
-
-                  <h2 className="text-2xl font-black text-[#000000] mt-8 mb-4">Features of Odoo ERP System</h2>
-                  <p>
-                    Odoo's comprehensive suite of integrated business applications covers all your company needs in a single, cohesive platform:
-                  </p>
-                  <ul>
-                    <li><strong className="font-black">Accounting and Finance:</strong> Manage your finances with integrated accounting features including invoicing, banking reconciliation, and financial reporting</li>
-                    <li><strong className="font-black">Inventory Management:</strong> Track inventory levels in real-time, optimize stock, and streamline your supply chain operations</li>
-                    <li><strong className="font-black">Customer Relationship Management (CRM):</strong> Manage sales pipelines, track customer interactions, and improve customer satisfaction</li>
-                    <li><strong className="font-black">Human Resources:</strong> Streamline employee management, attendance tracking, and payroll processes with integrated HR modules</li>
-                    <li><strong className="font-black">Manufacturing:</strong> Plan production, manage work orders, and track manufacturing costs with comprehensive manufacturing modules</li>
-                    <li><strong className="font-black">Point of Sale:</strong> Integrate in-store and online sales with a unified point of sale system that connects directly to your inventory</li>
-                  </ul>
-
-                  <div className="my-8">
-                    <div className="bg-gray-50 border border-gray-200 rounded-lg p-6">
-                      <h3 className="text-xl font-black text-[#000000] mb-4 text-center">Features of Odoo ERP System</h3>
-                      <OdooFeaturesDiagram 
-                        className="w-full max-w-md mx-auto rounded-lg shadow-sm"
-                      />
-                    </div>
-                  </div>
-
-                  <h2 className="text-2xl font-black text-[#000000] mt-8 mb-4">Industries Leveraging Odoo ERP in Saudi Arabia</h2>
-                  <p>
-                    Our Odoo ERP implementation services have successfully served various industries across Saudi Arabia:
-                  </p>
-                  <ul>
-                    <li><strong className="font-black">Manufacturing:</strong> Optimize production processes, manage raw materials, and streamline quality control</li>
-                    <li><strong className="font-black">Retail and Distribution:</strong> Integrate point of sale, inventory, and e-commerce for a seamless retail operation</li>
-                    <li><strong className="font-black">Construction and Contracting:</strong> Manage projects, track resources, and control costs with specialized construction modules</li>
-                    <li><strong className="font-black">Healthcare:</strong> Streamline patient management, appointments, and medical records while ensuring compliance with healthcare regulations</li>
-                    <li><strong className="font-black">Professional Services:</strong> Track billable hours, manage client relationships, and optimize resource allocation</li>
-                    <li><strong className="font-black">Equipment Rental:</strong> Manage rental agreements, equipment maintenance, and availability with our specialized rental solutions</li>
-                  </ul>
-
-                  <h2 className="text-2xl font-black text-[#000000] mt-8 mb-4">Frequently Asked Questions</h2>
-                </div>
-
-                <div className="mt-4">
-                  <Accordion type="single" collapsible className="w-full">
-                    <AccordionItem value="item-1">
-                      <AccordionTrigger className="font-bold">How long does an Odoo ERP implementation typically take?</AccordionTrigger>
-                      <AccordionContent>
-                        Implementation timelines vary based on the complexity of your business requirements, the number of modules being implemented, and the level of customization needed. A basic implementation can take 1-2 months, while more complex projects may require 3-6 months. Our team works closely with you to establish a realistic timeline and ensure smooth implementation with minimal disruption to your operations.
-                      </AccordionContent>
-                    </AccordionItem>
-                    
-                    <AccordionItem value="item-2">
-                      <AccordionTrigger className="font-bold">Is Odoo compliant with Saudi Arabia's ZATCA e-invoicing requirements?</AccordionTrigger>
-                      <AccordionContent>
-                        Yes, as certified Odoo Silver Partners in Saudi Arabia, we provide ZATCA-compliant e-invoicing solutions integrated with Odoo. Our implementation includes all necessary features to meet Phase 1 and Phase 2 requirements, including QR code generation, electronic signature, and secure invoice transmission to ZATCA's platform.
-                      </AccordionContent>
-                    </AccordionItem>
-                    
-                    <AccordionItem value="item-3">
-                      <AccordionTrigger className="font-bold">Can Odoo be integrated with our existing systems?</AccordionTrigger>
-                      <AccordionContent>
-                        Absolutely. Odoo is designed with openness and integration in mind. We can integrate your Odoo implementation with various external systems including payment gateways, e-commerce platforms, shipping providers, and other business applications. Our technical team has extensive experience creating seamless integrations that preserve data integrity and enable efficient business processes.
-                      </AccordionContent>
-                    </AccordionItem>
-                    
-                    <AccordionItem value="item-4">
-                      <AccordionTrigger className="font-bold">What kind of support do you provide after implementation?</AccordionTrigger>
-                      <AccordionContent>
-                        We offer comprehensive post-implementation support packages tailored to your needs. This includes technical support, user training, system maintenance, regular updates, performance optimization, and ongoing consultation. Our support team is based in Saudi Arabia and provides assistance in both English and Arabic to ensure you get the most out of your Odoo implementation.
-                      </AccordionContent>
-                    </AccordionItem>
-                  </Accordion>
-                </div>
-
-                <div className="mt-12 p-6 bg-gray-50 rounded-lg border border-gray-200">
-                  <h3 className="text-xl font-black text-[#000000] mb-4">Ready to transform your business with Odoo ERP?</h3>
-                  <p className="mb-6">Contact our team of Odoo experts today for a personalized consultation and discover how our implementation services can help you achieve your business goals.</p>
-                  <Button className="rounded-full" asChild>
-                    <Link href="/contact">Request Free Consultation</Link>
-                  </Button>
-                </div>
-                
-                <Separator className="my-8" />
-                
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center">
-                    <span className="mr-2">Share this article:</span>
-                    <Button variant="outline" size="icon" className="rounded-full w-8 h-8 mx-1">
-                      <i className="fab fa-twitter text-blue-400"></i>
-                    </Button>
-                    <Button variant="outline" size="icon" className="rounded-full w-8 h-8 mx-1">
-                      <i className="fab fa-linkedin text-blue-600"></i>
-                    </Button>
-                    <Button variant="outline" size="icon" className="rounded-full w-8 h-8 mx-1">
-                      <i className="fab fa-facebook text-blue-800"></i>
-                    </Button>
-                  </div>
-                  <Button variant="outline" className="rounded-full flex items-center">
-                    <Share2 className="h-4 w-4 mr-2" />
-                    Share
-                  </Button>
+            <div className="max-w-3xl mx-auto prose prose-lg">
+              <h2 className="font-black text-[#000000]">Introduction to Odoo ERP Implementation</h2>
+              <p>
+                For businesses in Saudi Arabia looking to streamline operations, improve efficiency, and ensure compliance with local regulations like ZATCA e-invoicing, implementing an Odoo ERP system offers a comprehensive solution. As certified Odoo Silver Partners with extensive experience serving businesses across Dammam, Riyadh, and Jeddah, we've developed this guide to help you navigate the implementation process successfully.
+              </p>
+              
+              <h2 className="font-black text-[#000000]">Pre-Implementation Planning</h2>
+              <p>
+                Before beginning your Odoo implementation journey, it's crucial to establish clear objectives and expectations. This includes:
+              </p>
+              <ul>
+                <li>Defining specific business goals and desired outcomes</li>
+                <li>Identifying key stakeholders and forming an implementation team</li>
+                <li>Conducting a thorough analysis of current business processes</li>
+                <li>Establishing realistic timelines and budgets</li>
+                <li>Creating a risk management plan to address potential challenges</li>
+              </ul>
+              
+              <h2 className="font-black text-[#000000]">Selecting the Right Odoo Modules for Saudi Businesses</h2>
+              <p>
+                Odoo's modular architecture allows for customization based on your business needs. Key modules for Saudi businesses typically include:
+              </p>
+              <ul>
+                <li><strong>Sales & CRM:</strong> Manage the entire sales process, from lead generation to after-sales service</li>
+                <li><strong>Inventory Management:</strong> Track stock levels, manage warehouses, and optimize supply chain operations</li>
+                <li><strong>Accounting & Finance:</strong> Handle financial transactions, generate reports, and ensure compliance with Saudi financial regulations</li>
+                <li><strong>ZATCA E-Invoicing:</strong> Ensure compliance with Saudi Arabia's electronic invoicing requirements</li>
+                <li><strong>HR & Payroll:</strong> Manage employee information, attendance, and payroll with support for Saudi labor laws</li>
+                <li><strong>Manufacturing:</strong> Plan production, manage resources, and track manufacturing processes</li>
+                <li><strong>Project Management:</strong> Plan, track, and analyze project performance</li>
+              </ul>
+              
+              <figure className="my-8">
+                <OdooFeaturesDiagram className="w-full h-auto" />
+                <figcaption className="text-center text-sm text-gray-500 mt-2">Figure 1: Odoo ERP Core Modules and Integration Points for Saudi Businesses</figcaption>
+              </figure>
+              
+              <h2 className="font-black text-[#000000]">Implementation Process</h2>
+              <p>
+                A successful Odoo implementation typically follows these key steps:
+              </p>
+              <ol>
+                <li>
+                  <strong>Gap Analysis:</strong> Identify discrepancies between Odoo's standard functionality and your specific business requirements, particularly those related to Saudi business practices.
+                </li>
+                <li>
+                  <strong>System Configuration:</strong> Set up Odoo according to your business needs, including company information, chart of accounts, and Saudi-specific settings.
+                </li>
+                <li>
+                  <strong>Data Migration:</strong> Transfer existing data from legacy systems to Odoo, ensuring data integrity and validation throughout the process.
+                </li>
+                <li>
+                  <strong>Customization:</strong> Develop custom features and functionalities to address specific business requirements not covered by standard Odoo modules.
+                </li>
+                <li>
+                  <strong>Arabic Localization:</strong> Implement Arabic language support, right-to-left interface, and Saudi-specific business rules.
+                </li>
+                <li>
+                  <strong>ZATCA Compliance:</strong> Configure the system to ensure compliance with Saudi Arabia's e-invoicing requirements.
+                </li>
+                <li>
+                  <strong>Integration:</strong> Connect Odoo with other business systems and third-party applications as needed.
+                </li>
+                <li>
+                  <strong>Testing:</strong> Conduct thorough testing to ensure all components function correctly and meet business requirements.
+                </li>
+                <li>
+                  <strong>Training:</strong> Provide comprehensive training to end-users to ensure effective adoption.
+                </li>
+                <li>
+                  <strong>Go-Live:</strong> Deploy the Odoo system in the production environment and transition from legacy systems.
+                </li>
+                <li>
+                  <strong>Post-Implementation Support:</strong> Provide ongoing support and maintenance to address issues and implement enhancements.
+                </li>
+              </ol>
+              
+              <h2 className="font-black text-[#000000]">Key Benefits of Odoo ERP Implementation</h2>
+              <p>
+                Implementing Odoo ERP offers numerous benefits for Saudi businesses:
+              </p>
+              
+              <figure className="my-8">
+                <OdooBenefitsChart className="w-full h-auto" />
+                <figcaption className="text-center text-sm text-gray-500 mt-2">Figure 2: Key Benefits of Odoo ERP Implementation for Saudi Businesses</figcaption>
+              </figure>
+              
+              <h2 className="font-black text-[#000000]">Common Challenges and Solutions</h2>
+              <p>
+                While implementing Odoo ERP, businesses may encounter several challenges:
+              </p>
+              
+              <table>
+                <thead>
+                  <tr>
+                    <th>Challenge</th>
+                    <th>Solution</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Resistance to change from employees</td>
+                    <td>Involve stakeholders early, provide comprehensive training, and communicate benefits clearly</td>
+                  </tr>
+                  <tr>
+                    <td>Complex data migration from legacy systems</td>
+                    <td>Develop a detailed migration plan, conduct thorough testing, and validate data accuracy</td>
+                  </tr>
+                  <tr>
+                    <td>Arabic language and RTL interface implementation</td>
+                    <td>Work with experienced Odoo partners with expertise in Arabic localization</td>
+                  </tr>
+                  <tr>
+                    <td>ZATCA e-invoicing compliance</td>
+                    <td>Implement specialized Odoo modules designed for Saudi e-invoicing requirements</td>
+                  </tr>
+                  <tr>
+                    <td>Integration with existing systems</td>
+                    <td>Develop custom APIs and connectors to ensure seamless data flow</td>
+                  </tr>
+                </tbody>
+              </table>
+              
+              <h2 className="font-black text-[#000000]">Best Practices for Odoo Implementation in Saudi Arabia</h2>
+              <p>
+                Based on our experience implementing Odoo for Saudi businesses, we recommend the following best practices:
+              </p>
+              <ul>
+                <li>Partner with certified Odoo experts who understand Saudi business requirements</li>
+                <li>Invest time in proper planning and business process analysis</li>
+                <li>Prioritize ZATCA compliance and Arabic localization from the start</li>
+                <li>Implement in phases rather than attempting a complete overhaul at once</li>
+                <li>Provide comprehensive training to ensure high user adoption rates</li>
+                <li>Establish clear communication channels between your team and implementation partners</li>
+                <li>Regularly review and refine your Odoo implementation to adapt to changing business needs</li>
+              </ul>
+              
+              <h2 className="font-black text-[#000000]">Conclusion</h2>
+              <p>
+                Implementing Odoo ERP can significantly transform business operations for Saudi companies, providing integrated solutions for managing everything from sales and inventory to accounting and manufacturing. By following the steps outlined in this guide and partnering with experienced Odoo specialists, businesses can ensure a smooth implementation process and maximize the benefits of their ERP system.
+              </p>
+              <p>
+                As certified Odoo Silver Partners with extensive experience serving businesses in Dammam, Riyadh, and Jeddah, we provide comprehensive implementation services tailored to the unique requirements of Saudi businesses. Contact us today to discuss how we can help streamline your operations with Odoo ERP.
+              </p>
+              
+              <div className="flex justify-center my-8">
+                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-6 py-3 rounded-lg inline-flex items-center">
+                  <span className="mr-1 font-black">Certified</span>
+                  <span className="font-black text-xl mx-1">Odoo</span>
+                  <span className="ml-1 font-black">Silver Partner</span>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+        
+        {/* Related Posts */}
+        <section className="py-12 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-3xl mx-auto">
+              <h2 className="text-3xl font-black text-[#000000] mb-8 text-center">Related Articles</h2>
               
-              {/* Sidebar */}
-              <div className="w-full md:w-4/12">
-                <div className="sticky top-24">
-                  <div className="bg-gray-50 rounded-lg p-6 mb-8">
-                    <h3 className="text-lg font-black text-[#000000] mb-4">Table of Contents</h3>
-                    <ul className="space-y-2 text-sm">
-                      <li><a href="#" className="text-primary hover:underline">Why Choose Odoo ERP?</a></li>
-                      <li><a href="#" className="text-primary hover:underline">Benefits of Odoo ERP Implementation</a></li>
-                      <li><a href="#" className="text-primary hover:underline">Features of Odoo ERP System</a></li>
-                      <li><a href="#" className="text-primary hover:underline">Industries Leveraging Odoo ERP</a></li>
-                      <li><a href="#" className="text-primary hover:underline">Frequently Asked Questions</a></li>
-                    </ul>
-                  </div>
-                  
-                  <div className="bg-gray-50 rounded-lg p-6 mb-8">
-                    <h3 className="text-lg font-black text-[#000000] mb-4">About the Author</h3>
-                    <div className="flex items-center">
-                      <div className="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center text-primary font-bold mr-4">
-                        AS
-                      </div>
-                      <div>
-                        <p className="font-bold">Ahmed Saleh</p>
-                        <p className="text-sm text-gray-600">Senior Odoo Consultant</p>
-                      </div>
-                    </div>
-                    <p className="text-sm mt-4">
-                      Ahmed is a certified Odoo expert with over 8 years of experience implementing ERP solutions for businesses across Saudi Arabia. He specializes in ZATCA-compliant Odoo implementations and Arabic localization.
-                    </p>
-                  </div>
-                  
-                  <div className="bg-gray-50 rounded-lg p-6">
-                    <h3 className="text-lg font-black text-[#000000] mb-4">Related Articles</h3>
-                    <div className="space-y-4">
-                      <div className="group">
-                        <a href="#" className="text-primary group-hover:underline font-bold">ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know</a>
-                        <p className="text-sm text-gray-600 mt-1">Understanding ZATCA e-invoicing requirements for Saudi businesses.</p>
-                      </div>
-                      <div className="group">
-                        <a href="#" className="text-primary group-hover:underline font-bold">Customizing Odoo for Saudi Arabian Business Requirements</a>
-                        <p className="text-sm text-gray-600 mt-1">Learn how to tailor Odoo to meet specific business needs in Saudi Arabia.</p>
-                      </div>
-                      <div className="group">
-                        <a href="#" className="text-primary group-hover:underline font-bold">Essential Odoo Modules for Saudi Businesses</a>
-                        <p className="text-sm text-gray-600 mt-1">A comprehensive guide to selecting the right Odoo modules.</p>
-                      </div>
-                    </div>
-                  </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="bg-white p-6 rounded-lg shadow-md">
+                  <h3 className="text-xl font-black text-[#000000] mb-2">ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know</h3>
+                  <p className="text-gray-600 mb-4">Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia.</p>
+                  <Button variant="link" className="p-0 text-primary">Read More →</Button>
                 </div>
+                
+                <div className="bg-white p-6 rounded-lg shadow-md">
+                  <h3 className="text-xl font-black text-[#000000] mb-2">Customizing Odoo for Saudi Arabian Business Requirements</h3>
+                  <p className="text-gray-600 mb-4">Learn how to tailor Odoo to meet specific business needs in Saudi Arabia.</p>
+                  <Button variant="link" className="p-0 text-primary">Read More →</Button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        
+        {/* CTA Section */}
+        <section className="py-16 bg-primary text-white">
+          <div className="container mx-auto px-4 text-center">
+            <div className="max-w-3xl mx-auto">
+              <h2 className="text-3xl font-black mb-6">Ready to Implement Odoo for Your Business?</h2>
+              <p className="text-xl mb-8">
+                Contact our team of certified Odoo experts to discuss your specific requirements and how we can help streamline your operations.
+              </p>
+              <div className="flex justify-center">
+                <Button variant="secondary" size="lg" className="rounded-full font-semibold">
+                  Schedule a Consultation
+                </Button>
               </div>
             </div>
           </div>

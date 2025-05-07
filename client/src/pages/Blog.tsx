@@ -7,6 +7,9 @@ import { Link } from "wouter";
 import { SEO } from "@/components/shared/SEO";
 
 // Sample blog posts structure - in production this would come from an API
+// Import the blog thumbnail at the top of the file
+import BlogThumbnail from "@/assets/svg/BlogThumbnail";
+
 const BLOG_POSTS = [
   {
     id: "odoo-implementation-guide",
@@ -14,7 +17,8 @@ const BLOG_POSTS = [
     excerpt: "Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners.",
     date: "2023-05-15",
     readTime: "8 min read",
-    category: "Odoo Implementation"
+    category: "Odoo Implementation",
+    thumbnail: <BlogThumbnail />
   },
   {
     id: "zatca-compliance-odoo",
@@ -137,6 +141,11 @@ export default function Blog() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {filteredPosts.map((post) => (
                 <Card key={post.id} className="overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                  {post.thumbnail && (
+                    <div className="w-full h-[150px] overflow-hidden">
+                      {post.thumbnail}
+                    </div>
+                  )}
                   <CardContent className="p-6">
                     <div className="flex items-center justify-between mb-3 text-sm text-gray-500">
                       <div className="flex items-center">

@@ -3,55 +3,135 @@ import { SVGProps } from "react";
 export default function OdooFeaturesDiagram(props: SVGProps<SVGSVGElement>) {
   return (
     <svg
-      viewBox="0 0 600 400"
+      viewBox="0 0 800 500"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       {...props}
     >
-      <rect width="600" height="400" rx="8" fill="#FFFFFF" />
+      <rect width="800" height="500" rx="8" fill="#F8F9FA" />
       
-      {/* Center Circle */}
-      <circle cx="300" cy="200" r="70" fill="#1ea18c" opacity="0.9" />
-      <text x="300" y="190" fontSize="20" fontWeight="bold" fill="white" textAnchor="middle">Odoo ERP</text>
-      <text x="300" y="210" fontSize="14" fill="white" textAnchor="middle">Core System</text>
+      {/* Main Center Circle */}
+      <circle cx="400" cy="250" r="80" fill="#714B67" />
+      <text x="400" y="235" fontFamily="sans-serif" fontSize="20" fill="white" fontWeight="bold" textAnchor="middle">
+        Odoo ERP
+      </text>
+      <text x="400" y="260" fontFamily="sans-serif" fontSize="16" fill="white" textAnchor="middle">
+        Core System
+      </text>
+      <text x="400" y="280" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Integrated Platform
+      </text>
       
-      {/* Accounting Module */}
-      <circle cx="150" cy="120" r="50" fill="#714B67" opacity="0.9" />
-      <text x="150" y="120" fontSize="14" fontWeight="bold" fill="white" textAnchor="middle">Accounting</text>
-      <line x1="210" y1="150" x2="250" y2="170" stroke="#714B67" strokeWidth="2" />
+      {/* Sales & CRM Module */}
+      <circle cx="250" cy="120" r="60" fill="#1ea18c" />
+      <text x="250" y="115" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="middle">
+        Sales & CRM
+      </text>
+      <text x="250" y="135" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Leads, Opportunities,
+      </text>
+      <text x="250" y="150" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Quotes, Orders
+      </text>
+      <line x1="297" y1="160" x2="345" y2="200" stroke="#666" strokeWidth="2" strokeDasharray="5,5" />
       
       {/* Inventory Module */}
-      <circle cx="450" cy="120" r="50" fill="#714B67" opacity="0.9" />
-      <text x="450" y="120" fontSize="14" fontWeight="bold" fill="white" textAnchor="middle">Inventory</text>
-      <line x1="390" y1="150" x2="350" y2="170" stroke="#714B67" strokeWidth="2" />
+      <circle cx="550" cy="120" r="60" fill="#1ea18c" />
+      <text x="550" y="115" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="middle">
+        Inventory
+      </text>
+      <text x="550" y="135" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Stock, Warehousing,
+      </text>
+      <text x="550" y="150" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Logistics
+      </text>
+      <line x1="503" y1="160" x2="455" y2="200" stroke="#666" strokeWidth="2" strokeDasharray="5,5" />
       
-      {/* CRM Module */}
-      <circle cx="120" cy="280" r="50" fill="#714B67" opacity="0.9" />
-      <text x="120" y="280" fontSize="14" fontWeight="bold" fill="white" textAnchor="middle">CRM</text>
-      <line x1="180" y1="260" x2="240" y2="230" stroke="#714B67" strokeWidth="2" />
+      {/* Accounting Module */}
+      <circle cx="200" cy="250" r="60" fill="#1ea18c" />
+      <text x="200" y="245" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="middle">
+        Accounting
+      </text>
+      <text x="200" y="265" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Finance, Reports,
+      </text>
+      <text x="200" y="280" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Taxes
+      </text>
+      <line x1="260" y1="250" x2="320" y2="250" stroke="#666" strokeWidth="2" strokeDasharray="5,5" />
+      
+      {/* ZATCA Module */}
+      <circle cx="120" cy="380" r="60" fill="#1ea18c" />
+      <text x="120" y="375" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="middle">
+        ZATCA
+      </text>
+      <text x="120" y="395" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        E-Invoicing, VAT,
+      </text>
+      <text x="120" y="410" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Compliance
+      </text>
+      <line x1="167" y1="345" x2="330" y2="300" stroke="#666" strokeWidth="2" strokeDasharray="5,5" />
       
       {/* Manufacturing Module */}
-      <circle cx="300" cy="350" r="50" fill="#714B67" opacity="0.9" />
-      <text x="300" y="350" fontSize="14" fontWeight="bold" fill="white" textAnchor="middle">Manufacturing</text>
-      <line x1="300" y1="290" x2="300" y2="270" stroke="#714B67" strokeWidth="2" />
+      <circle cx="600" cy="250" r="60" fill="#1ea18c" />
+      <text x="600" y="245" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="middle">
+        Manufacturing
+      </text>
+      <text x="600" y="265" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Production, MRP,
+      </text>
+      <text x="600" y="280" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Quality Control
+      </text>
+      <line x1="540" y1="250" x2="480" y2="250" stroke="#666" strokeWidth="2" strokeDasharray="5,5" />
       
       {/* HR Module */}
-      <circle cx="480" cy="280" r="50" fill="#714B67" opacity="0.9" />
-      <text x="480" y="280" fontSize="14" fontWeight="bold" fill="white" textAnchor="middle">HR & Payroll</text>
-      <line x1="420" y1="260" x2="360" y2="230" stroke="#714B67" strokeWidth="2" />
+      <circle cx="550" cy="380" r="60" fill="#1ea18c" />
+      <text x="550" y="375" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="middle">
+        HR & Payroll
+      </text>
+      <text x="550" y="395" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Employees, Leave,
+      </text>
+      <text x="550" y="410" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Saudi Labor Laws
+      </text>
+      <line x1="503" y1="340" x2="455" y2="300" stroke="#666" strokeWidth="2" strokeDasharray="5,5" />
       
-      {/* POS & Website Features */}
-      <circle cx="150" cy="200" r="30" fill="#1ea18c" opacity="0.7" />
-      <text x="150" y="200" fontSize="12" fontWeight="bold" fill="white" textAnchor="middle">Point of Sale</text>
-      <line x1="180" y1="200" x2="230" y2="200" stroke="#1ea18c" strokeWidth="2" />
+      {/* Project Management Module */}
+      <circle cx="400" cy="420" r="60" fill="#1ea18c" />
+      <text x="400" y="415" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="middle">
+        Project
+      </text>
+      <text x="400" y="435" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Tasks, Timesheets,
+      </text>
+      <text x="400" y="450" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Planning
+      </text>
+      <line x1="400" y1="360" x2="400" y2="330" stroke="#666" strokeWidth="2" strokeDasharray="5,5" />
       
-      <circle cx="450" cy="200" r="30" fill="#1ea18c" opacity="0.7" />
-      <text x="450" y="200" fontSize="12" fontWeight="bold" fill="white" textAnchor="middle">E-Commerce</text>
-      <line x1="420" y1="200" x2="370" y2="200" stroke="#1ea18c" strokeWidth="2" />
+      {/* Arabic Support */}
+      <circle cx="280" cy="380" r="60" fill="#1ea18c" />
+      <text x="280" y="375" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="middle">
+        Arabic
+      </text>
+      <text x="280" y="395" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Localization, RTL,
+      </text>
+      <text x="280" y="410" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        Translation
+      </text>
+      <line x1="322" y1="340" x2="360" y2="310" stroke="#666" strokeWidth="2" strokeDasharray="5,5" />
       
-      {/* Title */}
-      <text x="300" y="50" fontSize="24" fontWeight="bold" fill="#333333" textAnchor="middle">
-        Odoo ERP Features
+      {/* Diagram Title */}
+      <text x="400" y="30" fontFamily="sans-serif" fontSize="24" fill="#333" fontWeight="bold" textAnchor="middle">
+        Odoo ERP Modules for Saudi Businesses
+      </text>
+      <text x="400" y="55" fontFamily="sans-serif" fontSize="14" fill="#666" textAnchor="middle">
+        Core Modules and Integration Points
       </text>
     </svg>
   );

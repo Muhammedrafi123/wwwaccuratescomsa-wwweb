@@ -3,63 +3,97 @@ import { SVGProps } from "react";
 export default function OdooBenefitsChart(props: SVGProps<SVGSVGElement>) {
   return (
     <svg
-      viewBox="0 0 600 400"
+      viewBox="0 0 800 400"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       {...props}
     >
-      <rect width="600" height="400" rx="8" fill="#FFFFFF" />
+      <rect width="800" height="400" rx="8" fill="#F8F9FA" />
       
-      {/* Main Container */}
-      <rect x="50" y="80" width="500" height="240" rx="8" fill="#F5F8FF" stroke="#DDDDDD" />
-      
-      {/* Center Title Box */}
-      <rect x="200" y="50" width="200" height="60" rx="8" fill="#1ea18c" />
-      <text x="300" y="85" fontSize="18" fontWeight="bold" fill="white" textAnchor="middle">
-        Benefits of Odoo ERP
+      {/* Improved Efficiency Bar */}
+      <rect x="100" y="60" width="500" height="40" rx="4" fill="#1ea18c" opacity="0.9" />
+      <text x="110" y="85" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold">
+        Improved Efficiency
+      </text>
+      <text x="610" y="85" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="end">
+        95%
       </text>
       
-      {/* Top Left Box */}
-      <rect x="80" y="120" width="160" height="70" rx="8" fill="#FFFFFF" stroke="#1ea18c" strokeWidth="2" />
-      <text x="160" y="145" fontSize="14" fontWeight="bold" fill="#000000" textAnchor="middle">
-        Increased Efficiency
-      </text>
-      <text x="160" y="165" fontSize="12" fill="#666666" textAnchor="middle">
-        Streamlined operations
-      </text>
-      
-      {/* Top Right Box */}
-      <rect x="360" y="120" width="160" height="70" rx="8" fill="#FFFFFF" stroke="#714B67" strokeWidth="2" />
-      <text x="440" y="145" fontSize="14" fontWeight="bold" fill="#000000" textAnchor="middle">
-        Better Decision Making
-      </text>
-      <text x="440" y="165" fontSize="12" fill="#666666" textAnchor="middle">
-        Real-time analytics
-      </text>
-      
-      {/* Bottom Left Box */}
-      <rect x="80" y="210" width="160" height="70" rx="8" fill="#FFFFFF" stroke="#714B67" strokeWidth="2" />
-      <text x="160" y="235" fontSize="14" fontWeight="bold" fill="#000000" textAnchor="middle">
+      {/* Cost Reduction Bar */}
+      <rect x="100" y="110" width="430" height="40" rx="4" fill="#1ea18c" opacity="0.8" />
+      <text x="110" y="135" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold">
         Cost Reduction
       </text>
-      <text x="160" y="255" fontSize="12" fill="#666666" textAnchor="middle">
-        Lower operational costs
+      <text x="540" y="135" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="end">
+        85%
       </text>
       
-      {/* Bottom Right Box */}
-      <rect x="360" y="210" width="160" height="70" rx="8" fill="#FFFFFF" stroke="#1ea18c" strokeWidth="2" />
-      <text x="440" y="235" fontSize="14" fontWeight="bold" fill="#000000" textAnchor="middle">
+      {/* Enhanced Reporting Bar */}
+      <rect x="100" y="160" width="460" height="40" rx="4" fill="#1ea18c" opacity="0.8" />
+      <text x="110" y="185" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold">
+        Enhanced Reporting
+      </text>
+      <text x="570" y="185" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="end">
+        90%
+      </text>
+      
+      {/* ZATCA Compliance Bar */}
+      <rect x="100" y="210" width="500" height="40" rx="4" fill="#1ea18c" opacity="0.9" />
+      <text x="110" y="235" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold">
+        ZATCA Compliance
+      </text>
+      <text x="610" y="235" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="end">
+        100%
+      </text>
+      
+      {/* Improved Customer Service Bar */}
+      <rect x="100" y="260" width="430" height="40" rx="4" fill="#1ea18c" opacity="0.8" />
+      <text x="110" y="285" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold">
+        Improved Customer Service
+      </text>
+      <text x="540" y="285" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="end">
+        85%
+      </text>
+      
+      {/* Scalability Bar */}
+      <rect x="100" y="310" width="480" height="40" rx="4" fill="#1ea18c" opacity="0.85" />
+      <text x="110" y="335" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold">
         Scalability
       </text>
-      <text x="440" y="255" fontSize="12" fill="#666666" textAnchor="middle">
-        Grows with your business
+      <text x="590" y="335" fontFamily="sans-serif" fontSize="16" fill="white" fontWeight="bold" textAnchor="end">
+        95%
       </text>
-
-      {/* Connecting Lines */}
-      <line x1="250" y1="80" x2="160" y2="120" stroke="#1ea18c" strokeWidth="2" />
-      <line x1="350" y1="80" x2="440" y2="120" stroke="#714B67" strokeWidth="2" />
-      <line x1="160" y1="190" x2="160" y2="210" stroke="#714B67" strokeWidth="2" />
-      <line x1="440" y1="190" x2="440" y2="210" stroke="#1ea18c" strokeWidth="2" />
+      
+      {/* Chart Title */}
+      <text x="400" y="30" fontFamily="sans-serif" fontSize="20" fill="#333" fontWeight="bold" textAnchor="middle">
+        Benefits of Odoo ERP Implementation
+      </text>
+      
+      {/* X Axis */}
+      <line x1="100" y1="360" x2="650" y2="360" stroke="#333" strokeWidth="2" />
+      <text x="375" y="385" fontFamily="sans-serif" fontSize="14" fill="#666" textAnchor="middle">
+        Percentage of Businesses Reporting Benefit
+      </text>
+      
+      {/* Y Axis */}
+      <line x1="100" y1="60" x2="100" y2="360" stroke="#333" strokeWidth="2" />
+      
+      {/* X Axis Labels */}
+      <text x="200" y="375" fontFamily="sans-serif" fontSize="12" fill="#666" textAnchor="middle">
+        25%
+      </text>
+      <text x="300" y="375" fontFamily="sans-serif" fontSize="12" fill="#666" textAnchor="middle">
+        50%
+      </text>
+      <text x="400" y="375" fontFamily="sans-serif" fontSize="12" fill="#666" textAnchor="middle">
+        75%
+      </text>
+      <text x="500" y="375" fontFamily="sans-serif" fontSize="12" fill="#666" textAnchor="middle">
+        90%
+      </text>
+      <text x="600" y="375" fontFamily="sans-serif" fontSize="12" fill="#666" textAnchor="middle">
+        100%
+      </text>
     </svg>
   );
 }
