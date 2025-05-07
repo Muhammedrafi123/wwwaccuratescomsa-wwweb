@@ -7,6 +7,9 @@ import { SEO } from "@/components/shared/SEO";
 import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useLanguage } from "@/contexts/LanguageContext";
+import PatternBackground from "@/assets/svg/PatternBackground";
+import OdooBenefitsChart from "@/assets/svg/OdooBenefitsChart";
+import OdooFeaturesDiagram from "@/assets/svg/OdooFeaturesDiagram";
 
 export default function BlogPost() {
   const [location] = useLocation();
@@ -37,7 +40,9 @@ export default function BlogPost() {
         {/* Hero section */}
         <section className="relative bg-[#0c2340] text-white py-20">
           <div className="absolute inset-0 bg-gradient-to-r from-[#0c2340]/90 to-[#0c2340]/70">
-            <div className="absolute inset-0 bg-[url('/src/assets/images/pattern.png')] opacity-10"></div>
+            <div className="absolute inset-0 opacity-10">
+              <PatternBackground className="w-full h-full text-white" />
+            </div>
           </div>
           <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-4xl mx-auto text-center">
@@ -115,9 +120,7 @@ export default function BlogPost() {
                   <div className="my-8">
                     <div className="bg-gray-50 border border-gray-200 rounded-lg p-6">
                       <h3 className="text-xl font-black text-[#000000] mb-4 text-center">Benefits of Odoo ERP Implementation</h3>
-                      <img 
-                        src="/src/assets/images/odoo-benefits-chart.png" 
-                        alt="Odoo ERP Benefits Chart" 
+                      <OdooBenefitsChart 
                         className="w-full max-w-md mx-auto rounded-lg shadow-sm"
                       />
                     </div>
@@ -139,9 +142,7 @@ export default function BlogPost() {
                   <div className="my-8">
                     <div className="bg-gray-50 border border-gray-200 rounded-lg p-6">
                       <h3 className="text-xl font-black text-[#000000] mb-4 text-center">Features of Odoo ERP System</h3>
-                      <img 
-                        src="/src/assets/images/odoo-features-diagram.png" 
-                        alt="Odoo ERP Features Diagram" 
+                      <OdooFeaturesDiagram 
                         className="w-full max-w-md mx-auto rounded-lg shadow-sm"
                       />
                     </div>
