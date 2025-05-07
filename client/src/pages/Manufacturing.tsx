@@ -47,10 +47,10 @@ export default function Manufacturing() {
           <div className="container mx-auto px-4">
             <div className="flex flex-col lg:flex-row items-center">
               <div className="lg:w-2/3 mb-10 lg:mb-0">
-                <h1 className="text-4xl md:text-5xl font-black text-black mb-6">
+                <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
                   Odoo Manufacturing Management
                 </h1>
-                <h2 className="text-xl md:text-2xl font-bold text-black mb-8">
+                <h2 className="text-xl md:text-2xl font-bold text-[#000000] mb-8">
                   Streamline, Plan, and Deliver with End-to-End Production
                 </h2>
                 <p className="text-neutral-200 mb-8 max-w-2xl">
@@ -72,7 +72,7 @@ export default function Manufacturing() {
         {/* Core Capabilities Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-black text-center mb-12">Core Capabilities of Odoo Manufacturing</h2>
+            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">Core Capabilities of Odoo Manufacturing</h2>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="bg-white p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition-shadow">
@@ -212,7 +212,7 @@ export default function Manufacturing() {
                 <div className="md:w-1/2 lg:pr-12 mb-8 md:mb-0">
                   <div className="flex items-center mb-4">
                     <StockControlIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-black">Stock Control</h3>
+                    <h3 className="text-2xl font-black text-[#000000]">Stock Control</h3>
                   </div>
                   <p className="text-gray-700 mb-6">
                     Monitor inventory levels in real-time and ensure you always have the right amount of raw materials for production. Odoo Manufacturing helps you:
@@ -262,7 +262,7 @@ export default function Manufacturing() {
                 <div className="md:w-1/2 lg:pl-12 mb-8 md:mb-0">
                   <div className="flex items-center mb-4">
                     <OrderTrackerIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-black">Manufacturing Orders</h3>
+                    <h3 className="text-2xl font-black text-[#000000]">Manufacturing Orders</h3>
                   </div>
                   <p className="text-gray-700 mb-6">
                     Create, schedule and track manufacturing orders through every stage of the production process with powerful tools that provide:
@@ -312,7 +312,7 @@ export default function Manufacturing() {
                 <div className="md:w-1/2 lg:pr-12 mb-8 md:mb-0">
                   <div className="flex items-center mb-4">
                     <MRPIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-black">Material Requirements Planning</h3>
+                    <h3 className="text-2xl font-black text-[#000000]">Material Requirements Planning</h3>
                   </div>
                   <p className="text-gray-700 mb-6">
                     Ensure you have the right materials at the right time with Odoo's powerful MRP system that:
@@ -362,7 +362,7 @@ export default function Manufacturing() {
                 <div className="md:w-1/2 lg:pl-12 mb-8 md:mb-0">
                   <div className="flex items-center mb-4">
                     <QualityControlIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-black">Quality Control & Assurance</h3>
+                    <h3 className="text-2xl font-black text-[#000000]">Quality Control & Assurance</h3>
                   </div>
                   <p className="text-gray-700 mb-6">
                     Maintain product quality and minimize defects with Odoo's quality management tools:
@@ -412,7 +412,7 @@ export default function Manufacturing() {
                 <div className="md:w-1/2 lg:pr-12 mb-8 md:mb-0">
                   <div className="flex items-center mb-4">
                     <ProductionAnalysisIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-black">Production Analysis Report</h3>
+                    <h3 className="text-2xl font-black text-[#000000]">Production Analysis Report</h3>
                   </div>
                   <p className="text-gray-700 mb-6">
                     Gain insights into your manufacturing performance with comprehensive reporting:
@@ -462,7 +462,7 @@ export default function Manufacturing() {
                 <div className="md:w-1/2 lg:pl-12 mb-8 md:mb-0">
                   <div className="flex items-center mb-4">
                     <MassOrderIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-black">Mass Order Processing</h3>
+                    <h3 className="text-2xl font-black text-[#000000]">Mass Order Processing</h3>
                   </div>
                   <p className="text-gray-700 mb-6">
                     Handle large production volumes efficiently with tools designed for high throughput operations:
@@ -511,11 +511,11 @@ export default function Manufacturing() {
         {/* Additional Advantages */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-black text-center mb-12">Additional Advantages</h2>
+            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">Additional Advantages</h2>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-semibold mb-4">Complete ERP Integration</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">Complete ERP Integration</h3>
                 <p className="text-gray-700">
                   Seamlessly connect manufacturing with accounting, sales, purchase, and other business functions for full operational visibility.
                 </p>
