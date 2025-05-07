@@ -59,7 +59,7 @@ export default function WhyChooseUs() {
     <section className="py-16 bg-gray-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4">
+          <h2 className="text-3xl font-black text-[#000000] mb-4">
             {language === 'en' 
               ? "Why Choose Saudi Arabia's Trusted Odoo Partner?" 
               : "لماذا تختار شريك أودو الموثوق به في المملكة العربية السعودية؟"}
@@ -80,7 +80,7 @@ export default function WhyChooseUs() {
                   <reason.icon className="h-5 w-5 text-primary" />
                 </div>
                 <div className={language === 'ar' ? 'text-right' : ''}>
-                  <h3 className="text-lg font-semibold mb-2">{reason.title}</h3>
+                  <h3 className="text-lg font-black text-[#000000] mb-2">{reason.title}</h3>
                   <p className="text-neutral-800">{reason.description}</p>
                 </div>
               </div>

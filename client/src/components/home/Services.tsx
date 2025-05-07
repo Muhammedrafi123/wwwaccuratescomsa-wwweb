@@ -66,7 +66,7 @@ export default function Services() {
     <section className="py-16 bg-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4">
+          <h2 className="text-3xl font-black text-[#000000] mb-4">
             {language === 'en' ? 'Odoo ERP Services in Saudi Arabia' : 'خدمات أودو ERP في المملكة العربية السعودية'}
           </h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
@@ -86,7 +86,7 @@ export default function Services() {
               <div className={`w-14 h-14 ${service.colorClass} rounded-full flex items-center justify-center mb-5`}>
                 <service.icon className="h-7 w-7" />
               </div>
-              <h3 className="text-xl font-semibold mb-3">{service.title}</h3>
+              <h3 className="text-xl font-black text-[#000000] mb-3">{service.title}</h3>
               <p className="text-neutral-800">{service.description}</p>
             </div>
           ))}

@@ -16,10 +16,10 @@ export default function Hero() {
       <div className="container mx-auto px-4 py-16 md:py-24">
         <div className="flex flex-col md:flex-row items-center">
           <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'md:order-2' : ''}`}>
-            <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-3">
+            <h1 className="text-3xl md:text-4xl lg:text-5xl font-black text-[#000000] leading-tight mb-3">
               {t('hero.title')}
             </h1>
-            <h2 className="text-xl md:text-2xl text-neutral-700 font-medium mb-6">
+            <h2 className="text-xl md:text-2xl text-[#000000] font-bold mb-6">
               {t('hero.subtitle')}
             </h2>
             <p className="text-lg mb-8 text-neutral-800">
