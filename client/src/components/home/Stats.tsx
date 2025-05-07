@@ -31,7 +31,7 @@ export default function Stats() {
     <section id="stats-section" className="py-16 bg-gradient-to-r from-secondary/10 to-primary/10">
       <div className="container mx-auto px-4">
         <div className="text-center mb-10">
-          <h2 className="text-3xl font-bold mb-4">
+          <h2 className="text-3xl font-black text-[#000000] mb-4">
             {language === 'en' ? "Certified Odoo Silver Partner" : "شريك أودو الفضي المعتمد"}
           </h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
@@ -43,7 +43,7 @@ export default function Stats() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           {stats.map((stat, index) => (
             <div key={index} className="text-center">
-              <div className={`text-4xl font-bold ${stat.color} mb-2`}>
+              <div className={`text-4xl font-black ${stat.color} mb-2`}>
                 {stat.value}
               </div>
               <p className="text-neutral-800">{stat.text}</p>

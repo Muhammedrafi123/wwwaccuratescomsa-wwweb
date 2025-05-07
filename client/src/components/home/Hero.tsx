@@ -19,7 +19,7 @@ export default function Hero() {
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-black text-[#000000] leading-tight mb-3">
               {t('hero.title')}
             </h1>
-            <h2 className="text-xl md:text-2xl text-[#000000] font-bold mb-6">
+            <h2 className="text-xl md:text-2xl text-[#000000] font-black mb-6">
               {t('hero.subtitle')}
             </h2>
             <p className="text-lg mb-8 text-neutral-800">
