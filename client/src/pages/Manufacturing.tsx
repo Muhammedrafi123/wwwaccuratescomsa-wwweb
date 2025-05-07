@@ -79,7 +79,7 @@ export default function Manufacturing() {
                 <div className="inline-flex p-4 rounded-full bg-teal-50 mb-4">
                   <DesignPlanIcon className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className="text-xl font-semibold mb-3">Design & Plan</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-3">Design & Plan</h3>
                 <ul className="text-left space-y-2">
                   <li className="flex items-start">
                     <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
@@ -104,7 +104,7 @@ export default function Manufacturing() {
                 <div className="inline-flex p-4 rounded-full bg-teal-50 mb-4">
                   <ManufactureIcon className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className="text-xl font-semibold mb-3">Manufacture</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-3">Manufacture</h3>
                 <ul className="text-left space-y-2">
                   <li className="flex items-start">
                     <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
@@ -129,7 +129,7 @@ export default function Manufacturing() {
                 <div className="inline-flex p-4 rounded-full bg-teal-50 mb-4">
                   <DistributeIcon className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className="text-xl font-semibold mb-3">Distribute</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-3">Distribute</h3>
                 <ul className="text-left space-y-2">
                   <li className="flex items-start">
                     <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
@@ -154,7 +154,7 @@ export default function Manufacturing() {
                 <div className="inline-flex p-4 rounded-full bg-teal-50 mb-4">
                   <OptimizeIcon className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className="text-xl font-semibold mb-3">Optimize Resources</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-3">Optimize Resources</h3>
                 <ul className="text-left space-y-2">
                   <li className="flex items-start">
                     <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
@@ -179,7 +179,7 @@ export default function Manufacturing() {
                 <div className="inline-flex p-4 rounded-full bg-teal-50 mb-4">
                   <QualityIcon className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className="text-xl font-semibold mb-3">Quality & Delivery</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-3">Quality & Delivery</h3>
                 <ul className="text-left space-y-2">
                   <li className="flex items-start">
                     <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
