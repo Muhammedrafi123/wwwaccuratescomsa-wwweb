@@ -48,7 +48,7 @@ export default function Header() {
             </Link>
             <div className="hidden sm:flex ml-4 bg-gradient-to-r from-secondary to-secondary/80 text-white text-sm font-semibold px-3 py-2 rounded-lg items-center">
               <span className="mr-1">Certified</span>
-              <span className="font-bold">Odoo</span>
+              <span className="font-black">Odoo</span>
               <span className="ml-1">Silver Partner</span>
             </div>
           </div>

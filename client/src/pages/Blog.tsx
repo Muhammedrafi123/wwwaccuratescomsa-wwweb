@@ -101,14 +101,14 @@ export default function Blog() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl font-bold mb-8">Odoo Insights Blog</h1>
+              <h1 className="text-4xl font-black text-[#000000] mb-8">Odoo Insights Blog</h1>
               <p className="text-lg mb-6">
                 Expert insights, implementation tips, and Odoo best practices from certified Odoo Silver Partners specializing in Saudi Arabia business requirements.
               </p>
               <div className="flex justify-center mb-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
                   <span className="mr-1 font-medium">Certified</span>
-                  <span className="font-bold text-xl mx-1">Odoo</span>
+                  <span className="font-black text-xl mx-1">Odoo</span>
                   <span className="ml-1 font-medium">Silver Partner</span>
                 </div>
               </div>
@@ -147,7 +147,7 @@ export default function Blog() {
                         <span>{post.readTime}</span>
                       </div>
                     </div>
-                    <h3 className="text-xl font-semibold mb-3 line-clamp-2">{post.title}</h3>
+                    <h3 className="text-xl font-black text-[#000000] mb-3 line-clamp-2">{post.title}</h3>
                     <div className="mb-2">
                       <span className="inline-block bg-primary/10 text-primary text-xs px-2 py-1 rounded-full">
                         {post.category}
@@ -165,7 +165,7 @@ export default function Blog() {
             {/* Empty state */}
             {filteredPosts.length === 0 && (
               <div className="text-center py-12">
-                <h3 className="text-xl font-semibold mb-2">No articles found</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-2">No articles found</h3>
                 <p className="text-gray-600">No articles found for the selected category. Please try another category.</p>
               </div>
             )}
@@ -184,7 +184,7 @@ export default function Blog() {
         {/* Newsletter subscription */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4 text-center max-w-2xl">
-            <h2 className="text-3xl font-bold mb-4">Subscribe to Our Odoo Newsletter</h2>
+            <h2 className="text-3xl font-black text-[#000000] mb-4">Subscribe to Our Odoo Newsletter</h2>
             <p className="text-neutral-800 mb-8">
               Stay updated with the latest Odoo ERP insights, ZATCA compliance updates, and Odoo implementation best practices from certified Odoo Silver Partners in Saudi Arabia.
             </p>
