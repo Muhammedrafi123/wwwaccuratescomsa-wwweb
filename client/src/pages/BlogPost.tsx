@@ -1,10 +1,24 @@
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
-import { Link } from "wouter";
-import { ArrowLeft, Calendar, Clock, Share2 } from "lucide-react";
+import { Card, CardContent } from "@/components/ui/card";
+import { 
+  Link 
+} from "wouter";
+import { 
+  ArrowLeft, 
+  Calendar, 
+  Clock, 
+  Share2, 
+  Mail, 
+  Linkedin, 
+  Twitter,
+  ChevronRight,
+  User
+} from "lucide-react";
 import PatternBackground from "@/assets/svg/PatternBackground";
 import OdooBenefitsChart from "@/assets/svg/OdooBenefitsChart";
 import OdooFeaturesDiagram from "@/assets/svg/OdooFeaturesDiagram";
+import OdooBlogBanner from "@/assets/svg/OdooBlogBanner";
 
 export default function BlogPost() {
   return (
@@ -27,18 +41,26 @@ export default function BlogPost() {
       />
       <main className="pb-8">
         {/* Hero Section */}
-        <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
-          <div className="absolute inset-0 opacity-10">
-            <PatternBackground className="w-full h-full" />
+        {/* Banner */}
+        <section className="relative">
+          <div className="w-full h-auto">
+            <OdooBlogBanner className="w-full" />
           </div>
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="max-w-5xl mx-auto">
+          <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
+            <div className="max-w-6xl mx-auto">
               <Link href="/blog">
-                <Button variant="outline" className="mb-4 rounded-full" size="sm">
+                <Button variant="secondary" className="mb-4 rounded-full" size="sm">
                   <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
                 </Button>
               </Link>
-              
+            </div>
+          </div>
+        </section>
+        
+        {/* Blog Header */}
+        <section className="py-8 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
               <div className="flex flex-wrap items-center gap-3 mb-3">
                 <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
                   Odoo Implementation
@@ -62,15 +84,80 @@ export default function BlogPost() {
                 Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia
               </h1>
               
-              <p className="text-xl text-gray-700 mb-2">
+              <p className="text-xl text-gray-700 mb-6">
                 Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners.
               </p>
               
-              <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center mt-2">
-                <span className="mr-1 font-black">Certified</span>
-                <span className="font-black text-xl mx-1">Odoo</span>
-                <span className="ml-1 font-black">Silver Partner</span>
+              {/* Author Info */}
+              <div className="flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg">
+                <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
+                  <User className="w-8 h-8 text-gray-500" />
+                </div>
+                <div>
+                  <h3 className="font-black text-lg">Mohammed Al-Faisal</h3>
+                  <p className="text-gray-600 text-sm mb-1">Odoo Implementation Specialist | Accurate Management Systems</p>
+                  <div className="flex items-center gap-2">
+                    <a href="#" className="text-gray-600 hover:text-primary">
+                      <Linkedin className="w-4 h-4" />
+                    </a>
+                    <a href="#" className="text-gray-600 hover:text-primary">
+                      <Twitter className="w-4 h-4" />
+                    </a>
+                    <a href="#" className="text-gray-600 hover:text-primary">
+                      <Mail className="w-4 h-4" />
+                    </a>
+                  </div>
+                </div>
               </div>
+              
+              <div className="flex justify-start mb-4">
+                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
+                  <span className="mr-1 font-black">Certified</span>
+                  <span className="font-black text-xl mx-1">Odoo</span>
+                  <span className="ml-1 font-black">Silver Partner</span>
+                </div>
+              </div>
+              
+              {/* Table of Contents */}
+              <Card className="mb-8">
+                <CardContent className="p-6">
+                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
+                  <ul className="space-y-2 text-gray-700">
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#introduction" className="hover:text-primary transition-colors">Introduction to Odoo ERP Implementation</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#planning" className="hover:text-primary transition-colors">Pre-Implementation Planning</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#modules" className="hover:text-primary transition-colors">Selecting the Right Odoo Modules</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#implementation" className="hover:text-primary transition-colors">Implementation Process</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#benefits" className="hover:text-primary transition-colors">Key Benefits of Odoo ERP Implementation</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#challenges" className="hover:text-primary transition-colors">Common Challenges and Solutions</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#best-practices" className="hover:text-primary transition-colors">Best Practices for Odoo Implementation</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#conclusion" className="hover:text-primary transition-colors">Conclusion</a>
+                    </li>
+                  </ul>
+                </CardContent>
+              </Card>
             </div>
           </div>
         </section>
@@ -79,12 +166,12 @@ export default function BlogPost() {
         <section className="py-8">
           <div className="container mx-auto px-4">
             <div className="max-w-5xl mx-auto prose prose-lg prose-h2:mt-8 prose-h2:mb-4">
-              <h2 className="font-black text-[#000000]">Introduction to Odoo ERP Implementation</h2>
+              <h2 id="introduction" className="font-black text-[#000000]">Introduction to Odoo ERP Implementation</h2>
               <p>
                 For businesses in Saudi Arabia looking to streamline operations, improve efficiency, and ensure compliance with local regulations like ZATCA e-invoicing, implementing an Odoo ERP system offers a comprehensive solution. As certified Odoo Silver Partners with extensive experience serving businesses across Dammam, Riyadh, and Jeddah, we've developed this guide to help you navigate the implementation process successfully.
               </p>
               
-              <h2 className="font-black text-[#000000]">Pre-Implementation Planning</h2>
+              <h2 id="planning" className="font-black text-[#000000]">Pre-Implementation Planning</h2>
               <p>
                 Before beginning your Odoo implementation journey, it's crucial to establish clear objectives and expectations. This includes:
               </p>
@@ -96,7 +183,7 @@ export default function BlogPost() {
                 <li>Creating a risk management plan to address potential challenges</li>
               </ul>
               
-              <h2 className="font-black text-[#000000]">Selecting the Right Odoo Modules for Saudi Businesses</h2>
+              <h2 id="modules" className="font-black text-[#000000]">Selecting the Right Odoo Modules for Saudi Businesses</h2>
               <p>
                 Odoo's modular architecture allows for customization based on your business needs. Key modules for Saudi businesses typically include:
               </p>
@@ -115,7 +202,7 @@ export default function BlogPost() {
                 <figcaption className="text-center text-sm text-gray-500 mt-2">Figure 1: Odoo ERP Core Modules and Integration Points for Saudi Businesses</figcaption>
               </figure>
               
-              <h2 className="font-black text-[#000000]">Implementation Process</h2>
+              <h2 id="implementation" className="font-black text-[#000000]">Implementation Process</h2>
               <p>
                 A successful Odoo implementation typically follows these key steps:
               </p>
@@ -155,7 +242,7 @@ export default function BlogPost() {
                 </li>
               </ol>
               
-              <h2 className="font-black text-[#000000]">Key Benefits of Odoo ERP Implementation</h2>
+              <h2 id="benefits" className="font-black text-[#000000]">Key Benefits of Odoo ERP Implementation</h2>
               <p>
                 Implementing Odoo ERP offers numerous benefits for Saudi businesses:
               </p>
@@ -165,7 +252,7 @@ export default function BlogPost() {
                 <figcaption className="text-center text-sm text-gray-500 mt-2">Figure 2: Key Benefits of Odoo ERP Implementation for Saudi Businesses</figcaption>
               </figure>
               
-              <h2 className="font-black text-[#000000]">Common Challenges and Solutions</h2>
+              <h2 id="challenges" className="font-black text-[#000000]">Common Challenges and Solutions</h2>
               <p>
                 While implementing Odoo ERP, businesses may encounter several challenges:
               </p>
@@ -201,7 +288,7 @@ export default function BlogPost() {
                 </tbody>
               </table>
               
-              <h2 className="font-black text-[#000000]">Best Practices for Odoo Implementation in Saudi Arabia</h2>
+              <h2 id="best-practices" className="font-black text-[#000000]">Best Practices for Odoo Implementation in Saudi Arabia</h2>
               <p>
                 Based on our experience implementing Odoo for Saudi businesses, we recommend the following best practices:
               </p>
