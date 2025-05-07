@@ -25,22 +25,22 @@ export default function BlogPost() {
         ]}
         ogType="article"
       />
-      <main className="pb-16">
+      <main className="pb-8">
         {/* Hero Section */}
-        <section className="relative py-20 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
+        <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
           <div className="absolute inset-0 opacity-10">
             <PatternBackground className="w-full h-full" />
           </div>
           <div className="container mx-auto px-4 relative z-10">
-            <div className="max-w-3xl mx-auto">
+            <div className="max-w-5xl mx-auto">
               <Link href="/blog">
-                <Button variant="outline" className="mb-6 rounded-full" size="sm">
+                <Button variant="outline" className="mb-4 rounded-full" size="sm">
                   <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
                 </Button>
               </Link>
               
-              <div className="flex items-center gap-4 mb-4">
-                <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-semibold">
+              <div className="flex flex-wrap items-center gap-3 mb-3">
+                <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
                   Odoo Implementation
                 </span>
                 <div className="flex items-center text-gray-500 text-sm">
@@ -51,29 +51,34 @@ export default function BlogPost() {
                   <Clock className="h-4 w-4 mr-1" />
                   <span>8 min read</span>
                 </div>
+                <div className="flex items-center ml-auto">
+                  <Button variant="outline" className="rounded-full" size="sm">
+                    <Share2 className="h-4 w-4 mr-2" /> Share
+                  </Button>
+                </div>
               </div>
               
-              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-6">
+              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
                 Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia
               </h1>
               
-              <p className="text-xl text-gray-700 mb-6">
+              <p className="text-xl text-gray-700 mb-2">
                 Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners.
               </p>
               
-              <div className="flex items-center gap-3 mt-6">
-                <Button variant="outline" className="rounded-full" size="sm">
-                  <Share2 className="h-4 w-4 mr-2" /> Share
-                </Button>
+              <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center mt-2">
+                <span className="mr-1 font-black">Certified</span>
+                <span className="font-black text-xl mx-1">Odoo</span>
+                <span className="ml-1 font-black">Silver Partner</span>
               </div>
             </div>
           </div>
         </section>
         
         {/* Blog Content */}
-        <section className="py-12">
+        <section className="py-8">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto prose prose-lg">
+            <div className="max-w-5xl mx-auto prose prose-lg prose-h2:mt-8 prose-h2:mb-4">
               <h2 className="font-black text-[#000000]">Introduction to Odoo ERP Implementation</h2>
               <p>
                 For businesses in Saudi Arabia looking to streamline operations, improve efficiency, and ensure compliance with local regulations like ZATCA e-invoicing, implementing an Odoo ERP system offers a comprehensive solution. As certified Odoo Silver Partners with extensive experience serving businesses across Dammam, Riyadh, and Jeddah, we've developed this guide to help you navigate the implementation process successfully.
@@ -230,21 +235,36 @@ export default function BlogPost() {
         </section>
         
         {/* Related Posts */}
-        <section className="py-12 bg-gray-50">
+        <section className="py-10 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto">
-              <h2 className="text-3xl font-black text-[#000000] mb-8 text-center">Related Articles</h2>
+            <div className="max-w-5xl mx-auto">
+              <h2 className="text-3xl font-black text-[#000000] mb-6 text-center">Related Articles</h2>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="bg-white p-6 rounded-lg shadow-md">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                  <span className="inline-block bg-primary/10 text-primary text-xs px-2 py-1 rounded-full mb-3">
+                    ZATCA Compliance
+                  </span>
                   <h3 className="text-xl font-black text-[#000000] mb-2">ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know</h3>
                   <p className="text-gray-600 mb-4">Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia.</p>
                   <Button variant="link" className="p-0 text-primary">Read More →</Button>
                 </div>
                 
-                <div className="bg-white p-6 rounded-lg shadow-md">
+                <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                  <span className="inline-block bg-primary/10 text-primary text-xs px-2 py-1 rounded-full mb-3">
+                    Odoo Customization
+                  </span>
                   <h3 className="text-xl font-black text-[#000000] mb-2">Customizing Odoo for Saudi Arabian Business Requirements</h3>
                   <p className="text-gray-600 mb-4">Learn how to tailor Odoo to meet specific business needs in Saudi Arabia.</p>
+                  <Button variant="link" className="p-0 text-primary">Read More →</Button>
+                </div>
+                
+                <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                  <span className="inline-block bg-primary/10 text-primary text-xs px-2 py-1 rounded-full mb-3">
+                    Odoo Modules
+                  </span>
+                  <h3 className="text-xl font-black text-[#000000] mb-2">Essential Odoo Modules for Saudi Businesses</h3>
+                  <p className="text-gray-600 mb-4">Selecting the right modules is critical for business success in Saudi Arabia.</p>
                   <Button variant="link" className="p-0 text-primary">Read More →</Button>
                 </div>
               </div>
@@ -253,15 +273,17 @@ export default function BlogPost() {
         </section>
         
         {/* CTA Section */}
-        <section className="py-16 bg-primary text-white">
-          <div className="container mx-auto px-4 text-center">
-            <div className="max-w-3xl mx-auto">
-              <h2 className="text-3xl font-black mb-6">Ready to Implement Odoo for Your Business?</h2>
-              <p className="text-xl mb-8">
-                Contact our team of certified Odoo experts to discuss your specific requirements and how we can help streamline your operations.
-              </p>
-              <div className="flex justify-center">
-                <Button variant="secondary" size="lg" className="rounded-full font-semibold">
+        <section className="py-12 bg-primary text-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+              <div className="md:w-2/3">
+                <h2 className="text-3xl font-black mb-4">Ready to Implement Odoo for Your Business?</h2>
+                <p className="text-xl">
+                  Contact our team of certified Odoo experts in Saudi Arabia to discuss your specific requirements and how we can help streamline your operations with tailored ERP solutions.
+                </p>
+              </div>
+              <div className="md:w-1/3 flex justify-center md:justify-end">
+                <Button variant="secondary" size="lg" className="rounded-full font-black px-8 py-6 text-lg hover:bg-white hover:text-primary transition-colors">
                   Schedule a Consultation
                 </Button>
               </div>
