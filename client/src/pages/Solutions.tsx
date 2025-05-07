@@ -37,9 +37,9 @@ export default function Solutions() {
               </p>
               <div className="flex justify-center mb-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-medium">Certified</span>
+                  <span className="mr-1 font-black">Certified</span>
                   <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-medium">Silver Partner</span>
+                  <span className="ml-1 font-black">Silver Partner</span>
                 </div>
               </div>
               
@@ -172,7 +172,7 @@ export default function Solutions() {
                     </ul>
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold mb-4">What You Get:</h3>
+                    <h3 className="text-xl font-black text-[#000000] mb-4">What You Get:</h3>
                     <ul className="space-y-2">
                       <li className="flex items-center">
                         <CheckIcon className="h-5 w-5 text-secondary mr-2" />
@@ -198,40 +198,40 @@ export default function Solutions() {
                   </div>
                 </div>
                 
-                <h3 className="text-xl font-semibold mb-4">Key Features:</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">Key Features:</h3>
                 <ul className="space-y-3">
                   <li className="flex items-start">
                     <CheckIcon className="h-5 w-5 text-secondary mr-2 mt-0.5" />
                     <div>
-                      <span className="font-medium">Mobilization & Demobilization:</span>
+                      <span className="font-black">Mobilization & Demobilization:</span>
                       <span> Streamline mobilization and demobilization processes effectively.</span>
                     </div>
                   </li>
                   <li className="flex items-start">
                     <CheckIcon className="h-5 w-5 text-secondary mr-2 mt-0.5" />
                     <div>
-                      <span className="font-medium">Checklist Validation:</span>
+                      <span className="font-black">Checklist Validation:</span>
                       <span> Ensure accuracy and compliance through checklist validation.</span>
                     </div>
                   </li>
                   <li className="flex items-start">
                     <CheckIcon className="h-5 w-5 text-secondary mr-2 mt-0.5" />
                     <div>
-                      <span className="font-medium">Invoice Automation:</span>
+                      <span className="font-black">Invoice Automation:</span>
                       <span> Effortlessly streamline your invoicing processes with automation.</span>
                     </div>
                   </li>
                   <li className="flex items-start">
                     <CheckIcon className="h-5 w-5 text-secondary mr-2 mt-0.5" />
                     <div>
-                      <span className="font-medium">Timesheet Generation:</span>
+                      <span className="font-black">Timesheet Generation:</span>
                       <span> Efficient timesheet generation for better workforce management.</span>
                     </div>
                   </li>
                   <li className="flex items-start">
                     <CheckIcon className="h-5 w-5 text-secondary mr-2 mt-0.5" />
                     <div>
-                      <span className="font-medium">Certificate Expiry Reminders:</span>
+                      <span className="font-black">Certificate Expiry Reminders:</span>
                       <span> Stay ahead of certificate expirations with timely reminders.</span>
                     </div>
                   </li>
