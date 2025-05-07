@@ -522,35 +522,35 @@ export default function Manufacturing() {
               </div>
               
               <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-semibold mb-4">Saudi Localization</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">Saudi Localization</h3>
                 <p className="text-gray-700">
                   Fully localized for Saudi requirements including Arabic language support, ZATCA compliance, and local business processes.
                 </p>
               </div>
               
               <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-semibold mb-4">IoT Ready</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">IoT Ready</h3>
                 <p className="text-gray-700">
                   Connect manufacturing equipment directly to Odoo for real-time monitoring, automated data collection, and predictive maintenance.
                 </p>
               </div>
               
               <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-semibold mb-4">Mobile Accessibility</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">Mobile Accessibility</h3>
                 <p className="text-gray-700">
                   Access manufacturing data from anywhere with mobile apps that enable floor workers to update production status in real-time.
                 </p>
               </div>
               
               <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-semibold mb-4">Advanced Security</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">Advanced Security</h3>
                 <p className="text-gray-700">
                   Protect your manufacturing data with role-based access controls and comprehensive security protocols.
                 </p>
               </div>
               
               <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-semibold mb-4">Customizable Workflows</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">Customizable Workflows</h3>
                 <p className="text-gray-700">
                   Adapt Odoo Manufacturing to your specific processes with custom workflows, automation rules, and approval processes.
                 </p>
