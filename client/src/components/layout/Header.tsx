@@ -46,7 +46,7 @@ export default function Header() {
             <Link href="/" className="flex items-center">
               <img src={accurateLogo} alt="Accurate Logo" className="h-24 w-auto -my-3" />
             </Link>
-            <div className="hidden sm:flex ml-4 bg-gradient-to-r from-secondary to-secondary/80 text-white text-sm font-semibold px-3 py-2 rounded-lg items-center">
+            <div className="hidden sm:flex ml-4 bg-gradient-to-r from-secondary to-secondary/80 text-white text-sm font-black px-3 py-2 rounded-lg items-center">
               <span className="mr-1">Certified</span>
               <span className="font-black">Odoo</span>
               <span className="ml-1">Silver Partner</span>
@@ -58,7 +58,7 @@ export default function Header() {
               {navItems.map((item) => (
                 item.href === "/solutions" ? (
                   <DropdownMenu key={item.href}>
-                    <DropdownMenuTrigger className={`flex items-center text-xs font-medium uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                    <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
                       isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
                     }`}>
                       {item.label}
@@ -91,7 +91,7 @@ export default function Header() {
                   <Link 
                     key={item.href} 
                     href={item.href}
-                    className={`text-xs font-medium uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                    className={`text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
                       isActive(item.href)
                         ? "text-primary"
                         : "text-neutral-800 hover:text-primary"
@@ -124,7 +124,7 @@ export default function Header() {
               <div className="flex items-center justify-between mb-8">
                 <div className="flex items-center">
                   <img src={accurateLogo} alt="Accurate Logo" className="h-16 w-auto -my-2" />
-                  <div className="flex ml-3 bg-gradient-to-r from-secondary to-secondary/80 text-white text-sm font-semibold px-3 py-2 rounded-lg items-center">
+                  <div className="flex ml-3 bg-gradient-to-r from-secondary to-secondary/80 text-white text-sm font-black px-3 py-2 rounded-lg items-center">
                     <span className="mr-1">Certified</span>
                     <span className="font-black">Odoo</span>
                     <span className="ml-1">Silver Partner</span>
@@ -140,7 +140,7 @@ export default function Header() {
                     <div key={item.href} className="space-y-3">
                       <Link
                         href={item.href}
-                        className={`text-lg font-medium transition-colors ${
+                        className={`text-lg font-black transition-colors ${
                           isActive(item.href)
                             ? "text-primary"
                             : "text-neutral-800 hover:text-primary"
@@ -152,21 +152,21 @@ export default function Header() {
                       <div className="pl-4 space-y-3 border-l-2 border-gray-200">
                         <Link
                           href="/solutions/manufacturing"
-                          className="block text-base text-neutral-600 hover:text-primary"
+                          className="block text-base font-bold text-neutral-600 hover:text-primary"
                           onClick={() => setMobileMenuOpen(false)}
                         >
                           Manufacturing
                         </Link>
                         <Link
                           href="/solutions#zatca"
-                          className="block text-base text-neutral-600 hover:text-primary"
+                          className="block text-base font-bold text-neutral-600 hover:text-primary"
                           onClick={() => setMobileMenuOpen(false)}
                         >
                           ZATCA E-Invoicing
                         </Link>
                         <Link
                           href="/solutions#rental"
-                          className="block text-base text-neutral-600 hover:text-primary"
+                          className="block text-base font-bold text-neutral-600 hover:text-primary"
                           onClick={() => setMobileMenuOpen(false)}
                         >
                           Equipment Rental
@@ -177,7 +177,7 @@ export default function Header() {
                     <Link
                       key={item.href}
                       href={item.href}
-                      className={`text-lg font-medium transition-colors ${
+                      className={`text-lg font-black transition-colors ${
                         isActive(item.href)
                           ? "text-primary"
                           : "text-neutral-800 hover:text-primary"
