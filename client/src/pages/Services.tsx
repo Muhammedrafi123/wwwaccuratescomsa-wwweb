@@ -88,7 +88,7 @@ export default function Services() {
               <div className="flex justify-center mb-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
                   <span className="mr-1 font-medium">Certified</span>
-                  <span className="font-bold text-xl mx-1">Odoo</span>
+                  <span className="font-black text-xl mx-1">Odoo</span>
                   <span className="ml-1 font-medium">Silver Partner</span>
                 </div>
               </div>

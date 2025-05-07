@@ -50,7 +50,7 @@ export default function Manufacturing() {
                 <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
                   Odoo Manufacturing Management
                 </h1>
-                <h2 className="text-xl md:text-2xl font-bold text-[#000000] mb-8">
+                <h2 className="text-xl md:text-2xl font-black text-[#000000] mb-8">
                   Streamline, Plan, and Deliver with End-to-End Production
                 </h2>
                 <p className="text-neutral-200 mb-8 max-w-2xl">

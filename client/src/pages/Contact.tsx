@@ -156,7 +156,7 @@ export default function Contact() {
 
               <div className="lg:w-2/3">
                 <div className="bg-white rounded-xl shadow-md p-8">
-                  <h2 className="text-2xl font-bold mb-4">Contact Your Odoo Experts</h2>
+                  <h2 className="text-2xl font-black text-[#000000] mb-4">Contact Your Odoo Experts</h2>
                   <p className="mb-6 text-neutral-700">Our certified Odoo consultants are ready to help with your ERP implementation, customization, or ZATCA compliance needs.</p>
                   <Form {...form}>
                     <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
