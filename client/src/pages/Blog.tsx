@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import BlobShape from "@/assets/svg/BlobShape";
 import { CalendarIcon, Clock, ArrowRight } from "lucide-react";
+import { Link } from "wouter";
 import { SEO } from "@/components/shared/SEO";
 
 // Sample blog posts structure - in production this would come from an API
@@ -107,9 +108,9 @@ export default function Blog() {
               </p>
               <div className="flex justify-center mb-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-medium">Certified</span>
+                  <span className="mr-1 font-black">Certified</span>
                   <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-medium">Silver Partner</span>
+                  <span className="ml-1 font-black">Silver Partner</span>
                 </div>
               </div>
             </div>
@@ -154,8 +155,10 @@ export default function Blog() {
                       </span>
                     </div>
                     <p className="text-gray-600 mb-4 line-clamp-3">{post.excerpt}</p>
-                    <Button variant="link" className="p-0 text-primary flex items-center">
-                      Read More <ArrowRight className="ml-1 h-4 w-4" />
+                    <Button variant="link" className="p-0 text-primary flex items-center" asChild>
+                      <Link href={`/blog/${post.id}`}>
+                        Read More <ArrowRight className="ml-1 h-4 w-4" />
+                      </Link>
                     </Button>
                   </CardContent>
                 </Card>
