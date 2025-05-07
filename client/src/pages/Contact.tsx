@@ -83,14 +83,14 @@ export default function Contact() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl font-bold mb-8">Contact Your Odoo Partner in Saudi Arabia</h1>
+              <h1 className="text-4xl font-black text-[#000000] mb-8">Contact Your Odoo Partner in Saudi Arabia</h1>
               <p className="text-lg mb-6">
                 We'd love to hear from you. As a Certified Odoo Silver Partner, our team of Odoo specialists is ready to discuss how we can help your business grow with tailored Odoo ERP solutions.
               </p>
               <div className="flex justify-center mb-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
                   <span className="mr-1 font-medium">Certified</span>
-                  <span className="font-bold text-xl mx-1">Odoo</span>
+                  <span className="font-black text-xl mx-1">Odoo</span>
                   <span className="ml-1 font-medium">Silver Partner</span>
                 </div>
               </div>
@@ -102,7 +102,7 @@ export default function Contact() {
           <div className="container mx-auto px-4">
             <div className="flex flex-col lg:flex-row gap-12">
               <div className="lg:w-1/3">
-                <h2 className="text-2xl font-bold mb-6">Get In Touch</h2>
+                <h2 className="text-2xl font-black text-[#000000] mb-6">Get In Touch</h2>
                 <div className="space-y-6">
                   <div className="flex items-start">
                     <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-4 flex-shrink-0">
@@ -140,7 +140,7 @@ export default function Contact() {
                 </div>
 
                 <div className="mt-12">
-                  <h2 className="text-2xl font-bold mb-6">Working Hours</h2>
+                  <h2 className="text-2xl font-black text-[#000000] mb-6">Working Hours</h2>
                   <ul className="space-y-3">
                     <li className="flex justify-between">
                       <span className="font-medium">Sunday - Thursday:</span>

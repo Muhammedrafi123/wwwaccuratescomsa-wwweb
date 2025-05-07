@@ -34,7 +34,7 @@ export default function About() {
               <div className="flex justify-center my-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
                   <span className="mr-1 font-medium">Certified</span>
-                  <span className="font-bold text-xl mx-1">Odoo</span>
+                  <span className="font-black text-xl mx-1">Odoo</span>
                   <span className="ml-1 font-medium">Silver Partner</span>
                 </div>
               </div>
@@ -46,14 +46,14 @@ export default function About() {
           <div className="container mx-auto px-4">
             <div className="grid md:grid-cols-2 gap-10">
               <div className="bg-white p-8 rounded-xl shadow-md">
-                <h2 className="text-2xl font-black mb-4 text-primary">Our Mission</h2>
+                <h2 className="text-2xl font-black text-[#000000] mb-4">Our Mission</h2>
                 <p className="mb-4">
                   At Accurate Management System, our mission is to empower businesses by providing them with the tools they need to grow, adapt, and succeed. We specialize in offering customized management solutions that are designed to streamline business processes and maximize productivity.
                 </p>
               </div>
 
               <div className="bg-white p-8 rounded-xl shadow-md">
-                <h2 className="text-2xl font-black mb-4 text-secondary">Our Vision</h2>
+                <h2 className="text-2xl font-black text-[#000000] mb-4">Our Vision</h2>
                 <p className="mb-4">
                   Our vision is to be the leading management system partner for businesses across Saudi Arabia. We believe in creating software solutions that not only simplify day-to-day operations but also foster innovation and growth.
                 </p>
