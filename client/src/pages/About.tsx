@@ -27,7 +27,7 @@ export default function About() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <h1 className="text-4xl font-bold text-center mb-8">Your Trusted Odoo Silver Partner in Saudi Arabia</h1>
+              <h1 className="text-4xl font-black text-[#000000] text-center mb-8">Your Trusted Odoo Silver Partner in Saudi Arabia</h1>
               <p className="text-lg mb-6">
                 Welcome to Accurate Management System, a Certified Odoo Silver Partner serving businesses across Saudi Arabia from our offices in Dammam, Riyadh, and Jeddah. With over 12 years of specialized Odoo ERP experience, we've successfully implemented 100+ Odoo solutions for Saudi businesses of all sizes.
               </p>
@@ -46,14 +46,14 @@ export default function About() {
           <div className="container mx-auto px-4">
             <div className="grid md:grid-cols-2 gap-10">
               <div className="bg-white p-8 rounded-xl shadow-md">
-                <h2 className="text-2xl font-bold mb-4 text-primary">Our Mission</h2>
+                <h2 className="text-2xl font-black mb-4 text-primary">Our Mission</h2>
                 <p className="mb-4">
                   At Accurate Management System, our mission is to empower businesses by providing them with the tools they need to grow, adapt, and succeed. We specialize in offering customized management solutions that are designed to streamline business processes and maximize productivity.
                 </p>
               </div>
 
               <div className="bg-white p-8 rounded-xl shadow-md">
-                <h2 className="text-2xl font-bold mb-4 text-secondary">Our Vision</h2>
+                <h2 className="text-2xl font-black mb-4 text-secondary">Our Vision</h2>
                 <p className="mb-4">
                   Our vision is to be the leading management system partner for businesses across Saudi Arabia. We believe in creating software solutions that not only simplify day-to-day operations but also foster innovation and growth.
                 </p>
@@ -64,22 +64,22 @@ export default function About() {
 
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-bold text-center mb-12">Our Odoo Services in Saudi Arabia</h2>
+            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">Our Odoo Services in Saudi Arabia</h2>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <h3 className="text-xl font-semibold mb-4">Odoo ERP Consulting</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">Odoo ERP Consulting</h3>
                 <p>
                   Our certified Odoo consultants work with you to assess your business needs, recommend the right Odoo modules, and guide you through the entire implementation process with Saudi-specific customizations.
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <h3 className="text-xl font-semibold mb-4">Odoo ZATCA Integration</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">Odoo ZATCA Integration</h3>
                 <p>
                   We provide fully ZATCA-compliant Odoo customization services, ensuring that your e-invoicing system meets all Saudi tax authority requirements with proper QR codes and XML validation.
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <h3 className="text-xl font-semibold mb-4">Arabic Odoo Support</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">Arabic Odoo Support</h3>
                 <p>
                   We offer bilingual (Arabic/English) Odoo training and ongoing technical support from our local offices in Dammam, Riyadh, and Jeddah, ensuring your team gets maximum value from your Odoo implementation.
                 </p>
@@ -90,14 +90,14 @@ export default function About() {
 
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-bold text-center mb-12">Our Odoo Partnership Commitment</h2>
+            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">Our Odoo Partnership Commitment</h2>
             <div className="grid md:grid-cols-3 gap-8">
               <div className="flex items-start">
                 <div className="mr-4 bg-green-100 p-3 rounded-full">
                   <CheckIcon className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">Official Odoo Expertise</h3>
+                  <h3 className="text-xl font-black text-[#000000] mb-2">Official Odoo Expertise</h3>
                   <p>
                     As a Certified Odoo Silver Partner, we maintain the highest levels of technical certification and ongoing training directly from Odoo to deliver superior implementations.
                   </p>
