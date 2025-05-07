@@ -19,13 +19,13 @@ export default function Footer() {
               {language === 'en' ? (
                 <>
                   <span className="mr-1">Certified</span>
-                  <span className="font-bold">Odoo</span>
+                  <span className="font-black">Odoo</span>
                   <span className="ml-1">Silver Partner</span>
                 </>
               ) : (
                 <>
                   <span className="ml-1">شريك</span>
-                  <span className="font-bold mx-1">أودو</span>
+                  <span className="font-black mx-1">أودو</span>
                   <span className="mr-1">الفضي المعتمد</span>
                 </>
               )}
@@ -59,7 +59,7 @@ export default function Footer() {
           </div>
           
           <div className={language === 'ar' ? 'text-right' : ''}>
-            <h3 className="text-xl font-bold mb-4">
+            <h3 className="text-xl font-black text-white mb-4">
               {language === 'en' ? 'Quick Links' : 'روابط سريعة'}
             </h3>
             <ul className="space-y-2">
@@ -85,7 +85,7 @@ export default function Footer() {
           </div>
           
           <div className={language === 'ar' ? 'text-right' : ''}>
-            <h3 className="text-xl font-bold mb-4">
+            <h3 className="text-xl font-black text-white mb-4">
               {language === 'en' ? 'Odoo Services' : 'خدمات أودو'}
             </h3>
             <ul className="space-y-2">
@@ -108,7 +108,7 @@ export default function Footer() {
           </div>
           
           <div className={language === 'ar' ? 'text-right' : ''}>
-            <h3 className="text-xl font-bold mb-4">
+            <h3 className="text-xl font-black text-white mb-4">
               {language === 'en' ? 'Contact Us' : 'اتصل بنا'}
             </h3>
             <ul className="space-y-3">
@@ -164,13 +164,13 @@ export default function Footer() {
             <p className="text-neutral-400 text-sm">
               {language === 'en' ? (
                 <>
-                  Certified <span className="text-purple-400 font-medium">Odoo</span> Silver Partner in Saudi Arabia 
+                  Certified <span className="text-purple-400 font-black">Odoo</span> Silver Partner in Saudi Arabia 
                   <span className="px-2">•</span> 
                   ZATCA-Compliant E-Invoicing Solutions
                 </>
               ) : (
                 <>
-                  شريك <span className="text-purple-400 font-medium">أودو</span> الفضي المعتمد في المملكة العربية السعودية
+                  شريك <span className="text-purple-400 font-black">أودو</span> الفضي المعتمد في المملكة العربية السعودية
                   <span className="px-2">•</span> 
                   حلول الفوترة الإلكترونية المتوافقة مع هيئة الزكاة والضريبة والجمارك
                 </>
