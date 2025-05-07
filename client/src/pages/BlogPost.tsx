@@ -302,7 +302,7 @@ export default function BlogPost() {
                 <li>Regularly review and refine your Odoo implementation to adapt to changing business needs</li>
               </ul>
               
-              <h2 className="font-black text-[#000000]">Conclusion</h2>
+              <h2 id="conclusion" className="font-black text-[#000000]">Conclusion</h2>
               <p>
                 Implementing Odoo ERP can significantly transform business operations for Saudi companies, providing integrated solutions for managing everything from sales and inventory to accounting and manufacturing. By following the steps outlined in this guide and partnering with experienced Odoo specialists, businesses can ensure a smooth implementation process and maximize the benefits of their ERP system.
               </p>
