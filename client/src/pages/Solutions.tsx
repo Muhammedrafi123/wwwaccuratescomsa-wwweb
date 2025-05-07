@@ -38,7 +38,7 @@ export default function Solutions() {
               <div className="flex justify-center mb-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
                   <span className="mr-1 font-medium">Certified</span>
-                  <span className="font-bold text-xl mx-1">Odoo</span>
+                  <span className="font-black text-xl mx-1">Odoo</span>
                   <span className="ml-1 font-medium">Silver Partner</span>
                 </div>
               </div>
@@ -96,14 +96,14 @@ export default function Solutions() {
                   Ensure your business meets all regulatory requirements with our Odoo-based ZATCA e-Invoicing solution. Built by Certified Odoo Silver Partners, our solution is fully compliant with Phase II of ZATCA regulations, designed to simplify your invoicing process and ensure seamless tax compliance for businesses across Saudi Arabia.
                 </p>
                 
-                <h3 className="text-xl font-semibold mb-4">Key Features:</h3>
+                <h3 className="text-xl font-black text-[#000000] mb-4">Key Features:</h3>
                 <ul className="space-y-4 mb-8">
                   <li className="flex items-start">
                     <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
                       <CheckIcon className="h-4 w-4 text-primary" />
                     </div>
                     <div>
-                      <h4 className="font-semibold">Seamless Integration</h4>
+                      <h4 className="font-black">Seamless Integration</h4>
                       <p>Integrate seamlessly with your existing ERP or POS systems, reducing disruption and ensuring quick adoption.</p>
                     </div>
                   </li>
@@ -112,7 +112,7 @@ export default function Solutions() {
                       <CheckIcon className="h-4 w-4 text-primary" />
                     </div>
                     <div>
-                      <h4 className="font-semibold">Saudi Cloud Hosting</h4>
+                      <h4 className="font-black">Saudi Cloud Hosting</h4>
                       <p>Enjoy peace of mind knowing your e-invoice data is stored securely on cloud servers located in Saudi Arabia.</p>
                     </div>
                   </li>
@@ -121,7 +121,7 @@ export default function Solutions() {
                       <CheckIcon className="h-4 w-4 text-primary" />
                     </div>
                     <div>
-                      <h4 className="font-semibold">QR Code Generation</h4>
+                      <h4 className="font-black">QR Code Generation</h4>
                       <p>Automatically generate compliant QR codes for all your invoices as required by ZATCA regulations.</p>
                     </div>
                   </li>
@@ -130,7 +130,7 @@ export default function Solutions() {
                       <CheckIcon className="h-4 w-4 text-primary" />
                     </div>
                     <div>
-                      <h4 className="font-semibold">XML Invoice Compliance</h4>
+                      <h4 className="font-black">XML Invoice Compliance</h4>
                       <p>Generate and store XML format invoices that fully comply with ZATCA technical specifications.</p>
                     </div>
                   </li>
@@ -151,7 +151,7 @@ export default function Solutions() {
                 
                 <div className="grid md:grid-cols-2 gap-8 mb-8">
                   <div>
-                    <h3 className="text-xl font-semibold mb-4">Odoo Advantages:</h3>
+                    <h3 className="text-xl font-black text-[#000000] mb-4">Odoo Advantages:</h3>
                     <ul className="space-y-2">
                       <li className="flex items-center">
                         <CheckIcon className="h-5 w-5 text-secondary mr-2" />
