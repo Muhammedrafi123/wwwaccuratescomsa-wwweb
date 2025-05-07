@@ -65,7 +65,7 @@ export default function Testimonials() {
     <section className="py-16 bg-gray-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4">
+          <h2 className="text-3xl font-black text-[#000000] mb-4">
             {language === 'en' 
               ? "What Our Clients Say About Our Odoo Services" 
               : "ماذا يقول عملاؤنا عن خدمات أودو لدينا"}
@@ -91,7 +91,7 @@ export default function Testimonials() {
                 "{language === 'en' ? testimonialData[activeIndex].quote : testimonialData[activeIndex].quoteAr}"
               </p>
               <div className="flex flex-col">
-                <p className="font-semibold text-lg">{testimonialData[activeIndex].name}</p>
+                <p className="font-black text-lg text-[#000000]">{testimonialData[activeIndex].name}</p>
                 <p className="text-neutral-600">
                   {language === 'en' ? testimonialData[activeIndex].title : testimonialData[activeIndex].titleAr}
                 </p>

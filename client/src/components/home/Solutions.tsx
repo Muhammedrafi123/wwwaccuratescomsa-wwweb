@@ -10,7 +10,7 @@ export default function Solutions() {
     <section className="py-16 bg-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold mb-4">
+          <h2 className="text-3xl font-black text-[#000000] mb-4">
             {language === 'en' 
               ? "Specialized Odoo Solutions for Saudi Arabia" 
               : "حلول أودو متخصصة للمملكة العربية السعودية"}
@@ -26,7 +26,7 @@ export default function Solutions() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="gradient-primary text-white p-6">
-              <h3 className="text-2xl font-bold mb-2">
+              <h3 className="text-2xl font-black mb-2">
                 {language === 'en' 
                   ? "Odoo ZATCA E-Invoicing Solution" 
                   : "حل الفوترة الإلكترونية المتوافق مع هيئة الزكاة والضريبة والجمارك"}
@@ -105,7 +105,7 @@ export default function Solutions() {
           
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="bg-gradient-to-r from-secondary to-blue-500 text-white p-6">
-              <h3 className="text-2xl font-bold mb-2">
+              <h3 className="text-2xl font-black mb-2">
                 {language === 'en' 
                   ? "Odoo Equipment Rental Management" 
                   : "إدارة تأجير المعدات بنظام أودو"}
@@ -133,7 +133,7 @@ export default function Solutions() {
               </div>
 
               <div className="mb-5">
-                <h4 className={`font-semibold mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h4 className={`font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'en' ? "Odoo Advantages:" : "مزايا أودو:"}
                 </h4>
                 <ul className="grid grid-cols-2 gap-2">
@@ -157,7 +157,7 @@ export default function Solutions() {
               </div>
               
               <div className="mb-5">
-                <h4 className={`font-semibold mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h4 className={`font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'en' ? "Key Features:" : "الميزات الرئيسية:"}
                 </h4>
                 <ul className="space-y-2">

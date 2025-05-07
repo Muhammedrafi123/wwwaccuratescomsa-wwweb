@@ -8,7 +8,7 @@ export default function CallToAction() {
   return (
     <section className="py-16 gradient-primary text-white">
       <div className="container mx-auto px-4 text-center">
-        <h2 className="text-3xl font-bold mb-4">
+        <h2 className="text-3xl font-black mb-4">
           {language === 'en' 
             ? "Ready to Transform Your Business with Odoo?" 
             : "هل أنت مستعد لتحويل عملك مع أودو؟"}
