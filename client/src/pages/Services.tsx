@@ -115,7 +115,7 @@ export default function Services() {
                   <div>
                     <h2 className="text-2xl font-black text-[#000000] mb-4 text-center md:text-left">{service.title}</h2>
                     <p className="mb-4">{service.description}</p>
-                    {(service.id === "consultation" || service.id === "gap-analysis" || service.id === "customization" || service.id === "implementation" || service.id === "migration") && (
+                    {(service.id === "consultation" || service.id === "gap-analysis" || service.id === "customization" || service.id === "implementation" || service.id === "migration" || service.id === "training") && (
                       <div className="mt-4">
                         <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
                           <Link href={`/services/${
@@ -123,7 +123,8 @@ export default function Services() {
                             service.id === "gap-analysis" ? "odoo-gap-analysis" : 
                             service.id === "customization" ? "odoo-customization" :
                             service.id === "implementation" ? "odoo-implementation" :
-                            "odoo-migration"
+                            service.id === "migration" ? "odoo-migration" :
+                            "odoo-training-support"
                           }`}>Learn More</Link>
                         </Button>
                       </div>
