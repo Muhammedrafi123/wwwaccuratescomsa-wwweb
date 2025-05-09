@@ -1,0 +1,369 @@
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { SEO } from "@/components/shared/SEO";
+import { CheckIcon } from "lucide-react";
+
+export default function OdooGapAnalysis() {
+  return (
+    <>
+      <SEO 
+        title="Odoo Gap Analysis | Accurate - Certified Odoo Partner"
+        description="Identify the gaps between your business requirements and Odoo's capabilities with our comprehensive gap analysis service."
+        keywords={["Odoo Gap Analysis", "ERP Requirements Analysis", "Business Process Evaluation", "Odoo Customization"]}
+      />
+      
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+        <div className="container mx-auto px-4 py-16 md:py-24">
+          <div className="flex flex-col md:flex-row md:justify-between md:items-center">
+            <div className="md:w-1/2 mb-10 md:mb-0">
+              <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
+                CERTIFIED ODOO SILVER PARTNER
+              </span>
+              <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
+                Odoo Gap Analysis
+              </h1>
+              <p className="text-lg mb-6 max-w-xl">
+                Align your business requirements with the right Odoo solutions through our detailed gap analysis and implementation planning.
+              </p>
+              <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
+                <Link href="#process">Explore Process</Link>
+              </Button>
+            </div>
+            <div className="md:w-1/2 flex justify-center">
+              <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
+                <h3 className="text-xl font-bold mb-3">Bridging Business Needs and ERP Solutions</h3>
+                <p className="mb-6">
+                  Odoo Gap Analysis is the process of evaluating a business's current workflows and comparing them with Odoo's capabilities to identify discrepancies. This helps create an implementation strategy, reduce risks, and maximize the efficiency of your Odoo solution.
+                </p>
+                <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
+                  <Link href="/contact">Request Gap Analysis</Link>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Key Elements Section */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
+            Key Elements of Odoo Gap Analysis
+          </h2>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* Element 1 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary font-bold text-xl">
+                    1
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">Current Business Processes Evaluation</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      An assessment of existing business processes, workflows, and systems is conducted to understand the current situation, challenges, and identify the foundation for comparison with Odoo's capabilities.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Element 2 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary font-bold text-xl">
+                    2
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">Defining Customization Needs</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      Based on the identified gaps, a plan is created for necessary customizations, outlining which areas to enhance through custom module development, existing module modification, or configuring Odoo's native features.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Element 3 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary font-bold text-xl">
+                    3
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">Odoo's Standard Features Review</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      A thorough examination of Odoo's out-of-the-box functionalities is performed. This step identifies what standard features are available to meet business needs and where Odoo's native capabilities can be leveraged.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Element 4 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary font-bold text-xl">
+                    4
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">Third-Party Integrations</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      Identifying if there's a need for integrating Odoo with other external applications, legacy systems, or third-party services, and planning the technical approach for these connections.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Element 5 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300 md:col-span-2">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary font-bold text-xl">
+                    5
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">Prioritization and Planning</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      Based on business impact and technical complexity, identified gaps are prioritized. This provides a clear roadmap for phased implementations, allowing critical functionalities to be addressed first, with a comprehensive plan for ongoing Odoo implementation.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Process Section */}
+      <section id="process" className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
+            Odoo Gap Analysis Process for Customization and Implementation
+          </h2>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* Step 1 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 4C15.864 4 19 7.136 19 11C19 14.864 15.864 18 12 18C8.136 18 5 14.864 5 11C5 7.136 8.136 4 12 4ZM12 20C16.968 20 21 15.968 21 11C21 6.032 16.968 2 12 2C7.032 2 3 6.032 3 11C3 15.968 7.032 20 12 20Z" fill="currentColor"/>
+                      <path d="M11 14.414L15.414 10L14 8.586L11 11.586L9.5 10.086L8.086 11.5L11 14.414Z" fill="currentColor"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">1. Define Objectives</h3>
+                </div>
+                <p className="text-gray-700">
+                  Establish business goals and key success metrics for your Odoo implementation project.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 2 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M21 8V20.9932C21 21.5501 20.5552 22 20.0066 22H3.9934C3.44495 22 3 21.556 3 21.0082V2.9918C3 2.45531 3.4487 2 4.00221 2H14.9968L21 8Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M14 2V8H21" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M8 17L12 13L16 17" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M8 13L12 17L16 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">2. Analyze Current System</h3>
+                </div>
+                <p className="text-gray-700">
+                  Document existing workflows, dependencies, data structures, and key requirements of your current system.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 3 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9 9H15M9 13H15M9 17H12M8 3H16C16.93 3 17.395 3 17.7765 3.10222C18.8117 3.37962 19.6204 4.18827 19.8978 5.22354C20 5.60504 20 6.07003 20 7V17C20 17.93 20 18.395 19.8978 18.7765C19.6204 19.8117 18.8117 20.6204 17.7765 20.8978C17.395 21 16.93 21 16 21H8C7.07003 21 6.60504 21 6.22354 20.8978C5.18827 20.6204 4.37962 19.8117 4.10222 18.7765C4 18.395 4 17.93 4 17V7C4 6.07003 4 5.60504 4.10222 5.22354C4.37962 4.18827 5.18827 3.37962 6.22354 3.10222C6.60504 3 7.07003 3 8 3Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">3. Identify Gaps</h3>
+                </div>
+                <p className="text-gray-700">
+                  Compare current processes to Odoo's built-in capabilities and identify areas requiring customization or integration.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 4 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11 8L13 8M11 12L13 12M11 16L13 16M7 8H7.01M7 12H7.01M7 16H7.01M5 21H19C20.1046 21 21 20.1046 21 19V5C21 3.89543 20.1046 3 19 3H5C3.89543 3 3 3.89543 3 5V19C3 20.1046 3.89543 21 5 21Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M7 8V8.01" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M7 12V12.01" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M7 16V16.01" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">4. Prioritize Needs</h3>
+                </div>
+                <p className="text-gray-700">
+                  Rank gaps based on impact, feasibility, and cost to determine implementation priorities.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 5 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 19V13M12 13L15 16M12 13L9 16M5 5H19M5 5C3.89543 5 3 5.89543 3 7V17C3 18.1046 3.89543 19 5 19H19C20.1046 19 21 18.1046 21 17V7C21 5.89543 20.1046 5 19 5H5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">5. Propose Solutions</h3>
+                </div>
+                <p className="text-gray-700">
+                  Develop detailed recommendations for customization, integration, or bridge gaps using standard Odoo modules.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 6 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9 12L11 14L15 10M12 3L4.5 10.5L4.5 20.5L19.5 20.5L19.5 10.5L12 3Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">6. Document Findings</h3>
+                </div>
+                <p className="text-gray-700">
+                  Create a gap analysis report as a blueprint for future implementation and track progress.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* FAQ Section */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
+            Frequently Asked Questions
+          </h2>
+          
+          <div className="max-w-3xl mx-auto space-y-6">
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">Why is Gap Analysis important before implementing Odoo?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                We conduct a thorough gap analysis to identify discrepancies between your existing business needs and Odoo's capabilities. This crucial step helps create a tailored implementation plan, reduces project risks, and ensures that the final solution aligns perfectly with your business objectives.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">What are the benefits of performing Gap Analysis before customization?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                A comprehensive gap analysis helps optimize costs by identifying which Odoo standard features can be utilized versus what needs customization. It creates a clear roadmap for implementation, helps prioritize development efforts, and ensures that all critical business needs are addressed.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">Is Gap Analysis necessary if we have clear Odoo module needs?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Yes, even when you have identified specific modules, a gap analysis helps uncover interdependencies between modules, reveals potential workflow optimizations, and ensures that the selected modules will work together seamlessly to meet your business requirements without unexpected functionality gaps.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">How much time will a Gap Analysis take?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                The duration depends on your organization's size and complexity. For small to medium businesses, a comprehensive gap analysis typically takes 2-4 weeks. For larger enterprises with complex processes, it may extend to 4-8 weeks. Our structured approach ensures efficient analysis without compromising thoroughness.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* CTA Section */}
+      <section className="py-20 bg-gradient-to-br from-primary to-primary/80 text-white relative overflow-hidden">
+        {/* Background Pattern */}
+        <div className="absolute inset-0 opacity-10">
+          <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <defs>
+              <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse">
+                <path d="M 8 0 L 0 0 0 8" fill="none" stroke="currentColor" strokeWidth="0.5" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+          </svg>
+        </div>
+        
+        <div className="container mx-auto px-4 text-center relative z-10">
+          <h2 className="text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto">
+            Are you ready to identify the gaps between your business process and Odoo's capabilities?
+          </h2>
+          
+          <p className="text-lg mb-10 max-w-2xl mx-auto">
+            Our expert team will conduct a comprehensive analysis to ensure your Odoo implementation perfectly aligns with your business needs and goals.
+          </p>
+          
+          <div className="flex flex-col sm:flex-row justify-center gap-4 items-center">
+            <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
+              <Link href="/contact">Get Started</Link>
+            </Button>
+            
+            <Button asChild size="lg" variant="ghost" className="rounded-full border-2 border-white text-white hover:bg-white/10">
+              <Link href="/services">Explore Other Services</Link>
+            </Button>
+          </div>
+          
+          <div className="mt-12 flex flex-wrap justify-center gap-8">
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>Certified Odoo Experts</span>
+            </div>
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>Tailored Implementation Plan</span>
+            </div>
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>Local Saudi Arabia Support</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
