@@ -67,22 +67,22 @@ export default function Header() {
                       </DropdownMenuTrigger>
                       <DropdownMenuContent>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions" className="w-full cursor-pointer">
+                          <Link href="/solutions" className="w-full cursor-pointer font-bold">
                             All Solutions
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions/manufacturing" className="w-full cursor-pointer">
+                          <Link href="/solutions/manufacturing" className="w-full cursor-pointer font-bold">
                             Manufacturing
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions#zatca" className="w-full cursor-pointer">
+                          <Link href="/solutions#zatca" className="w-full cursor-pointer font-bold">
                             ZATCA E-Invoicing
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions#rental" className="w-full cursor-pointer">
+                          <Link href="/solutions#rental" className="w-full cursor-pointer font-bold">
                             Equipment Rental
                           </Link>
                         </DropdownMenuItem>
@@ -100,42 +100,42 @@ export default function Header() {
                       </DropdownMenuTrigger>
                       <DropdownMenuContent>
                         <DropdownMenuItem asChild>
-                          <Link href="/services" className="w-full cursor-pointer">
+                          <Link href="/services" className="w-full cursor-pointer font-bold">
                             All Services
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services#consultation" className="w-full cursor-pointer">
+                          <Link href="/services#consultation" className="w-full cursor-pointer font-bold">
                             Odoo Consultation
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services#gap-analysis" className="w-full cursor-pointer">
+                          <Link href="/services#gap-analysis" className="w-full cursor-pointer font-bold">
                             Odoo Gap Analysis
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services#customization" className="w-full cursor-pointer">
+                          <Link href="/services#customization" className="w-full cursor-pointer font-bold">
                             Odoo Customization
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services#implementation" className="w-full cursor-pointer">
+                          <Link href="/services#implementation" className="w-full cursor-pointer font-bold">
                             Odoo Implementation
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services#migration" className="w-full cursor-pointer">
+                          <Link href="/services#migration" className="w-full cursor-pointer font-bold">
                             Odoo Migration
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services#training" className="w-full cursor-pointer">
+                          <Link href="/services#training" className="w-full cursor-pointer font-bold">
                             Odoo Training & Support
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services#integration" className="w-full cursor-pointer">
+                          <Link href="/services#integration" className="w-full cursor-pointer font-bold">
                             Odoo Integration
                           </Link>
                         </DropdownMenuItem>
