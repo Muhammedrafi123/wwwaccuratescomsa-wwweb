@@ -110,6 +110,9 @@ export default function Footer() {
               <li><Link href="/services/odoo-training-support" className="text-neutral-300 hover:text-white transition">
                 {language === 'en' ? 'Odoo Training & Support' : 'تدريب ودعم أودو'}
               </Link></li>
+              <li><Link href="/services/odoo-integration" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Odoo Integration' : 'تكامل أودو'}
+              </Link></li>
             </ul>
           </div>
           

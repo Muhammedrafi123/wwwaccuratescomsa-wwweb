@@ -1,0 +1,628 @@
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { SEO } from "@/components/shared/SEO";
+import { 
+  CheckIcon, 
+  LinkIcon, 
+  ArrowRightLeftIcon, 
+  CogIcon,
+  UsersIcon,
+  ClockIcon,
+  SettingsIcon
+} from "lucide-react";
+
+export default function OdooIntegration() {
+  return (
+    <>
+      <SEO 
+        title="Odoo Integration Services in Saudi Arabia | Accurate"
+        description="Expert Odoo integration services in Saudi Arabia. Connect your Odoo ERP with third-party applications and systems for streamlined business operations."
+        keywords={["Odoo Integration", "Third-Party Integration", "API Integration", "ERP Connection", "Odoo Saudi Arabia"]}
+      />
+      
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+        <div className="container mx-auto px-4 py-16 md:py-24">
+          <div className="flex flex-col md:flex-row md:justify-between md:items-center">
+            <div className="md:w-1/2 mb-10 md:mb-0">
+              <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
+                CERTIFIED ODOO SILVER PARTNER
+              </span>
+              <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
+                Odoo Integration
+              </h1>
+              <p className="text-lg mb-6 max-w-xl">
+                Connect your Odoo ERP with third-party applications and systems for seamless data flow and optimized business processes.
+              </p>
+              <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
+                <Link href="#benefits">Explore Benefits</Link>
+              </Button>
+            </div>
+            <div className="md:w-1/2 flex justify-center">
+              <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
+                <h3 className="text-xl font-bold mb-3">Third-Party Odoo Integration Services</h3>
+                <p className="mb-6">
+                  Unlock the full potential of your business by seamlessly integrating Odoo with your existing third-party applications and platforms. Our expert team creates efficient connections between Odoo and the software you already rely on, improving your business processes and enhancing productivity across your organization.
+                </p>
+                <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
+                  <Link href="/contact">Request Integration</Link>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Key Benefits Section */}
+      <section id="benefits" className="py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-black text-center mb-4 text-gray-900 tracking-tight">
+            Key Benefits of <span className="text-primary">Odoo Third-Party Integration</span>
+          </h2>
+          <p className="text-center text-gray-700 mb-12 max-w-3xl mx-auto">
+            Integrating your Odoo ERP with other business systems creates a unified ecosystem that enhances efficiency and drives growth.
+          </p>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* Benefit 1 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
+                    <ArrowRightLeftIcon className="h-7 w-7" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">Streamlined Operations</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      Centralize all data transfers between different business applications automatically. No need for manual operations and reduced data entry, eliminating errors and saving valuable time.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Benefit 2 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
+                    <CogIcon className="h-7 w-7" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">Automated Workflows</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      Automate repetitive tasks and processes, significantly reducing manual effort. Create custom triggers and conditions, improving efficiency, accuracy, and productivity across your organization.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Benefit 3 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
+                    <ClockIcon className="h-7 w-7" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">Real-Time Data Synchronization</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      Keep all your systems updated with real-time information flow between applications. Ensure consistent data visibility across all platforms, enabling better decision-making and response to business changes.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Benefit 4 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
+                    <UsersIcon className="h-7 w-7" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">Improved Customer Experience</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      Deliver a seamless customer experience by connecting your customer-facing systems with your internal Odoo system. Enhance service delivery with integrated CRM systems and marketing automation tools.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Benefit 5 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
+                    <SettingsIcon className="h-7 w-7" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">Custom Integration Solutions</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      Tailored integrations based on your unique requirements and business scenario. We create specific API configurations or custom workflows to perfectly match your business needs and processes.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Benefit 6 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
+                    <svg className="h-7 w-7 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M16 8V16M12 11V16M8 14V16M6 20H18C19.1046 20 20 19.1046 20 18V6C20 4.89543 19.1046 4 18 4H6C4.89543 4 4 4.89543 4 6V18C4 19.1046 4.89543 20 6 20Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">Enhanced Business Intelligence</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      Gain comprehensive insights by consolidating data from multiple sources into unified reporting systems. Leverage the power of integrated analytics for more informed strategic decisions.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Integration Types Section */}
+      <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
+            Our Integration Services
+          </h2>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Service 1 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-8">
+                <div className="flex flex-col items-center text-center">
+                  <div className="bg-primary/10 p-4 rounded-full mb-4">
+                    <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M21 19V5C21 3.89543 20.1046 3 19 3H5C3.89543 3 3 3.89543 3 5V19C3 20.1046 3.89543 21 5 21H19C20.1046 21 21 20.1046 21 19Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M8.5 10.5C9.60457 10.5 10.5 9.60457 10.5 8.5C10.5 7.39543 9.60457 6.5 8.5 6.5C7.39543 6.5 6.5 7.39543 6.5 8.5C6.5 9.60457 7.39543 10.5 8.5 10.5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M21 15L16 10L5 21" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">E-Commerce Integration</h3>
+                  <p className="text-gray-700">
+                    Connect your Odoo ERP with popular e-commerce platforms like Shopify, WooCommerce, Magento, or custom online stores. Seamlessly synchronize inventory, orders, customer data, and product information.
+                  </p>
+                  <ul className="mt-4 space-y-2 text-left">
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Real-time inventory synchronization</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Automated order processing</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Customer data synchronization</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Service 2 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-8">
+                <div className="flex flex-col items-center text-center">
+                  <div className="bg-primary/10 p-4 rounded-full mb-4">
+                    <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M8 9H16M8 13H14M8 17H10M19 5V19C19 20.1046 18.1046 21 17 21H7C5.89543 21 5 20.1046 5 19V5C5 3.89543 5.89543 3 7 3H17C18.1046 3 19 3.89543 19 5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">CRM & Marketing Integration</h3>
+                  <p className="text-gray-700">
+                    Integrate Odoo with CRM platforms like Salesforce, HubSpot, or marketing automation tools like Mailchimp. Create a unified view of customer interactions and automate marketing campaigns.
+                  </p>
+                  <ul className="mt-4 space-y-2 text-left">
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Unified customer profiles</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Automated email marketing</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Lead tracking synchronization</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Service 3 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-8">
+                <div className="flex flex-col items-center text-center">
+                  <div className="bg-primary/10 p-4 rounded-full mb-4">
+                    <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M21 4H3C1.89543 4 1 4.89543 1 6V18C1 19.1046 1.89543 20 3 20H21C22.1046 20 23 19.1046 23 18V6C23 4.89543 22.1046 4 21 4Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M1 10H23" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">Payment Gateway Integration</h3>
+                  <p className="text-gray-700">
+                    Connect Odoo with popular payment processing systems like PayPal, Stripe, local Saudi payment gateways, and banking systems for streamlined financial operations.
+                  </p>
+                  <ul className="mt-4 space-y-2 text-left">
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Secure transaction processing</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Automated payment reconciliation</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Multi-currency support</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Service 4 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-8">
+                <div className="flex flex-col items-center text-center">
+                  <div className="bg-primary/10 p-4 rounded-full mb-4">
+                    <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M19.5 8.25L12 15.75L4.5 8.25" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">Logistics & Shipping Integration</h3>
+                  <p className="text-gray-700">
+                    Integrate Odoo with shipping carriers like DHL, FedEx, Aramex, SMSA, or local Saudi logistics providers for automated shipping processes and tracking.
+                  </p>
+                  <ul className="mt-4 space-y-2 text-left">
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Automated shipping label generation</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Real-time shipment tracking</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Shipping cost calculation</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Service 5 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-8">
+                <div className="flex flex-col items-center text-center">
+                  <div className="bg-primary/10 p-4 rounded-full mb-4">
+                    <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9 5H7C5.89543 5 5 5.89543 5 7V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V7C19 5.89543 18.1046 5 17 5H15M9 5C9 6.10457 9.89543 7 11 7H13C14.1046 7 15 6.10457 15 5M9 5C9 3.89543 9.89543 3 11 3H13C14.1046 3 15 3.89543 15 5M12 12H15M12 16H15M9 12H9.01M9 16H9.01" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">ZATCA & Government Integration</h3>
+                  <p className="text-gray-700">
+                    Connect Odoo with Zakat, Tax and Customs Authority (ZATCA) systems for e-invoicing compliance and other government-required integrations specific to Saudi Arabia.
+                  </p>
+                  <ul className="mt-4 space-y-2 text-left">
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">E-invoicing compliance</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Automated tax reporting</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Regulatory compliance</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Service 6 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-8">
+                <div className="flex flex-col items-center text-center">
+                  <div className="bg-primary/10 p-4 rounded-full mb-4">
+                    <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M2 12H22" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M12 2C14.5013 4.73835 15.9228 8.29203 16 12C15.9228 15.708 14.5013 19.2616 12 22C9.49872 19.2616 8.07725 15.708 8 12C8.07725 8.29203 9.49872 4.73835 12 2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">Custom API Development</h3>
+                  <p className="text-gray-700">
+                    Development of custom APIs and connectors for integrating Odoo with proprietary or legacy systems specific to your business requirements.
+                  </p>
+                  <ul className="mt-4 space-y-2 text-left">
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Tailored integration solutions</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Legacy system connectivity</span>
+                    </li>
+                    <li className="flex items-start">
+                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                      <span className="text-gray-700">Secure data exchange protocols</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Integration Process Section */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
+            Our Integration Process
+          </h2>
+          
+          <div className="max-w-4xl mx-auto">
+            {/* Step 1 */}
+            <div className="relative pl-16 mb-12">
+              <div className="absolute left-0 top-0 border-r-2 border-primary h-full"></div>
+              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">1</div>
+              <h3 className="text-xl font-black mb-3 text-gray-900">Discovery & Requirements Analysis</h3>
+              <p className="text-gray-700 mb-4">
+                We begin by thoroughly understanding your business processes and systems. This involves:
+              </p>
+              <ul className="space-y-2">
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Evaluating existing systems and data structures</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Identifying integration points and data flow requirements</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Documenting specific business rules and requirements</span>
+                </li>
+              </ul>
+            </div>
+            
+            {/* Step 2 */}
+            <div className="relative pl-16 mb-12">
+              <div className="absolute left-0 top-0 border-r-2 border-primary h-full"></div>
+              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">2</div>
+              <h3 className="text-xl font-black mb-3 text-gray-900">Solution Design</h3>
+              <p className="text-gray-700 mb-4">
+                Based on our findings, we design a customized integration solution that includes:
+              </p>
+              <ul className="space-y-2">
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Selecting appropriate integration methods (APIs, webhooks, etc.)</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Mapping data fields between systems</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Designing workflows and automation rules</span>
+                </li>
+              </ul>
+            </div>
+            
+            {/* Step 3 */}
+            <div className="relative pl-16 mb-12">
+              <div className="absolute left-0 top-0 border-r-2 border-primary h-full"></div>
+              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">3</div>
+              <h3 className="text-xl font-black mb-3 text-gray-900">Development & Configuration</h3>
+              <p className="text-gray-700 mb-4">
+                Our technical team implements the integration solution:
+              </p>
+              <ul className="space-y-2">
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Configuring existing connectors or developing custom ones</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Setting up data transformation rules</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Implementing security measures and authentication</span>
+                </li>
+              </ul>
+            </div>
+            
+            {/* Step 4 */}
+            <div className="relative pl-16 mb-12">
+              <div className="absolute left-0 top-0 border-r-2 border-primary h-full"></div>
+              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">4</div>
+              <h3 className="text-xl font-black mb-3 text-gray-900">Testing & Quality Assurance</h3>
+              <p className="text-gray-700 mb-4">
+                We conduct thorough testing to ensure the integration works flawlessly:
+              </p>
+              <ul className="space-y-2">
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Testing data transfer accuracy and integrity</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Verifying workflow automation functions</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Performance and load testing</span>
+                </li>
+              </ul>
+            </div>
+            
+            {/* Step 5 */}
+            <div className="relative pl-16 mb-12">
+              <div className="absolute left-0 top-0 border-r-2 border-primary h-full"></div>
+              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">5</div>
+              <h3 className="text-xl font-black mb-3 text-gray-900">Deployment & Implementation</h3>
+              <p className="text-gray-700 mb-4">
+                We deploy the integration to your production environment:
+              </p>
+              <ul className="space-y-2">
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Careful migration to production systems</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Initial data synchronization</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">User training and documentation</span>
+                </li>
+              </ul>
+            </div>
+            
+            {/* Step 6 */}
+            <div className="relative pl-16">
+              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">6</div>
+              <h3 className="text-xl font-black mb-3 text-gray-900">Monitoring & Support</h3>
+              <p className="text-gray-700 mb-4">
+                We provide ongoing support to ensure your integration continues to function optimally:
+              </p>
+              <ul className="space-y-2">
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Regular monitoring and maintenance</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Troubleshooting and issue resolution</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                  <span className="text-gray-700">Updates and improvements as needed</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* FAQ Section */}
+      <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
+            Frequently Asked Questions
+          </h2>
+          
+          <div className="max-w-3xl mx-auto space-y-6">
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">What is data integration in Odoo, and why is it important?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Odoo data integration is the process of connecting Odoo with other software systems to enable seamless data flow between them. It's crucial because it eliminates data silos, reduces manual data entry, ensures data consistency across systems, and provides a unified view of business operations. Effective integration improves efficiency, reduces errors, and enables better decision-making.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">How secure is your integration approach?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                We begin with an assessment to understand your integration requirements, then design a custom integration plan using Odoo API. Our team conducts thorough research to ensure the most secure and effective integration methods. We apply industry best practices for security including data encryption, secure authentication protocols, regular security audits, and compliance with relevant data protection regulations. All integrations are thoroughly tested for vulnerabilities before deployment.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">How do we get started with your Odoo integration services for Odoo?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Contact us for an initial consultation. We'll review your integration requirements, outline a custom plan, and provide a detailed estimate. Once approved, our development team implements the integration solution following our proven methodology. Throughout the process, we maintain clear communication, providing regular updates on progress and addressing any questions or concerns as they arise.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* CTA Section */}
+      <section className="py-20 bg-gradient-to-br from-primary to-primary/80 text-white relative overflow-hidden">
+        {/* Background Pattern */}
+        <div className="absolute inset-0 opacity-10">
+          <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <defs>
+              <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse">
+                <path d="M 8 0 L 0 0 0 8" fill="none" stroke="currentColor" strokeWidth="0.5" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+          </svg>
+        </div>
+        
+        <div className="container mx-auto px-4 text-center relative z-10">
+          <h2 className="text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto">
+            Maximize the power of your Odoo system by connecting it with the tools that matter most to your business.
+          </h2>
+          
+          <p className="text-lg mb-10 max-w-2xl mx-auto">
+            Contact us today to learn more about our custom Odoo integration services. Let's create seamless connections between your systems and unlock the full potential of your business data.
+          </p>
+          
+          <div className="flex flex-col sm:flex-row justify-center gap-4 items-center">
+            <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
+              <Link href="/contact">Contact Us</Link>
+            </Button>
+            
+            <Button asChild size="lg" variant="ghost" className="rounded-full border-2 border-white text-white hover:bg-white/10">
+              <Link href="/services">Explore Other Services</Link>
+            </Button>
+          </div>
+          
+          <div className="mt-12 flex flex-wrap justify-center gap-8">
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>Certified Odoo Experts</span>
+            </div>
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>Seamless System Integration</span>
+            </div>
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>Local Saudi Arabia Support</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
