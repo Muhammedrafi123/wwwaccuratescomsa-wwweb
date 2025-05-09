@@ -234,17 +234,62 @@ export default function OdooConsultation() {
       </section>
       
       {/* CTA Section */}
-      <section className="py-16 bg-primary text-white">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-black mb-6 tracking-tight">
-            We're here to help you unlock the full potential of Odoo for your business.
+      <section className="py-20 bg-gradient-to-br from-primary to-primary/80 text-white relative overflow-hidden">
+        {/* Background Pattern */}
+        <div className="absolute inset-0 opacity-10">
+          <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <defs>
+              <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse">
+                <path d="M 8 0 L 0 0 0 8" fill="none" stroke="currentColor" strokeWidth="0.5" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+          </svg>
+        </div>
+        
+        <div className="container mx-auto px-4 text-center relative z-10">
+          <div className="inline-block bg-white/20 text-white px-6 py-2 rounded-full text-sm font-semibold mb-6">
+            TRUSTED BY BUSINESSES ACROSS SAUDI ARABIA
+          </div>
+          
+          <h2 className="text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto">
+            Ready to unlock the full potential of Odoo for your business?
           </h2>
-          <p className="text-lg mb-8 max-w-2xl mx-auto">
-            Whether you're just exploring ERP options or ready to make the perfect choice for your business, our consultation team is here to guide you.
+          
+          <p className="text-lg mb-10 max-w-2xl mx-auto">
+            Whether you're just exploring ERP options or ready to implement, our consultation team of 15+ Odoo experts is here to guide your digital transformation journey.
           </p>
-          <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
-            <Link href="/contact">Contact Us</Link>
-          </Button>
+          
+          <div className="flex flex-col sm:flex-row justify-center gap-4 items-center">
+            <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
+              <Link href="/contact">Schedule Free Consultation</Link>
+            </Button>
+            
+            <Button asChild size="lg" variant="ghost" className="rounded-full border-2 border-white text-white hover:bg-white/10">
+              <Link href="/services">Explore Services</Link>
+            </Button>
+          </div>
+          
+          <div className="mt-12 flex flex-wrap justify-center gap-8">
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>ZATCA Compliant E-Invoicing</span>
+            </div>
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>Local Saudi Support</span>
+            </div>
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>100+ Happy Clients</span>
+            </div>
+          </div>
         </div>
       </section>
     </>
