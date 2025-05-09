@@ -24,11 +24,11 @@ export default function OdooConsultation() {
       />
       
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-gray-800 to-gray-900 text-white">
+      <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
         <div className="container mx-auto px-4 py-16 md:py-24">
           <div className="flex flex-col md:flex-row md:justify-between md:items-center">
             <div className="md:w-1/2 mb-10 md:mb-0">
-              <h1 className="text-4xl md:text-5xl font-black mb-4">
+              <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                 Odoo Consultation
               </h1>
             </div>
@@ -47,7 +47,7 @@ export default function OdooConsultation() {
             </div>
             
             <div className="md:w-1/2">
-              <h2 className="text-3xl font-black mb-6">
+              <h2 className="text-3xl font-black mb-6 text-gray-900 tracking-tight">
                 Leverage the Power of Odoo ERP to Its Maximum with Your Business
               </h2>
               <p className="text-lg mb-6 text-gray-700">
@@ -64,11 +64,11 @@ export default function OdooConsultation() {
       {/* Benefits Section */}
       <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
             Why Choose Our Odoo Consultation Services?
           </h2>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 gap-8">
             {/* Benefit 1 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100">
               <div className="p-6">
@@ -138,7 +138,7 @@ export default function OdooConsultation() {
             </div>
             
             {/* Benefit 5 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 md:col-span-2">
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100">
               <div className="p-6">
                 <div className="flex items-start gap-4">
                   <div className="bg-primary/10 p-3 rounded-lg">
@@ -160,27 +160,27 @@ export default function OdooConsultation() {
       {/* FAQ Section */}
       <section className="py-16">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
             Frequently Asked Questions
           </h2>
           
           <div className="max-w-3xl mx-auto space-y-6">
             <div className="bg-white rounded-lg shadow-md p-6 border-l-4 border-primary">
-              <h3 className="text-xl font-bold text-gray-800">What services are included in Odoo Consultation?</h3>
+              <h3 className="text-xl font-black text-gray-800">What services are included in Odoo Consultation?</h3>
               <p className="mt-2 text-gray-700">
                 Our Odoo consultation services include business process analysis, needs assessment, system architecture planning, module selection guidance, implementation strategies, and ROI estimation.
               </p>
             </div>
             
             <div className="bg-white rounded-lg shadow-md p-6 border-l-4 border-primary">
-              <h3 className="text-xl font-bold text-gray-800">What businesses can benefit from Odoo Consultation?</h3>
+              <h3 className="text-xl font-black text-gray-800">What businesses can benefit from Odoo Consultation?</h3>
               <p className="mt-2 text-gray-700">
                 Organizations of all sizes - from startups to enterprise-level companies - can benefit from our Odoo consultation services. Odoo is versatile and adaptable to various industry needs.
               </p>
             </div>
             
             <div className="bg-white rounded-lg shadow-md p-6 border-l-4 border-primary">
-              <h3 className="text-xl font-bold text-gray-800">Do you offer support after the consultation?</h3>
+              <h3 className="text-xl font-black text-gray-800">Do you offer support after the consultation?</h3>
               <p className="mt-2 text-gray-700">
                 Absolutely. Our commitment extends well beyond the initial consultation phase. We offer ongoing support services that ensure your Odoo system runs smoothly and adapts as your business needs evolve.
               </p>
