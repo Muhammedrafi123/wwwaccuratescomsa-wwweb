@@ -89,8 +89,11 @@ export default function Footer() {
               {language === 'en' ? 'Odoo Services' : 'خدمات أودو'}
             </h3>
             <ul className="space-y-2">
-              <li><Link href="/services#consultation" className="text-neutral-300 hover:text-white transition">
+              <li><Link href="/services/odoo-consultation" className="text-neutral-300 hover:text-white transition">
                 {language === 'en' ? 'Odoo Consultation' : 'استشارات أودو'}
+              </Link></li>
+              <li><Link href="/services/odoo-gap-analysis" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Odoo Gap Analysis' : 'تحليل الفجوات أودو'}
               </Link></li>
               <li><Link href="/services#implementation" className="text-neutral-300 hover:text-white transition">
                 {language === 'en' ? 'Odoo Implementation' : 'تنفيذ أودو'}

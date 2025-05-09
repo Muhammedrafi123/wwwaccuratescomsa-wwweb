@@ -110,7 +110,7 @@ export default function Header() {
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services#gap-analysis" className="w-full cursor-pointer font-bold">
+                          <Link href="/services/odoo-gap-analysis" className="w-full cursor-pointer font-bold">
                             Odoo Gap Analysis
                           </Link>
                         </DropdownMenuItem>
@@ -255,7 +255,7 @@ export default function Header() {
                             Odoo Consultation
                           </Link>
                           <Link
-                            href="/services#gap-analysis"
+                            href="/services/odoo-gap-analysis"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
