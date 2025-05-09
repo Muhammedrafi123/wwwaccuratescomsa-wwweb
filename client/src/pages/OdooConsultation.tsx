@@ -28,9 +28,27 @@ export default function OdooConsultation() {
         <div className="container mx-auto px-4 py-16 md:py-24">
           <div className="flex flex-col md:flex-row md:justify-between md:items-center">
             <div className="md:w-1/2 mb-10 md:mb-0">
+              <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
+                CERTIFIED ODOO SILVER PARTNER
+              </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                 Odoo Consultation
               </h1>
+              <p className="text-lg mb-6 max-w-xl">
+                Expert guidance for implementing and optimizing Odoo ERP solutions tailored to your business requirements in Saudi Arabia.
+              </p>
+              <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
+                <Link href="#benefits">Explore Benefits</Link>
+              </Button>
+            </div>
+            <div className="md:w-1/2 flex justify-center">
+              <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
+                <h3 className="text-xl font-bold mb-3">Ready to transform your business?</h3>
+                <p className="mb-4">Schedule a free 30-minute consultation with our Odoo experts today.</p>
+                <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
+                  <Link href="/contact">Get Started</Link>
+                </Button>
+              </div>
             </div>
           </div>
         </div>
@@ -41,28 +59,46 @@ export default function OdooConsultation() {
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row gap-12 items-center">
             <div className="md:w-1/2">
-              <div className="bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+              <div className="bg-white rounded-xl shadow-lg p-8 border border-gray-100 relative">
+                <div className="absolute top-4 right-4 bg-[#714b67]/10 text-[#714b67] px-3 py-1 rounded-full text-xs font-semibold">
+                  Official Partner
+                </div>
                 <OdooLogo className="w-64 h-auto mx-auto mb-6" />
+                <div className="flex flex-wrap justify-center gap-4 mt-6">
+                  {['Inventory', 'CRM', 'Sales', 'Accounting', 'Manufacturing'].map((module) => (
+                    <span key={module} className="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">
+                      {module}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
             
             <div className="md:w-1/2">
               <h2 className="text-3xl font-black mb-6 text-gray-900 tracking-tight">
-                Leverage the Power of Odoo ERP to Its Maximum with Your Business
+                Leverage the Power of Odoo ERP to Maximize Your Business Potential
               </h2>
-              <p className="text-lg mb-6 text-gray-700">
-                Odoo is an all-in-one business management software that covers a wide range of business functions. As the Certified Odoo Silver Partner in Saudi Arabia, we're your trusted management Odoo partner for digital transformation and business process automation services. We've helped numerous business access full potential.
+              <p className="text-lg mb-4 text-gray-700">
+                Odoo is an all-in-one business management software that covers a wide range of business functions from inventory and sales to accounting and manufacturing.
               </p>
-              <Button asChild size="lg" className="rounded-full shadow-lg">
-                <Link href="/contact">Get Free Consultation</Link>
-              </Button>
+              <p className="text-lg mb-6 text-gray-700">
+                As the <span className="font-bold text-primary">Certified Odoo Silver Partner in Saudi Arabia</span>, we're your trusted management partner for digital transformation and business process automation services. We've helped numerous businesses in Dammam, Riyadh, and Jeddah access Odoo's full potential.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button asChild size="lg" className="rounded-full shadow-lg">
+                  <Link href="/contact">Get Free Consultation</Link>
+                </Button>
+                <Button asChild size="lg" variant="outline" className="rounded-full">
+                  <Link href="/services">Our Services</Link>
+                </Button>
+              </div>
             </div>
           </div>
         </div>
       </section>
       
       {/* Benefits Section */}
-      <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
+      <section id="benefits" className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
             Why Choose Our Odoo Consultation Services?
@@ -70,16 +106,17 @@ export default function OdooConsultation() {
           
           <div className="grid grid-cols-1 gap-8">
             {/* Benefit 1 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100">
-              <div className="p-6">
-                <div className="flex items-start gap-4">
-                  <div className="bg-primary/10 p-3 rounded-lg">
-                    <CheckIcon className="w-6 h-6 text-primary" />
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0">
+                    <CheckIcon className="w-8 h-8 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-black mb-2">1. Certified Odoo Consultant</h3>
-                    <p className="text-gray-700">
-                      Our team consists of Odoo specialists with years of experience. With extensive ERP implementations in various industries, we can provide the right guidance.
+                    <h3 className="text-xl font-black mb-3 text-gray-900">1. Certified Odoo Consultant</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      Our team consists of Odoo specialists with years of experience. With extensive ERP implementations in various industries, we can provide the right guidance for your specific business needs.
                     </p>
                   </div>
                 </div>
@@ -87,16 +124,17 @@ export default function OdooConsultation() {
             </div>
             
             {/* Benefit 2 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100">
-              <div className="p-6">
-                <div className="flex items-start gap-4">
-                  <div className="bg-primary/10 p-3 rounded-lg">
-                    <IntegrationsIcon className="w-6 h-6 text-primary" />
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0">
+                    <IntegrationsIcon className="w-8 h-8 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-black mb-2">2. End-to-End Odoo Solutions</h3>
-                    <p className="text-gray-700">
-                      We offer comprehensive solutions starting from requirements analysis to development, QA, training, support, and after-sales service. We offer a complete package.
+                    <h3 className="text-xl font-black mb-3 text-gray-900">2. End-to-End Odoo Solutions</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      We offer comprehensive solutions starting from requirements analysis to development, QA, training, support, and after-sales service. Our complete package approach ensures seamless implementation.
                     </p>
                   </div>
                 </div>
@@ -104,16 +142,17 @@ export default function OdooConsultation() {
             </div>
             
             {/* Benefit 3 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100">
-              <div className="p-6">
-                <div className="flex items-start gap-4">
-                  <div className="bg-primary/10 p-3 rounded-lg">
-                    <CustomizationIcon className="w-6 h-6 text-primary" />
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0">
+                    <CustomizationIcon className="w-8 h-8 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-black mb-2">3. Custom Odoo Development</h3>
-                    <p className="text-gray-700">
-                      When standard features don't meet your specific business needs, our developers can create custom modules to extend functionality and optimize your processes.
+                    <h3 className="text-xl font-black mb-3 text-gray-900">3. Custom Odoo Development</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      When standard features don't meet your specific business needs, our developers can create custom modules to extend functionality and optimize your processes for maximum efficiency.
                     </p>
                   </div>
                 </div>
@@ -121,16 +160,17 @@ export default function OdooConsultation() {
             </div>
             
             {/* Benefit 4 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100">
-              <div className="p-6">
-                <div className="flex items-start gap-4">
-                  <div className="bg-primary/10 p-3 rounded-lg">
-                    <SupportIcon className="w-6 h-6 text-primary" />
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0">
+                    <SupportIcon className="w-8 h-8 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-black mb-2">4. Comprehensive Training</h3>
-                    <p className="text-gray-700">
-                      We provide detailed training to your staff during deployment. Our training programs ensure your team can use Odoo effectively to maximize productivity.
+                    <h3 className="text-xl font-black mb-3 text-gray-900">4. Comprehensive Training</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      We provide detailed training to your staff during and after deployment. Our comprehensive programs ensure your team can utilize Odoo effectively to maximize productivity and ROI.
                     </p>
                   </div>
                 </div>
@@ -138,16 +178,17 @@ export default function OdooConsultation() {
             </div>
             
             {/* Benefit 5 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100">
-              <div className="p-6">
-                <div className="flex items-start gap-4">
-                  <div className="bg-primary/10 p-3 rounded-lg">
-                    <MigrationIcon className="w-6 h-6 text-primary" />
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="bg-primary/10 p-4 rounded-lg shrink-0">
+                    <MigrationIcon className="w-8 h-8 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-black mb-2">5. Scalability and Flexibility</h3>
-                    <p className="text-gray-700">
-                      Odoo is highly scalable, flexible, which is ideal for businesses at any growth stage. Our consultation helps you plan strategically to ensure the solution evolves with your business goals.
+                    <h3 className="text-xl font-black mb-3 text-gray-900">5. Scalability and Flexibility</h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      Odoo is highly scalable and flexible, making it ideal for businesses at any growth stage. Our consultation helps you plan strategically to ensure your solution evolves seamlessly with your business goals and future needs.
                     </p>
                   </div>
                 </div>
@@ -165,24 +206,27 @@ export default function OdooConsultation() {
           </h2>
           
           <div className="max-w-3xl mx-auto space-y-6">
-            <div className="bg-white rounded-lg shadow-md p-6 border-l-4 border-primary">
-              <h3 className="text-xl font-black text-gray-800">What services are included in Odoo Consultation?</h3>
-              <p className="mt-2 text-gray-700">
-                Our Odoo consultation services include business process analysis, needs assessment, system architecture planning, module selection guidance, implementation strategies, and ROI estimation.
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">What services are included in Odoo Consultation?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Our Odoo consultation services include business process analysis, needs assessment, system architecture planning, module selection guidance, implementation strategies, ROI estimation, and roadmap planning for future expansions.
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-6 border-l-4 border-primary">
-              <h3 className="text-xl font-black text-gray-800">What businesses can benefit from Odoo Consultation?</h3>
-              <p className="mt-2 text-gray-700">
-                Organizations of all sizes - from startups to enterprise-level companies - can benefit from our Odoo consultation services. Odoo is versatile and adaptable to various industry needs.
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">What businesses can benefit from Odoo Consultation?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Organizations of all sizes - from startups to enterprise-level companies - can benefit from our Odoo consultation services. Odoo is versatile and adaptable to various industry needs including manufacturing, retail, services, and distribution sectors.
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-6 border-l-4 border-primary">
-              <h3 className="text-xl font-black text-gray-800">Do you offer support after the consultation?</h3>
-              <p className="mt-2 text-gray-700">
-                Absolutely. Our commitment extends well beyond the initial consultation phase. We offer ongoing support services that ensure your Odoo system runs smoothly and adapts as your business needs evolve.
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">Do you offer support after the consultation?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Absolutely. Our commitment extends well beyond the initial consultation phase. We offer ongoing support services that ensure your Odoo system runs smoothly and adapts as your business needs evolve. This includes technical assistance, user training updates, and system optimization.
               </p>
             </div>
           </div>
@@ -192,7 +236,7 @@ export default function OdooConsultation() {
       {/* CTA Section */}
       <section className="py-16 bg-primary text-white">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-black mb-6">
+          <h2 className="text-3xl font-black mb-6 tracking-tight">
             We're here to help you unlock the full potential of Odoo for your business.
           </h2>
           <p className="text-lg mb-8 max-w-2xl mx-auto">
