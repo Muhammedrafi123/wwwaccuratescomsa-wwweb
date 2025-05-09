@@ -55,52 +55,109 @@ export default function Header() {
           
           <div className="hidden md:flex items-center">
             <div className="flex space-x-2 items-center mr-2">
-              {navItems.map((item) => (
-                item.href === "/solutions" ? (
-                  <DropdownMenu key={item.href}>
-                    <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
-                      isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
-                    }`}>
+              {navItems.map((item) => {
+                if (item.href === "/solutions") {
+                  return (
+                    <DropdownMenu key={item.href}>
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                        isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
+                      }`}>
+                        {item.label}
+                        <ChevronDown className="ml-1 h-3 w-3" />
+                      </DropdownMenuTrigger>
+                      <DropdownMenuContent>
+                        <DropdownMenuItem asChild>
+                          <Link href="/solutions" className="w-full cursor-pointer">
+                            All Solutions
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/solutions/manufacturing" className="w-full cursor-pointer">
+                            Manufacturing
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/solutions#zatca" className="w-full cursor-pointer">
+                            ZATCA E-Invoicing
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/solutions#rental" className="w-full cursor-pointer">
+                            Equipment Rental
+                          </Link>
+                        </DropdownMenuItem>
+                      </DropdownMenuContent>
+                    </DropdownMenu>
+                  );
+                } else if (item.href === "/services") {
+                  return (
+                    <DropdownMenu key={item.href}>
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                        isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
+                      }`}>
+                        {item.label}
+                        <ChevronDown className="ml-1 h-3 w-3" />
+                      </DropdownMenuTrigger>
+                      <DropdownMenuContent>
+                        <DropdownMenuItem asChild>
+                          <Link href="/services" className="w-full cursor-pointer">
+                            All Services
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/services#consultation" className="w-full cursor-pointer">
+                            Odoo Consultation
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/services#gap-analysis" className="w-full cursor-pointer">
+                            Odoo Gap Analysis
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/services#customization" className="w-full cursor-pointer">
+                            Odoo Customization
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/services#implementation" className="w-full cursor-pointer">
+                            Odoo Implementation
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/services#migration" className="w-full cursor-pointer">
+                            Odoo Migration
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/services#training" className="w-full cursor-pointer">
+                            Odoo Training & Support
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/services#integration" className="w-full cursor-pointer">
+                            Odoo Integration
+                          </Link>
+                        </DropdownMenuItem>
+                      </DropdownMenuContent>
+                    </DropdownMenu>
+                  );
+                } else {
+                  return (
+                    <Link 
+                      key={item.href} 
+                      href={item.href}
+                      className={`text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                        isActive(item.href)
+                          ? "text-primary"
+                          : "text-neutral-800 hover:text-primary"
+                      }`}
+                    >
                       {item.label}
-                      <ChevronDown className="ml-1 h-3 w-3" />
-                    </DropdownMenuTrigger>
-                    <DropdownMenuContent>
-                      <DropdownMenuItem asChild>
-                        <Link href="/solutions" className="w-full cursor-pointer">
-                          All Solutions
-                        </Link>
-                      </DropdownMenuItem>
-                      <DropdownMenuItem asChild>
-                        <Link href="/solutions/manufacturing" className="w-full cursor-pointer">
-                          Manufacturing
-                        </Link>
-                      </DropdownMenuItem>
-                      <DropdownMenuItem asChild>
-                        <Link href="/solutions#zatca" className="w-full cursor-pointer">
-                          ZATCA E-Invoicing
-                        </Link>
-                      </DropdownMenuItem>
-                      <DropdownMenuItem asChild>
-                        <Link href="/solutions#rental" className="w-full cursor-pointer">
-                          Equipment Rental
-                        </Link>
-                      </DropdownMenuItem>
-                    </DropdownMenuContent>
-                  </DropdownMenu>
-                ) : (
-                  <Link 
-                    key={item.href} 
-                    href={item.href}
-                    className={`text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
-                      isActive(item.href)
-                        ? "text-primary"
-                        : "text-neutral-800 hover:text-primary"
-                    }`}
-                  >
-                    {item.label}
-                  </Link>
-                )
-              ))}
+                    </Link>
+                  );
+                }
+              })}
             </div>
             
             <div className="flex items-center">
@@ -135,10 +192,117 @@ export default function Header() {
                 </Button>
               </div>
               <nav className="flex flex-col space-y-6">
-                {navItems.map((item) => (
-                  item.href === "/solutions" ? (
-                    <div key={item.href} className="space-y-3">
+                {navItems.map((item) => {
+                  if (item.href === "/solutions") {
+                    return (
+                      <div key={item.href} className="space-y-3">
+                        <Link
+                          href={item.href}
+                          className={`text-lg font-black transition-colors ${
+                            isActive(item.href)
+                              ? "text-primary"
+                              : "text-neutral-800 hover:text-primary"
+                          }`}
+                          onClick={() => setMobileMenuOpen(false)}
+                        >
+                          {item.label}
+                        </Link>
+                        <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                          <Link
+                            href="/solutions/manufacturing"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Manufacturing
+                          </Link>
+                          <Link
+                            href="/solutions#zatca"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            ZATCA E-Invoicing
+                          </Link>
+                          <Link
+                            href="/solutions#rental"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Equipment Rental
+                          </Link>
+                        </div>
+                      </div>
+                    );
+                  } else if (item.href === "/services") {
+                    return (
+                      <div key={item.href} className="space-y-3">
+                        <Link
+                          href={item.href}
+                          className={`text-lg font-black transition-colors ${
+                            isActive(item.href)
+                              ? "text-primary"
+                              : "text-neutral-800 hover:text-primary"
+                          }`}
+                          onClick={() => setMobileMenuOpen(false)}
+                        >
+                          {item.label}
+                        </Link>
+                        <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                          <Link
+                            href="/services#consultation"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Consultation
+                          </Link>
+                          <Link
+                            href="/services#gap-analysis"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Gap Analysis
+                          </Link>
+                          <Link
+                            href="/services#customization"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Customization
+                          </Link>
+                          <Link
+                            href="/services#implementation"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Implementation
+                          </Link>
+                          <Link
+                            href="/services#migration"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Migration
+                          </Link>
+                          <Link
+                            href="/services#training"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Training & Support
+                          </Link>
+                          <Link
+                            href="/services#integration"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Integration
+                          </Link>
+                        </div>
+                      </div>
+                    );
+                  } else {
+                    return (
                       <Link
+                        key={item.href}
                         href={item.href}
                         className={`text-lg font-black transition-colors ${
                           isActive(item.href)
@@ -149,45 +313,9 @@ export default function Header() {
                       >
                         {item.label}
                       </Link>
-                      <div className="pl-4 space-y-3 border-l-2 border-gray-200">
-                        <Link
-                          href="/solutions/manufacturing"
-                          className="block text-base font-bold text-neutral-600 hover:text-primary"
-                          onClick={() => setMobileMenuOpen(false)}
-                        >
-                          Manufacturing
-                        </Link>
-                        <Link
-                          href="/solutions#zatca"
-                          className="block text-base font-bold text-neutral-600 hover:text-primary"
-                          onClick={() => setMobileMenuOpen(false)}
-                        >
-                          ZATCA E-Invoicing
-                        </Link>
-                        <Link
-                          href="/solutions#rental"
-                          className="block text-base font-bold text-neutral-600 hover:text-primary"
-                          onClick={() => setMobileMenuOpen(false)}
-                        >
-                          Equipment Rental
-                        </Link>
-                      </div>
-                    </div>
-                  ) : (
-                    <Link
-                      key={item.href}
-                      href={item.href}
-                      className={`text-lg font-black transition-colors ${
-                        isActive(item.href)
-                          ? "text-primary"
-                          : "text-neutral-800 hover:text-primary"
-                      }`}
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      {item.label}
-                    </Link>
-                  )
-                ))}
+                    );
+                  }
+                })}
                 <Button asChild className="rounded-full w-full mt-2">
                   <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
                     {t('hero.button.consultation')}
