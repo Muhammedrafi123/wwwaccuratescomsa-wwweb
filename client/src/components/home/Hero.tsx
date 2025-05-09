@@ -2,10 +2,34 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import HeroIllustration from "@/assets/svg/HeroIllustration";
+import { HeroSlide1, HeroSlide2, HeroSlide3 } from "@/assets/svg/HeroSlideImages";
 import { useLanguage } from "@/contexts/LanguageContext";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
+import { useEffect, useState } from "react";
+import { useReducedMotion } from "@/hooks/use-reduced-motion";
 
 export default function Hero() {
   const { t, language } = useLanguage();
+  const [currentSlide, setCurrentSlide] = useState(0);
+  const [autoPlay, setAutoPlay] = useState(true);
+  const prefersReducedMotion = useReducedMotion();
+  
+  // Auto-advance the carousel every 4 seconds
+  useEffect(() => {
+    if (prefersReducedMotion || !autoPlay) return;
+    
+    const interval = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % 3);
+    }, 4000);
+    
+    return () => clearInterval(interval);
+  }, [prefersReducedMotion, autoPlay]);
   
   return (
     <section className="relative overflow-hidden bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
@@ -36,9 +60,60 @@ export default function Hero() {
                 <Link href="/about">{t('hero.button.learn')}</Link>
               </Button>
             </div>
+            
+            {/* Slide Indicators */}
+            <div className="flex items-center gap-2 mt-6">
+              {[0, 1, 2].map((index) => (
+                <button
+                  key={index}
+                  onClick={() => {
+                    setCurrentSlide(index);
+                    setAutoPlay(false);
+                    setTimeout(() => setAutoPlay(true), 8000);
+                  }}
+                  className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${
+                    currentSlide === index
+                      ? "bg-primary w-6"
+                      : "bg-gray-300 hover:bg-gray-400"
+                  }`}
+                  aria-label={`Go to slide ${index + 1}`}
+                />
+              ))}
+            </div>
           </div>
+          
           <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'md:order-1' : ''}`}>
-            <HeroIllustration className={`w-full max-w-xl h-auto rounded-xl shadow-lg ${language === 'ar' ? 'rtl-mirror' : ''}`} />
+            <Carousel
+              opts={{ 
+                loop: true,
+                align: "start",
+                skipSnaps: true,
+                startIndex: currentSlide,
+                direction: language === 'ar' ? 'rtl' : 'ltr'
+              }}
+              className="w-full max-w-xl rounded-xl shadow-lg overflow-hidden"
+              setApi={(api) => {
+                if (api) {
+                  api.scrollTo(currentSlide);
+                }
+              }}
+            >
+              <CarouselContent>
+                <CarouselItem>
+                  <HeroSlide1 className={`w-full h-auto ${language === 'ar' ? 'rtl-mirror' : ''}`} />
+                </CarouselItem>
+                <CarouselItem>
+                  <HeroSlide2 className={`w-full h-auto ${language === 'ar' ? 'rtl-mirror' : ''}`} />
+                </CarouselItem>
+                <CarouselItem>
+                  <HeroSlide3 className={`w-full h-auto ${language === 'ar' ? 'rtl-mirror' : ''}`} />
+                </CarouselItem>
+              </CarouselContent>
+              <div className="absolute bottom-4 right-4 flex gap-2">
+                <CarouselPrevious className="h-8 w-8 rounded-full border-none bg-white/30 hover:bg-white/50 text-black shadow-md" />
+                <CarouselNext className="h-8 w-8 rounded-full border-none bg-white/30 hover:bg-white/50 text-black shadow-md" />
+              </div>
+            </Carousel>
           </div>
         </div>
       </div>
