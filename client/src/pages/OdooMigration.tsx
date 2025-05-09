@@ -1,0 +1,438 @@
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { SEO } from "@/components/shared/SEO";
+import { 
+  CheckIcon, 
+  ArrowRightLeftIcon, 
+  DatabaseIcon, 
+  ServerIcon,
+  SlidersIcon,
+  BarChart2Icon,
+  ShieldIcon
+} from "lucide-react";
+
+export default function OdooMigration() {
+  return (
+    <>
+      <SEO 
+        title="Odoo Migration Services in Saudi Arabia | Accurate - Certified Partner"
+        description="Expert Odoo migration services in Saudi Arabia. Seamlessly transfer your data from legacy systems to Odoo ERP with minimal disruption to your business operations."
+        keywords={["Odoo Migration Saudi Arabia", "ERP Data Migration", "Legacy System Migration", "Odoo Partner Saudi", "Data Transfer Services"]}
+      />
+      
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+        <div className="container mx-auto px-4 py-16 md:py-24">
+          <div className="flex flex-col md:flex-row md:justify-between md:items-center">
+            <div className="md:w-1/2 mb-10 md:mb-0">
+              <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
+                CERTIFIED ODOO SILVER PARTNER
+              </span>
+              <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
+                Odoo Migration
+              </h1>
+              <p className="text-lg mb-6 max-w-xl">
+                Seamless data migration services from your legacy systems to Odoo ERP with minimal business disruption.
+              </p>
+              <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
+                <Link href="#migration-process">Explore Migration Process</Link>
+              </Button>
+            </div>
+            <div className="md:w-1/2 flex justify-center">
+              <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
+                <h3 className="text-xl font-bold mb-3">Odoo Migration: A Transition Phase</h3>
+                <p className="mb-6">
+                  Data Migration to Odoo involves transferring vital business information such as customer data, financial records, inventory, and operational configurations from your existing software into the Odoo ERP platform. This essential transition requires expertise to ensure data integrity while ensuring a smooth transition and uninterrupted access to critical business information.
+                </p>
+                <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
+                  <Link href="/contact">Request Migration Consultation</Link>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Why Data Migration Is Important */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
+            Why is Data Migration Important?
+          </h2>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Benefit 1 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex flex-col items-center text-center gap-4">
+                  <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
+                    <ArrowRightLeftIcon className="h-10 w-10" />
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">Continuity of Operations</h3>
+                  <p className="text-gray-700 leading-relaxed">
+                    Preserving historical data is crucial for business continuity. Odoo migration ensures minimal disruption to your operational flow without losing access to critical information. This enables faster, data-informed decisions based on comprehensive data.
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            {/* Benefit 2 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex flex-col items-center text-center gap-4">
+                  <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
+                    <DatabaseIcon className="h-10 w-10" />
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">Data Centralization</h3>
+                  <p className="text-gray-700 leading-relaxed">
+                    Migrating data to Odoo consolidates all business information into a single repository, significantly improving reference, accessibility, and operational efficiency. This integration helps standardize and improve necessary information.
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            {/* Benefit 3 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="p-8">
+                <div className="flex flex-col items-center text-center gap-4">
+                  <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
+                    <BarChart2Icon className="h-10 w-10" />
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">Informed Decision Making</h3>
+                  <p className="text-gray-700 leading-relaxed">
+                    With a complete view of historical data, management can make better and more informed strategic decisions that drive business growth. Odoo's reporting tools add value to this process by ensuring that all relevant information is transferred from legacy systems.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Migration Process */}
+      <section id="migration-process" className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
+            Our Data Migration Process
+          </h2>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {/* Step 1 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 4C15.864 4 19 7.136 19 11C19 14.864 15.864 18 12 18C8.136 18 5 14.864 5 11C5 7.136 8.136 4 12 4ZM12 20C16.968 20 21 15.968 21 11C21 6.032 16.968 2 12 2C7.032 2 3 6.032 3 11C3 15.968 7.032 20 12 20Z" fill="currentColor"/>
+                      <path d="M11 14.414L15.414 10L14 8.586L11 11.586L9.5 10.086L8.086 11.5L11 14.414Z" fill="currentColor"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">1. Assessment</h3>
+                </div>
+                <p className="text-gray-700">
+                  Thorough analysis of your current systems, data structures, and integration requirements to develop a comprehensive migration strategy tailored to your business needs.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 2 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9 9H15M9 12H15M9 15H12M17 3H7C5.89543 3 5 3.89543 5 5V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V5C19 3.89543 18.1046 3 17 3Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">2. Data Mapping</h3>
+                </div>
+                <p className="text-gray-700">
+                  Meticulous mapping of your legacy data fields to corresponding Odoo structures, ensuring all critical information is properly transferred and formatted correctly.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 3 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M21 7.35304L21 16.647C21 16.8649 20.8819 17.0656 20.6914 17.1715L12.2914 21.8381C12.1102 21.9388 11.8898 21.9388 11.7086 21.8381L3.30861 17.1715C3.11814 17.0656 3 16.8649 3 16.647L2.99998 7.35304C2.99998 7.13514 3.11812 6.93437 3.3086 6.82855L11.7086 2.16188C11.8898 2.06121 12.1102 2.06121 12.2914 2.16188L20.6914 6.82855C20.8818 6.93437 21 7.13514 21 7.35304Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M3.52844 7.29374L11.7086 11.8382C11.8898 11.9388 12.1102 11.9388 12.2914 11.8382L20.5 7.27777" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M12 21L12 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">3. Test Migration</h3>
+                </div>
+                <p className="text-gray-700">
+                  We perform a test migration to identify and resolve any potential issues before proceeding with the actual data transfer, minimizing risk to your business operations.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 4 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">4. Full Migration</h3>
+                </div>
+                <p className="text-gray-700">
+                  Once testing is complete, we execute the full data migration according to the established plan, with careful monitoring to ensure data integrity throughout the process.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 5 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9 11L12 14L22 4M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">5. Validation</h3>
+                </div>
+                <p className="text-gray-700">
+                  Comprehensive verification procedures to confirm that all data has been correctly migrated and is functioning properly in the new Odoo environment.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 6 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 16V12M12 8H12.01M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">6. Post-Migration Support</h3>
+                </div>
+                <p className="text-gray-700">
+                  Ongoing assistance and training to help your team adapt to the new system and address any issues that may arise during the transition period.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 7 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M17 7L15 20L12 17L9 20L7 7M22 10H2M22 7H2" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">7. Documentation</h3>
+                </div>
+                <p className="text-gray-700">
+                  Detailed documentation of the migration process, data mappings, and any custom configurations to serve as a reference for future system updates or expansions.
+                </p>
+              </div>
+            </div>
+            
+            {/* Step 8 */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="bg-[#1ea18c]/10 p-3 rounded-full">
+                    <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M13 10V3L4 14H11V21L20 10H13Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-gray-900">8. Performance Optimization</h3>
+                </div>
+                <p className="text-gray-700">
+                  Fine-tuning of the Odoo system based on your specific data patterns and usage requirements to ensure optimal performance and user experience.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Data Security Section */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <div>
+              <h2 className="text-3xl font-black text-gray-900 mb-6 tracking-tight">
+                Ensuring Data Security During Migration
+              </h2>
+              <p className="text-gray-700 mb-4">
+                At Accurate, we prioritize the security and integrity of your business data throughout the migration process. Our comprehensive approach to data protection ensures that your valuable information remains safe during the transition to Odoo.
+              </p>
+              <p className="text-gray-700 mb-6">
+                We implement industry-leading security measures to safeguard your data against unauthorized access, corruption, or loss during migration. Our experienced team follows strict protocols to maintain data integrity and confidentiality at every step.
+              </p>
+              <div className="space-y-3">
+                <div className="flex items-center">
+                  <CheckIcon className="h-5 w-5 text-primary mr-3" />
+                  <span className="text-gray-700">Secure data transfer protocols</span>
+                </div>
+                <div className="flex items-center">
+                  <CheckIcon className="h-5 w-5 text-primary mr-3" />
+                  <span className="text-gray-700">Encryption of sensitive information</span>
+                </div>
+                <div className="flex items-center">
+                  <CheckIcon className="h-5 w-5 text-primary mr-3" />
+                  <span className="text-gray-700">Regular backups throughout the process</span>
+                </div>
+                <div className="flex items-center">
+                  <CheckIcon className="h-5 w-5 text-primary mr-3" />
+                  <span className="text-gray-700">Role-based access controls</span>
+                </div>
+                <div className="flex items-center">
+                  <CheckIcon className="h-5 w-5 text-primary mr-3" />
+                  <span className="text-gray-700">Comprehensive audit trails</span>
+                </div>
+              </div>
+            </div>
+            <div className="flex justify-center">
+              <div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 w-full max-w-md">
+                <div className="flex justify-center mb-6">
+                  <div className="bg-primary/10 p-4 rounded-full">
+                    <ShieldIcon className="h-10 w-10 text-primary" />
+                  </div>
+                </div>
+                <h3 className="text-xl font-black mb-4 text-center text-gray-900">Our Security Commitments</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-3 shrink-0" />
+                    <span className="text-gray-700">Strict confidentiality agreements protecting your business data</span>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-3 shrink-0" />
+                    <span className="text-gray-700">Compliance with global data protection regulations</span>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-3 shrink-0" />
+                    <span className="text-gray-700">Secure server environments for data transfer operations</span>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-3 shrink-0" />
+                    <span className="text-gray-700">Advanced data validation techniques to maintain integrity</span>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-3 shrink-0" />
+                    <span className="text-gray-700">Continuous monitoring during the entire migration process</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* FAQ Section */}
+      <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
+            Frequently Asked Questions
+          </h2>
+          
+          <div className="max-w-3xl mx-auto space-y-6">
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">What Odoo data migration services does Accurate offer?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Accurate provides comprehensive Odoo data migration services including legacy system migration, database transfers, data cleansing and restructuring, field mapping, test migrations, and post-migration support. Our expert team handles migrations from various systems including SAP, Oracle, Microsoft Dynamics, QuickBooks, and custom-built solutions.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">Why should we choose Accurate for Odoo data migration?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                As a certified Odoo Silver Partner with extensive experience in the Saudi Arabian market, we combine technical expertise with local knowledge to ensure smooth migrations. Our team understands the complexities of data transfer, including Arabic language requirements, local business practices, and regulatory compliance needs. We focus on minimizing business disruption while maximizing data integrity.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">How does your company handle data quality during migration?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                We implement a rigorous data quality assurance process throughout the migration. This includes thorough pre-migration data assessment, cleansing of inconsistent or duplicate data, field-by-field mapping validation, multiple test migrations, and comprehensive post-migration verification. We also provide tools and processes for ongoing data quality management in your new Odoo environment.
+              </p>
+            </div>
+            
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">How do we get started with our data migration process?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Getting started is simple. Contact us for an initial consultation where we'll assess your current systems and migration needs. We'll then develop a detailed migration plan tailored to your business, including timeline, resource requirements, and risk mitigation strategies. Our structured approach ensures a clear roadmap for the entire migration process.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* CTA Section */}
+      <section className="py-20 bg-gradient-to-br from-primary to-primary/80 text-white relative overflow-hidden">
+        {/* Background Pattern */}
+        <div className="absolute inset-0 opacity-10">
+          <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <defs>
+              <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse">
+                <path d="M 8 0 L 0 0 0 8" fill="none" stroke="currentColor" strokeWidth="0.5" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+          </svg>
+        </div>
+        
+        <div className="container mx-auto px-4 text-center relative z-10">
+          <h2 className="text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto">
+            Ready to Migrate Your Data to Odoo?
+          </h2>
+          
+          <p className="text-lg mb-10 max-w-2xl mx-auto">
+            Contact us today to schedule a consultation and learn how we can make your transition to Odoo smooth and hassle-free. Our expert team is ready to guide you through every step of the migration process.
+          </p>
+          
+          <div className="flex flex-col sm:flex-row justify-center gap-4 items-center">
+            <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
+              <Link href="/contact">Contact Us</Link>
+            </Button>
+            
+            <Button asChild size="lg" variant="ghost" className="rounded-full border-2 border-white text-white hover:bg-white/10">
+              <Link href="/services">Explore Other Services</Link>
+            </Button>
+          </div>
+          
+          <div className="mt-12 flex flex-wrap justify-center gap-8">
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>Certified Odoo Experts</span>
+            </div>
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>Data Security Guaranteed</span>
+            </div>
+            <div className="flex items-center">
+              <div className="bg-white/20 rounded-full p-2 mr-3">
+                <CheckIcon className="w-5 h-5" />
+              </div>
+              <span>Local Saudi Arabia Support</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

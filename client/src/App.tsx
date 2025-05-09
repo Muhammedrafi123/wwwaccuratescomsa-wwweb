@@ -16,6 +16,7 @@ import OdooConsultation from "@/pages/OdooConsultation";
 import OdooGapAnalysis from "@/pages/OdooGapAnalysis";
 import OdooCustomization from "@/pages/OdooCustomization";
 import OdooImplementation from "@/pages/OdooImplementation";
+import OdooMigration from "@/pages/OdooMigration";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { LanguageProvider } from "@/contexts/LanguageContext";
@@ -33,6 +34,7 @@ function Router() {
           <Route path="/services/odoo-gap-analysis" component={OdooGapAnalysis} />
           <Route path="/services/odoo-customization" component={OdooCustomization} />
           <Route path="/services/odoo-implementation" component={OdooImplementation} />
+          <Route path="/services/odoo-migration" component={OdooMigration} />
           <Route path="/solutions" component={Solutions} />
           <Route path="/solutions/manufacturing" component={Manufacturing} />
           <Route path="/contact" component={Contact} />
