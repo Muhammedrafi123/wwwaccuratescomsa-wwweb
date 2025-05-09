@@ -95,7 +95,7 @@ export default function Footer() {
               <li><Link href="/services/odoo-gap-analysis" className="text-neutral-300 hover:text-white transition">
                 {language === 'en' ? 'Odoo Gap Analysis' : 'تحليل الفجوات أودو'}
               </Link></li>
-              <li><Link href="/services#implementation" className="text-neutral-300 hover:text-white transition">
+              <li><Link href="/services/odoo-implementation" className="text-neutral-300 hover:text-white transition">
                 {language === 'en' ? 'Odoo Implementation' : 'تنفيذ أودو'}
               </Link></li>
               <li><Link href="/services/odoo-customization" className="text-neutral-300 hover:text-white transition">
