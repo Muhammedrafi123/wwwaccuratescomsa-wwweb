@@ -105,7 +105,7 @@ export default function Header() {
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services#consultation" className="w-full cursor-pointer font-bold">
+                          <Link href="/services/odoo-consultation" className="w-full cursor-pointer font-bold">
                             Odoo Consultation
                           </Link>
                         </DropdownMenuItem>
@@ -248,7 +248,7 @@ export default function Header() {
                         </Link>
                         <div className="pl-4 space-y-3 border-l-2 border-gray-200">
                           <Link
-                            href="/services#consultation"
+                            href="/services/odoo-consultation"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
