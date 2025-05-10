@@ -28,10 +28,7 @@ export default function BlogThumbnail(props: SVGProps<SVGSVGElement>) {
         in Saudi Arabia
       </text>
       
-      {/* Decorative Elements */}
-      <circle cx="200" cy="150" r="5" fill="#1ea18c" />
-      <circle cx="220" cy="150" r="5" fill="#714B67" />
-      <circle cx="180" cy="150" r="5" fill="white" opacity="0.5" />
+      {/* No decorative elements */}
       
       {/* Gradient Definition */}
       <defs>
