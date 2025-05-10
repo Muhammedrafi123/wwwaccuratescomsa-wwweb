@@ -7,6 +7,8 @@ import {
   SupportIcon
 } from "@/assets/svg/ServiceIcons";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
 
 export default function Services() {
   const { t, language } = useLanguage();
@@ -18,7 +20,17 @@ export default function Services() {
       description: language === 'en' 
         ? "Expert Odoo guidance tailored to Saudi business requirements and regulations."
         : "خبرة متخصصة في أودو مصممة لتلبية متطلبات ولوائح الأعمال السعودية.",
-      colorClass: "bg-primary/10 text-primary"
+      colorClass: "bg-primary/10 text-primary",
+      url: "/services/odoo-consultation"
+    },
+    {
+      icon: ConsultationIcon,
+      title: language === 'en' ? "Gap Analysis" : "تحليل الفجوات",
+      description: language === 'en'
+        ? "Comprehensive assessment of your needs and how Odoo can address them effectively."
+        : "تقييم شامل لاحتياجاتك وكيف يمكن لأودو تلبيتها بفعالية.",
+      colorClass: "bg-accent/10 text-accent",
+      url: "/services/odoo-gap-analysis"
     },
     {
       icon: CustomizationIcon,
@@ -26,15 +38,17 @@ export default function Services() {
       description: language === 'en'
         ? "Tailored Odoo modules and features to match your unique business processes."
         : "وحدات وميزات أودو مخصصة لتتناسب مع عمليات عملك الفريدة.",
-      colorClass: "bg-secondary/10 text-secondary"
+      colorClass: "bg-secondary/10 text-secondary",
+      url: "/services/odoo-customization"
     },
     {
       icon: IntegrationsIcon,
-      title: language === 'en' ? "ZATCA Integration" : "تكامل هيئة الزكاة والضريبة والجمارك",
+      title: language === 'en' ? "Odoo Integration" : "تكامل أودو",
       description: language === 'en'
-        ? "Compliant e-invoicing solutions with ZATCA-approved Odoo implementation."
-        : "حلول فوترة إلكترونية متوافقة مع تنفيذ أودو المعتمد من هيئة الزكاة والضريبة والجمارك.",
-      colorClass: "bg-accent/10 text-accent"
+        ? "Seamless integration with existing systems, ZATCA, and third-party applications."
+        : "تكامل سلس مع الأنظمة الحالية، هيئة الزكاة والضريبة والجمارك، والتطبيقات الخارجية.",
+      colorClass: "bg-accent/10 text-accent",
+      url: "/services/odoo-integration"
     },
     {
       icon: ImplementationIcon,
@@ -42,23 +56,26 @@ export default function Services() {
       description: language === 'en'
         ? "Full-scale Odoo ERP deployment with Arabic and English interfaces."
         : "نشر نظام أودو ERP بالكامل مع واجهات باللغتين العربية والإنجليزية.",
-      colorClass: "bg-primary/10 text-primary"
+      colorClass: "bg-primary/10 text-primary",
+      url: "/services/odoo-implementation"
     },
     {
       icon: MigrationIcon,
-      title: language === 'en' ? "Data Migration" : "ترحيل البيانات",
+      title: language === 'en' ? "Odoo Migration" : "ترحيل البيانات",
       description: language === 'en'
         ? "Smooth transition from legacy systems to Odoo with data integrity guaranteed."
         : "انتقال سلس من الأنظمة القديمة إلى أودو مع ضمان سلامة البيانات.",
-      colorClass: "bg-secondary/10 text-secondary"
+      colorClass: "bg-secondary/10 text-secondary",
+      url: "/services/odoo-migration"
     },
     {
       icon: SupportIcon,
-      title: language === 'en' ? "Local Support" : "دعم محلي",
+      title: language === 'en' ? "Training & Support" : "تدريب ودعم",
       description: language === 'en'
-        ? "Multilingual support from our offices in Dammam, Riyadh, and Jeddah."
-        : "دعم متعدد اللغات من مكاتبنا في الدمام والرياض وجدة.",
-      colorClass: "bg-accent/10 text-accent"
+        ? "Comprehensive training and multilingual support for your Odoo implementation."
+        : "تدريب شامل ودعم متعدد اللغات لتنفيذ أودو الخاص بك.",
+      colorClass: "bg-accent/10 text-accent",
+      url: "/services/odoo-training-support"
     }
   ];
 
@@ -81,13 +98,20 @@ export default function Services() {
           {services.map((service, index) => (
             <div 
               key={index} 
-              className="bg-white rounded-xl shadow-md hover:shadow-xl p-6 card-hover"
+              className="bg-white rounded-xl shadow-md hover:shadow-xl p-6 card-hover flex flex-col"
             >
               <div className={`w-14 h-14 ${service.colorClass} rounded-full flex items-center justify-center mb-5`}>
                 <service.icon className="h-7 w-7" />
               </div>
               <h3 className="text-xl font-black text-[#000000] mb-3">{service.title}</h3>
-              <p className="text-neutral-800">{service.description}</p>
+              <p className="text-neutral-800 mb-4">{service.description}</p>
+              <div className="mt-auto">
+                <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
+                  <Link href={service.url}>
+                    {language === 'en' ? 'Learn More' : 'اقرأ المزيد'}
+                  </Link>
+                </Button>
+              </div>
             </div>
           ))}
         </div>
