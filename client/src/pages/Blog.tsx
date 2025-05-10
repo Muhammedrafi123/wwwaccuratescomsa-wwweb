@@ -13,8 +13,18 @@ import ImplementationServicesBlogThumbnail from "@/assets/svg/ImplementationServ
 import BenefitsBlogThumbnail from "@/assets/svg/BenefitsBlogThumbnail";
 import ZatcaBlogThumbnail from "@/assets/svg/ZatcaBlogThumbnail";
 import CustomizationBlogThumbnail from "@/assets/svg/CustomizationBlogThumbnail";
+import PartnerBlogThumbnail from "@/assets/svg/PartnerBlogThumbnail";
 
 const BLOG_POSTS = [
+  {
+    id: "choosing-odoo-partner-saudi-arabia",
+    title: "Choosing the Right Odoo Partner in Saudi Arabia",
+    excerpt: "Selecting the right Odoo implementation partner is crucial for ERP success. Learn the key factors to consider when choosing a certified Odoo partner in Saudi Arabia.",
+    date: "2024-02-15",
+    readTime: "8 min read",
+    category: "Odoo Partner Selection",
+    thumbnail: <PartnerBlogThumbnail />
+  },
   {
     id: "odoo-implementation-services-saudi-arabia",
     title: "Odoo ERP Implementation Services in Saudi Arabia: Streamlining Your Business",
