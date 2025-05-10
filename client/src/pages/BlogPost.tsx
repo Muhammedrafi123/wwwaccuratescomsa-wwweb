@@ -55,7 +55,7 @@ export default function BlogPost() {
   };
   
   const shareViaWhatsApp = () => {
-    window.open(`https://wa.me/?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
+    window.open(`https://wa.me/966536326303?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
   };
   
   return (
@@ -172,7 +172,7 @@ export default function BlogPost() {
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
                 <div>
-                  <h3 className="font-black text-lg">Mohammed Rushan</h3>
+                  <h3 className="font-black text-lg">Mohammed Roshan</h3>
                   <p className="text-gray-600 text-sm mb-1">Odoo Functional Consultant | Accurate Management Systems</p>
                   <div className="flex items-center gap-3">
                     <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
