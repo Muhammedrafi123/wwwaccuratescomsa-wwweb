@@ -12,6 +12,15 @@ import BlogThumbnail from "@/assets/svg/BlogThumbnail";
 
 const BLOG_POSTS = [
   {
+    id: "benefits-odoo-implementation-saudi-arabia",
+    title: "Benefits of Odoo ERP Implementation Services in Saudi Arabia",
+    excerpt: "Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia with localized solutions and expert support.",
+    date: "2023-11-15",
+    readTime: "7 min read",
+    category: "Odoo Implementation",
+    thumbnail: <BlogThumbnail />
+  },
+  {
     id: "odoo-implementation-guide",
     title: "Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia",
     excerpt: "Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners.",

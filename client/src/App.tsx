@@ -43,6 +43,7 @@ function Router() {
           <Route path="/solutions/manufacturing" component={Manufacturing} />
           <Route path="/contact" component={Contact} />
           <Route path="/blog" component={Blog} />
+          <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BlogPost} />
           <Route path="/blog/odoo-implementation-guide" component={BlogPost} />
           <Route path="/blog/zatca-compliance-odoo" component={BlogPost} />
           <Route component={NotFound} />
