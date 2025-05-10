@@ -94,17 +94,17 @@ export default function Services() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           {services.map((service, index) => (
             <div 
               key={index} 
-              className="bg-white rounded-xl shadow-md hover:shadow-xl p-6 card-hover flex flex-col"
+              className="bg-white rounded-xl shadow-md hover:shadow-xl p-4 card-hover flex flex-col"
             >
-              <div className={`w-14 h-14 ${service.colorClass} rounded-full flex items-center justify-center mb-5`}>
-                <service.icon className="h-7 w-7" />
+              <div className={`w-12 h-12 ${service.colorClass} rounded-full flex items-center justify-center mb-3`}>
+                <service.icon className="h-6 w-6" />
               </div>
-              <h3 className="text-xl font-black text-[#000000] mb-3">{service.title}</h3>
-              <p className="text-neutral-800 mb-4">{service.description}</p>
+              <h3 className="text-lg font-black text-[#000000] mb-2">{service.title}</h3>
+              <p className="text-neutral-800 mb-3 text-sm">{service.description}</p>
               <div className="mt-auto">
                 <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
                   <Link href={service.url}>
