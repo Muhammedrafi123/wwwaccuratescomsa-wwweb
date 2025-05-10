@@ -14,8 +14,18 @@ import BenefitsBlogThumbnail from "@/assets/svg/BenefitsBlogThumbnail";
 import ZatcaBlogThumbnail from "@/assets/svg/ZatcaBlogThumbnail";
 import CustomizationBlogThumbnail from "@/assets/svg/CustomizationBlogThumbnail";
 import PartnerBlogThumbnail from "@/assets/svg/PartnerBlogThumbnail";
+import ImplementationStepsBlogThumbnail from "@/assets/svg/ImplementationStepsBlogThumbnail";
 
 const BLOG_POSTS = [
+  {
+    id: "odoo-implementation-steps-guide",
+    title: "Streamlined Odoo ERP Implementation: Your Complete Guide",
+    excerpt: "A step-by-step guide to implementing Odoo ERP successfully in your organization. From preparation to go-live and beyond, learn the critical steps for a smooth Odoo deployment.",
+    date: "2024-03-10",
+    readTime: "9 min read",
+    category: "Odoo Implementation",
+    thumbnail: <ImplementationStepsBlogThumbnail />
+  },
   {
     id: "choosing-odoo-partner-saudi-arabia",
     title: "Choosing the Right Odoo Partner in Saudi Arabia",
