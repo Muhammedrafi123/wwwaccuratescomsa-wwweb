@@ -17,8 +17,18 @@ import PartnerBlogThumbnail from "@/assets/svg/PartnerBlogThumbnail";
 import ImplementationStepsBlogThumbnail from "@/assets/svg/ImplementationStepsBlogThumbnail";
 import InventoryValuationBlogThumbnail from "@/assets/svg/InventoryValuationBlogThumbnail";
 import ImplementationCostsBlogThumbnail from "@/assets/svg/ImplementationCostsBlogThumbnail";
+import ImplementationApproachesBlogThumbnail from "@/assets/svg/ImplementationApproachesBlogThumbnail";
 
 const BLOG_POSTS = [
+  {
+    id: "erp-implementation-approaches",
+    title: "ERP Implementation Approaches: Choosing the Best Strategy for Your Business",
+    excerpt: "Explore different ERP implementation strategies and methodologies to determine which approach aligns best with your organization's goals, resources, and timelines.",
+    date: "2024-03-22",
+    readTime: "6 min read",
+    category: "ERP Strategy",
+    thumbnail: <ImplementationApproachesBlogThumbnail />
+  },
   {
     id: "odoo-erp-implementation-costs",
     title: "Comprehensive Breakdown of Odoo ERP Implementation Costs",
