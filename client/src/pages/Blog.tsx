@@ -18,8 +18,18 @@ import ImplementationStepsBlogThumbnail from "@/assets/svg/ImplementationStepsBl
 import InventoryValuationBlogThumbnail from "@/assets/svg/InventoryValuationBlogThumbnail";
 import ImplementationCostsBlogThumbnail from "@/assets/svg/ImplementationCostsBlogThumbnail";
 import ImplementationApproachesBlogThumbnail from "@/assets/svg/ImplementationApproachesBlogThumbnail";
+import OdooVsErpnextBlogThumbnail from "@/assets/svg/OdooVsErpnextBlogThumbnail";
 
 const BLOG_POSTS = [
+  {
+    id: "odoo-vs-erpnext-comparison",
+    title: "Odoo vs ERPNext: Which ERP Solution is Right for Your Business?",
+    excerpt: "A detailed comparison of Odoo and ERPNext ERP systems, covering licensing costs, customization options, scalability, performance, integrations, and community support.",
+    date: "2024-02-15",
+    readTime: "7 min read",
+    category: "ERP Comparison",
+    thumbnail: <OdooVsErpnextBlogThumbnail />
+  },
   {
     id: "erp-implementation-approaches",
     title: "ERP Implementation Approaches: Choosing the Best Strategy for Your Business",
