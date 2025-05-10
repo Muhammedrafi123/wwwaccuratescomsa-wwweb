@@ -15,8 +15,18 @@ import ZatcaBlogThumbnail from "@/assets/svg/ZatcaBlogThumbnail";
 import CustomizationBlogThumbnail from "@/assets/svg/CustomizationBlogThumbnail";
 import PartnerBlogThumbnail from "@/assets/svg/PartnerBlogThumbnail";
 import ImplementationStepsBlogThumbnail from "@/assets/svg/ImplementationStepsBlogThumbnail";
+import InventoryValuationBlogThumbnail from "@/assets/svg/InventoryValuationBlogThumbnail";
 
 const BLOG_POSTS = [
+  {
+    id: "inventory-valuation-odoo-14",
+    title: "Inventory Valuation in Odoo 14: Understanding Your Stock Value",
+    excerpt: "Discover how Odoo 14 handles inventory valuation, the different valuation methods available, and how to configure and use them to accurately track and manage your stock value.",
+    date: "2024-02-20",
+    readTime: "7 min read",
+    category: "Inventory Management",
+    thumbnail: <InventoryValuationBlogThumbnail />
+  },
   {
     id: "odoo-implementation-steps-guide",
     title: "Streamlined Odoo ERP Implementation: Your Complete Guide",
