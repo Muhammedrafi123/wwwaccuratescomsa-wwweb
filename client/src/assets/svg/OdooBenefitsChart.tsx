@@ -6,8 +6,12 @@ export default function OdooBenefitsChart(props: SVGProps<SVGSVGElement>) {
       viewBox="0 0 800 400"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
+      role="img"
+      aria-labelledby="odooBenefitsChartTitle odooBenefitsChartDesc"
       {...props}
     >
+      <title id="odooBenefitsChartTitle">Key Benefits of Odoo ERP Implementation for Saudi Businesses</title>
+      <desc id="odooBenefitsChartDesc">A chart showing the main benefits of Odoo ERP including improved efficiency, cost reduction, centralized data management, real-time insights, compliance with Saudi regulations, and scalability.</desc>
       <rect width="800" height="400" rx="8" fill="#F8F9FA" />
       
       {/* Improved Efficiency Bar */}

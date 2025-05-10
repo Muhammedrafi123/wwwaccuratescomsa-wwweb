@@ -6,8 +6,12 @@ export default function OdooFeaturesDiagram(props: SVGProps<SVGSVGElement>) {
       viewBox="0 0 800 500"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
+      role="img"
+      aria-labelledby="odooFeaturesDiagramTitle odooFeaturesDiagramDesc"
       {...props}
     >
+      <title id="odooFeaturesDiagramTitle">Odoo ERP Modules for Saudi Businesses</title>
+      <desc id="odooFeaturesDiagramDesc">A diagram showing Odoo ERP core system in the center with connected modules including Sales & CRM, Inventory, Accounting, ZATCA E-Invoicing, Manufacturing, HR & Payroll, Project Management, and Arabic Localization.</desc>
       <rect width="800" height="500" rx="8" fill="#F8F9FA" />
       
       {/* Main Center Circle */}

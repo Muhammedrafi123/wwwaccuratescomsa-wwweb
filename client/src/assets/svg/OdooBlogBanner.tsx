@@ -6,8 +6,11 @@ export default function OdooBlogBanner(props: SVGProps<SVGSVGElement>) {
       viewBox="0 0 1200 320"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
+      role="img"
+      aria-labelledby="odooBlogBannerTitle"
       {...props}
     >
+      <title id="odooBlogBannerTitle">Odoo ERP Implementation in Saudi Arabia - Blog Banner with ERP Dashboard Visualization</title>
       {/* Background */}
       <rect width="1200" height="320" fill="url(#banner-gradient)" />
       
