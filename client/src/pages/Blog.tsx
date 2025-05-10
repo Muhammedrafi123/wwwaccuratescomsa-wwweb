@@ -9,6 +9,10 @@ import { SEO } from "@/components/shared/SEO";
 // Sample blog posts structure - in production this would come from an API
 // Import the blog thumbnail at the top of the file
 import BlogThumbnail from "@/assets/svg/BlogThumbnail";
+import ImplementationServicesBlogThumbnail from "@/assets/svg/ImplementationServicesBlogThumbnail";
+import BenefitsBlogThumbnail from "@/assets/svg/BenefitsBlogThumbnail";
+import ZatcaBlogThumbnail from "@/assets/svg/ZatcaBlogThumbnail";
+import CustomizationBlogThumbnail from "@/assets/svg/CustomizationBlogThumbnail";
 
 const BLOG_POSTS = [
   {
@@ -18,7 +22,7 @@ const BLOG_POSTS = [
     date: "2024-01-20",
     readTime: "5 min read",
     category: "Odoo Implementation",
-    thumbnail: <BlogThumbnail />
+    thumbnail: <ImplementationServicesBlogThumbnail />
   },
   {
     id: "benefits-odoo-implementation-saudi-arabia",
@@ -27,7 +31,7 @@ const BLOG_POSTS = [
     date: "2023-11-15",
     readTime: "7 min read",
     category: "Odoo Implementation",
-    thumbnail: <BlogThumbnail />
+    thumbnail: <BenefitsBlogThumbnail />
   },
   {
     id: "odoo-implementation-guide",
@@ -44,7 +48,8 @@ const BLOG_POSTS = [
     excerpt: "Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo.",
     date: "2023-06-22",
     readTime: "6 min read",
-    category: "ZATCA Compliance"
+    category: "ZATCA Compliance",
+    thumbnail: <ZatcaBlogThumbnail />
   },
   {
     id: "odoo-customization",
@@ -52,7 +57,8 @@ const BLOG_POSTS = [
     excerpt: "Learn how to tailor Odoo to meet specific business needs in Saudi Arabia, with insights into Arabic localization and compliance considerations from Odoo Silver Partners.",
     date: "2023-07-10",
     readTime: "7 min read",
-    category: "Odoo Customization"
+    category: "Odoo Customization",
+    thumbnail: <CustomizationBlogThumbnail />
   },
   {
     id: "odoo-modules-guide",
