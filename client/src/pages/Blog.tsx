@@ -19,8 +19,18 @@ import InventoryValuationBlogThumbnail from "@/assets/svg/InventoryValuationBlog
 import ImplementationCostsBlogThumbnail from "@/assets/svg/ImplementationCostsBlogThumbnail";
 import ImplementationApproachesBlogThumbnail from "@/assets/svg/ImplementationApproachesBlogThumbnail";
 import OdooVsErpnextBlogThumbnail from "@/assets/svg/OdooVsErpnextBlogThumbnail";
+import OdooProjectGuideBlogThumbnail from "@/assets/svg/OdooProjectGuideBlogThumbnail";
 
 const BLOG_POSTS = [
+  {
+    id: "odoo-project-example-guide",
+    title: "Odoo Project Example: A Step-by-Step Guide with Odoo 17",
+    excerpt: "A practical walkthrough of implementing an Odoo 17 project, featuring a retail business case study and detailed implementation steps to help you understand Odoo's project management capabilities.",
+    date: "2024-04-12",
+    readTime: "8 min read",
+    category: "Odoo Implementation",
+    thumbnail: <OdooProjectGuideBlogThumbnail />
+  },
   {
     id: "odoo-vs-erpnext-comparison",
     title: "Odoo vs ERPNext: Which ERP Solution is Right for Your Business?",
