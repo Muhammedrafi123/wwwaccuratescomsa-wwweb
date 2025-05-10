@@ -16,8 +16,18 @@ import CustomizationBlogThumbnail from "@/assets/svg/CustomizationBlogThumbnail"
 import PartnerBlogThumbnail from "@/assets/svg/PartnerBlogThumbnail";
 import ImplementationStepsBlogThumbnail from "@/assets/svg/ImplementationStepsBlogThumbnail";
 import InventoryValuationBlogThumbnail from "@/assets/svg/InventoryValuationBlogThumbnail";
+import ImplementationCostsBlogThumbnail from "@/assets/svg/ImplementationCostsBlogThumbnail";
 
 const BLOG_POSTS = [
+  {
+    id: "odoo-erp-implementation-costs",
+    title: "Comprehensive Breakdown of Odoo ERP Implementation Costs",
+    excerpt: "Understanding the factors that influence Odoo ERP implementation costs and how to budget effectively for your digital transformation project.",
+    date: "2024-01-15",
+    readTime: "8 min read",
+    category: "ERP Implementation",
+    thumbnail: <ImplementationCostsBlogThumbnail />
+  },
   {
     id: "inventory-valuation-odoo-14",
     title: "Inventory Valuation in Odoo 14: Understanding Your Stock Value",

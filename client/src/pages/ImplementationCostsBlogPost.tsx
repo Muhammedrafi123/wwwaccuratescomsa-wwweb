@@ -1,0 +1,826 @@
+import { useState } from "react";
+import { SEO } from "@/components/shared/SEO";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { 
+  Link 
+} from "wouter";
+import { 
+  ArrowLeft, 
+  Calendar, 
+  Clock, 
+  Share2, 
+  Mail, 
+  Linkedin, 
+  Twitter,
+  ChevronRight,
+  User,
+  Copy,
+  X,
+  ArrowRight,
+  Check,
+  DollarSign
+} from "lucide-react";
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
+import {
+  Table,
+  TableBody,
+  TableCaption,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
+import ImplementationCostsBlogBanner from "@/assets/svg/ImplementationCostsBlogBanner";
+
+export default function ImplementationCostsBlogPost() {
+  const [copied, setCopied] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
+  
+  const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+  const blogTitle = "Comprehensive Breakdown of Odoo ERP Implementation Costs";
+  
+  const handleCopyLink = () => {
+    navigator.clipboard.writeText(currentUrl).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    });
+  };
+  
+  const shareViaEmail = () => {
+    window.location.href = `mailto:?subject=${encodeURIComponent(blogTitle)}&body=${encodeURIComponent(`Check out this article: ${currentUrl}`)}`;
+  };
+  
+  const shareViaTwitter = () => {
+    window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(currentUrl)}&text=${encodeURIComponent(blogTitle)}`, '_blank');
+  };
+  
+  const shareViaLinkedIn = () => {
+    window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(currentUrl)}`, '_blank');
+  };
+  
+  const shareViaWhatsApp = () => {
+    window.open(`https://wa.me/966536326303?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
+  };
+  
+  return (
+    <>
+      <SEO
+        title="Comprehensive Breakdown of Odoo ERP Implementation Costs"
+        description="Understand the key factors influencing Odoo ERP implementation costs, detailed breakdown of licensing, customization, training, and ongoing support expenses for businesses in Saudi Arabia."
+        keywords={[
+          "Odoo implementation costs", 
+          "ERP cost breakdown", 
+          "Odoo licensing costs", 
+          "Odoo customization pricing", 
+          "Odoo ERP budget planning", 
+          "Odoo implementation expenses", 
+          "Odoo implementation ROI", 
+          "Odoo cost factors", 
+          "ERP implementation budget",
+          "Odoo implementation Saudi Arabia"
+        ]}
+        ogType="article"
+      />
+      <main className="pb-8">
+        {/* Hero Section */}
+        {/* Banner */}
+        <section className="relative">
+          <div className="w-full h-auto">
+            <ImplementationCostsBlogBanner className="w-full" />
+          </div>
+          <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
+            <div className="max-w-6xl mx-auto">
+              <Link href="/blog">
+                <Button variant="secondary" className="mb-4 rounded-full" size="sm">
+                  <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </section>
+        
+        {/* Blog Header */}
+        <section className="py-8 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <div className="flex flex-wrap items-center gap-3 mb-3">
+                <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
+                  ERP Implementation
+                </span>
+                <div className="flex items-center text-gray-500 text-sm">
+                  <Calendar className="h-4 w-4 mr-1" />
+                  <span>January 15, 2024</span>
+                </div>
+                <div className="flex items-center text-gray-500 text-sm">
+                  <Clock className="h-4 w-4 mr-1" />
+                  <span>8 min read</span>
+                </div>
+                <div className="flex items-center ml-auto">
+                  <Popover open={shareOpen} onOpenChange={setShareOpen}>
+                    <PopoverTrigger asChild>
+                      <Button variant="outline" className="rounded-full" size="sm">
+                        <Share2 className="h-4 w-4 mr-2" /> Share
+                      </Button>
+                    </PopoverTrigger>
+                    <PopoverContent className="w-auto p-2" side="bottom" align="end">
+                      <div className="grid gap-2">
+                        <div className="flex items-center justify-between p-2">
+                          <h4 className="font-semibold text-sm">Share this article</h4>
+                          <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
+                            <X className="h-4 w-4" />
+                          </Button>
+                        </div>
+                        <div className="flex gap-2 p-2">
+                          <Button onClick={shareViaTwitter} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#1DA1F2] hover:bg-[#1DA1F2]/90 text-white">
+                            <Twitter className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaLinkedIn} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#0A66C2] hover:bg-[#0A66C2]/90 text-white">
+                            <Linkedin className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaEmail} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-gray-700 hover:bg-gray-700/90 text-white">
+                            <Mail className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaWhatsApp} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#25D366] hover:bg-[#25D366]/90 text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                              <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                            </svg>
+                          </Button>
+                        </div>
+                        <div className="flex items-center rounded-md border p-2">
+                          <input
+                            className="w-full flex-1 bg-transparent text-sm outline-none"
+                            type="text"
+                            value={currentUrl}
+                            readOnly
+                          />
+                          <Button onClick={handleCopyLink} variant="ghost" size="icon" className="h-6 w-6">
+                            {copied ? <span className="text-xs text-green-600">Copied!</span> : <Copy className="h-3 w-3" />}
+                          </Button>
+                        </div>
+                      </div>
+                    </PopoverContent>
+                  </Popover>
+                </div>
+              </div>
+              
+              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
+                Comprehensive Breakdown of Odoo ERP Implementation Costs
+              </h1>
+              
+              <p className="text-xl text-gray-700 mb-6">
+                Understanding the factors that influence Odoo ERP implementation costs and how to budget effectively for your digital transformation project.
+              </p>
+              
+              {/* Author Info */}
+              <div className="flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg">
+                <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
+                  <User className="w-8 h-8 text-gray-500" />
+                </div>
+                <div>
+                  <h3 className="font-black text-lg">Mohammed Roshan</h3>
+                  <p className="text-gray-600 text-sm mb-1">Odoo Functional Consultant | Accurate Management Systems</p>
+                  <div className="flex items-center gap-3">
+                    <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                      <Linkedin className="w-4 h-4" />
+                    </a>
+                    <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
+                      <Mail className="w-4 h-4" />
+                    </a>
+                    <a href="https://wa.me/966536326303" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                      <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                        <path d="M14.5 14.05C14.17 14.15 13.79 14.22 13.36 14.27C12.93 14.32 12.5 14.34 12.06 14.34C11.3827 14.332 10.7092 14.2496 10.06 14.09C9.40243 13.9561 8.75759 13.7576 8.14001 13.5C7.59252 13.2677 7.0765 12.9621 6.60001 12.59C5.81124 11.9574 5.14845 11.1645 4.65001 10.26C4.36055 9.7868 4.16166 9.26251 4.06001 8.71C3.97304 8.21985 3.97304 7.72015 4.06001 7.23C4.1437 6.76081 4.31907 6.31145 4.57553 5.90625C4.83198 5.50105 5.16564 5.14883 5.56001 4.87C5.77404 4.7313 6.01253 4.63317 6.26001 4.58C6.36127 4.56226 6.46512 4.56561 6.56444 4.58986C6.66376 4.61411 6.75611 4.65865 6.83569 4.72021C6.91527 4.78177 6.98026 4.85877 7.02656 4.94593C7.07287 5.0331 7.09946 5.12844 7.10439 5.22686C7.10933 5.32527 7.09252 5.42339 7.05501 5.51412C7.0175 5.60486 6.96021 5.68624 6.88657 5.75331C6.81293 5.82038 6.72474 5.87162 6.62739 5.90405C6.53004 5.93648 6.42546 5.94935 6.32001 5.94C6.00001 5.94 5.85001 6.05 5.85001 6.3C5.85001 6.55 6.00001 7.14 7.33001 8.9C8.66001 10.66 9.89001 11.16 10.23 11.16C10.57 11.16 10.65 10.98 10.66 10.61C10.6681 10.4427 10.6214 10.2784 10.53 10.14C10.4344 10.0045 10.3171 9.88519 10.18 9.79C10.0222 9.68583 9.84557 9.61823 9.66001 9.59C9.54079 9.57475 9.42871 9.52711 9.33755 9.45369C9.24639 9.38027 9.18037 9.28415 9.14802 9.17682C9.11566 9.06949 9.11837 8.9555 9.15576 8.84968C9.19315 8.74387 9.26351 8.65054 9.35791 8.58077C9.4523 8.51099 9.5661 8.46786 9.68655 8.45659C9.80699 8.44533 9.92806 8.46642 10.0369 8.51745C10.1458 8.56847 10.2381 8.6477 10.304 8.74728C10.3699 8.84685 10.4068 8.96245 10.41 9.08C10.41 9.61 10.78 10.06 11.31 10.06C11.84 10.06 12.59 9.7 13.15 9.19C13.71 8.68 13.87 8.15 13.67 7.95C13.47 7.75 13.26 7.91 13.1 8.02C12.94 8.13 12.83 8.21 12.76 8.16C12.6876 8.11321 12.6319 8.04981 12.5992 7.9759C12.5664 7.90198 12.5579 7.82076 12.5746 7.74192C12.5913 7.66308 12.6327 7.5901 12.6933 7.5305C12.7539 7.4709 12.8307 7.42727 12.91 7.4C13.37 7.4 13.97 7.52 14.25 7.93C14.53 8.34 14.57 9.23 14.25 10.03C13.93 10.83 13.06 11.7 12.06 12.07C11.06 12.44 10.26 12.07 9.95001 11.67C9.64001 11.27 9.55001 10.08 9.89001 8.95V8.94C9.89001 8.83 9.77001 8.77 9.66001 8.83C9.55001 8.89 7.99001 9.92 7.95001 12.08C7.93202 12.6172 8.0359 13.1518 8.25665 13.6408C8.47739 14.1298 8.80896 14.5599 9.22541 14.9002C9.64186 15.2404 10.1323 15.483 10.6606 15.6102C11.189 15.7374 11.7414 15.7462 12.2733 15.6358C12.8052 15.5254 13.3024 15.2986 13.729 14.9721C14.1556 14.6455 14.5002 14.2271 14.7356 13.7466C14.971 13.2661 15.1013 12.7366 15.1165 12.1978C15.1317 11.6591 15.0313 11.1236 14.82 10.63C14.5 10.63 14.25 10.27 14.25 9.83C14.25 9.39 14.64 9.02 15.12 9.02C15.6 9.02 15.75 9.44 15.82 9.84C15.89 10.24 16.27 11.6 14.5 14.05Z" fill="currentColor"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="flex justify-start mb-4">
+                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
+                  <span className="mr-1 font-black">Certified</span>
+                  <span className="font-black text-xl mx-1">Odoo</span>
+                  <span className="ml-1 font-black">Silver Partner</span>
+                </div>
+              </div>
+              
+              {/* Table of Contents */}
+              <Card className="mb-8">
+                <CardContent className="p-6">
+                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
+                  <ul className="space-y-2 text-gray-700">
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#introduction" className="hover:text-primary transition-colors">Introduction: Why Odoo ERP?</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#key-factors" className="hover:text-primary transition-colors">Key Factors Influencing Odoo Implementation Costs</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#cost-breakdown" className="hover:text-primary transition-colors">Odoo Implementation Cost Breakdown</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#roi" className="hover:text-primary transition-colors">ROI Highlights of Odoo ERP Implementation</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#how-accurate-helps" className="hover:text-primary transition-colors">How Accurate's Services Help</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#why-choose" className="hover:text-primary transition-colors">Why Choose Accurate for Odoo ERP Implementation?</a>
+                    </li>
+                  </ul>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+        
+        {/* Blog Content */}
+        <section className="py-8 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <div className="prose prose-lg prose-teal max-w-none">
+                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">Introduction: Why Odoo ERP?</h2>
+                <p>
+                  In today's competitive business landscape, digital transformation through ERP (Enterprise Resource Planning) implementation has become essential for businesses aiming to optimize operations, enhance productivity, and drive growth. Odoo, with its comprehensive suite of business applications, stands out as a flexible and scalable solution for organizations of all sizes across various industries.
+                </p>
+                <p>
+                  However, understanding the cost structure of an Odoo ERP implementation project is critical for businesses to plan effectively and ensure a successful deployment. Unlike some ERP solutions with opaque pricing models, Odoo offers transparency in its licensing costs, but the total implementation expenses depend on various factors specific to each organization's needs and circumstances.
+                </p>
+                <p>
+                  This comprehensive guide breaks down the costs associated with Odoo ERP implementation, helping decision-makers develop realistic budget expectations and plan for a successful digital transformation journey.
+                </p>
+                
+                <h2 id="key-factors" className="scroll-mt-20 font-black text-[#000000] mt-8">Key Factors Influencing Odoo Implementation Costs</h2>
+                <p>
+                  Several critical factors determine the overall cost of an Odoo ERP implementation project:
+                </p>
+                
+                <h3 className="font-bold text-[#000000]">Business Size and Complexity</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Company Size:</strong> Larger organizations typically require more complex implementations, additional users, and extensive data migration, which increase costs.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Business Processes:</strong> The complexity of your existing business processes and the need for process re-engineering will impact implementation time and costs.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Number of Users:</strong> Odoo licensing costs scale with the number of users, directly influencing the total project budget.
+                    </div>
+                  </li>
+                </ul>
+                
+                <h3 className="font-bold text-[#000000] mt-4">Deployment Options</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Cloud vs. On-premises:</strong> Odoo Cloud offers convenience with lower initial costs and automatic updates, while on-premises deployment provides more control but requires additional infrastructure and maintenance expenses.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Community vs. Enterprise:</strong> The free Community edition offers basic functionality but lacks enterprise features, support, and long-term version stability, which can impact total cost of ownership.
+                    </div>
+                  </li>
+                </ul>
+                
+                <h3 className="font-bold text-[#000000] mt-4">Customization Requirements</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Standard vs. Custom:</strong> Using Odoo's standard functionality is more cost-effective than extensive customizations, which require additional development time and resources.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Custom Modules:</strong> The need for custom module development to address specific business requirements significantly impacts implementation costs.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Integrations:</strong> Connecting Odoo with existing systems (CRM, e-commerce platforms, payment gateways, etc.) adds complexity and cost to the implementation.
+                    </div>
+                  </li>
+                </ul>
+                
+                <h3 className="font-bold text-[#000000] mt-4">Implementation Approach</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Phased vs. Big Bang:</strong> A phased implementation approach spread over time may reduce initial costs but can extend the overall project timeline, while a big bang approach requires more resources upfront.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">In-house vs. Partner:</strong> Working with a certified Odoo partner provides expertise but adds professional service costs, while in-house implementation may save on service fees but risk project delays and inefficiencies.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Project Management:</strong> The quality and experience of project management can significantly impact the efficiency and overall cost of the implementation.
+                    </div>
+                  </li>
+                </ul>
+                
+                <h3 className="font-bold text-[#000000] mt-4">Training Needs</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">User Training:</strong> Comprehensive training programs ensure successful adoption but add to the implementation costs.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Admin Training:</strong> Technical training for system administrators is essential for long-term system management and maintenance.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Documentation:</strong> Creating comprehensive user documentation adds costs but improves adoption and reduces long-term support needs.
+                    </div>
+                  </li>
+                </ul>
+                
+                <h2 id="cost-breakdown" className="scroll-mt-20 font-black text-[#000000] mt-8">Odoo Implementation Cost Breakdown</h2>
+                <p>
+                  To help you understand the financial implications of an Odoo ERP implementation, let's break down the costs into specific categories with typical price ranges based on business size:
+                </p>
+                
+                <div className="overflow-x-auto my-8">
+                  <Table>
+                    <TableCaption>Odoo Implementation Cost Breakdown by Business Size</TableCaption>
+                    <TableHeader className="bg-primary/10">
+                      <TableRow>
+                        <TableHead className="w-[200px] font-bold">Cost Component</TableHead>
+                        <TableHead className="font-bold">Small Business<br/>(5-50 employees)</TableHead>
+                        <TableHead className="font-bold">Medium Business<br/>(51-200 employees)</TableHead>
+                        <TableHead className="font-bold">Large Business<br/>(201+ employees)</TableHead>
+                      </TableRow>
+                    </TableHeader>
+                    <TableBody>
+                      <TableRow>
+                        <TableCell className="font-semibold">Licensing (Annual)</TableCell>
+                        <TableCell>$5,000 - $15,000</TableCell>
+                        <TableCell>$15,000 - $50,000</TableCell>
+                        <TableCell>$50,000 - $150,000+</TableCell>
+                      </TableRow>
+                      <TableRow>
+                        <TableCell className="font-semibold">Implementation Services</TableCell>
+                        <TableCell>$10,000 - $30,000</TableCell>
+                        <TableCell>$30,000 - $100,000</TableCell>
+                        <TableCell>$100,000 - $300,000+</TableCell>
+                      </TableRow>
+                      <TableRow>
+                        <TableCell className="font-semibold">Customization</TableCell>
+                        <TableCell>$5,000 - $20,000</TableCell>
+                        <TableCell>$20,000 - $80,000</TableCell>
+                        <TableCell>$80,000 - $250,000+</TableCell>
+                      </TableRow>
+                      <TableRow>
+                        <TableCell className="font-semibold">Data Migration</TableCell>
+                        <TableCell>$2,000 - $8,000</TableCell>
+                        <TableCell>$8,000 - $25,000</TableCell>
+                        <TableCell>$25,000 - $100,000+</TableCell>
+                      </TableRow>
+                      <TableRow>
+                        <TableCell className="font-semibold">Training</TableCell>
+                        <TableCell>$2,000 - $5,000</TableCell>
+                        <TableCell>$5,000 - $15,000</TableCell>
+                        <TableCell>$15,000 - $50,000+</TableCell>
+                      </TableRow>
+                      <TableRow>
+                        <TableCell className="font-semibold">Integrations</TableCell>
+                        <TableCell>$3,000 - $10,000</TableCell>
+                        <TableCell>$10,000 - $40,000</TableCell>
+                        <TableCell>$40,000 - $150,000+</TableCell>
+                      </TableRow>
+                      <TableRow>
+                        <TableCell className="font-semibold">Infrastructure <br/>(On-premises only)</TableCell>
+                        <TableCell>$5,000 - $15,000</TableCell>
+                        <TableCell>$15,000 - $50,000</TableCell>
+                        <TableCell>$50,000 - $200,000+</TableCell>
+                      </TableRow>
+                      <TableRow className="bg-gray-50">
+                        <TableCell className="font-bold">Total First Year</TableCell>
+                        <TableCell className="font-bold">$27,000 - $103,000</TableCell>
+                        <TableCell className="font-bold">$103,000 - $360,000</TableCell>
+                        <TableCell className="font-bold">$360,000 - $1,200,000+</TableCell>
+                      </TableRow>
+                      <TableRow>
+                        <TableCell className="font-semibold">Annual Recurring <br/>(Licenses + Support)</TableCell>
+                        <TableCell>$7,000 - $20,000</TableCell>
+                        <TableCell>$20,000 - $70,000</TableCell>
+                        <TableCell>$70,000 - $200,000+</TableCell>
+                      </TableRow>
+                    </TableBody>
+                  </Table>
+                </div>
+                
+                <p className="text-sm text-gray-500 italic">
+                  Note: These figures are approximate ranges and can vary based on specific business requirements, regional factors, and the chosen implementation partner. The costs are in USD and represent typical ranges for businesses in Saudi Arabia and the Middle East.
+                </p>
+                
+                <h3 className="font-bold text-[#000000] mt-6">Detailed Explanation of Cost Components</h3>
+                
+                <h4 className="font-semibold text-[#000000]">1. Licensing Costs</h4>
+                <ul className="space-y-2">
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>User-based pricing:</strong> Odoo Enterprise licenses typically cost $24-36 per user per month (billed annually), depending on the number of users and apps.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>App selection:</strong> Each additional Odoo app adds to the licensing cost, though volume discounts are available.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Community Edition:</strong> The open-source Community Edition has no licensing costs but lacks many enterprise features and official support.
+                    </div>
+                  </li>
+                </ul>
+                
+                <h4 className="font-semibold text-[#000000] mt-4">2. Implementation Services</h4>
+                <ul className="space-y-2">
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Discovery and planning:</strong> Business analysis, requirement gathering, and solution design ($5,000-$30,000+).
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Configuration:</strong> Setting up Odoo to match business processes ($5,000-$50,000+).
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Project management:</strong> Typically 15-25% of the total implementation cost.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Testing and quality assurance:</strong> Ensuring the system meets requirements ($3,000-$40,000+).
+                    </div>
+                  </li>
+                </ul>
+                
+                <h4 className="font-semibold text-[#000000] mt-4">3. Customization</h4>
+                <ul className="space-y-2">
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Custom module development:</strong> Typically $80-150 per hour, with custom modules ranging from $5,000 to $50,000+ depending on complexity.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>UI/UX modifications:</strong> Custom interfaces and user experience enhancements ($2,000-$20,000+).
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Reports and dashboards:</strong> Custom reporting solutions ($1,000-$15,000+).
+                    </div>
+                  </li>
+                </ul>
+                
+                <h4 className="font-semibold text-[#000000] mt-4">4. Data Migration</h4>
+                <ul className="space-y-2">
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Data cleaning and preparation:</strong> Often overlooked but crucial for successful migration ($1,000-$20,000+).
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Data mapping and transformation:</strong> Converting data to match Odoo's structure ($1,000-$30,000+).
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Migration execution and validation:</strong> Ensuring data accuracy after migration ($2,000-$50,000+).
+                    </div>
+                  </li>
+                </ul>
+                
+                <h4 className="font-semibold text-[#000000] mt-4">5. Training</h4>
+                <ul className="space-y-2">
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>End-user training:</strong> Role-based training for staff ($100-$300 per user).
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Admin training:</strong> Technical training for system administrators ($2,000-$10,000).
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Documentation:</strong> Custom user manuals and process guides ($1,000-$15,000).
+                    </div>
+                  </li>
+                </ul>
+                
+                <h4 className="font-semibold text-[#000000] mt-4">6. Ongoing Support and Maintenance</h4>
+                <ul className="space-y-2">
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Support packages:</strong> Typically 15-25% of the license cost annually.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Updates and upgrades:</strong> Managing version updates and ensuring customizations remain compatible.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong>Hosting and infrastructure:</strong> Monthly costs for cloud hosting or maintaining on-premises servers.
+                    </div>
+                  </li>
+                </ul>
+                
+                <h2 id="roi" className="scroll-mt-20 font-black text-[#000000] mt-8">ROI Highlights of Odoo ERP Implementation</h2>
+                <p>
+                  While the costs of implementing Odoo ERP may seem significant, it's essential to consider the return on investment (ROI) that businesses typically achieve:
+                </p>
+                
+                <h3 className="font-bold text-[#000000]">Cost Savings</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Operational Efficiency:</strong> Businesses typically report 15-30% improvement in operational efficiency through process automation and streamlining.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Reduced IT Costs:</strong> Consolidating multiple systems into one integrated ERP solution can reduce IT maintenance costs by 20-35%.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Inventory Optimization:</strong> Better inventory management often leads to 10-25% reduction in inventory holding costs.
+                    </div>
+                  </li>
+                </ul>
+                
+                <h3 className="font-bold text-[#000000] mt-4">Revenue Enhancement</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Improved Customer Service:</strong> Enhanced CRM capabilities and streamlined operations typically improve customer satisfaction and retention by 15-25%.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Better Decision Making:</strong> Real-time analytics and reporting enable faster, data-driven decisions that can increase profitability by 5-15%.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Scalability:</strong> Odoo's modular approach allows businesses to scale operations and enter new markets more efficiently, supporting revenue growth.
+                    </div>
+                  </li>
+                </ul>
+                
+                <h3 className="font-bold text-[#000000] mt-4">Typical ROI Timeframe</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Small Businesses:</strong> Typically achieve ROI within 6-18 months after implementation.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Medium Businesses:</strong> Usually see ROI within 12-24 months.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Large Enterprises:</strong> Typically experience ROI within 18-36 months, with longer-term strategic benefits continuing beyond.
+                    </div>
+                  </li>
+                </ul>
+                
+                <h2 id="how-accurate-helps" className="scroll-mt-20 font-black text-[#000000] mt-8">How Accurate's Services Help</h2>
+                <p>
+                  As a certified Odoo Silver Partner in Saudi Arabia, Accurate Management Systems offers several advantages that can help optimize your Odoo implementation costs while maximizing value:
+                </p>
+                
+                <h3 className="font-bold text-[#000000]">Fixed Price Implementation</h3>
+                <p>
+                  We offer fixed-price implementation packages that provide cost certainty and eliminate the risk of budget overruns. Our transparent pricing model ensures you know exactly what you're paying for and why.
+                </p>
+                
+                <h3 className="font-bold text-[#000000] mt-4">Phased Approach</h3>
+                <p>
+                  Our recommended phased implementation approach allows you to spread costs over time while prioritizing the most critical business areas first. This approach delivers value faster while managing cash flow more effectively.
+                </p>
+                
+                <h3 className="font-bold text-[#000000] mt-4">Local Expertise</h3>
+                <p>
+                  Our deep understanding of the Saudi Arabian business environment, including regulatory requirements, local business practices, and cultural factors, helps avoid costly rework and ensures your Odoo implementation is optimized for the local market.
+                </p>
+                
+                <h3 className="font-bold text-[#000000] mt-4">Customization Optimization</h3>
+                <p>
+                  We help you leverage Odoo's standard functionality wherever possible, minimizing unnecessary customizations while ensuring your critical business requirements are met. This approach reduces both initial implementation costs and long-term maintenance expenses.
+                </p>
+                
+                <h3 className="font-bold text-[#000000] mt-4">Post-Implementation Support</h3>
+                <p>
+                  Our flexible support packages ensure your Odoo system continues to deliver value after go-live, with options tailored to your specific needs and budget.
+                </p>
+                
+                <h2 id="why-choose" className="scroll-mt-20 font-black text-[#000000] mt-8">Why Choose Accurate for Odoo ERP Implementation?</h2>
+                <p>
+                  At Accurate Management Systems, we differentiate ourselves by providing cost-effective Odoo implementations without compromising on quality:
+                </p>
+                
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Certified Expertise:</strong> As a certified Odoo Silver Partner, our team possesses the technical knowledge and implementation experience to ensure your project's success.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Local Presence:</strong> Our strong presence in Saudi Arabia means we understand the local business environment, regulatory requirements, and cultural nuances, minimizing implementation challenges.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Proven Methodology:</strong> Our structured implementation methodology, refined through numerous successful projects, ensures efficient use of resources and predictable outcomes.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Industry Experience:</strong> Our team's extensive experience across various industries allows us to provide tailored solutions that address specific sector requirements and challenges.
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <div>
+                      <strong className="text-black">Customer-Centric Approach:</strong> We prioritize understanding your business objectives and challenges, ensuring the implementation delivers tangible value aligned with your goals.
+                    </div>
+                  </li>
+                </ul>
+                
+                <p className="mt-6">
+                  Implementing Odoo ERP represents a significant investment, but when properly planned and executed, it delivers substantial returns through improved efficiency, enhanced decision-making, and sustainable growth. By understanding the cost factors and working with an experienced partner like Accurate Management Systems, businesses can optimize their investment while maximizing the benefits of their digital transformation journey.
+                </p>
+                
+                <div className="bg-gray-50 p-6 rounded-lg mt-10">
+                  <h3 className="font-black text-lg text-[#000000] mb-4">Ready to Start Your Odoo Implementation Journey?</h3>
+                  <p className="mb-4">
+                    Contact our expert team today for a personalized consultation and detailed cost estimate tailored to your specific business requirements. We'll help you develop a budget-friendly implementation plan that delivers maximum value.
+                  </p>
+                  <div className="flex flex-wrap gap-3">
+                    <Link href="/contact">
+                      <Button className="rounded-full">
+                        Get a Free Cost Estimate
+                      </Button>
+                    </Link>
+                    <Link href="/services/odoo-implementation">
+                      <Button variant="outline" className="rounded-full">
+                        Learn More About Our Implementation Services
+                      </Button>
+                    </Link>
+                  </div>
+                </div>
+              </div>
+              
+              {/* Related Articles */}
+              <div className="mt-12 pt-8 border-t border-gray-200">
+                <h3 className="font-black text-2xl text-[#000000] mb-6">Related Articles</h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <CardContent className="p-6">
+                      <h4 className="font-black text-lg text-[#000000] mb-2">
+                        <Link href="/blog/odoo-implementation-steps-guide" className="hover:text-primary">
+                          Streamlined Odoo ERP Implementation: Your Complete Guide
+                        </Link>
+                      </h4>
+                      <p className="text-gray-600 text-sm mb-3 line-clamp-2">
+                        A comprehensive guide to implementing Odoo ERP in your organization, from preparation to go-live and beyond.
+                      </p>
+                      <div className="flex items-center justify-between">
+                        <span className="text-xs text-gray-500">March 10, 2024</span>
+                        <Link href="/blog/odoo-implementation-steps-guide" className="text-primary text-sm font-semibold flex items-center hover:underline">
+                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                        </Link>
+                      </div>
+                    </CardContent>
+                  </Card>
+                  
+                  <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <CardContent className="p-6">
+                      <h4 className="font-black text-lg text-[#000000] mb-2">
+                        <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className="hover:text-primary">
+                          Benefits of Odoo ERP Implementation Services in Saudi Arabia
+                        </Link>
+                      </h4>
+                      <p className="text-gray-600 text-sm mb-3 line-clamp-2">
+                        Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia.
+                      </p>
+                      <div className="flex items-center justify-between">
+                        <span className="text-xs text-gray-500">November 15, 2023</span>
+                        <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className="text-primary text-sm font-semibold flex items-center hover:underline">
+                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                        </Link>
+                      </div>
+                    </CardContent>
+                  </Card>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        
+        {/* Call to Action */}
+        <section className="py-12 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
+          <div className="container mx-auto px-4 text-center max-w-3xl">
+            <h2 className="text-3xl font-black text-[#000000] mb-4">Get a Personalized Cost Estimate for Your Odoo Implementation</h2>
+            <p className="text-lg text-gray-700 mb-6">
+              Our team of Odoo experts will analyze your business requirements and provide a detailed cost breakdown tailored to your specific needs.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+              <Link href="/contact">
+                <Button className="rounded-full" size="lg">
+                  Request a Free Consultation
+                </Button>
+              </Link>
+              <Link href="/services/odoo-implementation">
+                <Button variant="outline" className="rounded-full" size="lg">
+                  Explore Our Implementation Services
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}

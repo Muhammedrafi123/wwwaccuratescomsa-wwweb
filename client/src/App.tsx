@@ -17,6 +17,7 @@ import OdooImplementationServicesBlogPost from "@/pages/OdooImplementationServic
 import OdooPartnerBlogPost from "@/pages/OdooPartnerBlogPost";
 import ImplementationStepsBlogPost from "@/pages/ImplementationStepsBlogPost";
 import InventoryValuationBlogPost from "@/pages/InventoryValuationBlogPost";
+import ImplementationCostsBlogPost from "@/pages/ImplementationCostsBlogPost";
 import OdooConsultation from "@/pages/OdooConsultation";
 import OdooGapAnalysis from "@/pages/OdooGapAnalysis";
 import OdooCustomization from "@/pages/OdooCustomization";
@@ -50,6 +51,7 @@ function Router() {
           <Route path="/blog" component={Blog} />
           <Route path="/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
           <Route path="/blog/inventory-valuation-odoo-14" component={InventoryValuationBlogPost} />
+          <Route path="/blog/odoo-erp-implementation-costs" component={ImplementationCostsBlogPost} />
           <Route path="/blog/choosing-odoo-partner-saudi-arabia" component={OdooPartnerBlogPost} />
           <Route path="/blog/odoo-implementation-services-saudi-arabia" component={OdooImplementationServicesBlogPost} />
           <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
