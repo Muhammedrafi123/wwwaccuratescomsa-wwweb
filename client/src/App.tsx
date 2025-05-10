@@ -44,6 +44,7 @@ function Router() {
           <Route path="/contact" component={Contact} />
           <Route path="/blog" component={Blog} />
           <Route path="/blog/odoo-implementation-guide" component={BlogPost} />
+          <Route path="/blog/zatca-compliance-odoo" component={BlogPost} />
           <Route component={NotFound} />
         </Switch>
       </div>

@@ -1,0 +1,505 @@
+import { useState } from "react";
+import { SEO } from "@/components/shared/SEO";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { 
+  Link 
+} from "wouter";
+import { 
+  ArrowLeft, 
+  Calendar, 
+  Clock, 
+  Share2, 
+  Mail, 
+  Linkedin, 
+  Twitter,
+  ChevronRight,
+  User,
+  Copy,
+  X
+} from "lucide-react";
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
+import PatternBackground from "@/assets/svg/PatternBackground";
+import ZatcaComplianceChart from "@/assets/svg/ZatcaComplianceChart";
+import ZatcaBlogBanner from "@/assets/svg/ZatcaBlogBanner";
+
+export default function ZatcaBlogPost() {
+  const [copied, setCopied] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
+  
+  const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+  const blogTitle = "ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know";
+  
+  const handleCopyLink = () => {
+    navigator.clipboard.writeText(currentUrl).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    });
+  };
+  
+  const shareViaEmail = () => {
+    window.location.href = `mailto:?subject=${encodeURIComponent(blogTitle)}&body=${encodeURIComponent(`Check out this article: ${currentUrl}`)}`;
+  };
+  
+  const shareViaTwitter = () => {
+    window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(currentUrl)}&text=${encodeURIComponent(blogTitle)}`, '_blank');
+  };
+  
+  const shareViaLinkedIn = () => {
+    window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(currentUrl)}`, '_blank');
+  };
+  
+  const shareViaWhatsApp = () => {
+    window.open(`https://wa.me/966536326303?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
+  };
+  
+  return (
+    <>
+      <SEO
+        title="ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know"
+        description="Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo."
+        keywords={[
+          "ZATCA e-invoicing", 
+          "Odoo ZATCA compliance", 
+          "Saudi e-invoice", 
+          "Electronic invoicing KSA", 
+          "Odoo Saudi Arabia", 
+          "ZATCA requirements", 
+          "E-invoice implementation", 
+          "Odoo tax compliance", 
+          "Saudi tax authority Odoo"
+        ]}
+        ogType="article"
+      />
+      <main className="pb-8">
+        {/* Hero Section */}
+        {/* Banner */}
+        <section className="relative">
+          <div className="w-full h-auto">
+            <ZatcaBlogBanner className="w-full" />
+          </div>
+          <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
+            <div className="max-w-6xl mx-auto">
+              <Link href="/blog">
+                <Button variant="secondary" className="mb-4 rounded-full" size="sm">
+                  <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </section>
+        
+        {/* Blog Header */}
+        <section className="py-8 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <div className="flex flex-wrap items-center gap-3 mb-3">
+                <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
+                  ZATCA Compliance
+                </span>
+                <div className="flex items-center text-gray-500 text-sm">
+                  <Calendar className="h-4 w-4 mr-1" />
+                  <span>June 22, 2023</span>
+                </div>
+                <div className="flex items-center text-gray-500 text-sm">
+                  <Clock className="h-4 w-4 mr-1" />
+                  <span>6 min read</span>
+                </div>
+                <div className="flex items-center ml-auto">
+                  <Popover open={shareOpen} onOpenChange={setShareOpen}>
+                    <PopoverTrigger asChild>
+                      <Button variant="outline" className="rounded-full" size="sm">
+                        <Share2 className="h-4 w-4 mr-2" /> Share
+                      </Button>
+                    </PopoverTrigger>
+                    <PopoverContent className="w-auto p-2" side="bottom" align="end">
+                      <div className="grid gap-2">
+                        <div className="flex items-center justify-between p-2">
+                          <h4 className="font-semibold text-sm">Share this article</h4>
+                          <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
+                            <X className="h-4 w-4" />
+                          </Button>
+                        </div>
+                        <div className="flex gap-2 p-2">
+                          <Button onClick={shareViaTwitter} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#1DA1F2] hover:bg-[#1DA1F2]/90 text-white">
+                            <Twitter className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaLinkedIn} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#0A66C2] hover:bg-[#0A66C2]/90 text-white">
+                            <Linkedin className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaEmail} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-gray-700 hover:bg-gray-700/90 text-white">
+                            <Mail className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaWhatsApp} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#25D366] hover:bg-[#25D366]/90 text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                              <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                            </svg>
+                          </Button>
+                        </div>
+                        <div className="flex items-center rounded-md border p-2">
+                          <input
+                            className="w-full flex-1 bg-transparent text-sm outline-none"
+                            type="text"
+                            value={currentUrl}
+                            readOnly
+                          />
+                          <Button onClick={handleCopyLink} variant="ghost" size="icon" className="h-6 w-6">
+                            {copied ? <span className="text-xs text-green-600">Copied!</span> : <Copy className="h-3 w-3" />}
+                          </Button>
+                        </div>
+                      </div>
+                    </PopoverContent>
+                  </Popover>
+                </div>
+              </div>
+              
+              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
+                ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know
+              </h1>
+              
+              <p className="text-xl text-gray-700 mb-6">
+                Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo.
+              </p>
+              
+              {/* Author Info */}
+              <div className="flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg">
+                <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
+                  <User className="w-8 h-8 text-gray-500" />
+                </div>
+                <div>
+                  <h3 className="font-black text-lg">Mohammed Roshan</h3>
+                  <p className="text-gray-600 text-sm mb-1">Odoo Functional Consultant | Accurate Management Systems</p>
+                  <div className="flex items-center gap-3">
+                    <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                      <Linkedin className="w-4 h-4" />
+                    </a>
+                    <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
+                      <Mail className="w-4 h-4" />
+                    </a>
+                    <a href="https://wa.me/966536326303" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                      <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                        <path d="M14.5 14.05C14.17 14.15 13.79 14.22 13.36 14.27C12.93 14.32 12.5 14.34 12.06 14.34C11.3827 14.332 10.7092 14.2496 10.06 14.09C9.40243 13.9561 8.75759 13.7576 8.14001 13.5C7.59252 13.2677 7.0765 12.9621 6.60001 12.59C5.81124 11.9574 5.14845 11.1645 4.65001 10.26C4.36055 9.7868 4.16166 9.26251 4.06001 8.71C3.97304 8.21985 3.97304 7.72015 4.06001 7.23C4.1437 6.76081 4.31907 6.31145 4.57553 5.90625C4.83198 5.50105 5.16564 5.14883 5.56001 4.87C5.77404 4.7313 6.01253 4.63317 6.26001 4.58C6.36127 4.56226 6.46512 4.56561 6.56444 4.58986C6.66376 4.61411 6.75611 4.65865 6.83569 4.72021C6.91527 4.78177 6.98026 4.85877 7.02656 4.94593C7.07287 5.0331 7.09946 5.12844 7.10439 5.22686C7.10933 5.32527 7.09252 5.42339 7.05501 5.51412C7.0175 5.60486 6.96021 5.68624 6.88657 5.75331C6.81293 5.82038 6.72474 5.87162 6.62739 5.90405C6.53004 5.93648 6.42546 5.94935 6.32001 5.94C6.00001 5.94 5.85001 6.05 5.85001 6.3C5.85001 6.55 6.00001 7.14 7.33001 8.9C8.66001 10.66 9.89001 11.16 10.23 11.16C10.57 11.16 10.65 10.98 10.66 10.61C10.6681 10.4427 10.6214 10.2784 10.53 10.14C10.4344 10.0045 10.3171 9.88519 10.18 9.79C10.0222 9.68583 9.84557 9.61823 9.66001 9.59C9.54079 9.57475 9.42871 9.52711 9.33755 9.45369C9.24639 9.38027 9.18037 9.28415 9.14802 9.17682C9.11566 9.06949 9.11837 8.9555 9.15576 8.84968C9.19315 8.74387 9.26351 8.65054 9.35791 8.58077C9.4523 8.51099 9.5661 8.46786 9.68655 8.45659C9.80699 8.44533 9.92806 8.46642 10.0369 8.51745C10.1458 8.56847 10.2381 8.6477 10.304 8.74728C10.3699 8.84685 10.4068 8.96245 10.41 9.08C10.41 9.61 10.78 10.06 11.31 10.06C11.84 10.06 12.59 9.7 13.15 9.19C13.71 8.68 13.87 8.15 13.67 7.95C13.47 7.75 13.26 7.91 13.1 8.02C12.94 8.13 12.83 8.21 12.76 8.16C12.6876 8.11321 12.6319 8.04981 12.5992 7.9759C12.5664 7.90198 12.5579 7.82076 12.5746 7.74192C12.5913 7.66308 12.6327 7.5901 12.6933 7.5305C12.7539 7.4709 12.8307 7.42727 12.91 7.4C13.37 7.4 13.97 7.52 14.25 7.93C14.53 8.34 14.57 9.23 14.25 10.03C13.93 10.83 13.06 11.7 12.06 12.07C11.06 12.44 10.26 12.07 9.95001 11.67C9.64001 11.27 9.55001 10.08 9.89001 8.95V8.94C9.89001 8.83 9.77001 8.77 9.66001 8.83C9.55001 8.89 7.99001 9.92 7.95001 12.08C7.93202 12.6172 8.0359 13.1518 8.25665 13.6408C8.47739 14.1298 8.80896 14.5599 9.22541 14.9002C9.64186 15.2404 10.1323 15.483 10.6606 15.6102C11.189 15.7374 11.7414 15.7462 12.2733 15.6358C12.8052 15.5254 13.3024 15.2986 13.729 14.9721C14.1556 14.6455 14.5002 14.2271 14.7356 13.7466C14.971 13.2661 15.1013 12.7366 15.1165 12.1978C15.1317 11.6591 15.0313 11.1236 14.82 10.63C14.5 10.63 14.25 10.27 14.25 9.83C14.25 9.39 14.64 9.02 15.12 9.02C15.6 9.02 15.75 9.44 15.82 9.84C15.89 10.24 16.27 11.6 14.5 14.05Z" fill="currentColor"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="flex justify-start mb-4">
+                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
+                  <span className="mr-1 font-black">Certified</span>
+                  <span className="font-black text-xl mx-1">Odoo</span>
+                  <span className="ml-1 font-black">Silver Partner</span>
+                </div>
+              </div>
+              
+              {/* Table of Contents */}
+              <Card className="mb-8">
+                <CardContent className="p-6">
+                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
+                  <ul className="space-y-2 text-gray-700">
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#introduction" className="hover:text-primary transition-colors">What is ZATCA E-Invoicing?</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#requirements" className="hover:text-primary transition-colors">ZATCA Compliance Requirements</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#phases" className="hover:text-primary transition-colors">E-Invoicing Implementation Phases</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#odoo-implementation" className="hover:text-primary transition-colors">Implementing ZATCA E-Invoicing in Odoo</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#challenges" className="hover:text-primary transition-colors">Common Challenges and Solutions</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#benefits" className="hover:text-primary transition-colors">Benefits of ZATCA E-Invoicing Compliance</a>
+                    </li>
+                    <li className="flex items-center">
+                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
+                      <a href="#conclusion" className="hover:text-primary transition-colors">Conclusion</a>
+                    </li>
+                  </ul>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+        
+        {/* Blog Content */}
+        <section className="py-8 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <div className="prose prose-lg prose-teal max-w-none">
+                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">What is ZATCA E-Invoicing?</h2>
+                <p>
+                  ZATCA (Zakat, Tax and Customs Authority) e-invoicing, also known as "Fatoora" in Saudi Arabia, is an electronic system that requires businesses to generate, manage, and store invoices in electronic format according to specific standards and requirements set by the Saudi tax authorities.
+                </p>
+                <p>
+                  Implemented as part of Saudi Arabia's Vision 2030 initiatives to improve business transparency, reduce tax evasion, and streamline business operations, e-invoicing became mandatory for all businesses operating in Saudi Arabia effective December 4, 2021 (Phase 1), with more stringent integration requirements in Phase 2 (integrating with the ZATCA platform) becoming mandatory in January 2023.
+                </p>
+                
+                <h2 id="requirements" className="scroll-mt-20 font-black text-[#000000] mt-8">ZATCA Compliance Requirements</h2>
+                <p>To comply with ZATCA e-invoicing regulations, businesses must meet several key requirements:</p>
+                <ul>
+                  <li><strong>Electronic Format:</strong> All invoices must be generated and stored in electronic format.</li>
+                  <li><strong>QR Codes:</strong> Tax invoices must include QR codes containing specific invoice details.</li>
+                  <li><strong>Electronic Signatures:</strong> Invoices must include electronic signatures for authentication.</li>
+                  <li><strong>Real-time Integration:</strong> In Phase 2, invoices must be integrated in real-time with the ZATCA platform.</li>
+                  <li><strong>Specified Data Fields:</strong> Invoices must include specific data fields required by ZATCA.</li>
+                  <li><strong>Arabic Language:</strong> Invoice information must be available in Arabic in addition to any other language.</li>
+                  <li><strong>Record Keeping:</strong> E-invoices must be stored for at least 6 years.</li>
+                </ul>
+                
+                <h2 id="phases" className="scroll-mt-20 font-black text-[#000000] mt-8">E-Invoicing Implementation Phases</h2>
+                <p>
+                  ZATCA has implemented e-invoicing in two main phases:
+                </p>
+                
+                <h3 className="font-bold text-[#000000]">Phase 1: Generation and Storage</h3>
+                <p>
+                  Effective from December 4, 2021, businesses were required to:
+                </p>
+                <ul>
+                  <li>Generate and store tax invoices electronically</li>
+                  <li>Include QR codes on tax invoices</li>
+                  <li>Include all required fields on invoices</li>
+                  <li>Ensure anti-tampering features</li>
+                </ul>
+                
+                <h3 className="font-bold text-[#000000]">Phase 2: Integration and Clearance</h3>
+                <p>
+                  Effective from January 1, 2023, businesses must additionally:
+                </p>
+                <ul>
+                  <li>Integrate their e-invoicing systems with the ZATCA platform</li>
+                  <li>Submit B2B tax invoices for clearance before issuing them to customers</li>
+                  <li>Report B2C simplified tax invoices to ZATCA within 24 hours of issuance</li>
+                  <li>Implement cryptographic features (electronic signatures, etc.)</li>
+                </ul>
+                
+                <figure className="my-8">
+                  <ZatcaComplianceChart className="w-full h-auto" />
+                  <figcaption className="text-center text-sm text-gray-500 mt-2">Figure 1: ZATCA E-Invoicing Implementation Phases and Process Flow</figcaption>
+                </figure>
+                
+                <h2 id="odoo-implementation" className="scroll-mt-20 font-black text-[#000000] mt-8">Implementing ZATCA E-Invoicing in Odoo</h2>
+                <p>
+                  Odoo, as a comprehensive ERP system, offers solutions to implement ZATCA e-invoicing compliance for Saudi businesses. Here's how to implement ZATCA e-invoicing in Odoo:
+                </p>
+                
+                <h3 className="font-bold text-[#000000]">1. Install the ZATCA E-Invoicing Module</h3>
+                <p>
+                  Odoo provides a specialized module for ZATCA e-invoicing compliance. This module can be installed from the Odoo Apps marketplace or through a custom implementation by certified Odoo partners like Accurate Management Systems.
+                </p>
+                
+                <h3 className="font-bold text-[#000000]">2. Configure Company Information</h3>
+                <p>
+                  Ensure your company information in Odoo is complete and accurate, including:
+                </p>
+                <ul>
+                  <li>Company name in both English and Arabic</li>
+                  <li>VAT registration number</li>
+                  <li>Complete address details</li>
+                  <li>Contact information</li>
+                </ul>
+                
+                <h3 className="font-bold text-[#000000]">3. Set Up Digital Certificates</h3>
+                <p>
+                  For Phase 2 compliance, you'll need to obtain digital certificates from ZATCA and configure them in Odoo:
+                </p>
+                <ul>
+                  <li>Compliance certificate (CSID)</li>
+                  <li>Production certificate</li>
+                  <li>Private key</li>
+                </ul>
+                
+                <div className="bg-blue-50 border-l-4 border-blue-500 p-4 my-6">
+                  <h4 className="font-bold text-blue-700">Important Note</h4>
+                  <p className="text-blue-700">
+                    The digital certificates need to be renewed periodically. Make sure to track expiration dates and renew them before they expire to maintain continuous compliance.
+                  </p>
+                </div>
+                
+                <h3 className="font-bold text-[#000000]">4. Configure Invoice Templates</h3>
+                <p>
+                  Modify your invoice templates in Odoo to include all required ZATCA elements:
+                </p>
+                <ul>
+                  <li>QR code generation</li>
+                  <li>Arabic translation of invoice fields</li>
+                  <li>All mandatory fields required by ZATCA</li>
+                  <li>Proper formatting according to ZATCA guidelines</li>
+                </ul>
+                
+                <h3 className="font-bold text-[#000000]">5. Set Up ZATCA API Integration</h3>
+                <p>
+                  For Phase 2 compliance, configure the connection between Odoo and ZATCA's API:
+                </p>
+                <ul>
+                  <li>API endpoint configuration</li>
+                  <li>Clearance and reporting mechanisms</li>
+                  <li>Error handling and responses</li>
+                </ul>
+                
+                <h3 className="font-bold text-[#000000]">6. Testing and Validation</h3>
+                <p>
+                  Before going live, thoroughly test your e-invoicing implementation:
+                </p>
+                <ul>
+                  <li>Generate test invoices and verify compliance</li>
+                  <li>Test API connections with ZATCA's sandbox environment</li>
+                  <li>Validate QR codes and electronic signatures</li>
+                  <li>Verify storage and retrieval mechanisms</li>
+                </ul>
+                
+                <h2 id="challenges" className="scroll-mt-20 font-black text-[#000000] mt-8">Common Challenges and Solutions</h2>
+                <p>
+                  Implementing ZATCA e-invoicing in Odoo can present several challenges. Here are common issues and their solutions:
+                </p>
+                
+                <h3 className="font-bold text-[#000000]">1. Arabic Language Support</h3>
+                <p><strong>Challenge:</strong> Proper rendering of Arabic text in invoices.</p>
+                <p><strong>Solution:</strong> Use Odoo's built-in RTL support and ensure proper font configuration. Test thoroughly with Arabic content to verify correct display.</p>
+                
+                <h3 className="font-bold text-[#000000]">2. QR Code Generation</h3>
+                <p><strong>Challenge:</strong> Generating QR codes that meet ZATCA specifications.</p>
+                <p><strong>Solution:</strong> The ZATCA module for Odoo handles this automatically, but verify that the QR codes contain all required information and are scannable.</p>
+                
+                <h3 className="font-bold text-[#000000]">3. API Connection Issues</h3>
+                <p><strong>Challenge:</strong> Maintaining stable connections with ZATCA's API.</p>
+                <p><strong>Solution:</strong> Implement proper error handling, retry mechanisms, and monitoring to ensure reliable connectivity.</p>
+                
+                <h3 className="font-bold text-[#000000]">4. Certificate Management</h3>
+                <p><strong>Challenge:</strong> Managing and renewing digital certificates.</p>
+                <p><strong>Solution:</strong> Set up reminders for certificate expiration dates and maintain secure storage of certificate information.</p>
+                
+                <h2 id="benefits" className="scroll-mt-20 font-black text-[#000000] mt-8">Benefits of ZATCA E-Invoicing Compliance</h2>
+                <p>
+                  While compliance requires initial investment, ZATCA e-invoicing offers numerous benefits for Saudi businesses:
+                </p>
+                <ul>
+                  <li><strong>Reduced Tax Evasion:</strong> Helps combat tax evasion, creating a more level playing field for legitimate businesses.</li>
+                  <li><strong>Streamlined Processes:</strong> Digitalization of invoicing processes reduces manual effort and paperwork.</li>
+                  <li><strong>Improved Record Keeping:</strong> Electronic storage facilitates better record keeping and retrieval.</li>
+                  <li><strong>Faster Processing:</strong> Electronic invoices can be processed more quickly than paper invoices.</li>
+                  <li><strong>Reduced Disputes:</strong> Clearer, standardized invoices help reduce billing disputes.</li>
+                  <li><strong>Environmental Benefits:</strong> Reduces paper usage and associated environmental impacts.</li>
+                  <li><strong>Better Financial Visibility:</strong> Improved tracking of invoices enhances financial visibility and reporting.</li>
+                </ul>
+                
+                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">Conclusion</h2>
+                <p>
+                  ZATCA e-invoicing compliance is mandatory for all businesses operating in Saudi Arabia. By implementing e-invoicing in Odoo with the help of certified partners like Accurate Management Systems, businesses can ensure compliance while also benefiting from improved efficiency and accuracy in their invoicing processes.
+                </p>
+                <p>
+                  The key to successful implementation is thorough preparation, proper configuration, and ongoing monitoring to ensure continued compliance as requirements evolve. With the right approach and expert assistance, ZATCA e-invoicing can be not just a regulatory requirement but an opportunity to improve your business operations.
+                </p>
+                <p>
+                  At Accurate Management Systems, as certified Odoo Silver Partners, we provide comprehensive solutions for ZATCA e-invoicing implementation in Odoo. Contact us for a customized solution tailored to your specific business requirements.
+                </p>
+                
+                <div className="bg-gray-50 p-6 rounded-lg mt-10">
+                  <h3 className="font-black text-lg text-[#000000] mb-4">Need Help With ZATCA E-Invoicing in Odoo?</h3>
+                  <p className="mb-4">
+                    Our team of Odoo experts specializes in ZATCA compliance for Saudi businesses. Contact us today for a consultation.
+                  </p>
+                  <div className="flex flex-wrap gap-3">
+                    <Link href="/contact">
+                      <Button className="rounded-full">
+                        Contact Us
+                      </Button>
+                    </Link>
+                    <Link href="/services/odoo-implementation">
+                      <Button variant="outline" className="rounded-full">
+                        Learn About Our Odoo Services
+                      </Button>
+                    </Link>
+                  </div>
+                </div>
+              </div>
+              
+              {/* Related Articles */}
+              <div className="mt-12 pt-8 border-t border-gray-200">
+                <h3 className="font-black text-2xl text-[#000000] mb-6">Related Articles</h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <CardContent className="p-6">
+                      <h4 className="font-black text-lg text-[#000000] mb-2">
+                        <Link href="/blog/odoo-implementation-guide" className="hover:text-primary">
+                          Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia
+                        </Link>
+                      </h4>
+                      <p className="text-gray-600 text-sm mb-3 line-clamp-2">
+                        Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process.
+                      </p>
+                      <div className="flex items-center justify-between">
+                        <span className="text-xs text-gray-500">May 15, 2023</span>
+                        <Link href="/blog/odoo-implementation-guide" className="text-primary text-sm font-semibold flex items-center hover:underline">
+                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                        </Link>
+                      </div>
+                    </CardContent>
+                  </Card>
+                  
+                  <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <CardContent className="p-6">
+                      <h4 className="font-black text-lg text-[#000000] mb-2">
+                        <Link href="/blog/odoo-customization" className="hover:text-primary">
+                          Customizing Odoo for Saudi Arabian Business Requirements
+                        </Link>
+                      </h4>
+                      <p className="text-gray-600 text-sm mb-3 line-clamp-2">
+                        Learn how to tailor Odoo to meet specific business needs in Saudi Arabia, with insights into Arabic localization and compliance considerations.
+                      </p>
+                      <div className="flex items-center justify-between">
+                        <span className="text-xs text-gray-500">July 10, 2023</span>
+                        <Link href="/blog/odoo-customization" className="text-primary text-sm font-semibold flex items-center hover:underline">
+                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                        </Link>
+                      </div>
+                    </CardContent>
+                  </Card>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        
+        {/* Call to Action */}
+        <section className="py-12 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
+          <div className="container mx-auto px-4 text-center max-w-3xl">
+            <h2 className="text-3xl font-black text-[#000000] mb-4">Ready to Implement ZATCA E-Invoicing in Odoo?</h2>
+            <p className="text-lg text-gray-700 mb-6">
+              Our certified Odoo experts can help you implement a compliant e-invoicing solution tailored to your business needs.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+              <Link href="/contact">
+                <Button className="rounded-full" size="lg">
+                  Get a Free Consultation
+                </Button>
+              </Link>
+              <Link href="/services/odoo-implementation">
+                <Button variant="outline" className="rounded-full" size="lg">
+                  Explore Our Odoo Services
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}
