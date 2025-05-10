@@ -12,6 +12,7 @@ import Manufacturing from "@/pages/Manufacturing";
 import Contact from "@/pages/Contact";
 import Blog from "@/pages/Blog";
 import BlogPost from "@/pages/BlogPost";
+import BenefitsOfOdooBlogPost from "@/pages/BenefitsOfOdooBlogPost";
 import OdooConsultation from "@/pages/OdooConsultation";
 import OdooGapAnalysis from "@/pages/OdooGapAnalysis";
 import OdooCustomization from "@/pages/OdooCustomization";
@@ -43,7 +44,7 @@ function Router() {
           <Route path="/solutions/manufacturing" component={Manufacturing} />
           <Route path="/contact" component={Contact} />
           <Route path="/blog" component={Blog} />
-          <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BlogPost} />
+          <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
           <Route path="/blog/odoo-implementation-guide" component={BlogPost} />
           <Route path="/blog/zatca-compliance-odoo" component={BlogPost} />
           <Route component={NotFound} />
