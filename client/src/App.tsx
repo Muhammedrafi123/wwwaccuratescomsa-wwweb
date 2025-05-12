@@ -30,6 +30,8 @@ import OdooTrainingSupport from "@/pages/OdooTrainingSupport";
 import OdooIntegration from "@/pages/OdooIntegration";
 import OdooRiyadh from "@/pages/OdooRiyadh";
 import OdooNairyah from "@/pages/OdooNairyah";
+import OdooKhobar from "@/pages/OdooKhobar";
+import OdooDammam from "@/pages/OdooDammam";
 import Locations from "@/pages/Locations";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -56,6 +58,8 @@ function Router() {
           <Route path="/locations" component={Locations} />
           <Route path="/locations/odoo-riyadh" component={OdooRiyadh} />
           <Route path="/locations/odoo-nairyah" component={OdooNairyah} />
+          <Route path="/locations/odoo-khobar" component={OdooKhobar} />
+          <Route path="/locations/odoo-dammam" component={OdooDammam} />
           <Route path="/contact" component={Contact} />
           <Route path="/blog" component={Blog} />
           <Route path="/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />

@@ -154,8 +154,23 @@ export default function Header() {
                       </DropdownMenuTrigger>
                       <DropdownMenuContent>
                         <DropdownMenuItem asChild>
+                          <Link href="/locations" className="w-full cursor-pointer font-bold">
+                            All Locations
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
                           <Link href="/locations/odoo-riyadh" className="w-full cursor-pointer font-bold">
                             Odoo Riyadh
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/locations/odoo-khobar" className="w-full cursor-pointer font-bold">
+                            Odoo Al Khobar
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/locations/odoo-dammam" className="w-full cursor-pointer font-bold">
+                            Odoo Dammam
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
@@ -339,11 +354,32 @@ export default function Header() {
                         </Link>
                         <div className="pl-4 space-y-3 border-l-2 border-gray-200">
                           <Link
+                            href="/locations"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            All Locations
+                          </Link>
+                          <Link
                             href="/locations/odoo-riyadh"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             Odoo Riyadh
+                          </Link>
+                          <Link
+                            href="/locations/odoo-khobar"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Al Khobar
+                          </Link>
+                          <Link
+                            href="/locations/odoo-dammam"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Dammam
                           </Link>
                           <Link
                             href="/locations/odoo-nairyah"

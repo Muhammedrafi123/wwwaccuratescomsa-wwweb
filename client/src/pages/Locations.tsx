@@ -11,6 +11,16 @@ export default function Locations() {
       href: "/locations/odoo-riyadh"
     },
     {
+      title: "Odoo Consultation in Al Khobar",
+      description: "Expert Odoo ERP consultation services customized for businesses in Al Khobar and the Eastern Province, with focus on oil & gas, manufacturing, and retail sectors.",
+      href: "/locations/odoo-khobar"
+    },
+    {
+      title: "Odoo Services in Dammam",
+      description: "Specialized Odoo ERP consultation services for Dammam's logistics, manufacturing, and trading businesses, with expertise in port and maritime operations.",
+      href: "/locations/odoo-dammam"
+    },
+    {
       title: "Odoo Consultation in Nairyah",
       description: "Professional Odoo consultation services in Nairyah. Our expert consultants analyze your business needs and provide tailored Odoo ERP solutions.",
       href: "/locations/odoo-nairyah"
