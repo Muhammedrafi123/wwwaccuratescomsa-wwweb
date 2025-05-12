@@ -41,6 +41,7 @@ import OdooImplementationAlAhsa from "@/pages/OdooImplementationAlAhsa";
 import OdooImplementationJubail from "@/pages/OdooImplementationJubail";
 import OdooImplementationDharan from "@/pages/OdooImplementationDharan";
 import OdooImplementationDammam from "@/pages/OdooImplementationDammam";
+import Implementations from "@/pages/Implementations";
 import Locations from "@/pages/Locations";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -73,6 +74,12 @@ function Router() {
           <Route path="/locations/odoo-jeddah" component={OdooJeddah} />
           <Route path="/locations/odoo-ras-tanura" component={OdooRasTanura} />
           <Route path="/locations/odoo-hafuf" component={OdooHafuf} />
+          <Route path="/implementations" component={Implementations} />
+          <Route path="/implementations/odoo-implementation-nairyah" component={OdooImplementationNairyah} />
+          <Route path="/implementations/odoo-implementation-al-ahsa" component={OdooImplementationAlAhsa} />
+          <Route path="/implementations/odoo-implementation-jubail" component={OdooImplementationJubail} />
+          <Route path="/implementations/odoo-implementation-dharan" component={OdooImplementationDharan} />
+          <Route path="/implementations/odoo-implementation-dammam" component={OdooImplementationDammam} />
           <Route path="/contact" component={Contact} />
           <Route path="/blog" component={Blog} />
           <Route path="/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />

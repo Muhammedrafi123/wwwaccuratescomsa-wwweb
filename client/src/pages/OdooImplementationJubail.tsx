@@ -16,7 +16,7 @@ import {
   ChevronDown,
   HardHat,
   Atom,
-  Flask,
+  Flame,
   LucideIcon,
   Wrench
 } from "lucide-react";
@@ -70,7 +70,7 @@ export default function OdooImplementationJubail() {
     {
       title: "Petrochemical Process Optimization",
       description: "Specialized configurations for petrochemical production, quality control, and distribution operations.",
-      icon: Flask
+      icon: Flame
     },
     {
       title: "Industrial Safety Integration",
