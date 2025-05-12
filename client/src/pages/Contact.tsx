@@ -116,9 +116,9 @@ export default function Contact() {
                     <div>
                       <h3 className="font-medium text-lg">Our Office</h3>
                       <div className="text-neutral-700">
-                        <p>3rd Floor, Bldg No 2839</p>
-                        <p>King Faisal St, Al-Tubaishi</p>
-                        <p>Ad Dammam, Saudi Arabia</p>
+                        <p>7272 Prince Nayef Bin Abdulaziz St</p>
+                        <p>As Souq, Dammam 32242</p>
+                        <p>Saudi Arabia</p>
                       </div>
                     </div>
                   </div>
@@ -161,7 +161,7 @@ export default function Contact() {
                 {/* Google Map */}
                 <div className="mt-12 rounded-lg overflow-hidden shadow-md">
                   <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3576.1307905936406!2d50.1116834!3d26.3341651!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e49e75de4cbe3e5%3A0xdc63b57f9be17b4a!2sAccurate%20Management%20System!5e0!3m2!1sen!2ssa!4v1686149095969!5m2!1sen!2ssa" 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3574.371649538716!2d50.12120341503525!3d26.436805483350326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e49fb046c828847%3A0xd6513376f82ebe29!2sAccurate%20Management%20System!5e0!3m2!1sen!2sus!4v1684847264389!5m2!1sen!2sus" 
                     width="100%" 
                     height="250" 
                     style={{ border: 0 }} 
