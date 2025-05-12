@@ -21,6 +21,26 @@ export default function Locations() {
       href: "/locations/odoo-dammam"
     },
     {
+      title: "Odoo for Industrial City in Jubail",
+      description: "Tailored Odoo solutions for Jubail Industrial City's petrochemical, manufacturing, and industrial service companies with specialized safety and compliance features.",
+      href: "/locations/odoo-jubail"
+    },
+    {
+      title: "Odoo Services in Jeddah",
+      description: "Comprehensive Odoo ERP services for Jeddah's trading, retail, hospitality, and corporate sectors, optimized for Saudi Arabia's commercial gateway city.",
+      href: "/locations/odoo-jeddah"
+    },
+    {
+      title: "Odoo for Petroleum Industry in Ras Tanura",
+      description: "Specialized Odoo implementations for Ras Tanura's oil refining, terminal operations, and petrochemical facilities with industry-specific security features.",
+      href: "/locations/odoo-ras-tanura"
+    },
+    {
+      title: "Odoo Solutions in Hafuf",
+      description: "Tailored Odoo ERP implementations for Hafuf and Al-Ahsa region's agricultural businesses, traditional industries, tourism operations, and retail companies.",
+      href: "/locations/odoo-hafuf"
+    },
+    {
       title: "Odoo Consultation in Nairyah",
       description: "Professional Odoo consultation services in Nairyah. Our expert consultants analyze your business needs and provide tailored Odoo ERP solutions.",
       href: "/locations/odoo-nairyah"

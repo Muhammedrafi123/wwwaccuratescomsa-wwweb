@@ -174,6 +174,26 @@ export default function Header() {
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
+                          <Link href="/locations/odoo-jubail" className="w-full cursor-pointer font-bold">
+                            Odoo Jubail
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/locations/odoo-jeddah" className="w-full cursor-pointer font-bold">
+                            Odoo Jeddah
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/locations/odoo-ras-tanura" className="w-full cursor-pointer font-bold">
+                            Odoo Ras Tanura
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/locations/odoo-hafuf" className="w-full cursor-pointer font-bold">
+                            Odoo Hafuf
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
                           <Link href="/locations/odoo-nairyah" className="w-full cursor-pointer font-bold">
                             Odoo Nairyah
                           </Link>
@@ -380,6 +400,34 @@ export default function Header() {
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             Odoo Dammam
+                          </Link>
+                          <Link
+                            href="/locations/odoo-jubail"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Jubail
+                          </Link>
+                          <Link
+                            href="/locations/odoo-jeddah"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Jeddah
+                          </Link>
+                          <Link
+                            href="/locations/odoo-ras-tanura"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Ras Tanura
+                          </Link>
+                          <Link
+                            href="/locations/odoo-hafuf"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Hafuf
                           </Link>
                           <Link
                             href="/locations/odoo-nairyah"
