@@ -2,7 +2,14 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
-import { ArrowRight } from "lucide-react";
+import { 
+  ArrowRight, 
+  CheckCircle2,
+  Building2,
+  Store,
+  GraduationCap,
+  Construction
+} from "lucide-react";
 
 export default function OdooRiyadh() {
   const odooServices = [
@@ -132,42 +139,51 @@ export default function OdooRiyadh() {
   const benefits = [
     {
       title: "Cost-Effective",
-      description: "Reduce your operational costs with streamlined business processes and automation."
+      description: "Reduce your operational costs with streamlined business processes and automation.",
+      icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
       title: "Unified Platform",
-      description: "Manage all business operations from a single platform for better efficiency."
+      description: "Manage all business operations from a single platform for better efficiency.",
+      icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
       title: "Scalable & Flexible",
-      description: "Grows with your business while adapting to your changing needs."
+      description: "Grows with your business while adapting to your changing needs.",
+      icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
       title: "Local Support in Riyadh",
-      description: "Get dedicated support from our team based in Saudi Arabia."
+      description: "Get dedicated support from our team based in Saudi Arabia.",
+      icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
       title: "Arabic & English Support",
-      description: "Fully bilingual implementation and support in both languages."
+      description: "Fully bilingual implementation and support in both languages.",
+      icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     }
   ];
   
   const industries = [
     {
       name: "Manufacturing",
-      description: "Streamline production, inventory, and supply chain with Odoo Manufacturing in Riyadh."
+      description: "Streamline production, inventory, and supply chain with Odoo Manufacturing in Riyadh.",
+      icon: <Building2 className="h-6 w-6 text-primary" />
     },
     {
       name: "Retail & E-commerce",
-      description: "Manage in-store and online sales seamlessly with Odoo POS and E-commerce."
+      description: "Manage in-store and online sales seamlessly with Odoo POS and E-commerce.",
+      icon: <Store className="h-6 w-6 text-primary" />
     },
     {
       name: "Trading & Distribution",
-      description: "Optimize your distribution operations with comprehensive inventory management."
+      description: "Optimize your distribution operations with comprehensive inventory management.",
+      icon: <GraduationCap className="h-6 w-6 text-primary" />
     },
     {
       name: "Construction & Contracting",
-      description: "Track projects, manage resources, and control costs effectively with Odoo."
+      description: "Track projects, manage resources, and control costs effectively with Odoo.",
+      icon: <Construction className="h-6 w-6 text-primary" />
     }
   ];
 
@@ -259,7 +275,10 @@ export default function OdooRiyadh() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {benefits.map((benefit, index) => (
                 <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-6">
-                  <h3 className="font-bold text-lg text-[#000000] mb-2">{benefit.title}</h3>
+                  <div className="flex items-center gap-4 mb-3">
+                    {benefit.icon}
+                    <h3 className="font-bold text-lg text-[#000000]">{benefit.title}</h3>
+                  </div>
                   <p className="text-gray-700">{benefit.description}</p>
                 </div>
               ))}
@@ -280,6 +299,9 @@ export default function OdooRiyadh() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               {industries.map((industry, index) => (
                 <div key={index} className="bg-gray-50 rounded-lg p-6 text-center">
+                  <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4 mx-auto">
+                    {industry.icon}
+                  </div>
                   <h3 className="font-bold text-lg text-[#000000] mb-2">{industry.name}</h3>
                   <p className="text-gray-700 text-sm">{industry.description}</p>
                 </div>
