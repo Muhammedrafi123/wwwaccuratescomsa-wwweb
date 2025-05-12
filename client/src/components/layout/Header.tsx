@@ -177,7 +177,7 @@ export default function Header() {
                 </Button>
               </SheetTrigger>
             </div>
-            <SheetContent className={`py-8 ${language === 'ar' ? 'right-auto left-0' : ''}`}>
+            <SheetContent className={`py-8 ${language === 'ar' ? 'right-auto left-0' : ''} overflow-y-auto`}>
               <div className="flex items-center justify-between mb-8">
                 <div className="flex items-center">
                   <img src={accurateLogo} alt="Accurate Logo" className="h-16 w-auto -my-2" />
@@ -191,7 +191,7 @@ export default function Header() {
                   <X className="h-5 w-5" />
                 </Button>
               </div>
-              <nav className="flex flex-col space-y-6">
+              <nav className="flex flex-col space-y-6 overflow-y-auto max-h-[calc(100vh-150px)] pb-8">
                 {navItems.map((item) => {
                   if (item.href === "/solutions") {
                     return (
