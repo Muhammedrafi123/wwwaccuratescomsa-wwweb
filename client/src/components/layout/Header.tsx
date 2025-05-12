@@ -483,6 +483,66 @@ export default function Header() {
                         </div>
                       </div>
                     );
+                  } else if (item.href === "/implementations") {
+                    return (
+                      <div key={item.href} className="space-y-3">
+                        <Link
+                          href={item.href}
+                          className={`text-lg font-black transition-colors ${
+                            isActive(item.href)
+                              ? "text-primary"
+                              : "text-neutral-800 hover:text-primary"
+                          }`}
+                          onClick={() => setMobileMenuOpen(false)}
+                        >
+                          {item.label}
+                        </Link>
+                        <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                          <Link
+                            href="/implementations"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            All Implementations
+                          </Link>
+                          <Link
+                            href="/implementations/odoo-implementation-nairyah"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Nairyah Implementation
+                          </Link>
+                          <Link
+                            href="/implementations/odoo-implementation-al-ahsa"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Al Ahsa Implementation
+                          </Link>
+                          <Link
+                            href="/implementations/odoo-implementation-jubail"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Jubail Implementation
+                          </Link>
+                          <Link
+                            href="/implementations/odoo-implementation-dharan"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Dharan Implementation
+                          </Link>
+                          <Link
+                            href="/implementations/odoo-implementation-dammam"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Dammam Implementation
+                          </Link>
+                        </div>
+                      </div>
+                    );
                   } else {
                     return (
                       <Link
