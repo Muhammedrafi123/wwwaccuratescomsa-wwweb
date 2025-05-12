@@ -28,6 +28,7 @@ export default function Header() {
     { label: t('nav.about'), href: "/about" },
     { label: t('nav.services'), href: "/services" },
     { label: t('nav.solutions'), href: "/solutions" },
+    { label: 'Locations', href: "/locations" },
     { label: t('nav.blog'), href: "/blog" },
     { label: t('nav.contact'), href: "/contact" }
   ];
@@ -137,6 +138,29 @@ export default function Header() {
                         <DropdownMenuItem asChild>
                           <Link href="/services/odoo-integration" className="w-full cursor-pointer font-bold">
                             Odoo Integration
+                          </Link>
+                        </DropdownMenuItem>
+                      </DropdownMenuContent>
+                    </DropdownMenu>
+                  );
+                } else if (item.href === "/locations") {
+                  return (
+                    <DropdownMenu key={item.href}>
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                        isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
+                      }`}>
+                        {item.label}
+                        <ChevronDown className="ml-1 h-3 w-3" />
+                      </DropdownMenuTrigger>
+                      <DropdownMenuContent>
+                        <DropdownMenuItem asChild>
+                          <Link href="/locations/odoo-riyadh" className="w-full cursor-pointer font-bold">
+                            Odoo Riyadh
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/locations/odoo-nairyah" className="w-full cursor-pointer font-bold">
+                            Odoo Nairyah
                           </Link>
                         </DropdownMenuItem>
                       </DropdownMenuContent>
