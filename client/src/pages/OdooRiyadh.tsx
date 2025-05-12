@@ -8,7 +8,14 @@ import {
   Building2,
   Store,
   GraduationCap,
-  Construction
+  Construction,
+  ShieldCheck,
+  Trophy,
+  Users,
+  Calendar,
+  Blocks,
+  ChevronDown,
+  Plus
 } from "lucide-react";
 
 export default function OdooRiyadh() {
@@ -186,6 +193,70 @@ export default function OdooRiyadh() {
       icon: <Construction className="h-6 w-6 text-primary" />
     }
   ];
+  
+  const trustBadges = [
+    {
+      title: "Certified Odoo Silver Partner",
+      description: "Official Odoo Silver Partner with certified consultants",
+      icon: <ShieldCheck className="h-10 w-10 text-primary" />
+    },
+    {
+      title: "ISO 9001 Certified",
+      description: "Quality management system certified for implementation services",
+      icon: <Trophy className="h-10 w-10 text-primary" />
+    },
+    {
+      title: "Local Saudi Business",
+      description: "Registered business in Saudi Arabia with local team",
+      icon: <Blocks className="h-10 w-10 text-primary" />
+    }
+  ];
+  
+  const statistics = [
+    {
+      value: "50+",
+      label: "Successful Implementations",
+      icon: <CheckCircle2 className="h-6 w-6 text-primary" />
+    },
+    {
+      value: "8+",
+      label: "Years in Saudi Market",
+      icon: <Calendar className="h-6 w-6 text-primary" />
+    },
+    {
+      value: "15+",
+      label: "Certified Consultants",
+      icon: <Users className="h-6 w-6 text-primary" />
+    },
+    {
+      value: "24/7",
+      label: "Support Available",
+      icon: <ShieldCheck className="h-6 w-6 text-primary" />
+    }
+  ];
+  
+  const faqs = [
+    {
+      question: "How long does Odoo implementation take in Riyadh?",
+      answer: "The implementation timeline varies based on your business size and requirements. Typically, a basic implementation takes 2-3 months, while comprehensive enterprise implementations may take 4-6 months. Our Riyadh team provides a detailed timeline after the initial assessment."
+    },
+    {
+      question: "Do you provide Arabic language support for Odoo?",
+      answer: "Yes, we provide full Arabic language support for Odoo implementation in Riyadh. Our local team ensures all interfaces, reports, and documents are properly configured in Arabic, with right-to-left display and proper localization."
+    },
+    {
+      question: "What is the cost of Odoo implementation in Riyadh?",
+      answer: "Costs vary based on the modules required, business complexity, and customization needs. We offer flexible pricing models including one-time implementation fees or monthly subscription options. Contact us for a personalized quote based on your specific requirements."
+    },
+    {
+      question: "Can you integrate Odoo with our existing software systems?",
+      answer: "Yes, we specialize in integrating Odoo with various business systems including accounting software, e-commerce platforms, POS systems, and custom applications. Our Riyadh team has experience with local Saudi systems and regulatory requirements."
+    },
+    {
+      question: "Do you provide training for our team in Riyadh?",
+      answer: "Yes, we provide comprehensive training programs for your team in Riyadh. This includes both technical and functional training, administrator training, and end-user training. We offer both on-site training at your Riyadh location and virtual training options."
+    }
+  ];
 
   return (
     <>
@@ -304,6 +375,73 @@ export default function OdooRiyadh() {
                   </div>
                   <h3 className="font-bold text-lg text-[#000000] mb-2">{industry.name}</h3>
                   <p className="text-gray-700 text-sm">{industry.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Trust Badges Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-black text-[#000000] mb-4">Why Trust Us For Your Odoo Implementation</h2>
+              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                We're committed to excellence in delivering Odoo ERP solutions in Riyadh
+              </p>
+            </div>
+            
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {trustBadges.map((badge, index) => (
+                <div key={index} className="bg-white rounded-lg shadow-sm p-8 text-center">
+                  <div className="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mb-6 mx-auto">
+                    {badge.icon}
+                  </div>
+                  <h3 className="font-bold text-xl text-[#000000] mb-2">{badge.title}</h3>
+                  <p className="text-gray-700">{badge.description}</p>
+                </div>
+              ))}
+            </div>
+            
+            {/* Statistics */}
+            <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+              {statistics.map((stat, index) => (
+                <div key={index} className="bg-white rounded-lg p-6 text-center shadow-sm">
+                  <div className="flex justify-center mb-2">
+                    {stat.icon}
+                  </div>
+                  <h3 className="text-3xl md:text-4xl font-bold text-primary mb-1">{stat.value}</h3>
+                  <p className="text-gray-700">{stat.label}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+        
+        {/* FAQ Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4 max-w-4xl">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-black text-[#000000] mb-4">Frequently Asked Questions</h2>
+              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                Common questions about Odoo implementation in Riyadh
+              </p>
+            </div>
+            
+            <div className="space-y-4">
+              {faqs.map((faq, index) => (
+                <div key={index} className="border border-gray-200 rounded-lg overflow-hidden">
+                  <details className="group">
+                    <summary className="flex items-center justify-between gap-4 p-4 bg-white cursor-pointer">
+                      <h3 className="font-medium text-[#000000]">{faq.question}</h3>
+                      <span className="transition-transform duration-300 group-open:rotate-180">
+                        <ChevronDown className="h-5 w-5 text-gray-500" />
+                      </span>
+                    </summary>
+                    <div className="p-4 pt-0 bg-white">
+                      <p className="text-gray-600">{faq.answer}</p>
+                    </div>
+                  </details>
                 </div>
               ))}
             </div>
