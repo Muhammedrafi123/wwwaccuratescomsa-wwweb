@@ -312,16 +312,16 @@ export default function OdooRiyadh() {
               </p>
             </div>
             
-            <div className="space-y-16">
+            <div className="space-y-16 max-w-4xl mx-auto">
               {odooServices.map((service) => (
-                <div key={service.id} className="bg-gray-50 rounded-xl p-8 relative overflow-hidden hover:shadow-md transition-shadow duration-300 border border-gray-100">
-                  <div className="flex flex-col md:flex-row md:items-start gap-6">
-                    <div className="flex-shrink-0">
+                <div key={service.id} className="bg-gray-50 rounded-xl p-8 relative overflow-hidden hover:shadow-md transition-shadow duration-300 border border-gray-100 text-center">
+                  <div className="flex flex-col items-center gap-6">
+                    <div className="flex-shrink-0 transform scale-125 mb-2">
                       {service.icon}
                     </div>
-                    <div className="flex-1">
+                    <div>
                       <h3 className="text-2xl font-black text-[#000000] mb-4">{service.id}. {service.title}</h3>
-                      <p className="text-gray-700 mb-6 text-lg">{service.description}</p>
+                      <p className="text-gray-700 mb-6 text-lg max-w-2xl mx-auto">{service.description}</p>
                       <Button asChild className="rounded-full" size="default">
                         <Link href={service.href}>
                           {service.buttonText} <ArrowRight className="ml-2 h-5 w-5" />
