@@ -201,36 +201,36 @@ export default function OdooRiyadh() {
       icon: <ShieldCheck className="h-10 w-10 text-primary" />
     },
     {
-      title: "ISO 9001 Certified",
-      description: "Quality management system certified for implementation services",
-      icon: <Trophy className="h-10 w-10 text-primary" />
+      title: "ZATCA-Compliant Systems",
+      description: "Delivering systems that meet Saudi tax authority requirements",
+      icon: <Blocks className="h-10 w-10 text-primary" />
     },
     {
       title: "Local Saudi Business",
       description: "Registered business in Saudi Arabia with local team",
-      icon: <Blocks className="h-10 w-10 text-primary" />
+      icon: <Trophy className="h-10 w-10 text-primary" />
     }
   ];
   
   const statistics = [
     {
-      value: "50+",
-      label: "Successful Implementations",
+      value: "100+",
+      label: "Odoo Implementations",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
-      value: "8+",
-      label: "Years in Saudi Market",
+      value: "12+",
+      label: "Years as Odoo Partner",
       icon: <Calendar className="h-6 w-6 text-primary" />
     },
     {
-      value: "15+",
-      label: "Certified Consultants",
+      value: "100+",
+      label: "Happy Clients",
       icon: <Users className="h-6 w-6 text-primary" />
     },
     {
-      value: "24/7",
-      label: "Support Available",
+      value: "15+",
+      label: "Certified Odoo Experts",
       icon: <ShieldCheck className="h-6 w-6 text-primary" />
     }
   ];
@@ -389,9 +389,9 @@ export default function OdooRiyadh() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Why Trust Us For Your Odoo Implementation</h2>
+              <h2 className="text-3xl font-black text-[#000000] mb-4">Certified Odoo Silver Partner</h2>
               <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                We're committed to excellence in delivering Odoo ERP solutions in Riyadh
+                With over a decade of experience implementing Odoo ERP solutions in Saudi Arabia, our team delivers customized, ZATCA-compliant systems for businesses across the Kingdom.
               </p>
             </div>
             
