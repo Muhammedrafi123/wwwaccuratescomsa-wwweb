@@ -312,21 +312,23 @@ export default function OdooRiyadh() {
               </p>
             </div>
             
-            <div className="space-y-12">
+            <div className="space-y-16">
               {odooServices.map((service) => (
-                <div key={service.id} className="bg-gray-50 rounded-xl p-6 relative overflow-hidden">
-                  <div className="flex items-center gap-4 mb-3">
+                <div key={service.id} className="bg-gray-50 rounded-xl p-8 relative overflow-hidden hover:shadow-md transition-shadow duration-300 border border-gray-100">
+                  <div className="flex flex-col md:flex-row md:items-start gap-6">
                     <div className="flex-shrink-0">
                       {service.icon}
                     </div>
-                    <h3 className="text-xl font-black text-[#000000]">{service.id}. {service.title}</h3>
+                    <div className="flex-1">
+                      <h3 className="text-2xl font-black text-[#000000] mb-4">{service.id}. {service.title}</h3>
+                      <p className="text-gray-700 mb-6 text-lg">{service.description}</p>
+                      <Button asChild className="rounded-full" size="default">
+                        <Link href={service.href}>
+                          {service.buttonText} <ArrowRight className="ml-2 h-5 w-5" />
+                        </Link>
+                      </Button>
+                    </div>
                   </div>
-                  <p className="text-gray-700 mb-4">{service.description}</p>
-                  <Button asChild className="rounded-full text-sm" size="sm">
-                    <Link href={service.href}>
-                      {service.buttonText} <ArrowRight className="ml-1 h-4 w-4" />
-                    </Link>
-                  </Button>
                 </div>
               ))}
             </div>
@@ -343,14 +345,16 @@ export default function OdooRiyadh() {
               </p>
             </div>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {benefits.map((benefit, index) => (
-                <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-6">
-                  <div className="flex items-center gap-4 mb-3">
-                    {benefit.icon}
-                    <h3 className="font-bold text-lg text-[#000000]">{benefit.title}</h3>
+                <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100">
+                  <div className="flex items-center gap-4 mb-4">
+                    <div className="bg-primary/10 rounded-full p-2">
+                      {benefit.icon}
+                    </div>
+                    <h3 className="font-bold text-xl text-[#000000]">{benefit.title}</h3>
                   </div>
-                  <p className="text-gray-700">{benefit.description}</p>
+                  <p className="text-gray-700 text-lg">{benefit.description}</p>
                 </div>
               ))}
             </div>
@@ -367,14 +371,14 @@ export default function OdooRiyadh() {
               </p>
             </div>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {industries.map((industry, index) => (
-                <div key={index} className="bg-gray-50 rounded-lg p-6 text-center">
-                  <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4 mx-auto">
+                <div key={index} className="bg-gray-50 rounded-lg p-8 text-center hover:shadow-md transition-shadow duration-300 border border-gray-100">
+                  <div className="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mb-6 mx-auto">
                     {industry.icon}
                   </div>
-                  <h3 className="font-bold text-lg text-[#000000] mb-2">{industry.name}</h3>
-                  <p className="text-gray-700 text-sm">{industry.description}</p>
+                  <h3 className="font-bold text-xl text-[#000000] mb-3">{industry.name}</h3>
+                  <p className="text-gray-700 text-base">{industry.description}</p>
                 </div>
               ))}
             </div>
@@ -391,27 +395,27 @@ export default function OdooRiyadh() {
               </p>
             </div>
             
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
               {trustBadges.map((badge, index) => (
-                <div key={index} className="bg-white rounded-lg shadow-sm p-8 text-center">
-                  <div className="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mb-6 mx-auto">
+                <div key={index} className="bg-white rounded-lg shadow-sm p-10 text-center hover:shadow-md transition-shadow duration-300 border border-gray-100">
+                  <div className="w-24 h-24 bg-primary/10 rounded-full flex items-center justify-center mb-8 mx-auto">
                     {badge.icon}
                   </div>
-                  <h3 className="font-bold text-xl text-[#000000] mb-2">{badge.title}</h3>
-                  <p className="text-gray-700">{badge.description}</p>
+                  <h3 className="font-bold text-2xl text-[#000000] mb-3">{badge.title}</h3>
+                  <p className="text-gray-700 text-lg">{badge.description}</p>
                 </div>
               ))}
             </div>
             
             {/* Statistics */}
-            <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+            <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-10">
               {statistics.map((stat, index) => (
-                <div key={index} className="bg-white rounded-lg p-6 text-center shadow-sm">
-                  <div className="flex justify-center mb-2">
+                <div key={index} className="bg-white rounded-lg p-8 text-center shadow-sm hover:shadow-md transition-shadow duration-300 border border-gray-100">
+                  <div className="flex justify-center mb-4">
                     {stat.icon}
                   </div>
-                  <h3 className="text-3xl md:text-4xl font-bold text-primary mb-1">{stat.value}</h3>
-                  <p className="text-gray-700">{stat.label}</p>
+                  <h3 className="text-4xl md:text-5xl font-bold text-primary mb-2">{stat.value}</h3>
+                  <p className="text-gray-700 text-lg">{stat.label}</p>
                 </div>
               ))}
             </div>
@@ -419,27 +423,27 @@ export default function OdooRiyadh() {
         </section>
         
         {/* FAQ Section */}
-        <section className="py-16 bg-white">
-          <div className="container mx-auto px-4 max-w-4xl">
-            <div className="text-center mb-12">
+        <section className="py-20 bg-white">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <div className="text-center mb-16">
               <h2 className="text-3xl font-black text-[#000000] mb-4">Frequently Asked Questions</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+              <p className="text-xl text-gray-700 max-w-3xl mx-auto">
                 Common questions about Odoo implementation in Riyadh
               </p>
             </div>
             
-            <div className="space-y-4">
+            <div className="space-y-6">
               {faqs.map((faq, index) => (
-                <div key={index} className="border border-gray-200 rounded-lg overflow-hidden">
+                <div key={index} className="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
                   <details className="group">
-                    <summary className="flex items-center justify-between gap-4 p-4 bg-white cursor-pointer">
-                      <h3 className="font-medium text-[#000000]">{faq.question}</h3>
+                    <summary className="flex items-center justify-between gap-4 p-6 bg-white cursor-pointer">
+                      <h3 className="font-semibold text-xl text-[#000000]">{faq.question}</h3>
                       <span className="transition-transform duration-300 group-open:rotate-180">
-                        <ChevronDown className="h-5 w-5 text-gray-500" />
+                        <ChevronDown className="h-6 w-6 text-primary" />
                       </span>
                     </summary>
-                    <div className="p-4 pt-0 bg-white">
-                      <p className="text-gray-600">{faq.answer}</p>
+                    <div className="p-6 pt-2 bg-white">
+                      <p className="text-gray-600 text-lg">{faq.answer}</p>
                     </div>
                   </details>
                 </div>
