@@ -323,6 +323,38 @@ export default function Header() {
                         </div>
                       </div>
                     );
+                  } else if (item.href === "/locations") {
+                    return (
+                      <div key={item.href} className="space-y-3">
+                        <Link
+                          href={item.href}
+                          className={`text-lg font-black transition-colors ${
+                            isActive(item.href)
+                              ? "text-primary"
+                              : "text-neutral-800 hover:text-primary"
+                          }`}
+                          onClick={() => setMobileMenuOpen(false)}
+                        >
+                          {item.label}
+                        </Link>
+                        <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                          <Link
+                            href="/locations/odoo-riyadh"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Riyadh
+                          </Link>
+                          <Link
+                            href="/locations/odoo-nairyah"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Nairyah
+                          </Link>
+                        </div>
+                      </div>
+                    );
                   } else {
                     return (
                       <Link

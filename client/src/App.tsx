@@ -30,6 +30,7 @@ import OdooTrainingSupport from "@/pages/OdooTrainingSupport";
 import OdooIntegration from "@/pages/OdooIntegration";
 import OdooRiyadh from "@/pages/OdooRiyadh";
 import OdooNairyah from "@/pages/OdooNairyah";
+import Locations from "@/pages/Locations";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { LanguageProvider } from "@/contexts/LanguageContext";
@@ -52,6 +53,7 @@ function Router() {
           <Route path="/services/odoo-integration" component={OdooIntegration} />
           <Route path="/solutions" component={Solutions} />
           <Route path="/solutions/manufacturing" component={Manufacturing} />
+          <Route path="/locations" component={Locations} />
           <Route path="/locations/odoo-riyadh" component={OdooRiyadh} />
           <Route path="/locations/odoo-nairyah" component={OdooNairyah} />
           <Route path="/contact" component={Contact} />
