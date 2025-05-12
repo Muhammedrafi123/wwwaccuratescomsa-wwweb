@@ -1,16 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
-import { 
-  CheckCircle2, 
-  ArrowRight,
-  Building2,
-  Store,
-  GraduationCap,
-  Construction
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function OdooRiyadh() {
   const odooServices = [
@@ -140,51 +132,42 @@ export default function OdooRiyadh() {
   const benefits = [
     {
       title: "Cost-Effective",
-      description: "Reduce your operational costs with streamlined business processes and automation.",
-      icon: <CheckCircle2 className="h-6 w-6 text-primary" />
+      description: "Reduce your operational costs with streamlined business processes and automation."
     },
     {
       title: "Unified Platform",
-      description: "Manage all business operations from a single platform for better efficiency.",
-      icon: <CheckCircle2 className="h-6 w-6 text-primary" />
+      description: "Manage all business operations from a single platform for better efficiency."
     },
     {
       title: "Scalable & Flexible",
-      description: "Grows with your business while adapting to your changing needs.",
-      icon: <CheckCircle2 className="h-6 w-6 text-primary" />
+      description: "Grows with your business while adapting to your changing needs."
     },
     {
       title: "Local Support in Riyadh",
-      description: "Get dedicated support from our team based in Saudi Arabia.",
-      icon: <CheckCircle2 className="h-6 w-6 text-primary" />
+      description: "Get dedicated support from our team based in Saudi Arabia."
     },
     {
       title: "Arabic & English Support",
-      description: "Fully bilingual implementation and support in both languages.",
-      icon: <CheckCircle2 className="h-6 w-6 text-primary" />
+      description: "Fully bilingual implementation and support in both languages."
     }
   ];
   
   const industries = [
     {
       name: "Manufacturing",
-      description: "Streamline production, inventory, and supply chain with Odoo Manufacturing in Riyadh.",
-      icon: <Building2 className="h-6 w-6 text-primary" />
+      description: "Streamline production, inventory, and supply chain with Odoo Manufacturing in Riyadh."
     },
     {
       name: "Retail & E-commerce",
-      description: "Manage in-store and online sales seamlessly with Odoo POS and E-commerce.",
-      icon: <Store className="h-6 w-6 text-primary" />
+      description: "Manage in-store and online sales seamlessly with Odoo POS and E-commerce."
     },
     {
       name: "Trading & Distribution",
-      description: "Optimize your distribution operations with comprehensive inventory management.",
-      icon: <GraduationCap className="h-6 w-6 text-primary" />
+      description: "Optimize your distribution operations with comprehensive inventory management."
     },
     {
       name: "Construction & Contracting",
-      description: "Track projects, manage resources, and control costs effectively with Odoo.",
-      icon: <Construction className="h-6 w-6 text-primary" />
+      description: "Track projects, manage resources, and control costs effectively with Odoo."
     }
   ];
 
@@ -244,42 +227,19 @@ export default function OdooRiyadh() {
             
             <div className="space-y-12">
               {odooServices.map((service) => (
-                <div key={service.id} className="flex flex-col md:flex-row gap-6 bg-gray-50 rounded-xl p-6 relative overflow-hidden">
-                  <div className="md:w-2/3">
-                    <div className="flex items-center gap-4 mb-3">
-                      <div className="flex-shrink-0">
-                        {service.icon}
-                      </div>
-                      <h3 className="text-xl font-black text-[#000000]">{service.id}. {service.title}</h3>
+                <div key={service.id} className="bg-gray-50 rounded-xl p-6 relative overflow-hidden">
+                  <div className="flex items-center gap-4 mb-3">
+                    <div className="flex-shrink-0">
+                      {service.icon}
                     </div>
-                    <p className="text-gray-700 mb-4">{service.description}</p>
-                    <Button asChild className="rounded-full text-sm" size="sm">
-                      <Link href={service.href}>
-                        {service.buttonText} <ArrowRight className="ml-1 h-4 w-4" />
-                      </Link>
-                    </Button>
+                    <h3 className="text-xl font-black text-[#000000]">{service.id}. {service.title}</h3>
                   </div>
-                  {service.id % 2 === 0 && (
-                    <div className="md:w-1/3 flex justify-center items-center">
-                      <div className="w-48 h-48 relative">
-                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" className="w-full h-full text-primary/10 absolute">
-                          <path fill="currentColor" d="M44.7,-76.4C58.8,-69.2,71.8,-59.1,79.6,-45.8C87.4,-32.6,90,-16.3,88.5,-1.5C87,13.4,81.5,26.8,73.7,38.7C65.8,50.6,55.7,61,43.3,67.3C30.9,73.5,15.4,75.6,0.7,74.5C-14,73.5,-28.1,69.4,-41.2,62.5C-54.4,55.6,-66.6,45.9,-73.5,33.3C-80.3,20.7,-81.8,5.2,-79.2,-9.4C-76.6,-24,-70,-37.8,-60,-47.9C-50.1,-58.1,-36.8,-64.6,-23.7,-72C-10.6,-79.3,2.3,-87.4,16.4,-86.9C30.5,-86.4,60.7,-83.5,44.7,-76.4Z" transform="translate(100 100)" />
-                        </svg>
-                        <div className="absolute inset-0 flex items-center justify-center">
-                          <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="120" height="120" rx="60" fill="#1EA18C" fillOpacity="0.1"/>
-                            <path d="M40 40H80V80H40V40Z" stroke="#1EA18C" strokeWidth="2"/>
-                            <path d="M60 40V80" stroke="#1EA18C" strokeWidth="2"/>
-                            <path d="M40 60H80" stroke="#1EA18C" strokeWidth="2"/>
-                            <circle cx="50" cy="50" r="4" fill="#1EA18C"/>
-                            <circle cx="70" cy="50" r="4" fill="#1EA18C"/>
-                            <circle cx="50" cy="70" r="4" fill="#1EA18C"/>
-                            <circle cx="70" cy="70" r="4" fill="#1EA18C"/>
-                          </svg>
-                        </div>
-                      </div>
-                    </div>
-                  )}
+                  <p className="text-gray-700 mb-4">{service.description}</p>
+                  <Button asChild className="rounded-full text-sm" size="sm">
+                    <Link href={service.href}>
+                      {service.buttonText} <ArrowRight className="ml-1 h-4 w-4" />
+                    </Link>
+                  </Button>
                 </div>
               ))}
             </div>
@@ -298,15 +258,10 @@ export default function OdooRiyadh() {
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {benefits.map((benefit, index) => (
-                <Card key={index} className="bg-white shadow-sm hover:shadow-md transition-shadow duration-300">
-                  <CardContent className="p-6">
-                    <div className="flex items-center gap-4 mb-4">
-                      {benefit.icon}
-                      <h3 className="font-bold text-lg text-[#000000]">{benefit.title}</h3>
-                    </div>
-                    <p className="text-gray-700">{benefit.description}</p>
-                  </CardContent>
-                </Card>
+                <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-6">
+                  <h3 className="font-bold text-lg text-[#000000] mb-2">{benefit.title}</h3>
+                  <p className="text-gray-700">{benefit.description}</p>
+                </div>
               ))}
             </div>
           </div>
@@ -324,10 +279,7 @@ export default function OdooRiyadh() {
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               {industries.map((industry, index) => (
-                <div key={index} className="flex flex-col items-center text-center bg-gray-50 rounded-lg p-6">
-                  <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
-                    {industry.icon}
-                  </div>
+                <div key={index} className="bg-gray-50 rounded-lg p-6 text-center">
                   <h3 className="font-bold text-lg text-[#000000] mb-2">{industry.name}</h3>
                   <p className="text-gray-700 text-sm">{industry.description}</p>
                 </div>
