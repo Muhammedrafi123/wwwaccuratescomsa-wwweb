@@ -29,6 +29,7 @@ export default function Header() {
     { label: t('nav.services'), href: "/services" },
     { label: t('nav.solutions'), href: "/solutions" },
     { label: 'Locations', href: "/locations" },
+    { label: 'Implementations', href: "/implementations" },
     { label: t('nav.blog'), href: "/blog" },
     { label: t('nav.contact'), href: "/contact" }
   ];
@@ -196,6 +197,49 @@ export default function Header() {
                         <DropdownMenuItem asChild>
                           <Link href="/locations/odoo-nairyah" className="w-full cursor-pointer font-bold">
                             Odoo Nairyah
+                          </Link>
+                        </DropdownMenuItem>
+                      </DropdownMenuContent>
+                    </DropdownMenu>
+                  );
+                } else if (item.href === "/implementations") {
+                  return (
+                    <DropdownMenu key={item.href}>
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                        isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
+                      }`}>
+                        {item.label}
+                        <ChevronDown className="ml-1 h-3 w-3" />
+                      </DropdownMenuTrigger>
+                      <DropdownMenuContent>
+                        <DropdownMenuItem asChild>
+                          <Link href="/implementations" className="w-full cursor-pointer font-bold">
+                            All Implementations
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/implementations/odoo-implementation-nairyah" className="w-full cursor-pointer font-bold">
+                            Nairyah Implementation
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/implementations/odoo-implementation-al-ahsa" className="w-full cursor-pointer font-bold">
+                            Al Ahsa Implementation
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/implementations/odoo-implementation-jubail" className="w-full cursor-pointer font-bold">
+                            Jubail Implementation
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/implementations/odoo-implementation-dharan" className="w-full cursor-pointer font-bold">
+                            Dharan Implementation
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/implementations/odoo-implementation-dammam" className="w-full cursor-pointer font-bold">
+                            Dammam Implementation
                           </Link>
                         </DropdownMenuItem>
                       </DropdownMenuContent>
