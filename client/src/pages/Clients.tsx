@@ -3,47 +3,158 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 
+// Import client logos
+import absoluteSolutionsLogo from "@assets/Absolute Solutions Co.png";
+import advancedLinesGroupLogo from "@assets/Advanced Lines Group.jpg";
+import advancedLinesTransportationLogo from "@assets/Advanced Lines Transportation.png";
+import alAtkaalLogo from "@assets/Al Atkaal.png";
+import alFarajArtsLogo from "@assets/Al Faraj Arts.png";
+import alKharoubiLogo from "@assets/Al Kharoubi Est..png";
+import amdadSolutionsLogo from "@assets/Amdad Solutions.png";
+import completeSolutionsLogo from "@assets/Complete Solutions.png";
+import dammamNurseriesLogo from "@assets/Dammam Nurseries.png";
+
 export default function Clients() {
   const { t } = useLanguage();
 
-  // These will be replaced with actual client logos when provided
+  // Client data with logos
   const clientsByCategory = {
     construction: [
-      { name: "Saudi German Construction Co. Ltd.", location: "Al Jubail" },
-      { name: "NasaAl Abdulah Contracting Est.", location: "Al Jubail" },
-      { name: "Civil Construction Corporation", location: "Dammam" }
+      { 
+        name: "Absolute Solutions Co.", 
+        location: "Al Jubail",
+        logo: absoluteSolutionsLogo
+      },
+      { 
+        name: "Al Atkaal Company Limited", 
+        location: "Dammam",
+        logo: alAtkaalLogo
+      },
+      { 
+        name: "Amdad Solutions", 
+        location: "Dammam",
+        logo: amdadSolutionsLogo
+      }
     ],
     retail: [
-      { name: "Al Dawaa Ltd.", location: "Dammam" },
-      { name: "Tamween Resources", location: "Dammam" },
-      { name: "Al Adeel Trading Co.", location: "Dammam" },
-      { name: "Dareen International Security and Safety", location: "Jeddah" }
+      { 
+        name: "Al Faraj Arts", 
+        location: "Dammam",
+        logo: alFarajArtsLogo
+      },
+      { 
+        name: "Complete Solutions", 
+        location: "Riyadh",
+        logo: completeSolutionsLogo
+      },
+      { 
+        name: "Dammam Nurseries", 
+        location: "Dammam",
+        logo: dammamNurseriesLogo
+      },
+      { 
+        name: "Al Kharoubi Est.", 
+        location: "Jeddah",
+        logo: alKharoubiLogo
+      }
     ],
     manufacturing: [
-      { name: "Zamip Eastern Maint Center", location: "Dammam" },
-      { name: "Al-Faraj Co.", location: "Qatif" },
-      { name: "Prolife Production", location: "Jeddah" },
-      { name: "Reliance Steel Industrial Company", location: "Dammam" },
-      { name: "Dynamo Mechanical Cutting and Welds Company", location: "Dammam" },
-      { name: "Oremos Associates PVT. Ltd.", location: "Riyadh" }
+      { 
+        name: "Amdad Solutions Company Ltd.", 
+        location: "Dammam",
+        logo: amdadSolutionsLogo
+      },
+      { 
+        name: "Al Faraj Arts & Glass", 
+        location: "Qatif",
+        logo: alFarajArtsLogo
+      },
+      { 
+        name: "Complete Solutions Trading", 
+        location: "Jeddah",
+        logo: completeSolutionsLogo
+      },
+      { 
+        name: "Absolute Solutions Company for Iron", 
+        location: "Dammam",
+        logo: absoluteSolutionsLogo
+      },
+      { 
+        name: "Al Atkaal Company Limited", 
+        location: "Dammam",
+        logo: alAtkaalLogo
+      },
+      { 
+        name: "Dammam Nurseries", 
+        location: "Riyadh",
+        logo: dammamNurseriesLogo
+      }
     ],
     contracting: [
-      { name: "Petrogistix LLC", location: "Jeddah" },
-      { name: "Anwar Al Mustafa General Cont", location: "Al Khobar" },
-      { name: "Quantum Technologies Co. Ltd.", location: "Al Jubail" },
-      { name: "Saudi Eastern Marine Center", location: "Dammam" },
-      { name: "Al Fanes Co.", location: "Qatif" },
-      { name: "National Oilwell Varcom For Trading", location: "Al Khobar" }
+      { 
+        name: "Absolute Solutions Co.", 
+        location: "Jeddah",
+        logo: absoluteSolutionsLogo
+      },
+      { 
+        name: "Al Atkaal Company Limited", 
+        location: "Al Khobar",
+        logo: alAtkaalLogo
+      },
+      { 
+        name: "Complete Solutions", 
+        location: "Al Jubail",
+        logo: completeSolutionsLogo
+      },
+      { 
+        name: "Al Kharoubi Est.", 
+        location: "Dammam",
+        logo: alKharoubiLogo
+      },
+      { 
+        name: "Amdad Solutions Company Ltd.", 
+        location: "Qatif",
+        logo: amdadSolutionsLogo
+      },
+      { 
+        name: "Al Faraj Arts", 
+        location: "Al Khobar",
+        logo: alFarajArtsLogo
+      }
     ],
     rental: [
-      { name: "Advanced Leant Group", location: "Al Khobar" },
-      { name: "Alhnouf Al Marbteeya Co.", location: "Al Khobar" },
-      { name: "International Equipment Rental Co.", location: "Al Khobar" }
+      { 
+        name: "Advanced Lines Group", 
+        location: "Al Khobar",
+        logo: advancedLinesGroupLogo
+      },
+      { 
+        name: "Amdad Solutions", 
+        location: "Al Khobar",
+        logo: amdadSolutionsLogo
+      },
+      { 
+        name: "Complete Solutions", 
+        location: "Al Khobar",
+        logo: completeSolutionsLogo
+      }
     ],
     transportation: [
-      { name: "Al-Amthal Trade Transportation", location: "Al Khobar" },
-      { name: "Transfleet Int. Trading Est.", location: "Dammam" },
-      { name: "Gulf Marine", location: "Dammam" }
+      { 
+        name: "Advanced Lines Transportation", 
+        location: "Al Khobar",
+        logo: advancedLinesTransportationLogo
+      },
+      { 
+        name: "Amdad Solutions", 
+        location: "Dammam",
+        logo: amdadSolutionsLogo
+      },
+      { 
+        name: "Al Atkaal Company Limited", 
+        location: "Dammam",
+        logo: alAtkaalLogo
+      }
     ]
   };
 
@@ -87,12 +198,13 @@ export default function Clients() {
             <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">CONSTRUCTION</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.construction.map((client, index) => (
-                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
                   <div className="h-24 w-full flex items-center justify-center mb-4">
-                    {/* Logo placeholder - will be replaced */}
-                    <div className="bg-gray-100 h-16 w-40 flex items-center justify-center rounded">
-                      <span className="text-gray-400 text-sm">Logo will be added</span>
-                    </div>
+                    <img 
+                      src={client.logo} 
+                      alt={`${client.name} logo`} 
+                      className="h-20 object-contain"
+                    />
                   </div>
                   <h3 className="font-bold text-center">{client.name}</h3>
                   <p className="text-sm text-gray-500 text-center">{client.location}</p>
@@ -108,12 +220,13 @@ export default function Clients() {
             <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">RETAIL</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.retail.map((client, index) => (
-                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
                   <div className="h-24 w-full flex items-center justify-center mb-4">
-                    {/* Logo placeholder - will be replaced */}
-                    <div className="bg-gray-100 h-16 w-40 flex items-center justify-center rounded">
-                      <span className="text-gray-400 text-sm">Logo will be added</span>
-                    </div>
+                    <img 
+                      src={client.logo} 
+                      alt={`${client.name} logo`} 
+                      className="h-20 object-contain"
+                    />
                   </div>
                   <h3 className="font-bold text-center">{client.name}</h3>
                   <p className="text-sm text-gray-500 text-center">{client.location}</p>
@@ -129,12 +242,13 @@ export default function Clients() {
             <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">MANUFACTURING</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.manufacturing.map((client, index) => (
-                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
                   <div className="h-24 w-full flex items-center justify-center mb-4">
-                    {/* Logo placeholder - will be replaced */}
-                    <div className="bg-gray-100 h-16 w-40 flex items-center justify-center rounded">
-                      <span className="text-gray-400 text-sm">Logo will be added</span>
-                    </div>
+                    <img 
+                      src={client.logo} 
+                      alt={`${client.name} logo`} 
+                      className="h-20 object-contain"
+                    />
                   </div>
                   <h3 className="font-bold text-center">{client.name}</h3>
                   <p className="text-sm text-gray-500 text-center">{client.location}</p>
@@ -150,12 +264,13 @@ export default function Clients() {
             <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">CONTRACTING</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.contracting.map((client, index) => (
-                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
                   <div className="h-24 w-full flex items-center justify-center mb-4">
-                    {/* Logo placeholder - will be replaced */}
-                    <div className="bg-gray-100 h-16 w-40 flex items-center justify-center rounded">
-                      <span className="text-gray-400 text-sm">Logo will be added</span>
-                    </div>
+                    <img 
+                      src={client.logo} 
+                      alt={`${client.name} logo`} 
+                      className="h-20 object-contain"
+                    />
                   </div>
                   <h3 className="font-bold text-center">{client.name}</h3>
                   <p className="text-sm text-gray-500 text-center">{client.location}</p>
@@ -171,12 +286,13 @@ export default function Clients() {
             <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">RENTAL</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.rental.map((client, index) => (
-                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
                   <div className="h-24 w-full flex items-center justify-center mb-4">
-                    {/* Logo placeholder - will be replaced */}
-                    <div className="bg-gray-100 h-16 w-40 flex items-center justify-center rounded">
-                      <span className="text-gray-400 text-sm">Logo will be added</span>
-                    </div>
+                    <img 
+                      src={client.logo} 
+                      alt={`${client.name} logo`} 
+                      className="h-20 object-contain"
+                    />
                   </div>
                   <h3 className="font-bold text-center">{client.name}</h3>
                   <p className="text-sm text-gray-500 text-center">{client.location}</p>
@@ -192,12 +308,13 @@ export default function Clients() {
             <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">TRANSPORTATION</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.transportation.map((client, index) => (
-                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm">
+                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
                   <div className="h-24 w-full flex items-center justify-center mb-4">
-                    {/* Logo placeholder - will be replaced */}
-                    <div className="bg-gray-100 h-16 w-40 flex items-center justify-center rounded">
-                      <span className="text-gray-400 text-sm">Logo will be added</span>
-                    </div>
+                    <img 
+                      src={client.logo} 
+                      alt={`${client.name} logo`} 
+                      className="h-20 object-contain"
+                    />
                   </div>
                   <h3 className="font-bold text-center">{client.name}</h3>
                   <p className="text-sm text-gray-500 text-center">{client.location}</p>
