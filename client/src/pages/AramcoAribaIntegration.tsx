@@ -68,12 +68,34 @@ export default function AramcoAribaIntegration() {
 
       <main className="overflow-hidden">
         {/* Hero Section */}
-        <section className="bg-gray-800 text-white py-20">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <h1 className="text-4xl md:text-5xl font-black mb-6">
-                Aramco Ariba Integration
-              </h1>
+        <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+          <div className="container mx-auto px-4 py-16 md:py-24">
+            <div className="flex flex-col md:flex-row md:justify-between md:items-center">
+              <div className="md:w-1/2 mb-10 md:mb-0">
+                <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
+                  CERTIFIED ODOO SILVER PARTNER
+                </span>
+                <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
+                  Aramco Ariba Integration
+                </h1>
+                <p className="text-lg mb-6 max-w-xl">
+                  Enhance your vendor relationship with Saudi Aramco through our specialized Odoo-Ariba integration solution.
+                </p>
+                <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
+                  <Link href="#capabilities">View Capabilities</Link>
+                </Button>
+              </div>
+              <div className="md:w-1/2 flex justify-center">
+                <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
+                  <h3 className="text-xl font-bold mb-3">Streamline Your Procurement Process</h3>
+                  <p className="mb-6">
+                    Our Odoo-Ariba integration solution helps vendors and manufacturers seamlessly connect with Aramco's procurement system. Automate data exchange, improve communication, and maintain real-time updates with our specialized integration services.
+                  </p>
+                  <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
+                    <Link href="/contact">Get Started Today</Link>
+                  </Button>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -170,7 +192,7 @@ export default function AramcoAribaIntegration() {
                 We specialize in providing tailored Odoo integration services to enhance the functionality of Aramco-Ariba. Our custom Odoo module captures and synchronizes essential data shared by Aramco-Ariba, ensuring efficient and accurate data transfer between your systems and the portal. This integration streamlines procurement workflows by automating data exchange, such as purchase orders, invoices, and delivery schedules. By leveraging our integration solution, you can maximize the benefits of participation in Aramco's procurement process without the overhead of manual data entry, ensuring optimal inventory management and maintaining real-time updates and control over procurement operations.
               </p>
 
-              <h2 className="text-3xl font-bold text-center mb-8">
+              <h2 id="capabilities" className="text-3xl font-bold text-center mb-8">
                 Capabilities of Our Integration
               </h2>
 
