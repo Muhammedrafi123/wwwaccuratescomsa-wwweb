@@ -1,5 +1,6 @@
 import { CheckIcon } from "@/assets/svg/ServiceIcons";
 import { ZatcaIllustration, RentalIllustration, ManufacturingIllustration } from "@/assets/svg/SolutionIllustrations";
+import AramcoAribaIcon from "@/assets/svg/AramcoAribaIcon";
 import BlobShape from "@/assets/svg/BlobShape";
 import { Link } from "wouter";
 import { SEO } from "@/components/shared/SEO";
