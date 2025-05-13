@@ -130,7 +130,7 @@ export default function AramcoAribaIntegration() {
                   <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
                     <BarChart3 className="h-8 w-8 text-primary" />
                   </div>
-                  <h3 className="font-bold text-lg mb-2">Production status, including items under quality checks and inspection procedure</h3>
+                  <h3 className="font-black text-lg mb-2 text-[#000000]">Production status, including items under quality checks and inspection procedure</h3>
                 </div>
               </div>
             </div>
