@@ -18,6 +18,7 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.about': 'About Us',
     'nav.services': 'Services',
     'nav.solutions': 'Solutions',
+    'nav.clients': 'Clients',
     'nav.blog': 'Blog',
     'nav.contact': 'Contact',
     

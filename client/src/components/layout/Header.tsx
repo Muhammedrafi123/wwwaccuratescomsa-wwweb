@@ -28,6 +28,7 @@ export default function Header() {
     { label: t('nav.about'), href: "/about" },
     { label: t('nav.services'), href: "/services" },
     { label: t('nav.solutions'), href: "/solutions" },
+    { label: t('nav.clients'), href: "/clients" },
     { label: t('nav.blog'), href: "/blog" },
     { label: t('nav.contact'), href: "/contact" }
   ];

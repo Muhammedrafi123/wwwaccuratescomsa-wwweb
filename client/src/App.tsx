@@ -43,6 +43,7 @@ import OdooImplementationDharan from "@/pages/OdooImplementationDharan";
 import OdooImplementationDammam from "@/pages/OdooImplementationDammam";
 import Implementations from "@/pages/Implementations";
 import AramcoAribaIntegration from "@/pages/AramcoAribaIntegration";
+import Clients from "@/pages/Clients";
 import Locations from "@/pages/Locations";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -67,6 +68,7 @@ function Router() {
           <Route path="/solutions" component={Solutions} />
           <Route path="/solutions/manufacturing" component={Manufacturing} />
           <Route path="/solutions/aramco-ariba-integration" component={AramcoAribaIntegration} />
+          <Route path="/clients" component={Clients} />
           <Route path="/locations" component={Locations} />
           <Route path="/locations/odoo-riyadh" component={OdooRiyadh} />
           <Route path="/locations/odoo-nairyah" component={OdooNairyah} />
