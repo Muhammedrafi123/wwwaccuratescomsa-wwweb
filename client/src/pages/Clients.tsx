@@ -13,6 +13,16 @@ import alKharoubiLogo from "@assets/Al Kharoubi Est..png";
 import amdadSolutionsLogo from "@assets/Amdad Solutions.png";
 import completeSolutionsLogo from "@assets/Complete Solutions.png";
 import dammamNurseriesLogo from "@assets/Dammam Nurseries.png";
+import dammamWireMeshLogo from "@assets/Dammam Wire Mesh Coating and Wires Company.png";
+import dareenInternationalLogo from "@assets/Dareen International Security and Safety Co..png";
+import delmasApparelsLogo from "@assets/Delmas Apparels (Pvt.) Ltd.​.jpg";
+import gulfConsolidatedLogo from "@assets/Gulf Consolidated.png";
+import gulfMarineLogo from "@assets/Gulf Marine.png";
+import industrialTechnologyLogo from "@assets/Industrial Technology Co Ltd.png";
+import innovationsEquipmentLogo from "@assets/Innovations Equipment Rental Co..png";
+import nawafAlMelihiLogo from "@assets/Nawaf Al- Melihi Contracting Est..png";
+import petrogistixLogo from "@assets/Petrogistix.png";
+import relianceSteelLogo from "@assets/Reliance Steel Industries Company.png";
 
 export default function Clients() {
   const { t } = useLanguage();
@@ -21,7 +31,7 @@ export default function Clients() {
   const clientsByCategory = {
     construction: [
       { 
-        name: "Absolute Solutions Co.", 
+        name: "Absolute Solutions Company for Iron", 
         location: "Al Jubail",
         logo: absoluteSolutionsLogo
       },
@@ -31,19 +41,19 @@ export default function Clients() {
         logo: alAtkaalLogo
       },
       { 
-        name: "Amdad Solutions", 
-        location: "Dammam",
-        logo: amdadSolutionsLogo
+        name: "Nawaf Al-Melihi Contracting Est.", 
+        location: "Riyadh",
+        logo: nawafAlMelihiLogo
       }
     ],
     retail: [
       { 
-        name: "Al Faraj Arts", 
+        name: "Al Faraj Arts & Glass", 
         location: "Dammam",
         logo: alFarajArtsLogo
       },
       { 
-        name: "Complete Solutions", 
+        name: "Complete Solutions Trading", 
         location: "Riyadh",
         logo: completeSolutionsLogo
       },
@@ -53,9 +63,9 @@ export default function Clients() {
         logo: dammamNurseriesLogo
       },
       { 
-        name: "Al Kharoubi Est.", 
+        name: "Dareen International Security and Safety Co.", 
         location: "Jeddah",
-        logo: alKharoubiLogo
+        logo: dareenInternationalLogo
       }
     ],
     manufacturing: [
@@ -65,41 +75,41 @@ export default function Clients() {
         logo: amdadSolutionsLogo
       },
       { 
-        name: "Al Faraj Arts & Glass", 
-        location: "Qatif",
-        logo: alFarajArtsLogo
-      },
-      { 
-        name: "Complete Solutions Trading", 
-        location: "Jeddah",
-        logo: completeSolutionsLogo
-      },
-      { 
-        name: "Absolute Solutions Company for Iron", 
-        location: "Dammam",
-        logo: absoluteSolutionsLogo
-      },
-      { 
-        name: "Al Atkaal Company Limited", 
-        location: "Dammam",
-        logo: alAtkaalLogo
-      },
-      { 
-        name: "Dammam Nurseries", 
+        name: "Delmas Apparels (Pvt.) Ltd.", 
         location: "Riyadh",
-        logo: dammamNurseriesLogo
+        logo: delmasApparelsLogo
+      },
+      { 
+        name: "Dammam Wire Mesh Coating and Wires Company", 
+        location: "Dammam",
+        logo: dammamWireMeshLogo
+      },
+      { 
+        name: "Reliance Steel Industries Company", 
+        location: "Dammam",
+        logo: relianceSteelLogo
+      },
+      { 
+        name: "Industrial Technology Co. Ltd.", 
+        location: "Jeddah",
+        logo: industrialTechnologyLogo
+      },
+      { 
+        name: "Gulf Consolidated", 
+        location: "Dammam",
+        logo: gulfConsolidatedLogo
       }
     ],
     contracting: [
       { 
-        name: "Absolute Solutions Co.", 
+        name: "Petrogistix LLC", 
         location: "Jeddah",
-        logo: absoluteSolutionsLogo
+        logo: petrogistixLogo
       },
       { 
-        name: "Al Atkaal Company Limited", 
+        name: "Nawaf Al-Melihi Contracting Est.", 
         location: "Al Khobar",
-        logo: alAtkaalLogo
+        logo: nawafAlMelihiLogo
       },
       { 
         name: "Complete Solutions", 
@@ -117,9 +127,9 @@ export default function Clients() {
         logo: amdadSolutionsLogo
       },
       { 
-        name: "Al Faraj Arts", 
-        location: "Al Khobar",
-        logo: alFarajArtsLogo
+        name: "Industrial Technology Co. Ltd.", 
+        location: "Riyadh",
+        logo: industrialTechnologyLogo
       }
     ],
     rental: [
@@ -129,14 +139,14 @@ export default function Clients() {
         logo: advancedLinesGroupLogo
       },
       { 
-        name: "Amdad Solutions", 
+        name: "Innovations Equipment Rental Co.", 
         location: "Al Khobar",
-        logo: amdadSolutionsLogo
+        logo: innovationsEquipmentLogo
       },
       { 
-        name: "Complete Solutions", 
-        location: "Al Khobar",
-        logo: completeSolutionsLogo
+        name: "Gulf Consolidated", 
+        location: "Dammam",
+        logo: gulfConsolidatedLogo
       }
     ],
     transportation: [
@@ -146,14 +156,14 @@ export default function Clients() {
         logo: advancedLinesTransportationLogo
       },
       { 
-        name: "Amdad Solutions", 
+        name: "Gulf Marine", 
         location: "Dammam",
-        logo: amdadSolutionsLogo
+        logo: gulfMarineLogo
       },
       { 
-        name: "Al Atkaal Company Limited", 
-        location: "Dammam",
-        logo: alAtkaalLogo
+        name: "Amdad Solutions Company Ltd.", 
+        location: "Jeddah",
+        logo: amdadSolutionsLogo
       }
     ]
   };
