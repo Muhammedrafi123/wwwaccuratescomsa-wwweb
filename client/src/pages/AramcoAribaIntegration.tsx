@@ -104,7 +104,7 @@ export default function AramcoAribaIntegration() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <h2 className="text-3xl font-bold text-center mb-8">
+              <h2 className="text-3xl font-black text-[#000000] text-center mb-8">
                 Aramco Ariba Integration: A Digital Procurement Solution
               </h2>
               <p className="text-lg text-gray-700 mb-8">
@@ -116,14 +116,14 @@ export default function AramcoAribaIntegration() {
                   <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
                     <ShoppingBag className="h-8 w-8 text-primary" />
                   </div>
-                  <h3 className="font-bold text-lg mb-2">Vendor credentials and profiles</h3>
+                  <h3 className="font-black text-lg mb-2 text-[#000000]">Vendor credentials and profiles</h3>
                 </div>
                 
                 <div className="bg-gray-50 p-6 rounded-lg text-center">
                   <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
                     <LayoutList className="h-8 w-8 text-primary" />
                   </div>
-                  <h3 className="font-bold text-lg mb-2">Product availability and schedules</h3>
+                  <h3 className="font-black text-lg mb-2 text-[#000000]">Product availability and schedules</h3>
                 </div>
                 
                 <div className="bg-gray-50 p-6 rounded-lg text-center">
@@ -141,7 +141,7 @@ export default function AramcoAribaIntegration() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <h2 className="text-3xl font-bold text-center mb-8">
+              <h2 className="text-3xl font-black text-[#000000] text-center mb-8">
                 Primary Stakeholders in the Aramco-Ariba
               </h2>
               <p className="text-lg text-gray-700 mb-8">
@@ -150,7 +150,7 @@ export default function AramcoAribaIntegration() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
                 <div className="bg-white p-8 rounded-lg shadow-sm">
-                  <h3 className="text-xl font-bold text-primary mb-4">1. Vendors</h3>
+                  <h3 className="text-xl font-black text-primary mb-4">1. Vendors</h3>
                   <div className="flex gap-6 items-start">
                     <div className="flex-1">
                       <p className="text-gray-700">
@@ -164,7 +164,7 @@ export default function AramcoAribaIntegration() {
                 </div>
 
                 <div className="bg-gray-800 text-white p-8 rounded-lg shadow-sm">
-                  <h3 className="text-xl font-bold text-green-400 mb-4">2. Manufacturers and Production Units</h3>
+                  <h3 className="text-xl font-black text-green-400 mb-4">2. Manufacturers and Production Units</h3>
                   <div className="flex gap-6 items-start">
                     <div className="flex-1">
                       <p className="text-gray-200">
@@ -185,14 +185,14 @@ export default function AramcoAribaIntegration() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <h2 className="text-3xl font-bold text-center mb-8">
+              <h2 className="text-3xl font-black text-[#000000] text-center mb-8">
                 Odoo Integration with Aramco-Ariba
               </h2>
               <p className="text-lg text-gray-700 mb-12">
                 We specialize in providing tailored Odoo integration services to enhance the functionality of Aramco-Ariba. Our custom Odoo module captures and synchronizes essential data shared by Aramco-Ariba, ensuring efficient and accurate data transfer between your systems and the portal. This integration streamlines procurement workflows by automating data exchange, such as purchase orders, invoices, and delivery schedules. By leveraging our integration solution, you can maximize the benefits of participation in Aramco's procurement process without the overhead of manual data entry, ensuring optimal inventory management and maintaining real-time updates and control over procurement operations.
               </p>
 
-              <h2 id="capabilities" className="text-3xl font-bold text-center mb-8">
+              <h2 id="capabilities" className="text-3xl font-black text-[#000000] text-center mb-8">
                 Capabilities of Our Integration
               </h2>
 
@@ -203,7 +203,7 @@ export default function AramcoAribaIntegration() {
                       {capability.icon}
                     </div>
                     <div>
-                      <h3 className="font-bold text-xl mb-2">{capability.title}</h3>
+                      <h3 className="font-black text-xl mb-2 text-[#000000]">{capability.title}</h3>
                       <p className="text-gray-700">{capability.description}</p>
                     </div>
                   </div>
@@ -216,7 +216,7 @@ export default function AramcoAribaIntegration() {
         {/* CTA Section */}
         <section className="py-16 bg-primary text-white">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-bold mb-6">Ready to Optimize Your Aramco-Ariba Integration?</h2>
+            <h2 className="text-3xl font-black mb-6">Ready to Optimize Your Aramco-Ariba Integration?</h2>
             <p className="text-lg mb-8 max-w-3xl mx-auto">
               Enhance your vendor relationship with Saudi Aramco through our specialized Odoo-Ariba integration. Streamline communication, automate data synchronization, and improve procurement workflows.
             </p>
