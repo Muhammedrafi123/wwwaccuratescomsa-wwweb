@@ -227,7 +227,7 @@ export default function Clients() {
         {/* Construction Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">CONSTRUCTION</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">CONSTRUCTION</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.construction.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -271,7 +271,7 @@ export default function Clients() {
         {/* Manufacturing Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">MANUFACTURING</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">MANUFACTURING</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.manufacturing.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -359,7 +359,7 @@ export default function Clients() {
         {/* Testimonials Section */}
         <section className="py-12 bg-gray-50">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-center mb-12">What Our Clients Say</h2>
+            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">What Our Clients Say</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="bg-white p-6 rounded-lg shadow-sm">
                 <div className="flex items-center mb-4">
@@ -409,7 +409,7 @@ export default function Clients() {
         {/* Trust Badges Section */}
         <section className="py-12 bg-white border-t border-b border-gray-200">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-2xl font-black mb-8">Why Clients Trust Us</h2>
+            <h2 className="text-2xl font-black text-[#000000] mb-8">Why Clients Trust Us</h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="flex flex-col items-center">
                 <div className="h-16 w-16 rounded-full bg-primary/10 flex items-center justify-center mb-3">
@@ -449,7 +449,7 @@ export default function Clients() {
         {/* FAQ Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-center mb-12">Frequently Asked Questions</h2>
+            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">Frequently Asked Questions</h2>
             <div className="max-w-3xl mx-auto space-y-6">
               <div className="bg-white p-6 rounded-lg shadow-sm">
                 <h3 className="text-lg font-bold mb-2">How does Accurate select its clients?</h3>
@@ -485,7 +485,7 @@ export default function Clients() {
         {/* CTA Section */}
         <section className="py-16 bg-primary text-white">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-black mb-6">Join Our Growing List of Clients</h2>
+            <h2 className="text-3xl font-black text-white mb-6">Join Our Growing List of Clients</h2>
             <p className="text-lg mb-8 max-w-3xl mx-auto">
               Partner with Accurate Management Systems for your digital transformation journey and experience the same level of excellence that our clients across Saudi Arabia have come to trust.
             </p>
