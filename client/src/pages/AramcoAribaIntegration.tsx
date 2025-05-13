@@ -163,16 +163,16 @@ export default function AramcoAribaIntegration() {
                   </div>
                 </div>
 
-                <div className="bg-gray-800 text-white p-8 rounded-lg shadow-sm">
-                  <h3 className="text-xl font-black text-green-400 mb-4">2. Manufacturers and Production Units</h3>
+                <div className="bg-white p-8 rounded-lg shadow-sm">
+                  <h3 className="text-xl font-black text-primary mb-4">2. Manufacturers and Production Units</h3>
                   <div className="flex gap-6 items-start">
                     <div className="flex-1">
-                      <p className="text-gray-200">
+                      <p className="text-gray-700">
                         Manufacturers and production units provide critical updates regarding the manufacturing process and the current status of goods being produced. Through the Aramco Ariba system, these manufacturers can share real-time information about production progress, quality control, and estimated lead times.
                       </p>
                     </div>
-                    <div className="w-40 h-40 bg-gray-700 rounded-lg flex items-center justify-center">
-                      <Factory className="h-16 w-16 text-green-400/30" />
+                    <div className="w-40 h-40 bg-gray-100 rounded-lg flex items-center justify-center">
+                      <Factory className="h-16 w-16 text-primary/30" />
                     </div>
                   </div>
                 </div>
