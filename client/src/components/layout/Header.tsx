@@ -77,6 +77,11 @@ export default function Header() {
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
+                          <Link href="/solutions/aramco-ariba-integration" className="w-full cursor-pointer font-bold">
+                            Aramco Ariba Integration
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
                           <Link href="/solutions#zatca" className="w-full cursor-pointer font-bold">
                             ZATCA E-Invoicing
                           </Link>
@@ -215,6 +220,13 @@ export default function Header() {
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             Manufacturing
+                          </Link>
+                          <Link
+                            href="/solutions/aramco-ariba-integration"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Aramco Ariba Integration
                           </Link>
                           <Link
                             href="/solutions#zatca"
