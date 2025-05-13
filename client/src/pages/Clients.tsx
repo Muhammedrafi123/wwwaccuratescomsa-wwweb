@@ -23,6 +23,12 @@ import innovationsEquipmentLogo from "@assets/Innovations Equipment Rental Co..p
 import nawafAlMelihiLogo from "@assets/Nawaf Al- Melihi Contracting Est..png";
 import petrogistixLogo from "@assets/Petrogistix.png";
 import relianceSteelLogo from "@assets/Reliance Steel Industries Company.png";
+import saudiCyprianLogo from "@assets/Saudi Cyprian Construction Co.jpg";
+import tanajibHoldingLogo from "@assets/Tanajib holding.png";
+import technicalTradeLogo from "@assets/TECHNICAL TRADE COMPANY FOR TRADING.png";
+import transformLineLogo from "@assets/Transform Line Trading Est..png";
+import zamilEasternLogo from "@assets/Zamil Eastern Morris Cranes.png";
+import zamilPromechLogo from "@assets/ZAMIL PROMECH.png";
 
 export default function Clients() {
   const { t } = useLanguage();
@@ -31,9 +37,9 @@ export default function Clients() {
   const clientsByCategory = {
     construction: [
       { 
-        name: "Absolute Solutions Company for Iron", 
+        name: "Saudi Cyprian Construction Co. Ltd.", 
         location: "Al Jubail",
-        logo: absoluteSolutionsLogo
+        logo: saudiCyprianLogo
       },
       { 
         name: "Al Atkaal Company Limited", 
@@ -53,9 +59,9 @@ export default function Clients() {
         logo: alFarajArtsLogo
       },
       { 
-        name: "Complete Solutions Trading", 
+        name: "Technical Trade Company", 
         location: "Riyadh",
-        logo: completeSolutionsLogo
+        logo: technicalTradeLogo
       },
       { 
         name: "Dammam Nurseries", 
@@ -70,14 +76,14 @@ export default function Clients() {
     ],
     manufacturing: [
       { 
-        name: "Amdad Solutions Company Ltd.", 
+        name: "Zamil Eastern Morris Cranes", 
         location: "Dammam",
-        logo: amdadSolutionsLogo
+        logo: zamilEasternLogo
       },
       { 
-        name: "Delmas Apparels (Pvt.) Ltd.", 
-        location: "Riyadh",
-        logo: delmasApparelsLogo
+        name: "Zamil Promech", 
+        location: "Dammam",
+        logo: zamilPromechLogo
       },
       { 
         name: "Dammam Wire Mesh Coating and Wires Company", 
@@ -95,9 +101,9 @@ export default function Clients() {
         logo: industrialTechnologyLogo
       },
       { 
-        name: "Gulf Consolidated", 
-        location: "Dammam",
-        logo: gulfConsolidatedLogo
+        name: "Transform Line Trading Est.", 
+        location: "Al Khobar",
+        logo: transformLineLogo
       }
     ],
     contracting: [
@@ -112,9 +118,9 @@ export default function Clients() {
         logo: nawafAlMelihiLogo
       },
       { 
-        name: "Complete Solutions", 
-        location: "Al Jubail",
-        logo: completeSolutionsLogo
+        name: "Tanajib Holding", 
+        location: "Al Khobar",
+        logo: tanajibHoldingLogo
       },
       { 
         name: "Al Kharoubi Est.", 
@@ -127,9 +133,9 @@ export default function Clients() {
         logo: amdadSolutionsLogo
       },
       { 
-        name: "Industrial Technology Co. Ltd.", 
-        location: "Riyadh",
-        logo: industrialTechnologyLogo
+        name: "Absolute Solutions Company for Iron", 
+        location: "Al Jubail",
+        logo: absoluteSolutionsLogo
       }
     ],
     rental: [
@@ -161,9 +167,9 @@ export default function Clients() {
         logo: gulfMarineLogo
       },
       { 
-        name: "Amdad Solutions Company Ltd.", 
-        location: "Jeddah",
-        logo: amdadSolutionsLogo
+        name: "Delmas Apparels (Pvt.) Ltd.", 
+        location: "Riyadh",
+        logo: delmasApparelsLogo
       }
     ]
   };
