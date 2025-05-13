@@ -114,6 +114,7 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.about': 'من نحن',
     'nav.services': 'خدماتنا',
     'nav.solutions': 'الحلول',
+    'nav.clients': 'عملاؤنا',
     'nav.blog': 'المدونة',
     'nav.contact': 'اتصل بنا',
     
