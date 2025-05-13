@@ -249,7 +249,7 @@ export default function Clients() {
         {/* Retail Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">RETAIL</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">RETAIL</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.retail.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -293,7 +293,7 @@ export default function Clients() {
         {/* Contracting Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">CONTRACTING</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">CONTRACTING</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.contracting.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -315,7 +315,7 @@ export default function Clients() {
         {/* Rental Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">RENTAL</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">RENTAL</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.rental.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -337,7 +337,7 @@ export default function Clients() {
         {/* Transportation Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-primary uppercase mb-8 text-center">TRANSPORTATION</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">TRANSPORTATION</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.transportation.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -452,7 +452,7 @@ export default function Clients() {
             <h2 className="text-3xl font-black text-[#000000] text-center mb-12">Frequently Asked Questions</h2>
             <div className="max-w-3xl mx-auto space-y-6">
               <div className="bg-white p-6 rounded-lg shadow-sm">
-                <h3 className="text-lg font-bold mb-2">How does Accurate select its clients?</h3>
+                <h3 className="text-lg font-black text-[#000000] mb-2">How does Accurate select its clients?</h3>
                 <p className="text-gray-700">
                   We work with businesses of all sizes across Saudi Arabia and beyond. Our client selection focuses on organizations committed to digital transformation and looking for long-term partnerships rather than just software vendors.
                 </p>
