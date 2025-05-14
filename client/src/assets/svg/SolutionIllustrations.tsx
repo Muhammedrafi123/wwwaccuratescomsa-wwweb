@@ -65,28 +65,28 @@ export function ZatcaIllustration(props: SVGProps<SVGSVGElement>) {
       fill="none"
       {...props}
     >
-      <rect width="300" height="200" rx="10" fill="#f9f9f9" />
+      <rect width="300" height="200" rx="10" fill="#1ea18c" />
       <path
         fillRule="evenodd"
         clipRule="evenodd"
         d="M150 180C171.539 180 189 162.539 189 141C189 119.461 171.539 102 150 102C128.461 102 111 119.461 111 141C111 162.539 128.461 180 150 180Z"
-        fill="#f5f5f5"
+        fill="#168f7c"
       />
       
       {/* Background papers */}
       <path
         d="M170 60 L220 40 L200 140 L150 160 Z"
-        fill="#f0f0f0"
+        fill="#ffffff"
         opacity="0.7"
       />
       <path
         d="M120 50 L170 30 L190 130 L140 150 Z"
-        fill="#f0f0f0"
+        fill="#ffffff"
         opacity="0.5"
       />
       <path
         d="M80 70 L130 50 L150 140 L100 160 Z"
-        fill="#f0f0f0"
+        fill="#ffffff"
         opacity="0.9"
       />
       
