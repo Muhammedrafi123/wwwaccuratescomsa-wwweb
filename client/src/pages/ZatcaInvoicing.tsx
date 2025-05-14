@@ -82,7 +82,7 @@ export default function ZatcaInvoicing() {
                 <div className="bg-white p-6 rounded-lg shadow-md max-w-md">
                   <div className="flex justify-center mb-4">
                     <img 
-                      src={zatcaLogoImage} 
+                      src={invoicingSoftwareImage} 
                       alt="ZATCA E-Invoicing Logo" 
                       className="h-40 object-contain"
                     />
