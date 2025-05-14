@@ -3,8 +3,8 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { Check, Laptop, Tablet, FileText, Database, ArrowRight, GitCompare, Download, BarChart, CloudCog } from "lucide-react";
-import zatcaLogoImage from "../assets/zatca/zatca-logo.png";
-import invoicingSoftwareImage from "../assets/zatca/invoicing-software.png";
+import ZatcaLogo from "../assets/zatca/zatca-logo";
+import invoicingSoftwareImage from "../assets/zatca/zatca-e-invoicing-logo.png";
 
 export default function ZatcaInvoicing() {
   const { t } = useLanguage();
@@ -67,6 +67,9 @@ export default function ZatcaInvoicing() {
           <div className="container mx-auto px-4">
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <div>
+                <div className="w-40 h-40 mb-6">
+                  <ZatcaLogo className="w-full h-full" />
+                </div>
                 <h1 className="text-4xl font-black text-[#000000] mb-4">ZATCA E-Invoicing Approved Software Services</h1>
                 <p className="text-lg mb-6">
                   Get compliant with Saudi Arabia's e-invoicing regulations using our certified solutions
