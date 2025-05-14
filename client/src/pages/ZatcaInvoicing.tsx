@@ -1,0 +1,379 @@
+import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
+import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
+import { Check, Laptop, Tablet, FileText, Database, ArrowRight, GitCompare, Download, BarChart, CloudCog } from "lucide-react";
+
+export default function ZatcaInvoicing() {
+  const { t } = useLanguage();
+
+  const Feature = ({ icon: Icon, title, description }: { icon: any; title: string; description: string }) => (
+    <div className="flex items-start gap-3 mb-4">
+      <div className="p-2 bg-primary/10 rounded-full text-primary mt-1 shrink-0">
+        <Check className="h-4 w-4" />
+      </div>
+      <div>
+        <h3 className="font-bold text-[#000000]">{title}</h3>
+        <p className="text-gray-600 text-sm">{description}</p>
+      </div>
+    </div>
+  );
+
+  const Implementation = ({ icon: Icon, title, description }: { icon: any; title: string; description: string }) => (
+    <div className="bg-white p-6 rounded-lg shadow-sm flex flex-col items-center">
+      <div className="bg-primary/10 p-4 rounded-full text-primary mb-4">
+        <Icon className="h-8 w-8" />
+      </div>
+      <h3 className="font-black text-[#000000] text-lg mb-2 text-center">{title}</h3>
+      <p className="text-gray-600 text-center text-sm">{description}</p>
+    </div>
+  );
+  
+  const Process = ({ number, title, description }: { number: number; title: string; description: string }) => (
+    <div className="flex gap-4 mb-6">
+      <div className="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold shrink-0">
+        {number}
+      </div>
+      <div>
+        <h3 className="font-black text-[#000000] mb-1">{title}</h3>
+        <p className="text-gray-600 text-sm">{description}</p>
+      </div>
+    </div>
+  );
+
+  return (
+    <>
+      <SEO
+        title="ZATCA E-Invoicing Approved Software Services"
+        description="Get compliant with Saudi Arabia's ZATCA e-invoicing regulations with our certified Odoo ERP solution. Meet Phase 1 & 2 requirements with seamless integration."
+        keywords={[
+          "ZATCA",
+          "e-invoicing",
+          "Saudi Arabia",
+          "tax compliance",
+          "electronic invoicing",
+          "phase 2 compliance",
+          "Odoo ZATCA",
+          "KSA e-invoicing"
+        ]}
+        ogType="website"
+      />
+
+      <main>
+        {/* Hero Section */}
+        <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
+          <div className="container mx-auto px-4">
+            <div className="grid md:grid-cols-2 gap-8 items-center">
+              <div>
+                <h1 className="text-4xl font-black text-[#000000] mb-4">ZATCA E-Invoicing Approved Software Services</h1>
+                <p className="text-lg mb-6">
+                  Get compliant with Saudi Arabia's e-invoicing regulations using our certified solutions
+                </p>
+                <Button asChild size="lg" className="rounded-full">
+                  <Link href="/contact">Contact Us</Link>
+                </Button>
+              </div>
+              <div className="flex justify-center">
+                <div className="bg-white p-6 rounded-lg shadow-md max-w-md">
+                  <div className="flex gap-4 mb-4">
+                    <div className="bg-black rounded-full p-3">
+                      <span className="text-white text-3xl">Z</span>
+                    </div>
+                    <div className="text-2xl font-bold flex items-center">
+                      ZATCA <br /> E-INVOICING
+                    </div>
+                  </div>
+                  <h2 className="text-xl font-black text-[#000000] mb-4">Get ZATCA E-Invoicing Software for Phase II</h2>
+                  <p className="text-gray-700 mb-4">
+                    Ensure your business meets all regulatory requirements with our fully compliant e-invoicing solution. Our software is approved by ZATCA and designed to handle all phases of KSA's electronic invoicing system.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Key Features Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div>
+                <h2 className="text-3xl font-black text-[#000000] mb-8">Ready for All the Waves of ZATCA</h2>
+                <div className="space-y-6">
+                  <Feature 
+                    icon={Check}
+                    title="Ready for Phase 1 & 2"
+                    description="Our solution is fully compliant with all phases of ZATCA implementation, ensuring your business stays ahead of regulatory requirements."
+                  />
+                  <Feature 
+                    icon={Check}
+                    title="PDF-A3 with XML Invoices"
+                    description="Generate standard-compliant PDF-A3 invoices with embedded XML, meeting all ZATCA technical specifications."
+                  />
+                  <Feature 
+                    icon={Check}
+                    title="Easy Integration with Any ERP/POS"
+                    description="Integrate smoothly with your existing systems including Odoo, SAP, Oracle, or any custom solution."
+                  />
+                  <Feature 
+                    icon={Check}
+                    title="Data Hosted on KSA Cloud Servers"
+                    description="All your invoice data is securely stored in Saudi Arabia-based cloud servers, ensuring compliance with data residency requirements."
+                  />
+                </div>
+                <div className="mt-8">
+                  <Button size="lg" className="rounded-full">
+                    Learn More
+                  </Button>
+                </div>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
+                  <div className="h-12 w-12 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-4">
+                    <FileText className="h-6 w-6" />
+                  </div>
+                  <h3 className="font-black text-[#000000] mb-2">PDF-A3 with XML</h3>
+                  <p className="text-gray-600 text-sm">
+                    Generate ZATCA-compliant PDF-A3 invoices with embedded XML data according to Phase 2 requirements.
+                  </p>
+                </div>
+                <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
+                  <div className="h-12 w-12 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-4">
+                    <Database className="h-6 w-6" />
+                  </div>
+                  <h3 className="font-black text-[#000000] mb-2">KSA Server Hosting</h3>
+                  <p className="text-gray-600 text-sm">
+                    Secure Saudi Arabia cloud-based servers ensure complete data residency compliance.
+                  </p>
+                </div>
+                <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
+                  <div className="h-12 w-12 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-4">
+                    <GitCompare className="h-6 w-6" />
+                  </div>
+                  <h3 className="font-black text-[#000000] mb-2">Seamless Integration</h3>
+                  <p className="text-gray-600 text-sm">
+                    Connect with any existing ERP system with our flexible API connectors.
+                  </p>
+                </div>
+                <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
+                  <div className="h-12 w-12 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-4">
+                    <Download className="h-6 w-6" />
+                  </div>
+                  <h3 className="font-black text-[#000000] mb-2">Automatic Updates</h3>
+                  <p className="text-gray-600 text-sm">
+                    Stay compliant with automatic updates as ZATCA regulations evolve.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Integration Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">How our ZATCA Approved Software Integrates with Your ERP or POS</h2>
+            
+            <div className="text-center mb-10">
+              <p className="text-lg mb-4 max-w-3xl mx-auto">
+                Seamless Integration with Restful APIs
+              </p>
+              <p className="text-gray-600 mb-8 max-w-3xl mx-auto">
+                Our ZATCA APIs allow for easy integration with any existing workflow or vendor solution in a no-code manner, making the transition smooth and efficient.
+              </p>
+            </div>
+            
+            <div className="grid md:grid-cols-3 gap-8">
+              <Implementation 
+                icon={Laptop}
+                title="Bulk Registration"
+                description="Register multiple customers, branches, or invoices simultaneously for efficient operation and management."
+              />
+              <Implementation 
+                icon={Tablet}
+                title="Middleware Functionality"
+                description="Our custom middleware handles all ZATCA specifications without requiring changes to your existing software."
+              />
+              <Implementation 
+                icon={FileText}
+                title="Automatic Invoice Conversion"
+                description="Transform your regular invoices into fully compliant ZATCA e-invoices with digital signatures automatically."
+              />
+            </div>
+          </div>
+        </section>
+
+        {/* Process Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">How We Generate Compliant E-Invoices</h2>
+            
+            <div className="grid md:grid-cols-2 gap-12">
+              <div>
+                <div className="bg-gray-50 p-6 rounded-lg mb-8">
+                  <h3 className="font-black text-[#000000] mb-4">TLV - Smart Data Initialization</h3>
+                  <p className="text-gray-600">
+                    Ensure your invoice data is properly structured with our automatic TLV formatting system that meets ZATCA requirements for Phase 2.
+                  </p>
+                </div>
+                <div className="bg-gray-50 p-6 rounded-lg mb-8">
+                  <h3 className="font-black text-[#000000] mb-4">ZATCA Signature Certificate Generation</h3>
+                  <p className="text-gray-600">
+                    Our solution automatically handles digital certificates, from creation to implementation, ensuring each invoice is properly signed.
+                  </p>
+                </div>
+                <div className="bg-gray-50 p-6 rounded-lg">
+                  <h3 className="font-black text-[#000000] mb-4">Electronic Invoice Exchange</h3>
+                  <p className="text-gray-600">
+                    Invoices are securely transmitted to ZATCA and properly archived according to regulatory requirements.
+                  </p>
+                </div>
+              </div>
+              <div>
+                <div className="bg-gray-50 p-6 rounded-lg mb-8">
+                  <h3 className="font-black text-[#000000] mb-4">Reporting via ZATCA Integration</h3>
+                  <p className="text-gray-600">
+                    Automated reporting systems ensure all your invoice data is properly submitted to ZATCA authorities with confirmation receipts.
+                  </p>
+                </div>
+                <div className="bg-gray-50 p-6 rounded-lg mb-8">
+                  <h3 className="font-black text-[#000000] mb-4">PDF-A3 Standards</h3>
+                  <p className="text-gray-600">
+                    All documents are generated to the strict PDF/A-3 standard with embedded XML as required by Phase 2 of ZATCA implementation.
+                  </p>
+                </div>
+                <div className="bg-gray-50 p-6 rounded-lg">
+                  <h3 className="font-black text-[#000000] mb-4">KSA Cloud-Based Storage</h3>
+                  <p className="text-gray-600">
+                    A secure archive stores all your e-invoices in KSA-based cloud servers for the mandatory 6+ years retention period.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Benefits Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div>
+                <h2 className="text-3xl font-black text-[#000000] mb-8">Benefits of Odoo ZATCA Approved E-Invoicing Software</h2>
+                <div className="space-y-4">
+                  <Feature 
+                    icon={Check}
+                    title="Penalty Avoidance"
+                    description="Ensure full compliance and avoid costly ZATCA penalties related to e-invoicing regulations."
+                  />
+                  <Feature 
+                    icon={Check}
+                    title="Time and Resource Saving"
+                    description="Automate the entire e-invoicing process to save significant staff time and operating costs."
+                  />
+                  <Feature 
+                    icon={Check}
+                    title="No Technical Knowledge Required"
+                    description="Our solution handles all technical complexities, allowing you to focus on your core business."
+                  />
+                  <Feature 
+                    icon={Check}
+                    title="Scalable for Any Business Size"
+                    description="Whether you generate 10 or 10,000 invoices monthly, our solution scales to meet your needs."
+                  />
+                  <Feature 
+                    icon={Check}
+                    title="Dedicated KSA Support Team"
+                    description="Get local support from our Saudi-based technical team with deep ZATCA regulation knowledge."
+                  />
+                </div>
+                <div className="mt-8">
+                  <Button asChild size="lg" className="rounded-full">
+                    <Link href="/contact">Get Started Today</Link>
+                  </Button>
+                </div>
+              </div>
+              <div className="relative">
+                <div className="bg-white rounded-lg shadow-lg p-6">
+                  <img 
+                    src="/src/assets/zatca-mobile.jpg" 
+                    alt="Odoo ZATCA E-Invoicing on mobile" 
+                    className="rounded-lg mb-6"
+                  />
+                  <h3 className="font-black text-[#000000] text-xl mb-4">Full ZATCA Compliance in One Solution</h3>
+                  <ul className="space-y-3">
+                    <li className="flex items-center gap-2">
+                      <Check className="text-primary h-5 w-5" />
+                      <span>Automatic QR code generation</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <Check className="text-primary h-5 w-5" />
+                      <span>Digital signature and cryptography</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <Check className="text-primary h-5 w-5" />
+                      <span>XML embedded PDF-A3 documents</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <Check className="text-primary h-5 w-5" />
+                      <span>Real-time ZATCA reporting</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <Check className="text-primary h-5 w-5" />
+                      <span>Continuous compliance updates</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">Common Questions About ZATCA E-Invoicing</h2>
+            <div className="max-w-4xl mx-auto space-y-6">
+              <div className="bg-gray-50 p-6 rounded-lg">
+                <h3 className="font-black text-[#000000] mb-2">What is ZATCA e-invoicing (Fatoorah)?</h3>
+                <p className="text-gray-600">
+                  ZATCA e-invoicing, also known as Fatoorah, is Saudi Arabia's electronic invoicing system mandated by the Zakat, Tax and Customs Authority. It requires businesses to generate, store and share invoices electronically according to specific technical specifications.
+                </p>
+              </div>
+              <div className="bg-gray-50 p-6 rounded-lg">
+                <h3 className="font-black text-[#000000] mb-2">When is Phase 2 of ZATCA e-invoicing being implemented?</h3>
+                <p className="text-gray-600">
+                  Phase 2 of ZATCA e-invoicing (the integration phase) began implementation on January 1, 2023. This phase requires additional technical features like cryptographic stamping, digital signatures, and real-time sharing of invoices with the tax authority.
+                </p>
+              </div>
+              <div className="bg-gray-50 p-6 rounded-lg">
+                <h3 className="font-black text-[#000000] mb-2">Do I need to change my entire ERP system for ZATCA compliance?</h3>
+                <p className="text-gray-600">
+                  No, our solution integrates with your existing ERP system through APIs, eliminating the need for a complete system change. Our middleware handles all technical requirements for ZATCA compliance while your current system continues to operate as usual.
+                </p>
+              </div>
+              <div className="bg-gray-50 p-6 rounded-lg">
+                <h3 className="font-black text-[#000000] mb-2">How secure is the e-invoicing solution?</h3>
+                <p className="text-gray-600">
+                  Our solution employs industry-standard encryption, KSA-based secure cloud storage, and follows all ZATCA security protocols. Your invoice data is protected with digital signatures and cryptographic stamping to ensure maximum security and authenticity.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CTA Section */}
+        <section className="py-16 bg-primary text-white">
+          <div className="container mx-auto px-4 text-center">
+            <h2 className="text-3xl font-black text-white mb-6">Get ZATCA Compliant Today</h2>
+            <p className="text-lg mb-8 max-w-3xl mx-auto">
+              Don't risk penalties for non-compliance. Our team of ZATCA experts can have your business fully e-invoicing compliant quickly and efficiently.
+            </p>
+            <Button asChild variant="secondary" className="rounded-full" size="lg">
+              <Link href="/contact">Schedule a Consultation</Link>
+            </Button>
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}

@@ -69,7 +69,7 @@ export default function Solutions() {
                   </div>
                 </Link>
                 
-                <Link href="#zatca">
+                <Link href="/solutions/zatca-e-invoicing">
                   <div className="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow cursor-pointer">
                     <div className="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4">
                       <ZatcaIllustration className="w-10 h-10" />
