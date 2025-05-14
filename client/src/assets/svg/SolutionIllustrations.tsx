@@ -120,14 +120,12 @@ export function ZatcaIllustration(props: SVGProps<SVGSVGElement>) {
         strokeLinecap="round"
       />
       
-      {/* ZATCA Text */}
-      <rect x="90" y="150" width="135" height="25" rx="2" fill="#0a0b1e" />
-      
-      {/* ZATCA as paths instead of text */}
-      <path d="M105 158H125L110 168H130" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M135 158H145V168M135 168H145V163" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M150 158H165L165 168H150" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M170 158H185L185 168H170L170 163H180" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      {/* Additional paper */}
+      <path
+        d="M110 150 L200 120 L190 170 L100 200 Z"
+        fill="#ffffff"
+        opacity="0.8"
+      />
     </svg>
   );
 }
