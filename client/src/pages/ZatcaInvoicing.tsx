@@ -3,6 +3,8 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { Check, Laptop, Tablet, FileText, Database, ArrowRight, GitCompare, Download, BarChart, CloudCog } from "lucide-react";
+import zatcaLogoImage from "../assets/zatca/zatca-logo.png";
+import invoicingSoftwareImage from "../assets/zatca/invoicing-software.png";
 
 export default function ZatcaInvoicing() {
   const { t } = useLanguage();
@@ -75,13 +77,12 @@ export default function ZatcaInvoicing() {
               </div>
               <div className="flex justify-center">
                 <div className="bg-white p-6 rounded-lg shadow-md max-w-md">
-                  <div className="flex gap-4 mb-4">
-                    <div className="bg-black rounded-full p-3">
-                      <span className="text-white text-3xl">Z</span>
-                    </div>
-                    <div className="text-2xl font-bold flex items-center">
-                      ZATCA <br /> E-INVOICING
-                    </div>
+                  <div className="flex justify-center mb-4">
+                    <img 
+                      src={zatcaLogoImage} 
+                      alt="ZATCA E-Invoicing Logo" 
+                      className="h-40 object-contain"
+                    />
                   </div>
                   <h2 className="text-xl font-black text-[#000000] mb-4">Get ZATCA E-Invoicing Software for Phase II</h2>
                   <p className="text-gray-700 mb-4">
@@ -295,9 +296,9 @@ export default function ZatcaInvoicing() {
               <div className="relative">
                 <div className="bg-white rounded-lg shadow-lg p-6">
                   <img 
-                    src="/src/assets/zatca-mobile.jpg" 
-                    alt="Odoo ZATCA E-Invoicing on mobile" 
-                    className="rounded-lg mb-6"
+                    src={invoicingSoftwareImage} 
+                    alt="Odoo ZATCA E-Invoicing on mobile and desktop" 
+                    className="rounded-lg mb-6 w-full"
                   />
                   <h3 className="font-black text-[#000000] text-xl mb-4">Full ZATCA Compliance in One Solution</h3>
                   <ul className="space-y-3">
