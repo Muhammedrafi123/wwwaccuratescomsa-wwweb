@@ -27,10 +27,10 @@ export default function Solutions() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="gradient-primary text-white p-6">
-              <h3 className="text-2xl font-black mb-2">
+              <h3 className="text-2xl font-black mb-2 whitespace-pre-line">
                 {language === 'en' 
-                  ? "Odoo ZATCA E-Invoicing Solution" 
-                  : "حل الفوترة الإلكترونية المتوافق مع هيئة الزكاة والضريبة والجمارك"}
+                  ? "Odoo ZATCA\nE-Invoicing Solution" 
+                  : "حل الفوترة الإلكترونية\nالمتوافق مع هيئة الزكاة والضريبة والجمارك"}
               </h3>
               <p className="opacity-90">
                 {language === 'en'
@@ -106,10 +106,10 @@ export default function Solutions() {
           
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="bg-gradient-to-r from-secondary to-blue-500 text-white p-6">
-              <h3 className="text-2xl font-black mb-2">
+              <h3 className="text-2xl font-black mb-2 whitespace-pre-line">
                 {language === 'en' 
-                  ? "Aramco Ariba Integration" 
-                  : "تكامل أرامكو أريبا"}
+                  ? "Aramco Ariba\nIntegration" 
+                  : "تكامل\nأرامكو أريبا"}
               </h3>
               <p className="opacity-90">
                 {language === 'en'
