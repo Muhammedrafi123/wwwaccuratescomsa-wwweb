@@ -9,7 +9,7 @@ export default function Solutions() {
   
   return (
     <section className="py-16 bg-white">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 max-w-5xl">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-black text-[#000000] mb-4">
             {language === 'en' 
@@ -24,7 +24,7 @@ export default function Solutions() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 gap-8">
           <div className="bg-white rounded-xl shadow-md overflow-hidden">
             <div className="gradient-primary text-white p-6">
               <h3 className="text-2xl font-black mb-2 whitespace-pre-line">
@@ -41,10 +41,10 @@ export default function Solutions() {
             </div>
             <div className="p-6">
               <div className="mb-6 flex flex-col md:flex-row items-center">
-                <div className={`md:w-1/3 mb-6 md:mb-0 ${language === 'ar' ? 'md:order-2' : ''}`}>
+                <div className={`md:w-1/4 mb-6 md:mb-0 ${language === 'ar' ? 'md:order-2' : ''}`}>
                   <ZatcaIllustration className="w-full h-auto" />
                 </div>
-                <div className={`md:w-2/3 ${language === 'ar' ? 'md:pr-6 md:order-1 text-right' : 'md:pl-6'}`}>
+                <div className={`md:w-3/4 ${language === 'ar' ? 'md:pr-6 md:order-1 text-right' : 'md:pl-6'}`}>
                   <p className="text-neutral-800 mb-6">
                     {language === 'en'
                       ? "As a Certified Odoo Silver Partner, our ZATCA e-Invoicing solution ensures your business meets all Saudi regulatory requirements with ZATCA-approved implementation. Our Odoo modules are fully compliant with Phase II regulations, offering complete e-invoicing integration."
@@ -120,10 +120,10 @@ export default function Solutions() {
             </div>
             <div className="p-6">
               <div className="mb-6 flex flex-col md:flex-row items-center">
-                <div className={`md:w-1/3 mb-6 md:mb-0 ${language === 'ar' ? 'md:order-2' : ''}`}>
-                  <AramcoAribaIcon className="w-full h-auto" />
+                <div className={`md:w-1/4 mb-6 md:mb-0 ${language === 'ar' ? 'md:order-2' : ''}`}>
+                  <AramcoAribaIcon className="w-full h-auto scale-150" />
                 </div>
-                <div className={`md:w-2/3 ${language === 'ar' ? 'md:pr-6 md:order-1 text-right' : 'md:pl-6'}`}>
+                <div className={`md:w-3/4 ${language === 'ar' ? 'md:pr-6 md:order-1 text-right' : 'md:pl-6'}`}>
                   <p className="text-neutral-800">
                     {language === 'en'
                       ? "Our specialized Odoo-Ariba integration solution enables seamless vendor operations with Saudi Aramco, automating procurement processes and ensuring compliance with Aramco's vendor requirements."
