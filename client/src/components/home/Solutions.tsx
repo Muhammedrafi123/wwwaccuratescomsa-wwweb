@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { CheckIcon } from "@/assets/svg/ServiceIcons";
-import { ZatcaIllustration, RentalIllustration } from "@/assets/svg/SolutionIllustrations";
+import { ZatcaIllustration } from "@/assets/svg/SolutionIllustrations";
+import AramcoAribaIcon from "@/assets/svg/AramcoAribaIcon";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function Solutions() {
@@ -91,7 +92,7 @@ export default function Solutions() {
                 </li>
               </ul>
               <div className={`mt-6 ${language === 'ar' ? 'text-right' : ''}`}>
-                <Link href="/solutions/zatca" className={`text-primary font-medium flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                <Link href="/solutions/zatca-e-invoicing" className={`text-primary font-medium flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
                   {language === 'en' ? "Learn More" : "اعرف المزيد"}
                   <svg xmlns="http://www.w3.org/2000/svg" 
                     className={`h-5 w-5 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} 
@@ -107,26 +108,26 @@ export default function Solutions() {
             <div className="bg-gradient-to-r from-secondary to-blue-500 text-white p-6">
               <h3 className="text-2xl font-black mb-2">
                 {language === 'en' 
-                  ? "Odoo Equipment Rental Management" 
-                  : "إدارة تأجير المعدات بنظام أودو"}
+                  ? "Aramco Ariba Integration" 
+                  : "تكامل أرامكو أريبا"}
               </h3>
               <p className="opacity-90">
                 {language === 'en'
-                  ? "Specialized Odoo solution for Saudi Arabian rental businesses"
-                  : "حل أودو متخصص لشركات التأجير السعودية"
+                  ? "Streamline your Aramco vendor operations with Odoo-Ariba integration"
+                  : "تبسيط عمليات موردي أرامكو من خلال تكامل أودو-أريبا"
                 }
               </p>
             </div>
             <div className="p-6">
               <div className="mb-6 flex flex-col md:flex-row items-center">
                 <div className={`md:w-1/3 mb-6 md:mb-0 ${language === 'ar' ? 'md:order-2' : ''}`}>
-                  <RentalIllustration className="w-full h-auto" />
+                  <AramcoAribaIcon className="w-full h-auto" />
                 </div>
                 <div className={`md:w-2/3 ${language === 'ar' ? 'md:pr-6 md:order-1 text-right' : 'md:pl-6'}`}>
                   <p className="text-neutral-800">
                     {language === 'en'
-                      ? "Our Odoo-based Equipment Rental Management system is custom-developed for Saudi Arabian rental companies with multi-location support and full Arabic localization."
-                      : "نظام إدارة تأجير المعدات المستند إلى أودو لدينا مطور خصيصًا لشركات التأجير السعودية مع دعم متعدد المواقع وتعريب كامل."
+                      ? "Our specialized Odoo-Ariba integration solution enables seamless vendor operations with Saudi Aramco, automating procurement processes and ensuring compliance with Aramco's vendor requirements."
+                      : "يتيح حل تكامل أودو-أريبا المتخصص لدينا عمليات سلسة للموردين مع أرامكو السعودية، مع أتمتة عمليات الشراء وضمان الامتثال لمتطلبات موردي أرامكو."
                     }
                   </p>
                 </div>
@@ -134,16 +135,16 @@ export default function Solutions() {
 
               <div className="mb-5">
                 <h4 className={`font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'en' ? "Odoo Advantages:" : "مزايا أودو:"}
+                  {language === 'en' ? "Business Benefits:" : "فوائد الأعمال:"}
                 </h4>
                 <ul className="grid grid-cols-2 gap-2">
                   <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <span>{language === 'en' ? "Official Odoo Partner" : "شريك أودو الرسمي"}</span>
+                    <span>{language === 'en' ? "Faster Order Processing" : "معالجة أسرع للطلبات"}</span>
                   </li>
                   <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <span>{language === 'en' ? "Arabic Support" : "دعم اللغة العربية"}</span>
+                    <span>{language === 'en' ? "Reduced Manual Entry" : "تقليل الإدخال اليدوي"}</span>
                   </li>
                   <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
@@ -151,7 +152,7 @@ export default function Solutions() {
                   </li>
                   <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <span>{language === 'en' ? "Cloud or On-Premise" : "سحابي أو مثبت محليًا"}</span>
+                    <span>{language === 'en' ? "Real-time Updates" : "تحديثات في الوقت الفعلي"}</span>
                   </li>
                 </ul>
               </div>
@@ -165,8 +166,8 @@ export default function Solutions() {
                     <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <span>
                       {language === 'en'
-                        ? "Odoo Fleet Management: Specially configured for rental equipment"
-                        : "إدارة أسطول أودو: تكوين خاص لمعدات التأجير"
+                        ? "Bidirectional Data Synchronization: Seamless Odoo-Ariba data exchange"
+                        : "مزامنة البيانات ثنائية الاتجاه: تبادل سلس للبيانات بين أودو وأريبا"
                       }
                     </span>
                   </li>
@@ -174,8 +175,8 @@ export default function Solutions() {
                     <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <span>
                       {language === 'en'
-                        ? "SAR Invoice Automation: With built-in ZATCA compliance"
-                        : "أتمتة فواتير بالريال السعودي: مع امتثال مدمج لهيئة الزكاة والضريبة والجمارك"
+                        ? "Purchase Order Automation: Automatic PO creation and updates"
+                        : "أتمتة أوامر الشراء: إنشاء وتحديث تلقائي لأوامر الشراء"
                       }
                     </span>
                   </li>
@@ -183,8 +184,8 @@ export default function Solutions() {
                     <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <span>
                       {language === 'en'
-                        ? "Multi-branch Operations: Manage rentals across all Saudi locations"
-                        : "عمليات متعددة الفروع: إدارة التأجير عبر جميع المواقع السعودية"
+                        ? "Invoice Processing: Automated invoice submission to Aramco"
+                        : "معالجة الفواتير: تقديم تلقائي للفواتير إلى أرامكو"
                       }
                     </span>
                   </li>
@@ -192,8 +193,8 @@ export default function Solutions() {
                     <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <span>
                       {language === 'en'
-                        ? "Arabic Documentation: Fully localized contract generation"
-                        : "التوثيق العربي: إنشاء عقود معربة بالكامل"
+                        ? "Advanced Reporting: Real-time visibility of Aramco transactions"
+                        : "تقارير متقدمة: رؤية في الوقت الفعلي لمعاملات أرامكو"
                       }
                     </span>
                   </li>
@@ -201,7 +202,7 @@ export default function Solutions() {
               </div>
               
               <div className={`mt-6 ${language === 'ar' ? 'text-right' : ''}`}>
-                <Link href="/solutions/rental" className={`text-secondary font-medium flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                <Link href="/solutions/aramco-ariba-integration" className={`text-secondary font-medium flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
                   {language === 'en' ? "Learn More" : "اعرف المزيد"}
                   <svg xmlns="http://www.w3.org/2000/svg" 
                     className={`h-5 w-5 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} 
