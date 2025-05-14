@@ -29,8 +29,8 @@ export default function Solutions() {
             <div className="gradient-primary text-white p-6">
               <h3 className="text-2xl font-black mb-2 whitespace-pre-line">
                 {language === 'en' 
-                  ? "Odoo ZATCA\nE-Invoicing Solution" 
-                  : "حل الفوترة الإلكترونية\nالمتوافق مع هيئة الزكاة والضريبة والجمارك"}
+                  ? "Odoo ZATCA E-Invoicing Solution" 
+                  : "حل الفوترة الإلكترونية المتوافق مع هيئة الزكاة والضريبة والجمارك"}
               </h3>
               <p className="opacity-90">
                 {language === 'en'
@@ -108,8 +108,8 @@ export default function Solutions() {
             <div className="bg-gradient-to-r from-secondary to-blue-500 text-white p-6">
               <h3 className="text-2xl font-black mb-2 whitespace-pre-line">
                 {language === 'en' 
-                  ? "Aramco Ariba\nIntegration" 
-                  : "تكامل\nأرامكو أريبا"}
+                  ? "Aramco Ariba Integration" 
+                  : "تكامل أرامكو أريبا"}
               </h3>
               <p className="opacity-90">
                 {language === 'en'
