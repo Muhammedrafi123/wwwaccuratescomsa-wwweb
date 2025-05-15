@@ -54,6 +54,7 @@ import ScrollToTop from "@/components/ScrollToTop";
 function Router() {
   return (
     <div className="flex flex-col min-h-screen">
+      <ScrollToTop />
       <Header />
       <div className="flex-grow">
         <Switch>
