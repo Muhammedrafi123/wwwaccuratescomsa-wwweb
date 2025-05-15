@@ -49,6 +49,7 @@ import Locations from "@/pages/Locations";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { LanguageProvider } from "@/contexts/LanguageContext";
+import ScrollToTop from "@/components/ScrollToTop";
 
 function Router() {
   return (
