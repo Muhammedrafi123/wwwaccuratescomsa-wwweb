@@ -3,10 +3,6 @@
 @tailwind utilities;
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
-  
   :root {
     --background: 0 0% 100%;
     --foreground: 0 0% 56%; /* #8F8F8F text color */
