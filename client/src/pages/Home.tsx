@@ -12,7 +12,7 @@ export default function Home() {
     <>
       <SEO 
         title="Official Odoo Silver Partner in Saudi Arabia | ZATCA-Compliant Solutions"
-        description="Certified Odoo Silver Partner in Dammam, Riyadh & Jeddah. 12+ years of specialized Odoo ERP experience with 100+ successful implementations and ZATCA-compliant e-invoicing across Saudi Arabia."
+        description="Certified Odoo Silver Partner based in Dammam. 12+ years of specialized Odoo ERP experience with 100+ successful implementations and ZATCA-compliant e-invoicing across Saudi Arabia."
         keywords={[
           "Odoo Partner Saudi Arabia", 
           "Odoo Dammam", 

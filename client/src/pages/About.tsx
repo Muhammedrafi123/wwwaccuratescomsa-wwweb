@@ -7,7 +7,7 @@ export default function About() {
     <>
       <SEO
         title="About Accurate - Certified Odoo Silver Partner"
-        description="Learn about Accurate Management System, a certified Odoo Silver Partner in Saudi Arabia with 12+ years of Odoo implementation experience across Dammam, Riyadh, and Jeddah."
+        description="Learn about Accurate Management System, a certified Odoo Silver Partner in Saudi Arabia with 12+ years of Odoo implementation experience based in Dammam and serving all regions."
         keywords={[
           "Odoo Silver Partner", 
           "Odoo Saudi Arabia", 
@@ -29,7 +29,7 @@ export default function About() {
             <div className="max-w-4xl mx-auto">
               <h1 className="text-4xl font-black text-[#000000] text-center mb-8">Your Trusted Odoo Silver Partner in Saudi Arabia</h1>
               <p className="text-lg mb-6">
-                Welcome to Accurate Management System, a Certified Odoo Silver Partner serving businesses across Saudi Arabia from our offices in Dammam, Riyadh, and Jeddah. With over 12 years of specialized Odoo ERP experience, we've successfully implemented 100+ Odoo solutions for Saudi businesses of all sizes.
+                Welcome to Accurate Management System, a Certified Odoo Silver Partner serving businesses across Saudi Arabia from our office in Dammam. With over 12 years of specialized Odoo ERP experience, we've successfully implemented 100+ Odoo solutions for Saudi businesses of all sizes.
               </p>
               <div className="flex justify-center my-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
@@ -81,7 +81,7 @@ export default function About() {
               <div className="bg-white p-6 rounded-xl shadow-md">
                 <h3 className="text-xl font-black text-[#000000] mb-4">Arabic Odoo Support</h3>
                 <p>
-                  We offer bilingual (Arabic/English) Odoo training and ongoing technical support from our local offices in Dammam, Riyadh, and Jeddah, ensuring your team gets maximum value from your Odoo implementation.
+                  We offer bilingual (Arabic/English) Odoo training and ongoing technical support from our local office in Dammam, ensuring your team gets maximum value from your Odoo implementation.
                 </p>
               </div>
             </div>
@@ -121,7 +121,7 @@ export default function About() {
                 <div>
                   <h3 className="text-xl font-black text-[#000000] mb-2">Local Support Network</h3>
                   <p>
-                    With offices in Dammam, Riyadh, and Jeddah, we provide truly local Odoo support with Arabic-speaking consultants and technicians throughout the Kingdom.
+                    With our office in Dammam, we provide truly local Odoo support with Arabic-speaking consultants and technicians serving clients throughout the Kingdom.
                   </p>
                 </div>
               </div>
