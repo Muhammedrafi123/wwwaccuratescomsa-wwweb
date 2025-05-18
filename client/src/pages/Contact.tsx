@@ -64,7 +64,7 @@ export default function Contact() {
     <>
       <SEO
         title="Contact Your Odoo Partner in Saudi Arabia"
-        description="Get in touch with Accurate Management System, your trusted Odoo Silver Partner in Saudi Arabia with offices in Dammam, Riyadh, and Jeddah. Contact us for Odoo inquiries, support, or to schedule a consultation."
+        description="Get in touch with Accurate Management System, your trusted Odoo Silver Partner in Saudi Arabia with our office in Dammam. Contact us for Odoo inquiries, support, or to schedule a consultation."
         keywords={[
           "Odoo Partner Saudi Arabia", 
           "Odoo consultant contact", 

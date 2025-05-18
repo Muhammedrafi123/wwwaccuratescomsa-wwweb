@@ -82,7 +82,7 @@ export default function OdooConsultation() {
                 Odoo is an all-in-one business management software that covers a wide range of business functions from inventory and sales to accounting and manufacturing.
               </p>
               <p className="text-lg mb-6 text-gray-700">
-                As the <span className="font-bold text-primary">Certified Odoo Silver Partner in Saudi Arabia</span>, we're your trusted management partner for digital transformation and business process automation services. We've helped numerous businesses in Dammam, Riyadh, and Jeddah access Odoo's full potential.
+                As the <span className="font-bold text-primary">Certified Odoo Silver Partner in Saudi Arabia</span>, we're your trusted management partner for digital transformation and business process automation services. Based in Dammam, we've helped numerous businesses across the Kingdom access Odoo's full potential.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" className="rounded-full shadow-lg">
