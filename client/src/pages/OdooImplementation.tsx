@@ -85,7 +85,7 @@ export default function OdooImplementation() {
                 <div>
                   <h3 className="text-xl font-black mb-3 text-gray-900">Local Expertise & Support</h3>
                   <p className="text-gray-700 leading-relaxed">
-                    With our office in Dammam, we provide on-the-ground support for businesses throughout Saudi Arabia. Our team understands the local regulatory environment, business practices, and cultural nuances that impact ERP implementation, ensuring a smooth transition and ongoing support tailored to the Saudi market.
+                    Serving 14+ regions across Saudi Arabia, we provide comprehensive support for businesses throughout the Kingdom. Our team understands the local regulatory environment, business practices, and cultural nuances that impact ERP implementation, ensuring a smooth transition and ongoing support tailored to the Saudi market.
                   </p>
                 </div>
               </div>

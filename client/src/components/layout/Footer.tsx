@@ -32,8 +32,8 @@ export default function Footer() {
             </div>
             <p className="text-neutral-300 mb-4">
               {language === 'en' 
-                ? "Saudi Arabia's Trusted Odoo ERP Consultant specializing in ZATCA-compliant solutions. Based in Dammam with service across Saudi Arabia, we provide expert Odoo implementation services throughout the Kingdom."
-                : "مستشار أودو ERP الموثوق به في المملكة العربية السعودية متخصص في الحلول المتوافقة مع هيئة الزكاة والضريبة والجمارك. مقرنا في الدمام مع خدمات في جميع أنحاء المملكة العربية السعودية، نقدم خدمات تنفيذ أودو الخبيرة في جميع أنحاء المملكة."
+                ? "Saudi Arabia's Trusted Odoo ERP Consultant specializing in ZATCA-compliant solutions. Serving 14+ regions across Saudi Arabia, we provide expert Odoo implementation services throughout the Kingdom."
+                : "مستشار أودو ERP الموثوق به في المملكة العربية السعودية متخصص في الحلول المتوافقة مع هيئة الزكاة والضريبة والجمارك. نخدم أكثر من 14 منطقة في جميع أنحاء المملكة العربية السعودية، نقدم خدمات تنفيذ أودو الخبيرة في جميع أنحاء المملكة."
               }
             </p>
             <div className={`flex flex-wrap gap-4 mb-4 ${language === 'ar' ? 'justify-end' : ''}`}>

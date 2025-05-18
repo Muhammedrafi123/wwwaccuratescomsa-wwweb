@@ -29,7 +29,7 @@ export default function About() {
             <div className="max-w-4xl mx-auto">
               <h1 className="text-4xl font-black text-[#000000] text-center mb-8">Your Trusted Odoo Silver Partner in Saudi Arabia</h1>
               <p className="text-lg mb-6">
-                Welcome to Accurate Management System, a Certified Odoo Silver Partner serving businesses across Saudi Arabia from our office in Dammam. With over 12 years of specialized Odoo ERP experience, we've successfully implemented 100+ Odoo solutions for Saudi businesses of all sizes.
+                Welcome to Accurate Management System, a Certified Odoo Silver Partner serving businesses across 14+ regions in Saudi Arabia. With over 12 years of specialized Odoo ERP experience, we've successfully implemented 100+ Odoo solutions for Saudi businesses of all sizes.
               </p>
               <div className="flex justify-center my-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
@@ -119,9 +119,9 @@ export default function About() {
                   <CheckIcon className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-black text-[#000000] mb-2">Local Support Network</h3>
+                  <h3 className="text-xl font-black text-[#000000] mb-2">Regional Support Network</h3>
                   <p>
-                    With our office in Dammam, we provide truly local Odoo support with Arabic-speaking consultants and technicians serving clients throughout the Kingdom.
+                    We provide comprehensive Odoo support across 14+ regions with Arabic-speaking consultants and technicians serving clients throughout the Kingdom.
                   </p>
                 </div>
               </div>

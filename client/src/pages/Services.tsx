@@ -85,7 +85,7 @@ export default function Services() {
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-4xl font-black text-[#000000] mb-8">Odoo ERP Services in Saudi Arabia</h1>
               <p className="text-lg mb-6">
-                As a Certified Odoo Silver Partner, we offer a complete range of Odoo services from our office in Dammam, helping Saudi businesses implement, customize, and optimize their Odoo ERP solutions across the Kingdom.
+                As a Certified Odoo Silver Partner, we offer a complete range of Odoo services serving 14+ regions across Saudi Arabia, helping businesses implement, customize, and optimize their Odoo ERP solutions throughout the Kingdom.
               </p>
               <div className="flex justify-center mb-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
