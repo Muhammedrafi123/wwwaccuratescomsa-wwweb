@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accurate Management System - Website Sitemap</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #1ea18c;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .sitemap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .level {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+            width: 100%;
+        }
+        .node {
+            border: 2px solid #1ea18c;
+            border-radius: 8px;
+            padding: 10px 15px;
+            margin: 5px;
+            text-align: center;
+            background-color: #f8f8f8;
+            position: relative;
+            min-width: 150px;
+        }
+        .main-node {
+            background-color: #1ea18c;
+            color: white;
+            font-weight: bold;
+        }
+        .section-node {
+            background-color: #714b67;
+            color: white;
+            font-weight: bold;
+        }
+        .connector {
+            width: 2px;
+            height: 20px;
+            background-color: #1ea18c;
+            margin: 0 auto;
+        }
+        .connector-horizontal {
+            height: 2px;
+            width: 100%;
+            background-color: #1ea18c;
+            margin: 10px 0;
+        }
+        .subsection {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0 10px;
+        }
+        .subsection-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #714b67;
+        }
+        .columns {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+        }
+        .column {
+            flex: 1;
+            margin: 0 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .column-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #714b67;
+            text-align: center;
+        }
+        .legend {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin: 0 15px;
+        }
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+            border-radius: 4px;
+        }
+        @media (max-width: 768px) {
+            .columns {
+                flex-direction: column;
+            }
+            .column {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Accurate Management System - Website Sitemap</h1>
+    
+    <div class="sitemap">
+        <!-- Level 1: Homepage -->
+        <div class="level">
+            <div class="node main-node">Home</div>
+        </div>
+        
+        <div class="connector"></div>
+        
+        <!-- Level 2: Main Sections -->
+        <div class="level">
+            <div class="node section-node">About</div>
+            <div class="node section-node">Services</div>
+            <div class="node section-node">Solutions</div>
+            <div class="node section-node">Locations</div>
+            <div class="node section-node">Implementations</div>
+            <div class="node section-node">Clients</div>
+            <div class="node section-node">Blog</div>
+            <div class="node section-node">Contact</div>
+        </div>
+        
+        <div class="connector"></div>
+        
+        <!-- Level 3: Subsections -->
+        <div class="columns">
+            <!-- Services Column -->
+            <div class="column">
+                <div class="column-title">Services</div>
+                <div class="connector"></div>
+                <div class="node">Odoo Consultation</div>
+                <div class="node">Odoo Gap Analysis</div>
+                <div class="node">Odoo Customization</div>
+                <div class="node">Odoo Implementation</div>
+                <div class="node">Odoo Migration</div>
+                <div class="node">Odoo Training & Support</div>
+                <div class="node">Odoo Integration</div>
+            </div>
+            
+            <!-- Solutions Column -->
+            <div class="column">
+                <div class="column-title">Solutions</div>
+                <div class="connector"></div>
+                <div class="node">Manufacturing</div>
+                <div class="node">ZATCA E-Invoicing</div>
+                <div class="node">Aramco Ariba Integration</div>
+            </div>
+            
+            <!-- Locations Column -->
+            <div class="column">
+                <div class="column-title">Locations</div>
+                <div class="connector"></div>
+                <div class="node">Odoo Riyadh</div>
+                <div class="node">Odoo Nairyah</div>
+                <div class="node">Odoo Khobar</div>
+                <div class="node">Odoo Dammam</div>
+                <div class="node">Odoo Jubail</div>
+                <div class="node">Odoo Jeddah</div>
+                <div class="node">Odoo Ras Tanura</div>
+                <div class="node">Odoo Hafuf</div>
+            </div>
+            
+            <!-- Implementations Column -->
+            <div class="column">
+                <div class="column-title">Implementations</div>
+                <div class="connector"></div>
+                <div class="node">Odoo Implementation Nairyah</div>
+                <div class="node">Odoo Implementation Al Ahsa</div>
+                <div class="node">Odoo Implementation Jubail</div>
+                <div class="node">Odoo Implementation Dharan</div>
+                <div class="node">Odoo Implementation Dammam</div>
+            </div>
+        </div>
+        
+        <!-- Fourth Row: Blog Posts -->
+        <div class="subsection">
+            <div class="column-title">Blog Posts</div>
+            <div class="connector"></div>
+            <div class="level">
+                <div class="node">Odoo Implementation Steps Guide</div>
+                <div class="node">Inventory Valuation Odoo 14</div>
+                <div class="node">Odoo ERP Implementation Costs</div>
+                <div class="node">ERP Implementation Approaches</div>
+            </div>
+            <div class="level">
+                <div class="node">Odoo vs ERPNext Comparison</div>
+                <div class="node">Odoo Project Example Guide</div>
+                <div class="node">Choosing Odoo Partner Saudi Arabia</div>
+                <div class="node">Odoo Implementation Services Saudi Arabia</div>
+            </div>
+            <div class="level">
+                <div class="node">Benefits Odoo Implementation Saudi Arabia</div>
+                <div class="node">Odoo Implementation Guide</div>
+                <div class="node">ZATCA Compliance Odoo</div>
+            </div>
+        </div>
+        
+        <!-- Legend -->
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color" style="background-color: #1ea18c;"></div>
+                <span>Home/Main Page</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background-color: #714b67;"></div>
+                <span>Main Section</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background-color: #f8f8f8;"></div>
+                <span>Subpage</span>
+            </div>
+        </div>
+    </div>
+    
+    <footer style="text-align: center; margin-top: 50px; color: #666;">
+        <p>© 2023 Accurate Management System. Generated on May 18, 2023.</p>
+    </footer>
+</body>
+</html>
