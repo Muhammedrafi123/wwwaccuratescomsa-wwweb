@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Service Pages -->
+  <url>
+    <loc>https://www.accurate.com.sa/services/odoo-consultation</loc>
+    <lastmod>2023-05-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/services/odoo-consultation"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/services/odoo-consultation?lang=ar"/>
+    <image:image>
+      <image:loc>https://www.accurate.com.sa/assets/consultation.svg</image:loc>
+      <image:title>Odoo Consultation Services</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://www.accurate.com.sa/services/odoo-gap-analysis</loc>
+    <lastmod>2023-05-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/services/odoo-gap-analysis"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/services/odoo-gap-analysis?lang=ar"/>
+    <image:image>
+      <image:loc>https://www.accurate.com.sa/assets/gap-analysis.svg</image:loc>
+      <image:title>Odoo Gap Analysis</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://www.accurate.com.sa/services/odoo-customization</loc>
+    <lastmod>2023-05-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/services/odoo-customization"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/services/odoo-customization?lang=ar"/>
+    <image:image>
+      <image:loc>https://www.accurate.com.sa/assets/customization.svg</image:loc>
+      <image:title>Odoo Customization Services</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://www.accurate.com.sa/services/odoo-implementation</loc>
+    <lastmod>2023-05-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/services/odoo-implementation"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/services/odoo-implementation?lang=ar"/>
+    <image:image>
+      <image:loc>https://www.accurate.com.sa/assets/implementation.svg</image:loc>
+      <image:title>Odoo Implementation Services</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://www.accurate.com.sa/services/odoo-migration</loc>
+    <lastmod>2023-05-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/services/odoo-migration"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/services/odoo-migration?lang=ar"/>
+    <image:image>
+      <image:loc>https://www.accurate.com.sa/assets/migration.svg</image:loc>
+      <image:title>Odoo Migration Services</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://www.accurate.com.sa/services/odoo-training-support</loc>
+    <lastmod>2023-05-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/services/odoo-training-support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/services/odoo-training-support?lang=ar"/>
+    <image:image>
+      <image:loc>https://www.accurate.com.sa/assets/training.svg</image:loc>
+      <image:title>Odoo Training and Support</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://www.accurate.com.sa/services/odoo-integration</loc>
+    <lastmod>2023-05-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/services/odoo-integration"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/services/odoo-integration?lang=ar"/>
+    <image:image>
+      <image:loc>https://www.accurate.com.sa/assets/integration.svg</image:loc>
+      <image:title>Odoo Integration Services</image:title>
+    </image:image>
+  </url>
+</urlset>

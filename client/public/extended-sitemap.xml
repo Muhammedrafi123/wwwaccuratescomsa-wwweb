@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://www.accurate.com.sa/main-sitemap.xml</loc>
+    <lastmod>2023-05-18</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.accurate.com.sa/services-sitemap.xml</loc>
+    <lastmod>2023-05-18</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.accurate.com.sa/locations-sitemap.xml</loc>
+    <lastmod>2023-05-18</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.accurate.com.sa/blog-sitemap.xml</loc>
+    <lastmod>2023-05-18</lastmod>
+  </sitemap>
+</sitemapindex>
