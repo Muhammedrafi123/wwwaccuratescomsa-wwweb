@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   CheckIcon, 
   ArrowRightLeftIcon, 
@@ -12,37 +13,57 @@ import {
 } from "lucide-react";
 
 export default function OdooMigration() {
+  const { language } = useLanguage();
+  
   return (
     <>
       <SEO 
-        title="Odoo Migration Services in Saudi Arabia | Accurate - Certified Partner"
-        description="Expert Odoo migration services in Saudi Arabia. Seamlessly transfer your data from legacy systems to Odoo ERP with minimal disruption to your business operations."
-        keywords={["Odoo Migration Saudi Arabia", "ERP Data Migration", "Legacy System Migration", "Odoo Partner Saudi", "Data Transfer Services"]}
+        title={language === 'ar' 
+          ? "خدمات ترحيل أودو في المملكة العربية السعودية | أكيوريت - شريك معتمد" 
+          : "Odoo Migration Services in Saudi Arabia | Accurate - Certified Partner"
+        }
+        description={language === 'ar'
+          ? "خدمات ترحيل أودو المتخصصة في المملكة العربية السعودية. نقل بياناتك بسلاسة من الأنظمة القديمة إلى أودو ERP مع الحد الأدنى من التعطيل لعمليات عملك."
+          : "Expert Odoo migration services in Saudi Arabia. Seamlessly transfer your data from legacy systems to Odoo ERP with minimal disruption to your business operations."
+        }
+        keywords={language === 'ar'
+          ? ["ترحيل أودو السعودية", "ترحيل بيانات ERP", "ترحيل النظام القديم", "شريك أودو السعودية", "خدمات نقل البيانات"]
+          : ["Odoo Migration Saudi Arabia", "ERP Data Migration", "Legacy System Migration", "Odoo Partner Saudi", "Data Transfer Services"]
+        }
       />
       
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
         <div className="container mx-auto px-4 py-16 md:py-24">
-          <div className="flex flex-col md:flex-row md:justify-between md:items-center">
-            <div className="md:w-1/2 mb-10 md:mb-0">
+          <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+            <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                CERTIFIED ODOO SILVER PARTNER
+                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                Odoo Migration
+                {language === 'ar' ? 'ترحيل أودو' : 'Odoo Migration'}
               </h1>
               <p className="text-lg mb-6 max-w-xl">
-                Seamless data migration services from your legacy systems to Odoo ERP with minimal business disruption.
+                {language === 'ar' 
+                  ? 'خدمات ترحيل البيانات بسلاسة من أنظمتك القديمة إلى أودو ERP مع الحد الأدنى من تعطيل الأعمال.'
+                  : 'Seamless data migration services from your legacy systems to Odoo ERP with minimal business disruption.'}
               </p>
             </div>
             <div className="md:w-1/2 flex justify-center">
               <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                <h3 className="text-xl font-bold mb-3">Odoo Migration: A Transition Phase</h3>
-                <p className="mb-6">
-                  Data Migration to Odoo involves transferring vital business information such as customer data, financial records, inventory, and operational configurations from your existing software into the Odoo ERP platform. This essential transition requires expertise to ensure data integrity while ensuring a smooth transition and uninterrupted access to critical business information.
+                <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'ترحيل أودو: مرحلة انتقالية' : 'Odoo Migration: A Transition Phase'}
+                </h3>
+                <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يتضمن ترحيل البيانات إلى أودو نقل معلومات الأعمال الحيوية مثل بيانات العملاء والسجلات المالية والمخزون وتكوينات التشغيل من برنامجك الحالي إلى منصة أودو ERP. تتطلب هذه المرحلة الانتقالية الأساسية خبرة لضمان سلامة البيانات مع ضمان انتقال سلس ووصول غير منقطع إلى معلومات الأعمال الحيوية.'
+                    : 'Data Migration to Odoo involves transferring vital business information such as customer data, financial records, inventory, and operational configurations from your existing software into the Odoo ERP platform. This essential transition requires expertise to ensure data integrity while ensuring a smooth transition and uninterrupted access to critical business information.'
+                  }
                 </p>
                 <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                  <Link href="/contact">Request Migration Consultation</Link>
+                  <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                    {language === 'ar' ? 'طلب استشارة ترحيل' : 'Request Migration Consultation'}
+                  </Link>
                 </Button>
               </div>
             </div>
@@ -54,7 +75,7 @@ export default function OdooMigration() {
       <section className="py-16">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Why is Data Migration Important?
+            {language === 'ar' ? 'لماذا ترحيل البيانات مهم؟' : 'Why is Data Migration Important?'}
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -66,9 +87,14 @@ export default function OdooMigration() {
                   <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
                     <ArrowRightLeftIcon className="h-10 w-10" />
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">Continuity of Operations</h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    Preserving historical data is crucial for business continuity. Odoo migration ensures minimal disruption to your operational flow without losing access to critical information. This enables faster, data-informed decisions based on comprehensive data.
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? 'استمرارية العمليات' : 'Continuity of Operations'}
+                  </h3>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'الحفاظ على البيانات التاريخية أمر بالغ الأهمية لاستمرارية الأعمال. يضمن ترحيل أودو الحد الأدنى من الاضطرابات في تدفق العمليات دون فقدان الوصول إلى المعلومات الحيوية. هذا يمكن من اتخاذ قرارات أسرع ومستندة إلى البيانات بناءً على بيانات شاملة.'
+                      : 'Preserving historical data is crucial for business continuity. Odoo migration ensures minimal disruption to your operational flow without losing access to critical information. This enables faster, data-informed decisions based on comprehensive data.'
+                    }
                   </p>
                 </div>
               </div>
@@ -82,9 +108,14 @@ export default function OdooMigration() {
                   <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
                     <DatabaseIcon className="h-10 w-10" />
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">Data Centralization</h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    Migrating data to Odoo consolidates all business information into a single repository, significantly improving reference, accessibility, and operational efficiency. This integration helps standardize and improve necessary information.
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? 'مركزية البيانات' : 'Data Centralization'}
+                  </h3>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'يؤدي ترحيل البيانات إلى أودو إلى توحيد جميع معلومات الأعمال في مستودع واحد، مما يحسن بشكل كبير المرجعية والوصول وكفاءة التشغيل. يساعد هذا التكامل على توحيد وتحسين المعلومات الضرورية.'
+                      : 'Migrating data to Odoo consolidates all business information into a single repository, significantly improving reference, accessibility, and operational efficiency. This integration helps standardize and improve necessary information.'
+                    }
                   </p>
                 </div>
               </div>
@@ -98,9 +129,14 @@ export default function OdooMigration() {
                   <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
                     <BarChart2Icon className="h-10 w-10" />
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">Informed Decision Making</h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    With a complete view of historical data, management can make better and more informed strategic decisions that drive business growth. Odoo's reporting tools add value to this process by ensuring that all relevant information is transferred from legacy systems.
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? 'اتخاذ قرارات مستنيرة' : 'Informed Decision Making'}
+                  </h3>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'مع رؤية كاملة للبيانات التاريخية، يمكن للإدارة اتخاذ قرارات استراتيجية أفضل وأكثر استنارة تدفع نمو الأعمال. تضيف أدوات التقارير في أودو قيمة إلى هذه العملية من خلال ضمان نقل جميع المعلومات ذات الصلة من الأنظمة القديمة.'
+                      : 'With a complete view of historical data, management can make better and more informed strategic decisions that drive business growth. Odoo\'s reporting tools add value to this process by ensuring that all relevant information is transferred from legacy systems.'
+                    }
                   </p>
                 </div>
               </div>
@@ -113,24 +149,29 @@ export default function OdooMigration() {
       <section id="migration-process" className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Our Data Migration Process
+            {language === 'ar' ? 'عملية ترحيل البيانات لدينا' : 'Our Data Migration Process'}
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Step 1 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M12 4C15.864 4 19 7.136 19 11C19 14.864 15.864 18 12 18C8.136 18 5 14.864 5 11C5 7.136 8.136 4 12 4ZM12 20C16.968 20 21 15.968 21 11C21 6.032 16.968 2 12 2C7.032 2 3 6.032 3 11C3 15.968 7.032 20 12 20Z" fill="currentColor"/>
                       <path d="M11 14.414L15.414 10L14 8.586L11 11.586L9.5 10.086L8.086 11.5L11 14.414Z" fill="currentColor"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">1. Assessment</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '١. التقييم' : '1. Assessment'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Thorough analysis of your current systems, data structures, and integration requirements to develop a comprehensive migration strategy tailored to your business needs.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تحليل شامل لأنظمتك الحالية وهياكل البيانات ومتطلبات التكامل لتطوير استراتيجية ترحيل شاملة مصممة خصيصًا لاحتياجات عملك.'
+                    : 'Thorough analysis of your current systems, data structures, and integration requirements to develop a comprehensive migration strategy tailored to your business needs.'
+                  }
                 </p>
               </div>
             </div>
