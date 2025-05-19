@@ -170,6 +170,7 @@ const CATEGORIES = [
 
 export default function Blog() {
   const [activeCategory, setActiveCategory] = useState("All");
+  const { language } = useLanguage();
   
   // Filter posts based on selected category
   const filteredPosts = activeCategory === "All" 

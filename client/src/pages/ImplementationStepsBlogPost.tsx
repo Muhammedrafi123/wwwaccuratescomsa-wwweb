@@ -2,6 +2,7 @@ import { useState } from "react";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   Link 
 } from "wouter";
@@ -31,6 +32,7 @@ import ImplementationStepsBlogBanner from "@/assets/svg/ImplementationStepsBlogB
 export default function ImplementationStepsBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = "Streamlined Odoo ERP Implementation: Your Complete Guide";
@@ -61,19 +63,38 @@ export default function ImplementationStepsBlogPost() {
   return (
     <>
       <SEO
-        title="Streamlined Odoo ERP Implementation: Your Complete Guide"
-        description="Learn the key steps and best practices for a successful Odoo ERP implementation with our comprehensive guide. From preparation to post-implementation support."
-        keywords={[
-          "Odoo implementation steps", 
-          "ERP implementation guide", 
-          "Odoo implementation process", 
-          "Successful Odoo deployment", 
-          "Odoo ERP steps", 
-          "Odoo project planning", 
-          "ERP GAP analysis", 
-          "Odoo implementation Saudi Arabia",
-          "Odoo go-live steps"
-        ]}
+        title={language === 'ar' 
+          ? "خطوات تطبيق أودو المبسطة: دليلك الشامل"
+          : "Streamlined Odoo ERP Implementation: Your Complete Guide"
+        }
+        description={language === 'ar'
+          ? "تعرف على الخطوات الرئيسية وأفضل الممارسات لتطبيق ناجح لنظام تخطيط موارد المؤسسات أودو من خلال دليلنا الشامل. من مرحلة التحضير إلى دعم ما بعد التطبيق."
+          : "Learn the key steps and best practices for a successful Odoo ERP implementation with our comprehensive guide. From preparation to post-implementation support."
+        }
+        keywords={language === 'ar'
+          ? [
+              "خطوات تطبيق أودو",
+              "دليل تطبيق تخطيط موارد المؤسسات",
+              "عملية تطبيق أودو",
+              "النشر الناجح لأودو",
+              "خطوات تخطيط موارد المؤسسات أودو",
+              "تخطيط مشروع أودو",
+              "تحليل الفجوة لتخطيط موارد المؤسسات",
+              "تطبيق أودو المملكة العربية السعودية",
+              "خطوات الإطلاق الحي لأودو"
+            ]
+          : [
+              "Odoo implementation steps", 
+              "ERP implementation guide", 
+              "Odoo implementation process", 
+              "Successful Odoo deployment", 
+              "Odoo ERP steps", 
+              "Odoo project planning", 
+              "ERP GAP analysis", 
+              "Odoo implementation Saudi Arabia",
+              "Odoo go-live steps"
+            ]
+        }
         ogType="article"
       />
       <main className="pb-8">
