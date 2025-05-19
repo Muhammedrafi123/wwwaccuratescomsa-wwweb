@@ -226,14 +226,22 @@ export default function OdooConsultation() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0">
                     <MigrationIcon className="w-8 h-8 text-primary" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">5. Scalability and Flexibility</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' 
+                        ? '٥. قابلية التوسع والمرونة' 
+                        : '5. Scalability and Flexibility'
+                      }
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Odoo is highly scalable and flexible, making it ideal for businesses at any growth stage. Our consultation helps you plan strategically to ensure your solution evolves seamlessly with your business goals and future needs.
+                      {language === 'ar'
+                        ? "أودو قابل للتوسع ومرن للغاية، مما يجعله مثاليًا للشركات في أي مرحلة من مراحل النمو. تساعدك استشاراتنا على التخطيط بشكل استراتيجي لضمان تطور حلولك بسلاسة مع أهداف عملك واحتياجاتك المستقبلية."
+                        : "Odoo is highly scalable and flexible, making it ideal for businesses at any growth stage. Our consultation helps you plan strategically to ensure your solution evolves seamlessly with your business goals and future needs."
+                      }
                     </p>
                   </div>
                 </div>
@@ -246,32 +254,56 @@ export default function OdooConsultation() {
       {/* FAQ Section */}
       <section className="py-16">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Frequently Asked Questions
+          <h2 className={`text-3xl font-black text-center mb-12 text-gray-900 tracking-tight ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar' ? 'الأسئلة المتكررة' : 'Frequently Asked Questions'}
           </h2>
           
           <div className="max-w-3xl mx-auto space-y-6">
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">What services are included in Odoo Consultation?</h3>
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4 text-right' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto right-0' : 'right-auto left-0'} w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">
+                {language === 'ar' 
+                  ? 'ما هي الخدمات المتضمنة في استشارات أودو؟'
+                  : 'What services are included in Odoo Consultation?'
+                }
+              </h3>
               <p className="text-gray-700 leading-relaxed">
-                Our Odoo consultation services include business process analysis, needs assessment, system architecture planning, module selection guidance, implementation strategies, ROI estimation, and roadmap planning for future expansions.
+                {language === 'ar'
+                  ? 'تشمل خدمات استشارات أودو لدينا تحليل العمليات التجارية، وتقييم الاحتياجات، وتخطيط هندسة النظام، وتوجيه اختيار الوحدات، واستراتيجيات التنفيذ، وتقدير العائد على الاستثمار، والتخطيط لعمليات التوسع المستقبلية.'
+                  : 'Our Odoo consultation services include business process analysis, needs assessment, system architecture planning, module selection guidance, implementation strategies, ROI estimation, and roadmap planning for future expansions.'
+                }
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">What businesses can benefit from Odoo Consultation?</h3>
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4 text-right' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto right-0' : 'right-auto left-0'} w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">
+                {language === 'ar' 
+                  ? 'ما هي الشركات التي يمكن أن تستفيد من استشارات أودو؟'
+                  : 'What businesses can benefit from Odoo Consultation?'
+                }
+              </h3>
               <p className="text-gray-700 leading-relaxed">
-                Organizations of all sizes - from startups to enterprise-level companies - can benefit from our Odoo consultation services. Odoo is versatile and adaptable to various industry needs including manufacturing, retail, services, and distribution sectors.
+                {language === 'ar'
+                  ? 'يمكن للمؤسسات من جميع الأحجام - من الشركات الناشئة إلى الشركات على مستوى المؤسسات - الاستفادة من خدمات استشارات أودو لدينا. أودو متعدد الاستخدامات وقابل للتكيف مع احتياجات الصناعة المختلفة بما في ذلك قطاعات التصنيع والتجزئة والخدمات والتوزيع.'
+                  : 'Organizations of all sizes - from startups to enterprise-level companies - can benefit from our Odoo consultation services. Odoo is versatile and adaptable to various industry needs including manufacturing, retail, services, and distribution sectors.'
+                }
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">Do you offer support after the consultation?</h3>
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4 text-right' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto right-0' : 'right-auto left-0'} w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">
+                {language === 'ar' 
+                  ? 'هل تقدمون الدعم بعد الاستشارة؟'
+                  : 'Do you offer support after the consultation?'
+                }
+              </h3>
               <p className="text-gray-700 leading-relaxed">
-                Absolutely. Our commitment extends well beyond the initial consultation phase. We offer ongoing support services that ensure your Odoo system runs smoothly and adapts as your business needs evolve. This includes technical assistance, user training updates, and system optimization.
+                {language === 'ar'
+                  ? 'بالتأكيد. يمتد التزامنا إلى ما هو أبعد بكثير من مرحلة الاستشارة الأولية. نقدم خدمات دعم مستمرة تضمن تشغيل نظام أودو بسلاسة والتكيف مع تطور احتياجات عملك. يشمل ذلك المساعدة الفنية وتحديثات تدريب المستخدمين وتحسين النظام.'
+                  : 'Absolutely. Our commitment extends well beyond the initial consultation phase. We offer ongoing support services that ensure your Odoo system runs smoothly and adapts as your business needs evolve. This includes technical assistance, user training updates, and system optimization.'
+                }
               </p>
             </div>
           </div>
@@ -294,45 +326,58 @@ export default function OdooConsultation() {
         
         <div className="container mx-auto px-4 text-center relative z-10">
           <div className="inline-block bg-white/20 text-white px-6 py-2 rounded-full text-sm font-semibold mb-6">
-            TRUSTED BY BUSINESSES ACROSS SAUDI ARABIA
+            {language === 'ar' 
+              ? 'موثوق به من قبل الشركات في جميع أنحاء المملكة العربية السعودية'
+              : 'TRUSTED BY BUSINESSES ACROSS SAUDI ARABIA'
+            }
           </div>
           
-          <h2 className="text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto">
-            Ready to unlock the full potential of Odoo for your business?
+          <h2 className={`text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar'
+              ? 'هل أنت مستعد لإطلاق الإمكانات الكاملة لأودو لعملك؟'
+              : 'Ready to unlock the full potential of Odoo for your business?'
+            }
           </h2>
           
-          <p className="text-lg mb-10 max-w-2xl mx-auto">
-            Whether you're just exploring ERP options or ready to implement, our consultation team of 15+ Odoo experts is here to guide your digital transformation journey.
+          <p className={`text-lg mb-10 max-w-2xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar'
+              ? 'سواء كنت تستكشف خيارات تخطيط موارد المؤسسات فقط أو مستعدًا للتنفيذ، فإن فريق الاستشارات لدينا المكون من أكثر من 15 خبيرًا في أودو موجود هنا لتوجيه رحلة التحول الرقمي الخاصة بك.'
+              : "Whether you're just exploring ERP options or ready to implement, our consultation team of 15+ Odoo experts is here to guide your digital transformation journey."
+            }
           </p>
           
-          <div className="flex flex-col sm:flex-row justify-center gap-4 items-center">
+          <div className={`flex flex-col sm:flex-row justify-center gap-4 items-center ${language === 'ar' ? 'sm:flex-row-reverse' : ''}`}>
             <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
-              <Link href="/contact">Schedule Free Consultation</Link>
+              <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                {language === 'ar' ? 'جدول استشارة مجانية' : 'Schedule Free Consultation'}
+              </Link>
             </Button>
             
             <Button asChild size="lg" variant="ghost" className="rounded-full border-2 border-white text-white hover:bg-white/10">
-              <Link href="/services">Explore Services</Link>
+              <Link href={language === 'ar' ? '/ar/services' : '/services'}>
+                {language === 'ar' ? 'استكشف الخدمات' : 'Explore Services'}
+              </Link>
             </Button>
           </div>
           
           <div className="mt-12 flex flex-wrap justify-center gap-8">
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>ZATCA Compliant E-Invoicing</span>
+              <span>{language === 'ar' ? 'الفوترة الإلكترونية المتوافقة مع هيئة الزكاة والضريبة والجمارك' : 'ZATCA Compliant E-Invoicing'}</span>
             </div>
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>Local Saudi Support</span>
+              <span>{language === 'ar' ? 'دعم سعودي محلي' : 'Local Saudi Support'}</span>
             </div>
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>100+ Happy Clients</span>
+              <span>{language === 'ar' ? 'أكثر من 100 عميل سعيد' : '100+ Happy Clients'}</span>
             </div>
           </div>
         </div>
