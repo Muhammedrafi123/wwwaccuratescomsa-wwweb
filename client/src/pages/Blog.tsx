@@ -5,6 +5,7 @@ import BlobShape from "@/assets/svg/BlobShape";
 import { CalendarIcon, Clock, ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 // Sample blog posts structure - in production this would come from an API
 // Import the blog thumbnail at the top of the file
@@ -178,19 +179,38 @@ export default function Blog() {
   return (
     <>
       <SEO
-        title="Odoo Blog - ERP Insights from Certified Partners"
-        description="Stay updated with the latest insights on Odoo ERP implementation, ZATCA compliance, and Odoo customization from certified Odoo Silver Partners in Saudi Arabia."
-        keywords={[
-          "Odoo blog", 
-          "Odoo ERP Saudi Arabia", 
-          "ZATCA compliance Odoo", 
-          "Odoo implementation tips", 
-          "Odoo Silver Partner blog", 
-          "Odoo customization", 
-          "Odoo ZATCA e-invoicing", 
-          "Odoo Arabic support", 
-          "Odoo Saudi best practices"
-        ]}
+        title={language === 'ar' 
+          ? "مدونة أودو - رؤى تخطيط موارد المؤسسات من شركاء معتمدين"
+          : "Odoo Blog - ERP Insights from Certified Partners"
+        }
+        description={language === 'ar'
+          ? "ابق على اطلاع بأحدث الرؤى حول تطبيق تخطيط موارد المؤسسات أودو، والامتثال لهيئة الزكاة والضريبة والجمارك، وتخصيص أودو من شركاء أودو الفضيين المعتمدين في المملكة العربية السعودية."
+          : "Stay updated with the latest insights on Odoo ERP implementation, ZATCA compliance, and Odoo customization from certified Odoo Silver Partners in Saudi Arabia."
+        }
+        keywords={language === 'ar'
+          ? [
+              "مدونة أودو",
+              "تخطيط موارد المؤسسات أودو المملكة العربية السعودية",
+              "امتثال هيئة الزكاة والضريبة والجمارك أودو",
+              "نصائح تطبيق أودو",
+              "مدونة شريك أودو الفضي",
+              "تخصيص أودو",
+              "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك أودو",
+              "دعم أودو العربي",
+              "أفضل ممارسات أودو السعودية"
+            ]
+          : [
+              "Odoo blog", 
+              "Odoo ERP Saudi Arabia", 
+              "ZATCA compliance Odoo", 
+              "Odoo implementation tips", 
+              "Odoo Silver Partner blog", 
+              "Odoo customization", 
+              "Odoo ZATCA e-invoicing", 
+              "Odoo Arabic support", 
+              "Odoo Saudi best practices"
+            ]
+        }
         ogType="website"
       />
       <main>
