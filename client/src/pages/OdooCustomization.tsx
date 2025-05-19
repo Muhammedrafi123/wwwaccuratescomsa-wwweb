@@ -101,14 +101,18 @@ export default function OdooCustomization() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <WrenchIcon className="h-6 w-6" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">2. Custom Module Development</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? '٢. تطوير وحدات مخصصة' : '2. Custom Module Development'}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      If the standard Odoo modules do not cover your unique requirements, we can create custom modules or enhance existing ones. Our developers build solutions perfectly aligned with your business-specific needs, incorporating features specifically built for your operational workflow.
+                      {language === 'ar'
+                        ? 'إذا كانت وحدات أودو القياسية لا تغطي متطلباتك الفريدة، يمكننا إنشاء وحدات مخصصة أو تحسين الوحدات الموجودة. يقوم مطورونا ببناء حلول متوافقة تمامًا مع احتياجات عملك الخاصة، مع دمج ميزات مصممة خصيصًا لسير عمل العمليات لديك.'
+                        : 'If the standard Odoo modules do not cover your unique requirements, we can create custom modules or enhance existing ones. Our developers build solutions perfectly aligned with your business-specific needs, incorporating features specifically built for your operational workflow.'}
                     </p>
                   </div>
                 </div>
@@ -119,14 +123,18 @@ export default function OdooCustomization() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <RefreshCwIcon className="h-6 w-6" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">3. Workflow Automation</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? '٣. أتمتة سير العمل' : '3. Workflow Automation'}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Streamline your business processes to save time and reduce errors. We configure automated workflows to help manage processes more efficiently, reducing the need for manual intervention and ensuring tasks are completed promptly and accurately.
+                      {language === 'ar'
+                        ? 'تبسيط عمليات عملك لتوفير الوقت وتقليل الأخطاء. نقوم بتكوين سير عمل آلي للمساعدة في إدارة العمليات بكفاءة أكبر، مما يقلل الحاجة إلى التدخل اليدوي ويضمن إكمال المهام بسرعة ودقة.'
+                        : 'Streamline your business processes to save time and reduce errors. We configure automated workflows to help manage processes more efficiently, reducing the need for manual intervention and ensuring tasks are completed promptly and accurately.'}
                     </p>
                   </div>
                 </div>
@@ -137,14 +145,18 @@ export default function OdooCustomization() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <DatabaseIcon className="h-6 w-6" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">4. Data Migration Services</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? '٤. خدمات ترحيل البيانات' : '4. Data Migration Services'}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Often, when implementing a new ERP system, there is a need to migrate data from legacy systems. We ensure your data is migrated into Odoo smoothly with no loss of information, developing and implementing a systematic approach to data throughout the migration process.
+                      {language === 'ar'
+                        ? 'غالبًا، عند تنفيذ نظام جديد لتخطيط موارد المؤسسات، تكون هناك حاجة لترحيل البيانات من الأنظمة القديمة. نحن نضمن ترحيل بياناتك إلى أودو بسلاسة دون فقدان المعلومات، من خلال تطوير وتنفيذ نهج منهجي للبيانات طوال عملية الترحيل.'
+                        : 'Often, when implementing a new ERP system, there is a need to migrate data from legacy systems. We ensure your data is migrated into Odoo smoothly with no loss of information, developing and implementing a systematic approach to data throughout the migration process.'}
                     </p>
                   </div>
                 </div>
@@ -155,14 +167,18 @@ export default function OdooCustomization() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <ClockIcon className="h-6 w-6" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">5. Ongoing Support & Maintenance</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? '٥. الدعم والصيانة المستمرة' : '5. Ongoing Support & Maintenance'}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Beyond customization and initial implementation, we provide continuous support to ensure your ERP system runs smoothly. Regular updates and optimizations keep the system operating at peak efficiency, addressing any issues promptly as they arise.
+                      {language === 'ar'
+                        ? 'بعد التخصيص والتنفيذ الأولي، نقدم دعمًا مستمرًا لضمان تشغيل نظام تخطيط موارد المؤسسات الخاص بك بسلاسة. تحافظ التحديثات والتحسينات المنتظمة على تشغيل النظام بأعلى كفاءة، ومعالجة أي مشكلات فور ظهورها.'
+                        : 'Beyond customization and initial implementation, we provide continuous support to ensure your ERP system runs smoothly. Regular updates and optimizations keep the system operating at peak efficiency, addressing any issues promptly as they arise.'}
                     </p>
                   </div>
                 </div>
@@ -173,14 +189,18 @@ export default function OdooCustomization() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <GraduationCapIcon className="h-6 w-6" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">6. Training & Documentation</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? '٦. التدريب والتوثيق' : '6. Training & Documentation'}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Ensuring users can make the most of Odoo with our comprehensive training services. We provide customized training programs tailored to different user roles within your organization, along with detailed documentation for future reference.
+                      {language === 'ar'
+                        ? 'ضمان استفادة المستخدمين من أودو بأقصى قدر ممكن من خلال خدمات التدريب الشاملة لدينا. نقدم برامج تدريبية مخصصة مصممة لأدوار المستخدمين المختلفة داخل مؤسستك، إلى جانب وثائق مفصلة للرجوع إليها في المستقبل.'
+                        : 'Ensuring users can make the most of Odoo with our comprehensive training services. We provide customized training programs tailored to different user roles within your organization, along with detailed documentation for future reference.'}
                     </p>
                   </div>
                 </div>
@@ -193,15 +213,15 @@ export default function OdooCustomization() {
       {/* Development Process Section */}
       <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Odoo Customization Development Process
+          <h2 className={`text-3xl font-black text-center mb-12 text-gray-900 tracking-tight ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar' ? 'عملية تطوير تخصيص أودو' : 'Odoo Customization Development Process'}
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Step 1 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M19.7997 12.6C19.7997 16.7833 16.5664 20.2 12.4997 20.2C8.43306 20.2 5.19973 16.7833 5.19973 12.6C5.19973 8.41675 8.43306 5 12.4997 5C16.5664 5 19.7997 8.41675 19.7997 12.6Z" stroke="currentColor" strokeWidth="1.5"/>
@@ -209,10 +229,14 @@ export default function OdooCustomization() {
                       <path d="M11.0352 12.5837L9.51807 11.0004" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">1. Requirements Gathering</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '١. جمع المتطلبات' : '1. Requirements Gathering'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  We work closely with your team to understand your business needs, processes, and pain points that need to be addressed through customization.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نعمل بشكل وثيق مع فريقك لفهم احتياجات عملك وعملياته ونقاط الألم التي تحتاج إلى معالجة من خلال التخصيص.'
+                    : 'We work closely with your team to understand your business needs, processes, and pain points that need to be addressed through customization.'}
                 </p>
               </div>
             </div>
@@ -220,17 +244,21 @@ export default function OdooCustomization() {
             {/* Step 2 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M12 4C15.864 4 19 7.136 19 11C19 14.864 15.864 18 12 18C8.136 18 5 14.864 5 11C5 7.136 8.136 4 12 4ZM12 20C16.968 20 21 15.968 21 11C21 6.032 16.968 2 12 2C7.032 2 3 6.032 3 11C3 15.968 7.032 20 12 20Z" fill="currentColor"/>
                       <path d="M11 14.414L15.414 10L14 8.586L11 11.586L9.5 10.086L8.086 11.5L11 14.414Z" fill="currentColor"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">2. Analysis & Planning</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٢. التحليل والتخطيط' : '2. Analysis & Planning'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Our team analyzes your requirements and creates a comprehensive plan outlining the scope, timeline, and resources needed for the customization project.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يقوم فريقنا بتحليل متطلباتك وإنشاء خطة شاملة توضح نطاق ومدة وموارد مشروع التخصيص المطلوبة.'
+                    : 'Our team analyzes your requirements and creates a comprehensive plan outlining the scope, timeline, and resources needed for the customization project.'}
                 </p>
               </div>
             </div>
@@ -238,7 +266,7 @@ export default function OdooCustomization() {
             {/* Step 3 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M3 21.5L3 2.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
@@ -249,10 +277,14 @@ export default function OdooCustomization() {
                       <path d="M12 18C12 19.1046 11.1046 20 10 20C8.89543 20 8 19.1046 8 18C8 16.8954 8.89543 16 10 16C11.1046 16 12 16.8954 12 18Z" stroke="currentColor" strokeWidth="1.5"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">3. Design & Development</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٣. التصميم والتطوير' : '3. Design & Development'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  We design and develop the custom features, modules, or workflows according to the specifications, ensuring they integrate seamlessly with the standard Odoo functionality.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نقوم بتصميم وتطوير الميزات المخصصة أو الوحدات أو سير العمل وفقًا للمواصفات، مع ضمان تكاملها بسلاسة مع وظائف أودو القياسية.'
+                    : 'We design and develop the custom features, modules, or workflows according to the specifications, ensuring they integrate seamlessly with the standard Odoo functionality.'}
                 </p>
               </div>
             </div>
