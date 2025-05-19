@@ -63,19 +63,38 @@ export default function BlogPost() {
   return (
     <>
       <SEO
-        title="Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia"
-        description="Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners."
-        keywords={[
-          "Odoo implementation Saudi Arabia", 
-          "Odoo ERP guide", 
-          "Odoo Silver Partner", 
-          "Saudi businesses Odoo", 
-          "Odoo deployment steps", 
-          "Odoo customization Saudi", 
-          "Arabic Odoo implementation", 
-          "ZATCA compliance Odoo", 
-          "Odoo Dammam Riyadh Jeddah"
-        ]}
+        title={language === 'ar' 
+          ? "دليل شامل لتطبيق نظام أودو لتخطيط موارد المؤسسات بنجاح في المملكة العربية السعودية"
+          : "Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia"
+        }
+        description={language === 'ar'
+          ? "يمكن لتطبيق نظام أودو لتخطيط موارد المؤسسات أن يحول عمليات أعمالك. تعرف على الخطوات الرئيسية لضمان عملية تطبيق سلسة وناجحة من شركاء أودو الفضيين المعتمدين."
+          : "Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners."
+        }
+        keywords={language === 'ar'
+          ? [
+              "تطبيق أودو المملكة العربية السعودية",
+              "دليل تخطيط موارد المؤسسات أودو",
+              "شريك أودو الفضي",
+              "الشركات السعودية أودو",
+              "خطوات نشر أودو",
+              "تخصيص أودو السعودية",
+              "تطبيق أودو العربي",
+              "امتثال هيئة الزكاة والضريبة والجمارك أودو",
+              "أودو الدمام الرياض جدة"
+            ]
+          : [
+              "Odoo implementation Saudi Arabia", 
+              "Odoo ERP guide", 
+              "Odoo Silver Partner", 
+              "Saudi businesses Odoo", 
+              "Odoo deployment steps", 
+              "Odoo customization Saudi", 
+              "Arabic Odoo implementation", 
+              "ZATCA compliance Odoo", 
+              "Odoo Dammam Riyadh Jeddah"
+            ]
+        }
         ogType="article"
       />
       <main className="pb-8">

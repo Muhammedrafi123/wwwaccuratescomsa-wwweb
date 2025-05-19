@@ -106,9 +106,10 @@ export default function ZatcaBlogPost() {
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
-              <Link href="/blog">
+              <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
                 <Button variant="secondary" className="mb-4 rounded-full" size="sm">
-                  <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
+                  <ArrowLeft className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                  {language === 'ar' ? 'العودة إلى المدونة' : 'Back to Blog'}
                 </Button>
               </Link>
             </div>
@@ -121,27 +122,30 @@ export default function ZatcaBlogPost() {
             <div className="max-w-5xl mx-auto">
               <div className="flex flex-wrap items-center gap-3 mb-3">
                 <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
-                  ZATCA Compliance
+                  {language === 'ar' ? 'امتثال هيئة الزكاة والضريبة والجمارك' : 'ZATCA Compliance'}
                 </span>
                 <div className="flex items-center text-gray-500 text-sm">
-                  <Calendar className="h-4 w-4 mr-1" />
-                  <span>June 22, 2023</span>
+                  <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? '٢٢ يونيو ٢٠٢٣' : 'June 22, 2023'}</span>
                 </div>
                 <div className="flex items-center text-gray-500 text-sm">
-                  <Clock className="h-4 w-4 mr-1" />
-                  <span>6 min read</span>
+                  <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? '٦ دقائق للقراءة' : '6 min read'}</span>
                 </div>
                 <div className="flex items-center ml-auto">
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
                     <PopoverTrigger asChild>
                       <Button variant="outline" className="rounded-full" size="sm">
-                        <Share2 className="h-4 w-4 mr-2" /> Share
+                        <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                        {language === 'ar' ? 'مشاركة' : 'Share'}
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-2" side="bottom" align="end">
                       <div className="grid gap-2">
                         <div className="flex items-center justify-between p-2">
-                          <h4 className="font-semibold text-sm">Share this article</h4>
+                          <h4 className="font-semibold text-sm">
+                            {language === 'ar' ? 'مشاركة هذا المقال' : 'Share this article'}
+                          </h4>
                           <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
                             <X className="h-4 w-4" />
                           </Button>
@@ -170,7 +174,12 @@ export default function ZatcaBlogPost() {
                             readOnly
                           />
                           <Button onClick={handleCopyLink} variant="ghost" size="icon" className="h-6 w-6">
-                            {copied ? <span className="text-xs text-green-600">Copied!</span> : <Copy className="h-3 w-3" />}
+                            {copied ? 
+                              <span className="text-xs text-green-600">
+                                {language === 'ar' ? 'تم النسخ!' : 'Copied!'}
+                              </span> 
+                              : <Copy className="h-3 w-3" />
+                            }
                           </Button>
                         </div>
                       </div>
@@ -179,12 +188,18 @@ export default function ZatcaBlogPost() {
                 </div>
               </div>
               
-              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
-                ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know
+              <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو: ما تحتاج الشركات السعودية معرفته'
+                  : 'ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know'
+                }
               </h1>
               
-              <p className="text-xl text-gray-700 mb-6">
-                Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo.
+              <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'فهم متطلبات الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك أمر ضروري للشركات في المملكة العربية السعودية. يغطي هذا الدليل كل ما تحتاج إلى معرفته حول تحقيق الامتثال باستخدام أودو.'
+                  : 'Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo.'
+                }
               </p>
               
               {/* Author Info */}
