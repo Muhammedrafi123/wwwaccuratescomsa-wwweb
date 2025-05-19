@@ -142,7 +142,7 @@ export default function About() {
                 <div className="text-sm text-gray-600">Successful Odoo Projects</div>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <div className="text-4xl font-black text-primary mb-2">50+</div>
+                <div className="text-4xl font-black text-primary mb-2">15+</div>
                 <div className="text-sm text-gray-600">Certified Odoo Experts</div>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
