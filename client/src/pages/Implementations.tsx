@@ -18,17 +18,17 @@ export default function Implementations() {
     {
       title: "Odoo Implementation in Jubail",
       description: "Industrial-strength Odoo ERP implementation services for Jubail Industrial City's demanding environment. Our solutions optimize operations for petrochemical, manufacturing, and industrial service businesses.",
-      href: "/implementations/odoo-implementation-jubail"
+      href: "/odoo-implementation-in-jubail"
     },
     {
       title: "Odoo Implementation in Dharan",
       description: "Specialized Odoo ERP implementation services for Dharan's knowledge-based organizations. Our solutions optimize operations for educational institutions, research organizations, healthcare facilities, and corporate knowledge centers.",
-      href: "/implementations/odoo-implementation-dharan"
+      href: "/odoo-implementation-in-dharan"
     },
     {
       title: "Odoo Implementation in Dammam",
       description: "Specialized Odoo ERP implementation services tailored for Dammam's logistics and trading businesses. Our solutions optimize operations for freight forwarders, warehousing providers, distribution centers, and import/export companies.",
-      href: "/implementations/odoo-implementation-dammam"
+      href: "/odoo-implementation-in-dammam"
     }
   ];
 
