@@ -390,28 +390,39 @@ export default function OdooIntegration() {
             {/* Service 5 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-8">
-                <div className="flex flex-col items-center text-center">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-full mb-4">
                     <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M9 5H7C5.89543 5 5 5.89543 5 7V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V7C19 5.89543 18.1046 5 17 5H15M9 5C9 6.10457 9.89543 7 11 7H13C14.1046 7 15 6.10457 15 5M9 5C9 3.89543 9.89543 3 11 3H13C14.1046 3 15 3.89543 15 5M12 12H15M12 16H15M9 12H9.01M9 16H9.01" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black mb-3 text-gray-900">ZATCA & Government Integration</h3>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">
+                    {language === 'ar' ? "تكامل هيئة الزكاة والضريبة والجمارك والحكومة" : "ZATCA & Government Integration"}
+                  </h3>
                   <p className="text-gray-700">
-                    Connect Odoo with Zakat, Tax and Customs Authority (ZATCA) systems for e-invoicing compliance and other government-required integrations specific to Saudi Arabia.
+                    {language === 'ar'
+                      ? "ربط أودو مع أنظمة هيئة الزكاة والضريبة والجمارك للامتثال للفوترة الإلكترونية وغيرها من التكاملات الحكومية المطلوبة الخاصة بالمملكة العربية السعودية."
+                      : "Connect Odoo with Zakat, Tax and Customs Authority (ZATCA) systems for e-invoicing compliance and other government-required integrations specific to Saudi Arabia."
+                    }
                   </p>
-                  <ul className="mt-4 space-y-2 text-left">
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">E-invoicing compliance</span>
+                  <ul className={`mt-4 space-y-2 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "الامتثال للفوترة الإلكترونية" : "E-invoicing compliance"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Automated tax reporting</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "إعداد التقارير الضريبية الآلي" : "Automated tax reporting"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Regulatory compliance</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "الامتثال للوائح التنظيمية" : "Regulatory compliance"}
+                      </span>
                     </li>
                   </ul>
                 </div>
@@ -421,7 +432,7 @@ export default function OdooIntegration() {
             {/* Service 6 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-8">
-                <div className="flex flex-col items-center text-center">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-full mb-4">
                     <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
@@ -429,22 +440,33 @@ export default function OdooIntegration() {
                       <path d="M12 2C14.5013 4.73835 15.9228 8.29203 16 12C15.9228 15.708 14.5013 19.2616 12 22C9.49872 19.2616 8.07725 15.708 8 12C8.07725 8.29203 9.49872 4.73835 12 2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black mb-3 text-gray-900">Custom API Development</h3>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">
+                    {language === 'ar' ? "تطوير واجهات برمجة التطبيقات المخصصة" : "Custom API Development"}
+                  </h3>
                   <p className="text-gray-700">
-                    Development of custom APIs and connectors for integrating Odoo with proprietary or legacy systems specific to your business requirements.
+                    {language === 'ar'
+                      ? "تطوير واجهات برمجة التطبيقات والموصلات المخصصة لدمج أودو مع الأنظمة المملوكة أو الأنظمة القديمة الخاصة بمتطلبات عملك."
+                      : "Development of custom APIs and connectors for integrating Odoo with proprietary or legacy systems specific to your business requirements."
+                    }
                   </p>
-                  <ul className="mt-4 space-y-2 text-left">
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Tailored integration solutions</span>
+                  <ul className={`mt-4 space-y-2 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "حلول تكامل مخصصة" : "Tailored integration solutions"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Legacy system connectivity</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "الاتصال بالأنظمة القديمة" : "Legacy system connectivity"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Secure data exchange protocols</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "بروتوكولات تبادل البيانات الآمنة" : "Secure data exchange protocols"}
+                      </span>
                     </li>
                   </ul>
                 </div>
@@ -694,6 +716,38 @@ export default function OdooIntegration() {
                 <CheckIcon className="w-5 h-5" />
               </div>
               <span>Local Saudi Arabia Support</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-16 bg-gradient-to-r from-primary/10 to-purple-100">
+        <div className="container mx-auto px-4">
+          <div className={`max-w-3xl mx-auto text-center ${language === 'ar' ? 'rtl' : ''}`}>
+            <h2 className="text-3xl font-black text-[#000000] mb-6">
+              {language === 'ar' 
+                ? "جاهز لربط أنظمتك مع أودو؟" 
+                : "Ready to Connect Your Systems with Odoo?"
+              }
+            </h2>
+            <p className="text-lg mb-8">
+              {language === 'ar'
+                ? "تواصل مع فريقنا المتخصص لمناقشة احتياجات التكامل الخاصة بك ولمعرفة كيف يمكننا مساعدتك في تحقيق أقصى استفادة من نظام أودو الخاص بك."
+                : "Contact our expert team to discuss your integration needs and learn how we can help you get the most out of your Odoo system."
+              }
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+              <Button asChild size="lg" className="rounded-full">
+                <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
+                  {language === 'ar' ? "تواصل معنا" : "Contact Us"}
+                </Link>
+              </Button>
+              <Button asChild variant="outline" size="lg" className="rounded-full">
+                <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-consultation`}>
+                  {language === 'ar' ? "طلب استشارة مجانية" : "Request Free Consultation"}
+                </Link>
+              </Button>
             </div>
           </div>
         </div>
