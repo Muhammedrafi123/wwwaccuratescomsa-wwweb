@@ -10,39 +10,56 @@ import {
   FileTextIcon,
   GraduationCapIcon
 } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooCustomization() {
+  const { language } = useLanguage();
+  
   return (
     <>
       <SEO 
-        title="Odoo Customization Services | Accurate - Certified Odoo Partner"
-        description="Tailor your Odoo ERP solution to meet your exact business requirements with our expert customization services in Saudi Arabia."
+        title={language === 'ar' 
+          ? "خدمات تخصيص أودو | أكيوريت - شريك أودو معتمد" 
+          : "Odoo Customization Services | Accurate - Certified Odoo Partner"
+        }
+        description={language === 'ar'
+          ? "قم بتخصيص حل أودو لتخطيط موارد المؤسسات ليلبي متطلبات عملك بالضبط مع خدمات التخصيص الخبيرة لدينا في المملكة العربية السعودية."
+          : "Tailor your Odoo ERP solution to meet your exact business requirements with our expert customization services in Saudi Arabia."
+        }
         keywords={["Odoo Customization", "Odoo Module Development", "Workflow Automation", "Data Migration", "Custom ERP Development"]}
       />
       
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
         <div className="container mx-auto px-4 py-16 md:py-24">
-          <div className="flex flex-col md:flex-row md:justify-between md:items-center">
-            <div className="md:w-1/2 mb-10 md:mb-0">
+          <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+            <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                CERTIFIED ODOO SILVER PARTNER
+                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                Odoo Customization
+                {language === 'ar' ? 'تخصيص أودو' : 'Odoo Customization'}
               </h1>
-              <p className="text-lg mb-6 max-w-xl">
-                Tailored Odoo solutions designed specifically for your business needs, streamlining operations and maximizing efficiency.
+              <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>
+                {language === 'ar' 
+                  ? 'حلول أودو مصممة خصيصًا لتلبية احتياجات عملك، وتبسيط العمليات وتعزيز الكفاءة.'
+                  : 'Tailored Odoo solutions designed specifically for your business needs, streamlining operations and maximizing efficiency.'}
               </p>
             </div>
-            <div className="md:w-1/2 flex justify-center">
+            <div className={`md:w-1/2 flex ${language === 'ar' ? 'justify-start' : 'justify-center'}`}>
               <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                <h3 className="text-xl font-bold mb-3">Tailoring ERP to Your Business Needs</h3>
-                <p className="mb-6">
-                  Odoo Customization involves modifying and extending the standard features of the Odoo ERP system to meet your business's unique requirements. Our expert team creates custom workflows, processes, and modules that satisfy the specific needs of your industry domain.
+                <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تخصيص أنظمة تخطيط موارد المؤسسات لاحتياجات عملك' : 'Tailoring ERP to Your Business Needs'}
+                </h3>
+                <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يتضمن تخصيص أودو تعديل وتوسيع الميزات القياسية لنظام أودو لتخطيط موارد المؤسسات لتلبية المتطلبات الفريدة لعملك. يقوم فريق الخبراء لدينا بإنشاء سير عمل، وعمليات، ووحدات مخصصة تلبي الاحتياجات المحددة لمجال صناعتك.'
+                    : 'Odoo Customization involves modifying and extending the standard features of the Odoo ERP system to meet your business\'s unique requirements. Our expert team creates custom workflows, processes, and modules that satisfy the specific needs of your industry domain.'}
                 </p>
                 <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                  <Link href="/contact">Request Customization</Link>
+                  <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                    {language === 'ar' ? 'طلب التخصيص' : 'Request Customization'}
+                  </Link>
                 </Button>
               </div>
             </div>
@@ -53,8 +70,8 @@ export default function OdooCustomization() {
       {/* Services Section */}
       <section id="services" className="py-16">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Our Odoo Customization Services
+          <h2 className={`text-3xl font-black text-center mb-12 text-gray-900 tracking-tight ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar' ? 'خدمات تخصيص أودو لدينا' : 'Our Odoo Customization Services'}
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -62,14 +79,18 @@ export default function OdooCustomization() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <FileTextIcon className="h-6 w-6" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">1. Business Process Analysis</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? '١. تحليل عمليات العمل' : '1. Business Process Analysis'}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      A comprehensive analysis of your business operations and processes. This is the foundation for successful customization, as it helps us understand your specific requirements and inefficiencies.
+                      {language === 'ar'
+                        ? 'تحليل شامل لعمليات عملك وإجراءاتك. هذا هو الأساس للتخصيص الناجح، حيث يساعدنا على فهم متطلباتك المحددة وأوجه القصور في الكفاءة.'
+                        : 'A comprehensive analysis of your business operations and processes. This is the foundation for successful customization, as it helps us understand your specific requirements and inefficiencies.'}
                     </p>
                   </div>
                 </div>
