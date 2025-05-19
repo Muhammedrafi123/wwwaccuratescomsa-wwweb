@@ -160,9 +160,11 @@ export default function HrmsManagement() {
                     </div>
                   </div>
                   <div className="p-4">
-                    <div className="aspect-video bg-gray-100 rounded-md flex items-center justify-center">
-                      <p className="text-gray-400 text-sm">Employee Management Dashboard</p>
-                    </div>
+                    <img
+                      src="attached_assets/image_1747665923800.png"
+                      alt="Comprehensive Employee Management Dashboard"
+                      className="w-full rounded-md object-cover"
+                    />
                   </div>
                 </div>
               </div>
@@ -281,9 +283,11 @@ export default function HrmsManagement() {
                     </div>
                   </div>
                   <div className="p-4">
-                    <div className="aspect-video bg-gray-100 rounded-md flex items-center justify-center">
-                      <p className="text-gray-400 text-sm">Recruitment Pipeline Dashboard</p>
-                    </div>
+                    <img
+                      src="attached_assets/image_1747665923800.png"
+                      alt="Recruitment Pipeline Dashboard"
+                      className="w-full rounded-md object-cover"
+                    />
                   </div>
                 </div>
                 <div className="mt-6 bg-gray-50 p-6 rounded-xl">
