@@ -79,10 +79,10 @@ function Router() {
           <Route path="/solutions" component={Solutions} />
           <Route path="/solutions/manufacturing" component={Manufacturing} />
           <Route path="/solutions/finance-management" component={FinanceManagement} />
-          <Route path="/solutions/hrms-management" component={HrmsManagement} />
+          <Route path="/solutions/hrms" component={HrmsManagement} />
           <Route path="/solutions/fleet-management" component={FleetManagement} />
-          <Route path="/solutions/plm-management" component={PlmManagement} />
-          <Route path="/equipment-rental" component={EquipmentRental} />
+          <Route path="/solutions/plm" component={PlmManagement} />
+          <Route path="/solutions/equipment-rental" component={EquipmentRental} />
           <Route path="/clients" component={Clients} />
           <Route path="/locations" component={Locations} />
           <Route path="/locations/odoo-riyadh" component={OdooRiyadh} />
@@ -129,10 +129,10 @@ function Router() {
           <Route path="/ar/solutions" component={Solutions} />
           <Route path="/ar/solutions/manufacturing" component={Manufacturing} />
           <Route path="/ar/solutions/finance-management" component={FinanceManagement} />
-          <Route path="/ar/solutions/hrms-management" component={HrmsManagement} />
+          <Route path="/ar/solutions/hrms" component={HrmsManagement} />
           <Route path="/ar/solutions/fleet-management" component={FleetManagement} />
-          <Route path="/ar/solutions/plm-management" component={PlmManagement} />
-          <Route path="/ar/equipment-rental" component={EquipmentRental} />
+          <Route path="/ar/solutions/plm" component={PlmManagement} />
+          <Route path="/ar/solutions/equipment-rental" component={EquipmentRental} />
           <Route path="/ar/clients" component={Clients} />
           <Route path="/ar/locations" component={Locations} />
           <Route path="/ar/locations/odoo-riyadh" component={OdooRiyadh} />
