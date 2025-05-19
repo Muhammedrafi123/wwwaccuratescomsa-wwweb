@@ -54,41 +54,23 @@ export default function OdooConsultation() {
       {/* Main Content */}
       <section className="py-16">
         <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row gap-12 items-center">
-            <div className="md:w-1/2">
-              <div className="bg-white rounded-xl shadow-lg p-8 border border-gray-100 relative">
-                <div className="absolute top-4 right-4 bg-[#714b67]/10 text-[#714b67] px-3 py-1 rounded-full text-xs font-semibold">
-                  Official Partner
-                </div>
-                <OdooLogo className="w-64 h-auto mx-auto mb-6" />
-                <div className="flex flex-wrap justify-center gap-4 mt-6">
-                  {['Inventory', 'CRM', 'Sales', 'Accounting', 'Manufacturing'].map((module) => (
-                    <span key={module} className="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">
-                      {module}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
-            
-            <div className="md:w-1/2">
-              <h2 className="text-3xl font-black mb-6 text-gray-900 tracking-tight">
-                Leverage the Power of Odoo ERP to Maximize Your Business Potential
-              </h2>
-              <p className="text-lg mb-4 text-gray-700">
-                Odoo is an all-in-one business management software that covers a wide range of business functions from inventory and sales to accounting and manufacturing.
-              </p>
-              <p className="text-lg mb-6 text-gray-700">
-                As the <span className="font-bold text-primary">Certified Odoo Silver Partner in Saudi Arabia</span>, we're your trusted management partner for digital transformation and business process automation services. Serving 14+ regions throughout the Kingdom, we've helped numerous businesses across Saudi Arabia access Odoo's full potential.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Button asChild size="lg" className="rounded-full shadow-lg">
-                  <Link href="/contact">Get Free Consultation</Link>
-                </Button>
-                <Button asChild size="lg" variant="outline" className="rounded-full">
-                  <Link href="/services">Our Services</Link>
-                </Button>
-              </div>
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-3xl font-black mb-6 text-gray-900 tracking-tight text-center">
+              Leverage the Power of Odoo ERP to Maximize Your Business Potential
+            </h2>
+            <p className="text-lg mb-4 text-gray-700">
+              Odoo is an all-in-one business management software that covers a wide range of business functions from inventory and sales to accounting and manufacturing.
+            </p>
+            <p className="text-lg mb-6 text-gray-700">
+              As the <span className="font-bold text-primary">Certified Odoo Silver Partner in Saudi Arabia</span>, we're your trusted management partner for digital transformation and business process automation services. Serving 14+ regions throughout the Kingdom, we've helped numerous businesses across Saudi Arabia access Odoo's full potential.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button asChild size="lg" className="rounded-full shadow-lg">
+                <Link href="/contact">Get Free Consultation</Link>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="rounded-full">
+                <Link href="/services">Our Services</Link>
+              </Button>
             </div>
           </div>
         </div>
