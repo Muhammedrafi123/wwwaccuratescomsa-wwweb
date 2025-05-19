@@ -44,7 +44,7 @@ export default function Solutions() {
                 </div>
               </div>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
                 <Link href="/solutions/manufacturing">
                   <div className="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow cursor-pointer">
                     <div className="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -53,30 +53,6 @@ export default function Solutions() {
                     <h3 className="text-xl font-black text-[#000000] mb-2">Manufacturing Management</h3>
                     <p className="text-gray-600 text-sm">
                       End-to-end production management system that streamlines manufacturing operations
-                    </p>
-                  </div>
-                </Link>
-                
-                <Link href="/solutions/aramco-ariba-integration">
-                  <div className="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow cursor-pointer">
-                    <div className="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <AramcoAribaIcon className="w-10 h-10 text-primary" />
-                    </div>
-                    <h3 className="text-xl font-black text-[#000000] mb-2">Aramco Ariba Integration</h3>
-                    <p className="text-gray-600 text-sm">
-                      Streamline vendor relationship with Saudi Aramco through specialized Odoo-Ariba integration
-                    </p>
-                  </div>
-                </Link>
-                
-                <Link href="/solutions/zatca-e-invoicing">
-                  <div className="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow cursor-pointer">
-                    <div className="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <ZatcaIllustration className="w-10 h-10" />
-                    </div>
-                    <h3 className="text-xl font-black text-[#000000] mb-2">ZATCA E-Invoicing</h3>
-                    <p className="text-gray-600 text-sm">
-                      Fully compliant electronic invoicing solution that meets all ZATCA requirements
                     </p>
                   </div>
                 </Link>
