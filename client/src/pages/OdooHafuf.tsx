@@ -176,19 +176,38 @@ export default function OdooHafuf() {
   return (
     <>
       <SEO
-        title="Odoo Consultation in Hafuf | Al-Ahsa Region ERP | Accurate"
-        description="Specialized Odoo consultation services for Hafuf and the Al-Ahsa region. Our expert consultants provide tailored ERP solutions for agricultural businesses, traditional industries, tourism, and retail sectors."
-        keywords={[
-          "Odoo consultation Hafuf", 
-          "Al-Ahsa ERP solutions", 
-          "Agricultural business systems", 
-          "Date farm management software", 
-          "Traditional crafts ERP", 
-          "Heritage tourism systems", 
-          "Hafuf business software", 
-          "Eastern Province business solutions",
-          "Odoo Al-Ahsa"
-        ]}
+        title={language === 'ar' 
+          ? "استشارات أودو في الهفوف | تخطيط موارد المؤسسات لمنطقة الأحساء | أكيوريت"
+          : "Odoo Consultation in Hafuf | Al-Ahsa Region ERP | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات استشارات أودو المتخصصة للهفوف ومنطقة الأحساء. يقدم مستشارونا الخبراء حلول تخطيط موارد المؤسسات المخصصة للشركات الزراعية والصناعات التقليدية وقطاعات السياحة والتجزئة."
+          : "Specialized Odoo consultation services for Hafuf and the Al-Ahsa region. Our expert consultants provide tailored ERP solutions for agricultural businesses, traditional industries, tourism, and retail sectors."
+        }
+        keywords={language === 'ar'
+          ? [
+              "استشارات أودو الهفوف",
+              "حلول تخطيط موارد المؤسسات الأحساء",
+              "أنظمة الأعمال الزراعية",
+              "برنامج إدارة مزارع التمور",
+              "تخطيط موارد المؤسسات للحرف التقليدية",
+              "أنظمة السياحة التراثية",
+              "برمجيات الأعمال الهفوف",
+              "حلول الأعمال في المنطقة الشرقية",
+              "أودو الأحساء"
+            ]
+          : [
+              "Odoo consultation Hafuf", 
+              "Al-Ahsa ERP solutions", 
+              "Agricultural business systems", 
+              "Date farm management software", 
+              "Traditional crafts ERP", 
+              "Heritage tourism systems", 
+              "Hafuf business software", 
+              "Eastern Province business solutions",
+              "Odoo Al-Ahsa"
+            ]
+        }
         ogType="website"
       />
       <main className="overflow-hidden">
@@ -200,17 +219,27 @@ export default function OdooHafuf() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Consultation in Hafuf
+                {language === 'ar' 
+                  ? "استشارات أودو في الهفوف"
+                  : "Odoo Consultation in Hafuf"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                Specialized Odoo ERP consultation services for Hafuf and the Al-Ahsa region. Our expert consultants provide tailored solutions for agricultural businesses, traditional industries, tourism operations, and retail companies.
+                {language === 'ar'
+                  ? "خدمات استشارات أودو المتخصصة لتخطيط موارد المؤسسات للهفوف ومنطقة الأحساء. يقدم مستشارونا الخبراء حلولًا مخصصة للشركات الزراعية والصناعات التقليدية وعمليات السياحة وشركات التجزئة."
+                  : "Specialized Odoo ERP consultation services for Hafuf and the Al-Ahsa region. Our expert consultants provide tailored solutions for agricultural businesses, traditional industries, tourism operations, and retail companies."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/services">Explore Our Services</Link>
+                  <Link href={language === 'ar' ? "/ar/services" : "/services"}>
+                    {language === 'ar' ? "استكشاف خدماتنا" : "Explore Our Services"}
+                  </Link>
                 </Button>
               </div>
             </div>

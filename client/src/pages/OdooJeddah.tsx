@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   ArrowRight, 
   CheckCircle2,
@@ -21,6 +22,7 @@ import {
 } from "lucide-react";
 
 export default function OdooJeddah() {
+  const { language } = useLanguage();
   const consultationServices = [
     {
       id: 1,
@@ -173,19 +175,38 @@ export default function OdooJeddah() {
   return (
     <>
       <SEO
-        title="Odoo Consultation in Jeddah | Commercial ERP Experts | Accurate"
-        description="Specialized Odoo consultation services for Jeddah businesses. Our expert consultants provide tailored ERP solutions for trading, retail, hospitality, and corporate sectors in Saudi Arabia's commercial gateway."
-        keywords={[
-          "Odoo consultation Jeddah", 
-          "Import export ERP Jeddah", 
-          "Retail ERP Western Province", 
-          "Jeddah business systems", 
-          "Hospitality ERP Jeddah", 
-          "Trading company software", 
-          "E-commerce solutions Jeddah", 
-          "Financial services ERP",
-          "Odoo Western Saudi Arabia"
-        ]}
+        title={language === 'ar' 
+          ? "استشارات أودو في جدة | خبراء تخطيط موارد المؤسسات التجارية | أكيوريت"
+          : "Odoo Consultation in Jeddah | Commercial ERP Experts | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات استشارات أودو المتخصصة للشركات في جدة. يقدم مستشارونا الخبراء حلول تخطيط موارد المؤسسات المخصصة لقطاعات التجارة والتجزئة والضيافة والشركات في بوابة المملكة العربية السعودية التجارية."
+          : "Specialized Odoo consultation services for Jeddah businesses. Our expert consultants provide tailored ERP solutions for trading, retail, hospitality, and corporate sectors in Saudi Arabia's commercial gateway."
+        }
+        keywords={language === 'ar'
+          ? [
+              "استشارات أودو جدة",
+              "تخطيط موارد المؤسسات للاستيراد والتصدير جدة",
+              "تخطيط موارد المؤسسات للتجزئة المنطقة الغربية",
+              "أنظمة الأعمال جدة",
+              "تخطيط موارد المؤسسات للضيافة جدة",
+              "برمجيات شركات التجارة",
+              "حلول التجارة الإلكترونية جدة",
+              "تخطيط موارد المؤسسات للخدمات المالية",
+              "أودو غرب المملكة العربية السعودية"
+            ]
+          : [
+              "Odoo consultation Jeddah", 
+              "Import export ERP Jeddah", 
+              "Retail ERP Western Province", 
+              "Jeddah business systems", 
+              "Hospitality ERP Jeddah", 
+              "Trading company software", 
+              "E-commerce solutions Jeddah", 
+              "Financial services ERP",
+              "Odoo Western Saudi Arabia"
+            ]
+        }
         ogType="website"
       />
       <main className="overflow-hidden">
@@ -197,17 +218,27 @@ export default function OdooJeddah() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Consultation in Jeddah
+                {language === 'ar' 
+                  ? "استشارات أودو في جدة"
+                  : "Odoo Consultation in Jeddah"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                Specialized Odoo ERP consultation services for businesses in Jeddah, Saudi Arabia's commercial gateway. Our expert consultants provide tailored solutions for trading, retail, hospitality, and corporate sectors.
+                {language === 'ar'
+                  ? "خدمات استشارات أودو المتخصصة لتخطيط موارد المؤسسات للشركات في جدة، البوابة التجارية للمملكة العربية السعودية. يقدم مستشارونا الخبراء حلولًا مخصصة لقطاعات التجارة والتجزئة والضيافة والشركات."
+                  : "Specialized Odoo ERP consultation services for businesses in Jeddah, Saudi Arabia's commercial gateway. Our expert consultants provide tailored solutions for trading, retail, hospitality, and corporate sectors."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/services">Explore Our Services</Link>
+                  <Link href={language === 'ar' ? "/ar/services" : "/services"}>
+                    {language === 'ar' ? "استكشاف خدماتنا" : "Explore Our Services"}
+                  </Link>
                 </Button>
               </div>
             </div>
