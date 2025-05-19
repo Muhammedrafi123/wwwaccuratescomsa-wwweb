@@ -2,70 +2,102 @@ import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { CheckCircle2, Laptop, BarChart2, Truck, ClipboardCheck, Bell, Wrench } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function EquipmentRental() {
+  const { t, language } = useLanguage();
+  
   // Define key features
   const keyFeatures = [
     {
-      title: "Mobilization & Demobilization",
+      title: language === 'ar' ? "التعبئة والتفريغ" : "Mobilization & Demobilization",
       icon: <Truck className="h-8 w-8 text-white" />,
-      description: "Streamline mobilization and demobilization processes effectively.",
+      description: language === 'ar' 
+        ? "تبسيط عمليات التعبئة والتفريغ بشكل فعال."
+        : "Streamline mobilization and demobilization processes effectively.",
       bgColor: "bg-[#714B67]"
     },
     {
-      title: "Checklist validation",
+      title: language === 'ar' ? "التحقق من القائمة" : "Checklist validation",
       icon: <ClipboardCheck className="h-8 w-8 text-white" />,
-      description: "Ensure accuracy and compliance through checklist validation.",
+      description: language === 'ar'
+        ? "ضمان الدقة والامتثال من خلال التحقق من القائمة."
+        : "Ensure accuracy and compliance through checklist validation.",
       bgColor: "bg-[#714B67]"
     },
     {
-      title: "Invoice Automation",
+      title: language === 'ar' ? "أتمتة الفواتير" : "Invoice Automation",
       icon: <BarChart2 className="h-8 w-8 text-white" />,
-      description: "Effortlessly streamline your invoicing processes with automation.",
+      description: language === 'ar'
+        ? "تبسيط عمليات الفوترة الخاصة بك دون عناء من خلال الأتمتة."
+        : "Effortlessly streamline your invoicing processes with automation.",
       bgColor: "bg-[#714B67]"
     },
     {
-      title: "Timesheet Generation",
+      title: language === 'ar' ? "إنشاء الجداول الزمنية" : "Timesheet Generation",
       icon: <ClipboardCheck className="h-8 w-8 text-white" />,
-      description: "Efficient timesheet generation for better workforce management.",
+      description: language === 'ar'
+        ? "إنشاء جداول زمنية فعالة لإدارة أفضل للقوى العاملة."
+        : "Efficient timesheet generation for better workforce management.",
       bgColor: "bg-gray-600"
     },
     {
-      title: "Certificate Expiry Reminders",
+      title: language === 'ar' ? "تذكيرات انتهاء الشهادة" : "Certificate Expiry Reminders",
       icon: <Bell className="h-8 w-8 text-white" />,
-      description: "Stay ahead of certificate expirations with timely reminders.",
+      description: language === 'ar'
+        ? "البقاء في المقدمة من انتهاء صلاحية الشهادة مع تذكيرات في الوقت المناسب."
+        : "Stay ahead of certificate expirations with timely reminders.",
       bgColor: "bg-gray-600"
     },
     {
-      title: "Breakdown and repair management",
+      title: language === 'ar' ? "إدارة الأعطال والإصلاح" : "Breakdown and repair management",
       icon: <Wrench className="h-8 w-8 text-white" />,
-      description: "Manage breakdown and repair management for optimized operations.",
+      description: language === 'ar'
+        ? "إدارة الأعطال والإصلاح لعمليات محسنة."
+        : "Manage breakdown and repair management for optimized operations.",
       bgColor: "bg-gray-600"
     }
   ];
 
   // What we have section
-  const whatWeHave = [
-    "International Software",
-    "User Friendly",
-    "Any device Compatible",
-    "Cloud based SaaS Solution"
-  ];
+  const whatWeHave = language === 'ar' 
+    ? [
+        "برنامج دولي",
+        "سهل الاستخدام",
+        "متوافق مع أي جهاز",
+        "حل سحابي قائم على نموذج SaaS"
+      ]
+    : [
+        "International Software",
+        "User Friendly",
+        "Any device Compatible",
+        "Cloud based SaaS Solution"
+      ];
 
   // What you get section
-  const whatYouGet = [
-    "Boost your Business",
-    "All data in one place",
-    "Maximize your productivity",
-    "Measure your progress",
-    "Delegate your jobs"
-  ];
+  const whatYouGet = language === 'ar'
+    ? [
+        "تعزيز عملك",
+        "جميع البيانات في مكان واحد",
+        "زيادة إنتاجيتك",
+        "قياس تقدمك",
+        "تفويض وظائفك"
+      ]
+    : [
+        "Boost your Business",
+        "All data in one place",
+        "Maximize your productivity",
+        "Measure your progress",
+        "Delegate your jobs"
+      ];
 
   return (
     <>
       <SEO
-        title="Equipment Rental Management Solution | Accurate ERP"
-        description="For a hassle free Equipment Rental Management solution designed specifically for Saudi Arabian rental business model by Accurate's certified Odoo experts."
+        title={language === 'ar' ? "حل إدارة تأجير المعدات | أكيوريت ERP" : "Equipment Rental Management Solution | Accurate ERP"}
+        description={language === 'ar' 
+          ? "لحل إدارة تأجير المعدات بدون متاعب مصمم خصيصًا لنموذج أعمال التأجير السعودي من قبل خبراء أودو المعتمدين من أكيوريت."
+          : "For a hassle free Equipment Rental Management solution designed specifically for Saudi Arabian rental business model by Accurate's certified Odoo experts."}
         keywords={[
           "Equipment Rental Management", 
           "Rental Software Saudi Arabia", 
@@ -88,18 +120,30 @@ export default function EquipmentRental() {
             <div className="flex flex-col md:flex-row items-center">
               <div className="md:w-1/2 mb-10 md:mb-0">
                 <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                  SPECIALIZED SOLUTION
+                  {language === 'ar' ? "حل متخصص" : "SPECIALIZED SOLUTION"}
                 </span>
                 <h1 className="text-4xl md:text-5xl font-black mb-6 leading-tight">
-                  For a hassle free <br />
-                  Equipments Rental <br />
-                  Management solution
+                  {language === 'ar' ? (
+                    <>
+                      لحل إدارة <br />
+                      تأجير المعدات <br />
+                      بدون متاعب
+                    </>
+                  ) : (
+                    <>
+                      For a hassle free <br />
+                      Equipments Rental <br />
+                      Management solution
+                    </>
+                  )}
                 </h1>
                 <p className="text-lg mb-8 text-teal-50">
-                  Designed specially for Saudi Arabian rental business model
+                  {language === 'ar' 
+                    ? "مصمم خصيصًا لنموذج أعمال التأجير السعودي" 
+                    : "Designed specially for Saudi Arabian rental business model"}
                 </p>
                 <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100">
-                  <Link href="/contact">Contact Us</Link>
+                  <Link href="/contact">{t('contact.us')}</Link>
                 </Button>
               </div>
               <div className="md:w-1/2">
@@ -107,7 +151,7 @@ export default function EquipmentRental() {
                   <div className="bg-white/10 p-4 rounded-2xl backdrop-blur-sm border border-white/20">
                     <img 
                       src="/attached_assets/image_1747668601386.png" 
-                      alt="Equipment Rental Management Dashboard" 
+                      alt={language === 'ar' ? "لوحة معلومات إدارة تأجير المعدات" : "Equipment Rental Management Dashboard"} 
                       className="rounded-lg shadow-xl mx-auto max-w-full"
                     />
                   </div>
@@ -123,7 +167,9 @@ export default function EquipmentRental() {
             <div className="bg-gray-700 text-white p-12 md:p-16">
               <div className="flex flex-col items-center text-center">
                 <Laptop className="h-16 w-16 mb-8" />
-                <h2 className="text-3xl font-black mb-8">What We Have</h2>
+                <h2 className="text-3xl font-black mb-8">
+                  {language === 'ar' ? "ما لدينا" : "What We Have"}
+                </h2>
                 <ul className="space-y-4">
                   {whatWeHave.map((item, index) => (
                     <li key={index} className="flex items-center justify-center gap-2">
@@ -137,7 +183,9 @@ export default function EquipmentRental() {
             <div className="bg-[#714B67] text-white p-12 md:p-16">
               <div className="flex flex-col items-center text-center">
                 <BarChart2 className="h-16 w-16 mb-8" />
-                <h2 className="text-3xl font-black mb-8">What You Get</h2>
+                <h2 className="text-3xl font-black mb-8">
+                  {language === 'ar' ? "ما ستحصل عليه" : "What You Get"}
+                </h2>
                 <ul className="space-y-4">
                   {whatYouGet.map((item, index) => (
                     <li key={index} className="flex items-center justify-center gap-2">
@@ -155,19 +203,23 @@ export default function EquipmentRental() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-black text-center text-[#000000] mb-4">
-              We know what you are looking for, so we have assembled
+              {language === 'ar'
+                ? "نحن نعرف ما تبحث عنه، لذلك قمنا بتجميع"
+                : "We know what you are looking for, so we have assembled"}
             </h2>
             <p className="text-xl text-center mb-12">
-              some cool features for your Rental management System
+              {language === 'ar'
+                ? "بعض الميزات الرائعة لنظام إدارة التأجير الخاص بك"
+                : "some cool features for your Rental management System"}
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {keyFeatures.map((feature, index) => (
-                <div key={index} className="flex items-start space-x-4">
+                <div key={index} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse space-x-reverse' : ''} space-x-4`}>
                   <div className={`${feature.bgColor} p-4 rounded-md flex-shrink-0`}>
                     {feature.icon}
                   </div>
-                  <div>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
                     <h3 className="text-xl font-black mb-2">{feature.title}</h3>
                     <p className="text-gray-600">{feature.description}</p>
                   </div>
@@ -181,13 +233,13 @@ export default function EquipmentRental() {
         <section className="py-16 bg-[#714B67]">
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl font-black mb-6 text-white">
-              Have you made up your mind?
+              {language === 'ar' ? "هل حسمت أمرك؟" : "Have you made up your mind?"}
             </h2>
             <p className="text-lg mb-8 text-gray-200">
-              Contact us for a personalized meeting
+              {language === 'ar' ? "اتصل بنا للحصول على اجتماع مخصص" : "Contact us for a personalized meeting"}
             </p>
             <Button asChild size="lg" className="rounded-full bg-[#1ea18c] hover:bg-[#0d8d78] text-white border-0">
-              <Link href="/contact">CONTACT US</Link>
+              <Link href="/contact">{language === 'ar' ? "اتصل بنا" : "CONTACT US"}</Link>
             </Button>
           </div>
         </section>
@@ -196,114 +248,162 @@ export default function EquipmentRental() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Benefits of Our Rental Management Solution
+              {language === 'ar' ? "فوائد حل إدارة التأجير لدينا" : "Benefits of Our Rental Management Solution"}
             </h2>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="text-xl font-black mb-4 text-[#000000]">Streamlined Operations</h3>
+                <h3 className="text-xl font-black mb-4 text-[#000000]">
+                  {language === 'ar' ? "عمليات مبسطة" : "Streamlined Operations"}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>End-to-end rental process management</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "إدارة عملية التأجير من البداية إلى النهاية" : "End-to-end rental process management"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Reduced manual paperwork</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "تقليل الأعمال الورقية اليدوية" : "Reduced manual paperwork"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Automated workflows and approvals</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "سير العمل الآلي والموافقات" : "Automated workflows and approvals"}
+                    </span>
                   </li>
                 </ul>
               </div>
               
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="text-xl font-black mb-4 text-[#000000]">Enhanced Visibility</h3>
+                <h3 className="text-xl font-black mb-4 text-[#000000]">
+                  {language === 'ar' ? "رؤية معززة" : "Enhanced Visibility"}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Real-time fleet status monitoring</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "مراقبة حالة الأسطول في الوقت الفعلي" : "Real-time fleet status monitoring"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Comprehensive reporting dashboards</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "لوحات تقارير شاملة" : "Comprehensive reporting dashboards"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Equipment utilization tracking</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "تتبع استخدام المعدات" : "Equipment utilization tracking"}
+                    </span>
                   </li>
                 </ul>
               </div>
               
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="text-xl font-black mb-4 text-[#000000]">Increased Revenue</h3>
+                <h3 className="text-xl font-black mb-4 text-[#000000]">
+                  {language === 'ar' ? "زيادة الإيرادات" : "Increased Revenue"}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Optimized equipment utilization</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "تحسين استخدام المعدات" : "Optimized equipment utilization"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Reduced equipment downtime</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "تقليل وقت توقف المعدات" : "Reduced equipment downtime"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Faster invoicing and payment collection</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "الفوترة الأسرع وتحصيل المدفوعات" : "Faster invoicing and payment collection"}
+                    </span>
                   </li>
                 </ul>
               </div>
               
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="text-xl font-black mb-4 text-[#000000]">Cost Reduction</h3>
+                <h3 className="text-xl font-black mb-4 text-[#000000]">
+                  {language === 'ar' ? "خفض التكاليف" : "Cost Reduction"}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Lower administrative overhead</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "انخفاض النفقات الإدارية" : "Lower administrative overhead"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Reduced maintenance costs</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "خفض تكاليف الصيانة" : "Reduced maintenance costs"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Better inventory management</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "إدارة أفضل للمخزون" : "Better inventory management"}
+                    </span>
                   </li>
                 </ul>
               </div>
               
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="text-xl font-black mb-4 text-[#000000]">Customer Satisfaction</h3>
+                <h3 className="text-xl font-black mb-4 text-[#000000]">
+                  {language === 'ar' ? "رضا العملاء" : "Customer Satisfaction"}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Improved service delivery</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "تحسين تقديم الخدمة" : "Improved service delivery"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Transparent pricing and contracts</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "أسعار وعقود شفافة" : "Transparent pricing and contracts"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Reliable equipment availability</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "توافر المعدات بشكل موثوق" : "Reliable equipment availability"}
+                    </span>
                   </li>
                 </ul>
               </div>
               
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="text-xl font-black mb-4 text-[#000000]">Compliance & Security</h3>
+                <h3 className="text-xl font-black mb-4 text-[#000000]">
+                  {language === 'ar' ? "الامتثال والأمان" : "Compliance & Security"}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>ZATCA-compliant invoicing</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "فواتير متوافقة مع هيئة الزكاة والضريبة والجمارك" : "ZATCA-compliant invoicing"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Digital contracts and documentation</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "عقود ووثائق رقمية" : "Digital contracts and documentation"}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5" />
-                    <span>Secure data management</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary ${language === 'ar' ? 'mr-2 ml-0' : 'mr-2'} mt-0.5`} />
+                    <span>
+                      {language === 'ar' ? "إدارة البيانات الآمنة" : "Secure data management"}
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -315,13 +415,17 @@ export default function EquipmentRental() {
         <section className="py-16 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl font-black mb-6">
-              Ready to Transform Your Rental Business?
+              {language === 'ar' ? "هل أنت مستعد لتحويل أعمال التأجير الخاصة بك؟" : "Ready to Transform Your Rental Business?"}
             </h2>
             <p className="text-lg max-w-2xl mx-auto mb-8">
-              Get in touch with our team of certified Odoo experts today to learn how our Equipment Rental Management solution can help streamline your operations and boost your bottom line.
+              {language === 'ar' 
+                ? "تواصل مع فريق خبراء أودو المعتمدين اليوم لمعرفة كيف يمكن لحل إدارة تأجير المعدات لدينا المساعدة في تبسيط عملياتك وتعزيز أرباحك."
+                : "Get in touch with our team of certified Odoo experts today to learn how our Equipment Rental Management solution can help streamline your operations and boost your bottom line."}
             </p>
             <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100 font-medium px-8">
-              <Link href="/contact">Schedule a Demo</Link>
+              <Link href="/contact">
+                {language === 'ar' ? "جدولة عرض توضيحي" : "Schedule a Demo"}
+              </Link>
             </Button>
           </div>
         </section>
