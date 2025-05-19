@@ -366,27 +366,45 @@ export default function OdooCustomization() {
           </h2>
           
           <div className="max-w-3xl mx-auto space-y-6">
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">Why should I choose Accurate for Odoo Customization?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                With extensive experience in Odoo customization and a dedicated team of Odoo-certified developers, we ensure our solutions are tailored to meet each client's specific needs. Our focus is on maximizing usability, scalability, and compatibility with future Odoo updates.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto w-1' : 'right-auto w-1'} bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'لماذا أختار أكيوريت لتخصيص أودو؟' 
+                  : 'Why should I choose Accurate for Odoo Customization?'}
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'مع خبرة واسعة في تخصيص أودو وفريق متخصص من مطوري أودو المعتمدين، نضمن أن تكون حلولنا مصممة خصيصًا لتلبية الاحتياجات المحددة لكل عميل. نركز على تعظيم قابلية الاستخدام وقابلية التوسع والتوافق مع تحديثات أودو المستقبلية.'
+                  : 'With extensive experience in Odoo customization and a dedicated team of Odoo-certified developers, we ensure our solutions are tailored to meet each client\'s specific needs. Our focus is on maximizing usability, scalability, and compatibility with future Odoo updates.'}
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">How does Odoo Customization work with Accurate?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                We follow a structured approach that begins with understanding your business needs through consultation. Then we perform gap analysis between standard Odoo capabilities and your requirements. Based on this analysis, we design, develop, and implement custom features and modules to address your specific needs, followed by thorough testing and user training.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto w-1' : 'right-auto w-1'} bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'كيف يعمل تخصيص أودو مع أكيوريت؟' 
+                  : 'How does Odoo Customization work with Accurate?'}
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'نتبع نهجًا منظمًا يبدأ بفهم احتياجات عملك من خلال الاستشارة. ثم نقوم بإجراء تحليل للفجوة بين إمكانيات أودو القياسية ومتطلباتك. بناءً على هذا التحليل، نقوم بتصميم وتطوير وتنفيذ ميزات ووحدات مخصصة لتلبية احتياجاتك المحددة، تليها اختبارات شاملة وتدريب المستخدمين.'
+                  : 'We follow a structured approach that begins with understanding your business needs through consultation. Then we perform gap analysis between standard Odoo capabilities and your requirements. Based on this analysis, we design, develop, and implement custom features and modules to address your specific needs, followed by thorough testing and user training.'}
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">How do we get started with our Odoo customization project?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Getting started is simple. Contact us for an initial consultation where we'll discuss your business requirements and objectives. Our team will evaluate your needs and provide recommendations, followed by a customization proposal and implementation plan. Once approved, we'll proceed with development and deployment according to the agreed timeline.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto w-1' : 'right-auto w-1'} bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'كيف نبدأ بمشروع تخصيص أودو الخاص بنا؟' 
+                  : 'How do we get started with our Odoo customization project?'}
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'البدء أمر بسيط. اتصل بنا للحصول على استشارة أولية حيث سنناقش متطلبات وأهداف عملك. سيقوم فريقنا بتقييم احتياجاتك وتقديم التوصيات، تليها اقتراح للتخصيص وخطة تنفيذ. بمجرد الموافقة عليها، سنواصل التطوير والنشر وفقًا للجدول الزمني المتفق عليه.'
+                  : 'Getting started is simple. Contact us for an initial consultation where we\'ll discuss your business requirements and objectives. Our team will evaluate your needs and provide recommendations, followed by a customization proposal and implementation plan. Once approved, we\'ll proceed with development and deployment according to the agreed timeline.'}
               </p>
             </div>
           </div>
@@ -408,42 +426,52 @@ export default function OdooCustomization() {
         </div>
         
         <div className="container mx-auto px-4 text-center relative z-10">
-          <h2 className="text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto">
-            Ready to transform your business with a customized Odoo solution?
+          <h2 className={`text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar'
+              ? 'هل أنت مستعد لتحويل عملك بحل أودو مخصص؟'
+              : 'Ready to transform your business with a customized Odoo solution?'
+            }
           </h2>
           
-          <p className="text-lg mb-10 max-w-2xl mx-auto">
-            Talk to our Odoo Customization experts and discover how we can help your business work more efficiently. Our team at Accurate is ready to develop the perfect custom Odoo solution for your organization.
+          <p className={`text-lg mb-10 max-w-2xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar'
+              ? 'تحدث إلى خبراء تخصيص أودو لدينا واكتشف كيف يمكننا مساعدة عملك على العمل بكفاءة أكبر. فريقنا في أكيوريت مستعد لتطوير حل أودو مخصص مثالي لمؤسستك.'
+              : 'Talk to our Odoo Customization experts and discover how we can help your business work more efficiently. Our team at Accurate is ready to develop the perfect custom Odoo solution for your organization.'
+            }
           </p>
           
-          <div className="flex flex-col sm:flex-row justify-center gap-4 items-center">
+          <div className={`flex flex-col sm:flex-row justify-center gap-4 items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
             <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
-              <Link href="/contact">Get Started</Link>
+              <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                {language === 'ar' ? 'ابدأ الآن' : 'Get Started'}
+              </Link>
             </Button>
             
             <Button asChild size="lg" variant="ghost" className="rounded-full border-2 border-white text-white hover:bg-white/10">
-              <Link href="/services">Explore Other Services</Link>
+              <Link href={language === 'ar' ? '/ar/services' : '/services'}>
+                {language === 'ar' ? 'استكشاف الخدمات الأخرى' : 'Explore Other Services'}
+              </Link>
             </Button>
           </div>
           
           <div className="mt-12 flex flex-wrap justify-center gap-8">
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>Certified Odoo Experts</span>
+              <span>{language === 'ar' ? 'خبراء أودو معتمدون' : 'Certified Odoo Experts'}</span>
             </div>
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>Custom Development</span>
+              <span>{language === 'ar' ? 'تطوير مخصص' : 'Custom Development'}</span>
             </div>
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>Local Saudi Arabia Support</span>
+              <span>{language === 'ar' ? 'دعم محلي في المملكة العربية السعودية' : 'Local Saudi Arabia Support'}</span>
             </div>
           </div>
         </div>
