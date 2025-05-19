@@ -179,16 +179,21 @@ export default function OdooMigration() {
             {/* Step 2 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M9 9H15M9 12H15M9 15H12M17 3H7C5.89543 3 5 3.89543 5 5V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V5C19 3.89543 18.1046 3 17 3Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">2. Data Mapping</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٢. تعيين البيانات' : '2. Data Mapping'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Meticulous mapping of your legacy data fields to corresponding Odoo structures, ensuring all critical information is properly transferred and formatted correctly.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'رسم خريطة دقيقة لحقول بياناتك القديمة إلى هياكل أودو المقابلة، مما يضمن نقل جميع المعلومات الحيوية بشكل صحيح وتنسيقها بالشكل المناسب.'
+                    : 'Meticulous mapping of your legacy data fields to corresponding Odoo structures, ensuring all critical information is properly transferred and formatted correctly.'
+                  }
                 </p>
               </div>
             </div>
@@ -196,7 +201,7 @@ export default function OdooMigration() {
             {/* Step 3 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M21 7.35304L21 16.647C21 16.8649 20.8819 17.0656 20.6914 17.1715L12.2914 21.8381C12.1102 21.9388 11.8898 21.9388 11.7086 21.8381L3.30861 17.1715C3.11814 17.0656 3 16.8649 3 16.647L2.99998 7.35304C2.99998 7.13514 3.11812 6.93437 3.3086 6.82855L11.7086 2.16188C11.8898 2.06121 12.1102 2.06121 12.2914 2.16188L20.6914 6.82855C20.8818 6.93437 21 7.13514 21 7.35304Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
@@ -204,10 +209,15 @@ export default function OdooMigration() {
                       <path d="M12 21L12 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">3. Test Migration</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٣. الترحيل التجريبي' : '3. Test Migration'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  We perform a test migration to identify and resolve any potential issues before proceeding with the actual data transfer, minimizing risk to your business operations.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نقوم بإجراء ترحيل تجريبي لتحديد ومعالجة أي مشاكل محتملة قبل المضي قدمًا في عملية نقل البيانات الفعلية، مما يقلل المخاطر على عمليات عملك.'
+                    : 'We perform a test migration to identify and resolve any potential issues before proceeding with the actual data transfer, minimizing risk to your business operations.'
+                  }
                 </p>
               </div>
             </div>
@@ -215,16 +225,21 @@ export default function OdooMigration() {
             {/* Step 4 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">4. Full Migration</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٤. الترحيل الكامل' : '4. Full Migration'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Once testing is complete, we execute the full data migration according to the established plan, with careful monitoring to ensure data integrity throughout the process.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'بمجرد اكتمال الاختبار، نقوم بتنفيذ ترحيل البيانات الكامل وفقًا للخطة المحددة، مع مراقبة دقيقة لضمان سلامة البيانات طوال العملية.'
+                    : 'Once testing is complete, we execute the full data migration according to the established plan, with careful monitoring to ensure data integrity throughout the process.'
+                  }
                 </p>
               </div>
             </div>
@@ -232,16 +247,21 @@ export default function OdooMigration() {
             {/* Step 5 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M9 11L12 14L22 4M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">5. Validation</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٥. التحقق' : '5. Validation'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Comprehensive verification procedures to confirm that all data has been correctly migrated and is functioning properly in the new Odoo environment.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'إجراءات تحقق شاملة للتأكد من أن جميع البيانات قد تم ترحيلها بشكل صحيح وتعمل بشكل سليم في بيئة أودو الجديدة.'
+                    : 'Comprehensive verification procedures to confirm that all data has been correctly migrated and is functioning properly in the new Odoo environment.'
+                  }
                 </p>
               </div>
             </div>
@@ -249,16 +269,21 @@ export default function OdooMigration() {
             {/* Step 6 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M12 16V12M12 8H12.01M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">6. Post-Migration Support</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٦. دعم ما بعد الترحيل' : '6. Post-Migration Support'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Ongoing assistance and training to help your team adapt to the new system and address any issues that may arise during the transition period.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'مساعدة وتدريب مستمر لمساعدة فريقك على التكيف مع النظام الجديد ومعالجة أي مشكلات قد تنشأ خلال فترة الانتقال.'
+                    : 'Ongoing assistance and training to help your team adapt to the new system and address any issues that may arise during the transition period.'
+                  }
                 </p>
               </div>
             </div>
@@ -266,16 +291,21 @@ export default function OdooMigration() {
             {/* Step 7 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M17 7L15 20L12 17L9 20L7 7M22 10H2M22 7H2" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">7. Documentation</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٧. التوثيق' : '7. Documentation'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Detailed documentation of the migration process, data mappings, and any custom configurations to serve as a reference for future system updates or expansions.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'توثيق مفصل لعملية الترحيل، وتعيينات البيانات، وأي تكوينات مخصصة لتكون بمثابة مرجع لتحديثات أو توسيعات النظام المستقبلية.'
+                    : 'Detailed documentation of the migration process, data mappings, and any custom configurations to serve as a reference for future system updates or expansions.'
+                  }
                 </p>
               </div>
             </div>
@@ -283,16 +313,21 @@ export default function OdooMigration() {
             {/* Step 8 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M13 10V3L4 14H11V21L20 10H13Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">8. Performance Optimization</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٨. تحسين الأداء' : '8. Performance Optimization'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Fine-tuning of the Odoo system based on your specific data patterns and usage requirements to ensure optimal performance and user experience.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'ضبط نظام أودو بناءً على أنماط البيانات الخاصة بك ومتطلبات الاستخدام لضمان الأداء الأمثل وتجربة المستخدم.'
+                    : 'Fine-tuning of the Odoo system based on your specific data patterns and usage requirements to ensure optimal performance and user experience.'
+                  }
                 </p>
               </div>
             </div>
