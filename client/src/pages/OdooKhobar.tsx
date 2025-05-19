@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   ArrowRight, 
   CheckCircle2,
@@ -22,6 +23,7 @@ import {
 } from "lucide-react";
 
 export default function OdooKhobar() {
+  const { language } = useLanguage();
   const consultationServices = [
     {
       id: 1,
@@ -174,19 +176,38 @@ export default function OdooKhobar() {
   return (
     <>
       <SEO
-        title="Odoo Consultation in Al Khobar | Expert Odoo Services | Accurate"
-        description="Expert Odoo consultation services in Al Khobar. Our local consultants provide tailored ERP solutions for oil & gas, manufacturing, and retail businesses in the Eastern Province."
-        keywords={[
-          "Odoo consultation Al Khobar", 
-          "Odoo consultants Eastern Province", 
-          "ERP Al Khobar", 
-          "Oil & gas ERP solutions", 
-          "Manufacturing ERP Al Khobar", 
-          "Odoo partner Saudi Arabia", 
-          "Business process optimization", 
-          "ZATCA compliant ERP",
-          "Odoo Eastern Province"
-        ]}
+        title={language === 'ar' 
+          ? "استشارات أودو في الخبر | خدمات أودو المتخصصة | أكيوريت"
+          : "Odoo Consultation in Al Khobar | Expert Odoo Services | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات استشارات أودو المتخصصة في الخبر. يقدم مستشارونا المحليون حلول تخطيط موارد المؤسسات المخصصة لشركات النفط والغاز والتصنيع والتجزئة في المنطقة الشرقية."
+          : "Expert Odoo consultation services in Al Khobar. Our local consultants provide tailored ERP solutions for oil & gas, manufacturing, and retail businesses in the Eastern Province."
+        }
+        keywords={language === 'ar'
+          ? [
+              "استشارات أودو الخبر",
+              "استشاريو أودو المنطقة الشرقية",
+              "تخطيط موارد المؤسسات الخبر",
+              "حلول تخطيط موارد المؤسسات للنفط والغاز",
+              "تخطيط موارد المؤسسات للتصنيع الخبر",
+              "شريك أودو المملكة العربية السعودية",
+              "تحسين عمليات الأعمال",
+              "تخطيط موارد المؤسسات متوافق مع هيئة الزكاة والضريبة والجمارك",
+              "أودو المنطقة الشرقية"
+            ]
+          : [
+              "Odoo consultation Al Khobar", 
+              "Odoo consultants Eastern Province", 
+              "ERP Al Khobar", 
+              "Oil & gas ERP solutions", 
+              "Manufacturing ERP Al Khobar", 
+              "Odoo partner Saudi Arabia", 
+              "Business process optimization", 
+              "ZATCA compliant ERP",
+              "Odoo Eastern Province"
+            ]
+        }
         ogType="website"
       />
       <main className="overflow-hidden">
@@ -198,17 +219,27 @@ export default function OdooKhobar() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Consultation in Al Khobar
+                {language === 'ar' 
+                  ? "استشارات أودو في الخبر"
+                  : "Odoo Consultation in Al Khobar"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                Expert Odoo ERP consultation services customized for businesses in Al Khobar and the Eastern Province. Our local consultants provide strategic guidance to optimize your operations with tailored Odoo solutions.
+                {language === 'ar'
+                  ? "خدمات استشارات أودو لتخطيط موارد المؤسسات المتخصصة مخصصة للشركات في الخبر والمنطقة الشرقية. يقدم مستشارونا المحليون توجيهات استراتيجية لتحسين عملياتك من خلال حلول أودو المصممة خصيصًا."
+                  : "Expert Odoo ERP consultation services customized for businesses in Al Khobar and the Eastern Province. Our local consultants provide strategic guidance to optimize your operations with tailored Odoo solutions."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/services">Explore Our Services</Link>
+                  <Link href={language === 'ar' ? "/ar/services" : "/services"}>
+                    {language === 'ar' ? "استكشاف خدماتنا" : "Explore Our Services"}
+                  </Link>
                 </Button>
               </div>
             </div>

@@ -265,17 +265,27 @@ export default function OdooNairyah() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Consultation in Nairyah
+                {language === 'ar' 
+                  ? "استشارات أودو في نعيرية"
+                  : "Odoo Consultation in Nairyah"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                Streamline Your Business with Professional Odoo Consultation in Nairyah. Accurate, an official Odoo Silver Partner, delivers expert guidance for optimizing your business processes with customized Odoo ERP solutions tailored to the unique needs of your Nairyah business.
+                {language === 'ar'
+                  ? "قم بتبسيط أعمالك مع استشارات أودو المهنية في نعيرية. توفر أكيوريت، شريك أودو الفضي الرسمي، توجيهات خبيرة لتحسين عمليات عملك من خلال حلول أودو المخصصة لتخطيط موارد المؤسسات والمصممة خصيصًا لتلبية احتياجات عملك الفريدة في نعيرية."
+                  : "Streamline Your Business with Professional Odoo Consultation in Nairyah. Accurate, an official Odoo Silver Partner, delivers expert guidance for optimizing your business processes with customized Odoo ERP solutions tailored to the unique needs of your Nairyah business."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/services">Explore Our Services</Link>
+                  <Link href={language === 'ar' ? "/ar/services" : "/services"}>
+                    {language === 'ar' ? "استكشاف خدماتنا" : "Explore Our Services"}
+                  </Link>
                 </Button>
               </div>
             </div>
