@@ -340,35 +340,54 @@ export default function OdooMigration() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
             <div>
-              <h2 className="text-3xl font-black text-gray-900 mb-6 tracking-tight">
-                Ensuring Data Security During Migration
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 tracking-tight ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'ضمان أمن البيانات أثناء الترحيل'
+                  : 'Ensuring Data Security During Migration'
+                }
               </h2>
-              <p className="text-gray-700 mb-4">
-                At Accurate, we prioritize the security and integrity of your business data throughout the migration process. Our comprehensive approach to data protection ensures that your valuable information remains safe during the transition to Odoo.
+              <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'في أكيوريت، نعطي الأولوية لأمن وسلامة بيانات عملك طوال عملية الترحيل. يضمن نهجنا الشامل لحماية البيانات بقاء معلوماتك القيمة آمنة أثناء الانتقال إلى أودو.'
+                  : 'At Accurate, we prioritize the security and integrity of your business data throughout the migration process. Our comprehensive approach to data protection ensures that your valuable information remains safe during the transition to Odoo.'
+                }
               </p>
-              <p className="text-gray-700 mb-6">
-                We implement industry-leading security measures to safeguard your data against unauthorized access, corruption, or loss during migration. Our experienced team follows strict protocols to maintain data integrity and confidentiality at every step.
+              <p className={`text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'نقوم بتنفيذ إجراءات أمنية رائدة في الصناعة لحماية بياناتك من الوصول غير المصرح به أو التلف أو الفقدان أثناء الترحيل. يتبع فريقنا المتمرس بروتوكولات صارمة للحفاظ على سلامة البيانات وسريتها في كل خطوة.'
+                  : 'We implement industry-leading security measures to safeguard your data against unauthorized access, corruption, or loss during migration. Our experienced team follows strict protocols to maintain data integrity and confidentiality at every step.'
+                }
               </p>
               <div className="space-y-3">
-                <div className="flex items-center">
-                  <CheckIcon className="h-5 w-5 text-primary mr-3" />
-                  <span className="text-gray-700">Secure data transfer protocols</span>
+                <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                  <span className="text-gray-700">
+                    {language === 'ar' ? 'بروتوكولات نقل البيانات الآمنة' : 'Secure data transfer protocols'}
+                  </span>
                 </div>
-                <div className="flex items-center">
-                  <CheckIcon className="h-5 w-5 text-primary mr-3" />
-                  <span className="text-gray-700">Encryption of sensitive information</span>
+                <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                  <span className="text-gray-700">
+                    {language === 'ar' ? 'تشفير المعلومات الحساسة' : 'Encryption of sensitive information'}
+                  </span>
                 </div>
-                <div className="flex items-center">
-                  <CheckIcon className="h-5 w-5 text-primary mr-3" />
-                  <span className="text-gray-700">Regular backups throughout the process</span>
+                <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                  <span className="text-gray-700">
+                    {language === 'ar' ? 'نسخ احتياطية منتظمة طوال العملية' : 'Regular backups throughout the process'}
+                  </span>
                 </div>
-                <div className="flex items-center">
-                  <CheckIcon className="h-5 w-5 text-primary mr-3" />
-                  <span className="text-gray-700">Role-based access controls</span>
+                <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                  <span className="text-gray-700">
+                    {language === 'ar' ? 'ضوابط الوصول المستندة إلى الأدوار' : 'Role-based access controls'}
+                  </span>
                 </div>
-                <div className="flex items-center">
-                  <CheckIcon className="h-5 w-5 text-primary mr-3" />
-                  <span className="text-gray-700">Comprehensive audit trails</span>
+                <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                  <span className="text-gray-700">
+                    {language === 'ar' ? 'سجلات تدقيق شاملة' : 'Comprehensive audit trails'}
+                  </span>
                 </div>
               </div>
             </div>
@@ -379,11 +398,15 @@ export default function OdooMigration() {
                     <ShieldIcon className="h-10 w-10 text-primary" />
                   </div>
                 </div>
-                <h3 className="text-xl font-black mb-4 text-center text-gray-900">Our Security Commitments</h3>
+                <h3 className="text-xl font-black mb-4 text-center text-gray-900">
+                  {language === 'ar' ? 'التزاماتنا الأمنية' : 'Our Security Commitments'}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-3 shrink-0" />
-                    <span className="text-gray-700">Strict confidentiality agreements protecting your business data</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                    <span className="text-gray-700">
+                      {language === 'ar' ? 'اتفاقيات سرية صارمة تحمي بيانات عملك' : 'Strict confidentiality agreements protecting your business data'}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-3 shrink-0" />
