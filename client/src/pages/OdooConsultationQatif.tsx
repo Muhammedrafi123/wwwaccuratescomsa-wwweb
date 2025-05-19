@@ -20,7 +20,7 @@ import { Link } from "wouter";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { TranslatedText } from "@/components/shared/TranslatedText";
+import { TranslatedText } from "@/components/shared/TranslationComponents";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooConsultationQatif() {

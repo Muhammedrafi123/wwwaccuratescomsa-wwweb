@@ -21,7 +21,7 @@ import { Link } from "wouter";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { TranslatedText } from "@/components/shared/TranslatedText";
+import { TranslatedText } from "@/components/shared/TranslationComponents";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooConsultationDhahran() {
@@ -191,13 +191,13 @@ export default function OdooConsultationDhahran() {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black mb-6">
-                <WithTranslation
+                <TranslatedText
                   en="Odoo Consultation Services in Dhahran"
                   ar="خدمات استشارات أودو في الظهران"
                 />
               </h1>
               <p className="text-lg md:text-xl mb-8 leading-relaxed">
-                <WithTranslation
+                <TranslatedText
                   en="Expert Odoo ERP consultation customized for Dhahran's oil & gas companies, corporate entities, and research institutions. Our certified consultants deliver strategic ERP solutions that enhance operational efficiency and drive business growth."
                   ar="استشارات متخصصة في نظام أودو لإدارة موارد المؤسسات مصممة خصيصًا لشركات النفط والغاز والكيانات المؤسسية ومؤسسات البحث في الظهران. يقدم مستشارونا المعتمدون حلول تخطيط موارد المؤسسات الاستراتيجية التي تعزز الكفاءة التشغيلية وتدفع نمو الأعمال."
                 />
@@ -205,7 +205,7 @@ export default function OdooConsultationDhahran() {
               <div className="flex flex-col sm:flex-row justify-center gap-4 mt-8">
                 <Button asChild size="lg" className="text-base">
                   <Link href="/contact">
-                    <WithTranslation
+                    <TranslatedText
                       en="Schedule a Consultation"
                       ar="جدولة استشارة"
                     />
@@ -213,7 +213,7 @@ export default function OdooConsultationDhahran() {
                 </Button>
                 <Button asChild size="lg" variant="outline" className="bg-white bg-opacity-20 text-white border-white text-base">
                   <Link href="/services/odoo-implementation">
-                    <WithTranslation
+                    <TranslatedText
                       en="Our Implementation Process"
                       ar="عملية التنفيذ لدينا"
                     />
@@ -229,19 +229,19 @@ export default function OdooConsultationDhahran() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <Badge className="mb-4 text-sm font-medium px-4 py-1">
-                <WithTranslation
+                <TranslatedText
                   en="SPECIALIZED FOR DHAHRAN"
                   ar="متخصص للظهران"
                 />
               </Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
-                <WithTranslation
+                <TranslatedText
                   en="Our Consultation Services"
                   ar="خدمات الاستشارات لدينا"
                 />
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                <WithTranslation
+                <TranslatedText
                   en="Comprehensive Odoo consultation services designed specifically for the strategic business hub of Dhahran."
                   ar="خدمات استشارات أودو الشاملة المصممة خصيصًا لمركز الأعمال الاستراتيجي في الظهران."
                 />
@@ -277,19 +277,19 @@ export default function OdooConsultationDhahran() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <Badge className="mb-4 text-sm font-medium px-4 py-1">
-                <WithTranslation
+                <TranslatedText
                   en="OUR APPROACH"
                   ar="نهجنا"
                 />
               </Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
-                <WithTranslation
+                <TranslatedText
                   en="The Consultation Process"
                   ar="عملية الاستشارة"
                 />
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                <WithTranslation
+                <TranslatedText
                   en="Our structured methodology ensures we deliver strategic, actionable insights for your Dhahran enterprise."
                   ar="تضمن منهجيتنا المنظمة تقديم رؤى استراتيجية وقابلة للتنفيذ لمؤسستك في الظهران."
                 />
