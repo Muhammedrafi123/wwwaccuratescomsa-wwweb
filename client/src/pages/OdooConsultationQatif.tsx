@@ -22,6 +22,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { TranslatedText } from "@/components/shared/TranslationComponents";
 import { useLanguage } from "@/contexts/LanguageContext";
+import Breadcrumbs from "@/components/shared/Breadcrumbs";
 
 export default function OdooConsultationQatif() {
   const { language } = useLanguage();
@@ -185,6 +186,28 @@ export default function OdooConsultationQatif() {
       />
 
       <main className="overflow-hidden">
+        {/* Breadcrumb Navigation */}
+        <div className="bg-gray-50 py-4">
+          <div className="container mx-auto">
+            <Breadcrumbs 
+              items={[
+                { 
+                  name: <TranslatedText en="Services" ar="الخدمات" />, 
+                  href: "/services" 
+                },
+                { 
+                  name: <TranslatedText en="Odoo Consultation" ar="استشارات أودو" />, 
+                  href: "/services/odoo-consultation" 
+                },
+                { 
+                  name: <TranslatedText en="Qatif" ar="القطيف" />, 
+                  href: "/odoo-consultation-in-qatif" 
+                }
+              ]} 
+            />
+          </div>
+        </div>
+        
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white py-16 md:py-24">
           <div className="container mx-auto px-4">
