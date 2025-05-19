@@ -74,10 +74,10 @@ function Router() {
           <Route path="/services/odoo-migration" component={OdooMigration} />
           <Route path="/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/services/odoo-integration" component={OdooIntegration} />
+          <Route path="/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
+          <Route path="/services/zatca-e-invoicing" component={ZatcaInvoicing} />
           <Route path="/solutions" component={Solutions} />
           <Route path="/solutions/manufacturing" component={Manufacturing} />
-          <Route path="/solutions/aramco-ariba-integration" component={AramcoAribaIntegration} />
-          <Route path="/solutions/zatca-e-invoicing" component={ZatcaInvoicing} />
           <Route path="/solutions/finance-management" component={FinanceManagement} />
           <Route path="/solutions/hrms-management" component={HrmsManagement} />
           <Route path="/solutions/fleet-management" component={FleetManagement} />
@@ -124,10 +124,10 @@ function Router() {
           <Route path="/ar/services/odoo-migration" component={OdooMigration} />
           <Route path="/ar/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/ar/services/odoo-integration" component={OdooIntegration} />
+          <Route path="/ar/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
+          <Route path="/ar/services/zatca-e-invoicing" component={ZatcaInvoicing} />
           <Route path="/ar/solutions" component={Solutions} />
           <Route path="/ar/solutions/manufacturing" component={Manufacturing} />
-          <Route path="/ar/solutions/aramco-ariba-integration" component={AramcoAribaIntegration} />
-          <Route path="/ar/solutions/zatca-e-invoicing" component={ZatcaInvoicing} />
           <Route path="/ar/solutions/finance-management" component={FinanceManagement} />
           <Route path="/ar/solutions/hrms-management" component={HrmsManagement} />
           <Route path="/ar/solutions/fleet-management" component={FleetManagement} />
