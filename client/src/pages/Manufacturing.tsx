@@ -154,11 +154,16 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: "Bill of Material Management",
+      title: language === 'ar' ? "إدارة قائمة المواد" : "Bill of Material Management",
       icon: <Box className="h-6 w-6 text-primary" />,
       image: "attached_assets/image_1747667783322.png",
-      description: "Flexible and powerful BOM system",
-      benefits: [
+      description: language === 'ar' ? "نظام مرن وقوي لقائمة المواد" : "Flexible and powerful BOM system",
+      benefits: language === 'ar' ? [
+        "دعم لقوائم المواد متعددة المستويات",
+        "قوائم مواد قابلة للتكوين والتنويع",
+        "التحكم بالإصدار وسجل المراجعة",
+        "حساب التكلفة وتحليلها"
+      ] : [
         "Support for multi-level BOMs",
         "Configurable and variant BOMs",
         "Version control and revision history",
@@ -166,11 +171,16 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: "Production Analysis Chart",
+      title: language === 'ar' ? "مخطط تحليل الإنتاج" : "Production Analysis Chart",
       icon: <LineChart className="h-6 w-6 text-primary" />,
       image: "attached_assets/image_1747667783322.png",
-      description: "Advanced analytics for manufacturing performance",
-      benefits: [
+      description: language === 'ar' ? "تحليلات متقدمة لأداء التصنيع" : "Advanced analytics for manufacturing performance",
+      benefits: language === 'ar' ? [
+        "تتبع كفاءة وإنتاجية الإنتاج",
+        "مقارنة الإنتاج المخطط مقابل الفعلي",
+        "تحديد الاختناقات والقيود",
+        "اتجاهات الأداء على مر الزمن"
+      ] : [
         "Track production efficiency and output",
         "Compare planned vs actual production",
         "Identify bottlenecks and constraints",
@@ -178,11 +188,16 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: "Scrap Orders Overview",
+      title: language === 'ar' ? "نظرة عامة على أوامر التالف" : "Scrap Orders Overview",
       icon: <Settings className="h-6 w-6 text-primary" />,
       image: "attached_assets/image_1747667783322.png",
-      description: "Comprehensive scrap management system",
-      benefits: [
+      description: language === 'ar' ? "نظام شامل لإدارة التالف" : "Comprehensive scrap management system",
+      benefits: language === 'ar' ? [
+        "تتبع وتوثيق المواد التالفة",
+        "تحليل أسباب تكوّن التالف",
+        "تنفيذ الإجراءات التصحيحية",
+        "حساب تكاليف وتأثير التالف"
+      ] : [
         "Track and document scrap materials",
         "Analyze causes of scrap generation",
         "Implement corrective actions",
@@ -190,11 +205,16 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: "Work Orders Overview",
+      title: language === 'ar' ? "نظرة عامة على أوامر العمل" : "Work Orders Overview",
       icon: <Clipboard className="h-6 w-6 text-primary" />,
       image: "attached_assets/image_1747667783322.png",
-      description: "Detailed work order management",
-      benefits: [
+      description: language === 'ar' ? "إدارة مفصلة لأوامر العمل" : "Detailed work order management",
+      benefits: language === 'ar' ? [
+        "تعليمات العمل خطوة بخطوة",
+        "تتبع الوقت للعمليات",
+        "تكامل فحص الجودة",
+        "تخصيص الموارد والمواد"
+      ] : [
         "Step-by-step work instructions",
         "Time tracking for operations",
         "Quality check integration",
@@ -202,11 +222,16 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: "Multi-Order Operations",
+      title: language === 'ar' ? "عمليات متعددة الأوامر" : "Multi-Order Operations",
       icon: <Settings className="h-6 w-6 text-primary" />,
       image: "attached_assets/image_1747667783322.png",
-      description: "Efficiently handle complex manufacturing operations",
-      benefits: [
+      description: language === 'ar' ? "التعامل بكفاءة مع عمليات التصنيع المعقدة" : "Efficiently handle complex manufacturing operations",
+      benefits: language === 'ar' ? [
+        "معالجة مجموعات من الأوامر المتعددة",
+        "تجميع العمليات المتشابهة",
+        "تحسين استخدام الآلات",
+        "تقليل أوقات الإعداد بين الأوامر"
+      ] : [
         "Batch process multiple orders",
         "Group similar operations",
         "Optimize machine utilization",
@@ -343,7 +368,7 @@ export default function Manufacturing() {
           <div className="container mx-auto px-4">
             {features.map((feature, index) => (
               <div key={index} className="mb-16 last:mb-0">
-                <div className="flex flex-col md:flex-row items-start gap-8">
+                <div className={`flex flex-col md:flex-row items-start gap-8 ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
                   <div className="md:w-1/2">
                     <div className="bg-white rounded-lg shadow-md overflow-hidden">
                       <div className="p-1 bg-primary/10">
@@ -364,18 +389,22 @@ export default function Manufacturing() {
                   </div>
                   
                   <div className="md:w-1/2">
-                    <div className="flex items-center mb-4">
-                      <div className="mr-3">
+                    <div className={`flex items-center mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <div className={language === 'ar' ? 'ml-3' : 'mr-3'}>
                         {feature.icon}
                       </div>
-                      <h3 className="text-2xl font-black text-[#000000]">{feature.title}</h3>
+                      <h3 className={`text-2xl font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                        {feature.title}
+                      </h3>
                     </div>
-                    <p className="text-gray-700 mb-6">{feature.description}</p>
+                    <p className={`text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {feature.description}
+                    </p>
                     <ul className="space-y-3">
                       {feature.benefits.map((benefit, idx) => (
-                        <li key={idx} className="flex items-start">
-                          <Check className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                          <span>{benefit}</span>
+                        <li key={idx} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          <Check className={`w-5 h-5 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} mt-0.5 flex-shrink-0`} />
+                          <span className={language === 'ar' ? 'text-right' : ''}>{benefit}</span>
                         </li>
                       ))}
                     </ul>
