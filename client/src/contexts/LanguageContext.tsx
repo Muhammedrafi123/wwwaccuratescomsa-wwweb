@@ -336,8 +336,17 @@ const translations: Record<Language, Record<string, string>> = {
 };
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  // Try to get the language from localStorage or default to English
+  // Detect language from URL path and localStorage
   const [language, setLanguageState] = useState<Language>(() => {
+    // Check if URL path starts with /ar for Arabic
+    const isArabicPath = window.location.pathname.startsWith('/ar');
+    
+    // If URL explicitly indicates language, use that
+    if (isArabicPath) {
+      return 'ar';
+    }
+    
+    // Otherwise fallback to localStorage or default English
     const savedLanguage = localStorage.getItem('language') as Language;
     return savedLanguage === 'ar' ? 'ar' : 'en';
   });

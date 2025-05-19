@@ -63,6 +63,7 @@ function Router() {
       <Header />
       <div className="flex-grow">
         <Switch>
+          {/* English Routes */}
           <Route path="/" component={Home} />
           <Route path="/about" component={About} />
           <Route path="/services" component={Services} />
@@ -111,6 +112,56 @@ function Router() {
           <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
           <Route path="/blog/odoo-implementation-guide" component={BlogPost} />
           <Route path="/blog/zatca-compliance-odoo" component={BlogPost} />
+          
+          {/* Arabic Routes */}
+          <Route path="/ar" component={Home} />
+          <Route path="/ar/about" component={About} />
+          <Route path="/ar/services" component={Services} />
+          <Route path="/ar/services/odoo-consultation" component={OdooConsultation} />
+          <Route path="/ar/services/odoo-gap-analysis" component={OdooGapAnalysis} />
+          <Route path="/ar/services/odoo-customization" component={OdooCustomization} />
+          <Route path="/ar/services/odoo-implementation" component={OdooImplementation} />
+          <Route path="/ar/services/odoo-migration" component={OdooMigration} />
+          <Route path="/ar/services/odoo-training-support" component={OdooTrainingSupport} />
+          <Route path="/ar/services/odoo-integration" component={OdooIntegration} />
+          <Route path="/ar/solutions" component={Solutions} />
+          <Route path="/ar/solutions/manufacturing" component={Manufacturing} />
+          <Route path="/ar/solutions/aramco-ariba-integration" component={AramcoAribaIntegration} />
+          <Route path="/ar/solutions/zatca-e-invoicing" component={ZatcaInvoicing} />
+          <Route path="/ar/solutions/finance-management" component={FinanceManagement} />
+          <Route path="/ar/solutions/hrms-management" component={HrmsManagement} />
+          <Route path="/ar/solutions/fleet-management" component={FleetManagement} />
+          <Route path="/ar/solutions/plm-management" component={PlmManagement} />
+          <Route path="/ar/equipment-rental" component={EquipmentRental} />
+          <Route path="/ar/clients" component={Clients} />
+          <Route path="/ar/locations" component={Locations} />
+          <Route path="/ar/locations/odoo-riyadh" component={OdooRiyadh} />
+          <Route path="/ar/locations/odoo-nairyah" component={OdooNairyah} />
+          <Route path="/ar/locations/odoo-khobar" component={OdooKhobar} />
+          <Route path="/ar/locations/odoo-dammam" component={OdooDammam} />
+          <Route path="/ar/locations/odoo-jubail" component={OdooJubail} />
+          <Route path="/ar/locations/odoo-jeddah" component={OdooJeddah} />
+          <Route path="/ar/locations/odoo-ras-tanura" component={OdooRasTanura} />
+          <Route path="/ar/locations/odoo-hafuf" component={OdooHafuf} />
+          <Route path="/ar/implementations" component={Implementations} />
+          <Route path="/ar/implementations/odoo-implementation-nairyah" component={OdooImplementationNairyah} />
+          <Route path="/ar/implementations/odoo-implementation-al-ahsa" component={OdooImplementationAlAhsa} />
+          <Route path="/ar/implementations/odoo-implementation-jubail" component={OdooImplementationJubail} />
+          <Route path="/ar/implementations/odoo-implementation-dharan" component={OdooImplementationDharan} />
+          <Route path="/ar/implementations/odoo-implementation-dammam" component={OdooImplementationDammam} />
+          <Route path="/ar/contact" component={Contact} />
+          <Route path="/ar/blog" component={Blog} />
+          <Route path="/ar/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
+          <Route path="/ar/blog/inventory-valuation-odoo-14" component={InventoryValuationBlogPost} />
+          <Route path="/ar/blog/odoo-erp-implementation-costs" component={ImplementationCostsBlogPost} />
+          <Route path="/ar/blog/erp-implementation-approaches" component={ImplementationApproachesBlogPost} />
+          <Route path="/ar/blog/odoo-vs-erpnext-comparison" component={OdooVsErpnextBlogPost} />
+          <Route path="/ar/blog/odoo-project-example-guide" component={OdooProjectGuideBlogPost} />
+          <Route path="/ar/blog/choosing-odoo-partner-saudi-arabia" component={OdooPartnerBlogPost} />
+          <Route path="/ar/blog/odoo-implementation-services-saudi-arabia" component={OdooImplementationServicesBlogPost} />
+          <Route path="/ar/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
+          <Route path="/ar/blog/odoo-implementation-guide" component={BlogPost} />
+          <Route path="/ar/blog/zatca-compliance-odoo" component={BlogPost} />
           <Route component={NotFound} />
         </Switch>
       </div>

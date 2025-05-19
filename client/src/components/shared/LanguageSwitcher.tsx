@@ -1,5 +1,6 @@
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
+import { useLocation } from "wouter";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -40,6 +41,35 @@ const SaudiFlag = () => (
 
 export default function LanguageSwitcher() {
   const { language, setLanguage } = useLanguage();
+  const [location, navigate] = useLocation();
+
+  const handleLanguageChange = (newLanguage: 'en' | 'ar') => {
+    // First update the language in context
+    setLanguage(newLanguage);
+    
+    // Then navigate to the appropriate URL
+    let newPath = location;
+    
+    // If we're switching to Arabic
+    if (newLanguage === 'ar') {
+      // If we're already on an Arabic URL, don't do anything
+      if (location.startsWith('/ar')) {
+        return;
+      }
+      // Otherwise, add /ar prefix
+      newPath = `/ar${location === '/' ? '' : location}`;
+    } 
+    // If we're switching to English
+    else {
+      // If we're on an Arabic URL, remove the /ar prefix
+      if (location.startsWith('/ar')) {
+        newPath = location.substring(3) || '/';
+      }
+    }
+    
+    // Navigate to the new path
+    navigate(newPath);
+  };
 
   return (
     <DropdownMenu>
@@ -49,11 +79,11 @@ export default function LanguageSwitcher() {
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end">
-        <DropdownMenuItem onClick={() => setLanguage('en')} className="cursor-pointer">
+        <DropdownMenuItem onClick={() => handleLanguageChange('en')} className="cursor-pointer">
           <UKFlag />
           <span className="ml-2">English</span>
         </DropdownMenuItem>
-        <DropdownMenuItem onClick={() => setLanguage('ar')} className="cursor-pointer">
+        <DropdownMenuItem onClick={() => handleLanguageChange('ar')} className="cursor-pointer">
           <SaudiFlag />
           <span className="ml-2">العربية</span>
         </DropdownMenuItem>
