@@ -110,8 +110,11 @@ export default function OdooConsultation() {
       {/* Benefits Section */}
       <section id="benefits" className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Why Choose Our Odoo Consultation Services?
+          <h2 className={`text-3xl font-black text-center mb-12 text-gray-900 tracking-tight ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar' 
+              ? 'لماذا تختار خدمات استشارات أودو لدينا؟'
+              : 'Why Choose Our Odoo Consultation Services?'
+            }
           </h2>
           
           <div className="grid grid-cols-1 gap-8">
@@ -119,14 +122,22 @@ export default function OdooConsultation() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0">
                     <CheckIcon className="w-8 h-8 text-primary" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">1. Certified Odoo Consultant</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' 
+                        ? '١. استشاري أودو معتمد' 
+                        : '1. Certified Odoo Consultant'
+                      }
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Our team consists of Odoo specialists with years of experience. With extensive ERP implementations in various industries, we can provide the right guidance for your specific business needs.
+                      {language === 'ar'
+                        ? 'يتكون فريقنا من متخصصين في أودو ذوي سنوات من الخبرة. مع تطبيقات واسعة لنظام تخطيط موارد المؤسسات في مختلف الصناعات، يمكننا تقديم التوجيه المناسب لاحتياجات أعمالك المحددة.'
+                        : 'Our team consists of Odoo specialists with years of experience. With extensive ERP implementations in various industries, we can provide the right guidance for your specific business needs.'
+                      }
                     </p>
                   </div>
                 </div>
@@ -137,14 +148,22 @@ export default function OdooConsultation() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0">
                     <IntegrationsIcon className="w-8 h-8 text-primary" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">2. End-to-End Odoo Solutions</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' 
+                        ? '٢. حلول أودو المتكاملة' 
+                        : '2. End-to-End Odoo Solutions'
+                      }
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      We offer comprehensive solutions starting from requirements analysis to development, QA, training, support, and after-sales service. Our complete package approach ensures seamless implementation.
+                      {language === 'ar'
+                        ? 'نقدم حلولاً شاملة بدءًا من تحليل المتطلبات وصولاً إلى التطوير وضمان الجودة والتدريب والدعم وخدمة ما بعد البيع. يضمن نهجنا الشامل تنفيذًا سلسًا.'
+                        : 'We offer comprehensive solutions starting from requirements analysis to development, QA, training, support, and after-sales service. Our complete package approach ensures seamless implementation.'
+                      }
                     </p>
                   </div>
                 </div>
@@ -155,14 +174,22 @@ export default function OdooConsultation() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0">
                     <CustomizationIcon className="w-8 h-8 text-primary" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">3. Custom Odoo Development</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' 
+                        ? '٣. تطوير أودو المخصص' 
+                        : '3. Custom Odoo Development'
+                      }
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      When standard features don't meet your specific business needs, our developers can create custom modules to extend functionality and optimize your processes for maximum efficiency.
+                      {language === 'ar'
+                        ? "عندما لا تلبي الميزات القياسية احتياجات عملك المحددة، يمكن لمطورينا إنشاء وحدات مخصصة لتوسيع الوظائف وتحسين عملياتك لتحقيق أقصى قدر من الكفاءة."
+                        : "When standard features don't meet your specific business needs, our developers can create custom modules to extend functionality and optimize your processes for maximum efficiency."
+                      }
                     </p>
                   </div>
                 </div>
@@ -173,14 +200,22 @@ export default function OdooConsultation() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0">
                     <SupportIcon className="w-8 h-8 text-primary" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">4. Comprehensive Training</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' 
+                        ? '٤. تدريب شامل' 
+                        : '4. Comprehensive Training'
+                      }
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      We provide detailed training to your staff during and after deployment. Our comprehensive programs ensure your team can utilize Odoo effectively to maximize productivity and ROI.
+                      {language === 'ar'
+                        ? "نقدم تدريبًا مفصلًا لموظفيك أثناء وبعد التنفيذ. تضمن برامجنا الشاملة أن يتمكن فريقك من استخدام أودو بفعالية لزيادة الإنتاجية والعائد على الاستثمار."
+                        : "We provide detailed training to your staff during and after deployment. Our comprehensive programs ensure your team can utilize Odoo effectively to maximize productivity and ROI."
+                      }
                     </p>
                   </div>
                 </div>
