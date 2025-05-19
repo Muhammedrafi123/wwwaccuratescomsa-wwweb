@@ -2,6 +2,7 @@ import { useState } from "react";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   Link 
 } from "wouter";
@@ -40,6 +41,7 @@ import ImplementationCostsBlogBanner from "@/assets/svg/ImplementationCostsBlogB
 export default function ImplementationCostsBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = "Comprehensive Breakdown of Odoo ERP Implementation Costs";

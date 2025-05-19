@@ -2,6 +2,7 @@ import { useState } from "react";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   Link 
 } from "wouter";
@@ -43,6 +44,7 @@ import ImplementationApproachesComparisonChart from "@/assets/svg/Implementation
 export default function ImplementationApproachesBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = "ERP Implementation Approaches: Choosing the Best Strategy for Your Business";
@@ -73,20 +75,40 @@ export default function ImplementationApproachesBlogPost() {
   return (
     <>
       <SEO
-        title="ERP Implementation Approaches: Choosing the Best Strategy for Your Business"
-        description="Explore different ERP implementation strategies including big bang, phased, and hybrid approaches to determine which methodology best fits your organization's needs and capabilities."
-        keywords={[
-          "ERP implementation strategies", 
-          "Big bang implementation approach", 
-          "Phased ERP rollout", 
-          "Hybrid ERP implementation", 
-          "Parallel ERP implementation", 
-          "ERP deployment methodologies", 
-          "Odoo implementation strategy", 
-          "ERP rollout planning", 
-          "ERP strategy comparison",
-          "ERP implementation Saudi Arabia"
-        ]}
+        title={language === 'ar' 
+          ? "نهج تطبيق تخطيط موارد المؤسسات: اختيار أفضل استراتيجية لعملك"
+          : "ERP Implementation Approaches: Choosing the Best Strategy for Your Business"
+        }
+        description={language === 'ar'
+          ? "استكشف استراتيجيات مختلفة لتطبيق تخطيط موارد المؤسسات بما في ذلك نهج البيج بانج (الانتقال الكامل)، والمرحلي، والهجين لتحديد المنهجية التي تناسب احتياجات وقدرات مؤسستك بشكل أفضل."
+          : "Explore different ERP implementation strategies including big bang, phased, and hybrid approaches to determine which methodology best fits your organization's needs and capabilities."
+        }
+        keywords={language === 'ar'
+          ? [
+              "استراتيجيات تطبيق تخطيط موارد المؤسسات",
+              "نهج تطبيق البيج بانج",
+              "طرح تخطيط موارد المؤسسات المرحلي",
+              "تطبيق تخطيط موارد المؤسسات الهجين",
+              "تطبيق تخطيط موارد المؤسسات المتوازي",
+              "منهجيات نشر تخطيط موارد المؤسسات",
+              "استراتيجية تطبيق أودو",
+              "تخطيط طرح تخطيط موارد المؤسسات",
+              "مقارنة استراتيجية تخطيط موارد المؤسسات",
+              "تطبيق تخطيط موارد المؤسسات المملكة العربية السعودية"
+            ]
+          : [
+              "ERP implementation strategies", 
+              "Big bang implementation approach", 
+              "Phased ERP rollout", 
+              "Hybrid ERP implementation", 
+              "Parallel ERP implementation", 
+              "ERP deployment methodologies", 
+              "Odoo implementation strategy", 
+              "ERP rollout planning", 
+              "ERP strategy comparison",
+              "ERP implementation Saudi Arabia"
+            ]
+        }
         ogType="article"
       />
       <main className="pb-8">

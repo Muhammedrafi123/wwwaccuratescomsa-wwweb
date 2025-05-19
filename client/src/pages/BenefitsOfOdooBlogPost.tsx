@@ -63,19 +63,38 @@ export default function BenefitsOfOdooBlogPost() {
   return (
     <>
       <SEO
-        title="Benefits of Odoo ERP Implementation Services in Saudi Arabia"
-        description="Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia with localized solutions and expert support."
-        keywords={[
-          "Odoo benefits Saudi Arabia", 
-          "ERP implementation advantages", 
-          "Odoo Silver Partner KSA", 
-          "Business efficiency Odoo", 
-          "Saudi Arabia ERP solutions", 
-          "Odoo ROI Saudi businesses", 
-          "Streamline operations Odoo", 
-          "Saudi localized ERP", 
-          "Odoo implementation benefits"
-        ]}
+        title={language === 'ar' 
+          ? "فوائد خدمات تطبيق نظام أودو لتخطيط موارد المؤسسات في المملكة العربية السعودية"
+          : "Benefits of Odoo ERP Implementation Services in Saudi Arabia"
+        }
+        description={language === 'ar'
+          ? "اكتشف كيف يمكن لتطبيق نظام أودو لتخطيط موارد المؤسسات تحسين الكفاءة، وتبسيط العمليات، ودفع النمو للشركات في المملكة العربية السعودية مع حلول محلية ودعم خبير."
+          : "Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia with localized solutions and expert support."
+        }
+        keywords={language === 'ar'
+          ? [
+              "فوائد أودو المملكة العربية السعودية",
+              "مزايا تطبيق تخطيط موارد المؤسسات",
+              "شريك أودو الفضي المملكة العربية السعودية",
+              "كفاءة الأعمال أودو",
+              "حلول تخطيط موارد المؤسسات في السعودية",
+              "عائد الاستثمار لأودو للشركات السعودية",
+              "تبسيط العمليات أودو",
+              "تخطيط موارد المؤسسات المحلي السعودي",
+              "فوائد تطبيق أودو"
+            ]
+          : [
+              "Odoo benefits Saudi Arabia", 
+              "ERP implementation advantages", 
+              "Odoo Silver Partner KSA", 
+              "Business efficiency Odoo", 
+              "Saudi Arabia ERP solutions", 
+              "Odoo ROI Saudi businesses", 
+              "Streamline operations Odoo", 
+              "Saudi localized ERP", 
+              "Odoo implementation benefits"
+            ]
+        }
         ogType="article"
       />
       <main className="pb-8">
