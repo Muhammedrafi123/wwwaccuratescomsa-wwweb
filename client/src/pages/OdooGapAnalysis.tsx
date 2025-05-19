@@ -337,40 +337,64 @@ export default function OdooGapAnalysis() {
       {/* FAQ Section */}
       <section className="py-16">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Frequently Asked Questions
+          <h2 className={`text-3xl font-black text-center mb-12 text-gray-900 tracking-tight ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar' ? 'الأسئلة الشائعة' : 'Frequently Asked Questions'}
           </h2>
           
           <div className="max-w-3xl mx-auto space-y-6">
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">Why is Gap Analysis important before implementing Odoo?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                We conduct a thorough gap analysis to identify discrepancies between your existing business needs and Odoo's capabilities. This crucial step helps create a tailored implementation plan, reduces project risks, and ensures that the final solution aligns perfectly with your business objectives.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto w-1' : 'right-auto w-1'} bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'لماذا يعتبر تحليل الفجوة مهمًا قبل تنفيذ أودو؟' 
+                  : 'Why is Gap Analysis important before implementing Odoo?'}
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'نجري تحليلاً شاملاً للفجوة لتحديد التناقضات بين احتياجات عملك الحالية وقدرات أودو. تساعد هذه الخطوة الحاسمة في إنشاء خطة تنفيذ مخصصة، وتقليل مخاطر المشروع، وضمان أن الحل النهائي يتوافق تمامًا مع أهداف عملك.'
+                  : 'We conduct a thorough gap analysis to identify discrepancies between your existing business needs and Odoo\'s capabilities. This crucial step helps create a tailored implementation plan, reduces project risks, and ensures that the final solution aligns perfectly with your business objectives.'}
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">What are the benefits of performing Gap Analysis before customization?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                A comprehensive gap analysis helps optimize costs by identifying which Odoo standard features can be utilized versus what needs customization. It creates a clear roadmap for implementation, helps prioritize development efforts, and ensures that all critical business needs are addressed.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto w-1' : 'right-auto w-1'} bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'ما هي فوائد إجراء تحليل الفجوة قبل التخصيص؟' 
+                  : 'What are the benefits of performing Gap Analysis before customization?'}
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'يساعد تحليل الفجوة الشامل في تحسين التكاليف من خلال تحديد ميزات أودو القياسية التي يمكن استخدامها مقابل ما يحتاج إلى تخصيص. يخلق خارطة طريق واضحة للتنفيذ، ويساعد في تحديد أولويات جهود التطوير، ويضمن تلبية جميع احتياجات العمل الحرجة.'
+                  : 'A comprehensive gap analysis helps optimize costs by identifying which Odoo standard features can be utilized versus what needs customization. It creates a clear roadmap for implementation, helps prioritize development efforts, and ensures that all critical business needs are addressed.'}
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">Is Gap Analysis necessary if we have clear Odoo module needs?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Yes, even when you have identified specific modules, a gap analysis helps uncover interdependencies between modules, reveals potential workflow optimizations, and ensures that the selected modules will work together seamlessly to meet your business requirements without unexpected functionality gaps.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto w-1' : 'right-auto w-1'} bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'هل تحليل الفجوة ضروري إذا كانت لدينا احتياجات واضحة لوحدات أودو؟' 
+                  : 'Is Gap Analysis necessary if we have clear Odoo module needs?'}
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'نعم، حتى عندما تحدد وحدات معينة، يساعد تحليل الفجوة في الكشف عن الترابط بين الوحدات، ويكشف عن إمكانات تحسين سير العمل، ويضمن أن الوحدات المختارة ستعمل معًا بسلاسة لتلبية متطلبات عملك دون فجوات وظيفية غير متوقعة.'
+                  : 'Yes, even when you have identified specific modules, a gap analysis helps uncover interdependencies between modules, reveals potential workflow optimizations, and ensures that the selected modules will work together seamlessly to meet your business requirements without unexpected functionality gaps.'}
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">How much time will a Gap Analysis take?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                The duration depends on your organization's size and complexity. For small to medium businesses, a comprehensive gap analysis typically takes 2-4 weeks. For larger enterprises with complex processes, it may extend to 4-8 weeks. Our structured approach ensures efficient analysis without compromising thoroughness.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto w-1' : 'right-auto w-1'} bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'كم من الوقت سيستغرق تحليل الفجوة؟' 
+                  : 'How much time will a Gap Analysis take?'}
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'تعتمد المدة على حجم وتعقيد مؤسستك. بالنسبة للشركات الصغيرة والمتوسطة، يستغرق تحليل الفجوة الشامل عادة من 2 إلى 4 أسابيع. أما بالنسبة للمؤسسات الكبيرة ذات العمليات المعقدة، فقد تمتد إلى 4-8 أسابيع. يضمن نهجنا المنظم تحليلاً فعالاً دون المساس بالشمولية.'
+                  : 'The duration depends on your organization\'s size and complexity. For small to medium businesses, a comprehensive gap analysis typically takes 2-4 weeks. For larger enterprises with complex processes, it may extend to 4-8 weeks. Our structured approach ensures efficient analysis without compromising thoroughness.'}
               </p>
             </div>
           </div>
