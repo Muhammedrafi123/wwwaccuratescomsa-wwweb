@@ -65,19 +65,38 @@ export default function Contact() {
   return (
     <>
       <SEO
-        title="Contact Your Odoo Partner in Saudi Arabia"
-        description="Get in touch with Accurate Management System, your trusted Odoo Silver Partner serving 14+ regions across Saudi Arabia. Contact us for Odoo inquiries, support, or to schedule a consultation."
-        keywords={[
-          "Odoo Partner Saudi Arabia", 
-          "Odoo consultant contact", 
-          "Odoo support Saudi", 
-          "ZATCA e-invoicing contact", 
-          "Odoo ERP Riyadh", 
-          "Odoo ERP Dammam", 
-          "Odoo ERP Jeddah", 
-          "Arabic Odoo support", 
-          "Odoo implementation KSA"
-        ]}
+        title={language === 'ar' 
+          ? "تواصل مع شريك أودو في المملكة العربية السعودية"
+          : "Contact Your Odoo Partner in Saudi Arabia"
+        }
+        description={language === 'ar'
+          ? "تواصل مع أكيوريت لإدارة الأنظمة، شريك أودو الفضي الموثوق الذي يخدم أكثر من 14 منطقة في جميع أنحاء المملكة العربية السعودية. اتصل بنا للاستفسارات حول أودو، أو الدعم، أو لجدولة استشارة."
+          : "Get in touch with Accurate Management System, your trusted Odoo Silver Partner serving 14+ regions across Saudi Arabia. Contact us for Odoo inquiries, support, or to schedule a consultation."
+        }
+        keywords={language === 'ar'
+          ? [
+              "شريك أودو المملكة العربية السعودية",
+              "التواصل مع استشاري أودو",
+              "دعم أودو السعودية",
+              "التواصل لخدمات الفوترة الإلكترونية زاتكا",
+              "تخطيط موارد المؤسسات أودو الرياض",
+              "تخطيط موارد المؤسسات أودو الدمام",
+              "تخطيط موارد المؤسسات أودو جدة",
+              "دعم أودو باللغة العربية",
+              "تطبيق أودو المملكة العربية السعودية"
+            ]
+          : [
+              "Odoo Partner Saudi Arabia", 
+              "Odoo consultant contact", 
+              "Odoo support Saudi", 
+              "ZATCA e-invoicing contact", 
+              "Odoo ERP Riyadh", 
+              "Odoo ERP Dammam", 
+              "Odoo ERP Jeddah", 
+              "Arabic Odoo support", 
+              "Odoo implementation KSA"
+            ]
+        }
         ogType="website"
       />
       <main>
@@ -88,9 +107,17 @@ export default function Contact() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl font-black text-[#000000] mb-8">Odoo Implementation Partners in Saudi Arabia - Contact Us</h1>
+              <h1 className="text-4xl font-black text-[#000000] mb-8">
+                {language === 'ar' 
+                  ? "شركاء تطبيق أودو في المملكة العربية السعودية - اتصل بنا"
+                  : "Odoo Implementation Partners in Saudi Arabia - Contact Us"
+                }
+              </h1>
               <p className="text-lg mb-6">
-                We'd love to hear from you. As a Certified Odoo Silver Partner, our team of Odoo specialists is ready to discuss how we can help your business grow with tailored Odoo ERP solutions.
+                {language === 'ar'
+                  ? "نود أن نسمع منك. بصفتنا شريك أودو فضي معتمد، فإن فريقنا من متخصصي أودو مستعد لمناقشة كيف يمكننا مساعدة عملك على النمو من خلال حلول تخطيط موارد المؤسسات أودو المخصصة."
+                  : "We'd love to hear from you. As a Certified Odoo Silver Partner, our team of Odoo specialists is ready to discuss how we can help your business grow with tailored Odoo ERP solutions."
+                }
               </p>
               <div className="flex justify-center mb-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
@@ -130,7 +157,9 @@ export default function Contact() {
                       <Mail className="h-5 w-5 text-primary" />
                     </div>
                     <div>
-                      <h3 className="font-medium text-lg">Email Us</h3>
+                      <h3 className="font-medium text-lg">
+                        {language === 'ar' ? "راسلنا عبر البريد الإلكتروني" : "Email Us"}
+                      </h3>
                       <a href="mailto:info@accurates.com.sa" className="text-neutral-700 hover:text-primary transition-colors">info@accurates.com.sa</a>
                     </div>
                   </div>
@@ -140,14 +169,18 @@ export default function Contact() {
                       <Phone className="h-5 w-5 text-primary" />
                     </div>
                     <div>
-                      <h3 className="font-medium text-lg">Call Us</h3>
+                      <h3 className="font-medium text-lg">
+                        {language === 'ar' ? "اتصل بنا" : "Call Us"}
+                      </h3>
                       <a href="tel:+966536263303" className="text-neutral-700 hover:text-primary transition-colors">+966 53 626 3303</a>
                     </div>
                   </div>
                 </div>
 
                 <div className="mt-12">
-                  <h2 className="text-2xl font-black text-[#000000] mb-6">Working Hours</h2>
+                  <h2 className="text-2xl font-black text-[#000000] mb-6">
+                    {language === 'ar' ? "ساعات العمل" : "Working Hours"}
+                  </h2>
                   <ul className="space-y-3">
                     <li className="flex justify-between">
                       <span className="font-medium">Sunday - Thursday:</span>
