@@ -103,11 +103,16 @@ export default function Manufacturing() {
   // Define features
   const features = [
     {
-      title: "Operations Management Dashboard",
+      title: language === 'ar' ? "لوحة إدارة العمليات" : "Operations Management Dashboard",
       icon: <LayoutDashboard className="h-6 w-6 text-primary" />,
       image: "attached_assets/image_1747667783322.png",
-      description: "Comprehensive overview of all manufacturing operations",
-      benefits: [
+      description: language === 'ar' ? "نظرة شاملة لجميع عمليات التصنيع" : "Comprehensive overview of all manufacturing operations",
+      benefits: language === 'ar' ? [
+        "رؤية في الوقت الحقيقي لحالة الإنتاج",
+        "لوحات تحكم مخصصة لمختلف الأدوار",
+        "تتبع مؤشرات الأداء الرئيسية",
+        "وصول سريع إلى جميع وحدات التصنيع"
+      ] : [
         "Real-time visibility into production status",
         "Custom dashboards for different roles",
         "Track key performance indicators",
@@ -115,11 +120,16 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: "Work Centers",
+      title: language === 'ar' ? "مراكز العمل" : "Work Centers",
       icon: <Settings className="h-6 w-6 text-primary" />,
       image: "attached_assets/image_1747667783322.png",
-      description: "Define and manage production resources",
-      benefits: [
+      description: language === 'ar' ? "تعريف وإدارة موارد الإنتاج" : "Define and manage production resources",
+      benefits: language === 'ar' ? [
+        "تكوين السعة وساعات العمل",
+        "تتبع الكفاءة والاستخدام",
+        "جدولة أنشطة الصيانة",
+        "إدارة تكاليف مركز العمل بدقة"
+      ] : [
         "Configure capacity and working hours",
         "Track efficiency and utilization",
         "Schedule maintenance activities",
@@ -127,11 +137,16 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: "Manufacturing Orders",
+      title: language === 'ar' ? "أوامر التصنيع" : "Manufacturing Orders",
       icon: <ClipboardCheck className="h-6 w-6 text-primary" />,
       image: "attached_assets/image_1747667783322.png",
-      description: "Streamlined production order management",
-      benefits: [
+      description: language === 'ar' ? "إدارة مبسطة لأوامر الإنتاج" : "Streamlined production order management",
+      benefits: language === 'ar' ? [
+        "إنشاء وجدولة أوامر التصنيع",
+        "تتبع تقدم الإنتاج في الوقت الحقيقي",
+        "حجز المكونات التلقائي",
+        "تحليل التباين وإعداد التقارير"
+      ] : [
         "Create and schedule manufacturing orders",
         "Track production progress in real-time",
         "Automatic component reservation",
