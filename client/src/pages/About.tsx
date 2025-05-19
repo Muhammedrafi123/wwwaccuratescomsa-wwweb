@@ -240,6 +240,40 @@ export default function About() {
             </p>
           </div>
         </section>
+
+        {/* CTA Section */}
+        <section className="py-16 bg-gradient-to-r from-primary/10 to-purple-100">
+          <div className="container mx-auto px-4">
+            <div className={`max-w-3xl mx-auto text-center ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className="text-3xl font-black text-[#000000] mb-6">
+                {language === 'ar' 
+                  ? "هل أنت جاهز لتحويل عملك مع أودو؟" 
+                  : "Ready to Transform Your Business with Odoo?"
+                }
+              </h2>
+              <p className="text-lg mb-8">
+                {language === 'ar'
+                  ? "تواصل مع شريك أودو الفضي المعتمد الخاص بك في المملكة العربية السعودية. نحن نقدم استشارات مجانية لمساعدتك في البدء في رحلة التحول الرقمي الخاصة بك."
+                  : "Connect with your certified Odoo Silver Partner in Saudi Arabia. We offer free consultations to help you get started on your digital transformation journey."
+                }
+              </p>
+              <div className="flex flex-wrap justify-center gap-4">
+                <a 
+                  href={`${language === 'ar' ? '/ar' : ''}/contact`}
+                  className="bg-primary hover:bg-primary/90 text-white font-bold py-3 px-8 rounded-full transition duration-300"
+                >
+                  {language === 'ar' ? "تواصل معنا" : "Contact Us"}
+                </a>
+                <a 
+                  href={`${language === 'ar' ? '/ar' : ''}/services/odoo-consultation`}
+                  className="bg-white border border-primary text-primary hover:bg-primary/5 font-bold py-3 px-8 rounded-full transition duration-300"
+                >
+                  {language === 'ar' ? "طلب استشارة مجانية" : "Request Free Consultation"}
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
     </>
   );

@@ -10,39 +10,57 @@ import {
   ClockIcon,
   SettingsIcon
 } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooIntegration() {
+  const { language } = useLanguage();
   return (
     <>
       <SEO 
-        title="Odoo Integration Services in Saudi Arabia | Accurate"
-        description="Expert Odoo integration services in Saudi Arabia. Connect your Odoo ERP with third-party applications and systems for streamlined business operations."
+        title={language === 'ar' 
+          ? "خدمات تكامل أودو في المملكة العربية السعودية | أكيوريت"
+          : "Odoo Integration Services in Saudi Arabia | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات تكامل أودو متخصصة في المملكة العربية السعودية. قم بربط نظام أودو لتخطيط موارد المؤسسات الخاص بك مع تطبيقات وأنظمة الطرف الثالث لتبسيط عمليات الأعمال."
+          : "Expert Odoo integration services in Saudi Arabia. Connect your Odoo ERP with third-party applications and systems for streamlined business operations."
+        }
         keywords={["Odoo Integration", "Third-Party Integration", "API Integration", "ERP Connection", "Odoo Saudi Arabia"]}
       />
       
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
         <div className="container mx-auto px-4 py-16 md:py-24">
-          <div className="flex flex-col md:flex-row md:justify-between md:items-center">
-            <div className="md:w-1/2 mb-10 md:mb-0">
+          <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'md:order-2' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                CERTIFIED ODOO SILVER PARTNER
+                {language === 'ar' ? "شريك أودو الفضي المعتمد" : "CERTIFIED ODOO SILVER PARTNER"}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                Odoo Integration
+                {language === 'ar' ? "تكامل أودو" : "Odoo Integration"}
               </h1>
-              <p className="text-lg mb-6 max-w-xl">
-                Connect your Odoo ERP with third-party applications and systems for seamless data flow and optimized business processes.
+              <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? "ربط نظام أودو لتخطيط موارد المؤسسات الخاص بك مع تطبيقات وأنظمة الطرف الثالث لتدفق بيانات سلس وعمليات أعمال محسنة."
+                  : "Connect your Odoo ERP with third-party applications and systems for seamless data flow and optimized business processes."
+                }
               </p>
             </div>
-            <div className="md:w-1/2 flex justify-center">
+            <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'md:order-1' : ''}`}>
               <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                <h3 className="text-xl font-bold mb-3">Third-Party Odoo Integration Services</h3>
-                <p className="mb-6">
-                  Unlock the full potential of your business by seamlessly integrating Odoo with your existing third-party applications and platforms. Our expert team creates efficient connections between Odoo and the software you already rely on, improving your business processes and enhancing productivity across your organization.
+                <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "خدمات تكامل أودو مع أنظمة الطرف الثالث" : "Third-Party Odoo Integration Services"}
+                </h3>
+                <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? "أطلق العنان للإمكانات الكاملة لعملك من خلال دمج أودو بسلاسة مع تطبيقات ومنصات الطرف الثالث الحالية. يقوم فريقنا المتخصص بإنشاء اتصالات فعالة بين أودو والبرامج التي تعتمد عليها بالفعل، مما يحسن عمليات أعمالك ويعزز الإنتاجية في جميع أنحاء مؤسستك."
+                    : "Unlock the full potential of your business by seamlessly integrating Odoo with your existing third-party applications and platforms. Our expert team creates efficient connections between Odoo and the software you already rely on, improving your business processes and enhancing productivity across your organization."
+                  }
                 </p>
                 <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                  <Link href="/contact">Request Integration</Link>
+                  <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
+                    {language === 'ar' ? "طلب تكامل" : "Request Integration"}
+                  </Link>
                 </Button>
               </div>
             </div>
@@ -54,10 +72,16 @@ export default function OdooIntegration() {
       <section id="benefits" className="py-16">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center mb-4 text-gray-900 tracking-tight">
-            Key Benefits of <span className="text-primary">Odoo Third-Party Integration</span>
+            {language === 'ar' 
+              ? <>الفوائد الرئيسية <span className="text-primary">لتكامل أودو مع أنظمة الطرف الثالث</span></>
+              : <>Key Benefits of <span className="text-primary">Odoo Third-Party Integration</span></>
+            }
           </h2>
-          <p className="text-center text-gray-700 mb-12 max-w-3xl mx-auto">
-            Integrating your Odoo ERP with other business systems creates a unified ecosystem that enhances efficiency and drives growth.
+          <p className={`text-center text-gray-700 mb-12 max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar'
+              ? "دمج نظام أودو لتخطيط موارد المؤسسات مع أنظمة الأعمال الأخرى ينشئ نظامًا بيئيًا موحدًا يعزز الكفاءة ويدفع النمو."
+              : "Integrating your Odoo ERP with other business systems creates a unified ecosystem that enhances efficiency and drives growth."
+            }
           </p>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -65,14 +89,19 @@ export default function OdooIntegration() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <ArrowRightLeftIcon className="h-7 w-7" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Streamlined Operations</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? "تبسيط العمليات" : "Streamlined Operations"}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Centralize all data transfers between different business applications automatically. No need for manual operations and reduced data entry, eliminating errors and saving valuable time.
+                      {language === 'ar'
+                        ? "قم بمركزة جميع عمليات نقل البيانات بين تطبيقات الأعمال المختلفة تلقائيًا. لا حاجة للعمليات اليدوية وتقليل إدخال البيانات، مما يقضي على الأخطاء ويوفر وقتًا ثمينًا."
+                        : "Centralize all data transfers between different business applications automatically. No need for manual operations and reduced data entry, eliminating errors and saving valuable time."
+                      }
                     </p>
                   </div>
                 </div>
@@ -83,14 +112,19 @@ export default function OdooIntegration() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <CogIcon className="h-7 w-7" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Automated Workflows</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? "سير العمل الآلي" : "Automated Workflows"}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Automate repetitive tasks and processes, significantly reducing manual effort. Create custom triggers and conditions, improving efficiency, accuracy, and productivity across your organization.
+                      {language === 'ar'
+                        ? "قم بأتمتة المهام والعمليات المتكررة، مما يقلل بشكل كبير من الجهد اليدوي. قم بإنشاء مشغلات وشروط مخصصة، مما يحسن الكفاءة والدقة والإنتاجية في جميع أنحاء مؤسستك."
+                        : "Automate repetitive tasks and processes, significantly reducing manual effort. Create custom triggers and conditions, improving efficiency, accuracy, and productivity across your organization."
+                      }
                     </p>
                   </div>
                 </div>
@@ -178,7 +212,7 @@ export default function OdooIntegration() {
       <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Our Integration Services
+            {language === 'ar' ? "خدمات التكامل لدينا" : "Our Integration Services"}
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
