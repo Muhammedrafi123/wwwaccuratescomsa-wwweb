@@ -137,21 +137,135 @@ export default function Services() {
           </div>
         </section>
 
-        <section className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-black text-[#000000] mb-8">Specialized Odoo Services for Saudi Arabia</h2>
-            <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-              <div className="bg-white p-8 rounded-xl shadow-md">
-                <h3 className="text-xl font-black text-[#000000] mb-4">ZATCA-Compliant E-Invoicing</h3>
-                <p>
-                  Our Odoo solutions are fully compliant with the Zakat, Tax and Customs Authority (ZATCA) requirements for e-invoicing in Saudi Arabia. We implement proper QR codes, electronic signatures, and XML validation to ensure your business meets all regulatory requirements.
-                </p>
+        <section id="zatca" className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-[#000000] mb-8 text-center">Specialized Odoo Services for Saudi Arabia</h2>
+            <div className="flex flex-col lg:flex-row gap-12">
+              <div className="lg:w-1/3">
+                <div className="bg-white p-8 rounded-xl shadow-md flex flex-col items-center justify-center h-full">
+                  <div className="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                    <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M20 10V7C20 5.89543 19.1046 5 18 5H6C4.89543 5 4 5.89543 4 7V10M20 10V19C20 20.1046 19.1046 21 18 21H6C4.89543 21 4 20.1046 4 19V10M20 10H4M8 3V7M16 3V7" 
+                        stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                      <rect x="6" y="12" width="12" height="6" rx="1" stroke="currentColor" strokeWidth="2" />
+                      <path d="M10 15H14" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                    </svg>
+                  </div>
+                  <h3 className="text-xl font-black text-[#000000] mb-2 text-center">ZATCA E-Invoicing</h3>
+                  <p className="text-center text-gray-600">Fully compliant electronic invoicing solution that meets all ZATCA requirements</p>
+                </div>
               </div>
-              <div className="bg-white p-8 rounded-xl shadow-md">
-                <h3 className="text-xl font-black text-[#000000] mb-4">Aramco Ariba Integration</h3>
-                <p>
-                  We provide specialized integration services for connecting your Odoo ERP with Aramco's Ariba platform, ensuring seamless business transactions and process automation with one of Saudi Arabia's largest companies.
+              <div className="lg:w-2/3">
+                <h3 className="text-2xl font-black text-[#000000] mb-6">ZATCA-Compliant E-Invoicing Solution</h3>
+                <p className="text-lg mb-6">
+                  Ensure your business meets all regulatory requirements with our Odoo-based ZATCA e-Invoicing solution. Built by Certified Odoo Silver Partners, our solution is fully compliant with Phase II of ZATCA regulations, designed to simplify your invoicing process and ensure seamless tax compliance for businesses across Saudi Arabia.
                 </p>
+                
+                <h4 className="text-xl font-black text-[#000000] mb-4">Key Features:</h4>
+                <ul className="space-y-4 mb-8">
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h5 className="font-black">Seamless Integration</h5>
+                      <p>Integrate seamlessly with your existing ERP or POS systems, reducing disruption and ensuring quick adoption.</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h5 className="font-black">QR Code Generation</h5>
+                      <p>Automatically generate compliant QR codes for all your invoices as required by ZATCA regulations.</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h5 className="font-black">XML Invoice Compliance</h5>
+                      <p>Generate and store XML format invoices that fully comply with ZATCA technical specifications.</p>
+                    </div>
+                  </li>
+                </ul>
+                <div className="mt-4">
+                  <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
+                    <Link href="/solutions/zatca-e-invoicing">Learn More</Link>
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="aramco-ariba" className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="flex flex-col lg:flex-row gap-12">
+              <div className="lg:w-2/3">
+                <h3 className="text-2xl font-black text-[#000000] mb-6">Aramco Ariba Integration Solution</h3>
+                <p className="text-lg mb-6">
+                  Streamline your vendor relationship with Saudi Aramco through our specialized Odoo-Ariba integration solution. Our experts help businesses seamlessly connect their Odoo ERP system with Aramco's Ariba platform, automating data exchange and improving procurement processes.
+                </p>
+                
+                <h4 className="text-xl font-black text-[#000000] mb-4">Key Benefits:</h4>
+                <ul className="space-y-4 mb-8">
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h5 className="font-black">Automated Data Synchronization</h5>
+                      <p>Eliminate manual data entry by automating the synchronization between your Odoo system and Aramco's Ariba platform.</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h5 className="font-black">Streamlined Procurement</h5>
+                      <p>Improve procurement efficiency with automated purchase orders, invoices, and payment processing between systems.</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h5 className="font-black">Custom Workflow Support</h5>
+                      <p>Custom workflows tailored to align with Aramco's processes, including approvals and document management.</p>
+                    </div>
+                  </li>
+                </ul>
+                <div className="mt-4">
+                  <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
+                    <Link href="/solutions/aramco-ariba-integration">Learn More</Link>
+                  </Button>
+                </div>
+              </div>
+              <div className="lg:w-1/3 flex items-center justify-center">
+                <div className="bg-gray-50 p-8 rounded-xl shadow-md">
+                  <svg className="w-52 h-auto mx-auto text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M2 12H22" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    <path d="M12 2C14.5013 4.73835 15.9228 8.29203 16 12C15.9228 15.708 14.5013 19.2616 12 22C9.49872 19.2616 8.07725 15.708 8 12C8.07725 8.29203 9.49872 4.73835 12 2V2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                  </svg>
+                </div>
               </div>
             </div>
           </div>
