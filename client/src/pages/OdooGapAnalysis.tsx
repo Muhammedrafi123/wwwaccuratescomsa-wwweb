@@ -247,16 +247,20 @@ export default function OdooGapAnalysis() {
             {/* Step 3 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M9 9H15M9 13H15M9 17H12M8 3H16C16.93 3 17.395 3 17.7765 3.10222C18.8117 3.37962 19.6204 4.18827 19.8978 5.22354C20 5.60504 20 6.07003 20 7V17C20 17.93 20 18.395 19.8978 18.7765C19.6204 19.8117 18.8117 20.6204 17.7765 20.8978C17.395 21 16.93 21 16 21H8C7.07003 21 6.60504 21 6.22354 20.8978C5.18827 20.6204 4.37962 19.8117 4.10222 18.7765C4 18.395 4 17.93 4 17V7C4 6.07003 4 5.60504 4.10222 5.22354C4.37962 4.18827 5.18827 3.37962 6.22354 3.10222C6.60504 3 7.07003 3 8 3Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">3. Identify Gaps</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٣. تحديد الفجوات' : '3. Identify Gaps'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Compare current processes to Odoo's built-in capabilities and identify areas requiring customization or integration.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' 
+                    ? 'مقارنة العمليات الحالية بقدرات أودو المدمجة وتحديد المجالات التي تتطلب التخصيص أو التكامل.'
+                    : 'Compare current processes to Odoo\'s built-in capabilities and identify areas requiring customization or integration.'}
                 </p>
               </div>
             </div>
@@ -264,7 +268,7 @@ export default function OdooGapAnalysis() {
             {/* Step 4 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M11 8L13 8M11 12L13 12M11 16L13 16M7 8H7.01M7 12H7.01M7 16H7.01M5 21H19C20.1046 21 21 20.1046 21 19V5C21 3.89543 20.1046 3 19 3H5C3.89543 3 3 3.89543 3 5V19C3 20.1046 3.89543 21 5 21Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
@@ -273,10 +277,14 @@ export default function OdooGapAnalysis() {
                       <path d="M7 16V16.01" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">4. Prioritize Needs</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٤. تحديد الأولويات' : '4. Prioritize Needs'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Rank gaps based on impact, feasibility, and cost to determine implementation priorities.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' 
+                    ? 'ترتيب الفجوات بناءً على التأثير وقابلية التنفيذ والتكلفة لتحديد أولويات التنفيذ.'
+                    : 'Rank gaps based on impact, feasibility, and cost to determine implementation priorities.'}
                 </p>
               </div>
             </div>
@@ -284,16 +292,20 @@ export default function OdooGapAnalysis() {
             {/* Step 5 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M12 19V13M12 13L15 16M12 13L9 16M5 5H19M5 5C3.89543 5 3 5.89543 3 7V17C3 18.1046 3.89543 19 5 19H19C20.1046 19 21 18.1046 21 17V7C21 5.89543 20.1046 5 19 5H5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">5. Propose Solutions</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٥. اقتراح الحلول' : '5. Propose Solutions'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Develop detailed recommendations for customization, integration, or bridge gaps using standard Odoo modules.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' 
+                    ? 'تطوير توصيات مفصلة للتخصيص أو التكامل أو سد الفجوات باستخدام وحدات أودو القياسية.'
+                    : 'Develop detailed recommendations for customization, integration, or bridge gaps using standard Odoo modules.'}
                 </p>
               </div>
             </div>
@@ -301,16 +313,20 @@ export default function OdooGapAnalysis() {
             {/* Step 6 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M9 12L11 14L15 10M12 3L4.5 10.5L4.5 20.5L19.5 20.5L19.5 10.5L12 3Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">6. Document Findings</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٦. توثيق النتائج' : '6. Document Findings'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Create a gap analysis report as a blueprint for future implementation and track progress.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' 
+                    ? 'إنشاء تقرير تحليل الفجوة كمخطط للتنفيذ المستقبلي وتتبع التقدم.'
+                    : 'Create a gap analysis report as a blueprint for future implementation and track progress.'}
                 </p>
               </div>
             </div>
