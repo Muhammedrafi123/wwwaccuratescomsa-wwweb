@@ -19,28 +19,38 @@ import {
 } from "lucide-react";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function FleetManagement() {
+  const { language } = useLanguage();
   // Define key features
   const features = [
     {
-      title: "Vehicle Overview",
-      description: "Comprehensive vehicle information management and tracking",
+      title: language === 'ar' ? "نظرة عامة على المركبات" : "Vehicle Overview",
+      description: language === 'ar' 
+        ? "إدارة وتتبع شاملين لمعلومات المركبات"
+        : "Comprehensive vehicle information management and tracking",
       icon: <Car className="h-5 w-5" />
     },
     {
-      title: "Service Records",
-      description: "Track maintenance history, repairs, and upcoming service needs",
+      title: language === 'ar' ? "سجلات الخدمة" : "Service Records",
+      description: language === 'ar'
+        ? "تتبع تاريخ الصيانة والإصلاحات واحتياجات الخدمة القادمة"
+        : "Track maintenance history, repairs, and upcoming service needs",
       icon: <Wrench className="h-5 w-5" />
     },
     {
-      title: "Fuel Monitoring",
-      description: "Monitor and analyze fuel consumption and efficiency",
+      title: language === 'ar' ? "مراقبة الوقود" : "Fuel Monitoring",
+      description: language === 'ar'
+        ? "مراقبة وتحليل استهلاك الوقود وكفاءته"
+        : "Monitor and analyze fuel consumption and efficiency",
       icon: <TrendingUp className="h-5 w-5" />
     },
     {
-      title: "Odometer Readings",
-      description: "Automated tracking of vehicle mileage and usage patterns",
+      title: language === 'ar' ? "قراءات عداد المسافات" : "Odometer Readings",
+      description: language === 'ar'
+        ? "تتبع آلي لمسافة المركبة وأنماط الاستخدام"
+        : "Automated tracking of vehicle mileage and usage patterns",
       icon: <BarChart2 className="h-5 w-5" />
     },
     {
