@@ -2,39 +2,58 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { SEO } from "@/components/shared/SEO";
 import { CheckIcon } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooGapAnalysis() {
+  const { language } = useLanguage();
+  
   return (
     <>
       <SEO 
-        title="Odoo Gap Analysis | Accurate - Certified Odoo Partner"
-        description="Identify the gaps between your business requirements and Odoo's capabilities with our comprehensive gap analysis service."
+        title={language === 'ar' 
+          ? "تحليل الفجوة أودو | أكيوريت - شريك أودو معتمد" 
+          : "Odoo Gap Analysis | Accurate - Certified Odoo Partner"
+        }
+        description={language === 'ar'
+          ? "تحديد الفجوات بين متطلبات عملك وإمكانيات أودو من خلال خدمة تحليل الفجوة الشاملة الخاصة بنا."
+          : "Identify the gaps between your business requirements and Odoo's capabilities with our comprehensive gap analysis service."
+        }
         keywords={["Odoo Gap Analysis", "ERP Requirements Analysis", "Business Process Evaluation", "Odoo Customization"]}
       />
       
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
         <div className="container mx-auto px-4 py-16 md:py-24">
-          <div className="flex flex-col md:flex-row md:justify-between md:items-center">
-            <div className="md:w-1/2 mb-10 md:mb-0">
+          <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+            <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                CERTIFIED ODOO SILVER PARTNER
+                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                Odoo Gap Analysis
+                {language === 'ar' ? 'تحليل الفجوة أودو' : 'Odoo Gap Analysis'}
               </h1>
-              <p className="text-lg mb-6 max-w-xl">
-                Align your business requirements with the right Odoo solutions through our detailed gap analysis and implementation planning.
+              <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>
+                {language === 'ar' 
+                  ? 'مواءمة متطلبات عملك مع حلول أودو المناسبة من خلال تحليل الفجوة المفصل وتخطيط التنفيذ الخاص بنا.'
+                  : 'Align your business requirements with the right Odoo solutions through our detailed gap analysis and implementation planning.'
+                }
               </p>
             </div>
-            <div className="md:w-1/2 flex justify-center">
+            <div className={`md:w-1/2 flex ${language === 'ar' ? 'justify-start' : 'justify-center'}`}>
               <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                <h3 className="text-xl font-bold mb-3">Bridging Business Needs and ERP Solutions</h3>
-                <p className="mb-6">
-                  Odoo Gap Analysis is the process of evaluating a business's current workflows and comparing them with Odoo's capabilities to identify discrepancies. This helps create an implementation strategy, reduce risks, and maximize the efficiency of your Odoo solution.
+                <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'سد الفجوة بين احتياجات العمل وحلول تخطيط موارد المؤسسات' : 'Bridging Business Needs and ERP Solutions'}
+                </h3>
+                <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? "تحليل الفجوة أودو هو عملية تقييم سير العمل الحالي للشركة ومقارنتها مع قدرات أودو لتحديد التناقضات. يساعد هذا في إنشاء استراتيجية تنفيذ، وتقليل المخاطر، وزيادة كفاءة حل أودو الخاص بك."
+                    : "Odoo Gap Analysis is the process of evaluating a business current workflows and comparing them with Odoo capabilities to identify discrepancies. This helps create an implementation strategy, reduce risks, and maximize the efficiency of your Odoo solution."
+                  }
                 </p>
                 <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                  <Link href="/contact">Request Gap Analysis</Link>
+                  <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                    {language === 'ar' ? 'طلب تحليل الفجوة' : 'Request Gap Analysis'}
+                  </Link>
                 </Button>
               </div>
             </div>
@@ -45,8 +64,8 @@ export default function OdooGapAnalysis() {
       {/* Key Elements Section */}
       <section className="py-16">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Key Elements of Odoo Gap Analysis
+          <h2 className={`text-3xl font-black text-center mb-12 text-gray-900 tracking-tight ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar' ? 'العناصر الرئيسية لتحليل الفجوة أودو' : 'Key Elements of Odoo Gap Analysis'}
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -54,14 +73,19 @@ export default function OdooGapAnalysis() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary font-bold text-xl">
-                    1
+                    {language === 'ar' ? '١' : '1'}
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Current Business Processes Evaluation</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? 'تقييم عمليات العمل الحالية' : 'Current Business Processes Evaluation'}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      An assessment of existing business processes, workflows, and systems is conducted to understand the current situation, challenges, and identify the foundation for comparison with Odoo's capabilities.
+                      {language === 'ar'
+                        ? "يتم إجراء تقييم للعمليات التجارية الحالية وسير العمل والأنظمة لفهم الوضع الحالي والتحديات وتحديد الأساس للمقارنة مع قدرات أودو."
+                        : "An assessment of existing business processes, workflows, and systems is conducted to understand the current situation, challenges, and identify the foundation for comparison with Odoo capabilities."
+                      }
                     </p>
                   </div>
                 </div>
