@@ -207,10 +207,15 @@ export default function ZatcaBlogPost() {
                 <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
-                <div>
+                <div className={language === 'ar' ? 'text-right' : ''}>
                   <h3 className="font-black text-lg">Mohammed Roshan</h3>
-                  <p className="text-gray-600 text-sm mb-1">Odoo Functional Consultant | Accurate Management Systems</p>
-                  <div className="flex items-center gap-3">
+                  <p className="text-gray-600 text-sm mb-1">
+                    {language === 'ar' 
+                      ? 'مستشار وظيفي أودو | أنظمة إدارة أكيوريت'
+                      : 'Odoo Functional Consultant | Accurate Management Systems'
+                    }
+                  </p>
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'justify-end' : ''}`}>
                     <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <Linkedin className="w-4 h-4" />
                     </a>
@@ -227,38 +232,60 @@ export default function ZatcaBlogPost() {
                 </div>
               </div>
               
-              <div className="flex justify-start mb-4">
+              <div className={`flex ${language === 'ar' ? 'justify-end' : 'justify-start'} mb-4`}>
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-black">Certified</span>
-                  <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-black">Silver Partner</span>
+                  {language === 'ar' ? (
+                    <>
+                      <span className="ml-1 font-black">شريك فضي</span>
+                      <span className="font-black text-xl mx-1">أودو</span>
+                      <span className="mr-1 font-black">معتمد</span>
+                    </>
+                  ) : (
+                    <>
+                      <span className="mr-1 font-black">Certified</span>
+                      <span className="font-black text-xl mx-1">Odoo</span>
+                      <span className="ml-1 font-black">Silver Partner</span>
+                    </>
+                  )}
                 </div>
               </div>
               
               {/* Table of Contents */}
               <Card className="mb-8">
                 <CardContent className="p-6">
-                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
-                  <ul className="space-y-2 text-gray-700">
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#introduction" className="hover:text-primary transition-colors">What is ZATCA E-Invoicing?</a>
+                  <h3 className={`font-black text-lg mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'جدول المحتويات' : 'Table of Contents'}
+                  </h3>
+                  <ul className={`space-y-2 text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'} text-primary`} />
+                      <a href="#introduction" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'ما هي الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك؟' : 'What is ZATCA E-Invoicing?'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#requirements" className="hover:text-primary transition-colors">ZATCA Compliance Requirements</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'} text-primary`} />
+                      <a href="#requirements" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'متطلبات الامتثال لهيئة الزكاة والضريبة والجمارك' : 'ZATCA Compliance Requirements'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#phases" className="hover:text-primary transition-colors">E-Invoicing Implementation Phases</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'} text-primary`} />
+                      <a href="#phases" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'مراحل تنفيذ الفوترة الإلكترونية' : 'E-Invoicing Implementation Phases'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#odoo-implementation" className="hover:text-primary transition-colors">Implementing ZATCA E-Invoicing in Odoo</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'} text-primary`} />
+                      <a href="#odoo-implementation" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'تنفيذ الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو' : 'Implementing ZATCA E-Invoicing in Odoo'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#challenges" className="hover:text-primary transition-colors">Common Challenges and Solutions</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'} text-primary`} />
+                      <a href="#challenges" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'التحديات الشائعة والحلول' : 'Common Challenges and Solutions'}
+                      </a>
                     </li>
                     <li className="flex items-center">
                       <ChevronRight className="w-4 h-4 mr-2 text-primary" />
