@@ -383,12 +383,51 @@ export default function Services() {
               </div>
               <div className="lg:w-1/3 flex items-center justify-center">
                 <div className="bg-gray-50 p-8 rounded-xl shadow-md">
-                  <svg className="w-52 h-auto mx-auto text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M2 12H22" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    <path d="M12 2C14.5013 4.73835 15.9228 8.29203 16 12C15.9228 15.708 14.5013 19.2616 12 22C9.49872 19.2616 8.07725 15.708 8 12C8.07725 8.29203 9.49872 4.73835 12 2V2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
+                  <div className="relative">
+                    <img 
+                      src="attached_assets/ZAMIL PROMECH.png" 
+                      alt="Aramco Ariba Integration" 
+                      className="w-52 h-auto mx-auto" 
+                    />
+                    <div className={`absolute inset-0 flex items-center justify-center ${language === 'ar' ? 'rtl' : ''}`}>
+                      <div className="bg-white/70 px-4 py-2 rounded-lg text-sm font-bold">
+                        {language === 'ar' ? "تكامل أريبا" : "Ariba Integration"}
+                      </div>
+                    </div>
+                  </div>
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CTA Section */}
+        <section className="py-16 bg-gradient-to-r from-primary/10 to-purple-100">
+          <div className="container mx-auto px-4">
+            <div className={`max-w-3xl mx-auto text-center ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className="text-3xl font-black text-[#000000] mb-6">
+                {language === 'ar' 
+                  ? "جاهز لتحويل عملك مع أودو؟" 
+                  : "Ready to Transform Your Business with Odoo?"
+                }
+              </h2>
+              <p className="text-lg mb-8">
+                {language === 'ar'
+                  ? "نحن هنا لمساعدتك في كل خطوة على الطريق. تواصل مع خبراء أودو المعتمدين لدينا للحصول على استشارة مجانية."
+                  : "We're here to help you every step of the way. Connect with our certified Odoo experts for a free consultation."
+                }
+              </p>
+              <div className="flex flex-wrap justify-center gap-4">
+                <Button asChild size="lg" className="rounded-full">
+                  <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
+                    {language === 'ar' ? "تواصل معنا" : "Contact Us"}
+                  </Link>
+                </Button>
+                <Button asChild variant="outline" size="lg" className="rounded-full">
+                  <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-consultation`}>
+                    {language === 'ar' ? "طلب استشارة مجانية" : "Request Free Consultation"}
+                  </Link>
+                </Button>
               </div>
             </div>
           </div>
