@@ -173,9 +173,9 @@ export default function Solutions() {
                     <p className="text-gray-600 mb-4">
                       {solution.description}
                     </p>
-                    <div className="flex items-center text-primary font-medium">
-                      <span>Learn more</span>
-                      <ArrowRight className="ml-2 h-4 w-4" />
+                    <div className={`flex items-center text-primary font-medium ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <span>{language === 'ar' ? 'اعرف المزيد' : 'Learn more'}</span>
+                      <ArrowRight className={`${language === 'ar' ? 'mr-2 rotate-180' : 'ml-2'} h-4 w-4`} />
                     </div>
                   </div>
                 </Link>
@@ -188,18 +188,25 @@ export default function Solutions() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-3xl font-black text-[#000000] mb-6">Ready to Transform Your Business?</h2>
+              <h2 className="text-3xl font-black text-[#000000] mb-6">
+                {language === 'ar' ? 'هل أنت مستعد لتحويل عملك؟' : 'Ready to Transform Your Business?'}
+              </h2>
               <p className="text-lg mb-8">
-                Let our certified Odoo experts help you implement the right solution for your business needs. 
-                With over 12+ years of experience serving 14+ regions across Saudi Arabia, we deliver tailored 
-                solutions that drive efficiency and growth.
+                {language === 'ar'
+                  ? 'دع خبراء أودو المعتمدين لدينا يساعدونك في تنفيذ الحل المناسب لاحتياجات عملك. مع أكثر من 12+ عامًا من الخبرة في خدمة 14+ منطقة في جميع أنحاء المملكة العربية السعودية، نقدم حلولًا مخصصة تدفع الكفاءة والنمو.'
+                  : 'Let our certified Odoo experts help you implement the right solution for your business needs. With over 12+ years of experience serving 14+ regions across Saudi Arabia, we deliver tailored solutions that drive efficiency and growth.'
+                }
               </p>
-              <div className="flex flex-col sm:flex-row justify-center gap-4">
+              <div className={`flex flex-col sm:flex-row justify-center gap-4 ${language === 'ar' ? 'sm:flex-row-reverse' : ''}`}>
                 <Button asChild size="lg" className="rounded-full">
-                  <Link href="/contact">Schedule a Demo</Link>
+                  <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                    {language === 'ar' ? 'جدولة عرض توضيحي' : 'Schedule a Demo'}
+                  </Link>
                 </Button>
                 <Button asChild size="lg" variant="outline" className="rounded-full">
-                  <Link href="/services/odoo-consultation">Get a Consultation</Link>
+                  <Link href={language === 'ar' ? '/ar/services/odoo-consultation' : '/services/odoo-consultation'}>
+                    {language === 'ar' ? 'احصل على استشارة' : 'Get a Consultation'}
+                  </Link>
                 </Button>
               </div>
             </div>
