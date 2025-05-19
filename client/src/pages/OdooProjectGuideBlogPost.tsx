@@ -69,20 +69,40 @@ export default function OdooProjectGuideBlogPost() {
   return (
     <>
       <SEO
-        title="Odoo Project Example: A Step-by-Step Guide with Odoo 17"
-        description="Learn how to implement an Odoo 17 project with this practical step-by-step guide, including a retail business implementation example and project management best practices."
-        keywords={[
-          "Odoo 17 project example", 
-          "Odoo implementation steps", 
-          "Odoo retail business setup", 
-          "Odoo project management", 
-          "Odoo 17 tutorial", 
-          "Implementing Odoo ERP", 
-          "Odoo project case study", 
-          "Odoo step-by-step guide", 
-          "Odoo project benefits",
-          "Odoo implementation Saudi Arabia"
-        ]}
+        title={language === 'ar' 
+          ? "مثال على مشروع أودو: دليل خطوة بخطوة مع أودو 17"
+          : "Odoo Project Example: A Step-by-Step Guide with Odoo 17"
+        }
+        description={language === 'ar'
+          ? "تعلم كيفية تنفيذ مشروع أودو 17 مع هذا الدليل العملي خطوة بخطوة، بما في ذلك مثال على تنفيذ أعمال البيع بالتجزئة وأفضل ممارسات إدارة المشاريع."
+          : "Learn how to implement an Odoo 17 project with this practical step-by-step guide, including a retail business implementation example and project management best practices."
+        }
+        keywords={language === 'ar'
+          ? [
+              "مثال مشروع أودو 17",
+              "خطوات تنفيذ أودو",
+              "إعداد أعمال البيع بالتجزئة أودو",
+              "إدارة مشاريع أودو",
+              "دروس أودو 17",
+              "تنفيذ تخطيط موارد المؤسسات أودو",
+              "دراسة حالة مشروع أودو",
+              "دليل أودو خطوة بخطوة",
+              "فوائد مشروع أودو",
+              "تنفيذ أودو المملكة العربية السعودية"
+            ]
+          : [
+              "Odoo 17 project example", 
+              "Odoo implementation steps", 
+              "Odoo retail business setup", 
+              "Odoo project management", 
+              "Odoo 17 tutorial", 
+              "Implementing Odoo ERP", 
+              "Odoo project case study", 
+              "Odoo step-by-step guide", 
+              "Odoo project benefits",
+              "Odoo implementation Saudi Arabia"
+            ]
+        }
         ogType="article"
       />
       <main className="pb-8">

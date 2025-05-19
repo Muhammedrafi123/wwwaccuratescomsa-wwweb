@@ -2,6 +2,7 @@ import { useState } from "react";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   Link 
 } from "wouter";
@@ -16,7 +17,8 @@ import {
   ChevronRight,
   User,
   Copy,
-  X
+  X,
+  ArrowRight
 } from "lucide-react";
 import {
   Popover,
@@ -30,6 +32,7 @@ import ZatcaBlogBanner from "@/assets/svg/ZatcaBlogBanner";
 export default function ZatcaBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = "ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know";
@@ -60,19 +63,38 @@ export default function ZatcaBlogPost() {
   return (
     <>
       <SEO
-        title="ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know"
-        description="Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo."
-        keywords={[
-          "ZATCA e-invoicing", 
-          "Odoo ZATCA compliance", 
-          "Saudi e-invoice", 
-          "Electronic invoicing KSA", 
-          "Odoo Saudi Arabia", 
-          "ZATCA requirements", 
-          "E-invoice implementation", 
-          "Odoo tax compliance", 
-          "Saudi tax authority Odoo"
-        ]}
+        title={language === 'ar' 
+          ? "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو: ما تحتاج الشركات السعودية معرفته"
+          : "ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know"
+        }
+        description={language === 'ar'
+          ? "فهم متطلبات الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك أمر ضروري للشركات في المملكة العربية السعودية. يغطي هذا الدليل كل ما تحتاج معرفته حول تحقيق الامتثال باستخدام أودو."
+          : "Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo."
+        }
+        keywords={language === 'ar'
+          ? [
+              "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك",
+              "امتثال أودو لهيئة الزكاة والضريبة والجمارك",
+              "الفاتورة الإلكترونية السعودية",
+              "الفوترة الإلكترونية المملكة العربية السعودية",
+              "أودو المملكة العربية السعودية",
+              "متطلبات هيئة الزكاة والضريبة والجمارك",
+              "تنفيذ الفاتورة الإلكترونية",
+              "امتثال ضريبي أودو",
+              "هيئة الضرائب السعودية أودو"
+            ]
+          : [
+              "ZATCA e-invoicing", 
+              "Odoo ZATCA compliance", 
+              "Saudi e-invoice", 
+              "Electronic invoicing KSA", 
+              "Odoo Saudi Arabia", 
+              "ZATCA requirements", 
+              "E-invoice implementation", 
+              "Odoo tax compliance", 
+              "Saudi tax authority Odoo"
+            ]
+        }
         ogType="article"
       />
       <main className="pb-8">
