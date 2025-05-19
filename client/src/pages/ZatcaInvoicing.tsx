@@ -7,14 +7,14 @@ import ZatcaLogo from "../assets/zatca/zatca-logo";
 import invoicingSoftwareImage from "../assets/zatca/zatca-e-invoicing-logo.png";
 
 export default function ZatcaInvoicing() {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
 
   const Feature = ({ icon: Icon, title, description }: { icon: any; title: string; description: string }) => (
-    <div className="flex items-start gap-3 mb-4">
+    <div className={`flex items-start gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
       <div className="p-2 bg-primary/10 rounded-full text-primary mt-1 shrink-0">
         <Check className="h-4 w-4" />
       </div>
-      <div>
+      <div className={language === 'ar' ? 'text-right' : ''}>
         <h3 className="font-bold text-[#000000]">{title}</h3>
         <p className="text-gray-600 text-sm">{description}</p>
       </div>
@@ -22,7 +22,7 @@ export default function ZatcaInvoicing() {
   );
 
   const Implementation = ({ icon: Icon, title, description }: { icon: any; title: string; description: string }) => (
-    <div className="bg-white p-6 rounded-lg shadow-sm flex flex-col items-center">
+    <div className={`bg-white p-6 rounded-lg shadow-sm flex flex-col items-center ${language === 'ar' ? 'rtl' : ''}`}>
       <div className="bg-primary/10 p-4 rounded-full text-primary mb-4">
         <Icon className="h-8 w-8" />
       </div>
@@ -32,11 +32,11 @@ export default function ZatcaInvoicing() {
   );
   
   const Process = ({ number, title, description }: { number: number; title: string; description: string }) => (
-    <div className="flex gap-4 mb-6">
+    <div className={`flex gap-4 mb-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
       <div className="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold shrink-0">
-        {number}
+        {language === 'ar' ? ['١', '٢', '٣', '٤', '٥', '٦'][number - 1] : number}
       </div>
-      <div>
+      <div className={language === 'ar' ? 'text-right' : ''}>
         <h3 className="font-black text-[#000000] mb-1">{title}</h3>
         <p className="text-gray-600 text-sm">{description}</p>
       </div>
@@ -46,8 +46,11 @@ export default function ZatcaInvoicing() {
   return (
     <>
       <SEO
-        title="ZATCA E-Invoicing Approved Software Services"
-        description="Get compliant with Saudi Arabia's ZATCA e-invoicing regulations with our certified Odoo ERP solution. Meet Phase 1 & 2 requirements with seamless integration."
+        title={language === 'ar' ? "خدمات برمجيات الفوترة الإلكترونية المعتمدة من هيئة الزكاة والضريبة والجمارك" : "ZATCA E-Invoicing Approved Software Services"}
+        description={language === 'ar' 
+          ? "امتثل للوائح الفوترة الإلكترونية في المملكة العربية السعودية مع حلول أودو المعتمدة. تلبية متطلبات المرحلة 1 و 2 بتكامل سلس."
+          : "Get compliant with Saudi Arabia's ZATCA e-invoicing regulations with our certified Odoo ERP solution. Meet Phase 1 & 2 requirements with seamless integration."
+        }
         keywords={[
           "ZATCA",
           "e-invoicing",
@@ -65,31 +68,49 @@ export default function ZatcaInvoicing() {
         {/* Hero Section */}
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
           <div className="container mx-auto px-4">
-            <div className="grid md:grid-cols-2 gap-8 items-center">
-              <div>
+            <div className={`grid md:grid-cols-2 gap-8 items-center ${language === 'ar' ? 'direction-rtl' : ''}`}>
+              <div className={language === 'ar' ? 'rtl text-right' : ''}>
                 <div className="w-40 h-40 mb-6">
                   <ZatcaLogo className="w-full h-full" />
                 </div>
-                <h1 className="text-4xl font-black text-[#000000] mb-4">ZATCA E-Invoicing Approved Software Services</h1>
+                <h1 className="text-4xl font-black text-[#000000] mb-4">
+                  {language === 'ar' 
+                    ? "خدمات برمجيات الفوترة الإلكترونية المعتمدة من هيئة الزكاة والضريبة والجمارك" 
+                    : "ZATCA E-Invoicing Approved Software Services"
+                  }
+                </h1>
                 <p className="text-lg mb-6">
-                  Get compliant with Saudi Arabia's e-invoicing regulations using our certified solutions
+                  {language === 'ar'
+                    ? "امتثل للوائح الفوترة الإلكترونية في المملكة العربية السعودية باستخدام حلولنا المعتمدة"
+                    : "Get compliant with Saudi Arabia's e-invoicing regulations using our certified solutions"
+                  }
                 </p>
                 <Button asChild size="lg" className="rounded-full">
-                  <Link href="/contact">Contact Us</Link>
+                  <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
+                    {language === 'ar' ? "تواصل معنا" : "Contact Us"}
+                  </Link>
                 </Button>
               </div>
               <div className="flex justify-center">
-                <div className="bg-white p-6 rounded-lg shadow-md max-w-md">
+                <div className={`bg-white p-6 rounded-lg shadow-md max-w-md ${language === 'ar' ? 'rtl text-right' : ''}`}>
                   <div className="flex justify-center mb-4">
                     <img 
                       src={invoicingSoftwareImage} 
-                      alt="ZATCA E-Invoicing Logo" 
+                      alt={language === 'ar' ? "شعار الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك" : "ZATCA E-Invoicing Logo"} 
                       className="h-40 object-contain"
                     />
                   </div>
-                  <h2 className="text-xl font-black text-[#000000] mb-4">Get ZATCA E-Invoicing Software for Phase II</h2>
+                  <h2 className="text-xl font-black text-[#000000] mb-4">
+                    {language === 'ar'
+                      ? "احصل على برنامج الفوترة الإلكترونية للمرحلة الثانية"
+                      : "Get ZATCA E-Invoicing Software for Phase II"
+                    }
+                  </h2>
                   <p className="text-gray-700 mb-4">
-                    Ensure your business meets all regulatory requirements with our fully compliant e-invoicing solution. Our software is approved by ZATCA and designed to handle all phases of KSA's electronic invoicing system.
+                    {language === 'ar'
+                      ? "تأكد من أن عملك يلبي جميع المتطلبات التنظيمية من خلال حل الفوترة الإلكترونية المتوافق تمامًا. برنامجنا معتمد من هيئة الزكاة والضريبة والجمارك ومصمم للتعامل مع جميع مراحل نظام الفوترة الإلكترونية في المملكة العربية السعودية."
+                      : "Ensure your business meets all regulatory requirements with our fully compliant e-invoicing solution. Our software is approved by ZATCA and designed to handle all phases of KSA's electronic invoicing system."
+                    }
                   </p>
                 </div>
               </div>
@@ -100,72 +121,109 @@ export default function ZatcaInvoicing() {
         {/* Key Features Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <div className="grid md:grid-cols-2 gap-12 items-center">
-              <div>
-                <h2 className="text-3xl font-black text-[#000000] mb-8">Ready for All the Waves of ZATCA</h2>
+            <div className={`grid md:grid-cols-2 gap-12 items-center ${language === 'ar' ? 'direction-rtl' : ''}`}>
+              <div className={language === 'ar' ? 'rtl' : ''}>
+                <h2 className="text-3xl font-black text-[#000000] mb-8">
+                  {language === 'ar' 
+                    ? "جاهز لجميع مراحل هيئة الزكاة والضريبة والجمارك" 
+                    : "Ready for All the Waves of ZATCA"
+                  }
+                </h2>
                 <div className="space-y-6">
                   <Feature 
                     icon={Check}
-                    title="Ready for Phase 1 & 2"
-                    description="Our solution is fully compliant with all phases of ZATCA implementation, ensuring your business stays ahead of regulatory requirements."
+                    title={language === 'ar' ? "جاهز للمرحلة 1 و 2" : "Ready for Phase 1 & 2"}
+                    description={language === 'ar' 
+                      ? "حلنا متوافق تمامًا مع جميع مراحل تطبيق هيئة الزكاة والضريبة والجمارك، مما يضمن تقدم عملك على المتطلبات التنظيمية."
+                      : "Our solution is fully compliant with all phases of ZATCA implementation, ensuring your business stays ahead of regulatory requirements."
+                    }
                   />
                   <Feature 
                     icon={Check}
-                    title="PDF-A3 with XML Invoices"
-                    description="Generate standard-compliant PDF-A3 invoices with embedded XML, meeting all ZATCA technical specifications."
+                    title={language === 'ar' ? "PDF-A3 مع فواتير XML" : "PDF-A3 with XML Invoices"}
+                    description={language === 'ar'
+                      ? "إنشاء فواتير PDF-A3 متوافقة مع المعايير مع XML مضمن، تلبي جميع المواصفات الفنية لهيئة الزكاة والضريبة والجمارك."
+                      : "Generate standard-compliant PDF-A3 invoices with embedded XML, meeting all ZATCA technical specifications."
+                    }
                   />
                   <Feature 
                     icon={Check}
-                    title="Easy Integration with Any ERP/POS"
-                    description="Integrate smoothly with your existing systems including Odoo, SAP, Oracle, or any custom solution."
+                    title={language === 'ar' ? "تكامل سهل مع أي نظام ERP/POS" : "Easy Integration with Any ERP/POS"}
+                    description={language === 'ar'
+                      ? "دمج سلس مع أنظمتك الحالية بما في ذلك أودو، SAP، Oracle، أو أي حل مخصص."
+                      : "Integrate smoothly with your existing systems including Odoo, SAP, Oracle, or any custom solution."
+                    }
                   />
                   <Feature 
                     icon={Check}
-                    title="Data Hosted on KSA Cloud Servers"
-                    description="All your invoice data is securely stored in Saudi Arabia-based cloud servers, ensuring compliance with data residency requirements."
+                    title={language === 'ar' ? "البيانات مستضافة على خوادم سحابية في المملكة العربية السعودية" : "Data Hosted on KSA Cloud Servers"}
+                    description={language === 'ar'
+                      ? "يتم تخزين جميع بيانات الفواتير الخاصة بك بشكل آمن في خوادم سحابية مقرها المملكة العربية السعودية، مما يضمن الامتثال لمتطلبات إقامة البيانات."
+                      : "All your invoice data is securely stored in Saudi Arabia-based cloud servers, ensuring compliance with data residency requirements."
+                    }
                   />
                 </div>
                 <div className="mt-8">
                   <Button size="lg" className="rounded-full">
-                    Learn More
+                    {language === 'ar' ? "تعلم المزيد" : "Learn More"}
                   </Button>
                 </div>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
+                <div className={`bg-gray-50 p-6 rounded-lg shadow-sm ${language === 'ar' ? 'rtl text-right' : ''}`}>
                   <div className="h-12 w-12 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-4">
                     <FileText className="h-6 w-6" />
                   </div>
-                  <h3 className="font-black text-[#000000] mb-2">PDF-A3 with XML</h3>
+                  <h3 className="font-black text-[#000000] mb-2">
+                    {language === 'ar' ? "PDF-A3 مع XML" : "PDF-A3 with XML"}
+                  </h3>
                   <p className="text-gray-600 text-sm">
-                    Generate ZATCA-compliant PDF-A3 invoices with embedded XML data according to Phase 2 requirements.
+                    {language === 'ar'
+                      ? "إنشاء فواتير PDF-A3 متوافقة مع هيئة الزكاة والضريبة والجمارك مع بيانات XML مضمنة وفقًا لمتطلبات المرحلة 2."
+                      : "Generate ZATCA-compliant PDF-A3 invoices with embedded XML data according to Phase 2 requirements."
+                    }
                   </p>
                 </div>
-                <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
+                <div className={`bg-gray-50 p-6 rounded-lg shadow-sm ${language === 'ar' ? 'rtl text-right' : ''}`}>
                   <div className="h-12 w-12 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-4">
                     <Database className="h-6 w-6" />
                   </div>
-                  <h3 className="font-black text-[#000000] mb-2">KSA Server Hosting</h3>
+                  <h3 className="font-black text-[#000000] mb-2">
+                    {language === 'ar' ? "استضافة خوادم المملكة العربية السعودية" : "KSA Server Hosting"}
+                  </h3>
                   <p className="text-gray-600 text-sm">
-                    Secure Saudi Arabia cloud-based servers ensure complete data residency compliance.
+                    {language === 'ar'
+                      ? "تضمن الخوادم السحابية الآمنة في المملكة العربية السعودية الامتثال الكامل لإقامة البيانات."
+                      : "Secure Saudi Arabia cloud-based servers ensure complete data residency compliance."
+                    }
                   </p>
                 </div>
-                <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
+                <div className={`bg-gray-50 p-6 rounded-lg shadow-sm ${language === 'ar' ? 'rtl text-right' : ''}`}>
                   <div className="h-12 w-12 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-4">
                     <GitCompare className="h-6 w-6" />
                   </div>
-                  <h3 className="font-black text-[#000000] mb-2">Seamless Integration</h3>
+                  <h3 className="font-black text-[#000000] mb-2">
+                    {language === 'ar' ? "تكامل سلس" : "Seamless Integration"}
+                  </h3>
                   <p className="text-gray-600 text-sm">
-                    Connect with any existing ERP system with our flexible API connectors.
+                    {language === 'ar'
+                      ? "الاتصال بأي نظام ERP موجود مع موصلات API المرنة."
+                      : "Connect with any existing ERP system with our flexible API connectors."
+                    }
                   </p>
                 </div>
-                <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
+                <div className={`bg-gray-50 p-6 rounded-lg shadow-sm ${language === 'ar' ? 'rtl text-right' : ''}`}>
                   <div className="h-12 w-12 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-4">
                     <Download className="h-6 w-6" />
                   </div>
-                  <h3 className="font-black text-[#000000] mb-2">Automatic Updates</h3>
+                  <h3 className="font-black text-[#000000] mb-2">
+                    {language === 'ar' ? "تحديثات تلقائية" : "Automatic Updates"}
+                  </h3>
                   <p className="text-gray-600 text-sm">
-                    Stay compliant with automatic updates as ZATCA regulations evolve.
+                    {language === 'ar'
+                      ? "ابق متوافقًا مع التحديثات التلقائية مع تطور لوائح هيئة الزكاة والضريبة والجمارك."
+                      : "Stay compliant with automatic updates as ZATCA regulations evolve."
+                    }
                   </p>
                 </div>
               </div>
