@@ -32,7 +32,7 @@ export default function OdooConsultationDhahran() {
       id: 1,
       title: "Oil & Gas Industry Solutions",
       description: "Specialized Odoo implementations for Dhahran's oil and gas companies, including upstream and downstream operations.",
-      icon: <Oil className="h-6 w-6 text-primary" />,
+      icon: <Droplets className="h-6 w-6 text-primary" />,
       features: [
         "Supply chain optimization for oil & gas",
         "Equipment maintenance scheduling",

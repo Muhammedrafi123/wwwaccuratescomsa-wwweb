@@ -36,6 +36,9 @@ import OdooJubail from "@/pages/OdooJubail";
 import OdooJeddah from "@/pages/OdooJeddah";
 import OdooRasTanura from "@/pages/OdooRasTanura";
 import OdooHafuf from "@/pages/OdooHafuf";
+import OdooConsultationAlAhsa from "@/pages/OdooConsultationAlAhsa";
+import OdooConsultationDhahran from "@/pages/OdooConsultationDhahran";
+import OdooConsultationQatif from "@/pages/OdooConsultationQatif";
 import OdooImplementationNairyah from "@/pages/OdooImplementationNairyah";
 import OdooImplementationAlAhsa from "@/pages/OdooImplementationAlAhsa";
 import OdooImplementationJubail from "@/pages/OdooImplementationJubail";
@@ -93,6 +96,9 @@ function Router() {
           <Route path="/locations/odoo-jeddah" component={OdooJeddah} />
           <Route path="/locations/odoo-ras-tanura" component={OdooRasTanura} />
           <Route path="/locations/odoo-hafuf" component={OdooHafuf} />
+          <Route path="/odoo-consultation-in-al-ahsa" component={OdooConsultationAlAhsa} />
+          <Route path="/odoo-consultation-in-dhahran" component={OdooConsultationDhahran} />
+          <Route path="/odoo-consultation-in-qatif" component={OdooConsultationQatif} />
           <Route path="/implementations" component={Implementations} />
           <Route path="/implementations/odoo-implementation-nairyah" component={OdooImplementationNairyah} />
           <Route path="/implementations/odoo-implementation-al-ahsa" component={OdooImplementationAlAhsa} />
@@ -143,6 +149,9 @@ function Router() {
           <Route path="/ar/locations/odoo-jeddah" component={OdooJeddah} />
           <Route path="/ar/locations/odoo-ras-tanura" component={OdooRasTanura} />
           <Route path="/ar/locations/odoo-hafuf" component={OdooHafuf} />
+          <Route path="/ar/odoo-consultation-in-al-ahsa" component={OdooConsultationAlAhsa} />
+          <Route path="/ar/odoo-consultation-in-dhahran" component={OdooConsultationDhahran} />
+          <Route path="/ar/odoo-consultation-in-qatif" component={OdooConsultationQatif} />
           <Route path="/ar/implementations" component={Implementations} />
           <Route path="/ar/implementations/odoo-implementation-nairyah" component={OdooImplementationNairyah} />
           <Route path="/ar/implementations/odoo-implementation-al-ahsa" component={OdooImplementationAlAhsa} />

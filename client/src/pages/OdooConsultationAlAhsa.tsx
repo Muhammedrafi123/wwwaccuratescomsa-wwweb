@@ -275,19 +275,19 @@ export default function OdooConsultationAlAhsa() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <Badge className="mb-4 text-sm font-medium px-4 py-1">
-                <WithTranslation
+                <TranslatedText
                   en="OUR APPROACH"
                   ar="نهجنا"
                 />
               </Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
-                <WithTranslation
+                <TranslatedText
                   en="The Consultation Process"
                   ar="عملية الاستشارة"
                 />
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                <WithTranslation
+                <TranslatedText
                   en="Our structured methodology ensures we deliver comprehensive, actionable insights for your Al Ahsa business."
                   ar="تضمن منهجيتنا المنظمة تقديم رؤى شاملة وقابلة للتنفيذ لعملك في الأحساء."
                 />
@@ -316,19 +316,19 @@ export default function OdooConsultationAlAhsa() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <Badge className="mb-4 text-sm font-medium px-4 py-1">
-                <WithTranslation
+                <TranslatedText
                   en="REGIONAL COVERAGE"
                   ar="التغطية الإقليمية"
                 />
               </Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
-                <WithTranslation
+                <TranslatedText
                   en="Serving Al Ahsa and Beyond"
                   ar="خدمة الأحساء وما بعدها"
                 />
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                <WithTranslation
+                <TranslatedText
                   en="Our consultation services extend throughout Al Ahsa and neighboring areas in the Eastern Province."
                   ar="تمتد خدمات الاستشارات لدينا في جميع أنحاء الأحساء والمناطق المجاورة في المنطقة الشرقية."
                 />
