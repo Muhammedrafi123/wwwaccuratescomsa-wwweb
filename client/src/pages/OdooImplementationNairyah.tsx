@@ -191,18 +191,36 @@ export default function OdooImplementationNairyah() {
   return (
     <>
       <SEO
-        title="Odoo Implementation in Nairyah | Northern Border ERP Solutions | Accurate"
-        description="Expert Odoo ERP implementation services tailored for businesses in Nairyah. Our specialized solutions address the unique needs of energy, mining, and industrial operations in Northern Saudi Arabia."
-        keywords={[
-          "Odoo implementation Nairyah",
-          "ERP Northern Border Province",
-          "Energy sector ERP",
-          "Mining industry software",
-          "Industrial ERP Nairyah",
-          "ZATCA compliant implementation",
-          "Cross-border trade ERP",
-          "Northern Saudi Arabia Odoo"
-        ]}
+        title={language === 'ar' 
+          ? "تطبيق أودو في نعيرية | حلول تخطيط موارد المؤسسات للحدود الشمالية | أكيوريت"
+          : "Odoo Implementation in Nairyah | Northern Border ERP Solutions | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات تطبيق تخطيط موارد المؤسسات أودو المتخصصة والمصممة للشركات في نعيرية. تلبي حلولنا المتخصصة الاحتياجات الفريدة لعمليات الطاقة والتعدين والصناعة في شمال المملكة العربية السعودية."
+          : "Expert Odoo ERP implementation services tailored for businesses in Nairyah. Our specialized solutions address the unique needs of energy, mining, and industrial operations in Northern Saudi Arabia."
+        }
+        keywords={language === 'ar'
+          ? [
+              "تطبيق أودو نعيرية",
+              "تخطيط موارد المؤسسات منطقة الحدود الشمالية",
+              "تخطيط موارد المؤسسات لقطاع الطاقة",
+              "برمجيات صناعة التعدين",
+              "تخطيط موارد المؤسسات الصناعية نعيرية",
+              "تطبيق متوافق مع هيئة الزكاة والضريبة والجمارك",
+              "تخطيط موارد المؤسسات للتجارة عبر الحدود",
+              "أودو شمال المملكة العربية السعودية"
+            ]
+          : [
+              "Odoo implementation Nairyah",
+              "ERP Northern Border Province",
+              "Energy sector ERP",
+              "Mining industry software",
+              "Industrial ERP Nairyah",
+              "ZATCA compliant implementation",
+              "Cross-border trade ERP",
+              "Northern Saudi Arabia Odoo"
+            ]
+        }
         ogType="website"
       />
 
@@ -237,17 +255,27 @@ export default function OdooImplementationNairyah() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Implementation in Nairyah
+                {language === 'ar' 
+                  ? "تطبيق أودو في نعيرية"
+                  : "Odoo Implementation in Nairyah"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                Specialized Odoo ERP implementation services tailored to the unique industrial landscape of Nairyah. Our solutions optimize operations for energy, mining, and manufacturing businesses in the Northern Border Province.
+                {language === 'ar'
+                  ? "خدمات تطبيق تخطيط موارد المؤسسات أودو المتخصصة والمصممة خصيصًا للمشهد الصناعي الفريد في نعيرية. تعمل حلولنا على تحسين العمليات لشركات الطاقة والتعدين والتصنيع في منطقة الحدود الشمالية."
+                  : "Specialized Odoo ERP implementation services tailored to the unique industrial landscape of Nairyah. Our solutions optimize operations for energy, mining, and manufacturing businesses in the Northern Border Province."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/implementations">Explore Our Implementations</Link>
+                  <Link href={language === 'ar' ? "/ar/implementations" : "/implementations"}>
+                    {language === 'ar' ? "استكشاف تطبيقاتنا" : "Explore Our Implementations"}
+                  </Link>
                 </Button>
               </div>
             </div>

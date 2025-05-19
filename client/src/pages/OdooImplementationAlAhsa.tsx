@@ -192,18 +192,36 @@ export default function OdooImplementationAlAhsa() {
   return (
     <>
       <SEO
-        title="Odoo Implementation in Al Ahsa | Heritage-Conscious ERP | Accurate"
-        description="Heritage-conscious Odoo ERP implementation for Al Ahsa businesses. Our solutions blend modern efficiency with respect for traditional agriculture, crafts, and cultural practices in this UNESCO World Heritage region."
-        keywords={[
-          "Odoo implementation Al Ahsa",
-          "Heritage-conscious ERP",
-          "Date palm farm management",
-          "Traditional crafts ERP",
-          "UNESCO site business systems",
-          "Oasis agriculture software",
-          "Cultural heritage management",
-          "Eastern Province traditional business"
-        ]}
+        title={language === 'ar' 
+          ? "تطبيق أودو في الأحساء | تخطيط موارد المؤسسات الواعي بالتراث | أكيوريت"
+          : "Odoo Implementation in Al Ahsa | Heritage-Conscious ERP | Accurate"
+        }
+        description={language === 'ar'
+          ? "تطبيق تخطيط موارد المؤسسات أودو الواعي بالتراث لشركات الأحساء. تمزج حلولنا بين الكفاءة الحديثة واحترام الزراعة التقليدية والحرف والممارسات الثقافية في هذه المنطقة المدرجة في قائمة اليونسكو للتراث العالمي."
+          : "Heritage-conscious Odoo ERP implementation for Al Ahsa businesses. Our solutions blend modern efficiency with respect for traditional agriculture, crafts, and cultural practices in this UNESCO World Heritage region."
+        }
+        keywords={language === 'ar'
+          ? [
+              "تطبيق أودو الأحساء",
+              "تخطيط موارد المؤسسات الواعي بالتراث",
+              "إدارة مزارع النخيل",
+              "تخطيط موارد المؤسسات للحرف التقليدية",
+              "أنظمة الأعمال في مواقع اليونسكو",
+              "برمجيات الزراعة الواحية",
+              "إدارة التراث الثقافي",
+              "الأعمال التقليدية في المنطقة الشرقية"
+            ]
+          : [
+              "Odoo implementation Al Ahsa",
+              "Heritage-conscious ERP",
+              "Date palm farm management",
+              "Traditional crafts ERP",
+              "UNESCO site business systems",
+              "Oasis agriculture software",
+              "Cultural heritage management",
+              "Eastern Province traditional business"
+            ]
+        }
         ogType="website"
       />
 
@@ -238,17 +256,27 @@ export default function OdooImplementationAlAhsa() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Implementation in Al Ahsa
+                {language === 'ar' 
+                  ? "تطبيق أودو في الأحساء"
+                  : "Odoo Implementation in Al Ahsa"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                Heritage-conscious Odoo ERP implementation services for Al Ahsa's unique business landscape. Our solutions respect traditional practices while bringing modern efficiency to agricultural, craft, and tourism businesses in this UNESCO World Heritage region.
+                {language === 'ar'
+                  ? "خدمات تطبيق تخطيط موارد المؤسسات أودو الواعية بالتراث لمشهد الأعمال الفريد في الأحساء. تحترم حلولنا الممارسات التقليدية مع تحقيق الكفاءة الحديثة للشركات الزراعية والحرفية والسياحية في هذه المنطقة المدرجة في قائمة اليونسكو للتراث العالمي."
+                  : "Heritage-conscious Odoo ERP implementation services for Al Ahsa's unique business landscape. Our solutions respect traditional practices while bringing modern efficiency to agricultural, craft, and tourism businesses in this UNESCO World Heritage region."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/implementations">Explore Our Implementations</Link>
+                  <Link href={language === 'ar' ? "/ar/implementations" : "/implementations"}>
+                    {language === 'ar' ? "استكشاف تطبيقاتنا" : "Explore Our Implementations"}
+                  </Link>
                 </Button>
               </div>
             </div>
