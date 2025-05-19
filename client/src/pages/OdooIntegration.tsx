@@ -219,7 +219,7 @@ export default function OdooIntegration() {
             {/* Service 1 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-8">
-                <div className="flex flex-col items-center text-center">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-full mb-4">
                     <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M21 19V5C21 3.89543 20.1046 3 19 3H5C3.89543 3 3 3.89543 3 5V19C3 20.1046 3.89543 21 5 21H19C20.1046 21 21 20.1046 21 19Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
@@ -227,22 +227,33 @@ export default function OdooIntegration() {
                       <path d="M21 15L16 10L5 21" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black mb-3 text-gray-900">E-Commerce Integration</h3>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">
+                    {language === 'ar' ? "تكامل التجارة الإلكترونية" : "E-Commerce Integration"}
+                  </h3>
                   <p className="text-gray-700">
-                    Connect your Odoo ERP with popular e-commerce platforms like Shopify, WooCommerce, Magento, or custom online stores. Seamlessly synchronize inventory, orders, customer data, and product information.
+                    {language === 'ar'
+                      ? "ربط نظام أودو لتخطيط موارد المؤسسات الخاص بك مع منصات التجارة الإلكترونية الشهيرة مثل Shopify وWooCommerce وMagento أو المتاجر الإلكترونية المخصصة. مزامنة المخزون والطلبات وبيانات العملاء ومعلومات المنتج بسلاسة."
+                      : "Connect your Odoo ERP with popular e-commerce platforms like Shopify, WooCommerce, Magento, or custom online stores. Seamlessly synchronize inventory, orders, customer data, and product information."
+                    }
                   </p>
-                  <ul className="mt-4 space-y-2 text-left">
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Real-time inventory synchronization</span>
+                  <ul className={`mt-4 space-y-2 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "مزامنة المخزون في الوقت الفعلي" : "Real-time inventory synchronization"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Automated order processing</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "معالجة الطلبات الآلية" : "Automated order processing"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Customer data synchronization</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "مزامنة بيانات العملاء" : "Customer data synchronization"}
+                      </span>
                     </li>
                   </ul>
                 </div>
@@ -252,28 +263,39 @@ export default function OdooIntegration() {
             {/* Service 2 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-8">
-                <div className="flex flex-col items-center text-center">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-full mb-4">
                     <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M8 9H16M8 13H14M8 17H10M19 5V19C19 20.1046 18.1046 21 17 21H7C5.89543 21 5 20.1046 5 19V5C5 3.89543 5.89543 3 7 3H17C18.1046 3 19 3.89543 19 5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black mb-3 text-gray-900">CRM & Marketing Integration</h3>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">
+                    {language === 'ar' ? "تكامل إدارة علاقات العملاء والتسويق" : "CRM & Marketing Integration"}
+                  </h3>
                   <p className="text-gray-700">
-                    Integrate Odoo with CRM platforms like Salesforce, HubSpot, or marketing automation tools like Mailchimp. Create a unified view of customer interactions and automate marketing campaigns.
+                    {language === 'ar'
+                      ? "دمج أودو مع منصات إدارة علاقات العملاء مثل Salesforce وHubSpot، أو أدوات التسويق الآلي مثل Mailchimp. إنشاء عرض موحد لتفاعلات العملاء وأتمتة حملات التسويق."
+                      : "Integrate Odoo with CRM platforms like Salesforce, HubSpot, or marketing automation tools like Mailchimp. Create a unified view of customer interactions and automate marketing campaigns."
+                    }
                   </p>
-                  <ul className="mt-4 space-y-2 text-left">
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Unified customer profiles</span>
+                  <ul className={`mt-4 space-y-2 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "ملفات تعريف العملاء الموحدة" : "Unified customer profiles"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Automated email marketing</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "التسويق عبر البريد الإلكتروني الآلي" : "Automated email marketing"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Lead tracking synchronization</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "مزامنة تتبع العملاء المحتملين" : "Lead tracking synchronization"}
+                      </span>
                     </li>
                   </ul>
                 </div>
@@ -283,29 +305,40 @@ export default function OdooIntegration() {
             {/* Service 3 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-8">
-                <div className="flex flex-col items-center text-center">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-full mb-4">
                     <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M21 4H3C1.89543 4 1 4.89543 1 6V18C1 19.1046 1.89543 20 3 20H21C22.1046 20 23 19.1046 23 18V6C23 4.89543 22.1046 4 21 4Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                       <path d="M1 10H23" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black mb-3 text-gray-900">Payment Gateway Integration</h3>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">
+                    {language === 'ar' ? "تكامل بوابات الدفع" : "Payment Gateway Integration"}
+                  </h3>
                   <p className="text-gray-700">
-                    Connect Odoo with popular payment processing systems like PayPal, Stripe, local Saudi payment gateways, and banking systems for streamlined financial operations.
+                    {language === 'ar'
+                      ? "ربط أودو مع أنظمة معالجة الدفع الشهيرة مثل PayPal وStripe وبوابات الدفع السعودية المحلية وأنظمة البنوك لعمليات مالية مبسطة."
+                      : "Connect Odoo with popular payment processing systems like PayPal, Stripe, local Saudi payment gateways, and banking systems for streamlined financial operations."
+                    }
                   </p>
-                  <ul className="mt-4 space-y-2 text-left">
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Secure transaction processing</span>
+                  <ul className={`mt-4 space-y-2 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "معالجة معاملات آمنة" : "Secure transaction processing"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Automated payment reconciliation</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "تسوية الدفعات الآلية" : "Automated payment reconciliation"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Multi-currency support</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "دعم متعدد العملات" : "Multi-currency support"}
+                      </span>
                     </li>
                   </ul>
                 </div>
@@ -315,28 +348,39 @@ export default function OdooIntegration() {
             {/* Service 4 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-8">
-                <div className="flex flex-col items-center text-center">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-full mb-4">
                     <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M19.5 8.25L12 15.75L4.5 8.25" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black mb-3 text-gray-900">Logistics & Shipping Integration</h3>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">
+                    {language === 'ar' ? "تكامل الخدمات اللوجستية والشحن" : "Logistics & Shipping Integration"}
+                  </h3>
                   <p className="text-gray-700">
-                    Integrate Odoo with shipping carriers like DHL, FedEx, Aramex, SMSA, or local Saudi logistics providers for automated shipping processes and tracking.
+                    {language === 'ar'
+                      ? "دمج أودو مع شركات الشحن مثل DHL وFedEx وأرامكس وSMSA أو مزودي الخدمات اللوجستية السعوديين المحليين لعمليات الشحن الآلية والتتبع."
+                      : "Integrate Odoo with shipping carriers like DHL, FedEx, Aramex, SMSA, or local Saudi logistics providers for automated shipping processes and tracking."
+                    }
                   </p>
-                  <ul className="mt-4 space-y-2 text-left">
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Automated shipping label generation</span>
+                  <ul className={`mt-4 space-y-2 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "إنشاء تلقائي لملصقات الشحن" : "Automated shipping label generation"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Real-time shipment tracking</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "تتبع الشحنات في الوقت الفعلي" : "Real-time shipment tracking"}
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                      <span className="text-gray-700">Shipping cost calculation</span>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "حساب تكلفة الشحن" : "Shipping cost calculation"}
+                      </span>
                     </li>
                   </ul>
                 </div>
