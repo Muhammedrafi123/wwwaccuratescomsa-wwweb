@@ -234,32 +234,52 @@ export default function ZatcaInvoicing() {
         {/* Integration Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">How our ZATCA Approved Software Integrates with Your ERP or POS</h2>
+            <h2 className={`text-3xl font-black text-[#000000] text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              {language === 'ar' 
+                ? "كيف يتكامل برنامجنا المعتمد من هيئة الزكاة والضريبة والجمارك مع نظام ERP أو نقاط البيع الخاص بك"
+                : "How our ZATCA Approved Software Integrates with Your ERP or POS"
+              }
+            </h2>
             
-            <div className="text-center mb-10">
+            <div className={`text-center mb-10 ${language === 'ar' ? 'rtl' : ''}`}>
               <p className="text-lg mb-4 max-w-3xl mx-auto">
-                Seamless Integration with Restful APIs
+                {language === 'ar'
+                  ? "تكامل سلس مع واجهات برمجة التطبيقات RESTful"
+                  : "Seamless Integration with Restful APIs"
+                }
               </p>
               <p className="text-gray-600 mb-8 max-w-3xl mx-auto">
-                Our ZATCA APIs allow for easy integration with any existing workflow or vendor solution in a no-code manner, making the transition smooth and efficient.
+                {language === 'ar'
+                  ? "تسمح واجهات برمجة تطبيقات هيئة الزكاة والضريبة والجمارك الخاصة بنا بالتكامل السهل مع أي سير عمل حالي أو حل بائع بطريقة بدون تعليمات برمجية، مما يجعل الانتقال سلسًا وفعالًا."
+                  : "Our ZATCA APIs allow for easy integration with any existing workflow or vendor solution in a no-code manner, making the transition smooth and efficient."
+                }
               </p>
             </div>
             
             <div className="grid md:grid-cols-3 gap-8">
               <Implementation 
                 icon={Laptop}
-                title="Bulk Registration"
-                description="Register multiple customers, branches, or invoices simultaneously for efficient operation and management."
+                title={language === 'ar' ? "التسجيل الجماعي" : "Bulk Registration"}
+                description={language === 'ar'
+                  ? "سجل العملاء المتعددين أو الفروع أو الفواتير في وقت واحد للتشغيل والإدارة بكفاءة."
+                  : "Register multiple customers, branches, or invoices simultaneously for efficient operation and management."
+                }
               />
               <Implementation 
                 icon={Tablet}
-                title="Middleware Functionality"
-                description="Our custom middleware handles all ZATCA specifications without requiring changes to your existing software."
+                title={language === 'ar' ? "وظائف الوسيط" : "Middleware Functionality"}
+                description={language === 'ar'
+                  ? "تتعامل البرامج الوسيطة المخصصة لدينا مع جميع مواصفات هيئة الزكاة والضريبة والجمارك دون الحاجة إلى إجراء تغييرات على البرنامج الحالي."
+                  : "Our custom middleware handles all ZATCA specifications without requiring changes to your existing software."
+                }
               />
               <Implementation 
                 icon={FileText}
-                title="Automatic Invoice Conversion"
-                description="Transform your regular invoices into fully compliant ZATCA e-invoices with digital signatures automatically."
+                title={language === 'ar' ? "تحويل الفاتورة التلقائي" : "Automatic Invoice Conversion"}
+                description={language === 'ar'
+                  ? "حول فواتيرك العادية إلى فواتير إلكترونية متوافقة تمامًا مع هيئة الزكاة والضريبة والجمارك بتوقيعات رقمية تلقائيًا."
+                  : "Transform your regular invoices into fully compliant ZATCA e-invoices with digital signatures automatically."
+                }
               />
             </div>
           </div>
