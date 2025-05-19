@@ -26,7 +26,7 @@ const BLOG_POSTS = [
     id: "odoo-project-example-guide",
     title: "Odoo Project Example: A Step-by-Step Guide with Odoo 17",
     excerpt: "A practical walkthrough of implementing an Odoo 17 project, featuring a retail business case study and detailed implementation steps to help you understand Odoo's project management capabilities.",
-    date: "2024-04-12",
+    date: "2025-05-17",
     readTime: "8 min read",
     category: "Odoo Implementation",
     thumbnail: <OdooProjectGuideBlogThumbnail />
@@ -35,7 +35,7 @@ const BLOG_POSTS = [
     id: "odoo-vs-erpnext-comparison",
     title: "Odoo vs ERPNext: Which ERP Solution is Right for Your Business?",
     excerpt: "A detailed comparison of Odoo and ERPNext ERP systems, covering licensing costs, customization options, scalability, performance, integrations, and community support.",
-    date: "2024-02-15",
+    date: "2025-05-15",
     readTime: "7 min read",
     category: "ERP Comparison",
     thumbnail: <OdooVsErpnextBlogThumbnail />
@@ -44,7 +44,7 @@ const BLOG_POSTS = [
     id: "erp-implementation-approaches",
     title: "ERP Implementation Approaches: Choosing the Best Strategy for Your Business",
     excerpt: "Explore different ERP implementation strategies and methodologies to determine which approach aligns best with your organization's goals, resources, and timelines.",
-    date: "2024-03-22",
+    date: "2025-05-10",
     readTime: "6 min read",
     category: "ERP Strategy",
     thumbnail: <ImplementationApproachesBlogThumbnail />
@@ -53,7 +53,7 @@ const BLOG_POSTS = [
     id: "odoo-erp-implementation-costs",
     title: "Comprehensive Breakdown of Odoo ERP Implementation Costs",
     excerpt: "Understanding the factors that influence Odoo ERP implementation costs and how to budget effectively for your digital transformation project.",
-    date: "2024-01-15",
+    date: "2025-05-08",
     readTime: "8 min read",
     category: "ERP Implementation",
     thumbnail: <ImplementationCostsBlogThumbnail />
@@ -62,7 +62,7 @@ const BLOG_POSTS = [
     id: "inventory-valuation-odoo-14",
     title: "Inventory Valuation in Odoo 14: Understanding Your Stock Value",
     excerpt: "Discover how Odoo 14 handles inventory valuation, the different valuation methods available, and how to configure and use them to accurately track and manage your stock value.",
-    date: "2024-02-20",
+    date: "2025-05-05",
     readTime: "7 min read",
     category: "Inventory Management",
     thumbnail: <InventoryValuationBlogThumbnail />
@@ -71,7 +71,7 @@ const BLOG_POSTS = [
     id: "odoo-implementation-steps-guide",
     title: "Streamlined Odoo ERP Implementation: Your Complete Guide",
     excerpt: "A step-by-step guide to implementing Odoo ERP successfully in your organization. From preparation to go-live and beyond, learn the critical steps for a smooth Odoo deployment.",
-    date: "2024-03-10",
+    date: "2025-05-03",
     readTime: "9 min read",
     category: "Odoo Implementation",
     thumbnail: <ImplementationStepsBlogThumbnail />
@@ -80,7 +80,7 @@ const BLOG_POSTS = [
     id: "choosing-odoo-partner-saudi-arabia",
     title: "Choosing the Right Odoo Partner in Saudi Arabia",
     excerpt: "Selecting the right Odoo implementation partner is crucial for ERP success. Learn the key factors to consider when choosing a certified Odoo partner in Saudi Arabia.",
-    date: "2024-02-15",
+    date: "2025-04-30",
     readTime: "8 min read",
     category: "Odoo Partner Selection",
     thumbnail: <PartnerBlogThumbnail />
@@ -89,7 +89,7 @@ const BLOG_POSTS = [
     id: "odoo-implementation-services-saudi-arabia",
     title: "Odoo ERP Implementation Services in Saudi Arabia: Streamlining Your Business",
     excerpt: "Discover how Odoo ERP implementation services can streamline your business operations in Saudi Arabia with tailored solutions for local business requirements.",
-    date: "2024-01-20",
+    date: "2025-04-28",
     readTime: "5 min read",
     category: "Odoo Implementation",
     thumbnail: <ImplementationServicesBlogThumbnail />
@@ -98,7 +98,7 @@ const BLOG_POSTS = [
     id: "benefits-odoo-implementation-saudi-arabia",
     title: "Benefits of Odoo ERP Implementation Services in Saudi Arabia",
     excerpt: "Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia with localized solutions and expert support.",
-    date: "2023-11-15",
+    date: "2025-04-25",
     readTime: "7 min read",
     category: "Odoo Implementation",
     thumbnail: <BenefitsBlogThumbnail />
@@ -107,7 +107,7 @@ const BLOG_POSTS = [
     id: "odoo-implementation-guide",
     title: "Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia",
     excerpt: "Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners.",
-    date: "2023-05-15",
+    date: "2025-04-20",
     readTime: "8 min read",
     category: "Odoo Implementation",
     thumbnail: <BlogThumbnail />
@@ -116,7 +116,7 @@ const BLOG_POSTS = [
     id: "zatca-compliance-odoo",
     title: "ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know",
     excerpt: "Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo.",
-    date: "2023-06-22",
+    date: "2025-04-18",
     readTime: "6 min read",
     category: "ZATCA Compliance",
     thumbnail: <ZatcaBlogThumbnail />
@@ -125,7 +125,7 @@ const BLOG_POSTS = [
     id: "odoo-customization",
     title: "Customizing Odoo for Saudi Arabian Business Requirements",
     excerpt: "Learn how to tailor Odoo to meet specific business needs in Saudi Arabia, with insights into Arabic localization and compliance considerations from Odoo Silver Partners.",
-    date: "2023-07-10",
+    date: "2025-04-15",
     readTime: "7 min read",
     category: "Odoo Customization",
     thumbnail: <CustomizationBlogThumbnail />
@@ -134,7 +134,7 @@ const BLOG_POSTS = [
     id: "odoo-modules-guide",
     title: "Essential Odoo Modules for Saudi Businesses: A Comprehensive Guide",
     excerpt: "Selecting the right Odoo modules is critical for business success. This article outlines the essential modules Saudi businesses should consider for their Odoo implementation.",
-    date: "2023-08-05",
+    date: "2025-04-12",
     readTime: "5 min read",
     category: "Odoo Modules"
   },
@@ -142,7 +142,7 @@ const BLOG_POSTS = [
     id: "odoo-rental-management",
     title: "Optimizing Equipment Rental Operations with Odoo in Saudi Arabia",
     excerpt: "Discover how our Odoo-based rental management solutions can streamline your equipment rental business and improve operational efficiency with Arabic support.",
-    date: "2023-09-18",
+    date: "2025-04-10",
     readTime: "9 min read",
     category: "Industry Solutions"
   },
@@ -150,7 +150,7 @@ const BLOG_POSTS = [
     id: "odoo-arabic-support",
     title: "Arabic Support in Odoo: Features and Best Practices for Saudi Businesses",
     excerpt: "Explore how businesses in Saudi Arabia can fully leverage Odoo's Arabic language support, right-to-left interface, and localized features for maximum efficiency.",
-    date: "2023-10-30",
+    date: "2025-04-05",
     readTime: "10 min read",
     category: "Arabic Support"
   }
@@ -248,11 +248,7 @@ export default function Blog() {
                       {post.title}
                     </h3>
                     <p className="text-gray-600 mb-4 line-clamp-3">{post.excerpt}</p>
-                    <div className="flex items-center justify-between pt-4 border-t border-gray-100 mt-4 text-sm text-gray-500">
-                      <div className="flex items-center">
-                        <CalendarIcon className="h-4 w-4 mr-1 text-primary/70" />
-                        <span>{post.date}</span>
-                      </div>
+                    <div className="flex items-center justify-end pt-4 border-t border-gray-100 mt-4 text-sm text-gray-500">
                       <div className="flex items-center">
                         <Clock className="h-4 w-4 mr-1 text-primary/70" />
                         <span>{post.readTime}</span>
