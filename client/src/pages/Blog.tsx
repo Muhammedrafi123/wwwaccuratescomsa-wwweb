@@ -194,23 +194,18 @@ export default function Blog() {
         ogType="website"
       />
       <main>
-        <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
-          <div className="absolute top-0 right-0 -z-10 opacity-20">
-            <BlobShape className="w-96 h-96 text-primary" />
-          </div>
-          <div className="container mx-auto px-4">
+        <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white py-20 px-4">
+          <div className="container mx-auto">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl font-black text-[#000000] mb-8">Odoo Insights Blog</h1>
-              <p className="text-lg mb-6">
+              <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
+                CERTIFIED ODOO SILVER PARTNER
+              </span>
+              <h1 className="text-4xl md:text-5xl font-black mb-6 tracking-tight">
+                Odoo Insights Blog
+              </h1>
+              <p className="text-lg mb-8 max-w-2xl mx-auto">
                 Expert insights, implementation tips, and Odoo best practices from certified Odoo Silver Partners specializing in Saudi Arabia business requirements.
               </p>
-              <div className="flex justify-center mb-6">
-                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-black">Certified</span>
-                  <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-black">Silver Partner</span>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -234,35 +229,42 @@ export default function Blog() {
             {/* Blog posts grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {filteredPosts.map((post) => (
-                <Card key={post.id} className="overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                <Card key={post.id} className="overflow-hidden border-0 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 hover:translate-y-[-5px]">
                   {post.thumbnail && (
-                    <div className="w-full h-[150px] overflow-hidden">
-                      {post.thumbnail}
+                    <div className="w-full h-[180px] overflow-hidden bg-gray-50 relative">
+                      <div className="absolute inset-0 flex items-center justify-center">
+                        {post.thumbnail}
+                      </div>
+                      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-[#714B67]"></div>
                     </div>
                   )}
                   <CardContent className="p-6">
-                    <div className="flex items-center justify-between mb-3 text-sm text-gray-500">
-                      <div className="flex items-center">
-                        <CalendarIcon className="h-4 w-4 mr-1" />
-                        <span>{post.date}</span>
-                      </div>
-                      <div className="flex items-center">
-                        <Clock className="h-4 w-4 mr-1" />
-                        <span>{post.readTime}</span>
-                      </div>
-                    </div>
-                    <h3 className="text-xl font-black text-[#000000] mb-3 line-clamp-2">{post.title}</h3>
                     <div className="mb-2">
-                      <span className="inline-block bg-primary/10 text-primary text-xs px-2 py-1 rounded-full">
+                      <span className="inline-block bg-primary/10 text-primary text-xs px-3 py-1 rounded-full font-medium">
                         {post.category}
                       </span>
                     </div>
+                    <h3 className="text-xl font-black text-[#000000] mb-3 line-clamp-2 hover:text-primary transition-colors">
+                      {post.title}
+                    </h3>
                     <p className="text-gray-600 mb-4 line-clamp-3">{post.excerpt}</p>
-                    <Button variant="link" className="p-0 text-primary flex items-center" asChild>
-                      <Link href={`/blog/${post.id}`}>
-                        Read More <ArrowRight className="ml-1 h-4 w-4" />
-                      </Link>
-                    </Button>
+                    <div className="flex items-center justify-between pt-4 border-t border-gray-100 mt-4 text-sm text-gray-500">
+                      <div className="flex items-center">
+                        <CalendarIcon className="h-4 w-4 mr-1 text-primary/70" />
+                        <span>{post.date}</span>
+                      </div>
+                      <div className="flex items-center">
+                        <Clock className="h-4 w-4 mr-1 text-primary/70" />
+                        <span>{post.readTime}</span>
+                      </div>
+                    </div>
+                    <div className="mt-6">
+                      <Button variant="outline" className="w-full rounded-full border-primary text-primary hover:bg-primary hover:text-white transition-colors" asChild>
+                        <Link href={`/blog/${post.id}`}>
+                          Read Article <ArrowRight className="ml-2 h-4 w-4" />
+                        </Link>
+                      </Button>
+                    </div>
                   </CardContent>
                 </Card>
               ))}
@@ -288,19 +290,25 @@ export default function Blog() {
         </section>
 
         {/* Newsletter subscription */}
-        <section className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4 text-center max-w-2xl">
-            <h2 className="text-3xl font-black text-[#000000] mb-4">Subscribe to Our Odoo Newsletter</h2>
-            <p className="text-neutral-800 mb-8">
-              Stay updated with the latest Odoo ERP insights, ZATCA compliance updates, and Odoo implementation best practices from certified Odoo Silver Partners in Saudi Arabia.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <input 
-                type="email" 
-                placeholder="Your email address" 
-                className="flex h-10 w-full rounded-full border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-              />
-              <Button className="rounded-full">Subscribe</Button>
+        <section className="py-16 bg-[#714B67] text-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-3xl mx-auto bg-white/10 p-8 md:p-12 rounded-2xl backdrop-blur-sm border border-white/20">
+              <div className="text-center">
+                <h2 className="text-3xl font-black mb-4">Subscribe to Our Newsletter</h2>
+                <p className="text-gray-100 mb-8 max-w-2xl mx-auto">
+                  Stay updated with the latest Odoo ERP insights, ZATCA compliance updates, and implementation best practices from our certified Odoo experts.
+                </p>
+                <div className="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto">
+                  <input 
+                    type="email" 
+                    placeholder="Your email address" 
+                    className="flex h-12 w-full rounded-full border border-white/30 bg-white/10 px-5 py-3 text-white ring-offset-background placeholder:text-white/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                  />
+                  <Button size="lg" className="rounded-full bg-white text-[#714B67] hover:bg-gray-100 font-medium min-w-[120px]">
+                    Subscribe
+                  </Button>
+                </div>
+              </div>
             </div>
           </div>
         </section>
