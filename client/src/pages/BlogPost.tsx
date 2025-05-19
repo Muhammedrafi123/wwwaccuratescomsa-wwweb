@@ -2,6 +2,7 @@ import { useState } from "react";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   Link 
 } from "wouter";
@@ -31,6 +32,7 @@ import OdooBlogBanner from "@/assets/svg/OdooBlogBanner";
 export default function BlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = "Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia";

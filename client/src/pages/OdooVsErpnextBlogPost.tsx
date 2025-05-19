@@ -2,6 +2,7 @@ import { useState } from "react";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   Link 
 } from "wouter";
@@ -42,6 +43,7 @@ import OdooVsErpnextBlogBanner from "@/assets/svg/OdooVsErpnextBlogBanner";
 export default function OdooVsErpnextBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = "Odoo vs ERPNext: Which ERP Solution is Right for Your Business?";
@@ -72,20 +74,40 @@ export default function OdooVsErpnextBlogPost() {
   return (
     <>
       <SEO
-        title="Odoo vs ERPNext: Which ERP Solution is Right for Your Business?"
-        description="A detailed comparison of Odoo and ERPNext ERP systems, covering licensing costs, customization options, scalability, performance, integrations, and community support to help you make an informed decision."
-        keywords={[
-          "Odoo vs ERPNext", 
-          "ERP comparison", 
-          "Open source ERP", 
-          "ERP software comparison", 
-          "Odoo features vs ERPNext", 
-          "Business ERP solutions", 
-          "ERP cost comparison", 
-          "ERP customization options", 
-          "Enterprise resource planning software",
-          "Odoo ERPNext differences"
-        ]}
+        title={language === 'ar' 
+          ? "أودو مقابل ERPNext: أي حل تخطيط موارد المؤسسات مناسب لعملك؟"
+          : "Odoo vs ERPNext: Which ERP Solution is Right for Your Business?"
+        }
+        description={language === 'ar'
+          ? "مقارنة تفصيلية بين أنظمة تخطيط موارد المؤسسات أودو وERPNext، تغطي تكاليف الترخيص، وخيارات التخصيص، وقابلية التوسع، والأداء، والتكاملات، ودعم المجتمع لمساعدتك على اتخاذ قرار مستنير."
+          : "A detailed comparison of Odoo and ERPNext ERP systems, covering licensing costs, customization options, scalability, performance, integrations, and community support to help you make an informed decision."
+        }
+        keywords={language === 'ar'
+          ? [
+              "أودو مقابل ERPNext",
+              "مقارنة تخطيط موارد المؤسسات",
+              "تخطيط موارد المؤسسات مفتوح المصدر",
+              "مقارنة برامج تخطيط موارد المؤسسات",
+              "ميزات أودو مقابل ERPNext",
+              "حلول تخطيط موارد المؤسسات للأعمال",
+              "مقارنة تكلفة تخطيط موارد المؤسسات",
+              "خيارات تخصيص تخطيط موارد المؤسسات",
+              "برنامج تخطيط موارد المؤسسات",
+              "اختلافات أودو وERPNext"
+            ]
+          : [
+              "Odoo vs ERPNext", 
+              "ERP comparison", 
+              "Open source ERP", 
+              "ERP software comparison", 
+              "Odoo features vs ERPNext", 
+              "Business ERP solutions", 
+              "ERP cost comparison", 
+              "ERP customization options", 
+              "Enterprise resource planning software",
+              "Odoo ERPNext differences"
+            ]
+        }
         ogType="article"
       />
       <main className="pb-8">
