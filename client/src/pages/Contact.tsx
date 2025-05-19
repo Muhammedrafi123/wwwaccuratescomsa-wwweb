@@ -183,12 +183,20 @@ export default function Contact() {
                   </h2>
                   <ul className="space-y-3">
                     <li className="flex justify-between">
-                      <span className="font-medium">Sunday - Thursday:</span>
-                      <span>9:00 AM - 5:00 PM</span>
+                      <span className="font-medium">
+                        {language === 'ar' ? "الأحد - الخميس:" : "Sunday - Thursday:"}
+                      </span>
+                      <span>
+                        {language === 'ar' ? "٩:٠٠ ص - ٥:٠٠ م" : "9:00 AM - 5:00 PM"}
+                      </span>
                     </li>
                     <li className="flex justify-between">
-                      <span className="font-medium">Friday - Saturday:</span>
-                      <span>Closed</span>
+                      <span className="font-medium">
+                        {language === 'ar' ? "الجمعة - السبت:" : "Friday - Saturday:"}
+                      </span>
+                      <span>
+                        {language === 'ar' ? "مغلق" : "Closed"}
+                      </span>
                     </li>
                   </ul>
                 </div>
