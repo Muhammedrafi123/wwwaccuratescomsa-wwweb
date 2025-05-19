@@ -217,41 +217,69 @@ export default function HrmsManagement() {
               
               <div className="md:w-1/2">
                 <h2 className="text-3xl font-black text-[#000000] mb-6">
-                  Comprehensive Employee Management
+                  {language === 'ar' ? "إدارة شاملة للموظفين" : "Comprehensive Employee Management"}
                 </h2>
-                <p className="text-lg text-gray-700 mb-6">
-                  Maintain a complete employee database with detailed profiles, organizational charts, and document management. Track employee performance, manage career development, and handle compensation all in one centralized system.
+                <p className={`text-lg text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? "الحفاظ على قاعدة بيانات كاملة للموظفين مع ملفات تعريف مفصلة، والهياكل التنظيمية، وإدارة المستندات. تتبع أداء الموظفين، وإدارة التطوير الوظيفي، والتعامل مع التعويضات، كل ذلك في نظام مركزي واحد."
+                    : "Maintain a complete employee database with detailed profiles, organizational charts, and document management. Track employee performance, manage career development, and handle compensation all in one centralized system."
+                  }
                 </p>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`${language === 'ar' ? 'ml-2 mr-0' : 'mr-2'} mt-1`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Centralized employee database with advanced search functionality</span>
+                    <span>
+                      {language === 'ar'
+                        ? "قاعدة بيانات مركزية للموظفين مع وظائف بحث متقدمة"
+                        : "Centralized employee database with advanced search functionality"
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`${language === 'ar' ? 'ml-2 mr-0' : 'mr-2'} mt-1`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Detailed employee profiles with skills, certifications, and employment history</span>
+                    <span>
+                      {language === 'ar'
+                        ? "ملفات تعريف مفصلة للموظفين مع المهارات والشهادات وتاريخ التوظيف"
+                        : "Detailed employee profiles with skills, certifications, and employment history"
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`${language === 'ar' ? 'ml-2 mr-0' : 'mr-2'} mt-1`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Digital document management for contracts, certifications, and official documents</span>
+                    <span>
+                      {language === 'ar'
+                        ? "إدارة المستندات الرقمية للعقود والشهادات والوثائق الرسمية"
+                        : "Digital document management for contracts, certifications, and official documents"
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`${language === 'ar' ? 'ml-2 mr-0' : 'mr-2'} mt-1`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Organizational charts with dynamic reporting structures</span>
+                    <span>
+                      {language === 'ar'
+                        ? "الهياكل التنظيمية مع هياكل تقارير ديناميكية"
+                        : "Organizational charts with dynamic reporting structures"
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`${language === 'ar' ? 'ml-2 mr-0' : 'mr-2'} mt-1`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Performance management tools with customizable review processes</span>
+                    <span>
+                      {language === 'ar'
+                        ? "أدوات إدارة الأداء مع عمليات مراجعة قابلة للتخصيص"
+                        : "Performance management tools with customizable review processes"
+                      }
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -263,15 +291,23 @@ export default function HrmsManagement() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Streamline Your Hiring Process with Odoo
+              {language === 'ar'
+                ? "تبسيط عملية التوظيف الخاصة بك مع أودو"
+                : "Streamline Your Hiring Process with Odoo"
+              }
             </h2>
             
-            <div className="flex flex-col md:flex-row gap-12 items-center">
-              <div className="md:w-1/2">
+            <div className={`flex flex-col md:flex-row gap-12 items-center ${language === 'ar' ? 'rtl' : ''}`}>
+              <div className={`md:w-1/2 ${language === 'ar' ? 'md:order-2' : ''}`}>
                 <div className="bg-gray-50 p-8 rounded-xl">
-                  <h3 className="text-2xl font-black text-[#000000] mb-4">Efficient Recruitment Pipeline</h3>
-                  <p className="text-gray-700 mb-6">
-                    The Odoo HR Module provides a complete applicant tracking system that streamlines your entire recruitment process. From job requisition to onboarding, manage every step efficiently with automated workflows and collaborative tools.
+                  <h3 className={`text-2xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "خط أنابيب توظيف فعال" : "Efficient Recruitment Pipeline"}
+                  </h3>
+                  <p className={`text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "توفر وحدة الموارد البشرية من أودو نظامًا كاملاً لتتبع المتقدمين يبسط عملية التوظيف بأكملها. من طلب الوظيفة إلى التعيين، إدارة كل خطوة بكفاءة مع سير العمل المؤتمتة وأدوات التعاون."
+                      : "The Odoo HR Module provides a complete applicant tracking system that streamlines your entire recruitment process. From job requisition to onboarding, manage every step efficiently with automated workflows and collaborative tools."
+                    }
                   </p>
                   <div className="space-y-4">
                     <div className="bg-white p-4 rounded-lg shadow-sm">
