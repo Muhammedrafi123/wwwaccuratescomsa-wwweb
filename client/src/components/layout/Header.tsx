@@ -116,53 +116,53 @@ export default function Header() {
                       </DropdownMenuTrigger>
                       <DropdownMenuContent>
                         <DropdownMenuItem asChild>
-                          <Link href="/services" className="w-full cursor-pointer font-bold">
-                            All Services
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/services`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "جميع الخدمات" : "All Services"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services/odoo-consultation" className="w-full cursor-pointer font-bold">
-                            Odoo Consultation
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-consultation`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "استشارات أودو" : "Odoo Consultation"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services/odoo-gap-analysis" className="w-full cursor-pointer font-bold">
-                            Odoo Gap Analysis
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-gap-analysis`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "تحليل الفجوة أودو" : "Odoo Gap Analysis"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services/odoo-customization" className="w-full cursor-pointer font-bold">
-                            Odoo Customization
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-customization`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "تخصيص أودو" : "Odoo Customization"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services/odoo-implementation" className="w-full cursor-pointer font-bold">
-                            Odoo Implementation
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-implementation`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "تنفيذ نظام أودو" : "Odoo Implementation"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services/odoo-migration" className="w-full cursor-pointer font-bold">
-                            Odoo Migration
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-migration`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "ترحيل أودو" : "Odoo Migration"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services/odoo-training-support" className="w-full cursor-pointer font-bold">
-                            Odoo Training & Support
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-training-support`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "تدريب ودعم أودو" : "Odoo Training & Support"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services/odoo-integration" className="w-full cursor-pointer font-bold">
-                            Odoo Integration
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-integration`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "تكامل أودو" : "Odoo Integration"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services/zatca-e-invoicing" className="w-full cursor-pointer font-bold">
-                            ZATCA E-Invoicing
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/services/zatca-e-invoicing`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك" : "ZATCA E-Invoicing"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/services/aramco-ariba-integration" className="w-full cursor-pointer font-bold">
-                            Aramco Ariba Integration
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/services/aramco-ariba-integration`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "تكامل أرامكو أريبا" : "Aramco Ariba Integration"}
                           </Link>
                         </DropdownMenuItem>
                       </DropdownMenuContent>
