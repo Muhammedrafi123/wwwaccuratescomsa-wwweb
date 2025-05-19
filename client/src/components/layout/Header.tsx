@@ -78,13 +78,23 @@ export default function Header() {
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions/aramco-ariba-integration" className="w-full cursor-pointer font-bold">
-                            Aramco Ariba Integration
+                          <Link href="/solutions/finance-management" className="w-full cursor-pointer font-bold">
+                            Finance Management
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions#zatca" className="w-full cursor-pointer font-bold">
-                            ZATCA E-Invoicing
+                          <Link href="/solutions/hrms-management" className="w-full cursor-pointer font-bold">
+                            HR Management
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/solutions/fleet-management" className="w-full cursor-pointer font-bold">
+                            Fleet Management
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/solutions/plm-management" className="w-full cursor-pointer font-bold">
+                            Product Lifecycle
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
@@ -143,6 +153,16 @@ export default function Header() {
                         <DropdownMenuItem asChild>
                           <Link href="/services/odoo-integration" className="w-full cursor-pointer font-bold">
                             Odoo Integration
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/services/zatca-e-invoicing" className="w-full cursor-pointer font-bold">
+                            ZATCA E-Invoicing
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href="/services/aramco-ariba-integration" className="w-full cursor-pointer font-bold">
+                            Aramco Ariba Integration
                           </Link>
                         </DropdownMenuItem>
                       </DropdownMenuContent>
@@ -223,18 +243,32 @@ export default function Header() {
                             Manufacturing
                           </Link>
                           <Link
-                            href="/solutions/aramco-ariba-integration"
+                            href="/solutions/finance-management"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            Aramco Ariba Integration
+                            Finance Management
                           </Link>
                           <Link
-                            href="/solutions#zatca"
+                            href="/solutions/hrms-management"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            ZATCA E-Invoicing
+                            HR Management
+                          </Link>
+                          <Link
+                            href="/solutions/fleet-management"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Fleet Management
+                          </Link>
+                          <Link
+                            href="/solutions/plm-management"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Product Lifecycle
                           </Link>
                           <Link
                             href="/solutions#rental"
@@ -309,6 +343,20 @@ export default function Header() {
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             Odoo Integration
+                          </Link>
+                          <Link
+                            href="/services/zatca-e-invoicing"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            ZATCA E-Invoicing
+                          </Link>
+                          <Link
+                            href="/services/aramco-ariba-integration"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Aramco Ariba Integration
                           </Link>
                         </div>
                       </div>
