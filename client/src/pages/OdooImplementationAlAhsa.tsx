@@ -223,7 +223,7 @@ export default function OdooImplementationAlAhsa() {
                 },
                 { 
                   name: <TranslatedText en="Al Ahsa" ar="الأحساء" />, 
-                  href: "/implementations/odoo-implementation-al-ahsa" 
+                  href: "/odoo-implementation-in-al-ahsa" 
                 }
               ]} 
             />

@@ -100,11 +100,11 @@ function Router() {
           <Route path="/odoo-consultation-in-dhahran" component={OdooConsultationDhahran} />
           <Route path="/odoo-consultation-in-qatif" component={OdooConsultationQatif} />
           <Route path="/implementations" component={Implementations} />
-          <Route path="/implementations/odoo-implementation-nairyah" component={OdooImplementationNairyah} />
-          <Route path="/implementations/odoo-implementation-al-ahsa" component={OdooImplementationAlAhsa} />
-          <Route path="/implementations/odoo-implementation-jubail" component={OdooImplementationJubail} />
-          <Route path="/implementations/odoo-implementation-dharan" component={OdooImplementationDharan} />
-          <Route path="/implementations/odoo-implementation-dammam" component={OdooImplementationDammam} />
+          <Route path="/odoo-implementation-in-nairyah" component={OdooImplementationNairyah} />
+          <Route path="/odoo-implementation-in-al-ahsa" component={OdooImplementationAlAhsa} />
+          <Route path="/odoo-implementation-in-jubail" component={OdooImplementationJubail} />
+          <Route path="/odoo-implementation-in-dharan" component={OdooImplementationDharan} />
+          <Route path="/odoo-implementation-in-dammam" component={OdooImplementationDammam} />
           <Route path="/contact" component={Contact} />
           <Route path="/blog" component={Blog} />
           <Route path="/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
@@ -153,11 +153,11 @@ function Router() {
           <Route path="/ar/odoo-consultation-in-dhahran" component={OdooConsultationDhahran} />
           <Route path="/ar/odoo-consultation-in-qatif" component={OdooConsultationQatif} />
           <Route path="/ar/implementations" component={Implementations} />
-          <Route path="/ar/implementations/odoo-implementation-nairyah" component={OdooImplementationNairyah} />
-          <Route path="/ar/implementations/odoo-implementation-al-ahsa" component={OdooImplementationAlAhsa} />
-          <Route path="/ar/implementations/odoo-implementation-jubail" component={OdooImplementationJubail} />
-          <Route path="/ar/implementations/odoo-implementation-dharan" component={OdooImplementationDharan} />
-          <Route path="/ar/implementations/odoo-implementation-dammam" component={OdooImplementationDammam} />
+          <Route path="/ar/odoo-implementation-in-nairyah" component={OdooImplementationNairyah} />
+          <Route path="/ar/odoo-implementation-in-al-ahsa" component={OdooImplementationAlAhsa} />
+          <Route path="/ar/odoo-implementation-in-jubail" component={OdooImplementationJubail} />
+          <Route path="/ar/odoo-implementation-in-dharan" component={OdooImplementationDharan} />
+          <Route path="/ar/odoo-implementation-in-dammam" component={OdooImplementationDammam} />
           <Route path="/ar/contact" component={Contact} />
           <Route path="/ar/blog" component={Blog} />
           <Route path="/ar/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />

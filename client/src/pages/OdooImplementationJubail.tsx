@@ -222,7 +222,7 @@ export default function OdooImplementationJubail() {
                 },
                 { 
                   name: <TranslatedText en="Jubail" ar="الجبيل" />, 
-                  href: "/implementations/odoo-implementation-jubail" 
+                  href: "/odoo-implementation-in-jubail" 
                 }
               ]} 
             />

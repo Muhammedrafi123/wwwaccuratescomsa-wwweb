@@ -20,8 +20,12 @@ import {
   LucideIcon,
   HeartPulse
 } from "lucide-react";
+import { TranslatedText } from "@/components/shared/TranslationComponents";
+import Breadcrumbs from "@/components/shared/Breadcrumbs";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooImplementationDharan() {
+  const { language } = useLanguage();
   const implementationPhases = [
     {
       title: "Knowledge-Based Discovery",
