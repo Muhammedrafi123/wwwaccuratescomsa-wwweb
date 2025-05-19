@@ -34,9 +34,6 @@ export default function OdooTrainingSupport() {
               <p className="text-lg mb-6 max-w-xl">
                 Expert training and ongoing support to ensure your team maximizes the potential of your Odoo implementation.
               </p>
-              <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
-                <Link href="#benefits">Explore Benefits</Link>
-              </Button>
             </div>
             <div className="md:w-1/2 flex justify-center">
               <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">

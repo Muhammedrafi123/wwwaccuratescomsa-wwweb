@@ -34,9 +34,6 @@ export default function OdooIntegration() {
               <p className="text-lg mb-6 max-w-xl">
                 Connect your Odoo ERP with third-party applications and systems for seamless data flow and optimized business processes.
               </p>
-              <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
-                <Link href="#benefits">Explore Benefits</Link>
-              </Button>
             </div>
             <div className="md:w-1/2 flex justify-center">
               <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">

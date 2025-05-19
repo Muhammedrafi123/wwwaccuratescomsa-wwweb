@@ -34,9 +34,6 @@ export default function OdooMigration() {
               <p className="text-lg mb-6 max-w-xl">
                 Seamless data migration services from your legacy systems to Odoo ERP with minimal business disruption.
               </p>
-              <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
-                <Link href="#migration-process">Explore Migration Process</Link>
-              </Button>
             </div>
             <div className="md:w-1/2 flex justify-center">
               <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
