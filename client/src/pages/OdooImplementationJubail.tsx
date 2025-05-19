@@ -191,18 +191,36 @@ export default function OdooImplementationJubail() {
   return (
     <>
       <SEO
-        title="Odoo Implementation in Jubail | Industrial ERP Solutions | Accurate"
-        description="Industrial-strength Odoo ERP implementation services for Jubail Industrial City. Our specialized solutions address the unique needs of petrochemical, manufacturing, and industrial service operations."
-        keywords={[
-          "Odoo implementation Jubail",
-          "Industrial City ERP",
-          "Petrochemical ERP solutions",
-          "Manufacturing software Jubail",
-          "Royal Commission compliant ERP",
-          "Industrial safety management systems",
-          "Industrial maintenance software",
-          "Jubail industrial operations"
-        ]}
+        title={language === 'ar' 
+          ? "تطبيق أودو في الجبيل | حلول تخطيط موارد المؤسسات الصناعية | أكيوريت"
+          : "Odoo Implementation in Jubail | Industrial ERP Solutions | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات تطبيق تخطيط موارد المؤسسات أودو ذات القوة الصناعية لمدينة الجبيل الصناعية. تلبي حلولنا المتخصصة الاحتياجات الفريدة لعمليات البتروكيماويات والتصنيع والخدمات الصناعية."
+          : "Industrial-strength Odoo ERP implementation services for Jubail Industrial City. Our specialized solutions address the unique needs of petrochemical, manufacturing, and industrial service operations."
+        }
+        keywords={language === 'ar'
+          ? [
+              "تطبيق أودو الجبيل",
+              "تخطيط موارد المؤسسات للمدينة الصناعية",
+              "حلول تخطيط موارد المؤسسات للبتروكيماويات",
+              "برمجيات التصنيع الجبيل",
+              "تخطيط موارد المؤسسات متوافق مع الهيئة الملكية",
+              "أنظمة إدارة السلامة الصناعية",
+              "برمجيات الصيانة الصناعية",
+              "العمليات الصناعية بالجبيل"
+            ]
+          : [
+              "Odoo implementation Jubail",
+              "Industrial City ERP",
+              "Petrochemical ERP solutions",
+              "Manufacturing software Jubail",
+              "Royal Commission compliant ERP",
+              "Industrial safety management systems",
+              "Industrial maintenance software",
+              "Jubail industrial operations"
+            ]
+        }
         ogType="website"
       />
 
@@ -237,17 +255,27 @@ export default function OdooImplementationJubail() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Implementation in Jubail
+                {language === 'ar' 
+                  ? "تطبيق أودو في الجبيل"
+                  : "Odoo Implementation in Jubail"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                Industrial-strength Odoo ERP implementation services tailored for Jubail Industrial City's demanding environment. Our solutions optimize operations for petrochemical, manufacturing, and industrial service businesses with safety and compliance at the core.
+                {language === 'ar'
+                  ? "خدمات تطبيق تخطيط موارد المؤسسات أودو ذات القوة الصناعية مصممة خصيصًا لبيئة مدينة الجبيل الصناعية المتطلبة. تعمل حلولنا على تحسين العمليات لشركات البتروكيماويات والتصنيع والخدمات الصناعية مع وضع السلامة والامتثال في الصميم."
+                  : "Industrial-strength Odoo ERP implementation services tailored for Jubail Industrial City's demanding environment. Our solutions optimize operations for petrochemical, manufacturing, and industrial service businesses with safety and compliance at the core."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/implementations">Explore Our Implementations</Link>
+                  <Link href={language === 'ar' ? "/ar/implementations" : "/implementations"}>
+                    {language === 'ar' ? "استكشاف تطبيقاتنا" : "Explore Our Implementations"}
+                  </Link>
                 </Button>
               </div>
             </div>

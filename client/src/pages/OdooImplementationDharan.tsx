@@ -191,18 +191,36 @@ export default function OdooImplementationDharan() {
   return (
     <>
       <SEO
-        title="Odoo Implementation in Dharan | Knowledge Economy Solutions | Accurate"
-        description="Specialized Odoo ERP implementation services for Dharan's knowledge-based organizations. Our solutions are tailored for educational institutions, research organizations, healthcare facilities, and corporate knowledge centers."
-        keywords={[
-          "Odoo implementation Dharan",
-          "Academic ERP systems",
-          "Research management software",
-          "Educational institution ERP",
-          "Healthcare management systems",
-          "Knowledge management solutions",
-          "Academic workflow automation",
-          "Eastern Province educational software"
-        ]}
+        title={language === 'ar' 
+          ? "تطبيق أودو في الظهران | حلول اقتصاد المعرفة | أكيوريت"
+          : "Odoo Implementation in Dharan | Knowledge Economy Solutions | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات تطبيق تخطيط موارد المؤسسات أودو المتخصصة للمؤسسات القائمة على المعرفة في الظهران. حلولنا مصممة خصيصًا للمؤسسات التعليمية ومنظمات البحث والمرافق الصحية ومراكز المعرفة المؤسسية."
+          : "Specialized Odoo ERP implementation services for Dharan's knowledge-based organizations. Our solutions are tailored for educational institutions, research organizations, healthcare facilities, and corporate knowledge centers."
+        }
+        keywords={language === 'ar'
+          ? [
+              "تطبيق أودو الظهران",
+              "أنظمة تخطيط موارد المؤسسات الأكاديمية",
+              "برمجيات إدارة الأبحاث",
+              "تخطيط موارد المؤسسات التعليمية",
+              "أنظمة إدارة الرعاية الصحية",
+              "حلول إدارة المعرفة",
+              "أتمتة سير العمل الأكاديمي",
+              "برمجيات تعليمية في المنطقة الشرقية"
+            ]
+          : [
+              "Odoo implementation Dharan",
+              "Academic ERP systems",
+              "Research management software",
+              "Educational institution ERP",
+              "Healthcare management systems",
+              "Knowledge management solutions",
+              "Academic workflow automation",
+              "Eastern Province educational software"
+            ]
+        }
         ogType="website"
       />
 
