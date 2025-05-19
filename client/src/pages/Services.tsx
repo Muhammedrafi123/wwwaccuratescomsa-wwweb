@@ -302,52 +302,82 @@ export default function Services() {
 
         <section id="aramco-ariba" className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <div className="flex flex-col lg:flex-row gap-12">
+            <div className={`flex flex-col lg:flex-row gap-12 ${language === 'ar' ? 'lg:flex-row-reverse' : ''}`}>
               <div className="lg:w-2/3">
-                <h3 className="text-2xl font-black text-[#000000] mb-6">Aramco Ariba Integration Solution</h3>
-                <p className="text-lg mb-6">
-                  Streamline your vendor relationship with Saudi Aramco through our specialized Odoo-Ariba integration solution. Our experts help businesses seamlessly connect their Odoo ERP system with Aramco's Ariba platform, automating data exchange and improving procurement processes.
+                <h3 className={`text-2xl font-black text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "حل تكامل أرامكو أريبا" : "Aramco Ariba Integration Solution"}
+                </h3>
+                <p className={`text-lg mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? "تبسيط علاقتك كمورد مع أرامكو السعودية من خلال حل تكامل أودو-أريبا المتخصص لدينا. يساعد خبراؤنا الشركات على ربط نظام أودو لتخطيط موارد المؤسسات بسلاسة مع منصة أريبا من أرامكو، مما يؤدي إلى أتمتة تبادل البيانات وتحسين عمليات الشراء."
+                    : "Streamline your vendor relationship with Saudi Aramco through our specialized Odoo-Ariba integration solution. Our experts help businesses seamlessly connect their Odoo ERP system with Aramco's Ariba platform, automating data exchange and improving procurement processes."
+                  }
                 </p>
                 
-                <h4 className="text-xl font-black text-[#000000] mb-4">Key Benefits:</h4>
+                <h4 className={`text-xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الفوائد الرئيسية:" : "Key Benefits:"}
+                </h4>
                 <ul className="space-y-4 mb-8">
-                  <li className="flex items-start">
-                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`${language === 'ar' ? 'ml-3 mr-0' : 'mr-3'} mt-1 bg-green-100 p-1 rounded-full`}>
                       <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
                     <div>
-                      <h5 className="font-black">Automated Data Synchronization</h5>
-                      <p>Eliminate manual data entry by automating the synchronization between your Odoo system and Aramco's Ariba platform.</p>
+                      <h5 className="font-black">
+                        {language === 'ar' ? "مزامنة البيانات الآلية" : "Automated Data Synchronization"}
+                      </h5>
+                      <p>
+                        {language === 'ar'
+                          ? "القضاء على إدخال البيانات اليدوي من خلال أتمتة المزامنة بين نظام أودو الخاص بك ومنصة أريبا من أرامكو."
+                          : "Eliminate manual data entry by automating the synchronization between your Odoo system and Aramco's Ariba platform."
+                        }
+                      </p>
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`${language === 'ar' ? 'ml-3 mr-0' : 'mr-3'} mt-1 bg-green-100 p-1 rounded-full`}>
                       <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
                     <div>
-                      <h5 className="font-black">Streamlined Procurement</h5>
-                      <p>Improve procurement efficiency with automated purchase orders, invoices, and payment processing between systems.</p>
+                      <h5 className="font-black">
+                        {language === 'ar' ? "تبسيط المشتريات" : "Streamlined Procurement"}
+                      </h5>
+                      <p>
+                        {language === 'ar'
+                          ? "تحسين كفاءة المشتريات من خلال أوامر الشراء الآلية والفواتير ومعالجة المدفوعات بين الأنظمة."
+                          : "Improve procurement efficiency with automated purchase orders, invoices, and payment processing between systems."
+                        }
+                      </p>
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`${language === 'ar' ? 'ml-3 mr-0' : 'mr-3'} mt-1 bg-green-100 p-1 rounded-full`}>
                       <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
                     <div>
-                      <h5 className="font-black">Custom Workflow Support</h5>
-                      <p>Custom workflows tailored to align with Aramco's processes, including approvals and document management.</p>
+                      <h5 className="font-black">
+                        {language === 'ar' ? "دعم سير العمل المخصص" : "Custom Workflow Support"}
+                      </h5>
+                      <p>
+                        {language === 'ar'
+                          ? "سير عمل مخصص مصمم ليتماشى مع عمليات أرامكو، بما في ذلك الموافقات وإدارة المستندات."
+                          : "Custom workflows tailored to align with Aramco's processes, including approvals and document management."
+                        }
+                      </p>
                     </div>
                   </li>
                 </ul>
-                <div className="mt-4">
+                <div className={`mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
                   <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
-                    <Link href="/solutions/aramco-ariba-integration">Learn More</Link>
+                    <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/aramco-ariba-integration`}>
+                      {language === 'ar' ? "تعرف على المزيد" : "Learn More"}
+                    </Link>
                   </Button>
                 </div>
               </div>
