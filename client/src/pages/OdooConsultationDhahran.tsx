@@ -9,7 +9,7 @@ import {
   ClipboardList,
   Database,
   Building,
-  Oil,
+  Droplets,
   GraduationCap,
   Phone,
   Bot,
@@ -21,7 +21,7 @@ import { Link } from "wouter";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { WithTranslation } from "@/components/shared/WithTranslation";
+import { TranslatedText } from "@/components/shared/TranslatedText";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooConsultationDhahran() {

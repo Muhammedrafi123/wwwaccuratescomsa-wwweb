@@ -19,7 +19,7 @@ import { Link } from "wouter";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { WithTranslation } from "@/components/shared/WithTranslation";
+import { TranslatedText } from "@/components/shared/TranslatedText";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooConsultationAlAhsa() {
@@ -189,13 +189,13 @@ export default function OdooConsultationAlAhsa() {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black mb-6">
-                <WithTranslation
+                <TranslatedText
                   en="Odoo Consultation Services in Al Ahsa"
                   ar="خدمات استشارات أودو في الأحساء"
                 />
               </h1>
               <p className="text-lg md:text-xl mb-8 leading-relaxed">
-                <WithTranslation
+                <TranslatedText
                   en="Expert Odoo ERP consultation tailored for Al Ahsa's agricultural businesses, traditional industries, and tourism sector. Our certified consultants help optimize your operations with Odoo's powerful business management solutions."
                   ar="استشارات متخصصة في نظام أودو لإدارة موارد المؤسسات مصممة خصيصًا للشركات الزراعية والصناعات التقليدية وقطاع السياحة في الأحساء. يساعد مستشارونا المعتمدون في تحسين عملياتك باستخدام حلول أودو القوية لإدارة الأعمال."
                 />
@@ -203,7 +203,7 @@ export default function OdooConsultationAlAhsa() {
               <div className="flex flex-col sm:flex-row justify-center gap-4 mt-8">
                 <Button asChild size="lg" className="text-base">
                   <Link href="/contact">
-                    <WithTranslation
+                    <TranslatedText
                       en="Schedule a Consultation"
                       ar="جدولة استشارة"
                     />
@@ -211,7 +211,7 @@ export default function OdooConsultationAlAhsa() {
                 </Button>
                 <Button asChild size="lg" variant="outline" className="bg-white bg-opacity-20 text-white border-white text-base">
                   <Link href="/services/odoo-implementation">
-                    <WithTranslation
+                    <TranslatedText
                       en="Our Implementation Process"
                       ar="عملية التنفيذ لدينا"
                     />
@@ -227,19 +227,19 @@ export default function OdooConsultationAlAhsa() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <Badge className="mb-4 text-sm font-medium px-4 py-1">
-                <WithTranslation
+                <TranslatedText
                   en="SPECIALIZED FOR AL AHSA"
                   ar="متخصص للأحساء"
                 />
               </Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
-                <WithTranslation
+                <TranslatedText
                   en="Our Consultation Services"
                   ar="خدمات الاستشارات لدينا"
                 />
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                <WithTranslation
+                <TranslatedText
                   en="Comprehensive Odoo consultation services designed specifically for businesses operating in Al Ahsa and the surrounding region."
                   ar="خدمات استشارات أودو الشاملة المصممة خصيصًا للشركات العاملة في الأحساء والمنطقة المحيطة بها."
                 />
