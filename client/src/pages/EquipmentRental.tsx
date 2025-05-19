@@ -10,19 +10,19 @@ export default function EquipmentRental() {
       title: "Mobilization & Demobilization",
       icon: <Truck className="h-8 w-8 text-white" />,
       description: "Streamline mobilization and demobilization processes effectively.",
-      bgColor: "bg-yellow-400"
+      bgColor: "bg-[#714B67]"
     },
     {
       title: "Checklist validation",
       icon: <ClipboardCheck className="h-8 w-8 text-white" />,
       description: "Ensure accuracy and compliance through checklist validation.",
-      bgColor: "bg-yellow-400"
+      bgColor: "bg-[#714B67]"
     },
     {
       title: "Invoice Automation",
       icon: <BarChart2 className="h-8 w-8 text-white" />,
       description: "Effortlessly streamline your invoicing processes with automation.",
-      bgColor: "bg-yellow-400"
+      bgColor: "bg-[#714B67]"
     },
     {
       title: "Timesheet Generation",
@@ -127,14 +127,14 @@ export default function EquipmentRental() {
                 <ul className="space-y-4">
                   {whatWeHave.map((item, index) => (
                     <li key={index} className="flex items-center justify-center gap-2">
-                      <span className="text-yellow-400">•</span>
+                      <span className="text-primary">•</span>
                       <span>{item}</span>
                     </li>
                   ))}
                 </ul>
               </div>
             </div>
-            <div className="bg-yellow-400 text-gray-900 p-12 md:p-16">
+            <div className="bg-[#714B67] text-white p-12 md:p-16">
               <div className="flex flex-col items-center text-center">
                 <BarChart2 className="h-16 w-16 mb-8" />
                 <h2 className="text-3xl font-black mb-8">What You Get</h2>
@@ -178,12 +178,12 @@ export default function EquipmentRental() {
         </section>
 
         {/* Call to Action */}
-        <section className="py-16 bg-yellow-400">
+        <section className="py-16 bg-[#714B67]">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-black mb-6 text-[#000000]">
+            <h2 className="text-3xl font-black mb-6 text-white">
               Have you made up your mind?
             </h2>
-            <p className="text-lg mb-8 text-gray-800">
+            <p className="text-lg mb-8 text-gray-200">
               Contact us for a personalized meeting
             </p>
             <Button asChild size="lg" className="rounded-full bg-[#1ea18c] hover:bg-[#0d8d78] text-white border-0">
