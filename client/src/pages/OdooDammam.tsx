@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   ArrowRight, 
   CheckCircle2,
@@ -22,6 +23,7 @@ import {
 } from "lucide-react";
 
 export default function OdooDammam() {
+  const { language } = useLanguage();
   const consultationServices = [
     {
       id: 1,
@@ -174,19 +176,38 @@ export default function OdooDammam() {
   return (
     <>
       <SEO
-        title="Odoo Consultation in Dammam | Logistics ERP Experts | Accurate"
-        description="Expert Odoo consultation services in Dammam. Our specialized consultants help logistics, manufacturing, and trading businesses optimize operations with tailored ERP solutions."
-        keywords={[
-          "Odoo consultation Dammam", 
-          "Logistics ERP Dammam", 
-          "Port business ERP solutions", 
-          "Dammam Odoo partner", 
-          "Supply chain optimization", 
-          "Manufacturing ERP Dammam", 
-          "Maritime business systems", 
-          "ZATCA compliant ERP",
-          "Odoo Eastern Province"
-        ]}
+        title={language === 'ar' 
+          ? "استشارات أودو في الدمام | خبراء تخطيط موارد المؤسسات للخدمات اللوجستية | أكيوريت"
+          : "Odoo Consultation in Dammam | Logistics ERP Experts | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات استشارات أودو المتخصصة في الدمام. يساعد مستشارونا المتخصصون الشركات اللوجستية والتصنيعية والتجارية على تحسين العمليات من خلال حلول تخطيط موارد المؤسسات المخصصة."
+          : "Expert Odoo consultation services in Dammam. Our specialized consultants help logistics, manufacturing, and trading businesses optimize operations with tailored ERP solutions."
+        }
+        keywords={language === 'ar'
+          ? [
+              "استشارات أودو الدمام",
+              "تخطيط موارد المؤسسات اللوجستية الدمام",
+              "حلول تخطيط موارد المؤسسات لأعمال الموانئ",
+              "شريك أودو الدمام",
+              "تحسين سلسلة التوريد",
+              "تخطيط موارد المؤسسات للتصنيع الدمام",
+              "أنظمة الأعمال البحرية",
+              "تخطيط موارد المؤسسات متوافق مع هيئة الزكاة والضريبة والجمارك",
+              "أودو المنطقة الشرقية"
+            ]
+          : [
+              "Odoo consultation Dammam", 
+              "Logistics ERP Dammam", 
+              "Port business ERP solutions", 
+              "Dammam Odoo partner", 
+              "Supply chain optimization", 
+              "Manufacturing ERP Dammam", 
+              "Maritime business systems", 
+              "ZATCA compliant ERP",
+              "Odoo Eastern Province"
+            ]
+        }
         ogType="website"
       />
       <main className="overflow-hidden">
@@ -198,17 +219,27 @@ export default function OdooDammam() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Consultation in Dammam
+                {language === 'ar' 
+                  ? "استشارات أودو في الدمام"
+                  : "Odoo Consultation in Dammam"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                Specialized Odoo ERP consultation services for Dammam's logistics, manufacturing, and trading businesses. Our local consultants deliver tailored solutions to optimize operations in Saudi Arabia's key commercial hub.
+                {language === 'ar'
+                  ? "خدمات استشارات أودو المتخصصة لتخطيط موارد المؤسسات للشركات اللوجستية والتصنيعية والتجارية في الدمام. يقدم مستشارونا المحليون حلولًا مخصصة لتحسين العمليات في المركز التجاري الرئيسي للمملكة العربية السعودية."
+                  : "Specialized Odoo ERP consultation services for Dammam's logistics, manufacturing, and trading businesses. Our local consultants deliver tailored solutions to optimize operations in Saudi Arabia's key commercial hub."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/services">Explore Our Services</Link>
+                  <Link href={language === 'ar' ? "/ar/services" : "/services"}>
+                    {language === 'ar' ? "استكشاف خدماتنا" : "Explore Our Services"}
+                  </Link>
                 </Button>
               </div>
             </div>

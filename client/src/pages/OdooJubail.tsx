@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   ArrowRight, 
   CheckCircle2,
@@ -20,6 +21,7 @@ import {
 } from "lucide-react";
 
 export default function OdooJubail() {
+  const { language } = useLanguage();
   const consultationServices = [
     {
       id: 1,
@@ -172,19 +174,38 @@ export default function OdooJubail() {
   return (
     <>
       <SEO
-        title="Odoo Consultation in Jubail | Industrial ERP Experts | Accurate"
-        description="Specialized Odoo consultation services for Jubail Industrial City. Our expert consultants provide tailored ERP solutions for petrochemical, manufacturing, and industrial service companies."
-        keywords={[
-          "Odoo consultation Jubail", 
-          "Industrial ERP Jubail", 
-          "Petrochemical ERP solutions", 
-          "Jubail Industrial City Odoo", 
-          "Manufacturing ERP Jubail", 
-          "Industrial compliance systems", 
-          "Chemical industry ERP", 
-          "ZATCA compliant industrial ERP",
-          "Odoo Eastern Province"
-        ]}
+        title={language === 'ar' 
+          ? "استشارات أودو في الجبيل | خبراء تخطيط موارد المؤسسات الصناعية | أكيوريت"
+          : "Odoo Consultation in Jubail | Industrial ERP Experts | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات استشارات أودو المتخصصة لمدينة الجبيل الصناعية. يقدم مستشارونا الخبراء حلول تخطيط موارد المؤسسات المخصصة لشركات البتروكيماويات والتصنيع والخدمات الصناعية."
+          : "Specialized Odoo consultation services for Jubail Industrial City. Our expert consultants provide tailored ERP solutions for petrochemical, manufacturing, and industrial service companies."
+        }
+        keywords={language === 'ar'
+          ? [
+              "استشارات أودو الجبيل",
+              "تخطيط موارد المؤسسات الصناعية الجبيل",
+              "حلول تخطيط موارد المؤسسات للبتروكيماويات",
+              "أودو مدينة الجبيل الصناعية",
+              "تخطيط موارد المؤسسات للتصنيع الجبيل",
+              "أنظمة الامتثال الصناعي",
+              "تخطيط موارد المؤسسات لصناعة المواد الكيميائية",
+              "تخطيط موارد المؤسسات الصناعية متوافق مع هيئة الزكاة والضريبة والجمارك",
+              "أودو المنطقة الشرقية"
+            ]
+          : [
+              "Odoo consultation Jubail", 
+              "Industrial ERP Jubail", 
+              "Petrochemical ERP solutions", 
+              "Jubail Industrial City Odoo", 
+              "Manufacturing ERP Jubail", 
+              "Industrial compliance systems", 
+              "Chemical industry ERP", 
+              "ZATCA compliant industrial ERP",
+              "Odoo Eastern Province"
+            ]
+        }
         ogType="website"
       />
       <main className="overflow-hidden">
