@@ -529,42 +529,52 @@ export default function OdooMigration() {
         </div>
         
         <div className="container mx-auto px-4 text-center relative z-10">
-          <h2 className="text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto">
-            Ready to Migrate Your Data to Odoo?
+          <h2 className={`text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar'
+              ? 'هل أنت مستعد لترحيل بياناتك إلى أودو؟'
+              : 'Ready to Migrate Your Data to Odoo?'
+            }
           </h2>
           
-          <p className="text-lg mb-10 max-w-2xl mx-auto">
-            Contact us today to schedule a consultation and learn how we can make your transition to Odoo smooth and hassle-free. Our expert team is ready to guide you through every step of the migration process.
+          <p className={`text-lg mb-10 max-w-2xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar'
+              ? 'اتصل بنا اليوم لجدولة استشارة ومعرفة كيف يمكننا جعل انتقالك إلى أودو سلسًا وخاليًا من المتاعب. فريق الخبراء لدينا مستعد لإرشادك خلال كل خطوة من عملية الترحيل.'
+              : 'Contact us today to schedule a consultation and learn how we can make your transition to Odoo smooth and hassle-free. Our expert team is ready to guide you through every step of the migration process.'
+            }
           </p>
           
-          <div className="flex flex-col sm:flex-row justify-center gap-4 items-center">
+          <div className={`flex flex-col sm:flex-row justify-center gap-4 items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
             <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
-              <Link href="/contact">Contact Us</Link>
+              <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                {language === 'ar' ? 'اتصل بنا' : 'Contact Us'}
+              </Link>
             </Button>
             
             <Button asChild size="lg" variant="ghost" className="rounded-full border-2 border-white text-white hover:bg-white/10">
-              <Link href="/services">Explore Other Services</Link>
+              <Link href={language === 'ar' ? '/ar/services' : '/services'}>
+                {language === 'ar' ? 'استكشاف الخدمات الأخرى' : 'Explore Other Services'}
+              </Link>
             </Button>
           </div>
           
           <div className="mt-12 flex flex-wrap justify-center gap-8">
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>Certified Odoo Experts</span>
+              <span>{language === 'ar' ? 'خبراء أودو معتمدون' : 'Certified Odoo Experts'}</span>
             </div>
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>Data Security Guaranteed</span>
+              <span>{language === 'ar' ? 'ضمان أمن البيانات' : 'Data Security Guaranteed'}</span>
             </div>
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>Local Saudi Arabia Support</span>
+              <span>{language === 'ar' ? 'دعم محلي في المملكة العربية السعودية' : 'Local Saudi Arabia Support'}</span>
             </div>
           </div>
         </div>
