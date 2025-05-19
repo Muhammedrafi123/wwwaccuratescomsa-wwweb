@@ -1,0 +1,738 @@
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { 
+  Users, 
+  UserCheck, 
+  Calendar,
+  Clock,
+  CreditCard,
+  FileText,
+  Briefcase,
+  Award,
+  Check,
+  BarChart2,
+  DollarSign
+} from "lucide-react";
+import BlobShape from "@/assets/svg/BlobShape";
+import { SEO } from "@/components/shared/SEO";
+
+export default function HrmsManagement() {
+  // Define key features of Odoo HR Module
+  const features = [
+    {
+      title: "Employee Directory",
+      description: "Centralized database of all employee information and profiles",
+      icon: <Users className="h-5 w-5" />
+    },
+    {
+      title: "Recruitment",
+      description: "Streamline the entire hiring process from job posting to onboarding",
+      icon: <UserCheck className="h-5 w-5" />
+    },
+    {
+      title: "Time Tracking",
+      description: "Monitor attendance, leaves, and work hours with advanced reporting",
+      icon: <Clock className="h-5 w-5" />
+    },
+    {
+      title: "Leave Management",
+      description: "Efficiently handle employee leave requests, approvals, and balances",
+      icon: <Calendar className="h-5 w-5" />
+    },
+    {
+      title: "Payroll Integration",
+      description: "Seamless connection with payroll systems for accurate compensation",
+      icon: <CreditCard className="h-5 w-5" />
+    },
+    {
+      title: "Expense Management",
+      description: "Track, approve, and manage employee expenses with ease",
+      icon: <DollarSign className="h-5 w-5" />
+    }
+  ];
+
+  // Define HR processes
+  const processes = [
+    {
+      title: "Recruitment",
+      description: "Post job openings, screen applicants, schedule interviews, and make offers all in one platform",
+      steps: ["Create Job Posting", "Screen Applicants", "Interview Process", "Offer Management", "Onboarding"]
+    },
+    {
+      title: "Employee Management",
+      description: "Maintain comprehensive employee records, manage performance, and track career development",
+      steps: ["Employee Profiles", "Performance Reviews", "Career Development", "Skills Management"]
+    },
+    {
+      title: "Time & Attendance",
+      description: "Track working hours, monitor attendance, and manage leave requests efficiently",
+      steps: ["Time Clock", "Attendance Reports", "Leave Requests", "Scheduling"]
+    },
+    {
+      title: "Payroll Processing",
+      description: "Calculate salaries, taxes, and benefits for accurate and compliant payroll management",
+      steps: ["Salary Calculation", "Tax Processing", "Benefits Management", "Payment Processing"]
+    }
+  ];
+
+  return (
+    <>
+      <SEO
+        title="Odoo HR Module | Human Resource Management System | Accurate"
+        description="Optimize your workforce with our comprehensive Odoo HR Module. Employee management, recruitment, time tracking, payroll, and more for businesses in Saudi Arabia."
+        keywords={[
+          "Odoo HR Module",
+          "Human Resource Management System",
+          "Odoo HRMS Saudi Arabia",
+          "Employee management software",
+          "Recruitment management system",
+          "Time tracking solution",
+          "Leave management system",
+          "Payroll management software"
+        ]}
+        ogType="website"
+      />
+      <main className="overflow-hidden">
+        {/* Hero Section */}
+        <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+          <div className="container mx-auto px-4 py-16 md:py-24">
+            <div className="flex flex-col md:flex-row md:items-center">
+              <div className="md:w-1/2 mb-10 md:mb-0">
+                <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
+                  CERTIFIED ODOO SILVER PARTNER
+                </span>
+                <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
+                  Odoo HR Module
+                </h1>
+                <p className="text-lg mb-6 max-w-xl">
+                  Optimize your workforce with our comprehensive Human Resource Management System designed for businesses across Saudi Arabia.
+                </p>
+              </div>
+              <div className="md:w-1/2 flex justify-center">
+                <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
+                  <h3 className="text-xl font-bold mb-3">Transform Your HR Operations</h3>
+                  <p className="mb-6">
+                    Odoo HR Module offers a complete suite of tools to streamline your human resource management. From recruitment to payroll, leave management to employee development, our solution helps you effectively manage your most valuable asset - your people.
+                  </p>
+                  <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
+                    <Link href="/contact">Request Demo</Link>
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Main Features Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
+              Main Features of the Odoo HR Module
+            </h2>
+            
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 mb-12">
+              {features.map((feature, index) => (
+                <div key={index} className="bg-gray-50 p-6 rounded-xl text-center hover:shadow-md transition duration-300">
+                  <div className="w-14 h-14 mx-auto bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                    <div className="text-primary">
+                      {feature.icon}
+                    </div>
+                  </div>
+                  <h3 className="font-bold text-[#000000] mb-2">{feature.title}</h3>
+                  <p className="text-gray-600 text-sm">{feature.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Employee Management Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="flex flex-col md:flex-row items-center gap-12">
+              <div className="md:w-1/2">
+                <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                  <div className="p-1 bg-primary/10">
+                    <div className="flex space-x-1.5 p-2">
+                      <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                    </div>
+                  </div>
+                  <div className="p-4">
+                    <div className="aspect-video bg-gray-100 rounded-md flex items-center justify-center">
+                      <p className="text-gray-400 text-sm">Employee Management Dashboard</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="md:w-1/2">
+                <h2 className="text-3xl font-black text-[#000000] mb-6">
+                  Comprehensive Employee Management
+                </h2>
+                <p className="text-lg text-gray-700 mb-6">
+                  Maintain a complete employee database with detailed profiles, organizational charts, and document management. Track employee performance, manage career development, and handle compensation all in one centralized system.
+                </p>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Centralized employee database with advanced search functionality</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Detailed employee profiles with skills, certifications, and employment history</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Digital document management for contracts, certifications, and official documents</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Organizational charts with dynamic reporting structures</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Performance management tools with customizable review processes</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Recruitment Process Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
+              Streamline Your Hiring Process with Odoo
+            </h2>
+            
+            <div className="flex flex-col md:flex-row gap-12 items-center">
+              <div className="md:w-1/2">
+                <div className="bg-gray-50 p-8 rounded-xl">
+                  <h3 className="text-2xl font-black text-[#000000] mb-4">Efficient Recruitment Pipeline</h3>
+                  <p className="text-gray-700 mb-6">
+                    The Odoo HR Module provides a complete applicant tracking system that streamlines your entire recruitment process. From job requisition to onboarding, manage every step efficiently with automated workflows and collaborative tools.
+                  </p>
+                  <div className="space-y-4">
+                    <div className="bg-white p-4 rounded-lg shadow-sm">
+                      <div className="flex items-center">
+                        <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center mr-3">
+                          <span className="text-primary font-bold">1</span>
+                        </div>
+                        <h4 className="font-bold">Job Requisition</h4>
+                      </div>
+                    </div>
+                    <div className="flex justify-center">
+                      <div className="h-6 w-px border-l-2 border-dashed border-primary"></div>
+                    </div>
+                    <div className="bg-white p-4 rounded-lg shadow-sm">
+                      <div className="flex items-center">
+                        <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center mr-3">
+                          <span className="text-primary font-bold">2</span>
+                        </div>
+                        <h4 className="font-bold">Application Review</h4>
+                      </div>
+                    </div>
+                    <div className="flex justify-center">
+                      <div className="h-6 w-px border-l-2 border-dashed border-primary"></div>
+                    </div>
+                    <div className="bg-white p-4 rounded-lg shadow-sm">
+                      <div className="flex items-center">
+                        <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center mr-3">
+                          <span className="text-primary font-bold">3</span>
+                        </div>
+                        <h4 className="font-bold">Interview Scheduling</h4>
+                      </div>
+                    </div>
+                    <div className="flex justify-center">
+                      <div className="h-6 w-px border-l-2 border-dashed border-primary"></div>
+                    </div>
+                    <div className="bg-white p-4 rounded-lg shadow-sm">
+                      <div className="flex items-center">
+                        <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center mr-3">
+                          <span className="text-primary font-bold">4</span>
+                        </div>
+                        <h4 className="font-bold">Offer & Onboarding</h4>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="md:w-1/2">
+                <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                  <div className="p-1 bg-primary/10">
+                    <div className="flex space-x-1.5 p-2">
+                      <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                    </div>
+                  </div>
+                  <div className="p-4">
+                    <div className="aspect-video bg-gray-100 rounded-md flex items-center justify-center">
+                      <p className="text-gray-400 text-sm">Recruitment Pipeline Dashboard</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="mt-6 bg-gray-50 p-6 rounded-xl">
+                  <h4 className="font-bold text-[#000000] mb-3">Key Benefits:</h4>
+                  <ul className="space-y-2">
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Reduce time-to-hire by up to 40% with streamlined processes</span>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Improve candidate experience with automated communications</span>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Enhance collaboration between HR and hiring managers</span>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Generate insightful recruitment analytics and reports</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Time Tracking Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
+              Effortless Attendance and Time Tracking Solution
+            </h2>
+            
+            <div className="grid md:grid-cols-2 gap-12">
+              <div className="space-y-6">
+                <div className="bg-white p-6 rounded-xl shadow-sm">
+                  <h3 className="text-xl font-black text-[#000000] mb-3">Advanced Time Tracking</h3>
+                  <p className="text-gray-700 mb-4">
+                    Track employee attendance, working hours, and breaks with our comprehensive time management system. Support for multiple check-in/check-out methods including biometric integration.
+                  </p>
+                  <ul className="space-y-2">
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Multiple attendance recording methods (manual, kiosk, biometric)</span>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Overtime calculation and management</span>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Real-time attendance dashboards</span>
+                    </li>
+                  </ul>
+                </div>
+                
+                <div className="bg-white p-6 rounded-xl shadow-sm">
+                  <h3 className="text-xl font-black text-[#000000] mb-3">Custom Work Schedules</h3>
+                  <p className="text-gray-700 mb-4">
+                    Create and manage flexible work schedules including shifts, rotations, and custom working hours. Support for Saudi labor law compliance with automatic worktime calculations.
+                  </p>
+                  <ul className="space-y-2">
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Shift planning and management</span>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Resource allocation and scheduling</span>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Compliance with Saudi labor regulations</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              
+              <div className="space-y-6">
+                <div className="bg-white p-6 rounded-xl shadow-sm">
+                  <h3 className="text-xl font-black text-[#000000] mb-3">Comprehensive Reporting</h3>
+                  <p className="text-gray-700 mb-4">
+                    Generate detailed attendance reports, analyze trends, and identify patterns with our powerful reporting tools. Export reports in multiple formats for easy sharing and analysis.
+                  </p>
+                  <ul className="space-y-2">
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Customizable attendance reports</span>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Tardiness and absence analysis</span>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Working hours analysis by department/team</span>
+                    </li>
+                  </ul>
+                </div>
+                
+                <div className="bg-white p-6 rounded-xl shadow-sm">
+                  <h3 className="text-xl font-black text-[#000000] mb-3">Mobile Access</h3>
+                  <p className="text-gray-700 mb-4">
+                    Empower employees to manage their attendance and time tracking from anywhere with our mobile application. Support for geofencing and location-based check-ins.
+                  </p>
+                  <ul className="space-y-2">
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Mobile check-in/check-out capability</span>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Geofencing for location verification</span>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="mr-2 mt-1">
+                        <Check className="h-4 w-4 text-primary" />
+                      </div>
+                      <span>Real-time notifications and alerts</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Leave Management Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
+              Simplify Employee Leave Management
+            </h2>
+            
+            <div className="flex flex-col md:flex-row gap-12 items-center">
+              <div className="md:w-1/2">
+                <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                  <div className="p-1 bg-primary/10">
+                    <div className="flex space-x-1.5 p-2">
+                      <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                    </div>
+                  </div>
+                  <div className="p-4">
+                    <div className="aspect-video bg-gray-100 rounded-md flex items-center justify-center">
+                      <p className="text-gray-400 text-sm">Leave Management Dashboard</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="md:w-1/2">
+                <div className="space-y-6">
+                  <div>
+                    <h3 className="text-xl font-black text-[#000000] mb-3">Comprehensive Leave System</h3>
+                    <p className="text-gray-700">
+                      Manage all types of employee leaves including annual, sick, maternity/paternity, unpaid, and custom leave types specific to your organization's policies.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h3 className="text-xl font-black text-[#000000] mb-3">Automated Approval Workflows</h3>
+                    <p className="text-gray-700">
+                      Configure multi-level approval workflows based on your organization's hierarchy. Automatic notifications keep both employees and managers informed about leave status changes.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h3 className="text-xl font-black text-[#000000] mb-3">Leave Balance Tracking</h3>
+                    <p className="text-gray-700">
+                      Automatically calculate and track employee leave balances. Configurable rules for leave accrual, carry-over, and expiration based on your company policies.
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h3 className="text-xl font-black text-[#000000] mb-3">Calendar Integration</h3>
+                    <p className="text-gray-700">
+                      Synchronize leave information with team calendars to improve resource planning and project scheduling.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Payroll Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
+              Payroll Management
+            </h2>
+            
+            <div className="grid md:grid-cols-2 gap-12">
+              <div>
+                <h3 className="text-2xl font-black text-[#000000] mb-6">Comprehensive Payroll Solution</h3>
+                <p className="text-lg text-gray-700 mb-6">
+                  Streamline your payroll processes with Odoo's integrated payroll management system. Calculate salaries, manage deductions, generate payslips, and process payments all from a single platform.
+                </p>
+                <ul className="space-y-4">
+                  <li className="flex items-start">
+                    <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                      <BarChart2 className="h-5 w-5 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-[#000000]">Automated Salary Calculation</h4>
+                      <p className="text-gray-700">Automatically calculate salaries based on attendance, overtime, bonuses, and deductions</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                      <FileText className="h-5 w-5 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-[#000000]">Electronic Payslips</h4>
+                      <p className="text-gray-700">Generate and distribute electronic payslips with detailed breakdown of earnings and deductions</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                      <DollarSign className="h-5 w-5 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-[#000000]">Tax Compliance</h4>
+                      <p className="text-gray-700">Built-in tax calculation and reporting in compliance with Saudi Arabia's tax regulations</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              
+              <div className="bg-white p-8 rounded-xl shadow-md">
+                <h3 className="text-xl font-black text-[#000000] mb-4">Key Features</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Integration with attendance and leave management</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Multi-currency support for international businesses</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Support for various payment methods including bank transfers</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Custom salary structures and rules based on job positions</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Detailed reporting and analysis of payroll costs</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Employee loan and advance management</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>End of service benefits calculation</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Integration with accounting for automatic journal entries</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Expense Management Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
+              Optimize Business Finances with Expense Management
+            </h2>
+            
+            <div className="flex flex-col md:flex-row gap-12">
+              <div className="md:w-1/2">
+                <div className="bg-gray-50 p-8 rounded-xl">
+                  <h3 className="text-xl font-black text-[#000000] mb-4">Streamlined Expense Processing</h3>
+                  <p className="text-gray-700 mb-6">
+                    Simplify expense reporting and reimbursement with our comprehensive expense management solution. Employees can easily submit expenses, managers can review and approve them, and finance teams can process reimbursements efficiently.
+                  </p>
+                  
+                  <div className="space-y-4">
+                    <div className="bg-white p-4 rounded-lg shadow-sm">
+                      <div className="flex items-start">
+                        <div className="mr-3 mt-1">
+                          <Check className="h-5 w-5 text-primary" />
+                        </div>
+                        <div>
+                          <h4 className="font-bold text-[#000000]">Mobile Expense Submission</h4>
+                          <p className="text-gray-600 text-sm">Submit expenses on-the-go with receipt photo capture</p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div className="bg-white p-4 rounded-lg shadow-sm">
+                      <div className="flex items-start">
+                        <div className="mr-3 mt-1">
+                          <Check className="h-5 w-5 text-primary" />
+                        </div>
+                        <div>
+                          <h4 className="font-bold text-[#000000]">Multi-level Approval Workflows</h4>
+                          <p className="text-gray-600 text-sm">Configurable approval paths based on amount, category, or department</p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div className="bg-white p-4 rounded-lg shadow-sm">
+                      <div className="flex items-start">
+                        <div className="mr-3 mt-1">
+                          <Check className="h-5 w-5 text-primary" />
+                        </div>
+                        <div>
+                          <h4 className="font-bold text-[#000000]">Expense Policy Enforcement</h4>
+                          <p className="text-gray-600 text-sm">Automated validation against company expense policies</p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div className="bg-white p-4 rounded-lg shadow-sm">
+                      <div className="flex items-start">
+                        <div className="mr-3 mt-1">
+                          <Check className="h-5 w-5 text-primary" />
+                        </div>
+                        <div>
+                          <h4 className="font-bold text-[#000000]">Expense Analytics</h4>
+                          <p className="text-gray-600 text-sm">Comprehensive reporting for budget tracking and cost analysis</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="md:w-1/2">
+                <div className="bg-white p-8 rounded-xl shadow-md h-full">
+                  <h3 className="text-xl font-black text-[#000000] mb-4">Benefits of Integrated Expense Management</h3>
+                  <ul className="space-y-4">
+                    <li className="flex items-start">
+                      <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                        <Clock className="h-5 w-5 text-primary" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-[#000000]">Time Savings</h4>
+                        <p className="text-gray-700">Reduce processing time by up to 75% with automated expense workflows</p>
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                        <DollarSign className="h-5 w-5 text-primary" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-[#000000]">Cost Control</h4>
+                        <p className="text-gray-700">Better visibility into spending patterns helps identify cost-saving opportunities</p>
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                        <FileText className="h-5 w-5 text-primary" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-[#000000]">Compliance</h4>
+                        <p className="text-gray-700">Ensure adherence to company policies and tax regulations</p>
+                      </div>
+                    </li>
+                    <li className="flex items-start">
+                      <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                        <Users className="h-5 w-5 text-primary" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-[#000000]">Employee Satisfaction</h4>
+                        <p className="text-gray-700">Faster reimbursements and transparent process improve employee experience</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CTA Section */}
+        <section className="py-16 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+          <div className="container mx-auto px-4 text-center">
+            <h2 className="text-3xl font-black mb-6">
+              Transform Your HR Management Today
+            </h2>
+            <p className="text-lg max-w-2xl mx-auto mb-8">
+              Discover how Odoo HR Module can streamline your human resource processes, improve employee experience, and optimize your workforce management.
+            </p>
+            <Button asChild size="lg" variant="secondary" className="rounded-full px-8 shadow-lg">
+              <Link href="/contact">Request a Free Consultation</Link>
+            </Button>
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}

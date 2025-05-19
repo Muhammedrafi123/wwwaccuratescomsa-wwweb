@@ -45,6 +45,7 @@ import Implementations from "@/pages/Implementations";
 import AramcoAribaIntegration from "@/pages/AramcoAribaIntegration";
 import ZatcaInvoicing from "@/pages/ZatcaInvoicing";
 import FinanceManagement from "@/pages/FinanceManagement";
+import HrmsManagement from "@/pages/HrmsManagement";
 import Clients from "@/pages/Clients";
 import Locations from "@/pages/Locations";
 import Header from "@/components/layout/Header";
@@ -74,6 +75,7 @@ function Router() {
           <Route path="/solutions/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/solutions/zatca-e-invoicing" component={ZatcaInvoicing} />
           <Route path="/solutions/finance-management" component={FinanceManagement} />
+          <Route path="/solutions/hrms-management" component={HrmsManagement} />
           <Route path="/clients" component={Clients} />
           <Route path="/locations" component={Locations} />
           <Route path="/locations/odoo-riyadh" component={OdooRiyadh} />
