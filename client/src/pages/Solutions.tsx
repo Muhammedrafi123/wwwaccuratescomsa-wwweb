@@ -153,7 +153,65 @@ export default function Solutions() {
           </div>
         </section>
 
-        <section id="rental" className="py-16 bg-gray-50">
+        <section id="aramco-ariba" className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="flex flex-col lg:flex-row gap-12">
+              <div className="lg:w-2/3">
+                <h2 className="text-3xl font-black text-[#000000] mb-6">Aramco Ariba Integration Solution</h2>
+                <p className="text-lg mb-6">
+                  Streamline your vendor relationship with Saudi Aramco through our specialized Odoo-Ariba integration solution. Our experts help businesses seamlessly connect their Odoo ERP system with Aramco's Ariba platform, automating data exchange and improving procurement processes.
+                </p>
+                
+                <h3 className="text-xl font-black text-[#000000] mb-4">Key Benefits:</h3>
+                <ul className="space-y-4 mb-8">
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <CheckIcon className="h-4 w-4 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-black">Automated Data Synchronization</h4>
+                      <p>Eliminate manual data entry by automating the synchronization between your Odoo system and Aramco's Ariba platform.</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <CheckIcon className="h-4 w-4 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-black">Streamlined Procurement</h4>
+                      <p>Improve procurement efficiency with automated purchase orders, invoices, and payment processing between systems.</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <CheckIcon className="h-4 w-4 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-black">Enhanced Visibility</h4>
+                      <p>Gain complete visibility into your Aramco vendor transactions and status directly from your Odoo dashboard.</p>
+                    </div>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                      <CheckIcon className="h-4 w-4 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-black">Custom Workflow Support</h4>
+                      <p>Custom workflows tailored to align with Aramco's processes, including approvals and document management.</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div className="lg:w-1/3 flex items-center justify-center">
+                <div className="bg-white p-8 rounded-2xl shadow-md">
+                  <AramcoAribaIcon className="w-60 h-auto mx-auto" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="rental" className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <div className="flex flex-col lg:flex-row gap-12">
               <div className="lg:w-2/3 order-2 lg:order-1">
