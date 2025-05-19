@@ -83,8 +83,8 @@ export default function Header() {
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions/hrms-management" className="w-full cursor-pointer font-bold">
-                            HR Management
+                          <Link href="/solutions/hrms" className="w-full cursor-pointer font-bold">
+                            HRMS
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
@@ -93,12 +93,12 @@ export default function Header() {
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions/plm-management" className="w-full cursor-pointer font-bold">
-                            Product Lifecycle
+                          <Link href="/solutions/plm" className="w-full cursor-pointer font-bold">
+                            PLM
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions#rental" className="w-full cursor-pointer font-bold">
+                          <Link href="/solutions/equipment-rental" className="w-full cursor-pointer font-bold">
                             Equipment Rental
                           </Link>
                         </DropdownMenuItem>
@@ -250,11 +250,11 @@ export default function Header() {
                             Finance Management
                           </Link>
                           <Link
-                            href="/solutions/hrms-management"
+                            href="/solutions/hrms"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            HR Management
+                            HRMS
                           </Link>
                           <Link
                             href="/solutions/fleet-management"
@@ -264,14 +264,14 @@ export default function Header() {
                             Fleet Management
                           </Link>
                           <Link
-                            href="/solutions/plm-management"
+                            href="/solutions/plm"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            Product Lifecycle
+                            PLM
                           </Link>
                           <Link
-                            href="/solutions#rental"
+                            href="/solutions/equipment-rental"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
