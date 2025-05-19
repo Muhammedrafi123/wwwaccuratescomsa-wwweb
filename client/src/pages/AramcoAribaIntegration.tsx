@@ -13,8 +13,10 @@ import {
   LayoutList,
   Workflow
 } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function AramcoAribaIntegration() {
+  const { language } = useLanguage();
   const capabilities = [
     {
       title: "Data Synchronization",
@@ -51,18 +53,36 @@ export default function AramcoAribaIntegration() {
   return (
     <>
       <SEO
-        title="Aramco Ariba Integration | Odoo ERP Integration | Accurate"
-        description="Streamline your vendor relationship with Saudi Aramco through our specialized Odoo-Ariba integration solution. Enhance communication, automate data synchronization, and improve procurement workflows."
-        keywords={[
-          "Aramco Ariba integration",
-          "Odoo Aramco integration",
-          "SAP Ariba Odoo",
-          "Supplier portal integration",
-          "Saudi Aramco vendor management",
-          "Procurement automation",
-          "Vendor data synchronization",
-          "Aramco supplier solution"
-        ]}
+        title={language === 'ar' 
+          ? "تكامل أرامكو أريبا | تكامل أودو لتخطيط موارد المؤسسات | أكيوريت"
+          : "Aramco Ariba Integration | Odoo ERP Integration | Accurate"
+        }
+        description={language === 'ar'
+          ? "قم بتحسين علاقتك كمورد مع أرامكو السعودية من خلال حل تكامل أودو-أريبا المتخصص لدينا. تعزيز التواصل، وأتمتة مزامنة البيانات، وتحسين سير عمل المشتريات."
+          : "Streamline your vendor relationship with Saudi Aramco through our specialized Odoo-Ariba integration solution. Enhance communication, automate data synchronization, and improve procurement workflows."
+        }
+        keywords={language === 'ar'
+          ? [
+              "تكامل أرامكو أريبا",
+              "تكامل أودو مع أرامكو",
+              "ربط SAP أريبا بأودو",
+              "تكامل بوابة الموردين",
+              "إدارة موردي أرامكو السعودية",
+              "أتمتة المشتريات",
+              "مزامنة بيانات الموردين",
+              "حل موردي أرامكو"
+            ]
+          : [
+              "Aramco Ariba integration",
+              "Odoo Aramco integration",
+              "SAP Ariba Odoo",
+              "Supplier portal integration",
+              "Saudi Aramco vendor management",
+              "Procurement automation",
+              "Vendor data synchronization",
+              "Aramco supplier solution"
+            ]
+        }
         ogType="website"
       />
 
@@ -70,26 +90,36 @@ export default function AramcoAribaIntegration() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4 py-16 md:py-24">
-            <div className="flex flex-col md:flex-row md:justify-between md:items-center">
-              <div className="md:w-1/2 mb-10 md:mb-0">
+            <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+              <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
                 <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                  CERTIFIED ODOO SILVER PARTNER
+                  {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
                 </span>
                 <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                  Aramco Ariba Integration
+                  {language === 'ar' ? 'تكامل أرامكو أريبا' : 'Aramco Ariba Integration'}
                 </h1>
-                <p className="text-lg mb-6 max-w-xl">
-                  Enhance your vendor relationship with Saudi Aramco through our specialized Odoo-Ariba integration solution.
+                <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>
+                  {language === 'ar' 
+                    ? 'تعزيز علاقتك كمورد مع أرامكو السعودية من خلال حل تكامل أودو-أريبا المتخصص لدينا.'
+                    : 'Enhance your vendor relationship with Saudi Aramco through our specialized Odoo-Ariba integration solution.'
+                  }
                 </p>
               </div>
-              <div className="md:w-1/2 flex justify-center">
+              <div className={`md:w-1/2 flex ${language === 'ar' ? 'justify-start' : 'justify-center'}`}>
                 <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                  <h3 className="text-xl font-bold mb-3">Streamline Your Procurement Process</h3>
-                  <p className="mb-6">
-                    Our Odoo-Ariba integration solution helps vendors and manufacturers seamlessly connect with Aramco's procurement system. Automate data exchange, improve communication, and maintain real-time updates with our specialized integration services.
+                  <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'تبسيط عملية المشتريات الخاصة بك' : 'Streamline Your Procurement Process'}
+                  </h3>
+                  <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'يساعد حل تكامل أودو-أريبا الخاص بنا الموردين والمصنعين على الاتصال بسلاسة بنظام المشتريات في أرامكو. قم بأتمتة تبادل البيانات، وتحسين الاتصال، والحفاظ على التحديثات في الوقت الفعلي مع خدمات التكامل المتخصصة لدينا.'
+                      : 'Our Odoo-Ariba integration solution helps vendors and manufacturers seamlessly connect with Aramco\'s procurement system. Automate data exchange, improve communication, and maintain real-time updates with our specialized integration services.'
+                    }
                   </p>
                   <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                    <Link href="/contact">Get Started Today</Link>
+                    <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                      {language === 'ar' ? 'ابدأ اليوم' : 'Get Started Today'}
+                    </Link>
                   </Button>
                 </div>
               </div>
