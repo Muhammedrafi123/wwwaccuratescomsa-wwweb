@@ -11,8 +11,16 @@ import {
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { Language } from "@/contexts/LanguageContext";
 
-const getServicesData = (language) => [
+interface ServiceItem {
+  id: string;
+  icon: any;
+  title: string;
+  description: string;
+}
+
+const getServicesData = (language: Language): ServiceItem[] => [
   {
     id: "consultation",
     icon: ConsultationIcon,
@@ -72,11 +80,20 @@ const getServicesData = (language) => [
 ];
 
 export default function Services() {
+  const { language } = useLanguage();
+  const servicesData = getServicesData(language);
+  
   return (
     <>
       <SEO 
-        title="Odoo ERP Services in Saudi Arabia"
-        description="Explore our comprehensive Odoo services including consultation, implementation, ZATCA integration, customization, migration, and Arabic support for businesses across Saudi Arabia."
+        title={language === 'ar' 
+          ? "خدمات أودو في المملكة العربية السعودية"
+          : "Odoo ERP Services in Saudi Arabia"
+        }
+        description={language === 'ar'
+          ? "استكشف خدمات أودو الشاملة لدينا بما في ذلك الاستشارات، التنفيذ، تكامل هيئة الزكاة والضريبة والجمارك، التخصيص، الترحيل، والدعم باللغة العربية للشركات في جميع أنحاء المملكة العربية السعودية."
+          : "Explore our comprehensive Odoo services including consultation, implementation, ZATCA integration, customization, migration, and Arabic support for businesses across Saudi Arabia."
+        }
         keywords={[
           "Odoo services Saudi Arabia", 
           "Odoo ERP implementation", 
@@ -98,15 +115,35 @@ export default function Services() {
           </div>
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl font-black text-[#000000] mb-8">Odoo ERP Services in Saudi Arabia</h1>
-              <p className="text-lg mb-6">
-                As a Certified Odoo Silver Partner, we offer a complete range of Odoo services serving 14+ regions across Saudi Arabia, helping businesses implement, customize, and optimize their Odoo ERP solutions throughout the Kingdom.
+              <h1 className="text-4xl font-black text-[#000000] mb-8">
+                {language === 'ar' 
+                  ? "خدمات أودو في المملكة العربية السعودية" 
+                  : "Odoo ERP Services in Saudi Arabia"
+                }
+              </h1>
+              <p className={`text-lg mb-6 ${language === 'ar' ? 'rtl' : ''}`}>
+                {language === 'ar'
+                  ? "بصفتنا شريك أودو الفضي المعتمد، نقدم مجموعة كاملة من خدمات أودو التي تخدم أكثر من 14 منطقة في جميع أنحاء المملكة العربية السعودية، مما يساعد الشركات على تنفيذ وتخصيص وتحسين حلول أودو لتخطيط موارد المؤسسات في جميع أنحاء المملكة."
+                  : "As a Certified Odoo Silver Partner, we offer a complete range of Odoo services serving 14+ regions across Saudi Arabia, helping businesses implement, customize, and optimize their Odoo ERP solutions throughout the Kingdom."
+                }
               </p>
               <div className="flex justify-center mb-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-medium">Certified</span>
-                  <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-medium">Silver Partner</span>
+                  {language === 'ar' 
+                    ? (
+                      <>
+                        <span className="ml-1 font-medium">شريك</span>
+                        <span className="font-black text-xl mx-1">أودو</span>
+                        <span className="mr-1 font-medium">الفضي المعتمد</span>
+                      </>
+                    ) : (
+                      <>
+                        <span className="mr-1 font-medium">Certified</span>
+                        <span className="font-black text-xl mx-1">Odoo</span>
+                        <span className="ml-1 font-medium">Silver Partner</span>
+                      </>
+                    )
+                  }
                 </div>
               </div>
             </div>
@@ -122,18 +159,18 @@ export default function Services() {
                   id={service.id}
                   className={`flex flex-col md:flex-row gap-8 p-8 rounded-xl shadow-md ${
                     index % 2 === 0 ? "bg-white" : "bg-gray-50"
-                  }`}
+                  } ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}
                 >
                   <div className="flex-shrink-0 w-16 h-16 md:w-24 md:h-24 bg-primary/10 rounded-full flex items-center justify-center mx-auto md:mx-0">
                     <service.icon className="w-8 h-8 md:w-12 md:h-12 text-primary" />
                   </div>
-                  <div>
-                    <h2 className="text-2xl font-black text-[#000000] mb-4 text-center md:text-left">{service.title}</h2>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h2 className={`text-2xl font-black text-[#000000] mb-4 text-center md:${language === 'ar' ? 'text-right' : 'text-left'}`}>{service.title}</h2>
                     <p className="mb-4">{service.description}</p>
                     {(service.id === "consultation" || service.id === "gap-analysis" || service.id === "customization" || service.id === "implementation" || service.id === "migration" || service.id === "training" || service.id === "integration") && (
-                      <div className="mt-4">
+                      <div className={`mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
                         <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
-                          <Link href={`/services/${
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/services/${
                             service.id === "consultation" ? "odoo-consultation" : 
                             service.id === "gap-analysis" ? "odoo-gap-analysis" : 
                             service.id === "customization" ? "odoo-customization" :
@@ -141,7 +178,9 @@ export default function Services() {
                             service.id === "migration" ? "odoo-migration" :
                             service.id === "training" ? "odoo-training-support" :
                             "odoo-integration"
-                          }`}>Learn More</Link>
+                          }`}>
+                            {language === 'ar' ? "تعرف على المزيد" : "Learn More"}
+                          </Link>
                         </Button>
                       </div>
                     )}
@@ -154,8 +193,10 @@ export default function Services() {
 
         <section id="zatca" className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-[#000000] mb-8 text-center">Specialized Odoo Services for Saudi Arabia</h2>
-            <div className="flex flex-col lg:flex-row gap-12">
+            <h2 className="text-3xl font-black text-[#000000] mb-8 text-center">
+              {language === 'ar' ? "خدمات أودو المتخصصة للمملكة العربية السعودية" : "Specialized Odoo Services for Saudi Arabia"}
+            </h2>
+            <div className={`flex flex-col lg:flex-row gap-12 ${language === 'ar' ? 'lg:flex-row-reverse' : ''}`}>
               <div className="lg:w-1/3">
                 <div className="bg-white p-8 rounded-xl shadow-md flex flex-col items-center justify-center h-full">
                   <div className="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mb-6">
@@ -166,55 +207,92 @@ export default function Services() {
                       <path d="M10 15H14" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-[#000000] mb-2 text-center">ZATCA E-Invoicing</h3>
-                  <p className="text-center text-gray-600">Fully compliant electronic invoicing solution that meets all ZATCA requirements</p>
+                  <h3 className="text-xl font-black text-[#000000] mb-2 text-center">
+                    {language === 'ar' ? "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك" : "ZATCA E-Invoicing"}
+                  </h3>
+                  <p className="text-center text-gray-600">
+                    {language === 'ar'
+                      ? "حل فوترة إلكترونية متوافق تمامًا يلبي جميع متطلبات هيئة الزكاة والضريبة والجمارك"
+                      : "Fully compliant electronic invoicing solution that meets all ZATCA requirements"
+                    }
+                  </p>
                 </div>
               </div>
               <div className="lg:w-2/3">
-                <h3 className="text-2xl font-black text-[#000000] mb-6">ZATCA-Compliant E-Invoicing Solution</h3>
-                <p className="text-lg mb-6">
-                  Ensure your business meets all regulatory requirements with our Odoo-based ZATCA e-Invoicing solution. Built by Certified Odoo Silver Partners, our solution is fully compliant with Phase II of ZATCA regulations, designed to simplify your invoicing process and ensure seamless tax compliance for businesses across Saudi Arabia.
+                <h3 className={`text-2xl font-black text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "حل الفوترة الإلكترونية المتوافق مع هيئة الزكاة والضريبة والجمارك" : "ZATCA-Compliant E-Invoicing Solution"}
+                </h3>
+                <p className={`text-lg mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? "تأكد من أن عملك يلبي جميع المتطلبات التنظيمية مع حل الفوترة الإلكترونية المستند إلى أودو. تم بناؤه بواسطة شركاء أودو الفضيين المعتمدين، حلنا متوافق تمامًا مع المرحلة الثانية من لوائح هيئة الزكاة والضريبة والجمارك، وهو مصمم لتبسيط عملية الفوترة الخاصة بك وضمان الامتثال الضريبي السلس للشركات في جميع أنحاء المملكة العربية السعودية."
+                    : "Ensure your business meets all regulatory requirements with our Odoo-based ZATCA e-Invoicing solution. Built by Certified Odoo Silver Partners, our solution is fully compliant with Phase II of ZATCA regulations, designed to simplify your invoicing process and ensure seamless tax compliance for businesses across Saudi Arabia."
+                  }
                 </p>
                 
-                <h4 className="text-xl font-black text-[#000000] mb-4">Key Features:</h4>
+                <h4 className={`text-xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الميزات الرئيسية:" : "Key Features:"}
+                </h4>
                 <ul className="space-y-4 mb-8">
-                  <li className="flex items-start">
-                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`${language === 'ar' ? 'ml-3 mr-0' : 'mr-3'} mt-1 bg-green-100 p-1 rounded-full`}>
                       <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
                     <div>
-                      <h5 className="font-black">Seamless Integration</h5>
-                      <p>Integrate seamlessly with your existing ERP or POS systems, reducing disruption and ensuring quick adoption.</p>
+                      <h5 className="font-black">
+                        {language === 'ar' ? "تكامل سلس" : "Seamless Integration"}
+                      </h5>
+                      <p>
+                        {language === 'ar'
+                          ? "تكامل بسلاسة مع أنظمة تخطيط موارد المؤسسات أو نقاط البيع الحالية، مما يقلل من الاضطرابات ويضمن التبني السريع."
+                          : "Integrate seamlessly with your existing ERP or POS systems, reducing disruption and ensuring quick adoption."
+                        }
+                      </p>
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`${language === 'ar' ? 'ml-3 mr-0' : 'mr-3'} mt-1 bg-green-100 p-1 rounded-full`}>
                       <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
                     <div>
-                      <h5 className="font-black">QR Code Generation</h5>
-                      <p>Automatically generate compliant QR codes for all your invoices as required by ZATCA regulations.</p>
+                      <h5 className="font-black">
+                        {language === 'ar' ? "إنشاء رمز الاستجابة السريعة" : "QR Code Generation"}
+                      </h5>
+                      <p>
+                        {language === 'ar'
+                          ? "إنشاء رموز QR متوافقة تلقائيًا لجميع فواتيرك كما هو مطلوب من قبل لوائح هيئة الزكاة والضريبة والجمارك."
+                          : "Automatically generate compliant QR codes for all your invoices as required by ZATCA regulations."
+                        }
+                      </p>
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-3 mt-1 bg-green-100 p-1 rounded-full">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`${language === 'ar' ? 'ml-3 mr-0' : 'mr-3'} mt-1 bg-green-100 p-1 rounded-full`}>
                       <svg className="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
                     <div>
-                      <h5 className="font-black">XML Invoice Compliance</h5>
-                      <p>Generate and store XML format invoices that fully comply with ZATCA technical specifications.</p>
+                      <h5 className="font-black">
+                        {language === 'ar' ? "توافق الفواتير بتنسيق XML" : "XML Invoice Compliance"}
+                      </h5>
+                      <p>
+                        {language === 'ar'
+                          ? "إنشاء وتخزين فواتير بتنسيق XML تتوافق تمامًا مع المواصفات الفنية لهيئة الزكاة والضريبة والجمارك."
+                          : "Generate and store XML format invoices that fully comply with ZATCA technical specifications."
+                        }
+                      </p>
                     </div>
                   </li>
                 </ul>
-                <div className="mt-4">
+                <div className={`mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
                   <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
-                    <Link href="/solutions/zatca-e-invoicing">Learn More</Link>
+                    <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/zatca-e-invoicing`}>
+                      {language === 'ar' ? "تعرف على المزيد" : "Learn More"}
+                    </Link>
                   </Button>
                 </div>
               </div>
