@@ -15,38 +15,52 @@ import {
 } from "lucide-react";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function HrmsManagement() {
+  const { t, language } = useLanguage();
   // Define key features of Odoo HR Module
   const features = [
     {
-      title: "Employee Directory",
-      description: "Centralized database of all employee information and profiles",
+      title: language === 'ar' ? "دليل الموظفين" : "Employee Directory",
+      description: language === 'ar' 
+        ? "قاعدة بيانات مركزية لجميع معلومات وملفات الموظفين" 
+        : "Centralized database of all employee information and profiles",
       icon: <Users className="h-5 w-5" />
     },
     {
-      title: "Recruitment",
-      description: "Streamline the entire hiring process from job posting to onboarding",
+      title: language === 'ar' ? "التوظيف" : "Recruitment",
+      description: language === 'ar' 
+        ? "تبسيط عملية التوظيف بالكامل من نشر الوظائف إلى التعيين" 
+        : "Streamline the entire hiring process from job posting to onboarding",
       icon: <UserCheck className="h-5 w-5" />
     },
     {
-      title: "Time Tracking",
-      description: "Monitor attendance, leaves, and work hours with advanced reporting",
+      title: language === 'ar' ? "تتبع الوقت" : "Time Tracking",
+      description: language === 'ar' 
+        ? "مراقبة الحضور والإجازات وساعات العمل مع تقارير متقدمة" 
+        : "Monitor attendance, leaves, and work hours with advanced reporting",
       icon: <Clock className="h-5 w-5" />
     },
     {
-      title: "Leave Management",
-      description: "Efficiently handle employee leave requests, approvals, and balances",
+      title: language === 'ar' ? "إدارة الإجازات" : "Leave Management",
+      description: language === 'ar' 
+        ? "إدارة طلبات إجازات الموظفين والموافقات والأرصدة بكفاءة" 
+        : "Efficiently handle employee leave requests, approvals, and balances",
       icon: <Calendar className="h-5 w-5" />
     },
     {
-      title: "Payroll Integration",
-      description: "Seamless connection with payroll systems for accurate compensation",
+      title: language === 'ar' ? "تكامل الرواتب" : "Payroll Integration",
+      description: language === 'ar' 
+        ? "اتصال سلس مع أنظمة الرواتب للحصول على تعويض دقيق" 
+        : "Seamless connection with payroll systems for accurate compensation",
       icon: <CreditCard className="h-5 w-5" />
     },
     {
-      title: "Expense Management",
-      description: "Track, approve, and manage employee expenses with ease",
+      title: language === 'ar' ? "إدارة النفقات" : "Expense Management",
+      description: language === 'ar' 
+        ? "تتبع واعتماد وإدارة نفقات الموظفين بسهولة" 
+        : "Track, approve, and manage employee expenses with ease",
       icon: <DollarSign className="h-5 w-5" />
     }
   ];
@@ -54,32 +68,54 @@ export default function HrmsManagement() {
   // Define HR processes
   const processes = [
     {
-      title: "Recruitment",
-      description: "Post job openings, screen applicants, schedule interviews, and make offers all in one platform",
-      steps: ["Create Job Posting", "Screen Applicants", "Interview Process", "Offer Management", "Onboarding"]
+      title: language === 'ar' ? "التوظيف" : "Recruitment",
+      description: language === 'ar'
+        ? "نشر الوظائف الشاغرة، وفرز المتقدمين، وجدولة المقابلات، وتقديم العروض كلها في منصة واحدة"
+        : "Post job openings, screen applicants, schedule interviews, and make offers all in one platform",
+      steps: language === 'ar' 
+        ? ["إنشاء إعلان وظيفي", "فرز المتقدمين", "عملية المقابلة", "إدارة العروض", "التعيين"] 
+        : ["Create Job Posting", "Screen Applicants", "Interview Process", "Offer Management", "Onboarding"]
     },
     {
-      title: "Employee Management",
-      description: "Maintain comprehensive employee records, manage performance, and track career development",
-      steps: ["Employee Profiles", "Performance Reviews", "Career Development", "Skills Management"]
+      title: language === 'ar' ? "إدارة الموظفين" : "Employee Management",
+      description: language === 'ar'
+        ? "الحفاظ على سجلات موظفين شاملة، وإدارة الأداء، وتتبع التطوير الوظيفي"
+        : "Maintain comprehensive employee records, manage performance, and track career development",
+      steps: language === 'ar'
+        ? ["ملفات الموظفين", "مراجعات الأداء", "التطوير الوظيفي", "إدارة المهارات"]
+        : ["Employee Profiles", "Performance Reviews", "Career Development", "Skills Management"]
     },
     {
-      title: "Time & Attendance",
-      description: "Track working hours, monitor attendance, and manage leave requests efficiently",
-      steps: ["Time Clock", "Attendance Reports", "Leave Requests", "Scheduling"]
+      title: language === 'ar' ? "الوقت والحضور" : "Time & Attendance",
+      description: language === 'ar'
+        ? "تتبع ساعات العمل، ومراقبة الحضور، وإدارة طلبات الإجازة بكفاءة"
+        : "Track working hours, monitor attendance, and manage leave requests efficiently",
+      steps: language === 'ar'
+        ? ["ساعة الدوام", "تقارير الحضور", "طلبات الإجازة", "الجدولة"]
+        : ["Time Clock", "Attendance Reports", "Leave Requests", "Scheduling"]
     },
     {
-      title: "Payroll Processing",
-      description: "Calculate salaries, taxes, and benefits for accurate and compliant payroll management",
-      steps: ["Salary Calculation", "Tax Processing", "Benefits Management", "Payment Processing"]
+      title: language === 'ar' ? "معالجة الرواتب" : "Payroll Processing",
+      description: language === 'ar'
+        ? "حساب الرواتب والضرائب والمزايا لإدارة رواتب دقيقة ومتوافقة"
+        : "Calculate salaries, taxes, and benefits for accurate and compliant payroll management",
+      steps: language === 'ar'
+        ? ["حساب الراتب", "معالجة الضرائب", "إدارة المزايا", "معالجة الدفع"]
+        : ["Salary Calculation", "Tax Processing", "Benefits Management", "Payment Processing"]
     }
   ];
 
   return (
     <>
       <SEO
-        title="Odoo HR Module | Human Resource Management System | Accurate"
-        description="Optimize your workforce with our comprehensive Odoo HR Module. Employee management, recruitment, time tracking, payroll, and more for businesses in Saudi Arabia."
+        title={language === 'ar' 
+          ? "وحدة الموارد البشرية أودو | نظام إدارة الموارد البشرية | أكيوريت" 
+          : "Odoo HR Module | Human Resource Management System | Accurate"
+        }
+        description={language === 'ar'
+          ? "قم بتحسين القوى العاملة لديك مع وحدة الموارد البشرية الشاملة من أودو. إدارة الموظفين، التوظيف، تتبع الوقت، الرواتب، والمزيد للشركات في المملكة العربية السعودية."
+          : "Optimize your workforce with our comprehensive Odoo HR Module. Employee management, recruitment, time tracking, payroll, and more for businesses in Saudi Arabia."
+        }
         keywords={[
           "Odoo HR Module",
           "Human Resource Management System",
@@ -96,26 +132,34 @@ export default function HrmsManagement() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4 py-16 md:py-24">
-            <div className="flex flex-col md:flex-row md:items-center">
-              <div className="md:w-1/2 mb-10 md:mb-0">
+            <div className={`flex flex-col md:flex-row md:items-center ${language === 'ar' ? 'rtl' : ''}`}>
+              <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'md:order-2' : ''}`}>
                 <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                  CERTIFIED ODOO SILVER PARTNER
+                  {language === 'ar' ? "شريك أودو الفضي المعتمد" : "CERTIFIED ODOO SILVER PARTNER"}
                 </span>
                 <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                  Odoo HR Module
+                  {language === 'ar' ? "وحدة الموارد البشرية أودو" : "Odoo HR Module"}
                 </h1>
-                <p className="text-lg mb-6 max-w-xl">
-                  Optimize your workforce with our comprehensive Human Resource Management System designed for businesses across Saudi Arabia.
+                <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' 
+                    ? "تحسين القوى العاملة لديك مع نظام إدارة الموارد البشرية الشامل المصمم للشركات في جميع أنحاء المملكة العربية السعودية."
+                    : "Optimize your workforce with our comprehensive Human Resource Management System designed for businesses across Saudi Arabia."}
                 </p>
               </div>
-              <div className="md:w-1/2 flex justify-center">
+              <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'md:order-1' : ''}`}>
                 <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                  <h3 className="text-xl font-bold mb-3">Transform Your HR Operations</h3>
-                  <p className="mb-6">
-                    Odoo HR Module offers a complete suite of tools to streamline your human resource management. From recruitment to payroll, leave management to employee development, our solution helps you effectively manage your most valuable asset - your people.
+                  <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "تحويل عمليات الموارد البشرية الخاصة بك" : "Transform Your HR Operations"}
+                  </h3>
+                  <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "توفر وحدة الموارد البشرية من أودو مجموعة كاملة من الأدوات لتبسيط إدارة الموارد البشرية. من التوظيف إلى الرواتب، وإدارة الإجازات إلى تطوير الموظفين، يساعدك حلنا في إدارة أثمن أصولك بفعالية - موظفيك."
+                      : "Odoo HR Module offers a complete suite of tools to streamline your human resource management. From recruitment to payroll, leave management to employee development, our solution helps you effectively manage your most valuable asset - your people."}
                   </p>
                   <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                    <Link href="/contact">Request Demo</Link>
+                    <Link href="/contact">
+                      {language === 'ar' ? "طلب عرض توضيحي" : "Request Demo"}
+                    </Link>
                   </Button>
                 </div>
               </div>
@@ -127,7 +171,9 @@ export default function HrmsManagement() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Main Features of the Odoo HR Module
+              {language === 'ar' 
+                ? "الميزات الرئيسية لوحدة الموارد البشرية أودو" 
+                : "Main Features of the Odoo HR Module"}
             </h2>
             
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 mb-12">
@@ -139,7 +185,7 @@ export default function HrmsManagement() {
                     </div>
                   </div>
                   <h3 className="font-bold text-[#000000] mb-2">{feature.title}</h3>
-                  <p className="text-gray-600 text-sm">{feature.description}</p>
+                  <p className={`text-gray-600 text-sm ${language === 'ar' ? 'rtl' : ''}`}>{feature.description}</p>
                 </div>
               ))}
             </div>
