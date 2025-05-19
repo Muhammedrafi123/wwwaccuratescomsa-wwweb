@@ -96,14 +96,19 @@ export default function OdooGapAnalysis() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary font-bold text-xl">
-                    2
+                    {language === 'ar' ? '٢' : '2'}
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Defining Customization Needs</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? 'تحديد احتياجات التخصيص' : 'Defining Customization Needs'}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Based on the identified gaps, a plan is created for necessary customizations, outlining which areas to enhance through custom module development, existing module modification, or configuring Odoo's native features.
+                      {language === 'ar'
+                        ? "بناءً على الفجوات المحددة، يتم إنشاء خطة للتخصيصات الضرورية، تحدد المجالات التي يجب تعزيزها من خلال تطوير وحدات مخصصة، أو تعديل الوحدات الموجودة، أو تكوين ميزات أودو الأصلية."
+                        : "Based on the identified gaps, a plan is created for necessary customizations, outlining which areas to enhance through custom module development, existing module modification, or configuring Odoo native features."
+                      }
                     </p>
                   </div>
                 </div>
@@ -114,14 +119,19 @@ export default function OdooGapAnalysis() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary font-bold text-xl">
-                    3
+                    {language === 'ar' ? '٣' : '3'}
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Odoo's Standard Features Review</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? 'مراجعة الميزات القياسية لأودو' : 'Odoo Standard Features Review'}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      A thorough examination of Odoo's out-of-the-box functionalities is performed. This step identifies what standard features are available to meet business needs and where Odoo's native capabilities can be leveraged.
+                      {language === 'ar'
+                        ? "يتم إجراء فحص شامل لوظائف أودو الجاهزة. تحدد هذه الخطوة ما هي الميزات القياسية المتاحة لتلبية احتياجات العمل وأين يمكن الاستفادة من قدرات أودو الأصلية."
+                        : "A thorough examination of Odoo out-of-the-box functionalities is performed. This step identifies what standard features are available to meet business needs and where Odoo native capabilities can be leveraged."
+                      }
                     </p>
                   </div>
                 </div>
@@ -132,14 +142,19 @@ export default function OdooGapAnalysis() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary font-bold text-xl">
-                    4
+                    {language === 'ar' ? '٤' : '4'}
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Third-Party Integrations</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? 'التكاملات مع الأنظمة الخارجية' : 'Third-Party Integrations'}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Identifying if there's a need for integrating Odoo with other external applications, legacy systems, or third-party services, and planning the technical approach for these connections.
+                      {language === 'ar'
+                        ? "تحديد ما إذا كانت هناك حاجة لدمج أودو مع تطبيقات خارجية أخرى، أو أنظمة قديمة، أو خدمات طرف ثالث، وتخطيط النهج التقني لهذه الاتصالات."
+                        : "Identifying if there's a need for integrating Odoo with other external applications, legacy systems, or third-party services, and planning the technical approach for these connections."
+                      }
                     </p>
                   </div>
                 </div>
@@ -150,14 +165,19 @@ export default function OdooGapAnalysis() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300 md:col-span-2">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary font-bold text-xl">
-                    5
+                    {language === 'ar' ? '٥' : '5'}
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Prioritization and Planning</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? 'تحديد الأولويات والتخطيط' : 'Prioritization and Planning'}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Based on business impact and technical complexity, identified gaps are prioritized. This provides a clear roadmap for phased implementations, allowing critical functionalities to be addressed first, with a comprehensive plan for ongoing Odoo implementation.
+                      {language === 'ar'
+                        ? "بناءً على التأثير التجاري والتعقيد التقني، يتم تحديد أولويات الفجوات المحددة. يوفر هذا خارطة طريق واضحة للتنفيذ المرحلي، مما يتيح معالجة الوظائف الحاسمة أولاً، مع خطة شاملة لتنفيذ أودو المستمر."
+                        : "Based on business impact and technical complexity, identified gaps are prioritized. This provides a clear roadmap for phased implementations, allowing critical functionalities to be addressed first, with a comprehensive plan for ongoing Odoo implementation."
+                      }
                     </p>
                   </div>
                 </div>
@@ -170,25 +190,32 @@ export default function OdooGapAnalysis() {
       {/* Process Section */}
       <section id="process" className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Odoo Gap Analysis Process for Customization and Implementation
+          <h2 className={`text-3xl font-black text-center mb-12 text-gray-900 tracking-tight ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar' 
+              ? 'عملية تحليل الفجوة أودو للتخصيص والتنفيذ' 
+              : 'Odoo Gap Analysis Process for Customization and Implementation'
+            }
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Step 1 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M12 4C15.864 4 19 7.136 19 11C19 14.864 15.864 18 12 18C8.136 18 5 14.864 5 11C5 7.136 8.136 4 12 4ZM12 20C16.968 20 21 15.968 21 11C21 6.032 16.968 2 12 2C7.032 2 3 6.032 3 11C3 15.968 7.032 20 12 20Z" fill="currentColor"/>
                       <path d="M11 14.414L15.414 10L14 8.586L11 11.586L9.5 10.086L8.086 11.5L11 14.414Z" fill="currentColor"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">1. Define Objectives</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '١. تحديد الأهداف' : '1. Define Objectives'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Establish business goals and key success metrics for your Odoo implementation project.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' 
+                    ? 'تحديد أهداف العمل ومقاييس النجاح الرئيسية لمشروع تنفيذ أودو الخاص بك.'
+                    : 'Establish business goals and key success metrics for your Odoo implementation project.'}
                 </p>
               </div>
             </div>
@@ -196,7 +223,7 @@ export default function OdooGapAnalysis() {
             {/* Step 2 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M21 8V20.9932C21 21.5501 20.5552 22 20.0066 22H3.9934C3.44495 22 3 21.556 3 21.0082V2.9918C3 2.45531 3.4487 2 4.00221 2H14.9968L21 8Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
@@ -205,10 +232,14 @@ export default function OdooGapAnalysis() {
                       <path d="M8 13L12 17L16 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">2. Analyze Current System</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٢. تحليل النظام الحالي' : '2. Analyze Current System'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Document existing workflows, dependencies, data structures, and key requirements of your current system.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' 
+                    ? 'توثيق سير العمل الحالي، والتبعيات، وهياكل البيانات، والمتطلبات الرئيسية للنظام الحالي الخاص بك.'
+                    : 'Document existing workflows, dependencies, data structures, and key requirements of your current system.'}
                 </p>
               </div>
             </div>
