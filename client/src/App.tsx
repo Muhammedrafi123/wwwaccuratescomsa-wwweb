@@ -81,6 +81,7 @@ function Router() {
           <Route path="/solutions/hrms-management" component={HrmsManagement} />
           <Route path="/solutions/fleet-management" component={FleetManagement} />
           <Route path="/solutions/plm-management" component={PlmManagement} />
+          <Route path="/equipment-rental" component={EquipmentRental} />
           <Route path="/clients" component={Clients} />
           <Route path="/locations" component={Locations} />
           <Route path="/locations/odoo-riyadh" component={OdooRiyadh} />
