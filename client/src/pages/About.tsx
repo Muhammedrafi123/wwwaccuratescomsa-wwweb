@@ -1,13 +1,21 @@
 import { CheckIcon } from "@/assets/svg/ServiceIcons";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function About() {
+  const { language } = useLanguage();
   return (
     <>
       <SEO
-        title="About Accurate - Certified Odoo Silver Partner"
-        description="Learn about Accurate Management System, a certified Odoo Silver Partner in Saudi Arabia with 12+ years of Odoo implementation experience based in Dammam and serving all regions."
+        title={language === 'ar' 
+          ? "عن أكيوريت - شريك أودو الفضي المعتمد" 
+          : "About Accurate - Certified Odoo Silver Partner"
+        }
+        description={language === 'ar'
+          ? "تعرف على أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد في المملكة العربية السعودية مع أكثر من 12 عامًا من خبرة تنفيذ أودو ومقرها في الدمام وتخدم جميع المناطق."
+          : "Learn about Accurate Management System, a certified Odoo Silver Partner in Saudi Arabia with 12+ years of Odoo implementation experience based in Dammam and serving all regions."
+        }
         keywords={[
           "Odoo Silver Partner", 
           "Odoo Saudi Arabia", 
