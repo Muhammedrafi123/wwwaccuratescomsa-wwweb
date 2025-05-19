@@ -292,17 +292,21 @@ export default function OdooCustomization() {
             {/* Step 4 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M18.9445 9.1875L14.9445 5.1875M18.9445 9.1875L13.946 14.1859C13.2873 14.8446 12.4878 15.2915 11.6095 15.4583L9.25073 15.877L8.12573 13.5208L8.12573 13.5208C8.29252 12.6426 8.73941 11.843 9.39812 11.1843L14.3966 6.18583M18.9445 9.1875L14.3966 6.18583" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round"/>
                       <path d="M20.5 12C20.5 16.1421 17.1421 19.5 13 19.5C8.85786 19.5 5.5 16.1421 5.5 12C5.5 7.85786 8.85786 4.5 13 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">4. Testing</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٤. الاختبار' : '4. Testing'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  Rigorous testing is conducted to ensure that all customizations work correctly, meet the requirements, and don't negatively impact existing functionality.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يتم إجراء اختبارات دقيقة للتأكد من أن جميع التخصيصات تعمل بشكل صحيح، وتلبي المتطلبات، ولا تؤثر سلبًا على الوظائف الموجودة.'
+                    : 'Rigorous testing is conducted to ensure that all customizations work correctly, meet the requirements, and don\'t negatively impact existing functionality.'}
                 </p>
               </div>
             </div>
@@ -310,7 +314,7 @@ export default function OdooCustomization() {
             {/* Step 5 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M17 7.82959L18.6965 9.35641C20.239 10.7447 21.0103 11.4389 21.0103 12.3296C21.0103 13.2203 20.239 13.9145 18.6965 15.3028L17 16.8296" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
@@ -318,10 +322,14 @@ export default function OdooCustomization() {
                       <path d="M7.00005 7.82959L5.30358 9.35641C3.76102 10.7447 2.98975 11.4389 2.98975 12.3296C2.98975 13.2203 3.76102 13.9145 5.30358 15.3028L7.00005 16.8296" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">5. Implementation</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٥. التنفيذ' : '5. Implementation'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  The customizations are deployed to your Odoo environment, and we manage the transition to ensure minimal disruption to your business operations.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يتم نشر التخصيصات في بيئة أودو الخاصة بك، وندير عملية الانتقال لضمان الحد الأدنى من الانقطاع في عمليات عملك.'
+                    : 'The customizations are deployed to your Odoo environment, and we manage the transition to ensure minimal disruption to your business operations.'}
                 </p>
               </div>
             </div>
@@ -329,16 +337,20 @@ export default function OdooCustomization() {
             {/* Step 6 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-6">
-                <div className="flex items-center gap-4 mb-4">
+                <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-[#1ea18c]/10 p-3 rounded-full">
                     <svg className="w-8 h-8 text-[#1ea18c]" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M9 12L11 14L15 10M12 3L4.5 10.5L4.5 20.5L19.5 20.5L19.5 10.5L12 3Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">6. Training & Support</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٦. التدريب والدعم' : '6. Training & Support'}
+                  </h3>
                 </div>
-                <p className="text-gray-700">
-                  We provide comprehensive training for your team and ongoing support to ensure you get the maximum value from your customized Odoo implementation.
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نقدم تدريبًا شاملاً لفريقك ودعمًا مستمرًا لضمان حصولك على أقصى قيمة من تنفيذ أودو المخصص الخاص بك.'
+                    : 'We provide comprehensive training for your team and ongoing support to ensure you get the maximum value from your customized Odoo implementation.'}
                 </p>
               </div>
             </div>
@@ -349,8 +361,8 @@ export default function OdooCustomization() {
       {/* FAQ Section */}
       <section className="py-16">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Frequently Asked Questions
+          <h2 className={`text-3xl font-black text-center mb-12 text-gray-900 tracking-tight ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar' ? 'الأسئلة الشائعة' : 'Frequently Asked Questions'}
           </h2>
           
           <div className="max-w-3xl mx-auto space-y-6">
