@@ -2,6 +2,7 @@ import { useState } from "react";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   Link 
 } from "wouter";
@@ -31,6 +32,7 @@ import OdooBenefitsBanner from "@/assets/svg/OdooBenefitsBanner";
 export default function OdooImplementationServicesBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = "Odoo ERP Implementation Services in Saudi Arabia: Streamlining Your Business";
@@ -61,19 +63,38 @@ export default function OdooImplementationServicesBlogPost() {
   return (
     <>
       <SEO
-        title="Odoo ERP Implementation Services in Saudi Arabia: Streamlining Your Business"
-        description="Discover how Odoo ERP implementation services can streamline your business operations in Saudi Arabia with tailored solutions for local business requirements."
-        keywords={[
-          "Odoo ERP Saudi Arabia", 
-          "Odoo implementation services", 
-          "ERP for Saudi businesses", 
-          "Streamlining business Odoo", 
-          "Saudi Arabia ERP solutions", 
-          "Odoo Silver Partner KSA", 
-          "Business management software", 
-          "Saudi business automation", 
-          "Odoo implementation benefits"
-        ]}
+        title={language === 'ar' 
+          ? "خدمات تطبيق نظام أودو لتخطيط موارد المؤسسات في المملكة العربية السعودية: تبسيط أعمالك"
+          : "Odoo ERP Implementation Services in Saudi Arabia: Streamlining Your Business"
+        }
+        description={language === 'ar'
+          ? "اكتشف كيف يمكن لخدمات تطبيق نظام أودو لتخطيط موارد المؤسسات تبسيط عمليات أعمالك في المملكة العربية السعودية مع حلول مخصصة لمتطلبات الأعمال المحلية."
+          : "Discover how Odoo ERP implementation services can streamline your business operations in Saudi Arabia with tailored solutions for local business requirements."
+        }
+        keywords={language === 'ar'
+          ? [
+              "أودو تخطيط موارد المؤسسات السعودية",
+              "خدمات تطبيق أودو",
+              "تخطيط موارد المؤسسات للشركات السعودية",
+              "تبسيط الأعمال أودو",
+              "حلول تخطيط موارد المؤسسات في السعودية",
+              "شريك أودو الفضي المملكة العربية السعودية",
+              "برنامج إدارة الأعمال",
+              "أتمتة الأعمال السعودية",
+              "فوائد تطبيق أودو"
+            ]
+          : [
+              "Odoo ERP Saudi Arabia", 
+              "Odoo implementation services", 
+              "ERP for Saudi businesses", 
+              "Streamlining business Odoo", 
+              "Saudi Arabia ERP solutions", 
+              "Odoo Silver Partner KSA", 
+              "Business management software", 
+              "Saudi business automation", 
+              "Odoo implementation benefits"
+            ]
+        }
         ogType="article"
       />
       <main className="pb-8">

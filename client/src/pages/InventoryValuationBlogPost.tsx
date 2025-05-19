@@ -62,19 +62,38 @@ export default function InventoryValuationBlogPost() {
   return (
     <>
       <SEO
-        title="Inventory Valuation in Odoo 14: Understanding Your Stock Value"
-        description="Learn how inventory valuation works in Odoo 14, including valuation methods, real-time accounting, and reporting options to track and manage your stock value accurately."
-        keywords={[
-          "Odoo inventory valuation", 
-          "Stock valuation methods Odoo", 
-          "Odoo 14 inventory management", 
-          "Real-time inventory valuation", 
-          "FIFO vs average costing Odoo", 
-          "Odoo stock valuation reporting", 
-          "Odoo valuation reports", 
-          "Odoo 14 stock accounting",
-          "Automated inventory valuation"
-        ]}
+        title={language === 'ar' 
+          ? "تقييم المخزون في أودو 14: فهم قيمة مخزونك"
+          : "Inventory Valuation in Odoo 14: Understanding Your Stock Value"
+        }
+        description={language === 'ar'
+          ? "تعرف على كيفية عمل تقييم المخزون في أودو 14، بما في ذلك طرق التقييم، والمحاسبة في الوقت الفعلي، وخيارات التقارير لتتبع وإدارة قيمة مخزونك بدقة."
+          : "Learn how inventory valuation works in Odoo 14, including valuation methods, real-time accounting, and reporting options to track and manage your stock value accurately."
+        }
+        keywords={language === 'ar'
+          ? [
+              "تقييم مخزون أودو",
+              "طرق تقييم المخزون أودو",
+              "إدارة مخزون أودو 14",
+              "تقييم المخزون في الوقت الفعلي",
+              "الوارد أولا يصرف أولا مقابل متوسط التكلفة أودو",
+              "تقارير تقييم المخزون أودو",
+              "تقارير تقييم أودو",
+              "محاسبة مخزون أودو 14",
+              "تقييم المخزون الآلي"
+            ]
+          : [
+              "Odoo inventory valuation", 
+              "Stock valuation methods Odoo", 
+              "Odoo 14 inventory management", 
+              "Real-time inventory valuation", 
+              "FIFO vs average costing Odoo", 
+              "Odoo stock valuation reporting", 
+              "Odoo valuation reports", 
+              "Odoo 14 stock accounting",
+              "Automated inventory valuation"
+            ]
+        }
         ogType="article"
       />
       <main className="pb-8">
