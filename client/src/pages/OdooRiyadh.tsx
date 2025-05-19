@@ -263,19 +263,38 @@ export default function OdooRiyadh() {
   return (
     <>
       <SEO
-        title="Odoo Riyadh | Leading Odoo ERP Partner in Riyadh, Saudi Arabia"
-        description="Accurate is your trusted Odoo ERP partner in Riyadh, offering implementation, customization, training & support services. Boost your business efficiency with our tailored Odoo solutions."
-        keywords={[
-          "Odoo Riyadh", 
-          "Odoo ERP Riyadh", 
-          "Odoo implementation Riyadh", 
-          "Odoo partner Saudi Arabia", 
-          "ERP solutions Riyadh", 
-          "Odoo consultants Riyadh", 
-          "Business management software Riyadh", 
-          "Odoo customization Saudi Arabia",
-          "Odoo Arabic support Riyadh"
-        ]}
+        title={language === 'ar' 
+          ? "أودو الرياض | شريك رائد لأودو لتخطيط موارد المؤسسات في الرياض، المملكة العربية السعودية" 
+          : "Odoo Riyadh | Leading Odoo ERP Partner in Riyadh, Saudi Arabia"
+        }
+        description={language === 'ar' 
+          ? "أكيوريت هي شريكك الموثوق لأودو لتخطيط موارد المؤسسات في الرياض، وتقدم خدمات التنفيذ والتخصيص والتدريب والدعم. قم بتعزيز كفاءة أعمالك من خلال حلول أودو المخصصة." 
+          : "Accurate is your trusted Odoo ERP partner in Riyadh, offering implementation, customization, training & support services. Boost your business efficiency with our tailored Odoo solutions."
+        }
+        keywords={language === 'ar' 
+          ? [
+              "أودو الرياض",
+              "أودو تخطيط موارد المؤسسات الرياض",
+              "تنفيذ أودو الرياض",
+              "شريك أودو المملكة العربية السعودية",
+              "حلول تخطيط موارد المؤسسات الرياض",
+              "استشاريو أودو الرياض",
+              "برامج إدارة الأعمال الرياض",
+              "تخصيص أودو المملكة العربية السعودية",
+              "دعم أودو العربي الرياض"
+            ]
+          : [
+              "Odoo Riyadh", 
+              "Odoo ERP Riyadh", 
+              "Odoo implementation Riyadh", 
+              "Odoo partner Saudi Arabia", 
+              "ERP solutions Riyadh", 
+              "Odoo consultants Riyadh", 
+              "Business management software Riyadh", 
+              "Odoo customization Saudi Arabia",
+              "Odoo Arabic support Riyadh"
+            ]
+        }
         ogType="website"
       />
       <main className="overflow-hidden">
@@ -287,17 +306,27 @@ export default function OdooRiyadh() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Riyadh: The Ultimate Business Management Solution
+                {language === 'ar' 
+                  ? "أودو الرياض: الحل النهائي لإدارة الأعمال"
+                  : "Odoo Riyadh: The Ultimate Business Management Solution"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                A leading Odoo ERP solutions provider committed to helping businesses in Riyadh optimize their operations through powerful, integrated business software. Our expert team delivers complete Odoo implementation, customization, and support services to help Riyadh companies achieve greater productivity.
+                {language === 'ar'
+                  ? "مزود رائد لحلول أودو لتخطيط موارد المؤسسات ملتزم بمساعدة الشركات في الرياض على تحسين عملياتها من خلال برامج أعمال قوية ومتكاملة. يقدم فريق الخبراء لدينا خدمات كاملة لتنفيذ أودو والتخصيص والدعم لمساعدة شركات الرياض على تحقيق إنتاجية أكبر."
+                  : "A leading Odoo ERP solutions provider committed to helping businesses in Riyadh optimize their operations through powerful, integrated business software. Our expert team delivers complete Odoo implementation, customization, and support services to help Riyadh companies achieve greater productivity."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/services">Explore Our Services</Link>
+                  <Link href={language === 'ar' ? "/ar/services" : "/services"}>
+                    {language === 'ar' ? "استكشاف خدماتنا" : "Explore Our Services"}
+                  </Link>
                 </Button>
               </div>
             </div>

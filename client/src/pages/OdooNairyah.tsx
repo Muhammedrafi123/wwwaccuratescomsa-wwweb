@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   ArrowRight, 
   CheckCircle2,
@@ -23,6 +24,7 @@ import {
 } from "lucide-react";
 
 export default function OdooNairyah() {
+  const { language } = useLanguage();
   const consultationServices = [
     {
       id: 1,
@@ -220,19 +222,38 @@ export default function OdooNairyah() {
   return (
     <>
       <SEO
-        title="Odoo Consultation in Nairyah | Expert Odoo Consultants | Accurate Management"
-        description="Professional Odoo consultation services in Nairyah. Our expert consultants analyze your business needs and provide tailored Odoo ERP solutions for enhanced efficiency and growth."
-        keywords={[
-          "Odoo consultation Nairyah", 
-          "Odoo consultants Nairyah", 
-          "ERP consultation Nairyah", 
-          "Business analysis Nairyah", 
-          "Odoo business solutions Nairyah", 
-          "Odoo implementation consultancy", 
-          "ERP advisors Nairyah", 
-          "Odoo business process optimization",
-          "Odoo Saudi Arabia"
-        ]}
+        title={language === 'ar' 
+          ? "استشارات أودو في نعيرية | خبراء استشاريون أودو | إدارة أكيوريت"
+          : "Odoo Consultation in Nairyah | Expert Odoo Consultants | Accurate Management"
+        }
+        description={language === 'ar'
+          ? "خدمات استشارات أودو احترافية في نعيرية. يقوم خبراؤنا الاستشاريون بتحليل احتياجات عملك وتقديم حلول أودو مخصصة لتخطيط موارد المؤسسات لتعزيز الكفاءة والنمو."
+          : "Professional Odoo consultation services in Nairyah. Our expert consultants analyze your business needs and provide tailored Odoo ERP solutions for enhanced efficiency and growth."
+        }
+        keywords={language === 'ar'
+          ? [
+              "استشارات أودو نعيرية",
+              "استشاريو أودو نعيرية",
+              "استشارات تخطيط موارد المؤسسات نعيرية",
+              "تحليل الأعمال نعيرية",
+              "حلول أودو للأعمال نعيرية",
+              "استشارات تنفيذ أودو",
+              "مستشارو تخطيط موارد المؤسسات نعيرية",
+              "تحسين عمليات الأعمال أودو",
+              "أودو المملكة العربية السعودية"
+            ]
+          : [
+              "Odoo consultation Nairyah", 
+              "Odoo consultants Nairyah", 
+              "ERP consultation Nairyah", 
+              "Business analysis Nairyah", 
+              "Odoo business solutions Nairyah", 
+              "Odoo implementation consultancy", 
+              "ERP advisors Nairyah", 
+              "Odoo business process optimization",
+              "Odoo Saudi Arabia"
+            ]
+        }
         ogType="website"
       />
       <main className="overflow-hidden">
