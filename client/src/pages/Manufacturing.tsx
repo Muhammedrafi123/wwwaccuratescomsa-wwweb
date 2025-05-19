@@ -2,24 +2,187 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import { ManufacturingIllustration } from "@/assets/svg/SolutionIllustrations";
 import { 
-  DesignPlanIcon, 
-  ManufactureIcon, 
-  DistributeIcon, 
-  OptimizeIcon, 
-  QualityIcon,
-  StockControlIcon,
-  OrderTrackerIcon,
-  MRPIcon,
-  QualityControlIcon,
-  ProductionAnalysisIcon,
-  MassOrderIcon,
-  CheckIcon
-} from "@/assets/svg/ServiceIcons";
+  CheckCircle2,
+  BarChart2,
+  Box,
+  Settings,
+  Truck,
+  CheckCheck,
+  Package,
+  Cog,
+  LineChart,
+  ClipboardCheck,
+  LayoutDashboard,
+  Clipboard,
+  Check
+} from "lucide-react";
 
 export default function Manufacturing() {
   const { t, language } = useLanguage();
+  
+  // Define core capabilities
+  const coreCapabilities = [
+    {
+      title: "Design & Plan",
+      icon: <Package className="h-6 w-6 text-primary" />,
+      features: [
+        "Bill of Materials management",
+        "Product routing",
+        "Work center definitions",
+        "Production planning"
+      ]
+    },
+    {
+      title: "Manufacture",
+      icon: <Settings className="h-6 w-6 text-primary" />,
+      features: [
+        "Work order management",
+        "Production execution",
+        "Quality control",
+        "Machine integration"
+      ]
+    },
+    {
+      title: "Distribute",
+      icon: <Truck className="h-6 w-6 text-primary" />,
+      features: [
+        "Inventory management",
+        "Shipping logistics",
+        "Barcode scanning",
+        "Delivery management"
+      ]
+    },
+    {
+      title: "Optimize Resources",
+      icon: <Cog className="h-6 w-6 text-primary" />,
+      features: [
+        "Material requirement planning",
+        "Resource allocation",
+        "Maintenance scheduling",
+        "Cost optimization"
+      ]
+    },
+    {
+      title: "Quality & Delivery",
+      icon: <CheckCheck className="h-6 w-6 text-primary" />,
+      features: [
+        "Quality inspection points",
+        "Compliance checks",
+        "Delivery scheduling",
+        "Customer satisfaction tracking"
+      ]
+    }
+  ];
+
+  // Define features
+  const features = [
+    {
+      title: "Operations Management Dashboard",
+      icon: <LayoutDashboard className="h-6 w-6 text-primary" />,
+      image: "attached_assets/image_1747667783322.png",
+      description: "Comprehensive overview of all manufacturing operations",
+      benefits: [
+        "Real-time visibility into production status",
+        "Custom dashboards for different roles",
+        "Track key performance indicators",
+        "Quick access to all manufacturing modules"
+      ]
+    },
+    {
+      title: "Work Centers",
+      icon: <Settings className="h-6 w-6 text-primary" />,
+      image: "attached_assets/image_1747667783322.png",
+      description: "Define and manage production resources",
+      benefits: [
+        "Configure capacity and working hours",
+        "Track efficiency and utilization",
+        "Schedule maintenance activities",
+        "Manage work center costs precisely"
+      ]
+    },
+    {
+      title: "Manufacturing Orders",
+      icon: <ClipboardCheck className="h-6 w-6 text-primary" />,
+      image: "attached_assets/image_1747667783322.png",
+      description: "Streamlined production order management",
+      benefits: [
+        "Create and schedule manufacturing orders",
+        "Track production progress in real-time",
+        "Automatic component reservation",
+        "Variance analysis and reporting"
+      ]
+    },
+    {
+      title: "Bill of Material Management",
+      icon: <Box className="h-6 w-6 text-primary" />,
+      image: "attached_assets/image_1747667783322.png",
+      description: "Flexible and powerful BOM system",
+      benefits: [
+        "Support for multi-level BOMs",
+        "Configurable and variant BOMs",
+        "Version control and revision history",
+        "Cost calculation and analysis"
+      ]
+    },
+    {
+      title: "Production Analysis Chart",
+      icon: <LineChart className="h-6 w-6 text-primary" />,
+      image: "attached_assets/image_1747667783322.png",
+      description: "Advanced analytics for manufacturing performance",
+      benefits: [
+        "Track production efficiency and output",
+        "Compare planned vs actual production",
+        "Identify bottlenecks and constraints",
+        "Performance trends over time"
+      ]
+    },
+    {
+      title: "Scrap Orders Overview",
+      icon: <Settings className="h-6 w-6 text-primary" />,
+      image: "attached_assets/image_1747667783322.png",
+      description: "Comprehensive scrap management system",
+      benefits: [
+        "Track and document scrap materials",
+        "Analyze causes of scrap generation",
+        "Implement corrective actions",
+        "Calculate scrap costs and impact"
+      ]
+    },
+    {
+      title: "Work Orders Overview",
+      icon: <Clipboard className="h-6 w-6 text-primary" />,
+      image: "attached_assets/image_1747667783322.png",
+      description: "Detailed work order management",
+      benefits: [
+        "Step-by-step work instructions",
+        "Time tracking for operations",
+        "Quality check integration",
+        "Resource and material allocation"
+      ]
+    },
+    {
+      title: "Multi-Order Operations",
+      icon: <Settings className="h-6 w-6 text-primary" />,
+      image: "attached_assets/image_1747667783322.png",
+      description: "Efficiently handle complex manufacturing operations",
+      benefits: [
+        "Batch process multiple orders",
+        "Group similar operations",
+        "Optimize machine utilization",
+        "Reduce setup times between orders"
+      ]
+    }
+  ];
+
+  // Define additional advantages
+  const additionalAdvantages = [
+    "Seamlessly integrate with other Odoo modules (Sales, Inventory, Accounting, Purchase)",
+    "Configure to match your specific manufacturing processes and requirements",
+    "Mobile access for shop floor data collection and management",
+    "Real-time reporting and analytics for informed decision-making",
+    "User-friendly interface requiring minimal training for adoption"
+  ];
   
   return (
     <>
@@ -41,29 +204,49 @@ export default function Manufacturing() {
         ogType="website"
       />
       
-      <main>
+      <main className="overflow-hidden">
         {/* Hero Section */}
-        <section className="relative bg-neutral-700 text-white py-16">
+        <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white py-16 md:py-24">
           <div className="container mx-auto px-4">
             <div className="flex flex-col lg:flex-row items-center">
               <div className="lg:w-2/3 mb-10 lg:mb-0">
-                <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
+                <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
+                  CERTIFIED ODOO SILVER PARTNER
+                </span>
+                <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                   Odoo Manufacturing Management
                 </h1>
-                <h2 className="text-xl md:text-2xl font-black text-[#000000] mb-8">
+                <p className="text-xl mb-6 font-medium text-teal-50">
                   Streamline, Plan, and Deliver with End-to-End Production
-                </h2>
-                <p className="text-neutral-200 mb-8 max-w-2xl">
-                  Accurate's Odoo Manufacturing Solutions provide a complete suite of tools for managing your entire manufacturing process. 
-                  From planning and procurement to production and delivery, our solutions offer real-time insights into your operations, 
-                  help optimize resource utilization, and ensure quality at every step.
                 </p>
-                <Button asChild size="lg" className="rounded-full">
-                  <Link href="/contact">Request Manufacturing Demo</Link>
+                <p className="text-lg mb-6 max-w-xl">
+                  Our comprehensive manufacturing solution helps you optimize production workflows, reduce costs, and improve efficiency. From planning and procurement to production and delivery, gain complete control over your manufacturing operations.
+                </p>
+                <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100">
+                  <Link href="/contact">Request Demo</Link>
                 </Button>
               </div>
-              <div className="lg:w-1/3">
-                <ManufacturingIllustration className="w-full h-auto" />
+              <div className="lg:w-1/3 flex justify-center">
+                <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
+                  <h3 className="text-xl font-bold mb-3">Control</h3>
+                  <p className="mb-4">
+                    Take control of your entire manufacturing process with our integrated solution that connects planning, production, quality control, and distribution in one seamless system.
+                  </p>
+                  <ul className="space-y-2 mb-4">
+                    <li className="flex items-center">
+                      <CheckCircle2 className="h-5 w-5 mr-2 text-teal-200" />
+                      <span>Real-time production monitoring</span>
+                    </li>
+                    <li className="flex items-center">
+                      <CheckCircle2 className="h-5 w-5 mr-2 text-teal-200" />
+                      <span>Integrated quality management</span>
+                    </li>
+                    <li className="flex items-center">
+                      <CheckCircle2 className="h-5 w-5 mr-2 text-teal-200" />
+                      <span>Optimized resource utilization</span>
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
@@ -72,502 +255,110 @@ export default function Manufacturing() {
         {/* Core Capabilities Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">Core Capabilities of Odoo Manufacturing</h2>
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
+              Core Capabilities of Odoo Manufacturing
+            </h2>
             
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="bg-white p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition-shadow">
-                <div className="inline-flex p-4 rounded-full bg-teal-50 mb-4">
-                  <DesignPlanIcon className="w-8 h-8 text-primary" />
+            <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+              {coreCapabilities.map((capability, index) => (
+                <div key={index} className="bg-gray-50 p-6 rounded-xl hover:shadow-md transition-shadow">
+                  <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                    {capability.icon}
+                  </div>
+                  <h3 className="text-xl font-black text-center text-[#000000] mb-3">{capability.title}</h3>
+                  <ul className="space-y-2">
+                    {capability.features.map((feature, idx) => (
+                      <li key={idx} className="flex items-start">
+                        <CheckCircle2 className="h-4 w-4 text-primary mr-2 mt-1 flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                <h3 className="text-xl font-black text-[#000000] mb-3">Design & Plan</h3>
-                <ul className="text-left space-y-2">
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Bill of Materials management</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Product routing</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Work center definitions</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Production planning</span>
-                  </li>
-                </ul>
-              </div>
-              
-              <div className="bg-white p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition-shadow">
-                <div className="inline-flex p-4 rounded-full bg-teal-50 mb-4">
-                  <ManufactureIcon className="w-8 h-8 text-primary" />
-                </div>
-                <h3 className="text-xl font-black text-[#000000] mb-3">Manufacture</h3>
-                <ul className="text-left space-y-2">
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Work order management</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Production execution</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Quality control</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Machine integration</span>
-                  </li>
-                </ul>
-              </div>
-              
-              <div className="bg-white p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition-shadow">
-                <div className="inline-flex p-4 rounded-full bg-teal-50 mb-4">
-                  <DistributeIcon className="w-8 h-8 text-primary" />
-                </div>
-                <h3 className="text-xl font-black text-[#000000] mb-3">Distribute</h3>
-                <ul className="text-left space-y-2">
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Inventory management</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Shipping logistics</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Barcode scanning</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Delivery management</span>
-                  </li>
-                </ul>
-              </div>
-              
-              <div className="bg-white p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition-shadow">
-                <div className="inline-flex p-4 rounded-full bg-teal-50 mb-4">
-                  <OptimizeIcon className="w-8 h-8 text-primary" />
-                </div>
-                <h3 className="text-xl font-black text-[#000000] mb-3">Optimize Resources</h3>
-                <ul className="text-left space-y-2">
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Material requirement planning</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Resource allocation</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Maintenance scheduling</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Cost optimization</span>
-                  </li>
-                </ul>
-              </div>
-              
-              <div className="bg-white p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition-shadow">
-                <div className="inline-flex p-4 rounded-full bg-teal-50 mb-4">
-                  <QualityIcon className="w-8 h-8 text-primary" />
-                </div>
-                <h3 className="text-xl font-black text-[#000000] mb-3">Quality & Delivery</h3>
-                <ul className="text-left space-y-2">
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Quality inspection points</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Compliance checks</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Delivery scheduling</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Customer satisfaction tracking</span>
-                  </li>
-                </ul>
-              </div>
+              ))}
             </div>
           </div>
         </section>
         
-        {/* Features with Screenshots Section */}
+        {/* Features Showcase Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            {/* Stock Control Feature */}
-            <div className="mb-20">
-              <div className="flex flex-col md:flex-row items-center mb-8">
-                <div className="md:w-1/2 lg:pr-12 mb-8 md:mb-0">
-                  <div className="flex items-center mb-4">
-                    <StockControlIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-[#000000]">Stock Control</h3>
+            {features.map((feature, index) => (
+              <div key={index} className="mb-16 last:mb-0">
+                <div className="flex flex-col md:flex-row items-start gap-8">
+                  <div className="md:w-1/2">
+                    <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                      <div className="p-1 bg-primary/10">
+                        <div className="flex space-x-1.5 p-2">
+                          <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                          <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                          <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                        </div>
+                      </div>
+                      <div className="p-4">
+                        <img
+                          src={feature.image}
+                          alt={feature.title}
+                          className="w-full rounded-md object-cover"
+                        />
+                      </div>
+                    </div>
                   </div>
-                  <p className="text-gray-700 mb-6">
-                    Monitor inventory levels in real-time and ensure you always have the right amount of raw materials for production. Odoo Manufacturing helps you:
-                  </p>
-                  <ul className="space-y-3">
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Track raw materials, work in progress, and finished goods</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Set reordering rules based on production schedules</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Multi-location inventory management</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Barcode scanning for efficient inventory movements</span>
-                    </li>
-                  </ul>
-                  <div className="mt-6">
-                    <a href="#" className="text-primary font-medium hover:underline inline-flex items-center">
-                      Learn more about inventory management
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div className="md:w-1/2">
-                  <div className="bg-white rounded-lg shadow-lg p-2">
-                    <img 
-                      src="https://www.odoo.com/web/image/33659722/inventory-features.png" 
-                      alt="Odoo Inventory Management Dashboard" 
-                      className="rounded-md w-full"
-                    />
+                  
+                  <div className="md:w-1/2">
+                    <div className="flex items-center mb-4">
+                      <div className="mr-3">
+                        {feature.icon}
+                      </div>
+                      <h3 className="text-2xl font-black text-[#000000]">{feature.title}</h3>
+                    </div>
+                    <p className="text-gray-700 mb-6">{feature.description}</p>
+                    <ul className="space-y-3">
+                      {feature.benefits.map((benefit, idx) => (
+                        <li key={idx} className="flex items-start">
+                          <Check className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
+                          <span>{benefit}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
               </div>
-            </div>
-            
-            {/* Order Tracking Feature */}
-            <div className="mb-20">
-              <div className="flex flex-col md:flex-row-reverse items-center mb-8">
-                <div className="md:w-1/2 lg:pl-12 mb-8 md:mb-0">
-                  <div className="flex items-center mb-4">
-                    <OrderTrackerIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-[#000000]">Manufacturing Orders</h3>
-                  </div>
-                  <p className="text-gray-700 mb-6">
-                    Create, schedule and track manufacturing orders through every stage of the production process with powerful tools that provide:
-                  </p>
-                  <ul className="space-y-3">
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Clear visibility of all production orders</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Drag-and-drop scheduling capabilities</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Resource allocation and optimization</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Production bottleneck identification</span>
-                    </li>
-                  </ul>
-                  <div className="mt-6">
-                    <a href="#" className="text-primary font-medium hover:underline inline-flex items-center">
-                      See how order tracking works
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div className="md:w-1/2">
-                  <div className="bg-white rounded-lg shadow-lg p-2">
-                    <img 
-                      src="https://www.odoo.com/web/image/33659723/mrp-features.png" 
-                      alt="Odoo Manufacturing Orders Screen" 
-                      className="rounded-md w-full"
-                    />
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            {/* MRP Feature */}
-            <div className="mb-20">
-              <div className="flex flex-col md:flex-row items-center mb-8">
-                <div className="md:w-1/2 lg:pr-12 mb-8 md:mb-0">
-                  <div className="flex items-center mb-4">
-                    <MRPIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-[#000000]">Material Requirements Planning</h3>
-                  </div>
-                  <p className="text-gray-700 mb-6">
-                    Ensure you have the right materials at the right time with Odoo's powerful MRP system that:
-                  </p>
-                  <ul className="space-y-3">
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Automatically calculates material requirements based on demand</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Creates purchase orders for needed materials</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Forecasts material needs based on sales predictions</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Optimizes inventory levels to reduce carrying costs</span>
-                    </li>
-                  </ul>
-                  <div className="mt-6">
-                    <a href="#" className="text-primary font-medium hover:underline inline-flex items-center">
-                      Discover MRP capabilities
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div className="md:w-1/2">
-                  <div className="bg-white rounded-lg shadow-lg p-2">
-                    <img 
-                      src="https://www.odoo.com/web/image/33659724/purchase-features.png" 
-                      alt="Odoo MRP Planning Screen" 
-                      className="rounded-md w-full"
-                    />
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            {/* Quality Control Feature */}
-            <div className="mb-20">
-              <div className="flex flex-col md:flex-row-reverse items-center mb-8">
-                <div className="md:w-1/2 lg:pl-12 mb-8 md:mb-0">
-                  <div className="flex items-center mb-4">
-                    <QualityControlIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-[#000000]">Quality Control & Assurance</h3>
-                  </div>
-                  <p className="text-gray-700 mb-6">
-                    Maintain product quality and minimize defects with Odoo's quality management tools:
-                  </p>
-                  <ul className="space-y-3">
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Define quality check points throughout production</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Record test results and track quality metrics</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Manage non-conformities and corrective actions</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Generate quality certificates for finished products</span>
-                    </li>
-                  </ul>
-                  <div className="mt-6">
-                    <a href="#" className="text-primary font-medium hover:underline inline-flex items-center">
-                      Explore quality control features
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div className="md:w-1/2">
-                  <div className="bg-white rounded-lg shadow-lg p-2">
-                    <img 
-                      src="https://www.odoo.com/web/image/33659732/quality-features.png" 
-                      alt="Odoo Quality Control Screen" 
-                      className="rounded-md w-full"
-                    />
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            {/* Production Analysis Feature */}
-            <div className="mb-20">
-              <div className="flex flex-col md:flex-row items-center mb-8">
-                <div className="md:w-1/2 lg:pr-12 mb-8 md:mb-0">
-                  <div className="flex items-center mb-4">
-                    <ProductionAnalysisIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-[#000000]">Production Analysis Report</h3>
-                  </div>
-                  <p className="text-gray-700 mb-6">
-                    Gain insights into your manufacturing performance with comprehensive reporting:
-                  </p>
-                  <ul className="space-y-3">
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Track production efficiency and throughput</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Monitor work center utilization and capacity</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Analyze production costs and variances</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Identify improvement opportunities with data-driven insights</span>
-                    </li>
-                  </ul>
-                  <div className="mt-6">
-                    <a href="#" className="text-primary font-medium hover:underline inline-flex items-center">
-                      View sample reports
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div className="md:w-1/2">
-                  <div className="bg-white rounded-lg shadow-lg p-2">
-                    <img 
-                      src="https://www.odoo.com/web/image/33659730/reporting-features.png" 
-                      alt="Odoo Production Analysis Screen" 
-                      className="rounded-md w-full"
-                    />
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            {/* Mass Order Feature */}
-            <div className="mb-16">
-              <div className="flex flex-col md:flex-row-reverse items-center mb-8">
-                <div className="md:w-1/2 lg:pl-12 mb-8 md:mb-0">
-                  <div className="flex items-center mb-4">
-                    <MassOrderIcon className="h-6 w-6 text-primary mr-2" />
-                    <h3 className="text-2xl font-black text-[#000000]">Mass Order Processing</h3>
-                  </div>
-                  <p className="text-gray-700 mb-6">
-                    Handle large production volumes efficiently with tools designed for high throughput operations:
-                  </p>
-                  <ul className="space-y-3">
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Create and manage multiple production orders at once</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Batch process operations for greater efficiency</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Optimize workload distribution across work centers</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckIcon className="w-5 h-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      <span>Scale production up or down based on demand</span>
-                    </li>
-                  </ul>
-                  <div className="mt-6">
-                    <a href="#" className="text-primary font-medium hover:underline inline-flex items-center">
-                      Learn about batch processing
-                      <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div className="md:w-1/2">
-                  <div className="bg-white rounded-lg shadow-lg p-2">
-                    <img 
-                      src="https://www.odoo.com/web/image/33659726/planning-features.png" 
-                      alt="Odoo Mass Order Processing Screen" 
-                      className="rounded-md w-full"
-                    />
-                  </div>
-                </div>
-              </div>
-            </div>
+            ))}
           </div>
         </section>
         
-        {/* Additional Advantages */}
+        {/* Additional Advantages Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">Additional Advantages</h2>
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
+              Additional Advantages
+            </h2>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-black text-[#000000] mb-4">Complete ERP Integration</h3>
-                <p className="text-gray-700">
-                  Seamlessly connect manufacturing with accounting, sales, purchase, and other business functions for full operational visibility.
-                </p>
-              </div>
-              
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-black text-[#000000] mb-4">Saudi Localization</h3>
-                <p className="text-gray-700">
-                  Fully localized for Saudi requirements including Arabic language support, ZATCA compliance, and local business processes.
-                </p>
-              </div>
-              
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-black text-[#000000] mb-4">IoT Ready</h3>
-                <p className="text-gray-700">
-                  Connect manufacturing equipment directly to Odoo for real-time monitoring, automated data collection, and predictive maintenance.
-                </p>
-              </div>
-              
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-black text-[#000000] mb-4">Mobile Accessibility</h3>
-                <p className="text-gray-700">
-                  Access manufacturing data from anywhere with mobile apps that enable floor workers to update production status in real-time.
-                </p>
-              </div>
-              
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-black text-[#000000] mb-4">Advanced Security</h3>
-                <p className="text-gray-700">
-                  Protect your manufacturing data with role-based access controls and comprehensive security protocols.
-                </p>
-              </div>
-              
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-black text-[#000000] mb-4">Customizable Workflows</h3>
-                <p className="text-gray-700">
-                  Adapt Odoo Manufacturing to your specific processes with custom workflows, automation rules, and approval processes.
-                </p>
-              </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
+              {additionalAdvantages.map((advantage, index) => (
+                <div key={index} className="flex items-start">
+                  <div className="mr-3 mt-1">
+                    <CheckCircle2 className="h-5 w-5 text-primary" />
+                  </div>
+                  <p className="text-gray-700">{advantage}</p>
+                </div>
+              ))}
             </div>
           </div>
         </section>
         
-        {/* Transform Your Manufacturing Section */}
-        <section className="py-16 bg-primary text-white">
+        {/* CTA Section */}
+        <section className="py-16 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-black text-white mb-6">Transform Your Manufacturing Process</h2>
-            <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Ready to streamline your manufacturing operations? Partner with Accurate's certified Odoo experts to implement the perfect manufacturing solution for your business.
+            <h2 className="text-3xl font-black mb-6">
+              Transform Your Manufacturing Process
+            </h2>
+            <p className="text-lg max-w-2xl mx-auto mb-8">
+              Let us show you how Odoo Manufacturing can streamline your operations, reduce costs, and improve efficiency. Our team of certified Odoo experts is ready to help.
             </p>
-            <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100">
-              <Link href="/contact">Request Consultation</Link>
+            <Button asChild size="lg" variant="secondary" className="rounded-full px-8 shadow-lg">
+              <Link href="/contact">Schedule a Consultation</Link>
             </Button>
           </div>
         </section>
