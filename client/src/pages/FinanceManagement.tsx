@@ -377,7 +377,7 @@ export default function FinanceManagement() {
 
             <div className="mt-12">
               <Button asChild size="lg" className="rounded-full px-8">
-                <Link href="/contact">
+                <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
                   {language === 'ar'
                     ? "ابدأ مع إدارة المالية من أودو"
                     : "Get Started with Odoo Finance Management"

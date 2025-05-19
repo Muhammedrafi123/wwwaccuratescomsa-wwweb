@@ -157,7 +157,7 @@ export default function HrmsManagement() {
                       : "Odoo HR Module offers a complete suite of tools to streamline your human resource management. From recruitment to payroll, leave management to employee development, our solution helps you effectively manage your most valuable asset - your people."}
                   </p>
                   <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                    <Link href="/contact">
+                    <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
                       {language === 'ar' ? "طلب عرض توضيحي" : "Request Demo"}
                     </Link>
                   </Button>
@@ -807,14 +807,22 @@ export default function HrmsManagement() {
         {/* CTA Section */}
         <section className="py-16 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-black mb-6">
-              Transform Your HR Management Today
+            <h2 className={`text-3xl font-black mb-6 ${language === 'ar' ? 'rtl' : ''}`}>
+              {language === 'ar' 
+                ? "قم بتحويل إدارة الموارد البشرية الخاصة بك اليوم"
+                : "Transform Your HR Management Today"
+              }
             </h2>
-            <p className="text-lg max-w-2xl mx-auto mb-8">
-              Discover how Odoo HR Module can streamline your human resource processes, improve employee experience, and optimize your workforce management.
+            <p className={`text-lg max-w-2xl mx-auto mb-8 ${language === 'ar' ? 'rtl' : ''}`}>
+              {language === 'ar'
+                ? "اكتشف كيف يمكن لوحدة الموارد البشرية من أودو تبسيط عمليات الموارد البشرية الخاصة بك، وتحسين تجربة الموظفين، وتحسين إدارة القوى العاملة لديك."
+                : "Discover how Odoo HR Module can streamline your human resource processes, improve employee experience, and optimize your workforce management."
+              }
             </p>
             <Button asChild size="lg" variant="secondary" className="rounded-full px-8 shadow-lg">
-              <Link href="/contact">Request a Free Consultation</Link>
+              <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
+                {language === 'ar' ? "طلب استشارة مجانية" : "Request a Free Consultation"}
+              </Link>
             </Button>
           </div>
         </section>
