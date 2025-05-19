@@ -59,6 +59,16 @@ const translations: Record<Language, Record<string, string>> = {
     'solutions.zatca.description': 'Fully compliant electronic invoicing solution that meets all ZATCA requirements',
     'solutions.rental.title': 'Rental Management',
     'solutions.rental.description': 'Comprehensive rental and leasing management system for equipment and property',
+    'solutions.manufacturing.title': 'Manufacturing',
+    'solutions.manufacturing.description': 'Streamline your manufacturing operations with comprehensive management tools',
+    'solutions.finance.title': 'Finance Management',
+    'solutions.finance.description': 'Complete financial management system for your business',
+    'solutions.hrms.title': 'HRMS',
+    'solutions.hrms.description': 'Comprehensive human resource management system',
+    'solutions.fleet.title': 'Fleet Management',
+    'solutions.fleet.description': 'Efficient management of your vehicle fleet',
+    'solutions.plm.title': 'PLM',
+    'solutions.plm.description': 'Product lifecycle management for your business',
     
     // Why Choose Us section
     'why.title': 'Why Choose Accurate Management System?',
@@ -103,6 +113,37 @@ const translations: Record<Language, Record<string, string>> = {
     // About
     'about.title': 'About Accurate Management System',
     'about.subtitle': 'Saudi Arabia\'s Trusted Odoo Partner',
+    
+    // Common terms
+    'view.more': 'View More',
+    'learn.more': 'Learn More',
+    'read.more': 'Read More',
+    'get.started': 'Get Started',
+    'contact.us': 'Contact Us',
+    'submit': 'Submit',
+    'company': 'Company',
+    'certified': 'Certified',
+    'partner': 'Partner',
+    'service': 'Service',
+    'services': 'Services',
+    'solution': 'Solution',
+    'solutions': 'Solutions',
+    'implementation': 'Implementation',
+    'management': 'Management',
+    'system': 'System',
+    'experts': 'Experts',
+    'experience': 'Experience',
+    'clients': 'Clients',
+    'features': 'Features',
+    'benefits': 'Benefits',
+    'industry': 'Industry',
+    'industries': 'Industries',
+    'faq': 'FAQ',
+    'faqs': 'FAQs',
+    'home': 'Home',
+    'about': 'About',
+    'blog': 'Blog',
+    'contact': 'Contact',
     
     // Language switcher
     'language.english': 'English',
@@ -226,9 +267,56 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     }
   }, [language]);
 
-  // Translation function
+  // Translation function with automatch for similar strings
   const t = (key: string): string => {
-    return translations[language][key] || key;
+    // If translation exists, return it
+    if (translations[language][key]) {
+      return translations[language][key];
+    }
+    
+    // If we're in English, just return the key
+    if (language === 'en') {
+      return key;
+    }
+    
+    // For Arabic, try to find similar translations
+    if (language === 'ar') {
+      // If it's already in Arabic, return as is
+      if (/[\u0600-\u06FF]/.test(key)) {
+        return key;
+      }
+      
+      // Try to find a partial match in our translation dictionary
+      // This helps with strings that might be similar but not exact matches
+      const similarKeys = Object.keys(translations.ar).filter(transKey => 
+        key.includes(transKey) || transKey.includes(key)
+      );
+      
+      if (similarKeys.length > 0) {
+        // Sort by closest match (length difference)
+        similarKeys.sort((a, b) => Math.abs(a.length - key.length) - Math.abs(b.length - key.length));
+        return translations.ar[similarKeys[0]];
+      }
+      
+      // For titles and headings, attempt a simple replacement translation
+      // based on common patterns we've already translated
+      if (key.includes('Odoo')) {
+        return key.replace('Odoo', 'أودو');
+      }
+      
+      if (key.includes('Saudi Arabia')) {
+        return key.replace('Saudi Arabia', 'المملكة العربية السعودية');
+      }
+      
+      if (key.includes('ZATCA')) {
+        return key.replace('ZATCA', 'هيئة الزكاة والضريبة والجمارك');
+      }
+      
+      // Return with Arabic marker to indicate machine translation
+      return `${key}`;
+    }
+    
+    return key;
   };
 
   const setLanguage = (newLanguage: Language) => {
