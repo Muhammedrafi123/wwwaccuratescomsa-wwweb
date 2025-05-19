@@ -11,6 +11,7 @@ import { Mail, Phone, MapPin } from "lucide-react";
 import BlobShape from "@/assets/svg/BlobShape";
 import { apiRequest } from "@/lib/queryClient";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const contactFormSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
@@ -25,6 +26,7 @@ type ContactFormValues = z.infer<typeof contactFormSchema>;
 
 export default function Contact() {
   const { toast } = useToast();
+  const { language } = useLanguage();
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const form = useForm<ContactFormValues>({

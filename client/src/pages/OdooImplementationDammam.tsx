@@ -192,18 +192,36 @@ export default function OdooImplementationDammam() {
   return (
     <>
       <SEO
-        title="Odoo Implementation in Dammam | Logistics & Trade Solutions | Accurate"
-        description="Specialized Odoo ERP implementation services for Dammam's logistics and trading businesses. Our solutions optimize operations for freight forwarders, warehousing, distribution, and import/export companies in Saudi Arabia's Eastern gateway."
-        keywords={[
-          "Odoo implementation Dammam",
-          "Logistics ERP solutions",
-          "Port operations software",
-          "Warehousing management system",
-          "Import export ERP",
-          "Customs documentation system",
-          "Distribution center software",
-          "Eastern Province logistics ERP"
-        ]}
+        title={language === 'ar' 
+          ? "تطبيق أودو في الدمام | حلول اللوجستيات والتجارة | أكيوريت"
+          : "Odoo Implementation in Dammam | Logistics & Trade Solutions | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات تطبيق تخطيط موارد المؤسسات أودو المتخصصة لشركات اللوجستيات والتجارة في الدمام. تعمل حلولنا على تحسين العمليات لوكلاء الشحن والتخزين والتوزيع وشركات الاستيراد/التصدير في البوابة الشرقية للمملكة العربية السعودية."
+          : "Specialized Odoo ERP implementation services for Dammam's logistics and trading businesses. Our solutions optimize operations for freight forwarders, warehousing, distribution, and import/export companies in Saudi Arabia's Eastern gateway."
+        }
+        keywords={language === 'ar'
+          ? [
+              "تطبيق أودو الدمام",
+              "حلول تخطيط موارد المؤسسات اللوجستية",
+              "برمجيات عمليات الموانئ",
+              "نظام إدارة المستودعات",
+              "تخطيط موارد المؤسسات للاستيراد والتصدير",
+              "نظام الوثائق الجمركية",
+              "برمجيات مركز التوزيع",
+              "تخطيط موارد المؤسسات اللوجستية بالمنطقة الشرقية"
+            ]
+          : [
+              "Odoo implementation Dammam",
+              "Logistics ERP solutions",
+              "Port operations software",
+              "Warehousing management system",
+              "Import export ERP",
+              "Customs documentation system",
+              "Distribution center software",
+              "Eastern Province logistics ERP"
+            ]
+        }
         ogType="website"
       />
 
@@ -238,17 +256,27 @@ export default function OdooImplementationDammam() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Implementation in Dammam
+                {language === 'ar' 
+                  ? "تطبيق أودو في الدمام"
+                  : "Odoo Implementation in Dammam"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                Specialized Odoo ERP implementation services tailored for Dammam's logistics and trading businesses. Our solutions optimize operations for freight forwarders, warehousing providers, distribution centers, and import/export companies leveraging Dammam's position as the Eastern gateway of Saudi Arabia.
+                {language === 'ar'
+                  ? "خدمات تطبيق تخطيط موارد المؤسسات أودو المتخصصة والمصممة لشركات اللوجستيات والتجارة في الدمام. تعمل حلولنا على تحسين العمليات لوكلاء الشحن ومزودي خدمات التخزين ومراكز التوزيع وشركات الاستيراد/التصدير مستفيدة من موقع الدمام كبوابة شرقية للمملكة العربية السعودية."
+                  : "Specialized Odoo ERP implementation services tailored for Dammam's logistics and trading businesses. Our solutions optimize operations for freight forwarders, warehousing providers, distribution centers, and import/export companies leveraging Dammam's position as the Eastern gateway of Saudi Arabia."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/implementations">Explore Our Implementations</Link>
+                  <Link href={language === 'ar' ? "/ar/implementations" : "/implementations"}>
+                    {language === 'ar' ? "استكشاف تطبيقاتنا" : "Explore Our Implementations"}
+                  </Link>
                 </Button>
               </div>
             </div>
