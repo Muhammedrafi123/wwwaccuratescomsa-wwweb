@@ -10,39 +10,59 @@ import {
   HeadphonesIcon,
   BookOpenIcon
 } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooTrainingSupport() {
+  const { language } = useLanguage();
+  
   return (
     <>
       <SEO 
-        title="Odoo Training & Support Services in Saudi Arabia | Accurate"
-        description="Comprehensive Odoo training and support services in Saudi Arabia. Empower your team with customized training programs and reliable technical support."
-        keywords={["Odoo Training Saudi Arabia", "Odoo Support", "Odoo Technical Support", "Odoo User Training", "Odoo Administrator Training"]}
+        title={language === 'ar' 
+          ? "خدمات تدريب ودعم أودو في المملكة العربية السعودية | أكيوريت" 
+          : "Odoo Training & Support Services in Saudi Arabia | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات تدريب ودعم أودو الشاملة في المملكة العربية السعودية. تمكين فريقك ببرامج تدريبية مخصصة ودعم فني موثوق."
+          : "Comprehensive Odoo training and support services in Saudi Arabia. Empower your team with customized training programs and reliable technical support."
+        }
+        keywords={language === 'ar'
+          ? ["تدريب أودو السعودية", "دعم أودو", "دعم فني أودو", "تدريب مستخدمي أودو", "تدريب مسؤولي أودو"]
+          : ["Odoo Training Saudi Arabia", "Odoo Support", "Odoo Technical Support", "Odoo User Training", "Odoo Administrator Training"]
+        }
       />
       
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
         <div className="container mx-auto px-4 py-16 md:py-24">
-          <div className="flex flex-col md:flex-row md:justify-between md:items-center">
-            <div className="md:w-1/2 mb-10 md:mb-0">
+          <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+            <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                CERTIFIED ODOO SILVER PARTNER
+                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                Odoo Training & Support
+                {language === 'ar' ? 'تدريب ودعم أودو' : 'Odoo Training & Support'}
               </h1>
-              <p className="text-lg mb-6 max-w-xl">
-                Expert training and ongoing support to ensure your team maximizes the potential of your Odoo implementation.
+              <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>
+                {language === 'ar' 
+                  ? 'تدريب متخصص ودعم مستمر لضمان تحقيق فريقك لأقصى إمكانات تطبيق أودو الخاص بك.'
+                  : 'Expert training and ongoing support to ensure your team maximizes the potential of your Odoo implementation.'}
               </p>
             </div>
-            <div className="md:w-1/2 flex justify-center">
+            <div className={`md:w-1/2 flex ${language === 'ar' ? 'justify-start' : 'justify-center'}`}>
               <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                <h3 className="text-xl font-bold mb-3">Empowering Your Team for Success</h3>
-                <p className="mb-6">
-                  Successful implementing Odoo is just the beginning, ensuring that your team is equipped to use the system effectively is critical for long-term success. Our Odoo training and support services are designed to empower your team with the knowledge and confidence needed to navigate the platform confidently.
+                <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تمكين فريقك للنجاح' : 'Empowering Your Team for Success'}
+                </h3>
+                <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تطبيق أودو بنجاح هو مجرد البداية، ضمان أن فريقك مجهز لاستخدام النظام بفعالية أمر ضروري للنجاح على المدى الطويل. خدمات التدريب والدعم لأودو لدينا مصممة لتمكين فريقك بالمعرفة والثقة اللازمة للتنقل في المنصة بثقة.'
+                    : 'Successful implementing Odoo is just the beginning, ensuring that your team is equipped to use the system effectively is critical for long-term success. Our Odoo training and support services are designed to empower your team with the knowledge and confidence needed to navigate the platform confidently.'}
                 </p>
                 <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                  <Link href="/contact">Request Training</Link>
+                  <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                    {language === 'ar' ? 'طلب التدريب' : 'Request Training'}
+                  </Link>
                 </Button>
               </div>
             </div>
