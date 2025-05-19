@@ -408,21 +408,29 @@ export default function OdooMigration() {
                       {language === 'ar' ? 'اتفاقيات سرية صارمة تحمي بيانات عملك' : 'Strict confidentiality agreements protecting your business data'}
                     </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-3 shrink-0" />
-                    <span className="text-gray-700">Compliance with global data protection regulations</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                    <span className="text-gray-700">
+                      {language === 'ar' ? 'الامتثال للوائح حماية البيانات العالمية' : 'Compliance with global data protection regulations'}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-3 shrink-0" />
-                    <span className="text-gray-700">Secure server environments for data transfer operations</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                    <span className="text-gray-700">
+                      {language === 'ar' ? 'بيئات خوادم آمنة لعمليات نقل البيانات' : 'Secure server environments for data transfer operations'}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-3 shrink-0" />
-                    <span className="text-gray-700">Advanced data validation techniques to maintain integrity</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                    <span className="text-gray-700">
+                      {language === 'ar' ? 'تقنيات متقدمة للتحقق من صحة البيانات للحفاظ على السلامة' : 'Advanced data validation techniques to maintain integrity'}
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-3 shrink-0" />
-                    <span className="text-gray-700">Continuous monitoring during the entire migration process</span>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                    <span className="text-gray-700">
+                      {language === 'ar' ? 'المراقبة المستمرة خلال عملية الترحيل بأكملها' : 'Continuous monitoring during the entire migration process'}
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -435,39 +443,71 @@ export default function OdooMigration() {
       <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Frequently Asked Questions
+            {language === 'ar' ? 'الأسئلة الشائعة' : 'Frequently Asked Questions'}
           </h2>
           
           <div className="max-w-3xl mx-auto space-y-6">
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">What Odoo data migration services does Accurate offer?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Accurate provides comprehensive Odoo data migration services including legacy system migration, database transfers, data cleansing and restructuring, field mapping, test migrations, and post-migration support. Our expert team handles migrations from various systems including SAP, Oracle, Microsoft Dynamics, QuickBooks, and custom-built solutions.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto' : 'right-auto'} w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'ما هي خدمات ترحيل بيانات أودو التي تقدمها أكيوريت؟'
+                  : 'What Odoo data migration services does Accurate offer?'
+                }
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'تقدم أكيوريت خدمات شاملة لترحيل بيانات أودو بما في ذلك ترحيل الأنظمة القديمة، ونقل قواعد البيانات، وتنظيف البيانات وإعادة هيكلتها، وتعيين الحقول، والترحيل التجريبي، ودعم ما بعد الترحيل. يتعامل فريق الخبراء لدينا مع عمليات الترحيل من أنظمة مختلفة بما في ذلك SAP، و Oracle، و Microsoft Dynamics، و QuickBooks، والحلول المخصصة.'
+                  : 'Accurate provides comprehensive Odoo data migration services including legacy system migration, database transfers, data cleansing and restructuring, field mapping, test migrations, and post-migration support. Our expert team handles migrations from various systems including SAP, Oracle, Microsoft Dynamics, QuickBooks, and custom-built solutions.'
+                }
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">Why should we choose Accurate for Odoo data migration?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                As a certified Odoo Silver Partner with extensive experience in the Saudi Arabian market, we combine technical expertise with local knowledge to ensure smooth migrations. Our team understands the complexities of data transfer, including Arabic language requirements, local business practices, and regulatory compliance needs. We focus on minimizing business disruption while maximizing data integrity.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto' : 'right-auto'} w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'لماذا يجب أن نختار أكيوريت لترحيل بيانات أودو؟'
+                  : 'Why should we choose Accurate for Odoo data migration?'
+                }
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'كشريك أودو الفضي المعتمد مع خبرة واسعة في السوق السعودي، نجمع بين الخبرة التقنية والمعرفة المحلية لضمان عمليات ترحيل سلسة. يفهم فريقنا تعقيدات نقل البيانات، بما في ذلك متطلبات اللغة العربية، وممارسات الأعمال المحلية، واحتياجات الامتثال التنظيمي. نركز على تقليل تعطيل الأعمال مع تعظيم سلامة البيانات.'
+                  : 'As a certified Odoo Silver Partner with extensive experience in the Saudi Arabian market, we combine technical expertise with local knowledge to ensure smooth migrations. Our team understands the complexities of data transfer, including Arabic language requirements, local business practices, and regulatory compliance needs. We focus on minimizing business disruption while maximizing data integrity.'
+                }
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">How does your company handle data quality during migration?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                We implement a rigorous data quality assurance process throughout the migration. This includes thorough pre-migration data assessment, cleansing of inconsistent or duplicate data, field-by-field mapping validation, multiple test migrations, and comprehensive post-migration verification. We also provide tools and processes for ongoing data quality management in your new Odoo environment.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto' : 'right-auto'} w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'كيف تتعامل شركتكم مع جودة البيانات أثناء الترحيل؟'
+                  : 'How does your company handle data quality during migration?'
+                }
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'نقوم بتنفيذ عملية صارمة لضمان جودة البيانات طوال عملية الترحيل. يتضمن ذلك تقييمًا شاملاً للبيانات قبل الترحيل، وتنظيف البيانات غير المتسقة أو المكررة، والتحقق من صحة تعيين الحقول، وعمليات ترحيل تجريبية متعددة، والتحقق الشامل بعد الترحيل. نقدم أيضًا أدوات وعمليات لإدارة جودة البيانات المستمرة في بيئة أودو الجديدة.'
+                  : 'We implement a rigorous data quality assurance process throughout the migration. This includes thorough pre-migration data assessment, cleansing of inconsistent or duplicate data, field-by-field mapping validation, multiple test migrations, and comprehensive post-migration verification. We also provide tools and processes for ongoing data quality management in your new Odoo environment.'
+                }
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">How do we get started with our data migration process?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Getting started is simple. Contact us for an initial consultation where we'll assess your current systems and migration needs. We'll then develop a detailed migration plan tailored to your business, including timeline, resource requirements, and risk mitigation strategies. Our structured approach ensures a clear roadmap for the entire migration process.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 ${language === 'ar' ? 'left-auto' : 'right-auto'} w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'كيف نبدأ بعملية ترحيل البيانات الخاصة بنا؟'
+                  : 'How do we get started with our data migration process?'
+                }
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'البدء بسيط. اتصل بنا للحصول على استشارة أولية حيث سنقوم بتقييم أنظمتك الحالية واحتياجات الترحيل. ثم سنقوم بتطوير خطة ترحيل مفصلة مصممة خصيصًا لعملك، بما في ذلك الجدول الزمني، ومتطلبات الموارد، واستراتيجيات تخفيف المخاطر. يضمن نهجنا المنظم خارطة طريق واضحة لعملية الترحيل بأكملها.'
+                  : 'Getting started is simple. Contact us for an initial consultation where we\'ll assess your current systems and migration needs. We\'ll then develop a detailed migration plan tailored to your business, including timeline, resource requirements, and risk mitigation strategies. Our structured approach ensures a clear roadmap for the entire migration process.'
+                }
               </p>
             </div>
           </div>
