@@ -18,32 +18,50 @@ export default function OdooConsultation() {
   return (
     <>
       <SEO 
-        title="Odoo Consultation Services | Accurate Saudi Arabia"
-        description="Leverage the power of Odoo ERP to its maximum with specialized consultation services from Accurate, Saudi Arabia's certified Odoo Silver Partner."
+        title={language === 'ar' 
+          ? "خدمات استشارات أودو | أكيوريت السعودية" 
+          : "Odoo Consultation Services | Accurate Saudi Arabia"
+        }
+        description={language === 'ar'
+          ? "استفد من قوة نظام أودو لتخطيط موارد المؤسسات إلى أقصى حد مع خدمات الاستشارة المتخصصة من أكيوريت، شريك أودو الفضي المعتمد في المملكة العربية السعودية."
+          : "Leverage the power of Odoo ERP to its maximum with specialized consultation services from Accurate, Saudi Arabia's certified Odoo Silver Partner."
+        }
         keywords={["Odoo Consultation", "ERP Consultation", "Odoo Saudi Arabia", "Business Process Analysis"]}
       />
       
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
         <div className="container mx-auto px-4 py-16 md:py-24">
-          <div className="flex flex-col md:flex-row md:justify-between md:items-center">
-            <div className="md:w-1/2 mb-10 md:mb-0">
+          <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+            <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                CERTIFIED ODOO SILVER PARTNER
+                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                Odoo Consultation
+                {language === 'ar' ? 'استشارات أودو' : 'Odoo Consultation'}
               </h1>
-              <p className="text-lg mb-6 max-w-xl">
-                Expert guidance for implementing and optimizing Odoo ERP solutions tailored to your business requirements in Saudi Arabia.
+              <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>
+                {language === 'ar' 
+                  ? 'توجيه خبير لتنفيذ وتحسين حلول أودو لتخطيط موارد المؤسسات المصممة خصيصًا لمتطلبات عملك في المملكة العربية السعودية.'
+                  : 'Expert guidance for implementing and optimizing Odoo ERP solutions tailored to your business requirements in Saudi Arabia.'
+                }
               </p>
             </div>
-            <div className="md:w-1/2 flex justify-center">
+            <div className={`md:w-1/2 flex ${language === 'ar' ? 'justify-start' : 'justify-center'}`}>
               <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                <h3 className="text-xl font-bold mb-3">Ready to transform your business?</h3>
-                <p className="mb-4">Schedule a free 30-minute consultation with our Odoo experts today.</p>
+                <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'هل أنت جاهز لتحويل عملك؟' : 'Ready to transform your business?'}
+                </h3>
+                <p className={`mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' 
+                    ? 'احصل على استشارة مجانية لمدة 30 دقيقة مع خبراء أودو لدينا اليوم.'
+                    : 'Schedule a free 30-minute consultation with our Odoo experts today.'
+                  }
+                </p>
                 <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                  <Link href="/contact">Get Started</Link>
+                  <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                    {language === 'ar' ? 'ابدأ الآن' : 'Get Started'}
+                  </Link>
                 </Button>
               </div>
             </div>
@@ -55,21 +73,34 @@ export default function OdooConsultation() {
       <section className="py-16">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-black mb-6 text-gray-900 tracking-tight text-center">
-              Leverage the Power of Odoo ERP to Maximize Your Business Potential
+            <h2 className={`text-3xl font-black mb-6 text-gray-900 tracking-tight text-center ${language === 'ar' ? 'rtl' : ''}`}>
+              {language === 'ar' 
+                ? 'استفد من قوة نظام أودو لتخطيط موارد المؤسسات لتعظيم إمكانات عملك'
+                : 'Leverage the Power of Odoo ERP to Maximize Your Business Potential'
+              }
             </h2>
-            <p className="text-lg mb-4 text-gray-700">
-              Odoo is an all-in-one business management software that covers a wide range of business functions from inventory and sales to accounting and manufacturing.
+            <p className={`text-lg mb-4 text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar'
+                ? 'أودو هو برنامج إدارة أعمال شامل يغطي مجموعة واسعة من وظائف الأعمال من المخزون والمبيعات إلى المحاسبة والتصنيع.'
+                : 'Odoo is an all-in-one business management software that covers a wide range of business functions from inventory and sales to accounting and manufacturing.'
+              }
             </p>
-            <p className="text-lg mb-6 text-gray-700">
-              As the <span className="font-bold text-primary">Certified Odoo Silver Partner in Saudi Arabia</span>, we're your trusted management partner for digital transformation and business process automation services. Serving 14+ regions throughout the Kingdom, we've helped numerous businesses across Saudi Arabia access Odoo's full potential.
+            <p className={`text-lg mb-6 text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar'
+                ? <>بصفتنا <span className="font-bold text-primary">شريك أودو الفضي المعتمد في المملكة العربية السعودية</span>، نحن شريكك الموثوق في الإدارة لخدمات التحول الرقمي وأتمتة العمليات التجارية. من خلال خدمة أكثر من 14 منطقة في جميع أنحاء المملكة، ساعدنا العديد من الشركات في المملكة العربية السعودية على الوصول إلى الإمكانات الكاملة لأودو.</>
+                : <>As the <span className="font-bold text-primary">Certified Odoo Silver Partner in Saudi Arabia</span>, we're your trusted management partner for digital transformation and business process automation services. Serving 14+ regions throughout the Kingdom, we've helped numerous businesses across Saudi Arabia access Odoo's full potential.</>
+              }
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className={`flex flex-col sm:flex-row gap-4 ${language === 'ar' ? 'justify-center sm:flex-row-reverse' : 'justify-center'}`}>
               <Button asChild size="lg" className="rounded-full shadow-lg">
-                <Link href="/contact">Get Free Consultation</Link>
+                <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                  {language === 'ar' ? 'احصل على استشارة مجانية' : 'Get Free Consultation'}
+                </Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="rounded-full">
-                <Link href="/services">Our Services</Link>
+                <Link href={language === 'ar' ? '/ar/services' : '/services'}>
+                  {language === 'ar' ? 'خدماتنا' : 'Our Services'}
+                </Link>
               </Button>
             </div>
           </div>
