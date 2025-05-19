@@ -1,0 +1,532 @@
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { 
+  Car,
+  TrendingUp,
+  BarChart2,
+  Settings,
+  Clock,
+  FileText,
+  Shield,
+  Truck,
+  HardDrive,
+  Layers,
+  Wrench,
+  CreditCard,
+  PieChart,
+  Check,
+  DollarSign
+} from "lucide-react";
+import BlobShape from "@/assets/svg/BlobShape";
+import { SEO } from "@/components/shared/SEO";
+
+export default function FleetManagement() {
+  // Define key features
+  const features = [
+    {
+      title: "Vehicle Overview",
+      description: "Comprehensive vehicle information management and tracking",
+      icon: <Car className="h-5 w-5" />
+    },
+    {
+      title: "Service Records",
+      description: "Track maintenance history, repairs, and upcoming service needs",
+      icon: <Wrench className="h-5 w-5" />
+    },
+    {
+      title: "Fuel Monitoring",
+      description: "Monitor and analyze fuel consumption and efficiency",
+      icon: <TrendingUp className="h-5 w-5" />
+    },
+    {
+      title: "Odometer Readings",
+      description: "Automated tracking of vehicle mileage and usage patterns",
+      icon: <BarChart2 className="h-5 w-5" />
+    },
+    {
+      title: "Vehicle Manufacturers",
+      description: "Manage vehicle makes, models and specifications",
+      icon: <Truck className="h-5 w-5" />
+    },
+    {
+      title: "Cost Analysis Reports",
+      description: "Detailed reports on fleet operating costs and efficiency",
+      icon: <PieChart className="h-5 w-5" />
+    }
+  ];
+
+  // Define module highlights
+  const moduleHighlights = [
+    {
+      title: "Insurance Management",
+      description: "Track insurance policies, renewals, and claims for each vehicle",
+      icon: <Shield className="h-5 w-5" />
+    },
+    {
+      title: "Driver Information Management",
+      description: "Maintain driver profiles, licenses, and performance records",
+      icon: <FileText className="h-5 w-5" />
+    },
+    {
+      title: "Fuel Monitoring",
+      description: "Track fuel consumption, costs, and efficiency across your fleet",
+      icon: <TrendingUp className="h-5 w-5" />
+    },
+    {
+      title: "Configurable Master Data",
+      description: "Customize your fleet data structure to meet specific business needs",
+      icon: <Settings className="h-5 w-5" />
+    },
+    {
+      title: "Integrated Accounting",
+      description: "Seamlessly connect fleet operations with your financial accounting",
+      icon: <DollarSign className="h-5 w-5" />
+    },
+    {
+      title: "Sales & Purchase Integration",
+      description: "Link vehicle acquisitions and disposals with procurement processes",
+      icon: <CreditCard className="h-5 w-5" />
+    },
+    {
+      title: "Warehouse & Spare Parts Tracking",
+      description: "Manage inventory of vehicle parts and maintenance supplies",
+      icon: <Layers className="h-5 w-5" />
+    },
+    {
+      title: "Work Order Creation",
+      description: "Generate and track maintenance and repair work orders",
+      icon: <Clock className="h-5 w-5" />
+    }
+  ];
+
+  // Define benefits
+  const benefits = [
+    {
+      title: "Reduce Operational Costs",
+      description: "Identify cost-saving opportunities and optimize fleet efficiency"
+    },
+    {
+      title: "Improve Fleet Utilization",
+      description: "Maximize vehicle usage and reduce unnecessary idle time"
+    },
+    {
+      title: "Enhance Maintenance Planning",
+      description: "Prevent breakdowns with proactive maintenance scheduling"
+    },
+    {
+      title: "Streamline Administrative Tasks",
+      description: "Automate paperwork and reduce manual data entry"
+    }
+  ];
+
+  return (
+    <>
+      <SEO
+        title="Odoo Fleet Management | Vehicle Management System | Accurate"
+        description="Gain the competitive edge in fleet and transport operations with our comprehensive Odoo Fleet Management solution. Perfect for businesses in Saudi Arabia managing vehicle fleets."
+        keywords={[
+          "Odoo Fleet Management",
+          "Vehicle Management System",
+          "Fleet Management Saudi Arabia",
+          "Transport management software",
+          "Vehicle maintenance tracking",
+          "Fuel consumption monitoring",
+          "Fleet cost analysis",
+          "Vehicle tracking system"
+        ]}
+        ogType="website"
+      />
+      <main className="overflow-hidden">
+        {/* Hero Section */}
+        <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+          <div className="container mx-auto px-4 py-16 md:py-24">
+            <div className="flex flex-col md:flex-row md:items-center">
+              <div className="md:w-1/2 mb-10 md:mb-0">
+                <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
+                  CERTIFIED ODOO SILVER PARTNER
+                </span>
+                <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
+                  Odoo Fleet Management
+                </h1>
+                <p className="text-xl mb-6 font-medium text-teal-50">
+                  Gain the Competitive Edge in Fleet and Transport Operations
+                </p>
+                <p className="text-lg mb-6 max-w-xl">
+                  Streamline your vehicle management, reduce operational costs, and improve efficiency with our comprehensive Fleet Management solution designed for businesses in Saudi Arabia.
+                </p>
+              </div>
+              <div className="md:w-1/2 flex justify-center">
+                <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
+                  <h3 className="text-xl font-bold mb-3">Tailored to Solve Your Unique Challenges</h3>
+                  <p className="mb-6">
+                    Built for businesses of all sizes, our Odoo Fleet Management solution addresses specific fleet operations needs including vehicle tracking, maintenance scheduling, and cost control.
+                  </p>
+                  <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
+                    <Link href="/contact">Request Demo</Link>
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Features Intro Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
+              Odoo Fleet Management Features
+            </h2>
+            
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="p-1 bg-primary/10">
+                  <div className="flex space-x-1.5 p-2">
+                    <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                    <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                    <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                  </div>
+                </div>
+                <div className="p-4">
+                  <img
+                    src="attached_assets/image_1747667039383.png"
+                    alt="Fleet Management Dashboard"
+                    className="w-full rounded-md object-cover"
+                  />
+                </div>
+              </div>
+              
+              <div className="bg-gray-50 p-6 rounded-xl">
+                <h3 className="text-xl font-black text-[#000000] mb-4">Vehicle Overview</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Comprehensive vehicle information storage and access</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Real-time vehicle status tracking</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Documentation management (registration, insurance)</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Vehicle assignment and availability tracking</span>
+                  </li>
+                </ul>
+              </div>
+              
+              <div className="bg-gray-50 p-6 rounded-xl">
+                <h3 className="text-xl font-black text-[#000000] mb-4">Service Records</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Complete maintenance history tracking</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Service scheduling and reminders</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Repair cost tracking and analysis</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-5 w-5 text-primary" />
+                    </div>
+                    <span>Vendor and service provider management</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Features Details Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+              <div className="flex flex-col">
+                <div className="bg-white rounded-lg shadow-md overflow-hidden mb-6">
+                  <div className="p-1 bg-primary/10">
+                    <div className="flex space-x-1.5 p-2">
+                      <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                    </div>
+                  </div>
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/image_1747667039383.png"
+                      alt="Vehicle Overview Dashboard"
+                      className="w-full rounded-md object-cover"
+                    />
+                  </div>
+                </div>
+                <h3 className="text-xl font-black text-[#000000] mb-3">Fuel Monitoring</h3>
+                <p className="text-gray-700 mb-4">
+                  Track and manage fuel consumption, costs, and efficiency across your entire fleet with our comprehensive fuel monitoring system.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Record and track fuel purchases and consumption</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Monitor fuel efficiency and identify anomalies</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Generate detailed fuel consumption reports</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Analyze fuel costs by vehicle, driver, or department</span>
+                  </li>
+                </ul>
+              </div>
+              
+              <div className="flex flex-col">
+                <div className="bg-white rounded-lg shadow-md overflow-hidden mb-6">
+                  <div className="p-1 bg-primary/10">
+                    <div className="flex space-x-1.5 p-2">
+                      <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                    </div>
+                  </div>
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/image_1747667039383.png"
+                      alt="Odometer Readings Dashboard"
+                      className="w-full rounded-md object-cover"
+                    />
+                  </div>
+                </div>
+                <h3 className="text-xl font-black text-[#000000] mb-3">Odometer Readings</h3>
+                <p className="text-gray-700 mb-4">
+                  Accurately track vehicle mileage and usage to optimize maintenance schedules and monitor vehicle utilization.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Log and track odometer readings automatically or manually</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Set up maintenance alerts based on mileage thresholds</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Monitor vehicle usage patterns and trends</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Calculate cost per kilometer for accurate expense tracking</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Vehicle Components Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+              <div className="flex flex-col">
+                <div className="bg-white rounded-lg shadow-md overflow-hidden mb-6">
+                  <div className="p-1 bg-primary/10">
+                    <div className="flex space-x-1.5 p-2">
+                      <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                    </div>
+                  </div>
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/image_1747667039383.png"
+                      alt="Vehicle Manufacturers Dashboard"
+                      className="w-full rounded-md object-cover"
+                    />
+                  </div>
+                </div>
+                <h3 className="text-xl font-black text-[#000000] mb-3">Vehicle Manufacturers</h3>
+                <p className="text-gray-700 mb-4">
+                  Maintain a comprehensive database of vehicle makes, models, and specifications for better fleet standardization and management.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Track vehicle makes and models in your fleet</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Store detailed vehicle specifications</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Manage warranty information by manufacturer</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Compare performance metrics across different makes</span>
+                  </li>
+                </ul>
+              </div>
+              
+              <div className="flex flex-col">
+                <div className="bg-white rounded-lg shadow-md overflow-hidden mb-6">
+                  <div className="p-1 bg-primary/10">
+                    <div className="flex space-x-1.5 p-2">
+                      <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                      <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                    </div>
+                  </div>
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/image_1747667039383.png"
+                      alt="Cost Analysis Reports Dashboard"
+                      className="w-full rounded-md object-cover"
+                    />
+                  </div>
+                </div>
+                <h3 className="text-xl font-black text-[#000000] mb-3">Cost Analysis Reports</h3>
+                <p className="text-gray-700 mb-4">
+                  Gain deep insights into your fleet operations with comprehensive cost analysis reports and visual dashboards.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Track total cost of ownership for each vehicle</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Analyze expenses by category (fuel, maintenance, insurance)</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Compare vehicle performance and identify cost outliers</span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="mr-2 mt-1">
+                      <Check className="h-4 w-4 text-primary" />
+                    </div>
+                    <span>Generate custom reports for management decision-making</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Additional Highlights Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
+              Additional Highlights
+            </h2>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {moduleHighlights.map((highlight, index) => (
+                <div key={index} className="bg-white p-6 rounded-xl shadow-sm">
+                  <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                    <div className="text-primary">
+                      {highlight.icon}
+                    </div>
+                  </div>
+                  <h3 className="text-lg font-black text-[#000000] mb-2">{highlight.title}</h3>
+                  <p className="text-gray-600 text-sm">{highlight.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Why Choose Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
+              Why Choose Odoo Fleet Management Module?
+            </h2>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {benefits.map((benefit, index) => (
+                <div key={index} className="bg-gray-50 p-6 rounded-xl">
+                  <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                    <span className="text-2xl font-bold text-primary">{index + 1}</span>
+                  </div>
+                  <h3 className="text-lg font-black text-[#000000] mb-2">{benefit.title}</h3>
+                  <p className="text-gray-600">{benefit.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* CTA Section */}
+        <section className="py-16 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+          <div className="container mx-auto px-4 text-center">
+            <h2 className="text-3xl font-black mb-6">
+              Transform Your Fleet Management Today
+            </h2>
+            <p className="text-lg max-w-2xl mx-auto mb-8">
+              Discover how Odoo Fleet Management can streamline your operations, reduce costs, and give you complete control over your vehicle fleet.
+            </p>
+            <Button asChild size="lg" variant="secondary" className="rounded-full px-8 shadow-lg">
+              <Link href="/contact">Schedule a Demonstration</Link>
+            </Button>
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}
