@@ -24,9 +24,14 @@ export default function Manufacturing() {
   // Define core capabilities
   const coreCapabilities = [
     {
-      title: "Design & Plan",
+      title: language === 'ar' ? "التصميم والتخطيط" : "Design & Plan",
       icon: <Package className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "إدارة قائمة المواد",
+        "توجيه المنتج",
+        "تعريفات مركز العمل",
+        "تخطيط الإنتاج"
+      ] : [
         "Bill of Materials management",
         "Product routing",
         "Work center definitions",
@@ -34,9 +39,14 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: "Manufacture",
+      title: language === 'ar' ? "التصنيع" : "Manufacture",
       icon: <Settings className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "إدارة أوامر العمل",
+        "تنفيذ الإنتاج",
+        "مراقبة الجودة",
+        "تكامل الآلات"
+      ] : [
         "Work order management",
         "Production execution",
         "Quality control",
@@ -44,9 +54,14 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: "Distribute",
+      title: language === 'ar' ? "التوزيع" : "Distribute",
       icon: <Truck className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "إدارة المخزون",
+        "لوجستيات الشحن",
+        "مسح الباركود",
+        "إدارة التسليم"
+      ] : [
         "Inventory management",
         "Shipping logistics",
         "Barcode scanning",
@@ -54,9 +69,14 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: "Optimize Resources",
+      title: language === 'ar' ? "تحسين الموارد" : "Optimize Resources",
       icon: <Cog className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "تخطيط متطلبات المواد",
+        "تخصيص الموارد",
+        "جدولة الصيانة",
+        "تحسين التكلفة"
+      ] : [
         "Material requirement planning",
         "Resource allocation",
         "Maintenance scheduling",
@@ -64,9 +84,14 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: "Quality & Delivery",
+      title: language === 'ar' ? "الجودة والتسليم" : "Quality & Delivery",
       icon: <CheckCheck className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "نقاط فحص الجودة",
+        "فحوصات الامتثال",
+        "جدولة التسليم",
+        "تتبع رضا العملاء"
+      ] : [
         "Quality inspection points",
         "Compliance checks",
         "Delivery scheduling",
@@ -176,7 +201,13 @@ export default function Manufacturing() {
   ];
 
   // Define additional advantages
-  const additionalAdvantages = [
+  const additionalAdvantages = language === 'ar' ? [
+    "تكامل سلس مع وحدات أودو الأخرى (المبيعات، المخزون، المحاسبة، المشتريات)",
+    "تكوين ليتناسب مع عمليات ومتطلبات التصنيع الخاصة بك",
+    "الوصول عبر الهاتف المحمول لجمع بيانات أرضية المصنع وإدارتها",
+    "تقارير وتحليلات في الوقت الحقيقي لاتخاذ قرارات مستنيرة",
+    "واجهة سهلة الاستخدام تتطلب الحد الأدنى من التدريب للاعتماد"
+  ] : [
     "Seamlessly integrate with other Odoo modules (Sales, Inventory, Accounting, Purchase)",
     "Configure to match your specific manufacturing processes and requirements",
     "Mobile access for shop floor data collection and management",
@@ -187,8 +218,14 @@ export default function Manufacturing() {
   return (
     <>
       <SEO
-        title="Odoo Manufacturing Management Solutions | Accurate ERP"
-        description="Streamline, Plan, and Deliver with End-to-End Production Management solutions using Odoo Manufacturing. Optimize your manufacturing processes with Accurate's certified Odoo experts."
+        title={language === 'ar' 
+          ? "حلول إدارة التصنيع أودو | أكيوريت ERP" 
+          : "Odoo Manufacturing Management Solutions | Accurate ERP"
+        }
+        description={language === 'ar'
+          ? "تبسيط وتخطيط وتسليم مع حلول إدارة الإنتاج من البداية إلى النهاية باستخدام أودو للتصنيع. تحسين عمليات التصنيع الخاصة بك مع خبراء أودو المعتمدين من أكيوريت."
+          : "Streamline, Plan, and Deliver with End-to-End Production Management solutions using Odoo Manufacturing. Optimize your manufacturing processes with Accurate's certified Odoo experts."
+        }
         keywords={[
           "Odoo Manufacturing", 
           "ERP Manufacturing", 
@@ -208,42 +245,48 @@ export default function Manufacturing() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white py-16 md:py-24">
           <div className="container mx-auto px-4">
-            <div className="flex flex-col lg:flex-row items-center">
-              <div className="lg:w-2/3 mb-10 lg:mb-0">
+            <div className={`flex flex-col lg:flex-row items-center ${language === 'ar' ? 'rtl' : ''}`}>
+              <div className={`lg:w-2/3 mb-10 lg:mb-0 ${language === 'ar' ? 'lg:order-2 text-right' : ''}`}>
                 <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                  CERTIFIED ODOO SILVER PARTNER
+                  {language === 'ar' ? "شريك أودو الفضي المعتمد" : "CERTIFIED ODOO SILVER PARTNER"}
                 </span>
                 <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                  Odoo Manufacturing Management
+                  {language === 'ar' ? "إدارة التصنيع أودو" : "Odoo Manufacturing Management"}
                 </h1>
                 <p className="text-xl mb-6 font-medium text-teal-50">
-                  Streamline, Plan, and Deliver with End-to-End Production
+                  {language === 'ar' ? "تبسيط وتخطيط وتسليم مع إنتاج متكامل من البداية إلى النهاية" : "Streamline, Plan, and Deliver with End-to-End Production"}
                 </p>
                 <p className="text-lg mb-6 max-w-xl">
-                  Our comprehensive manufacturing solution helps you optimize production workflows, reduce costs, and improve efficiency. From planning and procurement to production and delivery, gain complete control over your manufacturing operations.
+                  {language === 'ar' 
+                    ? "يساعدك حل التصنيع الشامل لدينا على تحسين سير عمل الإنتاج، وتقليل التكاليف، وتحسين الكفاءة. من التخطيط والشراء إلى الإنتاج والتسليم، احصل على تحكم كامل في عمليات التصنيع الخاصة بك."
+                    : "Our comprehensive manufacturing solution helps you optimize production workflows, reduce costs, and improve efficiency. From planning and procurement to production and delivery, gain complete control over your manufacturing operations."}
                 </p>
                 <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100">
-                  <Link href="/contact">Request Demo</Link>
+                  <Link href="/contact">{language === 'ar' ? "طلب عرض توضيحي" : "Request Demo"}</Link>
                 </Button>
               </div>
-              <div className="lg:w-1/3 flex justify-center">
+              <div className={`lg:w-1/3 flex justify-center ${language === 'ar' ? 'lg:order-1' : ''}`}>
                 <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                  <h3 className="text-xl font-bold mb-3">Control</h3>
+                  <h3 className="text-xl font-bold mb-3">
+                    {language === 'ar' ? "التحكم" : "Control"}
+                  </h3>
                   <p className="mb-4">
-                    Take control of your entire manufacturing process with our integrated solution that connects planning, production, quality control, and distribution in one seamless system.
+                    {language === 'ar'
+                      ? "تحكم في عملية التصنيع بالكامل مع حلنا المتكامل الذي يربط التخطيط والإنتاج ومراقبة الجودة والتوزيع في نظام واحد سلس."
+                      : "Take control of your entire manufacturing process with our integrated solution that connects planning, production, quality control, and distribution in one seamless system."}
                   </p>
-                  <ul className="space-y-2 mb-4">
-                    <li className="flex items-center">
-                      <CheckCircle2 className="h-5 w-5 mr-2 text-teal-200" />
-                      <span>Real-time production monitoring</span>
+                  <ul className={`space-y-2 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'} text-teal-200`} />
+                      <span>{language === 'ar' ? "مراقبة الإنتاج في الوقت الحقيقي" : "Real-time production monitoring"}</span>
                     </li>
-                    <li className="flex items-center">
-                      <CheckCircle2 className="h-5 w-5 mr-2 text-teal-200" />
-                      <span>Integrated quality management</span>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'} text-teal-200`} />
+                      <span>{language === 'ar' ? "إدارة الجودة المتكاملة" : "Integrated quality management"}</span>
                     </li>
-                    <li className="flex items-center">
-                      <CheckCircle2 className="h-5 w-5 mr-2 text-teal-200" />
-                      <span>Optimized resource utilization</span>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'} text-teal-200`} />
+                      <span>{language === 'ar' ? "الاستخدام الأمثل للموارد" : "Optimized resource utilization"}</span>
                     </li>
                   </ul>
                 </div>
@@ -256,7 +299,7 @@ export default function Manufacturing() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Core Capabilities of Odoo Manufacturing
+              {language === 'ar' ? "القدرات الأساسية لأودو للتصنيع" : "Core Capabilities of Odoo Manufacturing"}
             </h2>
             
             <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
@@ -268,8 +311,8 @@ export default function Manufacturing() {
                   <h3 className="text-xl font-black text-center text-[#000000] mb-3">{capability.title}</h3>
                   <ul className="space-y-2">
                     {capability.features.map((feature, idx) => (
-                      <li key={idx} className="flex items-start">
-                        <CheckCircle2 className="h-4 w-4 text-primary mr-2 mt-1 flex-shrink-0" />
+                      <li key={idx} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                        <CheckCircle2 className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2 mr-0' : 'mr-2'} mt-1 flex-shrink-0`} />
                         <span className="text-gray-700 text-sm">{feature}</span>
                       </li>
                     ))}
@@ -332,13 +375,13 @@ export default function Manufacturing() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Additional Advantages
+              {language === 'ar' ? "مزايا إضافية" : "Additional Advantages"}
             </h2>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
               {additionalAdvantages.map((advantage, index) => (
-                <div key={index} className="flex items-start">
-                  <div className="mr-3 mt-1">
+                <div key={index} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                  <div className={language === 'ar' ? 'ml-3 mt-1' : 'mr-3 mt-1'}>
                     <CheckCircle2 className="h-5 w-5 text-primary" />
                   </div>
                   <p className="text-gray-700">{advantage}</p>
@@ -352,13 +395,17 @@ export default function Manufacturing() {
         <section className="py-16 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl font-black mb-6">
-              Transform Your Manufacturing Process
+              {language === 'ar' ? "حوّل عملية التصنيع الخاصة بك" : "Transform Your Manufacturing Process"}
             </h2>
             <p className="text-lg max-w-2xl mx-auto mb-8">
-              Let us show you how Odoo Manufacturing can streamline your operations, reduce costs, and improve efficiency. Our team of certified Odoo experts is ready to help.
+              {language === 'ar' 
+                ? "دعنا نريك كيف يمكن لأودو التصنيع تبسيط عملياتك، وتقليل التكاليف، وتحسين الكفاءة. فريقنا من خبراء أودو المعتمدين جاهز للمساعدة."
+                : "Let us show you how Odoo Manufacturing can streamline your operations, reduce costs, and improve efficiency. Our team of certified Odoo experts is ready to help."}
             </p>
             <Button asChild size="lg" variant="secondary" className="rounded-full px-8 shadow-lg">
-              <Link href="/contact">Schedule a Consultation</Link>
+              <Link href="/contact">
+                {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+              </Link>
             </Button>
           </div>
         </section>
