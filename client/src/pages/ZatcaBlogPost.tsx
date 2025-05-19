@@ -287,13 +287,17 @@ export default function ZatcaBlogPost() {
                         {language === 'ar' ? 'التحديات الشائعة والحلول' : 'Common Challenges and Solutions'}
                       </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#benefits" className="hover:text-primary transition-colors">Benefits of ZATCA E-Invoicing Compliance</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'} text-primary`} />
+                      <a href="#benefits" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'فوائد الامتثال للفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك' : 'Benefits of ZATCA E-Invoicing Compliance'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#conclusion" className="hover:text-primary transition-colors">Conclusion</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'} text-primary`} />
+                      <a href="#conclusion" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'الخلاصة' : 'Conclusion'}
+                      </a>
                     </li>
                   </ul>
                 </CardContent>
