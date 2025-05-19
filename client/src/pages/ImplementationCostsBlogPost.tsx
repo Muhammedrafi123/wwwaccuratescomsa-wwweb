@@ -72,20 +72,40 @@ export default function ImplementationCostsBlogPost() {
   return (
     <>
       <SEO
-        title="Comprehensive Breakdown of Odoo ERP Implementation Costs"
-        description="Understand the key factors influencing Odoo ERP implementation costs, detailed breakdown of licensing, customization, training, and ongoing support expenses for businesses in Saudi Arabia."
-        keywords={[
-          "Odoo implementation costs", 
-          "ERP cost breakdown", 
-          "Odoo licensing costs", 
-          "Odoo customization pricing", 
-          "Odoo ERP budget planning", 
-          "Odoo implementation expenses", 
-          "Odoo implementation ROI", 
-          "Odoo cost factors", 
-          "ERP implementation budget",
-          "Odoo implementation Saudi Arabia"
-        ]}
+        title={language === 'ar' 
+          ? "تفصيل شامل لتكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات"
+          : "Comprehensive Breakdown of Odoo ERP Implementation Costs"
+        }
+        description={language === 'ar'
+          ? "فهم العوامل الرئيسية المؤثرة في تكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات، وتفصيل مفصل لتكاليف الترخيص والتخصيص والتدريب ونفقات الدعم المستمر للشركات في المملكة العربية السعودية."
+          : "Understand the key factors influencing Odoo ERP implementation costs, detailed breakdown of licensing, customization, training, and ongoing support expenses for businesses in Saudi Arabia."
+        }
+        keywords={language === 'ar'
+          ? [
+              "تكاليف تطبيق أودو",
+              "تفصيل تكاليف تخطيط موارد المؤسسات",
+              "تكاليف ترخيص أودو",
+              "تسعير تخصيص أودو",
+              "تخطيط ميزانية تخطيط موارد المؤسسات أودو",
+              "نفقات تطبيق أودو",
+              "عائد الاستثمار لتطبيق أودو",
+              "عوامل تكلفة أودو",
+              "ميزانية تطبيق تخطيط موارد المؤسسات",
+              "تطبيق أودو المملكة العربية السعودية"
+            ]
+          : [
+              "Odoo implementation costs", 
+              "ERP cost breakdown", 
+              "Odoo licensing costs", 
+              "Odoo customization pricing", 
+              "Odoo ERP budget planning", 
+              "Odoo implementation expenses", 
+              "Odoo implementation ROI", 
+              "Odoo cost factors", 
+              "ERP implementation budget",
+              "Odoo implementation Saudi Arabia"
+            ]
+        }
         ogType="article"
       />
       <main className="pb-8">

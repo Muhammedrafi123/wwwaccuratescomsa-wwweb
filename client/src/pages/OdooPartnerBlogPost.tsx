@@ -2,6 +2,7 @@ import { useState } from "react";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   Link 
 } from "wouter";
@@ -31,6 +32,7 @@ import OdooPartnerBlogBanner from "@/assets/svg/OdooPartnerBlogBanner";
 export default function OdooPartnerBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = "Choosing the Right Odoo Partner in Saudi Arabia";
@@ -61,19 +63,38 @@ export default function OdooPartnerBlogPost() {
   return (
     <>
       <SEO
-        title="Choosing the Right Odoo Partner in Saudi Arabia"
-        description="Learn how to evaluate and select the best Odoo partner for your business in Saudi Arabia. Key criteria to consider when choosing a certified Odoo partner for implementation, customization, and support."
-        keywords={[
-          "Odoo partner Saudi Arabia", 
-          "Choose Odoo partner", 
-          "Certified Odoo partner KSA", 
-          "Odoo implementation partner", 
-          "Saudi Odoo expertise", 
-          "Odoo Silver Partner", 
-          "ERP partner selection", 
-          "Odoo consultant Saudi",
-          "Local Odoo support"
-        ]}
+        title={language === 'ar' 
+          ? "اختيار شريك أودو المناسب في المملكة العربية السعودية"
+          : "Choosing the Right Odoo Partner in Saudi Arabia"
+        }
+        description={language === 'ar'
+          ? "تعلم كيفية تقييم واختيار أفضل شريك أودو لعملك في المملكة العربية السعودية. المعايير الرئيسية التي يجب مراعاتها عند اختيار شريك أودو معتمد للتطبيق والتخصيص والدعم."
+          : "Learn how to evaluate and select the best Odoo partner for your business in Saudi Arabia. Key criteria to consider when choosing a certified Odoo partner for implementation, customization, and support."
+        }
+        keywords={language === 'ar'
+          ? [
+              "شريك أودو المملكة العربية السعودية",
+              "اختيار شريك أودو",
+              "شريك أودو معتمد المملكة العربية السعودية",
+              "شريك تطبيق أودو",
+              "خبرة أودو السعودية",
+              "شريك أودو الفضي",
+              "اختيار شريك تخطيط موارد المؤسسات",
+              "مستشار أودو السعودية",
+              "دعم أودو المحلي"
+            ]
+          : [
+              "Odoo partner Saudi Arabia", 
+              "Choose Odoo partner", 
+              "Certified Odoo partner KSA", 
+              "Odoo implementation partner", 
+              "Saudi Odoo expertise", 
+              "Odoo Silver Partner", 
+              "ERP partner selection", 
+              "Odoo consultant Saudi",
+              "Local Odoo support"
+            ]
+        }
         ogType="article"
       />
       <main className="pb-8">
