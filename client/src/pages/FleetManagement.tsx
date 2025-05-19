@@ -132,47 +132,81 @@ export default function FleetManagement() {
   return (
     <>
       <SEO
-        title="Odoo Fleet Management | Vehicle Management System | Accurate"
-        description="Gain the competitive edge in fleet and transport operations with our comprehensive Odoo Fleet Management solution. Perfect for businesses in Saudi Arabia managing vehicle fleets."
-        keywords={[
-          "Odoo Fleet Management",
-          "Vehicle Management System",
-          "Fleet Management Saudi Arabia",
-          "Transport management software",
-          "Vehicle maintenance tracking",
-          "Fuel consumption monitoring",
-          "Fleet cost analysis",
-          "Vehicle tracking system"
-        ]}
+        title={language === 'ar' 
+          ? "إدارة الأسطول أودو | نظام إدارة المركبات | أكيوريت"
+          : "Odoo Fleet Management | Vehicle Management System | Accurate"
+        }
+        description={language === 'ar'
+          ? "اكتسب ميزة تنافسية في عمليات الأسطول والنقل مع حل إدارة الأسطول الشامل من أودو. مثالي للشركات في المملكة العربية السعودية التي تدير أساطيل المركبات."
+          : "Gain the competitive edge in fleet and transport operations with our comprehensive Odoo Fleet Management solution. Perfect for businesses in Saudi Arabia managing vehicle fleets."
+        }
+        keywords={language === 'ar'
+          ? [
+              "إدارة الأسطول أودو",
+              "نظام إدارة المركبات",
+              "إدارة الأسطول في المملكة العربية السعودية",
+              "برنامج إدارة النقل",
+              "تتبع صيانة المركبات",
+              "مراقبة استهلاك الوقود",
+              "تحليل تكلفة الأسطول",
+              "نظام تتبع المركبات"
+            ]
+          : [
+              "Odoo Fleet Management",
+              "Vehicle Management System",
+              "Fleet Management Saudi Arabia",
+              "Transport management software",
+              "Vehicle maintenance tracking",
+              "Fuel consumption monitoring",
+              "Fleet cost analysis",
+              "Vehicle tracking system"
+            ]
+        }
         ogType="website"
       />
       <main className="overflow-hidden">
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4 py-16 md:py-24">
-            <div className="flex flex-col md:flex-row md:items-center">
-              <div className="md:w-1/2 mb-10 md:mb-0">
+            <div className={`flex flex-col md:flex-row md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+              <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
                 <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                  CERTIFIED ODOO SILVER PARTNER
+                  {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
                 </span>
                 <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                  Odoo Fleet Management
+                  {language === 'ar' ? 'إدارة الأسطول أودو' : 'Odoo Fleet Management'}
                 </h1>
                 <p className="text-xl mb-6 font-medium text-teal-50">
-                  Gain the Competitive Edge in Fleet and Transport Operations
+                  {language === 'ar' 
+                    ? 'اكتسب ميزة تنافسية في عمليات الأسطول والنقل'
+                    : 'Gain the Competitive Edge in Fleet and Transport Operations'
+                  }
                 </p>
                 <p className="text-lg mb-6 max-w-xl">
-                  Streamline your vehicle management, reduce operational costs, and improve efficiency with our comprehensive Fleet Management solution designed for businesses in Saudi Arabia.
+                  {language === 'ar'
+                    ? 'قم بتبسيط إدارة مركباتك، وتقليل التكاليف التشغيلية، وتحسين الكفاءة مع حل إدارة الأسطول الشامل المصمم للشركات في المملكة العربية السعودية.'
+                    : 'Streamline your vehicle management, reduce operational costs, and improve efficiency with our comprehensive Fleet Management solution designed for businesses in Saudi Arabia.'
+                  }
                 </p>
               </div>
-              <div className="md:w-1/2 flex justify-center">
+              <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'order-first md:order-none' : ''}`}>
                 <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                  <h3 className="text-xl font-bold mb-3">Tailored to Solve Your Unique Challenges</h3>
-                  <p className="mb-6">
-                    Built for businesses of all sizes, our Odoo Fleet Management solution addresses specific fleet operations needs including vehicle tracking, maintenance scheduling, and cost control.
+                  <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' 
+                      ? 'مصمم لحل تحدياتك الفريدة'
+                      : 'Tailored to Solve Your Unique Challenges'
+                    }
+                  </h3>
+                  <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'مبني للشركات من جميع الأحجام، يعالج حل إدارة الأسطول من أودو احتياجات عمليات الأسطول المحددة بما في ذلك تتبع المركبات، وجدولة الصيانة، ومراقبة التكلفة.'
+                      : 'Built for businesses of all sizes, our Odoo Fleet Management solution addresses specific fleet operations needs including vehicle tracking, maintenance scheduling, and cost control.'
+                    }
                   </p>
                   <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                    <Link href="/contact">Request Demo</Link>
+                    <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                      {language === 'ar' ? 'طلب عرض توضيحي' : 'Request Demo'}
+                    </Link>
                   </Button>
                 </div>
               </div>
@@ -184,7 +218,7 @@ export default function FleetManagement() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Odoo Fleet Management Features
+              {language === 'ar' ? 'مميزات إدارة الأسطول أودو' : 'Odoo Fleet Management Features'}
             </h2>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
