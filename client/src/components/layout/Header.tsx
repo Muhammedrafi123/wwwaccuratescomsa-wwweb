@@ -345,18 +345,18 @@ export default function Header() {
                             Odoo Integration
                           </Link>
                           <Link
-                            href="/services/zatca-e-invoicing"
-                            className="block text-base font-bold text-neutral-600 hover:text-primary"
-                            onClick={() => setMobileMenuOpen(false)}
-                          >
-                            ZATCA E-Invoicing
-                          </Link>
-                          <Link
                             href="/services/aramco-ariba-integration"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             Aramco Ariba Integration
+                          </Link>
+                          <Link
+                            href="/services/zatca-e-invoicing"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            ZATCA E-Invoicing
                           </Link>
                         </div>
                       </div>

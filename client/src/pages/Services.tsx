@@ -76,6 +76,22 @@ const getServicesData = (language: Language): ServiceItem[] => [
     description: language === 'ar'
       ? "اعتمد على فريقنا المتخصص للتكامل السلس مع أودو، المصمم لربط عملك بالأدوات التي تحتاجها للازدهار. مع الدعم المستمر والتخصيص، نضمن أن تكامل أودو يلبي أهداف عملك، ويحافظ على سلاسة وكفاءة العمليات."
       : "Rely on our expert team for seamless Odoo integration, designed to connect your business with the tools you need to thrive. With ongoing support and customization, we ensure your Odoo integration meets your business goals, keeping operations smooth and efficient."
+  },
+  {
+    id: "aramco-ariba-integration",
+    icon: IntegrationsIcon,
+    title: language === 'ar' ? "تكامل أرامكو أريبا" : "Aramco Ariba Integration",
+    description: language === 'ar'
+      ? "تحقيق التكامل السلس بين نظام أودو وبوابة المشتريات أرامكو أريبا. نساعد الموردين في المملكة العربية السعودية على تبسيط عمليات التوريد، وإدارة أوامر الشراء تلقائيًا، والالتزام بمتطلبات أرامكو السعودية."
+      : "Achieve seamless integration between Odoo and the Aramco Ariba procurement portal. We help Saudi suppliers streamline procurement processes, automatically manage purchase orders, and comply with Saudi Aramco requirements."
+  },
+  {
+    id: "zatca-e-invoicing",
+    icon: IntegrationsIcon,
+    title: language === 'ar' ? "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك" : "ZATCA E-Invoicing",
+    description: language === 'ar'
+      ? "امتثل لمتطلبات الفوترة الإلكترونية الصادرة عن هيئة الزكاة والضريبة والجمارك من خلال حلنا المعتمد. نساعد الشركات السعودية على تلبية متطلبات المرحلة الأولى والثانية مع فواتير PDF-A3 وXML وإختام QR وتوقيعات رقمية."
+      : "Comply with ZATCA e-invoicing requirements with our certified solution. We help Saudi businesses meet Phase 1 and 2 requirements with PDF-A3 and XML invoices, QR codes, and digital signatures."
   }
 ];
 
