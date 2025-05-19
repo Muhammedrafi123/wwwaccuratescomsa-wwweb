@@ -318,19 +318,19 @@ export default function OdooConsultationDhahran() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <Badge className="mb-4 text-sm font-medium px-4 py-1">
-                <WithTranslation
+                <TranslatedText
                   en="REGIONAL COVERAGE"
                   ar="التغطية الإقليمية"
                 />
               </Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
-                <WithTranslation
+                <TranslatedText
                   en="Serving Dhahran and Surrounding Areas"
                   ar="خدمة الظهران والمناطق المحيطة"
                 />
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                <WithTranslation
+                <TranslatedText
                   en="Our consultation services extend throughout Dhahran and neighboring areas in the Eastern Province."
                   ar="تمتد خدمات الاستشارات لدينا في جميع أنحاء الظهران والمناطق المجاورة في المنطقة الشرقية."
                 />
@@ -341,13 +341,13 @@ export default function OdooConsultationDhahran() {
               <Tabs defaultValue="main" className="w-full">
                 <TabsList className="grid grid-cols-2 w-full mb-8">
                   <TabsTrigger value="main">
-                    <WithTranslation
+                    <TranslatedText
                       en="Dhahran Focus Areas"
                       ar="مناطق التركيز في الظهران"
                     />
                   </TabsTrigger>
                   <TabsTrigger value="nearby">
-                    <WithTranslation
+                    <TranslatedText
                       en="Nearby Locations"
                       ar="المواقع القريبة"
                     />
@@ -410,13 +410,13 @@ export default function OdooConsultationDhahran() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <Badge className="mb-4">
-                <WithTranslation
+                <TranslatedText
                   en="FREQUENTLY ASKED QUESTIONS"
                   ar="الأسئلة المتكررة"
                 />
               </Badge>
               <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
-                <WithTranslation
+                <TranslatedText
                   en="Common Questions About Odoo Consultation in Dhahran"
                   ar="أسئلة شائعة حول استشارات أودو في الظهران"
                 />
@@ -445,13 +445,13 @@ export default function OdooConsultationDhahran() {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-                <WithTranslation
+                <TranslatedText
                   en="Ready to Transform Your Dhahran Organization with Odoo?"
                   ar="هل أنت مستعد لتحويل مؤسستك في الظهران مع أودو؟"
                 />
               </h2>
               <p className="text-xl text-white mb-8 opacity-90">
-                <WithTranslation
+                <TranslatedText
                   en="Contact our experts today for a strategic consultation tailored to your enterprise needs."
                   ar="تواصل مع خبرائنا اليوم للحصول على استشارة استراتيجية مخصصة لاحتياجات مؤسستك."
                 />
@@ -459,7 +459,7 @@ export default function OdooConsultationDhahran() {
               <div className="flex flex-col sm:flex-row justify-center gap-4">
                 <Button asChild size="lg" className="bg-white text-primary hover:bg-gray-100 text-base">
                   <Link href="/contact">
-                    <WithTranslation
+                    <TranslatedText
                       en="Schedule a Consultation"
                       ar="جدولة استشارة"
                     />
@@ -468,7 +468,7 @@ export default function OdooConsultationDhahran() {
                 <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-primary text-base">
                   <Link href="/contact">
                     <Phone className="mr-2 h-5 w-5" />
-                    <WithTranslation
+                    <TranslatedText
                       en="Contact Us"
                       ar="اتصل بنا"
                     />
