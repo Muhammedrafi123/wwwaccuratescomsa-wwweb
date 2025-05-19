@@ -10,49 +10,64 @@ import {
 } from "@/assets/svg/ServiceIcons";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 
-const servicesData = [
+const getServicesData = (language) => [
   {
     id: "consultation",
     icon: ConsultationIcon,
-    title: "Odoo Consultation",
-    description: "Not sure how to start with Odoo? We're here to help! Our experts take the time to understand your business, ensuring a smooth and efficient transition. With our free Odoo Consultation, we'll guide you through the process, helping you plan and implement Odoo in a way that best fits your specific requirements."
+    title: language === 'ar' ? "استشارات أودو" : "Odoo Consultation",
+    description: language === 'ar' 
+      ? "غير متأكد من كيفية البدء مع أودو؟ نحن هنا للمساعدة! يأخذ خبراؤنا الوقت الكافي لفهم عملك، وضمان انتقال سلس وفعال. من خلال استشارة أودو المجانية، سنرشدك خلال العملية، ونساعدك في تخطيط وتنفيذ أودو بطريقة تناسب متطلباتك المحددة."
+      : "Not sure how to start with Odoo? We're here to help! Our experts take the time to understand your business, ensuring a smooth and efficient transition. With our free Odoo Consultation, we'll guide you through the process, helping you plan and implement Odoo in a way that best fits your specific requirements."
   },
   {
     id: "gap-analysis",
     icon: CustomizationIcon,
-    title: "Odoo Gap Analysis",
-    description: "Uncover opportunities for improvement with our comprehensive Odoo Gap Analysis services. Our team meticulously evaluates your current setup, identifies inefficiencies, and provides actionable insights to bridge the gaps. We optimize your Odoo system for peak performance, ensuring it operates exactly as your business requires."
+    title: language === 'ar' ? "تحليل الفجوة أودو" : "Odoo Gap Analysis",
+    description: language === 'ar'
+      ? "اكتشف فرص التحسين مع خدمات تحليل الفجوة الشاملة لأودو. يقوم فريقنا بتقييم إعدادك الحالي بدقة، وتحديد أوجه القصور، وتقديم رؤى قابلة للتنفيذ لسد الفجوات. نقوم بتحسين نظام أودو الخاص بك لتحقيق أداء ذروة، مما يضمن أنه يعمل بالضبط كما يتطلب عملك."
+      : "Uncover opportunities for improvement with our comprehensive Odoo Gap Analysis services. Our team meticulously evaluates your current setup, identifies inefficiencies, and provides actionable insights to bridge the gaps. We optimize your Odoo system for peak performance, ensuring it operates exactly as your business requires."
   },
   {
     id: "customization",
     icon: CustomizationIcon,
-    title: "Odoo Customization",
-    description: "Unlock the full potential of Odoo ERP with our customization services. At Accurates, we tailor Odoo specifically to meet your unique business needs, enabling you to streamline operations, maximize efficiency, and boost productivity."
+    title: language === 'ar' ? "تخصيص أودو" : "Odoo Customization",
+    description: language === 'ar'
+      ? "أطلق العنان للإمكانات الكاملة لنظام أودو للتخطيط موارد المؤسسات من خلال خدمات التخصيص لدينا. في أكيوريت، نقوم بتخصيص أودو خصيصًا لتلبية احتياجات عملك الفريدة، مما يمكنك من تبسيط العمليات وزيادة الكفاءة وتعزيز الإنتاجية."
+      : "Unlock the full potential of Odoo ERP with our customization services. At Accurates, we tailor Odoo specifically to meet your unique business needs, enabling you to streamline operations, maximize efficiency, and boost productivity."
   },
   {
     id: "implementation",
     icon: ImplementationIcon,
-    title: "Odoo ERP Implementation",
-    description: "Experience seamless Odoo ERP implementation in Saudi Arabia, including Riyadh and Dammam. Our expert team ensures a successful transition that aligns perfectly with your business needs, helping you optimize processes and drive growth efficiently."
+    title: language === 'ar' ? "تنفيذ نظام أودو للتخطيط موارد المؤسسات" : "Odoo ERP Implementation",
+    description: language === 'ar'
+      ? "استمتع بتنفيذ سلس لنظام أودو للتخطيط موارد المؤسسات في المملكة العربية السعودية، بما في ذلك الرياض والدمام. يضمن فريقنا من الخبراء انتقالًا ناجحًا يتوافق تمامًا مع احتياجات عملك، مما يساعدك على تحسين العمليات ودفع النمو بكفاءة."
+      : "Experience seamless Odoo ERP implementation in Saudi Arabia, including Riyadh and Dammam. Our expert team ensures a successful transition that aligns perfectly with your business needs, helping you optimize processes and drive growth efficiently."
   },
   {
     id: "migration",
     icon: MigrationIcon,
-    title: "Odoo Migration",
-    description: "Ready to upgrade? Make your transition to Odoo hassle-free with our expert migration services. We seamlessly transfer your data, ensuring that your processes remain uninterrupted, and all your data is preserved with the utmost care."
+    title: language === 'ar' ? "ترحيل أودو" : "Odoo Migration",
+    description: language === 'ar'
+      ? "هل أنت مستعد للترقية؟ اجعل انتقالك إلى أودو خاليًا من المتاعب مع خدمات الترحيل المتخصصة لدينا. نقوم بنقل بياناتك بسلاسة، مما يضمن عدم انقطاع عملياتك، والحفاظ على جميع بياناتك بأقصى قدر من العناية."
+      : "Ready to upgrade? Make your transition to Odoo hassle-free with our expert migration services. We seamlessly transfer your data, ensuring that your processes remain uninterrupted, and all your data is preserved with the utmost care."
   },
   {
     id: "training",
     icon: SupportIcon,
-    title: "Odoo Training & Support",
-    description: "Count on our dedicated Odoo support team to keep your business running smoothly. We provide reliable, round-the-clock assistance and Odoo training to ensure your team is fully equipped to use the system efficiently."
+    title: language === 'ar' ? "تدريب ودعم أودو" : "Odoo Training & Support",
+    description: language === 'ar'
+      ? "اعتمد على فريق دعم أودو المخصص لدينا للحفاظ على سير عملك بسلاسة. نقدم مساعدة موثوقة على مدار الساعة وتدريبًا على أودو لضمان أن فريقك مجهز بالكامل لاستخدام النظام بكفاءة."
+      : "Count on our dedicated Odoo support team to keep your business running smoothly. We provide reliable, round-the-clock assistance and Odoo training to ensure your team is fully equipped to use the system efficiently."
   },
   {
     id: "integration",
     icon: IntegrationsIcon,
-    title: "Odoo Integration",
-    description: "Rely on our expert team for seamless Odoo integration, designed to connect your business with the tools you need to thrive. With ongoing support and customization, we ensure your Odoo integration meets your business goals, keeping operations smooth and efficient."
+    title: language === 'ar' ? "تكامل أودو" : "Odoo Integration",
+    description: language === 'ar'
+      ? "اعتمد على فريقنا المتخصص للتكامل السلس مع أودو، المصمم لربط عملك بالأدوات التي تحتاجها للازدهار. مع الدعم المستمر والتخصيص، نضمن أن تكامل أودو يلبي أهداف عملك، ويحافظ على سلاسة وكفاءة العمليات."
+      : "Rely on our expert team for seamless Odoo integration, designed to connect your business with the tools you need to thrive. With ongoing support and customization, we ensure your Odoo integration meets your business goals, keeping operations smooth and efficient."
   }
 ];
 
