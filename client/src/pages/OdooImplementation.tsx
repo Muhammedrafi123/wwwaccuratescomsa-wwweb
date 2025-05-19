@@ -10,39 +10,58 @@ import {
   ServerIcon,
   AwardIcon
 } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooImplementation() {
+  const { language } = useLanguage();
+  
   return (
     <>
       <SEO 
-        title="Odoo Implementation Services in Saudi Arabia | Accurate - Certified Partner"
-        description="Expert Odoo ERP implementation services in Saudi Arabia. Transform your business operations with our comprehensive implementation process and local support."
+        title={language === 'ar' 
+          ? "خدمات تطبيق أودو في المملكة العربية السعودية | أكيوريت - شريك معتمد" 
+          : "Odoo Implementation Services in Saudi Arabia | Accurate - Certified Partner"
+        }
+        description={language === 'ar'
+          ? "خدمات تطبيق نظام أودو لتخطيط موارد المؤسسات بخبرة عالية في المملكة العربية السعودية. حول عمليات عملك مع عملية التطبيق الشاملة والدعم المحلي لدينا."
+          : "Expert Odoo ERP implementation services in Saudi Arabia. Transform your business operations with our comprehensive implementation process and local support."
+        }
         keywords={["Odoo Implementation Saudi Arabia", "Odoo ERP Implementation", "Odoo Partner Saudi", "Odoo Dammam", "Odoo Riyadh", "Odoo Jeddah", "ERP Implementation Saudi"]}
       />
       
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
         <div className="container mx-auto px-4 py-16 md:py-24">
-          <div className="flex flex-col md:flex-row md:justify-between md:items-center">
-            <div className="md:w-1/2 mb-10 md:mb-0">
+          <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+            <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                CERTIFIED ODOO SILVER PARTNER
+                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                Odoo Implementation Process in Saudi Arabia
+                {language === 'ar' ? 'عملية تطبيق أودو في المملكة العربية السعودية' : 'Odoo Implementation Process in Saudi Arabia'}
               </h1>
-              <p className="text-lg mb-6 max-w-xl">
-                Seamless Odoo ERP implementation services designed for businesses across Saudi Arabia, with local support and expertise.
+              <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>
+                {language === 'ar' 
+                  ? 'خدمات تطبيق نظام أودو السلسة المصممة للشركات في جميع أنحاء المملكة العربية السعودية، مع الدعم والخبرة المحلية.'
+                  : 'Seamless Odoo ERP implementation services designed for businesses across Saudi Arabia, with local support and expertise.'
+                }
               </p>
             </div>
-            <div className="md:w-1/2 flex justify-center">
+            <div className={`md:w-1/2 flex ${language === 'ar' ? 'justify-start' : 'justify-center'}`}>
               <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                <h3 className="text-xl font-bold mb-3">Transforming Businesses in Saudi Arabia with Odoo</h3>
-                <p className="mb-6">
-                  Odoo ERP Implementation in Saudi Arabia has gained significant traction as businesses seek comprehensive and cost-effective solutions to manage their operations, from retail and manufacturing to services and healthcare. Our team of certified Odoo experts is committed to configuring the right Odoo modules for your business needs, with full Arabic localization, ZATCA compliance, and support for multi-language requirements across all industry sectors.
+                <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تحويل الأعمال في المملكة العربية السعودية مع أودو' : 'Transforming Businesses in Saudi Arabia with Odoo'}
+                </h3>
+                <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' 
+                    ? 'اكتسب تطبيق نظام أودو لتخطيط موارد المؤسسات في المملكة العربية السعودية جاذبية كبيرة مع سعي الشركات للحصول على حلول شاملة وفعالة من حيث التكلفة لإدارة عملياتها، من التجزئة والتصنيع إلى الخدمات والرعاية الصحية. يلتزم فريق خبراء أودو المعتمدين لدينا بتكوين وحدات أودو المناسبة لاحتياجات عملك، مع التعريب الكامل، والامتثال لهيئة الزكاة والضريبة والجمارك، ودعم متطلبات تعدد اللغات عبر جميع قطاعات الصناعة.'
+                    : 'Odoo ERP Implementation in Saudi Arabia has gained significant traction as businesses seek comprehensive and cost-effective solutions to manage their operations, from retail and manufacturing to services and healthcare. Our team of certified Odoo experts is committed to configuring the right Odoo modules for your business needs, with full Arabic localization, ZATCA compliance, and support for multi-language requirements across all industry sectors.'
+                  }
                 </p>
                 <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                  <Link href="/contact">Start Your Odoo Journey</Link>
+                  <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                    {language === 'ar' ? 'ابدأ رحلتك مع أودو' : 'Start Your Odoo Journey'}
+                  </Link>
                 </Button>
               </div>
             </div>
@@ -53,8 +72,8 @@ export default function OdooImplementation() {
       {/* Why Odoo in Saudi Arabia Section */}
       <section className="py-16">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Why Odoo in Saudi Arabia?
+          <h2 className={`text-3xl font-black text-center mb-12 text-gray-900 tracking-tight ${language === 'ar' ? 'text-right' : ''}`}>
+            {language === 'ar' ? 'لماذا أودو في المملكة العربية السعودية؟' : 'Why Odoo in Saudi Arabia?'}
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
