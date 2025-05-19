@@ -48,6 +48,7 @@ import FinanceManagement from "@/pages/FinanceManagement";
 import HrmsManagement from "@/pages/HrmsManagement";
 import FleetManagement from "@/pages/FleetManagement";
 import PlmManagement from "@/pages/PlmManagement";
+import EquipmentRental from "@/pages/EquipmentRental";
 import Clients from "@/pages/Clients";
 import Locations from "@/pages/Locations";
 import Header from "@/components/layout/Header";

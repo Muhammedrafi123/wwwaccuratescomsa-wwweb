@@ -56,6 +56,15 @@ export default function Solutions() {
       </svg>,
       description: "Manage product development from concept to manufacturing and beyond",
       link: "/solutions/plm-management"
+    },
+    {
+      title: "Equipment Rental",
+      icon: <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M14 6L20 12L14 18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M6 6L12 12L6 18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+      </svg>,
+      description: "Specialized solution for equipment rental businesses in Saudi Arabia",
+      link: "/equipment-rental"
     }
   ];
 
