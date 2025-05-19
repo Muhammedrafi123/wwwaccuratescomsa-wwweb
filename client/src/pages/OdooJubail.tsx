@@ -217,17 +217,27 @@ export default function OdooJubail() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Consultation in Jubail
+                {language === 'ar' 
+                  ? "استشارات أودو في الجبيل"
+                  : "Odoo Consultation in Jubail"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                Specialized Odoo ERP consultation services for businesses in Jubail Industrial City. Our expert consultants deliver tailored solutions optimized for petrochemical, manufacturing, and industrial service companies.
+                {language === 'ar'
+                  ? "خدمات استشارات أودو المتخصصة لتخطيط موارد المؤسسات للشركات في مدينة الجبيل الصناعية. يقدم مستشارونا الخبراء حلولًا مخصصة محسنة لشركات البتروكيماويات والتصنيع والخدمات الصناعية."
+                  : "Specialized Odoo ERP consultation services for businesses in Jubail Industrial City. Our expert consultants deliver tailored solutions optimized for petrochemical, manufacturing, and industrial service companies."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/services">Explore Our Services</Link>
+                  <Link href={language === 'ar' ? "/ar/services" : "/services"}>
+                    {language === 'ar' ? "استكشاف خدماتنا" : "Explore Our Services"}
+                  </Link>
                 </Button>
               </div>
             </div>

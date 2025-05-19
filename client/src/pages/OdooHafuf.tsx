@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   ArrowRight, 
   CheckCircle2,
@@ -22,6 +23,7 @@ import {
 } from "lucide-react";
 
 export default function OdooHafuf() {
+  const { language } = useLanguage();
   const consultationServices = [
     {
       id: 1,

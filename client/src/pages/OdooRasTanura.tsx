@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   ArrowRight, 
   CheckCircle2,
@@ -22,6 +23,7 @@ import {
 } from "lucide-react";
 
 export default function OdooRasTanura() {
+  const { language } = useLanguage();
   const consultationServices = [
     {
       id: 1,
@@ -174,19 +176,38 @@ export default function OdooRasTanura() {
   return (
     <>
       <SEO
-        title="Odoo Consultation in Ras Tanura | Petroleum Industry ERP | Accurate"
-        description="Specialized Odoo consultation services for Ras Tanura's oil and petrochemical facilities. Expert ERP solutions for refinery operations, terminal management, and industrial maintenance with industry-specific safety and compliance features."
-        keywords={[
-          "Odoo consultation Ras Tanura", 
-          "Oil refinery ERP", 
-          "Petroleum industry solutions", 
-          "Ras Tanura terminal operations", 
-          "Industrial maintenance ERP", 
-          "Refinery safety compliance", 
-          "Saudi Aramco contractor systems", 
-          "Eastern Province industrial ERP",
-          "Odoo oil and gas"
-        ]}
+        title={language === 'ar' 
+          ? "استشارات أودو في رأس تنورة | تخطيط موارد المؤسسات لصناعة البترول | أكيوريت"
+          : "Odoo Consultation in Ras Tanura | Petroleum Industry ERP | Accurate"
+        }
+        description={language === 'ar'
+          ? "خدمات استشارات أودو المتخصصة لمنشآت النفط والبتروكيماويات في رأس تنورة. حلول خبيرة لتخطيط موارد المؤسسات لعمليات التكرير وإدارة المحطات والصيانة الصناعية مع ميزات السلامة والامتثال الخاصة بالصناعة."
+          : "Specialized Odoo consultation services for Ras Tanura's oil and petrochemical facilities. Expert ERP solutions for refinery operations, terminal management, and industrial maintenance with industry-specific safety and compliance features."
+        }
+        keywords={language === 'ar'
+          ? [
+              "استشارات أودو رأس تنورة",
+              "تخطيط موارد المؤسسات لمصافي النفط",
+              "حلول صناعة البترول",
+              "عمليات محطات رأس تنورة",
+              "تخطيط موارد المؤسسات للصيانة الصناعية",
+              "الامتثال لسلامة المصافي",
+              "أنظمة مقاولي أرامكو السعودية",
+              "تخطيط موارد المؤسسات الصناعية بالمنطقة الشرقية",
+              "أودو للنفط والغاز"
+            ]
+          : [
+              "Odoo consultation Ras Tanura", 
+              "Oil refinery ERP", 
+              "Petroleum industry solutions", 
+              "Ras Tanura terminal operations", 
+              "Industrial maintenance ERP", 
+              "Refinery safety compliance", 
+              "Saudi Aramco contractor systems", 
+              "Eastern Province industrial ERP",
+              "Odoo oil and gas"
+            ]
+        }
         ogType="website"
       />
       <main className="overflow-hidden">
@@ -198,17 +219,27 @@ export default function OdooRasTanura() {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
-                Odoo Consultation in Ras Tanura
+                {language === 'ar' 
+                  ? "استشارات أودو في رأس تنورة"
+                  : "Odoo Consultation in Ras Tanura"
+                }
               </h1>
               <p className="text-lg text-gray-700 mb-8">
-                Specialized Odoo ERP consultation services for Ras Tanura's petroleum and industrial operations. Our expert consultants provide tailored solutions for oil refining, terminal operations, and support services with industry-specific safety and compliance features.
+                {language === 'ar'
+                  ? "خدمات استشارات أودو المتخصصة لتخطيط موارد المؤسسات لعمليات البترول والصناعة في رأس تنورة. يقدم مستشارونا الخبراء حلولًا مخصصة لتكرير النفط وعمليات المحطات وخدمات الدعم مع ميزات السلامة والامتثال الخاصة بالصناعة."
+                  : "Specialized Odoo ERP consultation services for Ras Tanura's petroleum and industrial operations. Our expert consultants provide tailored solutions for oil refining, terminal operations, and support services with industry-specific safety and compliance features."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
-                  <Link href="/contact">Schedule a Consultation</Link>
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
+                  </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/services">Explore Our Services</Link>
+                  <Link href={language === 'ar' ? "/ar/services" : "/services"}>
+                    {language === 'ar' ? "استكشاف خدماتنا" : "Explore Our Services"}
+                  </Link>
                 </Button>
               </div>
             </div>
