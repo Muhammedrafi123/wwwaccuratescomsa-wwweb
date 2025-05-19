@@ -20,8 +20,12 @@ import {
   LucideIcon,
   Presentation
 } from "lucide-react";
+import { TranslatedText } from "@/components/shared/TranslationComponents";
+import Breadcrumbs from "@/components/shared/Breadcrumbs";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooImplementationNairyah() {
+  const { language } = useLanguage();
   const implementationPhases = [
     {
       title: "Discovery & Analysis",
@@ -203,6 +207,28 @@ export default function OdooImplementationNairyah() {
       />
 
       <main className="overflow-hidden">
+        {/* Breadcrumb Navigation */}
+        <div className="bg-gray-50 py-4">
+          <div className="container mx-auto">
+            <Breadcrumbs 
+              items={[
+                { 
+                  name: <TranslatedText en="Solutions" ar="الحلول" />, 
+                  href: "/solutions" 
+                },
+                { 
+                  name: <TranslatedText en="Odoo Implementation" ar="تطبيق أودو" />, 
+                  href: "/implementations" 
+                },
+                { 
+                  name: <TranslatedText en="Nairyah" ar="نيرية" />, 
+                  href: "/odoo-implementation-in-nairyah" 
+                }
+              ]} 
+            />
+          </div>
+        </div>
+        
         {/* Hero Section */}
         <section className="relative py-16 md:py-24 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
           <div className="absolute top-0 right-0 -z-10 opacity-20">
