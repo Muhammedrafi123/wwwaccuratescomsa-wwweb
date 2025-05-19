@@ -8,12 +8,12 @@ export default function Implementations() {
     {
       title: "Odoo Implementation in Nairyah",
       description: "Specialized Odoo ERP implementation services tailored to the unique industrial landscape of Nairyah. Our solutions optimize operations for energy, mining, and manufacturing businesses in the Northern Border Province.",
-      href: "/implementations/odoo-implementation-nairyah"
+      href: "/odoo-implementation-in-nairyah"
     },
     {
       title: "Odoo Implementation in Al Ahsa",
       description: "Heritage-conscious Odoo ERP implementation for Al Ahsa businesses. Our solutions blend modern efficiency with respect for traditional agriculture, crafts, and cultural practices in this UNESCO World Heritage region.",
-      href: "/implementations/odoo-implementation-al-ahsa"
+      href: "/odoo-implementation-in-al-ahsa"
     },
     {
       title: "Odoo Implementation in Jubail",

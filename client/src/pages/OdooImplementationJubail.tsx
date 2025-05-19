@@ -172,10 +172,10 @@ export default function OdooImplementationJubail() {
   ];
 
   const locations = [
-    { name: "Nairyah", href: "/implementations/odoo-implementation-nairyah" },
-    { name: "Al Ahsa", href: "/implementations/odoo-implementation-al-ahsa" },
-    { name: "Dharan", href: "/implementations/odoo-implementation-dharan" },
-    { name: "Dammam", href: "/implementations/odoo-implementation-dammam" }
+    { name: "Nairyah", href: "/odoo-implementation-in-nairyah" },
+    { name: "Al Ahsa", href: "/odoo-implementation-in-al-ahsa" },
+    { name: "Dharan", href: "/odoo-implementation-in-dharan" },
+    { name: "Dammam", href: "/odoo-implementation-in-dammam" }
   ];
 
   const Benefit = ({ title, description, icon: Icon }: { title: string; description: string; icon: LucideIcon }) => (
