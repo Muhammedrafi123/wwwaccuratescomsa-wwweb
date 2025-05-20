@@ -143,11 +143,13 @@ export default function Contact() {
                       <MapPin className="h-5 w-5 text-primary" />
                     </div>
                     <div>
-                      <h3 className="font-medium text-lg">Our Office</h3>
+                      <h3 className="font-medium text-lg">
+                        {language === 'ar' ? "مكتبنا" : "Our Office"}
+                      </h3>
                       <div className="text-neutral-700">
-                        <p>7272 Prince Nayef Bin Abdulaziz St</p>
-                        <p>As Souq, Dammam 32242</p>
-                        <p>Saudi Arabia</p>
+                        <p>{language === 'ar' ? "٧٢٧٢ شارع الأمير نايف بن عبدالعزيز" : "7272 Prince Nayef Bin Abdulaziz St"}</p>
+                        <p>{language === 'ar' ? "السوق، الدمام ٣٢٢٤٢" : "As Souq, Dammam 32242"}</p>
+                        <p>{language === 'ar' ? "المملكة العربية السعودية" : "Saudi Arabia"}</p>
                       </div>
                     </div>
                   </div>

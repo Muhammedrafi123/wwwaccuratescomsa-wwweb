@@ -125,8 +125,8 @@ export default function Footer() {
                 <MapPin className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
                 <span className="text-neutral-300">
                   {language === 'en'
-                    ? "3rd Floor, Bldg No 2869\nKing Faisal St, At Tubayshi\nAd Dammam, Saudi Arabia"
-                    : "الطابق الثالث، مبنى رقم 2869\nشارع الملك فيصل، الطبيشي\nالدمام، المملكة العربية السعودية"
+                    ? "7272 Prince Nayef Bin Abdulaziz St\nAs Souq, Dammam 32242\nSaudi Arabia"
+                    : "٧٢٧٢ شارع الأمير نايف بن عبدالعزيز\nالسوق، الدمام ٣٢٢٤٢\nالمملكة العربية السعودية"
                   }
                 </span>
               </li>
@@ -136,7 +136,7 @@ export default function Footer() {
               </li>
               <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <Phone className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                <span className="text-neutral-300">+966 53 263 03</span>
+                <span className="text-neutral-300">+966 53 626 3303</span>
               </li>
             </ul>
           </div>
