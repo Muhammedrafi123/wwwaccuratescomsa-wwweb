@@ -8,12 +8,12 @@ export default function Locations() {
     {
       title: "Odoo ERP in Riyadh",
       description: "A leading Odoo ERP solutions provider committed to helping businesses in Riyadh optimize their operations through powerful, integrated business software.",
-      href: "/locations/odoo-riyadh"
+      href: "/odoo-riyadh"
     },
     {
       title: "Odoo Consultation in Al Khobar",
       description: "Expert Odoo ERP consultation services customized for businesses in Al Khobar and the Eastern Province, with focus on oil & gas, manufacturing, and retail sectors.",
-      href: "/locations/odoo-khobar"
+      href: "/odoo-khobar"
     },
     {
       title: "Odoo Services in Dammam",

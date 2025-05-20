@@ -88,14 +88,14 @@ function Router() {
           <Route path="/solutions/equipment-rental" component={EquipmentRental} />
           <Route path="/clients" component={Clients} />
           <Route path="/locations" component={Locations} />
-          <Route path="/locations/odoo-riyadh" component={OdooRiyadh} />
-          <Route path="/locations/odoo-nairyah" component={OdooNairyah} />
-          <Route path="/locations/odoo-khobar" component={OdooKhobar} />
-          <Route path="/locations/odoo-dammam" component={OdooDammam} />
-          <Route path="/locations/odoo-jubail" component={OdooJubail} />
-          <Route path="/locations/odoo-jeddah" component={OdooJeddah} />
-          <Route path="/locations/odoo-ras-tanura" component={OdooRasTanura} />
-          <Route path="/locations/odoo-hafuf" component={OdooHafuf} />
+          <Route path="/odoo-riyadh" component={OdooRiyadh} />
+          <Route path="/odoo-nairyah" component={OdooNairyah} />
+          <Route path="/odoo-khobar" component={OdooKhobar} />
+          <Route path="/odoo-dammam" component={OdooDammam} />
+          <Route path="/odoo-jubail" component={OdooJubail} />
+          <Route path="/odoo-jeddah" component={OdooJeddah} />
+          <Route path="/odoo-ras-tanura" component={OdooRasTanura} />
+          <Route path="/odoo-hafuf" component={OdooHafuf} />
           <Route path="/odoo-consultation-in-al-ahsa" component={OdooConsultationAlAhsa} />
           <Route path="/odoo-consultation-in-dhahran" component={OdooConsultationDhahran} />
           <Route path="/odoo-consultation-in-qatif" component={OdooConsultationQatif} />
@@ -141,14 +141,14 @@ function Router() {
           <Route path="/ar/solutions/equipment-rental" component={EquipmentRental} />
           <Route path="/ar/clients" component={Clients} />
           <Route path="/ar/locations" component={Locations} />
-          <Route path="/ar/locations/odoo-riyadh" component={OdooRiyadh} />
-          <Route path="/ar/locations/odoo-nairyah" component={OdooNairyah} />
-          <Route path="/ar/locations/odoo-khobar" component={OdooKhobar} />
-          <Route path="/ar/locations/odoo-dammam" component={OdooDammam} />
-          <Route path="/ar/locations/odoo-jubail" component={OdooJubail} />
-          <Route path="/ar/locations/odoo-jeddah" component={OdooJeddah} />
-          <Route path="/ar/locations/odoo-ras-tanura" component={OdooRasTanura} />
-          <Route path="/ar/locations/odoo-hafuf" component={OdooHafuf} />
+          <Route path="/ar/odoo-riyadh" component={OdooRiyadh} />
+          <Route path="/ar/odoo-nairyah" component={OdooNairyah} />
+          <Route path="/ar/odoo-khobar" component={OdooKhobar} />
+          <Route path="/ar/odoo-dammam" component={OdooDammam} />
+          <Route path="/ar/odoo-jubail" component={OdooJubail} />
+          <Route path="/ar/odoo-jeddah" component={OdooJeddah} />
+          <Route path="/ar/odoo-ras-tanura" component={OdooRasTanura} />
+          <Route path="/ar/odoo-hafuf" component={OdooHafuf} />
           <Route path="/ar/odoo-consultation-in-al-ahsa" component={OdooConsultationAlAhsa} />
           <Route path="/ar/odoo-consultation-in-dhahran" component={OdooConsultationDhahran} />
           <Route path="/ar/odoo-consultation-in-qatif" component={OdooConsultationQatif} />
