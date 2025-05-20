@@ -39,6 +39,7 @@ import OdooHafuf from "@/pages/OdooHafuf";
 import OdooConsultationAlAhsa from "@/pages/OdooConsultationAlAhsa";
 import OdooConsultationDhahran from "@/pages/OdooConsultationDhahran";
 import OdooConsultationQatif from "@/pages/OdooConsultationQatif";
+import OdooConsultationJubail from "@/pages/OdooConsultationJubail";
 import OdooImplementationNairyah from "@/pages/OdooImplementationNairyah";
 import OdooImplementationAlAhsa from "@/pages/OdooImplementationAlAhsa";
 import OdooImplementationJubail from "@/pages/OdooImplementationJubail";
@@ -99,6 +100,7 @@ function Router() {
           <Route path="/odoo-consultation-in-al-ahsa" component={OdooConsultationAlAhsa} />
           <Route path="/odoo-consultation-in-dhahran" component={OdooConsultationDhahran} />
           <Route path="/odoo-consultation-in-qatif" component={OdooConsultationQatif} />
+          <Route path="/odoo-consultation-in-jubail" component={OdooConsultationJubail} />
           <Route path="/implementations" component={Implementations} />
           <Route path="/odoo-implementation-in-nairyah" component={OdooImplementationNairyah} />
           <Route path="/odoo-implementation-in-al-ahsa" component={OdooImplementationAlAhsa} />
