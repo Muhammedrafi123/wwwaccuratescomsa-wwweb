@@ -147,9 +147,9 @@ export default function Contact() {
                         {language === 'ar' ? "مكتبنا" : "Our Office"}
                       </h3>
                       <div className="text-neutral-700">
-                        <p>{language === 'ar' ? "٧٢٧٢ شارع الأمير نايف بن عبدالعزيز" : "7272 Prince Nayef Bin Abdulaziz St"}</p>
-                        <p>{language === 'ar' ? "السوق، الدمام ٣٢٢٤٢" : "As Souq, Dammam 32242"}</p>
-                        <p>{language === 'ar' ? "المملكة العربية السعودية" : "Saudi Arabia"}</p>
+                        <p>{language === 'ar' ? "الطابق الثالث، مبنى رقم 2869" : "3rd Floor, Bldg No 2869"}</p>
+                        <p>{language === 'ar' ? "شارع الملك فيصل، الطبيشي" : "King Faisal St, At Tubayshi"}</p>
+                        <p>{language === 'ar' ? "الدمام، المملكة العربية السعودية" : "Ad Dammam, Saudi Arabia"}</p>
                       </div>
                     </div>
                   </div>

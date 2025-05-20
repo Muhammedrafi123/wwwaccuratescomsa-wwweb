@@ -125,8 +125,8 @@ export default function Footer() {
                 <MapPin className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
                 <span className="text-neutral-300">
                   {language === 'en'
-                    ? "7272 Prince Nayef Bin Abdulaziz St\nAs Souq, Dammam 32242\nSaudi Arabia"
-                    : "٧٢٧٢ شارع الأمير نايف بن عبدالعزيز\nالسوق، الدمام ٣٢٢٤٢\nالمملكة العربية السعودية"
+                    ? "3rd Floor, Bldg No 2869\nKing Faisal St, At Tubayshi\nAd Dammam, Saudi Arabia"
+                    : "الطابق الثالث، مبنى رقم 2869\nشارع الملك فيصل، الطبيشي\nالدمام، المملكة العربية السعودية"
                   }
                 </span>
               </li>
