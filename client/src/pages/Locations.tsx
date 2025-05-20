@@ -23,7 +23,7 @@ export default function Locations() {
     {
       title: "Odoo for Industrial City in Jubail",
       description: "Tailored Odoo solutions for Jubail Industrial City's petrochemical, manufacturing, and industrial service companies with specialized safety and compliance features.",
-      href: "/odoo-jubail"
+      href: "/odoo-consultation-in-jubail"
     },
     {
       title: "Odoo Services in Jeddah",
