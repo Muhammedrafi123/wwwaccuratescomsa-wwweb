@@ -57,7 +57,7 @@ export default function OdooImplementationServicesBlogPost() {
   };
   
   const shareViaWhatsApp = () => {
-    window.open(`https://wa.me/966536326303?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
+    window.open(`https://wa.me/966536263303?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
   };
   
   return (
