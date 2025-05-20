@@ -154,6 +154,7 @@ function Router() {
           <Route path="/ar/odoo-consultation-in-al-ahsa" component={OdooConsultationAlAhsa} />
           <Route path="/ar/odoo-consultation-in-dhahran" component={OdooConsultationDhahran} />
           <Route path="/ar/odoo-consultation-in-qatif" component={OdooConsultationQatif} />
+          <Route path="/ar/odoo-consultation-in-jubail" component={OdooConsultationJubail} />
           <Route path="/ar/implementations" component={Implementations} />
           <Route path="/ar/odoo-implementation-in-nairyah" component={OdooImplementationNairyah} />
           <Route path="/ar/odoo-implementation-in-al-ahsa" component={OdooImplementationAlAhsa} />
