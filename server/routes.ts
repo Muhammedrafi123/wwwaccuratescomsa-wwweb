@@ -213,13 +213,16 @@ export async function registerRoutes(app: Express): Promise<Server> {
       const appTsxPath = path.join(process.cwd(), "client/src/App.tsx");
       const content = fs.readFileSync(appTsxPath, "utf8");
       
-      // Extract routes using regex
-      const routePattern = /<Route path="([^"]+)" component=\{([^}]+)\} \/>/g;
+      // Extract routes using regex - handle both self-closing and component prop formats
+      const routePattern = /<Route\s+path="([^"]+)"\s+component=\{([^}]+)\}\s*\/?>/g;
       const routes = [];
       let match;
       
+      console.log("Scanning App.tsx for routes...");
+      
       while ((match = routePattern.exec(content)) !== null) {
         const [, path, component] = match;
+        console.log(`Found route: ${path} -> ${component}`);
         
         // Skip Arabic routes (they start with /ar)
         if (!path.startsWith("/ar")) {
@@ -233,6 +236,8 @@ export async function registerRoutes(app: Express): Promise<Server> {
           });
         }
       }
+      
+      console.log(`Total routes found: ${routes.length}`);
       
       res.json(routes);
     } catch (error) {
