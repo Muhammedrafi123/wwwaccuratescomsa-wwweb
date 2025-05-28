@@ -207,16 +207,16 @@ export default function Header() {
             <SheetContent className={`py-8 ${language === 'ar' ? 'right-auto left-0' : ''} overflow-y-auto`}>
               <div className="flex items-center justify-between mb-8">
                 <div className="flex items-center">
-                  <img src={accurateLogo} alt="Accurate Logo" className="h-16 w-auto -my-2" />
-                  <div className="flex ml-3 bg-gradient-to-r from-secondary to-secondary/80 text-white text-sm font-black px-3 py-2 rounded-lg items-center">
-                    <span className="mr-1">Certified</span>
-                    <span className="font-black">Odoo</span>
-                    <span className="ml-1">Silver Partner</span>
-                  </div>
+                  <img src={accurateLogo} alt="Accurate Logo" className="h-12 w-auto -my-2" />
                 </div>
                 <Button variant="ghost" size="icon" onClick={() => setMobileMenuOpen(false)}>
                   <X className="h-5 w-5" />
                 </Button>
+              </div>
+              <div className="mb-6 -mt-2">
+                <div className="bg-gradient-to-r from-secondary to-secondary/80 text-white text-xs font-black px-3 py-2 rounded-lg text-center">
+                  <span>Certified Odoo Silver Partner</span>
+                </div>
               </div>
               <nav className="flex flex-col space-y-6 overflow-y-auto max-h-[calc(100vh-150px)] pb-8">
                 {navItems.map((item) => {
