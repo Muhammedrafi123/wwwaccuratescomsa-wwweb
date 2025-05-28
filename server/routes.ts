@@ -136,7 +136,182 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Helper functions for page data generation
+  function getPageTitle(path: string, component: string): string {
+    const titleMap: { [key: string]: string } = {
+      "/": "Home Page",
+      "/about": "About Us", 
+      "/services": "Services",
+      "/contact": "Contact Us",
+      "/blog": "Blog",
+      "/clients": "Clients",
+      "/locations": "Locations",
+      "/solutions": "Solutions",
+      "/solutions/manufacturing": "Manufacturing Solutions",
+      "/solutions/finance-management": "Finance Management",
+      "/solutions/hrms": "HRMS Management",
+      "/solutions/fleet-management": "Fleet Management",
+      "/solutions/plm": "PLM Management",
+      "/solutions/equipment-rental": "Equipment Rental",
+      "/services/odoo-consultation": "Odoo Consultation",
+      "/services/odoo-implementation": "Odoo Implementation",
+      "/services/odoo-customization": "Odoo Customization",
+      "/services/odoo-migration": "Odoo Migration",
+      "/services/odoo-training-support": "Odoo Training & Support",
+      "/services/odoo-integration": "Odoo Integration",
+      "/services/aramco-ariba-integration": "Aramco Ariba Integration",
+      "/services/zatca-e-invoicing": "ZATCA E-Invoicing"
+    };
+    
+    // Generate title for location pages
+    if (path.includes("odoo-") && path.includes("-in-")) {
+      const location = path.split("-in-")[1].replace(/-/g, " ").replace(/\b\w/g, l => l.toUpperCase());
+      if (path.includes("consultation")) {
+        return `Odoo Consultation in ${location}`;
+      } else if (path.includes("implementation")) {
+        return `Odoo Implementation in ${location}`;
+      }
+    }
+    
+    return titleMap[path] || component.replace(/([A-Z])/g, ' $1').trim();
+  }
+
+  function generateSEOTitle(path: string, component: string): string {
+    const title = getPageTitle(path, component);
+    return `${title} | Accurate Management Systems`;
+  }
+
+  function generateSEODescription(path: string, component: string): string {
+    const descriptions: { [key: string]: string } = {
+      "/": "Leading Odoo Silver Partner in Saudi Arabia offering ERP implementation, customization & support. Transform your business with our certified Odoo solutions.",
+      "/about": "Learn about Accurate Management Systems, your trusted Odoo Silver Partner in Saudi Arabia with years of ERP implementation experience.",
+      "/services": "Comprehensive Odoo ERP services including implementation, customization, migration, training and ongoing support for Saudi businesses.",
+      "/contact": "Get in touch with our Odoo experts in Saudi Arabia. Contact us for ERP consultation, implementation and support services.",
+      "/blog": "Latest insights, tips and best practices for Odoo ERP implementation and business management from our expert consultants.",
+      "/clients": "Discover successful Odoo ERP implementations across various industries in Saudi Arabia. Read client success stories and case studies."
+    };
+    
+    return descriptions[path] || `Professional ${getPageTitle(path, component)} services from Accurate Management Systems, your trusted Odoo partner in Saudi Arabia.`;
+  }
+
+  function generateKeywords(path: string, component: string): string {
+    const keywords: { [key: string]: string } = {
+      "/": "Odoo Saudi Arabia, ERP implementation, Odoo partner, business management",
+      "/about": "About Accurate, Odoo partner, ERP consulting, Saudi Arabia",
+      "/services": "Odoo services, ERP implementation, Odoo customization, business consulting",
+      "/contact": "Contact Odoo partner, ERP consultation, Saudi Arabia contact",
+      "/blog": "Odoo blog, ERP insights, business management tips, Odoo tutorials"
+    };
+    
+    return keywords[path] || `${getPageTitle(path, component)}, Odoo Saudi Arabia, ERP solutions`;
+  }
+
+  // Get all pages endpoint
+  app.get("/api/pages", async (req, res) => {
+    try {
+      // Read App.tsx to extract all routes
+      const appTsxPath = path.join(process.cwd(), "client/src/App.tsx");
+      const content = fs.readFileSync(appTsxPath, "utf8");
+      
+      // Extract routes using regex
+      const routePattern = /<Route path="([^"]+)" component=\{([^}]+)\} \/>/g;
+      const routes = [];
+      let match;
+      
+      while ((match = routePattern.exec(content)) !== null) {
+        const [, path, component] = match;
+        
+        // Skip Arabic routes (they start with /ar)
+        if (!path.startsWith("/ar")) {
+          routes.push({
+            path,
+            component,
+            title: getPageTitle(path, component),
+            seoTitle: generateSEOTitle(path, component),
+            seoDescription: generateSEODescription(path, component),
+            keywords: generateKeywords(path, component)
+          });
+        }
+      }
+      
+      res.json(routes);
+    } catch (error) {
+      console.error("Error reading pages:", error);
+      res.status(500).json({ error: "Failed to read pages" });
+    }
+  });
+
   const httpServer = createServer(app);
 
   return httpServer;
+}
+
+// Helper functions for page data generation
+function getPageTitle(path: string, component: string): string {
+  const titleMap: { [key: string]: string } = {
+    "/": "Home Page",
+    "/about": "About Us", 
+    "/services": "Services",
+    "/contact": "Contact Us",
+    "/blog": "Blog",
+    "/clients": "Clients",
+    "/locations": "Locations",
+    "/solutions": "Solutions",
+    "/solutions/manufacturing": "Manufacturing Solutions",
+    "/solutions/finance-management": "Finance Management",
+    "/solutions/hrms": "HRMS Management",
+    "/solutions/fleet-management": "Fleet Management",
+    "/solutions/plm": "PLM Management",
+    "/solutions/equipment-rental": "Equipment Rental",
+    "/services/odoo-consultation": "Odoo Consultation",
+    "/services/odoo-implementation": "Odoo Implementation",
+    "/services/odoo-customization": "Odoo Customization",
+    "/services/odoo-migration": "Odoo Migration",
+    "/services/odoo-training-support": "Odoo Training & Support",
+    "/services/odoo-integration": "Odoo Integration",
+    "/services/aramco-ariba-integration": "Aramco Ariba Integration",
+    "/services/zatca-e-invoicing": "ZATCA E-Invoicing"
+  };
+  
+  // Generate title for location pages
+  if (path.includes("odoo-") && path.includes("-in-")) {
+    const location = path.split("-in-")[1].replace(/-/g, " ").replace(/\b\w/g, l => l.toUpperCase());
+    if (path.includes("consultation")) {
+      return `Odoo Consultation in ${location}`;
+    } else if (path.includes("implementation")) {
+      return `Odoo Implementation in ${location}`;
+    }
+  }
+  
+  return titleMap[path] || component.replace(/([A-Z])/g, ' $1').trim();
+}
+
+function generateSEOTitle(path: string, component: string): string {
+  const title = getPageTitle(path, component);
+  return `${title} | Accurate Management Systems`;
+}
+
+function generateSEODescription(path: string, component: string): string {
+  const descriptions: { [key: string]: string } = {
+    "/": "Leading Odoo Silver Partner in Saudi Arabia offering ERP implementation, customization & support. Transform your business with our certified Odoo solutions.",
+    "/about": "Learn about Accurate Management Systems, your trusted Odoo Silver Partner in Saudi Arabia with years of ERP implementation experience.",
+    "/services": "Comprehensive Odoo ERP services including implementation, customization, migration, training and ongoing support for Saudi businesses.",
+    "/contact": "Get in touch with our Odoo experts in Saudi Arabia. Contact us for ERP consultation, implementation and support services.",
+    "/blog": "Latest insights, tips and best practices for Odoo ERP implementation and business management from our expert consultants.",
+    "/clients": "Discover successful Odoo ERP implementations across various industries in Saudi Arabia. Read client success stories and case studies."
+  };
+  
+  return descriptions[path] || `Professional ${getPageTitle(path, component)} services from Accurate Management Systems, your trusted Odoo partner in Saudi Arabia.`;
+}
+
+function generateKeywords(path: string, component: string): string {
+  const keywords: { [key: string]: string } = {
+    "/": "Odoo Saudi Arabia, ERP implementation, Odoo partner, business management",
+    "/about": "About Accurate, Odoo partner, ERP consulting, Saudi Arabia",
+    "/services": "Odoo services, ERP implementation, Odoo customization, business consulting",
+    "/contact": "Contact Odoo partner, ERP consultation, Saudi Arabia contact",
+    "/blog": "Odoo blog, ERP insights, business management tips, Odoo tutorials"
+  };
+  
+  return keywords[path] || `${getPageTitle(path, component)}, Odoo Saudi Arabia, ERP solutions`;
 }

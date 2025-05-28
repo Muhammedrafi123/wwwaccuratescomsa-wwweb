@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -21,43 +21,8 @@ interface RedirectData {
 }
 
 export default function Admin() {
-  const [pages] = useState<PageData[]>([
-    {
-      path: "/",
-      title: "Home Page",
-      seoTitle: "Odoo ERP Solutions Saudi Arabia | Accurate Management Systems",
-      seoDescription: "Leading Odoo Silver Partner in Saudi Arabia offering ERP implementation, customization & support. Transform your business with our certified Odoo solutions.",
-      keywords: "Odoo Saudi Arabia, ERP implementation, Odoo partner, business management"
-    },
-    {
-      path: "/about",
-      title: "About Us",
-      seoTitle: "About Accurate Management | Certified Odoo Silver Partner",
-      seoDescription: "Learn about Accurate Management Systems, your trusted Odoo Silver Partner in Saudi Arabia with years of ERP implementation experience.",
-      keywords: "About Accurate, Odoo partner, ERP consulting, Saudi Arabia"
-    },
-    {
-      path: "/services",
-      title: "Services",
-      seoTitle: "Odoo ERP Services | Implementation & Customization",
-      seoDescription: "Comprehensive Odoo ERP services including implementation, customization, migration, training and ongoing support for Saudi businesses.",
-      keywords: "Odoo services, ERP implementation, Odoo customization, business consulting"
-    },
-    {
-      path: "/odoo-consultation-in-jubail",
-      title: "Odoo Consultation in Jubail",
-      seoTitle: "Odoo ERP Consultation Services in Jubail | Industrial Solutions",
-      seoDescription: "Expert Odoo ERP consultation for Jubail's industrial sector. Specialized solutions for petrochemical, manufacturing and industrial companies.",
-      keywords: "Odoo Jubail, ERP consultation, industrial solutions, petrochemical ERP"
-    },
-    {
-      path: "/contact",
-      title: "Contact Us",
-      seoTitle: "Contact Accurate Management | Odoo ERP Solutions Saudi Arabia",
-      seoDescription: "Get in touch with our Odoo experts in Saudi Arabia. Contact us for ERP consultation, implementation and support services.",
-      keywords: "Contact Odoo partner, ERP consultation, Saudi Arabia contact"
-    }
-  ]);
+  const [pages, setPages] = useState<PageData[]>([]);
+  const [loading, setLoading] = useState(true);
 
   const [editingPage, setEditingPage] = useState<PageData | null>(null);
   const [redirects, setRedirects] = useState<RedirectData[]>([
@@ -66,6 +31,25 @@ export default function Admin() {
   ]);
   const [newRedirect, setNewRedirect] = useState<RedirectData>({ from: "", to: "", type: 301 });
   const [showAddRedirect, setShowAddRedirect] = useState(false);
+
+  // Fetch all pages on component mount
+  useEffect(() => {
+    const fetchPages = async () => {
+      try {
+        const response = await fetch('/api/pages');
+        if (response.ok) {
+          const pagesData = await response.json();
+          setPages(pagesData);
+        }
+      } catch (error) {
+        console.error('Error fetching pages:', error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchPages();
+  }, []);
 
   const handleEdit = (page: PageData) => {
     setEditingPage({ ...page });
@@ -306,7 +290,10 @@ export default function Admin() {
           </Card>
 
           <div className="grid gap-6">
-            <h2 className="text-2xl font-bold text-[#000000]">Website Pages</h2>
+            <div className="flex items-center justify-between">
+              <h2 className="text-2xl font-bold text-[#000000]">Website Pages ({pages.length} total)</h2>
+              {loading && <span className="text-gray-500">Loading pages...</span>}
+            </div>
             
             {pages.map((page, index) => (
               <Card key={index}>
