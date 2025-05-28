@@ -1,6 +1,8 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
+import fs from "fs";
+import path from "path";
 
 export async function registerRoutes(app: Express): Promise<Server> {
   // Contact form submission endpoint
@@ -102,6 +104,35 @@ export async function registerRoutes(app: Express): Promise<Server> {
       return res.status(500).json({ 
         message: "An error occurred while scheduling your demo. Please try again later." 
       });
+    }
+  });
+
+  // Auto-update routing endpoint
+  app.post("/api/update-route", async (req, res) => {
+    try {
+      const { oldPath, newPath, component } = req.body;
+      
+      // Read the current App.tsx file
+      const appTsxPath = path.join(process.cwd(), "client/src/App.tsx");
+      let content = fs.readFileSync(appTsxPath, "utf8");
+      
+      // Update the English route
+      const oldRoutePattern = `<Route path="${oldPath}" component={${component}} />`;
+      const newRoutePattern = `<Route path="${newPath}" component={${component}} />`;
+      content = content.replace(oldRoutePattern, newRoutePattern);
+      
+      // Update the Arabic route
+      const oldArRoutePattern = `<Route path="/ar${oldPath}" component={${component}} />`;
+      const newArRoutePattern = `<Route path="/ar${newPath}" component={${component}} />`;
+      content = content.replace(oldArRoutePattern, newArRoutePattern);
+      
+      // Write the updated file
+      fs.writeFileSync(appTsxPath, content, "utf8");
+      
+      res.json({ success: true, message: "Routes updated successfully" });
+    } catch (error) {
+      console.error("Error updating routes:", error);
+      res.status(500).json({ success: false, error: "Failed to update routes" });
     }
   });
 

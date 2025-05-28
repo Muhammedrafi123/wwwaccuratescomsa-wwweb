@@ -71,36 +71,60 @@ export default function Admin() {
     setEditingPage({ ...page });
   };
 
-  const handleSave = () => {
+  const handleSave = async () => {
     if (editingPage) {
-      // Generate routing code if URL changed
       const originalPage = pages.find(p => p.title === editingPage.title);
+      
       if (originalPage && originalPage.path !== editingPage.path) {
-        // Show routing update instructions
-        const routingCode = `
-// Update this in App.tsx:
-// Change from:
-<Route path="${originalPage.path}" component={YourComponent} />
-// Change to:
-<Route path="${editingPage.path}" component={YourComponent} />
+        try {
+          // Automatically update the routing in App.tsx
+          const componentName = getComponentName(editingPage.title);
+          const response = await fetch('/api/update-route', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+              oldPath: originalPage.path,
+              newPath: editingPage.path,
+              component: componentName
+            }),
+          });
 
-// Also add Arabic route:
-<Route path="/ar${editingPage.path}" component={YourComponent} />`;
-        
-        alert(`URL Changed!\n\nOld URL: ${originalPage.path}\nNew URL: ${editingPage.path}\n\nRouting code to update:\n${routingCode}`);
-        
-        // Auto-create redirect
-        const newRedirect = {
-          from: originalPage.path,
-          to: editingPage.path,
-          type: 301
-        };
-        setRedirects([...redirects, newRedirect]);
+          if (response.ok) {
+            alert(`✅ URL Updated Successfully!\n\nOld URL: ${originalPage.path}\nNew URL: ${editingPage.path}\n\nRouting has been automatically updated in App.tsx!`);
+            
+            // Auto-create redirect
+            const newRedirect = {
+              from: originalPage.path,
+              to: editingPage.path,
+              type: 301
+            };
+            setRedirects([...redirects, newRedirect]);
+          } else {
+            alert('❌ Failed to update routing automatically. Please update manually.');
+          }
+        } catch (error) {
+          console.error('Error updating route:', error);
+          alert('❌ Error updating routing. Please update manually.');
+        }
       }
       
       console.log("Saving page data:", editingPage);
       setEditingPage(null);
     }
+  };
+
+  const getComponentName = (title: string): string => {
+    // Map page titles to component names
+    const componentMap: { [key: string]: string } = {
+      "Home Page": "Home",
+      "About Us": "About", 
+      "Services": "Services",
+      "Odoo Consultation in Jubail": "OdooJubail",
+      "Contact Us": "Contact"
+    };
+    return componentMap[title] || "UnknownComponent";
   };
 
   const handleCancel = () => {
