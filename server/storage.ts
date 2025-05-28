@@ -1,39 +1,115 @@
-import { users, type User, type InsertUser } from "@shared/schema";
-
-// modify the interface with any CRUD methods
-// you might need
+import { users, pages, redirects, type User, type InsertUser, type Page, type InsertPage, type Redirect, type InsertRedirect } from "@shared/schema";
+import { db } from "./db";
+import { eq, desc } from "drizzle-orm";
 
 export interface IStorage {
+  // User operations
   getUser(id: number): Promise<User | undefined>;
   getUserByUsername(username: string): Promise<User | undefined>;
   createUser(user: InsertUser): Promise<User>;
+  
+  // Page operations
+  getAllPages(): Promise<Page[]>;
+  getPageBySlug(slug: string): Promise<Page | undefined>;
+  createPage(page: InsertPage): Promise<Page>;
+  updatePage(id: number, page: Partial<InsertPage>): Promise<Page>;
+  deletePage(id: number): Promise<void>;
+  
+  // Redirect operations
+  getAllRedirects(): Promise<Redirect[]>;
+  getRedirectByFromPath(fromPath: string): Promise<Redirect | undefined>;
+  createRedirect(redirect: InsertRedirect): Promise<Redirect>;
+  updateRedirect(id: number, redirect: Partial<InsertRedirect>): Promise<Redirect>;
+  deleteRedirect(id: number): Promise<void>;
 }
 
-export class MemStorage implements IStorage {
-  private users: Map<number, User>;
-  currentId: number;
-
-  constructor() {
-    this.users = new Map();
-    this.currentId = 1;
-  }
-
+export class DatabaseStorage implements IStorage {
+  // User operations
   async getUser(id: number): Promise<User | undefined> {
-    return this.users.get(id);
+    const [user] = await db.select().from(users).where(eq(users.id, id));
+    return user || undefined;
   }
 
   async getUserByUsername(username: string): Promise<User | undefined> {
-    return Array.from(this.users.values()).find(
-      (user) => user.username === username,
-    );
+    const [user] = await db.select().from(users).where(eq(users.username, username));
+    return user || undefined;
   }
 
   async createUser(insertUser: InsertUser): Promise<User> {
-    const id = this.currentId++;
-    const user: User = { ...insertUser, id };
-    this.users.set(id, user);
+    const [user] = await db
+      .insert(users)
+      .values(insertUser)
+      .returning();
     return user;
+  }
+
+  // Page operations
+  async getAllPages(): Promise<Page[]> {
+    return await db.select().from(pages).orderBy(desc(pages.updatedAt));
+  }
+
+  async getPageBySlug(slug: string): Promise<Page | undefined> {
+    const [page] = await db.select().from(pages).where(eq(pages.slug, slug));
+    return page || undefined;
+  }
+
+  async createPage(insertPage: InsertPage): Promise<Page> {
+    const [page] = await db
+      .insert(pages)
+      .values({
+        ...insertPage,
+        updatedAt: new Date(),
+      })
+      .returning();
+    return page;
+  }
+
+  async updatePage(id: number, updateData: Partial<InsertPage>): Promise<Page> {
+    const [page] = await db
+      .update(pages)
+      .set({
+        ...updateData,
+        updatedAt: new Date(),
+      })
+      .where(eq(pages.id, id))
+      .returning();
+    return page;
+  }
+
+  async deletePage(id: number): Promise<void> {
+    await db.delete(pages).where(eq(pages.id, id));
+  }
+
+  // Redirect operations
+  async getAllRedirects(): Promise<Redirect[]> {
+    return await db.select().from(redirects).orderBy(desc(redirects.createdAt));
+  }
+
+  async getRedirectByFromPath(fromPath: string): Promise<Redirect | undefined> {
+    const [redirect] = await db.select().from(redirects).where(eq(redirects.fromPath, fromPath));
+    return redirect || undefined;
+  }
+
+  async createRedirect(insertRedirect: InsertRedirect): Promise<Redirect> {
+    const [redirect] = await db
+      .insert(redirects)
+      .values(insertRedirect)
+      .returning();
+    return redirect;
+  }
+
+  async updateRedirect(id: number, updateData: Partial<InsertRedirect>): Promise<Redirect> {
+    const [redirect] = await db
+      .update(redirects)
+      .set(updateData)
+      .where(eq(redirects.id, id))
+      .returning();
+    return redirect;
+  }
+
+  async deleteRedirect(id: number): Promise<void> {
+    await db.delete(redirects).where(eq(redirects.id, id));
   }
 }
 
-export const storage = new MemStorage();
+export const storage = new DatabaseStorage();
