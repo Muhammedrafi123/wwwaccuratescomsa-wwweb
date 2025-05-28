@@ -207,35 +207,35 @@ export default function Manufacturing() {
     {
       title: language === 'ar' ? "نظرة عامة على أوامر العمل" : "Work Orders Overview",
       icon: <Clipboard className="h-6 w-6 text-primary" />,
-      image: "attached_assets/image_1747667783322.png",
-      description: language === 'ar' ? "إدارة مفصلة لأوامر العمل" : "Detailed work order management",
+      image: "attached_assets/Odoo Manufacturing - Work Orders Overview.png",
+      description: language === 'ar' ? "إدارة مفصلة لأوامر العمل مع تتبع الحالة والمدة" : "Detailed work order management with status and duration tracking",
       benefits: language === 'ar' ? [
-        "تعليمات العمل خطوة بخطوة",
-        "تتبع الوقت للعمليات",
-        "تكامل فحص الجودة",
-        "تخصيص الموارد والمواد"
+        "تتبع العمليات والمراحل المختلفة",
+        "إدارة الكميات المطلوبة والمدة المتوقعة",
+        "حالات متعددة (في التقدم، جاهز، انتظار)",
+        "تكامل مع مراكز العمل والمنتجات"
       ] : [
-        "Step-by-step work instructions",
-        "Time tracking for operations",
-        "Quality check integration",
-        "Resource and material allocation"
+        "Track operations and different stages",
+        "Manage required quantities and expected duration",
+        "Multiple states (In Progress, Ready, Waiting)",
+        "Integration with work centers and products"
       ]
     },
     {
-      title: language === 'ar' ? "عمليات متعددة الأوامر" : "Multi-Order Operations",
-      icon: <Settings className="h-6 w-6 text-primary" />,
-      image: "attached_assets/image_1747667783322.png",
-      description: language === 'ar' ? "التعامل بكفاءة مع عمليات التصنيع المعقدة" : "Efficiently handle complex manufacturing operations",
+      title: language === 'ar' ? "فعالية المعدات الإجمالية" : "Overall Equipment Effectiveness",
+      icon: <BarChart2 className="h-6 w-6 text-primary" />,
+      image: "attached_assets/Odoo Manufacturing - Overall Equipment Effectiveness (OEE) Analysis.png",
+      description: language === 'ar' ? "تحليل فعالية المعدات الإجمالية مع مؤشرات الأداء" : "Overall Equipment Effectiveness analysis with performance indicators",
       benefits: language === 'ar' ? [
-        "معالجة مجموعات من الأوامر المتعددة",
-        "تجميع العمليات المتشابهة",
-        "تحسين استخدام الآلات",
-        "تقليل أوقات الإعداد بين الأوامر"
+        "تحليل كفاءة المعدات والآلات",
+        "مؤشرات ملونة لسهولة التفسير",
+        "قياس الوقت الإنتاجي والمتاحية",
+        "تحسين الأداء من خلال البيانات"
       ] : [
-        "Batch process multiple orders",
-        "Group similar operations",
-        "Optimize machine utilization",
-        "Reduce setup times between orders"
+        "Analyze equipment and machine efficiency",
+        "Color-coded indicators for easy interpretation",
+        "Measure productive time and availability",
+        "Improve performance through data insights"
       ]
     }
   ];
