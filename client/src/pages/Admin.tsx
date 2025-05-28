@@ -21,8 +21,24 @@ interface RedirectData {
 }
 
 export default function Admin() {
-  const [pages, setPages] = useState<PageData[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [pages] = useState<PageData[]>([
+    { path: "/", title: "Home Page", seoTitle: "Odoo ERP Solutions Saudi Arabia | Accurate Management Systems", seoDescription: "Leading Odoo Silver Partner in Saudi Arabia offering ERP implementation, customization & support.", keywords: "Odoo Saudi Arabia, ERP implementation" },
+    { path: "/about", title: "About Us", seoTitle: "About Accurate Management | Certified Odoo Silver Partner", seoDescription: "Learn about Accurate Management Systems, your trusted Odoo Silver Partner in Saudi Arabia.", keywords: "About Accurate, Odoo partner" },
+    { path: "/services", title: "Services", seoTitle: "Odoo ERP Services | Implementation & Customization", seoDescription: "Comprehensive Odoo ERP services including implementation, customization, migration, training.", keywords: "Odoo services, ERP implementation" },
+    { path: "/services/odoo-consultation", title: "Odoo Consultation", seoTitle: "Odoo ERP Consultation Services | Expert Advisory", seoDescription: "Professional Odoo ERP consultation services to analyze your business needs and plan implementation.", keywords: "Odoo consultation, ERP advisory" },
+    { path: "/services/odoo-implementation", title: "Odoo Implementation", seoTitle: "Odoo ERP Implementation Services | Complete Setup", seoDescription: "End-to-end Odoo ERP implementation services from planning to go-live and beyond.", keywords: "Odoo implementation, ERP setup" },
+    { path: "/services/odoo-customization", title: "Odoo Customization", seoTitle: "Odoo ERP Customization Services | Tailored Solutions", seoDescription: "Custom Odoo development and configuration to meet your specific business requirements.", keywords: "Odoo customization, ERP development" },
+    { path: "/solutions", title: "Solutions", seoTitle: "Odoo ERP Solutions | Industry-Specific Implementations", seoDescription: "Specialized Odoo ERP solutions for various industries including manufacturing, finance, and more.", keywords: "Odoo solutions, industry ERP" },
+    { path: "/solutions/manufacturing", title: "Manufacturing Solutions", seoTitle: "Odoo Manufacturing ERP | Production Management", seoDescription: "Streamline your manufacturing operations with Odoo's comprehensive production management suite.", keywords: "Odoo manufacturing, production ERP" },
+    { path: "/solutions/finance-management", title: "Finance Management", seoTitle: "Odoo Financial Management | Accounting & Finance ERP", seoDescription: "Complete financial management solution with accounting, invoicing, and reporting capabilities.", keywords: "Odoo finance, accounting ERP" },
+    { path: "/contact", title: "Contact Us", seoTitle: "Contact Accurate Management | Odoo ERP Solutions Saudi Arabia", seoDescription: "Get in touch with our Odoo experts in Saudi Arabia for consultation and implementation services.", keywords: "Contact Odoo partner, Saudi Arabia" },
+    { path: "/blog", title: "Blog", seoTitle: "Odoo ERP Blog | Insights & Best Practices", seoDescription: "Latest insights, tips and best practices for Odoo ERP implementation and business management.", keywords: "Odoo blog, ERP insights" },
+    { path: "/clients", title: "Clients", seoTitle: "Our Clients | Successful Odoo Implementations", seoDescription: "Discover successful Odoo ERP implementations across various industries in Saudi Arabia.", keywords: "Odoo clients, success stories" },
+    { path: "/locations", title: "Locations", seoTitle: "Odoo Services by Location | Saudi Arabia Coverage", seoDescription: "Odoo ERP services across major cities in Saudi Arabia including Riyadh, Dammam, Jeddah.", keywords: "Odoo Saudi cities, locations" },
+    { path: "/odoo-consultation-in-jubail", title: "Odoo Consultation in Jubail", seoTitle: "Odoo ERP Consultation Services in Jubail | Industrial Solutions", seoDescription: "Expert Odoo ERP consultation for Jubail's industrial sector. Specialized solutions for petrochemical companies.", keywords: "Odoo Jubail, industrial ERP" },
+    { path: "/odoo-riyadh", title: "Odoo ERP in Riyadh", seoTitle: "Odoo ERP Solutions in Riyadh | Capital Business Solutions", seoDescription: "Leading Odoo ERP solutions provider in Riyadh, helping businesses optimize operations.", keywords: "Odoo Riyadh, capital ERP" },
+    { path: "/odoo-dammam", title: "Odoo Services in Dammam", seoTitle: "Odoo ERP Services in Dammam | Eastern Province Solutions", seoDescription: "Specialized Odoo ERP services for Dammam's logistics, manufacturing, and trading businesses.", keywords: "Odoo Dammam, Eastern Province" }
+  ]);
 
   const [editingPage, setEditingPage] = useState<PageData | null>(null);
   const [redirects, setRedirects] = useState<RedirectData[]>([
@@ -31,25 +47,6 @@ export default function Admin() {
   ]);
   const [newRedirect, setNewRedirect] = useState<RedirectData>({ from: "", to: "", type: 301 });
   const [showAddRedirect, setShowAddRedirect] = useState(false);
-
-  // Fetch all pages on component mount
-  useEffect(() => {
-    const fetchPages = async () => {
-      try {
-        const response = await fetch('/api/pages');
-        if (response.ok) {
-          const pagesData = await response.json();
-          setPages(pagesData);
-        }
-      } catch (error) {
-        console.error('Error fetching pages:', error);
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    fetchPages();
-  }, []);
 
   const handleEdit = (page: PageData) => {
     setEditingPage({ ...page });
@@ -292,7 +289,6 @@ export default function Admin() {
           <div className="grid gap-6">
             <div className="flex items-center justify-between">
               <h2 className="text-2xl font-bold text-[#000000]">Website Pages ({pages.length} total)</h2>
-              {loading && <span className="text-gray-500">Loading pages...</span>}
             </div>
             
             {pages.map((page, index) => (
