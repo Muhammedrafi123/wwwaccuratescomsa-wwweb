@@ -54,6 +54,7 @@ import PlmManagement from "@/pages/PlmManagement";
 import EquipmentRental from "@/pages/EquipmentRental";
 import Clients from "@/pages/Clients";
 import Locations from "@/pages/Locations";
+import Admin from "@/pages/Admin";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { LanguageProvider } from "@/contexts/LanguageContext";
@@ -118,6 +119,7 @@ function Router() {
           <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
           <Route path="/blog/odoo-implementation-guide" component={BlogPost} />
           <Route path="/blog/zatca-compliance-odoo" component={BlogPost} />
+          <Route path="/admin" component={Admin} />
           
           {/* Arabic Routes */}
           <Route path="/ar" component={Home} />
