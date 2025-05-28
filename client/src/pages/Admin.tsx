@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { SEO } from "@/components/shared/SEO";
-import { Settings, Save, Eye, Plus, Link, Trash2 } from "lucide-react";
+import { Settings, Save, Eye, Plus, Link, Trash2, Code } from "lucide-react";
 
 interface PageData {
   path: string;
@@ -72,10 +72,35 @@ export default function Admin() {
   };
 
   const handleSave = () => {
-    // In a real implementation, this would save to your backend
-    console.log("Saving page data:", editingPage);
-    setEditingPage(null);
-    // You could implement an API call here to save the data
+    if (editingPage) {
+      // Generate routing code if URL changed
+      const originalPage = pages.find(p => p.title === editingPage.title);
+      if (originalPage && originalPage.path !== editingPage.path) {
+        // Show routing update instructions
+        const routingCode = `
+// Update this in App.tsx:
+// Change from:
+<Route path="${originalPage.path}" component={YourComponent} />
+// Change to:
+<Route path="${editingPage.path}" component={YourComponent} />
+
+// Also add Arabic route:
+<Route path="/ar${editingPage.path}" component={YourComponent} />`;
+        
+        alert(`URL Changed!\n\nOld URL: ${originalPage.path}\nNew URL: ${editingPage.path}\n\nRouting code to update:\n${routingCode}`);
+        
+        // Auto-create redirect
+        const newRedirect = {
+          from: originalPage.path,
+          to: editingPage.path,
+          type: 301
+        };
+        setRedirects([...redirects, newRedirect]);
+      }
+      
+      console.log("Saving page data:", editingPage);
+      setEditingPage(null);
+    }
   };
 
   const handleCancel = () => {
