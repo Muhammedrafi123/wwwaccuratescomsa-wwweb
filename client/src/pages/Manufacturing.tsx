@@ -18,6 +18,15 @@ import {
   Check
 } from "lucide-react";
 
+// Import Odoo Manufacturing images
+import operationsManagementImg from "@assets/Odoo Manufacturing - Operations Management.png";
+import workCentersConfigImg from "@assets/Odoo Manufacturing - Work Centers Configuration.png";
+import manufacturingOrdersImg from "@assets/Odoo Manufacturing - Manufacturing Orders Overview.png";
+import productionAnalysisImg from "@assets/Odoo Manufacturing - Production Analysis Chart.png";
+import scrapOrdersImg from "@assets/Odoo Manufacturing - Scrap Orders Overview.png";
+import workOrdersImg from "@assets/Odoo Manufacturing - Work Orders Overview.png";
+import oeeAnalysisImg from "@assets/Odoo Manufacturing - Overall Equipment Effectiveness (OEE) Analysis.png";
+
 export default function Manufacturing() {
   const { t, language } = useLanguage();
   
@@ -105,7 +114,7 @@ export default function Manufacturing() {
     {
       title: language === 'ar' ? "لوحة إدارة العمليات" : "Operations Management Dashboard", 
       icon: <LayoutDashboard className="h-6 w-6 text-primary" />,
-      image: "attached_assets/Odoo Manufacturing - Operations Management.png",
+      image: operationsManagementImg,
       description: language === 'ar' ? "نظرة شاملة لجميع عمليات التصنيع مع تفاصيل قوائم المواد" : "Comprehensive overview of all manufacturing operations with Bill of Materials details",
       benefits: language === 'ar' ? [
         "رؤية في الوقت الحقيقي لحالة الإنتاج",
@@ -122,7 +131,7 @@ export default function Manufacturing() {
     {
       title: language === 'ar' ? "مراكز العمل" : "Work Centers",
       icon: <Settings className="h-6 w-6 text-primary" />,
-      image: "attached_assets/Odoo Manufacturing - Work Centers Configuration.png",
+      image: workCentersConfigImg,
       description: language === 'ar' ? "تعريف وإدارة موارد الإنتاج مع تكوين التكاليف والسعة" : "Define and manage production resources with cost and capacity configuration",
       benefits: language === 'ar' ? [
         "تكوين السعة وساعات العمل",
@@ -139,7 +148,7 @@ export default function Manufacturing() {
     {
       title: language === 'ar' ? "أوامر التصنيع" : "Manufacturing Orders",
       icon: <ClipboardCheck className="h-6 w-6 text-primary" />,
-      image: "attached_assets/Odoo Manufacturing - Manufacturing Orders Overview.png",
+      image: manufacturingOrdersImg,
       description: language === 'ar' ? "إدارة مبسطة لأوامر الإنتاج مع تتبع المكونات والحالة" : "Streamlined production order management with component and status tracking",
       benefits: language === 'ar' ? [
         "إنشاء وجدولة أوامر التصنيع",
@@ -173,7 +182,7 @@ export default function Manufacturing() {
     {
       title: language === 'ar' ? "مخطط تحليل الإنتاج" : "Production Analysis Chart",
       icon: <LineChart className="h-6 w-6 text-primary" />,
-      image: "attached_assets/Odoo Manufacturing - Production Analysis Chart.png",
+      image: productionAnalysisImg,
       description: language === 'ar' ? "تحليلات متقدمة لأداء التصنيع مع مخططات بيانية تفاعلية" : "Advanced analytics for manufacturing performance with interactive charts",
       benefits: language === 'ar' ? [
         "مخططات بيانية ملونة لتتبع الإنتاج",
@@ -190,7 +199,7 @@ export default function Manufacturing() {
     {
       title: language === 'ar' ? "نظرة عامة على أوامر التالف" : "Scrap Orders Overview",
       icon: <Settings className="h-6 w-6 text-primary" />,
-      image: "attached_assets/Odoo Manufacturing - Scrap Orders Overview.png",
+      image: scrapOrdersImg,
       description: language === 'ar' ? "نظام شامل لإدارة التالف مع واجهة واضحة للتتبع" : "Comprehensive scrap management system with clear tracking interface",
       benefits: language === 'ar' ? [
         "واجهة بديهية لإدارة أوامر التالف",
@@ -207,7 +216,7 @@ export default function Manufacturing() {
     {
       title: language === 'ar' ? "نظرة عامة على أوامر العمل" : "Work Orders Overview",
       icon: <Clipboard className="h-6 w-6 text-primary" />,
-      image: "attached_assets/Odoo Manufacturing - Work Orders Overview.png",
+      image: workOrdersImg,
       description: language === 'ar' ? "إدارة مفصلة لأوامر العمل مع تتبع الحالة والمدة" : "Detailed work order management with status and duration tracking",
       benefits: language === 'ar' ? [
         "تتبع العمليات والمراحل المختلفة",
@@ -224,7 +233,7 @@ export default function Manufacturing() {
     {
       title: language === 'ar' ? "فعالية المعدات الإجمالية" : "Overall Equipment Effectiveness",
       icon: <BarChart2 className="h-6 w-6 text-primary" />,
-      image: "attached_assets/Odoo Manufacturing - Overall Equipment Effectiveness (OEE) Analysis.png",
+      image: oeeAnalysisImg,
       description: language === 'ar' ? "تحليل فعالية المعدات الإجمالية مع مؤشرات الأداء" : "Overall Equipment Effectiveness analysis with performance indicators",
       benefits: language === 'ar' ? [
         "تحليل كفاءة المعدات والآلات",
