@@ -72,7 +72,59 @@ export default function Admin() {
     { path: "/odoo-implementation-in-al-ahsa", title: "Odoo Implementation in Al Ahsa", seoTitle: "Odoo ERP Implementation in Al Ahsa | Heritage Business Solutions", seoDescription: "Heritage-conscious Odoo ERP implementation for Al Ahsa's traditional and modern businesses.", keywords: "Odoo implementation Al Ahsa, heritage ERP" },
     { path: "/odoo-implementation-in-jubail", title: "Odoo Implementation in Jubail", seoTitle: "Odoo ERP Implementation in Jubail | Industrial City Solutions", seoDescription: "Industrial-strength Odoo ERP implementation for Jubail Industrial City's demanding environment.", keywords: "Odoo implementation Jubail, industrial city" },
     { path: "/odoo-implementation-in-dharan", title: "Odoo Implementation in Dharan", seoTitle: "Odoo ERP Implementation in Dharan | Knowledge-Based Organizations", seoDescription: "Specialized Odoo ERP implementation for Dharan's educational and research institutions.", keywords: "Odoo implementation Dharan, knowledge organizations" },
-    { path: "/odoo-implementation-in-dammam", title: "Odoo Implementation in Dammam", seoTitle: "Odoo ERP Implementation in Dammam | Logistics & Trading Hub", seoDescription: "Comprehensive Odoo ERP implementation for Dammam's logistics and trading businesses.", keywords: "Odoo implementation Dammam, logistics hub" }
+    { path: "/odoo-implementation-in-dammam", title: "Odoo Implementation in Dammam", seoTitle: "Odoo ERP Implementation in Dammam | Logistics & Trading Hub", seoDescription: "Comprehensive Odoo ERP implementation for Dammam's logistics and trading businesses.", keywords: "Odoo implementation Dammam, logistics hub" },
+    
+    // Arabic Pages
+    { path: "/ar", title: "الصفحة الرئيسية", seoTitle: "حلول أودو السعودية | أنظمة الإدارة الدقيقة", seoDescription: "شريك أودو الفضي الرائد في السعودية لتطبيق وتخصيص أنظمة تخطيط موارد المؤسسات", keywords: "أودو السعودية، تطبيق ERP" },
+    { path: "/ar/about", title: "من نحن", seoTitle: "حول أنظمة الإدارة الدقيقة | شريك أودو الفضي المعتمد", seoDescription: "تعرف على أنظمة الإدارة الدقيقة، شريكك الموثوق لأودو الفضي في السعودية", keywords: "حول الشركة، شريك أودو" },
+    { path: "/ar/contact", title: "اتصل بنا", seoTitle: "اتصل بأنظمة الإدارة الدقيقة | حلول أودو السعودية", seoDescription: "تواصل مع خبراء أودو في السعودية للاستشارة وخدمات التطبيق", keywords: "اتصال شريك أودو، السعودية" },
+    { path: "/ar/blog", title: "المدونة", seoTitle: "مدونة أودو | رؤى وأفضل الممارسات", seoDescription: "أحدث الرؤى والنصائح وأفضل الممارسات لتطبيق أودو وإدارة الأعمال", keywords: "مدونة أودو، رؤى ERP" },
+    { path: "/ar/clients", title: "العملاء", seoTitle: "عملاؤنا | تطبيقات أودو الناجحة", seoDescription: "اكتشف تطبيقات أودو الناجحة عبر مختلف الصناعات في السعودية", keywords: "عملاء أودو، قصص نجاح" },
+    { path: "/ar/locations", title: "المواقع", seoTitle: "خدمات أودو حسب الموقع | التغطية السعودية", seoDescription: "خدمات أودو عبر المدن الرئيسية في السعودية بما في ذلك الرياض والدمام وجدة", keywords: "مدن أودو السعودية، المواقع" },
+    
+    // Arabic Services Pages
+    { path: "/ar/services", title: "الخدمات", seoTitle: "خدمات أودو | التطبيق والتخصيص", seoDescription: "خدمات أودو الشاملة بما في ذلك التطبيق والتخصيص والهجرة والتدريب", keywords: "خدمات أودو، تطبيق ERP" },
+    { path: "/ar/services/odoo-consultation", title: "استشارات أودو", seoTitle: "خدمات استشارات أودو | الاستشارة المتخصصة", seoDescription: "خدمات استشارات أودو المهنية لتحليل احتياجات عملك وتخطيط التطبيق", keywords: "استشارات أودو، استشارة ERP" },
+    { path: "/ar/services/odoo-gap-analysis", title: "تحليل الفجوات أودو", seoTitle: "خدمات تحليل الفجوات أودو | مراجعة العمليات التجارية", seoDescription: "تحليل شامل للفجوات لتحديد الاختلافات بين العمليات الحالية وقدرات أودو", keywords: "تحليل فجوات أودو، مراجعة العمليات" },
+    { path: "/ar/services/odoo-customization", title: "تخصيص أودو", seoTitle: "خدمات تخصيص أودو | حلول مخصصة", seoDescription: "تطوير وتكوين أودو المخصص لتلبية متطلبات عملك المحددة", keywords: "تخصيص أودو، تطوير ERP" },
+    { path: "/ar/services/odoo-implementation", title: "تطبيق أودو", seoTitle: "خدمات تطبيق أودو | الإعداد الكامل", seoDescription: "خدمات تطبيق أودو الشاملة من التخطيط إلى التشغيل وما بعده", keywords: "تطبيق أودو، إعداد ERP" },
+    { path: "/ar/services/odoo-migration", title: "ترحيل أودو", seoTitle: "خدمات ترحيل البيانات أودو | النقل السلس", seoDescription: "خدمات ترحيل البيانات المهنية لنقل بياناتك الحالية إلى أودو", keywords: "ترحيل أودو، نقل البيانات" },
+    { path: "/ar/services/odoo-training-support", title: "التدريب والدعم أودو", seoTitle: "خدمات التدريب والدعم أودو | تعليم المستخدمين", seoDescription: "التدريب الشامل وخدمات الدعم المستمرة لمستخدمي أودو", keywords: "تدريب أودو، دعم المستخدمين" },
+    { path: "/ar/services/odoo-integration", title: "تكامل أودو", seoTitle: "خدمات تكامل أودو | الاتصالات الخارجية", seoDescription: "التكامل السلس لأودو مع تطبيقات الطرف الثالث والأنظمة الحالية", keywords: "تكامل أودو، ربط الأنظمة" },
+    { path: "/ar/services/aramco-ariba-integration", title: "تكامل أرامكو أريبا", seoTitle: "تكامل أرامكو أريبا | ربط أودو بـ SAP أريبا", seoDescription: "خدمات التكامل المتخصصة لربط أودو بمنصة أرامكو SAP أريبا للمشتريات", keywords: "أرامكو أريبا، تكامل SAP" },
+    { path: "/ar/services/zatca-e-invoicing", title: "الفوترة الإلكترونية هيئة الزكاة", seoTitle: "الامتثال للفوترة الإلكترونية هيئة الزكاة | الفوترة الإلكترونية السعودية", seoDescription: "حلول الامتثال الكاملة للفوترة الإلكترونية لهيئة الزكاة للشركات السعودية باستخدام أودو", keywords: "امتثال هيئة الزكاة، الفوترة الإلكترونية السعودية" },
+    
+    // Arabic Solutions Pages
+    { path: "/ar/solutions", title: "الحلول", seoTitle: "حلول أودو | التطبيقات المتخصصة", seoDescription: "حلول أودو المتخصصة لمختلف الصناعات بما في ذلك التصنيع والمالية وغيرها", keywords: "حلول أودو، ERP الصناعي" },
+    { path: "/ar/solutions/manufacturing", title: "حلول التصنيع", seoTitle: "أودو التصنيع | إدارة الإنتاج", seoDescription: "تبسيط عمليات التصنيع باستخدام مجموعة إدارة الإنتاج الشاملة من أودو", keywords: "أودو التصنيع، ERP الإنتاج" },
+    { path: "/ar/solutions/finance-management", title: "إدارة المالية", seoTitle: "الإدارة المالية أودو | المحاسبة والمالية", seoDescription: "حل الإدارة المالية الكامل مع قدرات المحاسبة والفوترة والتقارير", keywords: "أودو المالية، ERP المحاسبة" },
+    { path: "/ar/solutions/hrms", title: "إدارة الموارد البشرية", seoTitle: "أودو الموارد البشرية | نظام إدارة الموارد البشرية", seoDescription: "حل شامل لإدارة الموارد البشرية مع سجلات الموظفين والرواتب وتتبع الأداء", keywords: "أودو الموارد البشرية، إدارة HR" },
+    { path: "/ar/solutions/fleet-management", title: "إدارة الأسطول", seoTitle: "أودو إدارة الأسطول | تتبع المركبات والأصول", seoDescription: "حل إدارة الأسطول الفعال لتتبع المركبات والصيانة وسجلات السائقين", keywords: "أودو الأسطول، إدارة المركبات" },
+    { path: "/ar/solutions/plm", title: "إدارة دورة حياة المنتج", seoTitle: "أودو PLM | إدارة دورة حياة المنتج", seoDescription: "حل إدارة دورة حياة المنتج للتصميم والتطوير وعمليات الإنتاج", keywords: "أودو PLM، إدارة المنتجات" },
+    { path: "/ar/solutions/equipment-rental", title: "تأجير المعدات", seoTitle: "أودو تأجير المعدات | إدارة تأجير الأصول", seoDescription: "نظام إدارة تأجير المعدات الكامل لتتبع الأصول والحجوزات والصيانة", keywords: "أودو التأجير، إدارة المعدات" },
+    
+    // Arabic Location Pages
+    { path: "/ar/odoo-riyadh", title: "أودو في الرياض", seoTitle: "حلول أودو في الرياض | حلول أعمال العاصمة", seoDescription: "مزود حلول أودو الرائد في الرياض، يساعد الشركات على تحسين العمليات", keywords: "أودو الرياض، ERP العاصمة" },
+    { path: "/ar/odoo-nairyah", title: "خدمات أودو في عرعر", seoTitle: "خدمات أودو في عرعر | حلول الحدود الشمالية", seoDescription: "خدمات أودو المتخصصة لشركات الطاقة والتعدين في عرعر", keywords: "أودو عرعر، الحدود الشمالية" },
+    { path: "/ar/odoo-khobar", title: "استشارات أودو في الخبر", seoTitle: "استشارات أودو في الخبر | المنطقة الشرقية", seoDescription: "استشارات أودو المتخصصة لشركات النفط والغاز والتصنيع في الخبر", keywords: "أودو الخبر، المنطقة الشرقية" },
+    { path: "/ar/odoo-dammam", title: "خدمات أودو في الدمام", seoTitle: "خدمات أودو في الدمام | حلول المنطقة الشرقية", seoDescription: "خدمات أودو المتخصصة للخدمات اللوجستية والتصنيع والتجارة في الدمام", keywords: "أودو الدمام، المنطقة الشرقية" },
+    { path: "/ar/odoo-consultation-in-jubail", title: "استشارات أودو في الجبيل", seoTitle: "خدمات استشارات أودو في الجبيل | الحلول الصناعية", seoDescription: "استشارات أودو المتخصصة للقطاع الصناعي في الجبيل. حلول متخصصة لشركات البتروكيماويات", keywords: "أودو الجبيل، ERP الصناعي" },
+    { path: "/ar/odoo-jeddah", title: "خدمات أودو في جدة", seoTitle: "خدمات أودو في جدة | حلول البوابة التجارية", seoDescription: "خدمات أودو الشاملة لقطاعات التجارة والتجزئة والضيافة في جدة", keywords: "أودو جدة، البوابة التجارية" },
+    { path: "/ar/odoo-ras-tanura", title: "أودو للبترول في رأس تنورة", seoTitle: "أودو لصناعة البترول في رأس تنورة | تكرير النفط", seoDescription: "تطبيقات أودو المتخصصة لمرافق تكرير النفط والبتروكيماويات في رأس تنورة", keywords: "أودو رأس تنورة، ERP البترول" },
+    { path: "/ar/odoo-hafuf", title: "حلول أودو في الهفوف", seoTitle: "حلول أودو في الهفوف | خدمات منطقة الأحساء", seoDescription: "أودو مخصص للشركات الزراعية والصناعات التقليدية في الهفوف", keywords: "أودو الهفوف، منطقة الأحساء" },
+    
+    // Arabic Consultation Pages
+    { path: "/ar/odoo-consultation-in-al-ahsa", title: "استشارات أودو في الأحساء", seoTitle: "استشارات أودو في الأحساء | حلول منطقة التراث", seoDescription: "استشارات أودو المهنية للمزيج الفريد من الأعمال التقليدية والحديثة في الأحساء", keywords: "أودو الأحساء، استشارات التراث" },
+    { path: "/ar/odoo-consultation-in-dhahran", title: "استشارات أودو في الظهران", seoTitle: "استشارات أودو في الظهران | حلول مركز المعرفة", seoDescription: "استشارات أودو المتخصصة للمؤسسات التعليمية ومراكز المعرفة الإدارية في الظهران", keywords: "أودو الظهران، مركز المعرفة" },
+    { path: "/ar/odoo-consultation-in-qatif", title: "استشارات أودو في القطيف", seoTitle: "استشارات أودو في القطيف | الحلول الزراعية والصناعية", seoDescription: "استشارات أودو المتخصصة للشركات الزراعية والصناعية في القطيف", keywords: "أودو القطيف، ERP الزراعي" },
+    
+    // Arabic Implementation Pages
+    { path: "/ar/implementations", title: "التطبيقات", seoTitle: "خدمات تطبيق أودو | عمليات النشر الناجحة", seoDescription: "تصفح تطبيقات أودو الناجحة عبر مختلف الصناعات والمواقع", keywords: "تطبيقات أودو، عمليات نشر ERP" },
+    { path: "/ar/odoo-implementation-in-nairyah", title: "تطبيق أودو في عرعر", seoTitle: "تطبيق أودو في عرعر | الحلول الصناعية", seoDescription: "تطبيق أودو المتخصص لصناعات الطاقة والتعدين في عرعر", keywords: "تطبيق أودو عرعر، ERP الصناعي" },
+    { path: "/ar/odoo-implementation-in-al-ahsa", title: "تطبيق أودو في الأحساء", seoTitle: "تطبيق أودو في الأحساء | حلول الأعمال التراثية", seoDescription: "تطبيق أودو المراعي للتراث للشركات التقليدية والحديثة في الأحساء", keywords: "تطبيق أودو الأحساء، ERP التراث" },
+    { path: "/ar/odoo-implementation-in-jubail", title: "تطبيق أودو في الجبيل", seoTitle: "تطبيق أودو في الجبيل | حلول المدينة الصناعية", seoDescription: "تطبيق أودو عالي القوة للبيئة الصناعية الصعبة في مدينة الجبيل الصناعية", keywords: "تطبيق أودو الجبيل، المدينة الصناعية" },
+    { path: "/ar/odoo-implementation-in-dharan", title: "تطبيق أودو في الظهران", seoTitle: "تطبيق أودو في الظهران | المنظمات المعرفية", seoDescription: "تطبيق أودو المتخصص للمؤسسات التعليمية والبحثية في الظهران", keywords: "تطبيق أودو الظهران، المنظمات المعرفية" },
+    { path: "/ar/odoo-implementation-in-dammam", title: "تطبيق أودو في الدمام", seoTitle: "تطبيق أودو في الدمام | مركز اللوجستيات والتجارة", seoDescription: "تطبيق أودو الشامل لأعمال اللوجستيات والتجارة في الدمام", keywords: "تطبيق أودو الدمام، مركز اللوجستيات" }
   ]);
 
   const [editingPage, setEditingPage] = useState<PageData | null>(null);
