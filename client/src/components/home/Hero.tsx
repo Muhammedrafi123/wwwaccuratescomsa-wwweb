@@ -16,24 +16,31 @@ export default function Hero() {
       <div className="container mx-auto px-4 py-16 md:py-24">
         <div className="flex flex-col md:flex-row items-center">
           <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'md:order-2' : ''}`}>
-            <h1 className="text-3xl md:text-4xl lg:text-5xl font-black text-[#000000] leading-tight mb-3">
-              {t('hero.title')}
-            </h1>
-            <h2 className="text-xl md:text-2xl text-[#000000] font-black mb-6">
-              {t('hero.subtitle')}
-            </h2>
-            <p className="text-lg mb-8 text-neutral-800">
+            <h1 className="text-3xl md:text-4xl lg:text-5xl font-black text-[#000000] leading-tight mb-6">
               {language === 'en' ? 
-                "Transform your business with our comprehensive Odoo ERP solutions, featuring industry-leading ZATCA compliance, Arabic language support, and expert implementation services from Saudi Arabia's trusted Odoo experts." :
-                "حوّل عملك مع حلول أودو ERP الشاملة، تتميز بالتوافق مع هيئة الزكاة والضريبة والجمارك وبدعم اللغة العربية وخدمات تنفيذ من خبراء أودو الموثوق بهم في المملكة العربية السعودية."
+                "Searching for the Perfect ERP?" :
+                "تبحث عن نظام ERP المثالي؟"
               }
-            </p>
+            </h1>
+            <h2 className="text-xl md:text-2xl text-[#000000] font-black mb-8">
+              {language === 'en' ? 
+                "Experience the world's most powerful ERP system — now with Saudi Arabia's most trusted Odoo partner." :
+                "اختبر أقوى نظام ERP في العالم — الآن مع شريك أودو الأكثر موثوقية في المملكة العربية السعودية."
+              }
+            </h2>
             <div className="flex flex-wrap gap-4">
-              <Button asChild size="lg" className="rounded-full shadow-lg">
-                <Link href="/contact">{t('hero.button.consultation')}</Link>
+              <Button asChild size="lg" className="rounded-full shadow-lg bg-primary hover:bg-primary/90">
+                <Link href="/contact">
+                  {language === 'en' ? 
+                    "👉 Let's Transform Your Business with Odoo" :
+                    "👈 دعنا نحوّل عملك مع أودو"
+                  }
+                </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="rounded-full border-primary text-primary hover:bg-primary/5">
-                <Link href="/about">{t('hero.button.learn')}</Link>
+                <Link href="/about">
+                  {language === 'en' ? "Learn More" : "اعرف المزيد"}
+                </Link>
               </Button>
             </div>
           </div>
