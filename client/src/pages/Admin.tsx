@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { SEO } from "@/components/shared/SEO";
-import { Settings, Save, Eye } from "lucide-react";
+import { Settings, Save, Eye, Plus, Link, Trash2 } from "lucide-react";
 
 interface PageData {
   path: string;
@@ -12,6 +12,12 @@ interface PageData {
   seoTitle: string;
   seoDescription: string;
   keywords: string;
+}
+
+interface RedirectData {
+  from: string;
+  to: string;
+  type: number;
 }
 
 export default function Admin() {
@@ -54,6 +60,12 @@ export default function Admin() {
   ]);
 
   const [editingPage, setEditingPage] = useState<PageData | null>(null);
+  const [redirects, setRedirects] = useState<RedirectData[]>([
+    { from: "/old-jubail-page", to: "/odoo-consultation-in-jubail", type: 301 },
+    { from: "/services/old-consultation", to: "/services/odoo-consultation", type: 301 }
+  ]);
+  const [newRedirect, setNewRedirect] = useState<RedirectData>({ from: "", to: "", type: 301 });
+  const [showAddRedirect, setShowAddRedirect] = useState(false);
 
   const handleEdit = (page: PageData) => {
     setEditingPage({ ...page });
@@ -68,6 +80,18 @@ export default function Admin() {
 
   const handleCancel = () => {
     setEditingPage(null);
+  };
+
+  const handleAddRedirect = () => {
+    if (newRedirect.from && newRedirect.to) {
+      setRedirects([...redirects, { ...newRedirect }]);
+      setNewRedirect({ from: "", to: "", type: 301 });
+      setShowAddRedirect(false);
+    }
+  };
+
+  const handleDeleteRedirect = (index: number) => {
+    setRedirects(redirects.filter((_, i) => i !== index));
   };
 
   return (
@@ -134,6 +158,91 @@ export default function Admin() {
               </CardContent>
             </Card>
           ) : null}
+
+          {/* URL Redirects Section */}
+          <Card className="mb-8">
+            <CardHeader>
+              <div className="flex items-center justify-between">
+                <CardTitle className="flex items-center gap-2">
+                  <Link className="h-5 w-5" />
+                  URL Redirects
+                </CardTitle>
+                <Button 
+                  onClick={() => setShowAddRedirect(true)}
+                  className="flex items-center gap-2"
+                  size="sm"
+                >
+                  <Plus className="h-4 w-4" />
+                  Add Redirect
+                </Button>
+              </div>
+            </CardHeader>
+            <CardContent>
+              {showAddRedirect && (
+                <div className="bg-gray-50 p-4 rounded-lg mb-4">
+                  <h4 className="font-medium mb-3">Add New Redirect</h4>
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div>
+                      <label className="block text-sm font-medium mb-1">From URL</label>
+                      <Input
+                        placeholder="/old-url"
+                        value={newRedirect.from}
+                        onChange={(e) => setNewRedirect({...newRedirect, from: e.target.value})}
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-sm font-medium mb-1">To URL</label>
+                      <Input
+                        placeholder="/new-url"
+                        value={newRedirect.to}
+                        onChange={(e) => setNewRedirect({...newRedirect, to: e.target.value})}
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-sm font-medium mb-1">Type</label>
+                      <select 
+                        className="w-full p-2 border rounded-md"
+                        value={newRedirect.type}
+                        onChange={(e) => setNewRedirect({...newRedirect, type: parseInt(e.target.value)})}
+                      >
+                        <option value={301}>301 Permanent</option>
+                        <option value={302}>302 Temporary</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div className="flex gap-2 mt-4">
+                    <Button onClick={handleAddRedirect} size="sm">Add Redirect</Button>
+                    <Button variant="outline" onClick={() => setShowAddRedirect(false)} size="sm">Cancel</Button>
+                  </div>
+                </div>
+              )}
+              
+              <div className="space-y-3">
+                {redirects.map((redirect, index) => (
+                  <div key={index} className="flex items-center justify-between p-3 border rounded-lg">
+                    <div className="flex-1">
+                      <div className="flex items-center gap-2 text-sm">
+                        <span className="font-mono bg-gray-100 px-2 py-1 rounded">{redirect.from}</span>
+                        <span>→</span>
+                        <span className="font-mono bg-gray-100 px-2 py-1 rounded">{redirect.to}</span>
+                        <span className="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">
+                          {redirect.type}
+                        </span>
+                      </div>
+                    </div>
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      onClick={() => handleDeleteRedirect(index)}
+                      className="text-red-600 hover:text-red-700"
+                    >
+                      <Trash2 className="h-4 w-4" />
+                    </Button>
+                  </div>
+                ))}
+              </div>
+            </CardContent>
+          </Card>
 
           <div className="grid gap-6">
             <h2 className="text-2xl font-bold text-[#000000]">Website Pages</h2>
