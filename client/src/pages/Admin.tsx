@@ -119,6 +119,18 @@ export default function Admin() {
               </CardHeader>
               <CardContent className="space-y-6">
                 <div>
+                  <label className="block text-sm font-medium mb-2">Page URL</label>
+                  <Input
+                    value={editingPage.path}
+                    onChange={(e) => setEditingPage({...editingPage, path: e.target.value})}
+                    placeholder="Enter page URL (e.g., /services)"
+                  />
+                  <p className="text-sm text-gray-500 mt-1">
+                    Note: Changing the URL will require updating your routing configuration
+                  </p>
+                </div>
+                
+                <div>
                   <label className="block text-sm font-medium mb-2">SEO Title</label>
                   <Input
                     value={editingPage.seoTitle}
