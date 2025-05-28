@@ -103,54 +103,54 @@ export default function Manufacturing() {
   // Define features
   const features = [
     {
-      title: language === 'ar' ? "لوحة إدارة العمليات" : "Operations Management Dashboard",
+      title: language === 'ar' ? "لوحة إدارة العمليات" : "Operations Management Dashboard", 
       icon: <LayoutDashboard className="h-6 w-6 text-primary" />,
-      image: "attached_assets/image_1747667783322.png",
-      description: language === 'ar' ? "نظرة شاملة لجميع عمليات التصنيع" : "Comprehensive overview of all manufacturing operations",
+      image: "attached_assets/Odoo Manufacturing - Operations Management.png",
+      description: language === 'ar' ? "نظرة شاملة لجميع عمليات التصنيع مع تفاصيل قوائم المواد" : "Comprehensive overview of all manufacturing operations with Bill of Materials details",
       benefits: language === 'ar' ? [
         "رؤية في الوقت الحقيقي لحالة الإنتاج",
-        "لوحات تحكم مخصصة لمختلف الأدوار",
-        "تتبع مؤشرات الأداء الرئيسية",
-        "وصول سريع إلى جميع وحدات التصنيع"
+        "إدارة تفصيلية لقوائم المواد",
+        "تتبع مراكز العمل والمدة الزمنية",
+        "إدارة شاملة للعمليات والتعليمات"
       ] : [
         "Real-time visibility into production status",
-        "Custom dashboards for different roles",
-        "Track key performance indicators",
-        "Quick access to all manufacturing modules"
+        "Detailed Bill of Materials management",
+        "Track work centers and duration computation",
+        "Comprehensive operations and instructions management"
       ]
     },
     {
       title: language === 'ar' ? "مراكز العمل" : "Work Centers",
       icon: <Settings className="h-6 w-6 text-primary" />,
-      image: "attached_assets/image_1747667783322.png",
-      description: language === 'ar' ? "تعريف وإدارة موارد الإنتاج" : "Define and manage production resources",
+      image: "attached_assets/Odoo Manufacturing - Work Centers Configuration.png",
+      description: language === 'ar' ? "تعريف وإدارة موارد الإنتاج مع تكوين التكاليف والسعة" : "Define and manage production resources with cost and capacity configuration",
       benefits: language === 'ar' ? [
         "تكوين السعة وساعات العمل",
-        "تتبع الكفاءة والاستخدام",
-        "جدولة أنشطة الصيانة",
-        "إدارة تكاليف مركز العمل بدقة"
+        "تتبع التكلفة لكل ساعة",
+        "إدارة كفاءة الوقت وهداف OEE",
+        "مراكز عمل بديلة للمرونة"
       ] : [
         "Configure capacity and working hours",
-        "Track efficiency and utilization",
-        "Schedule maintenance activities",
-        "Manage work center costs precisely"
+        "Track cost per hour",
+        "Manage time efficiency and OEE targets",
+        "Alternative workcenters for flexibility"
       ]
     },
     {
       title: language === 'ar' ? "أوامر التصنيع" : "Manufacturing Orders",
       icon: <ClipboardCheck className="h-6 w-6 text-primary" />,
-      image: "attached_assets/image_1747667783322.png",
-      description: language === 'ar' ? "إدارة مبسطة لأوامر الإنتاج" : "Streamlined production order management",
+      image: "attached_assets/Odoo Manufacturing - Manufacturing Orders Overview.png",
+      description: language === 'ar' ? "إدارة مبسطة لأوامر الإنتاج مع تتبع المكونات والحالة" : "Streamlined production order management with component and status tracking",
       benefits: language === 'ar' ? [
         "إنشاء وجدولة أوامر التصنيع",
-        "تتبع تقدم الإنتاج في الوقت الحقيقي",
-        "حجز المكونات التلقائي",
-        "تحليل التباين وإعداد التقارير"
+        "تتبع تقدم الإنتاج والمكونات",
+        "حالات مختلفة (مؤكد، مسودة، متاح)",
+        "تتبع المصدر والكميات المطلوبة"
       ] : [
         "Create and schedule manufacturing orders",
-        "Track production progress in real-time",
-        "Automatic component reservation",
-        "Variance analysis and reporting"
+        "Track production progress and components",
+        "Multiple states (Confirmed, Draft, Available)",
+        "Track source and required quantities"
       ]
     },
     {
@@ -173,35 +173,35 @@ export default function Manufacturing() {
     {
       title: language === 'ar' ? "مخطط تحليل الإنتاج" : "Production Analysis Chart",
       icon: <LineChart className="h-6 w-6 text-primary" />,
-      image: "attached_assets/image_1747667783322.png",
-      description: language === 'ar' ? "تحليلات متقدمة لأداء التصنيع" : "Advanced analytics for manufacturing performance",
+      image: "attached_assets/Odoo Manufacturing - Production Analysis Chart.png",
+      description: language === 'ar' ? "تحليلات متقدمة لأداء التصنيع مع مخططات بيانية تفاعلية" : "Advanced analytics for manufacturing performance with interactive charts",
       benefits: language === 'ar' ? [
-        "تتبع كفاءة وإنتاجية الإنتاج",
-        "مقارنة الإنتاج المخطط مقابل الفعلي",
-        "تحديد الاختناقات والقيود",
-        "اتجاهات الأداء على مر الزمن"
+        "مخططات بيانية ملونة لتتبع الإنتاج",
+        "تحليل اتجاهات الإنتاج الزمنية",
+        "مقارنة أداء المنتجات المختلفة",
+        "تصدير البيانات للتحليل المتقدم"
       ] : [
-        "Track production efficiency and output",
-        "Compare planned vs actual production",
-        "Identify bottlenecks and constraints",
-        "Performance trends over time"
+        "Colorful charts for production tracking",
+        "Time-based production trend analysis",
+        "Compare performance across different products",
+        "Export data for advanced analysis"
       ]
     },
     {
       title: language === 'ar' ? "نظرة عامة على أوامر التالف" : "Scrap Orders Overview",
       icon: <Settings className="h-6 w-6 text-primary" />,
-      image: "attached_assets/image_1747667783322.png",
-      description: language === 'ar' ? "نظام شامل لإدارة التالف" : "Comprehensive scrap management system",
+      image: "attached_assets/Odoo Manufacturing - Scrap Orders Overview.png",
+      description: language === 'ar' ? "نظام شامل لإدارة التالف مع واجهة واضحة للتتبع" : "Comprehensive scrap management system with clear tracking interface",
       benefits: language === 'ar' ? [
-        "تتبع وتوثيق المواد التالفة",
-        "تحليل أسباب تكوّن التالف",
-        "تنفيذ الإجراءات التصحيحية",
-        "حساب تكاليف وتأثير التالف"
+        "واجهة بديهية لإدارة أوامر التالف",
+        "تتبع تفصيلي للمنتجات والكميات",
+        "إزالة تلقائية من المخزون",
+        "تقارير مخصصة لأغراض التحليل"
       ] : [
-        "Track and document scrap materials",
-        "Analyze causes of scrap generation",
-        "Implement corrective actions",
-        "Calculate scrap costs and impact"
+        "Intuitive interface for scrap order management",
+        "Detailed tracking of products and quantities",
+        "Automatic inventory removal",
+        "Custom reporting for analysis purposes"
       ]
     },
     {
