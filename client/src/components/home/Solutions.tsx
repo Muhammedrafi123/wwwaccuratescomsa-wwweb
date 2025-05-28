@@ -121,7 +121,24 @@ export default function Solutions() {
             <div className="p-6">
               <div className="mb-6 flex flex-col md:flex-row items-center">
                 <div className={`md:w-1/4 mb-6 md:mb-0 ${language === 'ar' ? 'md:order-2' : ''}`}>
-                  <AramcoAribaIcon className="w-full h-auto scale-150" />
+                  <div className="bg-gradient-to-br from-blue-50 to-green-50 p-6 rounded-xl border border-gray-200">
+                    <div className="flex flex-col items-center space-y-3">
+                      <div className="bg-blue-600 text-white px-3 py-2 rounded-lg text-sm font-bold">
+                        Odoo ERP
+                      </div>
+                      <div className="flex items-center">
+                        <div className="w-6 h-0.5 bg-primary"></div>
+                        <div className="mx-2 w-3 h-3 bg-primary rounded-full"></div>
+                        <div className="w-6 h-0.5 bg-primary"></div>
+                      </div>
+                      <div className="bg-green-600 text-white px-3 py-2 rounded-lg text-sm font-bold">
+                        SAP Ariba
+                      </div>
+                      <div className="text-xs text-center text-gray-600 font-medium mt-2">
+                        Seamless Integration
+                      </div>
+                    </div>
+                  </div>
                 </div>
                 <div className={`md:w-3/4 ${language === 'ar' ? 'md:pr-6 md:order-1 text-right' : 'md:pl-6'}`}>
                   <p className="text-neutral-800">
