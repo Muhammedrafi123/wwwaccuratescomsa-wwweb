@@ -2,6 +2,7 @@ import Hero from "@/components/home/Hero";
 import Services from "@/components/home/Services";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import Solutions from "@/components/home/Solutions";
+import ClientsSlider from "@/components/home/ClientsSlider";
 import Stats from "@/components/home/Stats";
 import Testimonials from "@/components/home/Testimonials";
 import CallToAction from "@/components/home/CallToAction";
@@ -32,6 +33,7 @@ export default function Home() {
         <Services />
         <WhyChooseUs />
         <Solutions />
+        <ClientsSlider />
         <Stats />
         <Testimonials />
         <CallToAction />

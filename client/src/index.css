@@ -149,3 +149,17 @@ html[dir="rtl"] .mr-3 {
 html[dir="rtl"] .mr-4 {
   margin-left: 1rem;
 }
+
+/* Horizontal Scrolling Animation */
+@keyframes scroll-horizontal {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll-horizontal {
+  animation: scroll-horizontal 20s linear infinite;
+}
