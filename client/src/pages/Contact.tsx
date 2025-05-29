@@ -174,7 +174,7 @@ export default function Contact() {
                       <h3 className="font-medium text-lg">
                         {language === 'ar' ? "اتصل بنا" : "Call Us"}
                       </h3>
-                      <a href="tel:+966536263303" className="text-neutral-700 hover:text-primary transition-colors">+966 53 626 3303</a>
+                      <a href="tel:+966536326303" className="text-neutral-700 hover:text-primary transition-colors">+966 53 632 6303</a>
                     </div>
                   </div>
                 </div>
@@ -347,7 +347,7 @@ export default function Contact() {
                   </div>
                   <div className="mt-4">
                     <a 
-                      href="https://wa.me/966536263303" 
+                      href="https://wa.me/966536326303" 
                       target="_blank" 
                       rel="noopener noreferrer" 
                       className="block w-full bg-green-500 hover:bg-green-600 text-white py-2 px-4 rounded-md text-center font-medium transition-colors"
@@ -370,7 +370,7 @@ export default function Contact() {
             </p>
             <div className="flex justify-center">
               <a 
-                href="tel:+966536263303" 
+                href="tel:+966536326303" 
                 className="bg-primary hover:bg-primary/90 text-white font-medium py-3 px-6 rounded-full inline-flex items-center mr-4 transition-colors"
               >
                 <Phone className="mr-2 h-5 w-5" /> Call Us Now
