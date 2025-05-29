@@ -13,9 +13,9 @@ export async function registerRoutes(app: Express): Promise<Server> {
     try {
       const { username, password } = req.body;
       
-      // Simple hardcoded credentials for admin (change these in production)
+      // Admin credentials
       const ADMIN_USERNAME = "admin";
-      const ADMIN_PASSWORD = "admin123";
+      const ADMIN_PASSWORD = "Acc#786";
       
       if (username === ADMIN_USERNAME && password === ADMIN_PASSWORD) {
         isAdminAuthenticated = true;
