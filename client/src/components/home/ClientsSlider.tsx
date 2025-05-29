@@ -33,9 +33,6 @@ export default function ClientsSlider() {
     },
   ];
 
-  // Duplicate the array for seamless infinite scroll
-  const duplicatedClients = [...clients, ...clients];
-
   return (
     <section className="py-16 bg-gray-50">
       <div className="container mx-auto px-4">
@@ -51,44 +48,23 @@ export default function ClientsSlider() {
           </p>
         </div>
 
-        {/* Horizontal Scrolling Container */}
-        <div className="relative overflow-hidden">
-          <div className="flex animate-scroll-horizontal">
-            {duplicatedClients.map((client, index) => (
-              <div
-                key={index}
-                className="flex-shrink-0 mx-8 w-48 h-24 flex items-center justify-center bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300"
-              >
-                <img
-                  src={client.logo}
-                  alt={`${client.name} logo`}
-                  className="h-16 max-w-40 object-contain filter grayscale hover:grayscale-0 transition-all duration-300"
+        {/* Static Client Grid */}
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
+          {clients.map((client, index) => (
+            <div
+              key={index}
+              className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300"
+            >
+              <div className="h-24 w-full flex items-center justify-center mb-4">
+                <img 
+                  src={client.logo} 
+                  alt={`${client.name} logo`} 
+                  className="h-20 object-contain"
                 />
               </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Stats Section */}
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-          <div className="flex flex-col items-center">
-            <div className="text-4xl font-bold text-primary mb-2">100+</div>
-            <div className="text-gray-600">
-              {language === 'ar' ? 'عميل راضٍ' : 'Happy Clients'}
+              <h3 className="font-bold text-center text-sm">{client.name}</h3>
             </div>
-          </div>
-          <div className="flex flex-col items-center">
-            <div className="text-4xl font-bold text-primary mb-2">12+</div>
-            <div className="text-gray-600">
-              {language === 'ar' ? 'سنة خبرة' : 'Years Experience'}
-            </div>
-          </div>
-          <div className="flex flex-col items-center">
-            <div className="text-4xl font-bold text-primary mb-2">6</div>
-            <div className="text-gray-600">
-              {language === 'ar' ? 'قطاعات مخدومة' : 'Industries Served'}
-            </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>
