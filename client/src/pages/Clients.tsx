@@ -357,55 +357,7 @@ export default function Clients() {
           </div>
         </section>
 
-        {/* Testimonials Section */}
-        <section className="py-12 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">What Our Clients Say</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="bg-white p-6 rounded-lg shadow-sm">
-                <div className="flex items-center mb-4">
-                  <div className="h-12 w-12 rounded-full bg-primary text-white flex items-center justify-center text-xl font-bold mr-4">ZE</div>
-                  <div>
-                    <h4 className="font-bold">Operations Director</h4>
-                    <p className="text-sm text-gray-600">Zamil Eastern Morris Cranes</p>
-                  </div>
-                </div>
-                <div className="text-yellow-400 flex mb-2">★★★★★</div>
-                <p className="text-gray-700">
-                  "Accurate Management Systems has revolutionized our operational efficiency with their Odoo implementation. Their understanding of manufacturing workflows is exceptional."
-                </p>
-              </div>
-              
-              <div className="bg-white p-6 rounded-lg shadow-sm">
-                <div className="flex items-center mb-4">
-                  <div className="h-12 w-12 rounded-full bg-primary text-white flex items-center justify-center text-xl font-bold mr-4">SC</div>
-                  <div>
-                    <h4 className="font-bold">Finance Manager</h4>
-                    <p className="text-sm text-gray-600">Saudi Cyprian Construction</p>
-                  </div>
-                </div>
-                <div className="text-yellow-400 flex mb-2">★★★★★</div>
-                <p className="text-gray-700">
-                  "The team at Accurate provided a seamless transition to Odoo ERP. Their continued support has been invaluable to our construction operations."
-                </p>
-              </div>
-              
-              <div className="bg-white p-6 rounded-lg shadow-sm">
-                <div className="flex items-center mb-4">
-                  <div className="h-12 w-12 rounded-full bg-primary text-white flex items-center justify-center text-xl font-bold mr-4">DI</div>
-                  <div>
-                    <h4 className="font-bold">IT Director</h4>
-                    <p className="text-sm text-gray-600">Dareen International</p>
-                  </div>
-                </div>
-                <div className="text-yellow-400 flex mb-2">★★★★★</div>
-                <p className="text-gray-700">
-                  "From initial consultation to implementation and support, Accurate has been a trusted partner in our digital transformation journey."
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
+
         
         {/* Trust Badges Section */}
         <section className="py-12 bg-white border-t border-b border-gray-200">
