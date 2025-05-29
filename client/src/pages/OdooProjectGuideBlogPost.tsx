@@ -207,7 +207,19 @@ export default function OdooProjectGuideBlogPost() {
                     <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <Linkedin className="w-4 h-4" />
                     </a>
-                    <a href="mailto:roshan@accurates.com.sa" className="text-gray-600 hover:text-primary">
+                    <a 
+                      href="mailto:roshan@accurates.com.sa" 
+                      className="text-gray-600 hover:text-primary"
+                      onClick={(e) => {
+                        console.log('Email link clicked');
+                        // Fallback: copy email to clipboard if mailto fails
+                        navigator.clipboard.writeText('roshan@accurates.com.sa').then(() => {
+                          console.log('Email copied to clipboard as fallback');
+                        }).catch(() => {
+                          console.log('Could not copy to clipboard');
+                        });
+                      }}
+                    >
                       <Mail className="w-4 h-4" />
                     </a>
                     <a href="https://wa.me/966536326303" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
