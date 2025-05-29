@@ -4,7 +4,9 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { SEO } from "@/components/shared/SEO";
-import { Settings, Save, Eye, Plus, Link, Trash2, Code } from "lucide-react";
+import { Settings, Save, Eye, Plus, Link, Trash2, Code, LogOut } from "lucide-react";
+import { useAuth } from "@/hooks/useAuth";
+import Login from "@/components/auth/Login";
 
 interface PageData {
   path: string;
@@ -21,6 +23,11 @@ interface RedirectData {
 }
 
 export default function Admin() {
+  const { isAuthenticated, login, logout } = useAuth();
+
+  if (!isAuthenticated) {
+    return <Login onLoginSuccess={login} />;
+  }
   const [pages] = useState<PageData[]>([
     // Main Pages
     { path: "/", title: "Home Page", seoTitle: "Odoo ERP Solutions Saudi Arabia | Accurate Management Systems", seoDescription: "Leading Odoo Silver Partner in Saudi Arabia offering ERP implementation, customization & support.", keywords: "Odoo Saudi Arabia, ERP implementation" },
@@ -222,9 +229,19 @@ export default function Admin() {
       <main className="min-h-screen bg-gray-50">
         <div className="container mx-auto px-4 py-8">
           <div className="mb-8">
-            <div className="flex items-center gap-3 mb-4">
-              <Settings className="h-8 w-8 text-primary" />
-              <h1 className="text-3xl font-bold text-[#000000]">Website Admin Panel</h1>
+            <div className="flex items-center justify-between mb-4">
+              <div className="flex items-center gap-3">
+                <Settings className="h-8 w-8 text-primary" />
+                <h1 className="text-3xl font-bold text-[#000000]">Website Admin Panel</h1>
+              </div>
+              <Button 
+                variant="outline" 
+                onClick={logout}
+                className="flex items-center gap-2"
+              >
+                <LogOut className="h-4 w-4" />
+                Logout
+              </Button>
             </div>
             <p className="text-gray-600">Manage your website pages and SEO settings</p>
           </div>
