@@ -2,6 +2,7 @@ import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
+import Testimonials from "@/components/home/Testimonials";
 
 // Import client logos
 import absoluteSolutionsLogo from "@assets/Absolute Solutions Co.png";
@@ -486,6 +487,22 @@ export default function Clients() {
         <section className="py-16 bg-primary text-white">
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl font-black text-white mb-6">Join Our Growing List of Clients</h2>
+            <p className="text-lg mb-8 max-w-3xl mx-auto">
+              Partner with Accurate Management Systems for your digital transformation journey and experience the same level of excellence that our clients across Saudi Arabia have come to trust.
+            </p>
+            <Button asChild variant="secondary" className="rounded-full" size="lg">
+              <Link href="/contact">Contact Us Today</Link>
+            </Button>
+          </div>
+        </section>
+
+        {/* Testimonials Section */}
+        <Testimonials />
+
+        {/* Call-to-Action Section */}
+        <section className="py-16 bg-primary text-white">
+          <div className="container mx-auto px-4 text-center">
+            <h2 className="text-3xl font-black mb-4">Ready to Join Our Success Stories?</h2>
             <p className="text-lg mb-8 max-w-3xl mx-auto">
               Partner with Accurate Management Systems for your digital transformation journey and experience the same level of excellence that our clients across Saudi Arabia have come to trust.
             </p>
