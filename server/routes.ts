@@ -5,6 +5,43 @@ import fs from "fs";
 import path from "path";
 
 export async function registerRoutes(app: Express): Promise<Server> {
+  // Simple session storage for admin authentication
+  let isAdminAuthenticated = false;
+
+  // Authentication endpoints
+  app.post("/api/auth/login", async (req, res) => {
+    try {
+      const { username, password } = req.body;
+      
+      // Simple hardcoded credentials for admin (change these in production)
+      const ADMIN_USERNAME = "admin";
+      const ADMIN_PASSWORD = "admin123";
+      
+      if (username === ADMIN_USERNAME && password === ADMIN_PASSWORD) {
+        isAdminAuthenticated = true;
+        return res.status(200).json({ message: "Login successful" });
+      } else {
+        return res.status(401).json({ message: "Invalid credentials" });
+      }
+    } catch (error) {
+      console.error("Login error:", error);
+      return res.status(500).json({ message: "Login failed" });
+    }
+  });
+
+  app.get("/api/auth/check", async (req, res) => {
+    if (isAdminAuthenticated) {
+      return res.status(200).json({ authenticated: true });
+    } else {
+      return res.status(401).json({ authenticated: false });
+    }
+  });
+
+  app.post("/api/auth/logout", async (req, res) => {
+    isAdminAuthenticated = false;
+    return res.status(200).json({ message: "Logged out successfully" });
+  });
+
   // Contact form submission endpoint
   app.post("/api/contact", async (req, res) => {
     try {
