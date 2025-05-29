@@ -357,8 +357,9 @@ export default function Clients() {
           </div>
         </section>
 
+        {/* Testimonials Section */}
+        <Testimonials />
 
-        
         {/* Trust Badges Section */}
         <section className="py-12 bg-white border-t border-b border-gray-200">
           <div className="container mx-auto px-4 text-center">
@@ -447,9 +448,6 @@ export default function Clients() {
             </Button>
           </div>
         </section>
-
-        {/* Testimonials Section */}
-        <Testimonials />
 
         {/* Call-to-Action Section */}
         <section className="py-16 bg-primary text-white">
