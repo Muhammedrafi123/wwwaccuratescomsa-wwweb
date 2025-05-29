@@ -12,7 +12,7 @@ export default function Stats() {
     },
     { 
       value: "120+", 
-      text: language === 'en' ? "Projects" : "مشاريع", 
+      text: language === 'en' ? "Successful Odoo Projects" : "مشاريع أودو ناجحة", 
       color: "text-secondary"
     },
     { 
