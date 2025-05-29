@@ -43,8 +43,8 @@ export default function About() {
               </h1>
               <p className={`text-lg mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
-                  ? "مرحبًا بك في أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد الذي يخدم الشركات في أكثر من 14 منطقة في المملكة العربية السعودية. مع أكثر من 12 عامًا من خبرة أودو ERP المتخصصة، نجحنا في تنفيذ أكثر من 100 حل أودو للشركات السعودية من جميع الأحجام."
-                  : "Welcome to Accurate Management System, a Certified Odoo Silver Partner serving businesses across 14+ regions in Saudi Arabia. With over 12 years of specialized Odoo ERP experience, we've successfully implemented 100+ Odoo solutions for Saudi businesses of all sizes."
+                  ? "مرحبًا بك في أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد الذي يخدم الشركات في أكثر من 14 منطقة في المملكة العربية السعودية. مع أكثر من 12 عامًا من خبرة أودو ERP المتخصصة، نجحنا في تنفيذ أكثر من 120 حل أودو للشركات السعودية من جميع الأحجام."
+                  : "Welcome to Accurate Management System, a Certified Odoo Silver Partner serving businesses across 14+ regions in Saudi Arabia. With over 12 years of specialized Odoo ERP experience, we've successfully implemented 120+ Odoo solutions for Saudi businesses of all sizes."
                 }
               </p>
               <div className="flex justify-center my-6">
@@ -214,7 +214,7 @@ export default function About() {
                 </div>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <div className="text-4xl font-black text-primary mb-2">100+</div>
+                <div className="text-4xl font-black text-primary mb-2">120+</div>
                 <div className="text-sm text-gray-600">
                   {language === 'ar' ? "مشاريع أودو ناجحة" : "Successful Odoo Projects"}
                 </div>
