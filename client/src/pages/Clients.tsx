@@ -413,21 +413,21 @@ export default function Clients() {
               </div>
               
               <div className="bg-white p-6 rounded-lg shadow-sm">
-                <h3 className="text-lg font-bold mb-2">What industries does Accurate specialize in?</h3>
+                <h3 className="text-lg font-black text-[#000000] mb-2">What industries does Accurate specialize in?</h3>
                 <p className="text-gray-700">
                   While we serve clients across various sectors, we have deep expertise in construction, manufacturing, retail, contracting, rental, and transportation industries with specialized Odoo configurations for each sector.
                 </p>
               </div>
               
               <div className="bg-white p-6 rounded-lg shadow-sm">
-                <h3 className="text-lg font-bold mb-2">Do you provide support after implementation?</h3>
+                <h3 className="text-lg font-black text-[#000000] mb-2">Do you provide support after implementation?</h3>
                 <p className="text-gray-700">
                   Absolutely. We offer comprehensive post-implementation support and maintenance services. Our support team is available 24/7 in both Arabic and English to assist with any issues that may arise.
                 </p>
               </div>
               
               <div className="bg-white p-6 rounded-lg shadow-sm">
-                <h3 className="text-lg font-bold mb-2">How long does a typical implementation take?</h3>
+                <h3 className="text-lg font-black text-[#000000] mb-2">How long does a typical implementation take?</h3>
                 <p className="text-gray-700">
                   Implementation timelines vary based on the complexity of your business needs. Simple implementations can be completed in 4-6 weeks, while more complex enterprise deployments may take 3-6 months. We provide detailed timelines during our consultation process.
                 </p>
