@@ -58,6 +58,7 @@ import Locations from "@/pages/Locations";
 import Admin from "@/pages/Admin";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import ScrollToTop from "@/components/ScrollToTop";
 
@@ -178,6 +179,7 @@ function Router() {
         </Switch>
       </div>
       <Footer />
+      <WhatsAppFloat />
     </div>
   );
 }
