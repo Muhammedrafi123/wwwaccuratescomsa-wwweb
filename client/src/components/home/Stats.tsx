@@ -11,8 +11,8 @@ export default function Stats() {
       color: "text-primary"
     },
     { 
-      value: "100+", 
-      text: language === 'en' ? "Odoo Implementations" : "تطبيقات أودو", 
+      value: "120+", 
+      text: language === 'en' ? "Projects" : "مشاريع", 
       color: "text-secondary"
     },
     { 
