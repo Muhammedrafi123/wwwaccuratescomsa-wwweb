@@ -15,7 +15,7 @@ export default function WhatsAppFloat() {
     <div className="fixed bottom-6 right-6 z-50">
       <button
         onClick={handleWhatsAppClick}
-        className="bg-[#25D366] hover:bg-[#25D366]/90 text-white p-4 rounded-full shadow-lg transition-all duration-300 hover:scale-110 animate-pulse"
+        className="bg-[#25D366] hover:bg-[#25D366]/90 text-white p-4 rounded-full shadow-lg transition-all duration-300 hover:scale-110"
         aria-label={language === 'ar' ? "تواصل عبر واتساب" : "Contact via WhatsApp"}
       >
         <svg 
