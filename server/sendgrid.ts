@@ -9,6 +9,7 @@ mailService.setApiKey(process.env.SENDGRID_API_KEY);
 
 interface EmailParams {
   to: string;
+  cc?: string[];
   from: string;
   subject: string;
   text: string;
@@ -17,13 +18,19 @@ interface EmailParams {
 
 export async function sendEmail(params: EmailParams): Promise<boolean> {
   try {
-    await mailService.send({
+    const emailData: any = {
       to: params.to,
       from: params.from,
       subject: params.subject,
       text: params.text,
       html: params.html,
-    });
+    };
+    
+    if (params.cc && params.cc.length > 0) {
+      emailData.cc = params.cc;
+    }
+    
+    await mailService.send(emailData);
     return true;
   } catch (error) {
     console.error('SendGrid email error:', error);
@@ -93,6 +100,7 @@ accurates.com.sa | +966536326303
 
   return await sendEmail({
     to: 'info@accurates.com.sa',
+    cc: ['roshan@accurates.com.sa'],
     from: 'noreply@accurates.com.sa',
     subject: `New Contact Form Submission from ${name}`,
     text: emailText,
