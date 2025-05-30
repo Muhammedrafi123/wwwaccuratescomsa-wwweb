@@ -5,16 +5,16 @@
 
   <!-- Home Page -->
   <url>
-    <loc>https://www.accurate.com.sa/</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <!-- Alternate language versions -->
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/?lang=ar"/>
     <!-- Important images on homepage -->
     <image:image>
-      <image:loc>https://www.accurate.com.sa/assets/logo.png</image:loc>
+      <image:loc>https://accurates.com.sa/assets/logo.png</image:loc>
       <image:title>Accurate Management System Logo</image:title>
       <image:caption>Certified Odoo Silver Partner in Saudi Arabia</image:caption>
     </image:image>
@@ -22,102 +22,102 @@
 
   <!-- Main Pages -->
   <url>
-    <loc>https://www.accurate.com.sa/about</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/about</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/about"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/about?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/about?lang=ar"/>
   </url>
   
   <url>
-    <loc>https://www.accurate.com.sa/services</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/services</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/services"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/services?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/services"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/services?lang=ar"/>
   </url>
   
   <url>
-    <loc>https://www.accurate.com.sa/solutions</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/solutions</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/solutions"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/solutions?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/solutions"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/solutions?lang=ar"/>
   </url>
   
   <url>
-    <loc>https://www.accurate.com.sa/clients</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/clients</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/clients"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/clients?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/clients"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/clients?lang=ar"/>
   </url>
   
   <url>
-    <loc>https://www.accurate.com.sa/contact</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/contact</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/contact"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/contact?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/contact?lang=ar"/>
   </url>
   
   <url>
-    <loc>https://www.accurate.com.sa/blog</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/blog</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/blog"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/blog?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/blog"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/blog?lang=ar"/>
   </url>
   
   <url>
-    <loc>https://www.accurate.com.sa/locations</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/locations</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/locations"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/locations?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/locations"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/locations?lang=ar"/>
   </url>
   
   <url>
-    <loc>https://www.accurate.com.sa/implementations</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/implementations</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/implementations"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/implementations?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/implementations"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/implementations?lang=ar"/>
   </url>
 
   <!-- Solution Pages -->
   <url>
-    <loc>https://www.accurate.com.sa/solutions/manufacturing</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/solutions/manufacturing</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/solutions/manufacturing"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/solutions/manufacturing?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/solutions/manufacturing"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/solutions/manufacturing?lang=ar"/>
   </url>
   
   <url>
-    <loc>https://www.accurate.com.sa/solutions/aramco-ariba-integration</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/solutions/aramco-ariba-integration</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/solutions/aramco-ariba-integration"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/solutions/aramco-ariba-integration?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/solutions/aramco-ariba-integration"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/solutions/aramco-ariba-integration?lang=ar"/>
   </url>
   
   <url>
-    <loc>https://www.accurate.com.sa/solutions/zatca-e-invoicing</loc>
-    <lastmod>2023-05-18</lastmod>
+    <loc>https://accurates.com.sa/solutions/zatca-e-invoicing</loc>
+    <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.accurate.com.sa/solutions/zatca-e-invoicing"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.accurate.com.sa/solutions/zatca-e-invoicing?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/solutions/zatca-e-invoicing"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/solutions/zatca-e-invoicing?lang=ar"/>
   </url>
 </urlset>
