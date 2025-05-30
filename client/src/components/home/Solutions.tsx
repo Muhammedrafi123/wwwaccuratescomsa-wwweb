@@ -92,7 +92,7 @@ export default function Solutions() {
                 </li>
               </ul>
               <div className={`mt-6 ${language === 'ar' ? 'text-right' : ''}`}>
-                <Link href="/solutions/zatca-e-invoicing" className={`text-primary font-medium flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                <Link href={language === 'ar' ? "/ar/services/zatca-e-invoicing" : "/services/zatca-e-invoicing"} className={`text-primary font-medium flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
                   {language === 'en' ? "Learn More" : "اعرف المزيد"}
                   <svg xmlns="http://www.w3.org/2000/svg" 
                     className={`h-5 w-5 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} 
@@ -219,7 +219,7 @@ export default function Solutions() {
               </div>
               
               <div className={`mt-6 ${language === 'ar' ? 'text-right' : ''}`}>
-                <Link href="/solutions/aramco-ariba-integration" className={`text-secondary font-medium flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                <Link href={language === 'ar' ? "/ar/services/aramco-ariba-integration" : "/services/aramco-ariba-integration"} className={`text-secondary font-medium flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
                   {language === 'en' ? "Learn More" : "اعرف المزيد"}
                   <svg xmlns="http://www.w3.org/2000/svg" 
                     className={`h-5 w-5 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} 
