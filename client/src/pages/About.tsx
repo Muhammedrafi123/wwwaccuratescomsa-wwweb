@@ -210,7 +210,7 @@ export default function About() {
               <div className="bg-white p-6 rounded-xl shadow-md">
                 <div className="text-4xl font-black text-primary mb-2">12+</div>
                 <div className="text-sm text-gray-600">
-                  {language === 'ar' ? "سنوات من خبرة أودو" : "Years of Odoo Experience"}
+                  {language === 'ar' ? "سنوات من الخبرة" : "Years of Experience"}
                 </div>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
@@ -222,7 +222,7 @@ export default function About() {
               <div className="bg-white p-6 rounded-xl shadow-md">
                 <div className="text-4xl font-black text-primary mb-2">15+</div>
                 <div className="text-sm text-gray-600">
-                  {language === 'ar' ? "خبراء أودو معتمدين" : "Certified Odoo Experts"}
+                  {language === 'ar' ? "محترف داخلي" : "In-house Professionals"}
                 </div>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
