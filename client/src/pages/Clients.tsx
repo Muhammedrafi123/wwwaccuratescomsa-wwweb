@@ -177,7 +177,7 @@ export default function Clients() {
     chemical: [
       { 
         name: "Bechems Group - Bevil, Chembo, Mondo, Spechim", 
-        location: "Saudi Arabia",
+        location: "Belgium",
         logo: bechemsGroupLogo
       }
     ]
