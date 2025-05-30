@@ -1,6 +1,7 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
+import { sendContactFormEmail, sendAutoReply } from "./sendgrid";
 import fs from "fs";
 import path from "path";
 
@@ -45,33 +46,41 @@ export async function registerRoutes(app: Express): Promise<Server> {
   // Contact form submission endpoint
   app.post("/api/contact", async (req, res) => {
     try {
-      const { name, email, phone, company, message } = req.body;
+      const { name, email, phone, company, service, message } = req.body;
       
       // Validate required fields
-      if (!name || !email || !phone || !message) {
+      if (!name || !email || !message) {
         return res.status(400).json({ 
-          message: "Missing required fields. Please provide name, email, phone and message." 
+          message: "Missing required fields. Please provide name, email and message." 
         });
       }
       
-      // In a production environment, this would:
-      // 1. Store the contact submission in a database
-      // 2. Send an email notification to the admin
-      // 3. Send a confirmation email to the user
-      
-      // For now, we'll just log the submission and return success
-      console.log("Contact form submission received:", {
+      // Send email to admin
+      const adminEmailSent = await sendContactFormEmail({
         name,
         email,
         phone,
-        company: company || "Not provided",
-        message,
-        timestamp: new Date().toISOString()
+        company,
+        service,
+        message
       });
       
-      return res.status(200).json({ 
-        message: "Thank you for contacting us. We'll get back to you soon!" 
-      });
+      // Send auto-reply to customer
+      const autoReplySent = await sendAutoReply(email, name);
+      
+      if (adminEmailSent && autoReplySent) {
+        return res.status(200).json({ 
+          message: "Thank you for your message. We'll get back to you within 24 hours." 
+        });
+      } else if (adminEmailSent) {
+        return res.status(200).json({ 
+          message: "Your message has been received. We'll get back to you soon." 
+        });
+      } else {
+        return res.status(500).json({ 
+          message: "There was an issue sending your message. Please try again or contact us directly." 
+        });
+      }
     } catch (error) {
       console.error("Error processing contact form:", error);
       return res.status(500).json({ 
