@@ -136,7 +136,7 @@ export default function Footer() {
               </li>
               <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <Phone className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                <span className="text-neutral-300">+966 53 632 6303</span>
+                <span className="text-neutral-300" dir="ltr">+966 53 632 6303</span>
               </li>
             </ul>
           </div>

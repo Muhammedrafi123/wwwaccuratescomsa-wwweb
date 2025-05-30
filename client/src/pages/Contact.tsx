@@ -174,8 +174,8 @@ export default function Contact() {
                       <h3 className="font-medium text-lg">
                         {language === 'ar' ? "اتصل بنا" : "Call Us"}
                       </h3>
-                      <a href="tel:+966536326303" className="text-neutral-700 hover:text-primary transition-colors">
-                        {language === 'ar' ? "+٩٦٦ ٥٣ ٦٣٢ ٦٣٠٣" : "+966 53 632 6303"}
+                      <a href="tel:+966536326303" className="text-neutral-700 hover:text-primary transition-colors" dir="ltr">
+                        +966 53 632 6303
                       </a>
                     </div>
                   </div>
