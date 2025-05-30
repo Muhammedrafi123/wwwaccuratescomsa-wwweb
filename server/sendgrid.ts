@@ -101,7 +101,7 @@ accurates.com.sa | +966536326303
   return await sendEmail({
     to: 'info@accurates.com.sa',
     cc: ['roshan@accurates.com.sa'],
-    from: 'noreply@accurates.com.sa',
+    from: 'info@accurates.com.sa',
     subject: `New Contact Form Submission from ${name}`,
     text: emailText,
     html: emailHtml,
@@ -177,7 +177,7 @@ This is an automated response. Please do not reply to this email.
 
   return await sendEmail({
     to: customerEmail,
-    from: 'noreply@accurates.com.sa',
+    from: 'info@accurates.com.sa',
     subject: 'Thank you for contacting Accurate Management System',
     text: emailText,
     html: emailHtml,
