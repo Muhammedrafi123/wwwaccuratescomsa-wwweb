@@ -1,4 +1,4 @@
-import { users, pages, redirects, type User, type InsertUser, type Page, type InsertPage, type Redirect, type InsertRedirect } from "@shared/schema";
+import { users, pages, redirects, contactSubmissions, type User, type InsertUser, type Page, type InsertPage, type Redirect, type InsertRedirect, type ContactSubmission, type InsertContactSubmission } from "@shared/schema";
 import { db } from "./db";
 import { eq, desc } from "drizzle-orm";
 
@@ -21,6 +21,10 @@ export interface IStorage {
   createRedirect(redirect: InsertRedirect): Promise<Redirect>;
   updateRedirect(id: number, redirect: Partial<InsertRedirect>): Promise<Redirect>;
   deleteRedirect(id: number): Promise<void>;
+  
+  // Contact submission operations
+  createContactSubmission(submission: InsertContactSubmission): Promise<ContactSubmission>;
+  getAllContactSubmissions(): Promise<ContactSubmission[]>;
 }
 
 export class DatabaseStorage implements IStorage {
@@ -109,6 +113,19 @@ export class DatabaseStorage implements IStorage {
 
   async deleteRedirect(id: number): Promise<void> {
     await db.delete(redirects).where(eq(redirects.id, id));
+  }
+
+  // Contact submission operations
+  async createContactSubmission(insertSubmission: InsertContactSubmission): Promise<ContactSubmission> {
+    const [submission] = await db
+      .insert(contactSubmissions)
+      .values(insertSubmission)
+      .returning();
+    return submission;
+  }
+
+  async getAllContactSubmissions(): Promise<ContactSubmission[]> {
+    return await db.select().from(contactSubmissions).orderBy(desc(contactSubmissions.createdAt));
   }
 }
 

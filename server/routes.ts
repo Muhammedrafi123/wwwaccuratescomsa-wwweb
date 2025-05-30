@@ -55,32 +55,34 @@ export async function registerRoutes(app: Express): Promise<Server> {
         });
       }
       
-      // Send email to admin
-      const adminEmailSent = await sendContactFormEmail({
+      // Store contact submission in database
+      await storage.createContactSubmission({
         name,
         email,
-        phone,
-        company,
-        service,
+        phone: phone || null,
+        company: company || null,
+        service: service || null,
         message
       });
       
-      // Send auto-reply to customer
-      const autoReplySent = await sendAutoReply(email, name);
-      
-      if (adminEmailSent && autoReplySent) {
-        return res.status(200).json({ 
-          message: "Thank you for your message. We'll get back to you within 24 hours." 
+      // Try to send email notification (optional - won't fail if email service is down)
+      try {
+        await sendContactFormEmail({
+          name,
+          email,
+          phone,
+          company,
+          service,
+          message
         });
-      } else if (adminEmailSent) {
-        return res.status(200).json({ 
-          message: "Your message has been received. We'll get back to you soon." 
-        });
-      } else {
-        return res.status(500).json({ 
-          message: "There was an issue sending your message. Please try again or contact us directly." 
-        });
+        await sendAutoReply(email, name);
+      } catch (emailError) {
+        console.log("Email notification failed, but contact saved to database:", emailError);
       }
+      
+      return res.status(200).json({ 
+        message: "Thank you for your message. We have received your inquiry and will get back to you within 24 hours." 
+      });
     } catch (error) {
       console.error("Error processing contact form:", error);
       return res.status(500).json({ 
