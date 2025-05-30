@@ -7,7 +7,7 @@ export default function Stats() {
   const stats = [
     { 
       value: "12+", 
-      text: language === 'en' ? "Years as Odoo Partner" : "سنوات كشريك أودو", 
+      text: language === 'en' ? "Years of Experience" : "سنوات من الخبرة", 
       color: "text-primary"
     },
     { 
@@ -22,7 +22,7 @@ export default function Stats() {
     },
     { 
       value: "15+", 
-      text: language === 'en' ? "Certified Odoo Experts" : "خبير أودو معتمد", 
+      text: language === 'en' ? "In-house Professionals" : "محترف داخلي", 
       color: "text-accent"
     },
   ];
