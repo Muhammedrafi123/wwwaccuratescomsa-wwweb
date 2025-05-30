@@ -43,6 +43,25 @@ export async function registerRoutes(app: Express): Promise<Server> {
     return res.status(200).json({ message: "Logged out successfully" });
   });
 
+  // Admin middleware
+  const adminAuth = (req: any, res: any, next: any) => {
+    if (!isAdminAuthenticated) {
+      return res.status(401).json({ message: "Unauthorized" });
+    }
+    next();
+  };
+
+  // Admin route to view contact submissions
+  app.get("/api/admin/contacts", adminAuth, async (req, res) => {
+    try {
+      const submissions = await storage.getAllContactSubmissions();
+      res.json(submissions);
+    } catch (error) {
+      console.error("Error fetching contact submissions:", error);
+      res.status(500).json({ message: "Failed to fetch contact submissions" });
+    }
+  });
+
   // Contact form submission endpoint
   app.post("/api/contact", async (req, res) => {
     try {
@@ -56,13 +75,20 @@ export async function registerRoutes(app: Express): Promise<Server> {
       }
       
       // Store contact submission in database
-      await storage.createContactSubmission({
+      const submission = await storage.createContactSubmission({
         name,
         email,
         phone: phone || null,
         company: company || null,
         service: service || null,
         message
+      });
+      
+      console.log("Contact submission saved to database:", {
+        id: submission.id,
+        name: submission.name,
+        email: submission.email,
+        timestamp: submission.createdAt
       });
       
       // Try to send email notification (optional - won't fail if email service is down)
@@ -76,8 +102,9 @@ export async function registerRoutes(app: Express): Promise<Server> {
           message
         });
         await sendAutoReply(email, name);
+        console.log("Email notifications sent successfully");
       } catch (emailError) {
-        console.log("Email notification failed, but contact saved to database:", emailError);
+        console.log("Email notification failed, but contact saved to database. Email service may need configuration.");
       }
       
       return res.status(200).json({ 
