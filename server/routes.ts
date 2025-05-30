@@ -74,7 +74,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
         });
       }
       
-      // Store contact submission in database
+      // Store contact submission in database FIRST (always succeeds)
       const submission = await storage.createContactSubmission({
         name,
         email,
@@ -91,7 +91,8 @@ export async function registerRoutes(app: Express): Promise<Server> {
         timestamp: submission.createdAt
       });
       
-      // Try to send email notification (optional - won't fail if email service is down)
+      // Try to send email notification (optional - contact is already saved)
+      let emailSent = false;
       try {
         await sendContactFormEmail({
           name,
@@ -102,14 +103,18 @@ export async function registerRoutes(app: Express): Promise<Server> {
           message
         });
         await sendAutoReply(email, name);
+        emailSent = true;
         console.log("Email notifications sent successfully");
       } catch (emailError) {
-        console.log("Email notification failed, but contact saved to database. Email service may need configuration.");
+        console.log("Email notification failed, but contact saved to database. Email service needs proper API key.");
       }
       
+      // Always return success since contact is saved to database
       return res.status(200).json({ 
-        message: "Thank you for your message. We have received your inquiry and will get back to you within 24 hours." 
+        message: "Thank you for your message. We have received your inquiry and will get back to you within 24 hours.",
+        emailSent
       });
+      
     } catch (error) {
       console.error("Error processing contact form:", error);
       return res.status(500).json({ 
