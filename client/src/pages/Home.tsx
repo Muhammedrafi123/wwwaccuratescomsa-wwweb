@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <>
       <SEO 
-        title="Certified Odoo Silver Partner Saudi Arabia | 120+ Successful Projects | Accurate Management"
+        title="Accurates | Odoo ERP Saudi Arabia Official Partner, Dammam"
         description="Leading Odoo Silver Partner in Saudi Arabia with 12+ years experience. 120+ successful implementations across 14+ regions. ZATCA-compliant e-invoicing solutions for all business sizes."
         keywords={[
           "Odoo Partner Saudi Arabia", 
