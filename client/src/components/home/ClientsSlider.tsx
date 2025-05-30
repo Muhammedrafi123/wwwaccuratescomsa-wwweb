@@ -7,6 +7,8 @@ import zamilPromechLogo from "@assets/ZAMIL PROMECH.png";
 import gulfConsolidatedLogo from "@assets/Gulf Consolidated.png";
 import petrogistixLogo from "@assets/Petrogistix.png";
 
+const bechemsGroupLogo = "/bechems-group-logo.png";
+
 export default function ClientsSlider() {
   const { t, language } = useLanguage();
 
@@ -30,6 +32,10 @@ export default function ClientsSlider() {
     {
       name: "Petrogistix LLC",
       logo: petrogistixLogo,
+    },
+    {
+      name: "Bechems Group",
+      logo: bechemsGroupLogo,
     },
   ];
 

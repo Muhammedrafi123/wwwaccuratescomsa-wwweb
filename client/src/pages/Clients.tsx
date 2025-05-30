@@ -30,6 +30,7 @@ import technicalTradeLogo from "@assets/TECHNICAL TRADE COMPANY FOR TRADING.png"
 import transformLineLogo from "@assets/Transform Line Trading Est..png";
 import zamilEasternLogo from "@assets/Zamil Eastern Morris Cranes.png";
 import zamilPromechLogo from "@assets/ZAMIL PROMECH.png";
+const bechemsGroupLogo = "/bechems-group-logo.png";
 
 export default function Clients() {
   const { t } = useLanguage();
@@ -171,6 +172,13 @@ export default function Clients() {
         name: "Delmas Apparels (Pvt.) Ltd.", 
         location: "Riyadh",
         logo: delmasApparelsLogo
+      }
+    ],
+    chemical: [
+      { 
+        name: "Bechems Group - Bevil, Chembo, Mondo, Spechim", 
+        location: "Saudi Arabia",
+        logo: bechemsGroupLogo
       }
     ]
   };
@@ -341,6 +349,28 @@ export default function Clients() {
             <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">TRANSPORTATION</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.transportation.map((client, index) => (
+                <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                  <div className="h-24 w-full flex items-center justify-center mb-4">
+                    <img 
+                      src={client.logo} 
+                      alt={`${client.name} logo`} 
+                      className="h-20 object-contain"
+                    />
+                  </div>
+                  <h3 className="font-bold text-center">{client.name}</h3>
+                  <p className="text-sm text-gray-500 text-center">{client.location}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Chemical Clients */}
+        <section className="py-12 border-b border-gray-200">
+          <div className="container mx-auto px-4">
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">CHEMICAL</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {clientsByCategory.chemical.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
                   <div className="h-24 w-full flex items-center justify-center mb-4">
                     <img 
