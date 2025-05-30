@@ -174,7 +174,9 @@ export default function Contact() {
                       <h3 className="font-medium text-lg">
                         {language === 'ar' ? "اتصل بنا" : "Call Us"}
                       </h3>
-                      <a href="tel:+966536326303" className="text-neutral-700 hover:text-primary transition-colors">+966 53 632 6303</a>
+                      <a href="tel:+966536326303" className="text-neutral-700 hover:text-primary transition-colors">
+                        {language === 'ar' ? "+٩٦٦ ٥٣ ٦٣٢ ٦٣٠٣" : "+966 53 632 6303"}
+                      </a>
                     </div>
                   </div>
                 </div>
@@ -339,9 +341,14 @@ export default function Contact() {
                       </svg>
                     </div>
                     <div>
-                      <h3 className="font-bold text-lg text-green-800">Need immediate assistance?</h3>
+                      <h3 className="font-bold text-lg text-green-800">
+                        {language === 'ar' ? "تحتاج مساعدة فورية؟" : "Need immediate assistance?"}
+                      </h3>
                       <p className="text-green-700">
-                        Contact us directly on WhatsApp for quick responses to your Odoo inquiries.
+                        {language === 'ar' 
+                          ? "تواصل معنا مباشرة عبر واتساب للحصول على ردود سريعة لاستفساراتك حول أودو."
+                          : "Contact us directly on WhatsApp for quick responses to your Odoo inquiries."
+                        }
                       </p>
                     </div>
                   </div>
@@ -352,7 +359,7 @@ export default function Contact() {
                       rel="noopener noreferrer" 
                       className="block w-full bg-green-500 hover:bg-green-600 text-white py-2 px-4 rounded-md text-center font-medium transition-colors"
                     >
-                      Chat with Us on WhatsApp
+                      {language === 'ar' ? "تحدث معنا على واتساب" : "Chat with Us on WhatsApp"}
                     </a>
                   </div>
                 </div>
@@ -363,17 +370,23 @@ export default function Contact() {
         
         {/* Call to Action */}
         <section className="py-12 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
-          <div className="container mx-auto px-4 text-center max-w-3xl">
-            <h2 className="text-3xl font-black text-[#000000] mb-4">Let's Transform Your Business With Odoo</h2>
+          <div className={`container mx-auto px-4 text-center max-w-3xl ${language === 'ar' ? 'text-right' : ''}`}>
+            <h2 className="text-3xl font-black text-[#000000] mb-4">
+              {language === 'ar' ? "لنحول عملك باستخدام أودو" : "Let's Transform Your Business With Odoo"}
+            </h2>
             <p className="text-lg text-gray-700 mb-6">
-              Our team of Odoo specialists in Saudi Arabia is ready to help you implement, customize, and optimize your Odoo ERP system for maximum business value.
+              {language === 'ar' 
+                ? "فريق متخصصي أودو لدينا في المملكة العربية السعودية جاهز لمساعدتك في تنفيذ وتخصيص وتحسين نظام أودو ERP الخاص بك لتحقيق أقصى قيمة تجارية."
+                : "Our team of Odoo specialists in Saudi Arabia is ready to help you implement, customize, and optimize your Odoo ERP system for maximum business value."
+              }
             </p>
             <div className="flex justify-center">
               <a 
                 href="tel:+966536326303" 
-                className="bg-primary hover:bg-primary/90 text-white font-medium py-3 px-6 rounded-full inline-flex items-center mr-4 transition-colors"
+                className={`bg-primary hover:bg-primary/90 text-white font-medium py-3 px-6 rounded-full inline-flex items-center mr-4 transition-colors ${language === 'ar' ? 'flex-row-reverse' : ''}`}
               >
-                <Phone className="mr-2 h-5 w-5" /> Call Us Now
+                <Phone className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                {language === 'ar' ? "اتصل بنا الآن" : "Call Us Now"}
               </a>
             </div>
           </div>
