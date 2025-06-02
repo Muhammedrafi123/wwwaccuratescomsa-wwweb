@@ -2,6 +2,7 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { sendContactFormEmail, sendAutoReply } from "./gmail";
+import { generateSitemap } from "./sitemap";
 import fs from "fs";
 import path from "path";
 
@@ -50,6 +51,39 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
     next();
   };
+
+  // Sitemap.xml for SEO optimization
+  app.get('/sitemap.xml', (req, res) => {
+    res.set('Content-Type', 'application/xml');
+    res.send(generateSitemap());
+  });
+
+  // Robots.txt for search engine crawling instructions
+  app.get('/robots.txt', (req, res) => {
+    res.set('Content-Type', 'text/plain');
+    res.send(`User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://accurates.com.sa/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Disallow admin areas
+Disallow: /admin
+Disallow: /api/
+
+# Allow important pages
+Allow: /
+Allow: /about
+Allow: /services
+Allow: /solutions
+Allow: /contact
+Allow: /clients
+Allow: /blog
+Allow: /ar/`);
+  });
 
   // Admin route to view contact submissions
   app.get("/api/admin/contacts", async (req, res) => {
