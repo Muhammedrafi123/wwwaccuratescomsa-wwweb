@@ -38,6 +38,12 @@ app.use((req, res, next) => {
 });
 
 (async () => {
+  // Google Search Console verification file (must be before Vite setup)
+  app.get("/google70c30ca0cfae315a.html", (req, res) => {
+    res.setHeader('Content-Type', 'text/html');
+    res.send('google-site-verification: google70c30ca0cfae315a.html');
+  });
+
   // Update sitemap dates on server startup
   await updateSitemapDates();
   
