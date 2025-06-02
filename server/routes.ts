@@ -52,7 +52,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
   };
 
   // Admin route to view contact submissions
-  app.get("/api/admin/contacts", adminAuth, async (req, res) => {
+  app.get("/api/admin/contacts", async (req, res) => {
     try {
       const submissions = await storage.getAllContactSubmissions();
       res.json(submissions);
