@@ -115,6 +115,7 @@ function Router() {
           <Route path="/odoo-implementation-in-dharan" component={OdooImplementationDharan} />
           <Route path="/odoo-implementation-in-dammam" component={OdooImplementationDammam} />
           <Route path="/contact" component={Contact} />
+          <Route path="/admin" component={Admin} />
           <Route path="/blog" component={Blog} />
           <Route path="/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
           <Route path="/blog/inventory-valuation-odoo-14" component={InventoryValuationBlogPost} />

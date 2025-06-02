@@ -51,7 +51,7 @@ export default function Admin() {
               Total: {submissions?.length || 0} submissions
             </Badge>
             <Badge variant="outline" className="text-sm">
-              Latest: {submissions?.[0] ? format(new Date(submissions[0].timestamp), 'MMM d, yyyy') : 'None'}
+              Latest: {submissions?.[0] && submissions[0].timestamp ? format(new Date(submissions[0].timestamp), 'MMM d, yyyy') : 'None'}
             </Badge>
           </div>
         </div>
@@ -82,7 +82,7 @@ export default function Admin() {
                         </CardTitle>
                         <div className="flex items-center gap-2 text-sm text-gray-500 mt-1">
                           <CalendarDays className="h-4 w-4" />
-                          {format(new Date(submission.timestamp), 'MMM d, yyyy at h:mm a')}
+                          {submission.timestamp ? format(new Date(submission.timestamp), 'MMM d, yyyy at h:mm a') : 'Date not available'}
                         </div>
                       </div>
                     </div>
