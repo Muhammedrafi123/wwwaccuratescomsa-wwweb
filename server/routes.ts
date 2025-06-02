@@ -1,7 +1,7 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
-import { sendContactFormEmail, sendAutoReply } from "./sendgrid";
+import { sendContactFormEmail, sendAutoReply } from "./gmail";
 import fs from "fs";
 import path from "path";
 
