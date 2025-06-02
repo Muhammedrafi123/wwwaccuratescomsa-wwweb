@@ -18,8 +18,8 @@ const contactFormSchema = z.object({
   email: z.string().email({ message: "Please enter a valid email address." }),
   phone: z.string().min(7, { message: "Please enter a valid phone number." }),
   company: z.string().optional(),
-  subject: z.string().min(2, { message: "Subject must be at least 2 characters." }),
-  question: z.string().min(10, { message: "Question must be at least 10 characters." }),
+  service: z.string().optional(),
+  message: z.string().min(10, { message: "Message must be at least 10 characters." }),
 });
 
 type ContactFormValues = z.infer<typeof contactFormSchema>;
@@ -36,8 +36,8 @@ export default function Contact() {
       email: "",
       phone: "",
       company: "",
-      subject: "",
-      question: "",
+      service: "",
+      message: "",
     },
   });
 
@@ -291,12 +291,12 @@ export default function Contact() {
 
                       <FormField
                         control={form.control}
-                        name="subject"
+                        name="service"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Subject *</FormLabel>
+                            <FormLabel>Service of Interest</FormLabel>
                             <FormControl>
-                              <Input placeholder="Enter subject" {...field} />
+                              <Input placeholder="e.g., Odoo ERP Implementation, ZATCA E-invoicing" {...field} />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -305,13 +305,13 @@ export default function Contact() {
 
                       <FormField
                         control={form.control}
-                        name="question"
+                        name="message"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Your Question/Message *</FormLabel>
+                            <FormLabel>Your Message *</FormLabel>
                             <FormControl>
                               <Textarea 
-                                placeholder="How can we help you?" 
+                                placeholder="How can we help you with your ERP implementation?" 
                                 className="min-h-[120px]" 
                                 {...field} 
                               />
