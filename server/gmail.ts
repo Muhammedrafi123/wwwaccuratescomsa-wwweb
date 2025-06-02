@@ -105,8 +105,7 @@ accurates.com.sa | +966536326303
   `;
 
   return await sendEmail({
-    to: 'roshan@accurates.com.sa',
-    cc: ['info@accurates.com.sa'],
+    to: 'saudieinvoice@gmail.com',
     from: process.env.GMAIL_EMAIL!,
     subject: `New Contact Form Submission from ${name}`,
     text: emailText,
