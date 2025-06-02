@@ -1,5 +1,5 @@
 export function generateSitemap(): string {
-  const baseUrl = 'http://accurates.com.sa';
+  const baseUrl = 'https://accurates.com.sa';
   const currentDate = new Date().toISOString();
 
   // Define all routes with their priorities and change frequencies

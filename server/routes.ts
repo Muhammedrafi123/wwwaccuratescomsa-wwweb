@@ -65,7 +65,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
 Allow: /
 
 # Sitemaps
-Sitemap: http://accurates.com.sa/sitemap.xml
+Sitemap: https://accurates.com.sa/sitemap.xml
 
 # Crawl-delay for respectful crawling
 Crawl-delay: 1
