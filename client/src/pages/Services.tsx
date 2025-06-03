@@ -8,6 +8,7 @@ import {
   MigrationIcon,
   SupportIcon
 } from "@/assets/svg/ServiceIcons";
+import { FileText, Building2 } from "lucide-react";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -79,7 +80,7 @@ const getServicesData = (language: Language): ServiceItem[] => [
   },
   {
     id: "aramco-ariba-integration",
-    icon: IntegrationsIcon,
+    icon: Building2,
     title: language === 'ar' ? "تكامل أرامكو أريبا" : "Aramco Ariba Integration",
     description: language === 'ar'
       ? "تحقيق التكامل السلس بين نظام أودو وبوابة المشتريات أرامكو أريبا. نساعد الموردين في المملكة العربية السعودية على تبسيط عمليات التوريد، وإدارة أوامر الشراء تلقائيًا، والالتزام بمتطلبات أرامكو السعودية."
@@ -87,7 +88,7 @@ const getServicesData = (language: Language): ServiceItem[] => [
   },
   {
     id: "zatca-e-invoicing",
-    icon: IntegrationsIcon,
+    icon: FileText,
     title: language === 'ar' ? "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك" : "ZATCA E-Invoicing",
     description: language === 'ar'
       ? "امتثل لمتطلبات الفوترة الإلكترونية الصادرة عن هيئة الزكاة والضريبة والجمارك من خلال حلنا المعتمد. نساعد الشركات السعودية على تلبية متطلبات المرحلة الأولى والثانية مع فواتير PDF-A3 وXML وإختام QR وتوقيعات رقمية."
@@ -183,7 +184,7 @@ export default function Services() {
                   <div className={language === 'ar' ? 'text-right' : ''}>
                     <h2 className={`text-2xl font-black text-[#000000] mb-4 text-center md:${language === 'ar' ? 'text-right' : 'text-left'}`}>{service.title}</h2>
                     <p className="mb-4">{service.description}</p>
-                    {(service.id === "consultation" || service.id === "gap-analysis" || service.id === "customization" || service.id === "implementation" || service.id === "migration" || service.id === "training" || service.id === "integration") && (
+                    {(service.id === "consultation" || service.id === "gap-analysis" || service.id === "customization" || service.id === "implementation" || service.id === "migration" || service.id === "training" || service.id === "integration" || service.id === "aramco-ariba-integration" || service.id === "zatca-e-invoicing") && (
                       <div className={`mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
                         <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
                           <Link href={`${language === 'ar' ? '/ar' : ''}/services/${
@@ -193,6 +194,9 @@ export default function Services() {
                             service.id === "implementation" ? "odoo-implementation" :
                             service.id === "migration" ? "odoo-migration" :
                             service.id === "training" ? "odoo-training-support" :
+                            service.id === "integration" ? "odoo-integration" :
+                            service.id === "aramco-ariba-integration" ? "aramco-ariba-integration" :
+                            service.id === "zatca-e-invoicing" ? "zatca-e-invoicing" :
                             "odoo-integration"
                           }`}>
                             {language === 'ar' ? "تعرف على المزيد" : "Learn More"}
