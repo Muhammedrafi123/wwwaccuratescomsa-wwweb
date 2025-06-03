@@ -589,11 +589,204 @@ export default function HrmsManagement() {
           </div>
         </section>
 
+        {/* Odoo HRMS Screenshots Showcase */}
+        <section className="py-16 bg-gradient-to-r from-blue-50 to-purple-50">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-black text-[#000000] mb-4">
+                {language === 'ar' ? "نظام أودو للموارد البشرية في العمل" : "Odoo HRMS in Action"}
+              </h2>
+              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+                {language === 'ar'
+                  ? "اكتشف كيف يبدو نظام أودو للموارد البشرية في الممارسة العملية مع لقطات شاشة حقيقية تعرض الوظائف الرئيسية"
+                  : "Discover how Odoo HRMS looks in practice with real screenshots showcasing key functionalities"
+                }
+              </p>
+            </div>
+
+            {/* Attendance Management Row */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
+                {language === 'ar' ? "إدارة الحضور والوقت" : "Attendance & Time Management"}
+              </h3>
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/Odoo Attendances – Kiosk Mode Interface.png"
+                      alt="Odoo Kiosk Mode Interface for Employee Check-in"
+                      className="w-full h-auto rounded-md"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "واجهة نمط الكشك" : "Kiosk Mode Interface"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "واجهة سهلة الاستخدام لتسجيل دخول وخروج الموظفين مع دعم القراءة بالباركود"
+                        : "User-friendly interface for employee check-in/out with barcode scanning support"
+                      }
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/Odoo Attendances – Monthly Overview by Employee.png"
+                      alt="Monthly Attendance Overview Dashboard"
+                      className="w-full h-auto rounded-md"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "نظرة عامة شهرية" : "Monthly Overview"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "عرض شامل للحضور الشهري لكل موظف مع تتبع أيام العمل والإجازات"
+                        : "Comprehensive monthly attendance view for each employee with work days and leave tracking"
+                      }
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/Odoo Attendances – Overtime Approval Management.png"
+                      alt="Overtime Approval Management System"
+                      className="w-full h-auto rounded-md"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "إدارة الساعات الإضافية" : "Overtime Management"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "نظام موافقة الساعات الإضافية مع حساب تلقائي وسير عمل الموافقة"
+                        : "Overtime approval system with automatic calculation and approval workflow"
+                      }
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Recruitment Management Row */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
+                {language === 'ar' ? "إدارة التوظيف والتعيين" : "Recruitment & Hiring Management"}
+              </h3>
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/Odoo Recruitment – Job Positions Overview.png"
+                      alt="Job Positions Overview Dashboard"
+                      className="w-full h-auto rounded-md"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "نظرة عامة على الوظائف" : "Job Positions Overview"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "إدارة المناصب الشاغرة مع تتبع المتقدمين والمراحل"
+                        : "Manage open positions with applicant tracking and stage management"
+                      }
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/Odoo Recruitment – Applications by Stage.png"
+                      alt="Applications by Stage Management"
+                      className="w-full h-auto rounded-md"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "إدارة مراحل التطبيق" : "Application Stage Management"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "تتبع تقدم المتقدمين عبر مراحل التوظيف المختلفة"
+                        : "Track applicant progress through different recruitment stages"
+                      }
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/Odoo Recruitment – Configuration Dropdown Menu.png"
+                      alt="Recruitment Configuration Settings"
+                      className="w-full h-auto rounded-md"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "إعدادات التوظيف" : "Recruitment Configuration"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "إعدادات شاملة لتخصيص عملية التوظيف حسب احتياجات الشركة"
+                        : "Comprehensive settings to customize recruitment process according to company needs"
+                      }
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Analytics and Reporting Row */}
+            <div>
+              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
+                {language === 'ar' ? "التحليلات والتقارير المتقدمة" : "Advanced Analytics & Reporting"}
+              </h3>
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/Odoo Recruitment – Applicant Trend Line Chart.png"
+                      alt="Applicant Trend Analysis Chart"
+                      className="w-full h-auto rounded-md"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "تحليل اتجاهات المتقدمين" : "Applicant Trend Analysis"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "مخططات بيانية متقدمة لتحليل اتجاهات التوظيف والأداء"
+                        : "Advanced charts for analyzing recruitment trends and performance"
+                      }
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-4">
+                    <img
+                      src="attached_assets/Odoo Recruitment – Source Analysis Bar Chart.png"
+                      alt="Recruitment Source Analysis Chart"
+                      className="w-full h-auto rounded-md"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "تحليل مصادر التوظيف" : "Recruitment Source Analysis"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "تحليل فعالية قنوات التوظيف المختلفة لتحسين استراتيجية التوظيف"
+                        : "Analyze effectiveness of different recruitment channels to optimize hiring strategy"
+                      }
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Payroll Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Payroll Management
+              {language === 'ar' ? "إدارة الرواتب" : "Payroll Management"}
             </h2>
             
             <div className="grid md:grid-cols-2 gap-12">
