@@ -611,13 +611,13 @@ export default function HrmsManagement() {
               <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
                 {language === 'ar' ? "إدارة الحضور والوقت" : "Attendance & Time Management"}
               </h3>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-                  <div className="p-4">
+                  <div className="p-6">
                     <img
                       src="/attached_assets/Odoo Attendances – Kiosk Mode Interface.png"
                       alt="Odoo Kiosk Mode Interface for Employee Check-in"
-                      className="w-full h-auto rounded-md"
+                      className="w-full h-auto rounded-md min-h-[300px] object-cover"
                     />
                     <h4 className="font-bold text-[#000000] mt-3 mb-2">
                       {language === 'ar' ? "واجهة نمط الكشك" : "Kiosk Mode Interface"}
@@ -632,11 +632,11 @@ export default function HrmsManagement() {
                 </div>
                 
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-                  <div className="p-4">
+                  <div className="p-6">
                     <img
                       src="/attached_assets/Odoo Attendances – Monthly Overview by Employee.png"
                       alt="Monthly Attendance Overview Dashboard"
-                      className="w-full h-auto rounded-md"
+                      className="w-full h-auto rounded-md min-h-[300px] object-cover"
                     />
                     <h4 className="font-bold text-[#000000] mt-3 mb-2">
                       {language === 'ar' ? "نظرة عامة شهرية" : "Monthly Overview"}
@@ -651,11 +651,11 @@ export default function HrmsManagement() {
                 </div>
                 
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-                  <div className="p-4">
+                  <div className="p-6">
                     <img
                       src="/attached_assets/Odoo Attendances – Overtime Approval Management.png"
                       alt="Overtime Approval Management System"
-                      className="w-full h-auto rounded-md"
+                      className="w-full h-auto rounded-md min-h-[300px] object-cover"
                     />
                     <h4 className="font-bold text-[#000000] mt-3 mb-2">
                       {language === 'ar' ? "إدارة الساعات الإضافية" : "Overtime Management"}
@@ -676,13 +676,13 @@ export default function HrmsManagement() {
               <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
                 {language === 'ar' ? "إدارة التوظيف والتعيين" : "Recruitment & Hiring Management"}
               </h3>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-                  <div className="p-4">
+                  <div className="p-6">
                     <img
                       src="/attached_assets/Odoo Recruitment – Job Positions Overview.png"
                       alt="Job Positions Overview Dashboard"
-                      className="w-full h-auto rounded-md"
+                      className="w-full h-auto rounded-md min-h-[300px] object-cover"
                     />
                     <h4 className="font-bold text-[#000000] mt-3 mb-2">
                       {language === 'ar' ? "نظرة عامة على الوظائف" : "Job Positions Overview"}
@@ -697,11 +697,11 @@ export default function HrmsManagement() {
                 </div>
                 
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-                  <div className="p-4">
+                  <div className="p-6">
                     <img
                       src="/attached_assets/Odoo Recruitment – Applications by Stage.png"
                       alt="Applications by Stage Management"
-                      className="w-full h-auto rounded-md"
+                      className="w-full h-auto rounded-md min-h-[300px] object-cover"
                     />
                     <h4 className="font-bold text-[#000000] mt-3 mb-2">
                       {language === 'ar' ? "إدارة مراحل التطبيق" : "Application Stage Management"}
@@ -716,11 +716,11 @@ export default function HrmsManagement() {
                 </div>
                 
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-                  <div className="p-4">
+                  <div className="p-6">
                     <img
                       src="/attached_assets/Odoo Recruitment – Configuration Dropdown Menu.png"
                       alt="Recruitment Configuration Settings"
-                      className="w-full h-auto rounded-md"
+                      className="w-full h-auto rounded-md min-h-[300px] object-cover"
                     />
                     <h4 className="font-bold text-[#000000] mt-3 mb-2">
                       {language === 'ar' ? "إعدادات التوظيف" : "Recruitment Configuration"}
@@ -741,13 +741,13 @@ export default function HrmsManagement() {
               <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
                 {language === 'ar' ? "التحليلات والتقارير المتقدمة" : "Advanced Analytics & Reporting"}
               </h3>
-              <div className="grid md:grid-cols-2 gap-6">
+              <div className="grid md:grid-cols-2 gap-8">
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-                  <div className="p-4">
+                  <div className="p-6">
                     <img
                       src="/attached_assets/Odoo Recruitment – Applicant Trend Line Chart.png"
                       alt="Applicant Trend Analysis Chart"
-                      className="w-full h-auto rounded-md"
+                      className="w-full h-auto rounded-md min-h-[350px] object-cover"
                     />
                     <h4 className="font-bold text-[#000000] mt-3 mb-2">
                       {language === 'ar' ? "تحليل اتجاهات المتقدمين" : "Applicant Trend Analysis"}
@@ -762,11 +762,11 @@ export default function HrmsManagement() {
                 </div>
                 
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-                  <div className="p-4">
+                  <div className="p-6">
                     <img
                       src="/attached_assets/Odoo Recruitment – Source Analysis Bar Chart.png"
                       alt="Recruitment Source Analysis Chart"
-                      className="w-full h-auto rounded-md"
+                      className="w-full h-auto rounded-md min-h-[350px] object-cover"
                     />
                     <h4 className="font-bold text-[#000000] mt-3 mb-2">
                       {language === 'ar' ? "تحليل مصادر التوظيف" : "Recruitment Source Analysis"}
