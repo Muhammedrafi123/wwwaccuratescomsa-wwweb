@@ -232,7 +232,7 @@ export default function FleetManagement() {
                 </div>
                 <div className="p-4">
                   <img
-                    src="attached_assets/image_1747667039383.png"
+                    src="/attached_assets/Odoo Fleet Management - Vehicles Overview.png"
                     alt="Fleet Management Dashboard"
                     className="w-full rounded-md object-cover"
                   />
@@ -317,7 +317,7 @@ export default function FleetManagement() {
                   </div>
                   <div className="p-4">
                     <img
-                      src="attached_assets/image_1747667039383.png"
+                      src="/attached_assets/Odoo Fleet Management - Odometer Readings.png"
                       alt="Vehicle Overview Dashboard"
                       className="w-full rounded-md object-cover"
                     />
@@ -366,7 +366,7 @@ export default function FleetManagement() {
                   </div>
                   <div className="p-4">
                     <img
-                      src="attached_assets/image_1747667039383.png"
+                      src="/attached_assets/Odoo Fleet Management - Vehicle Services & Maintenance.png"
                       alt="Odometer Readings Dashboard"
                       className="w-full rounded-md object-cover"
                     />
@@ -407,6 +407,180 @@ export default function FleetManagement() {
           </div>
         </section>
 
+        {/* Authentic Odoo Fleet Management System Showcase */}
+        <section className="py-20 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-16">
+              <h2 className="text-4xl font-black text-[#000000] mb-6">
+                {language === 'ar' ? 'استكشف نظام إدارة الأسطول أودو' : 'Explore Odoo Fleet Management System'}
+              </h2>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                {language === 'ar'
+                  ? 'تصفح لقطات الشاشة الحقيقية من نظام إدارة الأسطول أودو واكتشف كيف يمكن لمنصتنا المتقدمة تحويل عمليات أسطولك'
+                  : 'Browse authentic screenshots from Odoo Fleet Management system and discover how our advanced platform can transform your fleet operations'
+                }
+              </p>
+            </div>
+
+            {/* Vehicle Management Section */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
+                {language === 'ar' ? "إدارة المركبات والأساطيل" : "Vehicle & Fleet Management"}
+              </h3>
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo Fleet Management - Vehicles Overview.png"
+                      alt="Vehicles Overview Dashboard"
+                      className="w-full h-auto rounded-md min-h-[300px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "نظرة عامة على المركبات" : "Vehicles Overview"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "لوحة معلومات شاملة لإدارة جميع المركبات مع تتبع الحالة والمعلومات التفصيلية"
+                        : "Comprehensive dashboard for managing all vehicles with status tracking and detailed information"
+                      }
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo Fleet Management - Vehicle Manufacturers Overview.png"
+                      alt="Vehicle Manufacturers Management"
+                      className="w-full h-auto rounded-md min-h-[300px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "إدارة مصنعي المركبات" : "Vehicle Manufacturers"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "إدارة معلومات مصنعي المركبات والموديلات مع المواصفات التفصيلية"
+                        : "Manage vehicle manufacturer information and models with detailed specifications"
+                      }
+                    </p>
+                  </div>
+                </div>
+
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo Fleet Management - Odometer Readings.png"
+                      alt="Odometer Readings Tracking"
+                      className="w-full h-auto rounded-md min-h-[300px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "قراءات عداد المسافات" : "Odometer Readings"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "تتبع دقيق لقراءات عداد المسافات وأنماط استخدام المركبات"
+                        : "Accurate tracking of odometer readings and vehicle usage patterns"
+                      }
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Contract Management Section */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
+                {language === 'ar' ? "إدارة العقود والخدمات" : "Contract & Service Management"}
+              </h3>
+              <div className="grid md:grid-cols-2 gap-8">
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo Fleet Management - Vehicle Contracts Overview.png"
+                      alt="Vehicle Contracts Overview"
+                      className="w-full h-auto rounded-md min-h-[350px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "نظرة عامة على العقود" : "Contracts Overview"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "إدارة شاملة لعقود المركبات مع تتبع التواريخ والتكاليف"
+                        : "Comprehensive vehicle contract management with date and cost tracking"
+                      }
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo Fleet Management - Vehicle Contract Details.png"
+                      alt="Contract Details Management"
+                      className="w-full h-auto rounded-md min-h-[350px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "تفاصيل العقود" : "Contract Details"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "معلومات تفصيلية للعقود مع إدارة المسؤوليات والتكاليف"
+                        : "Detailed contract information with responsibility and cost management"
+                      }
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Maintenance & Analytics Section */}
+            <div>
+              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
+                {language === 'ar' ? "الصيانة والتحليلات" : "Maintenance & Analytics"}
+              </h3>
+              <div className="grid md:grid-cols-2 gap-8">
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo Fleet Management - Vehicle Services & Maintenance.png"
+                      alt="Vehicle Services & Maintenance"
+                      className="w-full h-auto rounded-md min-h-[350px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "الخدمات والصيانة" : "Services & Maintenance"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "تتبع شامل لخدمات المركبات وأعمال الصيانة مع إدارة التكاليف"
+                        : "Comprehensive tracking of vehicle services and maintenance work with cost management"
+                      }
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo Fleet Management - Cost Analysis Report.png"
+                      alt="Cost Analysis Reports"
+                      className="w-full h-auto rounded-md min-h-[350px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      {language === 'ar' ? "تقارير تحليل التكلفة" : "Cost Analysis Reports"}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar'
+                        ? "تقارير مرئية متقدمة لتحليل تكاليف الأسطول واتخاذ قرارات مدروسة"
+                        : "Advanced visual reports for fleet cost analysis and informed decision making"
+                      }
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Vehicle Components Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
@@ -422,7 +596,7 @@ export default function FleetManagement() {
                   </div>
                   <div className="p-4">
                     <img
-                      src="attached_assets/image_1747667039383.png"
+                      src="/attached_assets/Odoo Fleet Management - Vehicle Manufacturers Overview.png"
                       alt="Vehicle Manufacturers Dashboard"
                       className="w-full rounded-md object-cover"
                     />
@@ -471,7 +645,7 @@ export default function FleetManagement() {
                   </div>
                   <div className="p-4">
                     <img
-                      src="attached_assets/image_1747667039383.png"
+                      src="/attached_assets/Odoo Fleet Management - Cost Analysis Report.png"
                       alt="Cost Analysis Reports Dashboard"
                       className="w-full rounded-md object-cover"
                     />
