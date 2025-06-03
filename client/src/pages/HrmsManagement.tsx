@@ -207,7 +207,7 @@ export default function HrmsManagement() {
                   </div>
                   <div className="p-4">
                     <img
-                      src="attached_assets/image_1747665923800.png"
+                      src="/attached_assets/Odoo Attendances – Approval History View.png"
                       alt="Comprehensive Employee Management Dashboard"
                       className="w-full rounded-md object-cover"
                     />
@@ -547,9 +547,11 @@ export default function HrmsManagement() {
                     </div>
                   </div>
                   <div className="p-4">
-                    <div className="aspect-video bg-gray-100 rounded-md flex items-center justify-center">
-                      <p className="text-gray-400 text-sm">Leave Management Dashboard</p>
-                    </div>
+                    <img
+                      src="/attached_assets/Odoo Manufacturing - Overall Equipment Effectiveness (OEE) Analysis.png"
+                      alt="Leave Management Dashboard"
+                      className="w-full rounded-md object-cover"
+                    />
                   </div>
                 </div>
               </div>
