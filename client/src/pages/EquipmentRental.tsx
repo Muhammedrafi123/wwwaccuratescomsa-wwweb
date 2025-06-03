@@ -150,7 +150,7 @@ export default function EquipmentRental() {
                 <div className="relative">
                   <div className="bg-white/10 p-4 rounded-2xl backdrop-blur-sm border border-white/20">
                     <img 
-                      src="/attached_assets/image_1747668601386.png" 
+                      src="/attached_assets/Odoo Manufacturing - Manufacturing Orders Overview.png" 
                       alt={language === 'ar' ? "لوحة معلومات إدارة تأجير المعدات" : "Equipment Rental Management Dashboard"} 
                       className="rounded-lg shadow-xl mx-auto max-w-full"
                     />
