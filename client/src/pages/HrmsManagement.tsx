@@ -366,7 +366,7 @@ export default function HrmsManagement() {
                   </div>
                   <div className="p-4">
                     <img
-                      src="attached_assets/image_1747665923800.png"
+                      src="/attached_assets/Odoo Recruitment – Employment Types List View.png"
                       alt="Recruitment Pipeline Dashboard"
                       className="w-full rounded-md object-cover"
                     />
