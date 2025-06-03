@@ -613,7 +613,7 @@ export default function HrmsManagement() {
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
                   <div className="p-4">
                     <img
-                      src="attached_assets/Odoo Attendances – Kiosk Mode Interface.png"
+                      src="/attached_assets/Odoo Attendances – Kiosk Mode Interface.png"
                       alt="Odoo Kiosk Mode Interface for Employee Check-in"
                       className="w-full h-auto rounded-md"
                     />
@@ -632,7 +632,7 @@ export default function HrmsManagement() {
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
                   <div className="p-4">
                     <img
-                      src="attached_assets/Odoo Attendances – Monthly Overview by Employee.png"
+                      src="/attached_assets/Odoo Attendances – Monthly Overview by Employee.png"
                       alt="Monthly Attendance Overview Dashboard"
                       className="w-full h-auto rounded-md"
                     />
@@ -651,7 +651,7 @@ export default function HrmsManagement() {
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
                   <div className="p-4">
                     <img
-                      src="attached_assets/Odoo Attendances – Overtime Approval Management.png"
+                      src="/attached_assets/Odoo Attendances – Overtime Approval Management.png"
                       alt="Overtime Approval Management System"
                       className="w-full h-auto rounded-md"
                     />
@@ -678,7 +678,7 @@ export default function HrmsManagement() {
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
                   <div className="p-4">
                     <img
-                      src="attached_assets/Odoo Recruitment – Job Positions Overview.png"
+                      src="/attached_assets/Odoo Recruitment – Job Positions Overview.png"
                       alt="Job Positions Overview Dashboard"
                       className="w-full h-auto rounded-md"
                     />
@@ -697,7 +697,7 @@ export default function HrmsManagement() {
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
                   <div className="p-4">
                     <img
-                      src="attached_assets/Odoo Recruitment – Applications by Stage.png"
+                      src="/attached_assets/Odoo Recruitment – Applications by Stage.png"
                       alt="Applications by Stage Management"
                       className="w-full h-auto rounded-md"
                     />
@@ -716,7 +716,7 @@ export default function HrmsManagement() {
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
                   <div className="p-4">
                     <img
-                      src="attached_assets/Odoo Recruitment – Configuration Dropdown Menu.png"
+                      src="/attached_assets/Odoo Recruitment – Configuration Dropdown Menu.png"
                       alt="Recruitment Configuration Settings"
                       className="w-full h-auto rounded-md"
                     />
@@ -743,7 +743,7 @@ export default function HrmsManagement() {
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
                   <div className="p-4">
                     <img
-                      src="attached_assets/Odoo Recruitment – Applicant Trend Line Chart.png"
+                      src="/attached_assets/Odoo Recruitment – Applicant Trend Line Chart.png"
                       alt="Applicant Trend Analysis Chart"
                       className="w-full h-auto rounded-md"
                     />
@@ -762,7 +762,7 @@ export default function HrmsManagement() {
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
                   <div className="p-4">
                     <img
-                      src="attached_assets/Odoo Recruitment – Source Analysis Bar Chart.png"
+                      src="/attached_assets/Odoo Recruitment – Source Analysis Bar Chart.png"
                       alt="Recruitment Source Analysis Chart"
                       className="w-full h-auto rounded-md"
                     />
