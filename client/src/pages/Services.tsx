@@ -10,6 +10,8 @@ import {
 } from "@/assets/svg/ServiceIcons";
 import { FileText, Building2 } from "lucide-react";
 import BlobShape from "@/assets/svg/BlobShape";
+import AramcoAribaIntegration from "@/assets/svg/AramcoAribaIntegration";
+import ZatcaEInvoicing from "@/assets/svg/ZatcaEInvoicing";
 import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Language } from "@/contexts/LanguageContext";
@@ -218,24 +220,8 @@ export default function Services() {
             </h2>
             <div className={`flex flex-col lg:flex-row gap-12 ${language === 'ar' ? 'lg:flex-row-reverse' : ''}`}>
               <div className="lg:w-1/3">
-                <div className="bg-white p-8 rounded-xl shadow-md flex flex-col items-center justify-center h-full">
-                  <div className="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mb-6">
-                    <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M20 10V7C20 5.89543 19.1046 5 18 5H6C4.89543 5 4 5.89543 4 7V10M20 10V19C20 20.1046 19.1046 21 18 21H6C4.89543 21 4 20.1046 4 19V10M20 10H4M8 3V7M16 3V7" 
-                        stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                      <rect x="6" y="12" width="12" height="6" rx="1" stroke="currentColor" strokeWidth="2" />
-                      <path d="M10 15H14" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                    </svg>
-                  </div>
-                  <h3 className="text-xl font-black text-[#000000] mb-2 text-center">
-                    {language === 'ar' ? "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك" : "ZATCA E-Invoicing"}
-                  </h3>
-                  <p className="text-center text-gray-600">
-                    {language === 'ar'
-                      ? "حل فوترة إلكترونية متوافق تمامًا يلبي جميع متطلبات هيئة الزكاة والضريبة والجمارك"
-                      : "Fully compliant electronic invoicing solution that meets all ZATCA requirements"
-                    }
-                  </p>
+                <div className="bg-white p-6 rounded-xl shadow-lg">
+                  <ZatcaEInvoicing className="w-full h-auto max-w-sm" />
                 </div>
               </div>
               <div className="lg:w-2/3">
@@ -402,19 +388,8 @@ export default function Services() {
                 </div>
               </div>
               <div className="lg:w-1/3 flex items-center justify-center">
-                <div className="bg-gray-50 p-8 rounded-xl shadow-md">
-                  <div className="relative">
-                    <img 
-                      src="attached_assets/ZAMIL PROMECH.png" 
-                      alt="Aramco Ariba Integration" 
-                      className="w-52 h-auto mx-auto" 
-                    />
-                    <div className={`absolute inset-0 flex items-center justify-center ${language === 'ar' ? 'rtl' : ''}`}>
-                      <div className="bg-white/70 px-4 py-2 rounded-lg text-sm font-bold">
-                        {language === 'ar' ? "تكامل أريبا" : "Ariba Integration"}
-                      </div>
-                    </div>
-                  </div>
+                <div className="bg-white p-6 rounded-xl shadow-lg">
+                  <AramcoAribaIntegration className="w-full h-auto max-w-sm" />
                 </div>
               </div>
             </div>
