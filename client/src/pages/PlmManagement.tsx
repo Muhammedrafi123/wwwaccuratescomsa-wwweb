@@ -218,7 +218,7 @@ export default function PlmManagement() {
                       </div>
                       <div className="p-4">
                         <img
-                          src="attached_assets/image_1747667202855.png"
+                          src="/attached_assets/Odoo PLM (Product Lifecycle Management) - Bill of Materials (BoM).png"
                           alt={`${feature.title} Screenshot`}
                           className="w-full rounded-md object-cover"
                         />
@@ -243,6 +243,159 @@ export default function PlmManagement() {
                 </div>
               </div>
             ))}
+          </div>
+        </section>
+
+        {/* Authentic Odoo PLM System Showcase */}
+        <section className="py-20 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-16">
+              <h2 className="text-4xl font-black text-[#000000] mb-6">
+                Explore Odoo PLM System in Action
+              </h2>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                Browse authentic screenshots from Odoo PLM system and discover how our advanced platform transforms product lifecycle management
+              </p>
+            </div>
+
+            {/* PLM Overview & Product Management */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
+                PLM Overview & Product Management
+              </h3>
+              <div className="grid md:grid-cols-2 gap-8">
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo PLM (Product Lifecycle Management) - PLM Overview.png"
+                      alt="PLM Overview Dashboard"
+                      className="w-full h-auto rounded-md min-h-[350px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      PLM Overview Dashboard
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      Central dashboard for managing product introductions and BOM updates with engineering change tracking
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo PLM (Product Lifecycle Management) - Product Catalog.png"
+                      alt="Product Catalog Management"
+                      className="w-full h-auto rounded-md min-h-[350px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      Product Catalog
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      Comprehensive product catalog with visual representation, pricing, and inventory management
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Bill of Materials & Work Centers */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
+                Bill of Materials & Manufacturing
+              </h3>
+              <div className="grid md:grid-cols-2 gap-8">
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo PLM (Product Lifecycle Management) - Bill of Materials (BoM).png"
+                      alt="Bill of Materials Management"
+                      className="w-full h-auto rounded-md min-h-[350px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      Bill of Materials (BoM)
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      Detailed BOM management with component tracking, assembly references, and manufacturing routing
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo PLM (Product Lifecycle Management) - Work Centers Configuration.png"
+                      alt="Work Centers Configuration"
+                      className="w-full h-auto rounded-md min-h-[350px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      Work Centers Configuration
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      Manufacturing work center setup with capacity planning, cost analysis, and efficiency tracking
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Engineering Change Orders */}
+            <div>
+              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
+                Engineering Change Management
+              </h3>
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo PLM (Product Lifecycle Management) - ECO (Engineering Change Order) Types.png"
+                      alt="ECO Types Configuration"
+                      className="w-full h-auto rounded-md min-h-[300px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      ECO Types
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      Engineering Change Order types configuration for different change categories
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                  <div className="p-6">
+                    <img
+                      src="/attached_assets/Odoo PLM (Product Lifecycle Management) - ECO (Engineering Change Order) Stages.png"
+                      alt="ECO Stages Management"
+                      className="w-full h-auto rounded-md min-h-[300px] object-cover"
+                    />
+                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
+                      ECO Stages
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      Engineering change workflow stages with approval roles and process management
+                    </p>
+                  </div>
+                </div>
+
+                <div className="bg-white rounded-lg shadow-lg overflow-hidden lg:col-span-1 md:col-span-2 lg:col-start-2">
+                  <div className="p-6">
+                    <div className="bg-gradient-to-br from-[#1ea18c]/10 to-[#0d8d78]/10 rounded-lg p-8 text-center">
+                      <h4 className="font-bold text-[#000000] mb-3">
+                        Complete Engineering Change Control
+                      </h4>
+                      <p className="text-gray-600 mb-4">
+                        Manage engineering changes with structured approval workflows, version control, and impact analysis
+                      </p>
+                      <ul className="text-sm text-gray-600 space-y-2">
+                        <li>• Structured change approval process</li>
+                        <li>• Role-based access control</li>
+                        <li>• Impact analysis and documentation</li>
+                        <li>• Automated workflow transitions</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
