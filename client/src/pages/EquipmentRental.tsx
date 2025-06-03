@@ -147,13 +147,51 @@ export default function EquipmentRental() {
                 </Button>
               </div>
               <div className="md:w-1/2">
-                <div className="relative">
-                  <div className="bg-white/10 p-4 rounded-2xl backdrop-blur-sm border border-white/20">
-                    <img 
-                      src="/attached_assets/Odoo Manufacturing - Manufacturing Orders Overview.png" 
-                      alt={language === 'ar' ? "لوحة معلومات إدارة تأجير المعدات" : "Equipment Rental Management Dashboard"} 
-                      className="rounded-lg shadow-xl mx-auto max-w-full"
-                    />
+                <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20">
+                  <h3 className="text-2xl font-bold mb-6 text-center">
+                    {language === 'ar' ? "ميزات النظام الرئيسية" : "Key System Features"}
+                  </h3>
+                  <div className="space-y-4">
+                    <div className="flex items-center gap-3">
+                      <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
+                        <span className="text-white font-bold">1</span>
+                      </div>
+                      <span className="text-white">
+                        {language === 'ar' ? "إدارة شاملة للمعدات والأسطول" : "Comprehensive equipment and fleet management"}
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
+                        <span className="text-white font-bold">2</span>
+                      </div>
+                      <span className="text-white">
+                        {language === 'ar' ? "تتبع العقود والفواتير الآلية" : "Contract tracking and automated invoicing"}
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
+                        <span className="text-white font-bold">3</span>
+                      </div>
+                      <span className="text-white">
+                        {language === 'ar' ? "جدولة الصيانة والخدمة" : "Maintenance and service scheduling"}
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
+                        <span className="text-white font-bold">4</span>
+                      </div>
+                      <span className="text-white">
+                        {language === 'ar' ? "تقارير الأداء والربحية" : "Performance and profitability reporting"}
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
+                        <span className="text-white font-bold">5</span>
+                      </div>
+                      <span className="text-white">
+                        {language === 'ar' ? "التكامل مع الأنظمة المالية" : "Integration with financial systems"}
+                      </span>
+                    </div>
                   </div>
                 </div>
               </div>
