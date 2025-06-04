@@ -45,12 +45,14 @@ export default function Header() {
         <div className="flex justify-between items-center gap-4">
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
-              <img src={accurateLogo} alt="Accurate Logo" className="h-24 w-auto -my-3" />
+              <img src={accurateLogo} alt="Accurates Logo" className="h-20 w-auto -my-2" />
+              <div className="ml-3 flex flex-col">
+                <span className="text-2xl font-black text-[#000000] leading-tight">Accurates</span>
+                <span className="text-xs text-gray-600 leading-tight">accurates.com.sa</span>
+              </div>
             </Link>
-            <div className="hidden sm:flex ml-4 bg-gradient-to-r from-secondary to-secondary/80 text-white text-sm font-black px-3 py-2 rounded-lg items-center">
-              <span className="mr-1">Certified</span>
-              <span className="font-black">Odoo</span>
-              <span className="ml-1">Silver Partner</span>
+            <div className="hidden lg:flex ml-6 bg-gradient-to-r from-[#714B67] to-[#714B67]/90 text-white text-xs font-bold px-4 py-2 rounded-full items-center shadow-md">
+              <span className="mr-1">Certified Odoo Silver Partner in Saudi Arabia</span>
             </div>
           </div>
           
