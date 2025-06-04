@@ -26,6 +26,51 @@
     --radius: 0.75rem; /* Slightly more rounded */
   }
 
+  /* RTL Support for Arabic */
+  html.rtl {
+    direction: rtl;
+  }
+
+  html.rtl * {
+    text-align: inherit;
+  }
+
+  /* RTL Dropdown Menu Adjustments */
+  html.rtl [data-radix-dropdown-content] {
+    text-align: right;
+  }
+
+  html.rtl [data-radix-dropdown-item] {
+    text-align: right;
+    justify-content: flex-end;
+  }
+
+  /* RTL Navigation Adjustments */
+  html.rtl .nav-dropdown {
+    text-align: right;
+  }
+
+  /* RTL Chevron Icon Positioning */
+  html.rtl .ml-1 {
+    margin-left: 0;
+    margin-right: 0.25rem;
+  }
+
+  html.rtl .mr-1 {
+    margin-right: 0;
+    margin-left: 0.25rem;
+  }
+
+  html.rtl .ml-2 {
+    margin-left: 0;
+    margin-right: 0.5rem;
+  }
+
+  html.rtl .mr-2 {
+    margin-right: 0;
+    margin-left: 0.5rem;
+  }
+
   .dark {
     --background: 240 10% 3.9%;
     --foreground: 0 0% 56%; /* #8F8F8F text color */
