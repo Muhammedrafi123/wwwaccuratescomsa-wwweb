@@ -24,13 +24,13 @@ export default function Header() {
   const { t, language } = useLanguage();
   
   const navItems: NavItem[] = [
-    { label: t('nav.home'), href: "/" },
-    { label: t('nav.about'), href: "/about" },
-    { label: t('nav.services'), href: "/services" },
-    { label: t('nav.solutions'), href: "/solutions" },
-    { label: t('nav.clients'), href: "/clients" },
-    { label: t('nav.blog'), href: "/blog" },
-    { label: t('nav.contact'), href: "/contact" }
+    { label: t('nav.home'), href: language === 'ar' ? '/ar' : '/' },
+    { label: t('nav.about'), href: `${language === 'ar' ? '/ar' : ''}/about` },
+    { label: t('nav.services'), href: `${language === 'ar' ? '/ar' : ''}/services` },
+    { label: t('nav.solutions'), href: `${language === 'ar' ? '/ar' : ''}/solutions` },
+    { label: t('nav.clients'), href: `${language === 'ar' ? '/ar' : ''}/clients` },
+    { label: t('nav.blog'), href: `${language === 'ar' ? '/ar' : ''}/blog` },
+    { label: t('nav.contact'), href: `${language === 'ar' ? '/ar' : ''}/contact` }
   ];
 
   const isActive = (path: string) => {
@@ -66,37 +66,37 @@ export default function Header() {
                       </DropdownMenuTrigger>
                       <DropdownMenuContent className={language === 'ar' ? 'text-right' : ''}>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions" className="w-full cursor-pointer font-bold">
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'جميع الحلول' : 'All Solutions'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions/manufacturing" className="w-full cursor-pointer font-bold">
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/manufacturing`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'التصنيع' : 'Manufacturing'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions/finance-management" className="w-full cursor-pointer font-bold">
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/finance-management`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'إدارة المالية' : 'Finance Management'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions/hrms" className="w-full cursor-pointer font-bold">
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/hrms`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'إدارة الموارد البشرية' : 'HRMS'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions/fleet-management" className="w-full cursor-pointer font-bold">
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/fleet-management`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'إدارة الأسطول' : 'Fleet Management'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions/plm" className="w-full cursor-pointer font-bold">
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/plm`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'إدارة دورة حياة المنتج' : 'PLM'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href="/solutions/equipment-rental" className="w-full cursor-pointer font-bold">
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/equipment-rental`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'تأجير المعدات' : 'Equipment Rental'}
                           </Link>
                         </DropdownMenuItem>
@@ -188,7 +188,7 @@ export default function Header() {
             <div className="flex items-center">
               <LanguageSwitcher />
               <Button asChild className="rounded-full ml-2 h-8 py-0 px-3 text-xs">
-                <Link href="/contact">{t('hero.button.consultation')}</Link>
+                <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>{t('hero.button.consultation')}</Link>
               </Button>
             </div>
           </div>
