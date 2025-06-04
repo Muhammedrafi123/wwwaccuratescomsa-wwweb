@@ -78,7 +78,7 @@ export default function LanguageSwitcher() {
           {language === 'en' ? <UKFlag /> : <SaudiFlag />}
         </Button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent align="end">
+      <DropdownMenuContent align="end" className="min-w-[120px]">
         <DropdownMenuItem onClick={() => handleLanguageChange('en')} className="cursor-pointer">
           <UKFlag />
           <span className="ml-2">English</span>

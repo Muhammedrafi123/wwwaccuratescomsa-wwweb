@@ -336,20 +336,42 @@ const translations: Record<Language, Record<string, string>> = {
 };
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  // Detect language from URL path and localStorage
+  // Detect language from URL path (URL takes precedence over localStorage)
   const [language, setLanguageState] = useState<Language>(() => {
-    // Check if URL path starts with /ar for Arabic
+    // Always check URL first for language detection
     const isArabicPath = window.location.pathname.startsWith('/ar');
-    
-    // If URL explicitly indicates language, use that
-    if (isArabicPath) {
-      return 'ar';
-    }
-    
-    // Otherwise fallback to localStorage or default English
-    const savedLanguage = localStorage.getItem('language') as Language;
-    return savedLanguage === 'ar' ? 'ar' : 'en';
+    return isArabicPath ? 'ar' : 'en';
   });
+
+  // Monitor URL changes to update language automatically
+  useEffect(() => {
+    const handleLocationChange = () => {
+      const isArabicPath = window.location.pathname.startsWith('/ar');
+      const urlLanguage = isArabicPath ? 'ar' : 'en';
+      if (urlLanguage !== language) {
+        setLanguageState(urlLanguage);
+      }
+    };
+
+    // Listen for popstate events (back/forward navigation)
+    window.addEventListener('popstate', handleLocationChange);
+    
+    // Also check on initial load and any programmatic navigation
+    const observer = new MutationObserver(() => {
+      handleLocationChange();
+    });
+    
+    observer.observe(document.body, { 
+      childList: true, 
+      subtree: true, 
+      attributes: false 
+    });
+
+    return () => {
+      window.removeEventListener('popstate', handleLocationChange);
+      observer.disconnect();
+    };
+  }, [language]);
 
   // Update localStorage when language changes
   useEffect(() => {

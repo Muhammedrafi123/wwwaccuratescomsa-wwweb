@@ -64,40 +64,40 @@ export default function Header() {
                         {item.label}
                         <ChevronDown className="ml-1 h-3 w-3" />
                       </DropdownMenuTrigger>
-                      <DropdownMenuContent>
+                      <DropdownMenuContent className={language === 'ar' ? 'text-right' : ''}>
                         <DropdownMenuItem asChild>
                           <Link href="/solutions" className="w-full cursor-pointer font-bold">
-                            All Solutions
+                            {language === 'ar' ? 'جميع الحلول' : 'All Solutions'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
                           <Link href="/solutions/manufacturing" className="w-full cursor-pointer font-bold">
-                            Manufacturing
+                            {language === 'ar' ? 'التصنيع' : 'Manufacturing'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
                           <Link href="/solutions/finance-management" className="w-full cursor-pointer font-bold">
-                            Finance Management
+                            {language === 'ar' ? 'إدارة المالية' : 'Finance Management'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
                           <Link href="/solutions/hrms" className="w-full cursor-pointer font-bold">
-                            HRMS
+                            {language === 'ar' ? 'إدارة الموارد البشرية' : 'HRMS'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
                           <Link href="/solutions/fleet-management" className="w-full cursor-pointer font-bold">
-                            Fleet Management
+                            {language === 'ar' ? 'إدارة الأسطول' : 'Fleet Management'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
                           <Link href="/solutions/plm" className="w-full cursor-pointer font-bold">
-                            PLM
+                            {language === 'ar' ? 'إدارة دورة حياة المنتج' : 'PLM'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
                           <Link href="/solutions/equipment-rental" className="w-full cursor-pointer font-bold">
-                            Equipment Rental
+                            {language === 'ar' ? 'تأجير المعدات' : 'Equipment Rental'}
                           </Link>
                         </DropdownMenuItem>
                       </DropdownMenuContent>
@@ -112,7 +112,7 @@ export default function Header() {
                         {item.label}
                         <ChevronDown className="ml-1 h-3 w-3" />
                       </DropdownMenuTrigger>
-                      <DropdownMenuContent>
+                      <DropdownMenuContent className={language === 'ar' ? 'text-right' : ''}>
                         <DropdownMenuItem asChild>
                           <Link href={`${language === 'ar' ? '/ar' : ''}/services`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? "جميع الخدمات" : "All Services"}
