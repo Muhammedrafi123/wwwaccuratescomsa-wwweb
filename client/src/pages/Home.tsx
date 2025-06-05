@@ -46,7 +46,7 @@ export default function Home() {
     "contactPoint": [
       {
         "@type": "ContactPoint",
-        "telephone": "+966-13-XXX-XXXX",
+        "telephone": "+966 53 632 6303",
         "contactType": "customer service",
         "areaServed": "SA",
         "availableLanguage": ["English", "Arabic"]
