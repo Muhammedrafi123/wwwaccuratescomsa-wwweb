@@ -73,8 +73,15 @@ export default function Home() {
     "name": "Accurate Management System",
     "description": "Certified Odoo Silver Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia",
     "url": "https://accurates.com.sa",
-    "telephone": "+966-13-XXX-XXXX",
+    "telephone": "+966 53 632 6303",
     "email": "info@accurates.com.sa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3rd Floor, Bldg No 2869, King Faisal St, At Tubayshi",
+      "addressLocality": "Ad Dammam",
+      "addressRegion": "Eastern Province",
+      "addressCountry": "SA"
+    },
     "priceRange": "$$",
     "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer"],
     "currenciesAccepted": "SAR",
