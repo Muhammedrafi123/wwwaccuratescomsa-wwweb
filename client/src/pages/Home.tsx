@@ -18,18 +18,30 @@ export default function Home() {
     "description": "Certified Odoo Silver Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.",
     "url": "https://accurates.com.sa",
     "logo": "https://accurates.com.sa/assets/accurate-logo-CCMRPRCd.png",
-    "image": "https://accurates.com.sa/assets/accurate-logo-CCMRPRCd.png",
     "foundingDate": "2014",
-
+    "numberOfEmployees": "50-100",
+    "slogan": "Your Trusted ERP Implementation Partner",
+    "knowsAbout": [
+      "Odoo ERP Implementation",
+      "Business Process Optimization",
+      "Digital Transformation",
+      "ZATCA E-Invoicing Compliance",
+      "Manufacturing Management",
+      "Inventory Management",
+      "Financial Management",
+      "CRM Solutions",
+      "Arabic Localization"
+    ],
     "areaServed": {
       "@type": "Country",
       "name": "Saudi Arabia"
     },
     "address": {
       "@type": "PostalAddress",
-      "addressCountry": "SA",
+      "streetAddress": "3rd Floor, Bldg No 2869, King Faisal St, At Tubayshi",
+      "addressLocality": "Ad Dammam",
       "addressRegion": "Eastern Province",
-      "addressLocality": "Dammam"
+      "addressCountry": "SA"
     },
     "contactPoint": [
       {
@@ -46,6 +58,16 @@ export default function Home() {
         "areaServed": "SA"
       }
     ],
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "certification",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Odoo S.A.",
+        "url": "https://www.odoo.com"
+      },
+      "name": "Odoo Silver Partner Certification"
+    },
     "sameAs": [
       "https://www.linkedin.com/company/accurate-management-system"
     ]
@@ -73,49 +95,10 @@ export default function Home() {
     "name": "Accurate Management System",
     "description": "Certified Odoo Silver Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia",
     "url": "https://accurates.com.sa",
-    "telephone": "+966 53 632 6303",
-    "email": "info@accurates.com.sa",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "3rd Floor, Bldg No 2869, King Faisal St, At Tubayshi",
-      "addressLocality": "Ad Dammam",
-      "addressRegion": "Eastern Province",
-      "addressCountry": "SA"
-    },
-    "priceRange": "$$",
-    "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer"],
-    "currenciesAccepted": "SAR",
     "serviceType": "ERP Implementation and Consulting",
     "areaServed": {
       "@type": "Country",
       "name": "Saudi Arabia"
-    },
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "ERP Services",
-      "itemListElement": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Odoo Implementation"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "ERP Customization"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Business Consulting"
-          }
-        }
-      ]
     }
   };
 

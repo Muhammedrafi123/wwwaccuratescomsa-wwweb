@@ -1,0 +1,192 @@
+1. Consistency of the Brand “Name”
+In your markup, you’ve set
+
+json
+Copy
+Edit
+"@type": "Organization",
+"name": "Accurate Management System",
+"alternateName": "Accurate",
+but earlier you were referring to the brand as “Accurates.” Whichever one is your official public‐facing name should be identical in the Organization schema and in your <title> tag.
+
+If your site’s header/logo reads “Accurates,” then use "name": "Accurates" (and you can keep "alternateName": "Accurate Management System" if that is a legal/long‐form name, or vice versa).
+
+Google will use the "name" field verbatim for Knowledge Panel attribution, so it’s best to exactly match the brand string visitors see.
+
+2. Logo URL
+You have
+
+json
+Copy
+Edit
+"logo": "https://accurates.com.sa/accurate-logo.png",
+"image": "https://accurates.com.sa/accurate-logo.png",
+Just make sure that URL really displays your final logo (and that it’s publicly reachable over HTTPS). If your live logo filename is actually accurates-logo.png (instead of “accurate-logo.png”), correct it here.
+
+Only the "logo" property is strictly necessary for the Organization object—Google ignores "image" in this context. Having them identical isn’t harmful, but you could remove "image" if you’d like to keep things lean.
+
+3. Which Graph Nodes Are Required?
+You currently have three @type nodes in a single @graph:
+
+Organization (detailed profile)
+
+WebSite (with a SearchAction)
+
+ProfessionalService
+
+This is valid JSON-LD, but you can simplify if you want Google to focus first on your Organization/Logo. For example:
+
+html
+Copy
+Edit
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Accurates",
+      "alternateName": "Accurate Management System",
+      "description": "Certified Odoo Silver Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.",
+      "url": "https://accurates.com.sa/",
+      "logo": "https://accurates.com.sa/assets/images/accurates-logo.png",
+      "foundingDate": "2014",
+      "numberOfEmployees": "50-100",
+      "slogan": "Your Trusted ERP Implementation Partner",
+      "knowsAbout": [
+        "Odoo ERP Implementation",
+        "Business Process Optimization",
+        "Digital Transformation",
+        "ZATCA E-Invoicing Compliance",
+        "Manufacturing Management",
+        "Inventory Management",
+        "Financial Management",
+        "CRM Solutions",
+        "Arabic Localization"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "SA",
+        "addressRegion": "Eastern Province",
+        "addressLocality": "Dammam"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+966-13-XXX-XXXX",
+          "contactType": "customer service",
+          "areaServed": "SA",
+          "availableLanguage": [
+            "English",
+            "Arabic"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "email": "info@accurates.com.sa",
+          "contactType": "customer service",
+          "areaServed": "SA"
+        }
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certification",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Odoo S.A.",
+          "url": "https://www.odoo.com"
+        },
+        "name": "Odoo Silver Partner Certification"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "Accurates",
+      "url": "https://accurates.com.sa/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://accurates.com.sa/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Accurates"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "name": "Accurates",
+      "description": "Certified Odoo Silver Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia",
+      "url": "https://accurates.com.sa/",
+      "serviceType": "ERP Implementation and Consulting",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Saudi Arabia"
+      }
+    }
+  ]
+}
+</script>
+Notice that I changed "name" to “Accurates” everywhere to match your brand.
+
+If you want to keep the legal or corporate name as “Accurate Management System,” you can swap those, but be certain whichever is on your visible header/text is what Google sees first.
+
+4. Where to Place This Snippet
+Drop the entire <script type="application/ld+json">…</script> into the <head> of your main HTML (just after your <meta> tags).
+
+If you’re serving a React/Vue/Next/Express site from Replit, ensure this JSON-LD is rendered server-side or included in the static HTML so that Googlebot can crawl it. (If you rely on a purely client-side injection after page load, Google might not always capture it.)
+
+5. Double-Check with Google’s Testing Tools
+After deployment, paste your homepage URL into:
+
+Rich Results Test (https://search.google.com/test/rich-results )
+
+You should see your Organization object recognized (with name/logo no errors).
+
+URL Inspection in Search Console
+
+Check that Google’s rendered HTML includes your JSON-LD.
+
+If any warnings appear (e.g., “Missing recommended field ‘sameAs’”), you can either ignore them or add social profiles.
+
+6. Keep Your <title> & Favicon in Sync
+In addition to JSON-LD, make sure your <title> tag in <head> looks like this example:
+
+html
+Copy
+Edit
+<head>
+  <title>Accurates | Certified Odoo Silver Partner in Saudi Arabia</title>
+  <meta name="description" content="Accurates is an official Odoo Silver Partner with 12+ years of ERP expertise in Saudi Arabia. Tailored implementations, support, and training." />
+  <link rel="icon" href="/favicon.ico" />
+  <!-- …other icons… -->
+  <!-- JSON-LD goes here -->
+</head>
+Google usually uses that <title> as your search snippet’s headline.
+
+A proper /favicon.ico (or /favicon-32x32.png) ensures the little logo shows up next to your result in mobile search and in Chrome’s tab bar.
+
+In summary, to display your logo and brand name correctly in search results:
+Match the "name" in Schema.org with exactly what your site’s visible header/logo text is (“Accurates” vs. “Accurate Management System”).
+
+Use the correct absolute URL for "logo" (HTTPS + correct path).
+
+Include a proper <title> and a <link rel="icon"> in your HTML <head>.
+
+Validate with Google’s Rich Results Test and URL Inspection to confirm the JSON-LD is being picked up.
+
+Once Google re-crawls and indexes with this updated schema, your search snippet should display:
+
+csharp
+Copy
+Edit
+[favicon/logo] Accurates | Certified Odoo Silver Partner in Saudi Arabia
+Accurates is an official Odoo Silver Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions…
+—and the correct logo/icon should appear alongside (especially on mobile or desktop with favicons enabled).
+
+
+
+
+
+
+
