@@ -142,8 +142,8 @@ export default function Services() {
               </h1>
               <p className={`text-lg mb-6 ${language === 'ar' ? 'rtl' : ''}`}>
                 {language === 'ar'
-                  ? "بصفتنا شريك أودو الفضي المعتمد، نقدم مجموعة كاملة من خدمات أودو التي تخدم أكثر من 14 منطقة في جميع أنحاء المملكة العربية السعودية، مما يساعد الشركات على تنفيذ وتخصيص وتحسين حلول أودو لتخطيط موارد المؤسسات في جميع أنحاء المملكة."
-                  : "As a Certified Odoo Silver Partner, we offer a complete range of Odoo services serving 14+ regions across Saudi Arabia, helping businesses implement, customize, and optimize their Odoo ERP solutions throughout the Kingdom."
+                  ? "بصفتنا شريك أودو الفضي المعتمد مع أكثر من 10 سنوات من الخبرة، نقدم مجموعة كاملة من خدمات أودو في جميع أنحاء المملكة العربية السعودية، مما يساعد الشركات على تنفيذ وتخصيص وتحسين حلول أودو لتخطيط موارد المؤسسات في جميع أنحاء المملكة."
+                  : "As a Certified Odoo Silver Partner with over 10 years of experience, we offer a complete range of Odoo services across Saudi Arabia, helping businesses implement, customize, and optimize their Odoo ERP solutions throughout the Kingdom."
                 }
               </p>
               <div className="flex justify-center mb-6">

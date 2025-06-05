@@ -70,8 +70,8 @@ export default function Contact() {
           : "Contact Your Odoo Partner in Saudi Arabia"
         }
         description={language === 'ar'
-          ? "تواصل مع أكيوريت لإدارة الأنظمة، شريك أودو الفضي الموثوق الذي يخدم أكثر من 14 منطقة في جميع أنحاء المملكة العربية السعودية. اتصل بنا للاستفسارات حول أودو، أو الدعم، أو لجدولة استشارة."
-          : "Get in touch with Accurate Management System, your trusted Odoo Silver Partner serving 14+ regions across Saudi Arabia. Contact us for Odoo inquiries, support, or to schedule a consultation."
+          ? "تواصل مع أكيوريت لإدارة الأنظمة، شريك أودو الفضي الموثوق مع أكثر من 10 سنوات من الخبرة في جميع أنحاء المملكة العربية السعودية. اتصل بنا للاستفسارات حول أودو، أو الدعم، أو لجدولة استشارة."
+          : "Get in touch with Accurate Management System, your trusted Odoo Silver Partner with over 10 years of experience across Saudi Arabia. Contact us for Odoo inquiries, support, or to schedule a consultation."
         }
         keywords={language === 'ar'
           ? [
