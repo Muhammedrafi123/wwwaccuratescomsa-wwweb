@@ -30,7 +30,7 @@ export function SEO({
   modifiedTime,
 }: SEOProps) {
   // Prepare the full title with company name and Odoo partnership
-  const fullTitle = `${title} | Accurate - Certified Odoo Silver Partner in Saudi Arabia`;
+  const fullTitle = `${title} | Accurate Management System - Certified Odoo Silver Partner in Saudi Arabia`;
   
   // Join keywords
   const keywordsString = keywords.join(", ");

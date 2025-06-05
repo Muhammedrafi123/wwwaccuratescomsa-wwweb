@@ -102,30 +102,146 @@ export default function Services() {
   const { language } = useLanguage();
   const servicesData = getServicesData(language);
   
+  // Schema markup for Services page - detailed service offerings
+  const servicesSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "provider": {
+      "@type": "Organization",
+      "name": "Accurate Management System",
+      "url": "https://accurates.com.sa"
+    },
+    "serviceType": "ERP Implementation and Consulting",
+    "name": "Odoo ERP Services",
+    "description": "Comprehensive Odoo ERP implementation and consulting services for businesses in Saudi Arabia",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Saudi Arabia"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Odoo Services Catalog",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Odoo Consultation",
+            "description": "Free consultation to understand business requirements and plan Odoo implementation strategy"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Odoo Gap Analysis",
+            "description": "Comprehensive analysis to identify gaps between current processes and Odoo capabilities"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Odoo Implementation",
+            "description": "Complete Odoo ERP implementation including configuration, customization, and deployment"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "ZATCA E-Invoicing Integration",
+            "description": "Saudi Arabia ZATCA compliant e-invoicing integration with Odoo ERP systems"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Odoo Customization",
+            "description": "Custom development and module creation to meet specific business requirements"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Odoo Migration",
+            "description": "Data migration from legacy systems to Odoo ERP with minimal downtime"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Odoo Support & Training",
+            "description": "Ongoing technical support and user training in English and Arabic"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Aramco Ariba Integration",
+            "description": "Integration between Odoo ERP and Aramco Ariba procurement platform"
+          }
+        }
+      ]
+    }
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://accurates.com.sa"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services",
+        "item": "https://accurates.com.sa/services"
+      }
+    ]
+  };
+
+  const combinedServicesSchema = {
+    "@context": "https://schema.org",
+    "@graph": [servicesSchema, breadcrumbSchema]
+  };
+  
   return (
     <>
       <SEO 
         title={language === 'ar' 
-          ? "خدمات أودو في المملكة العربية السعودية"
-          : "Odoo ERP Services in Saudi Arabia"
+          ? "خدمات أودو في المملكة العربية السعودية - أكيوريت لأنظمة الإدارة"
+          : "Odoo ERP Services in Saudi Arabia - Accurate Management System"
         }
         description={language === 'ar'
-          ? "استكشف خدمات أودو الشاملة لدينا بما في ذلك الاستشارات، التنفيذ، تكامل هيئة الزكاة والضريبة والجمارك، التخصيص، الترحيل، والدعم باللغة العربية للشركات في جميع أنحاء المملكة العربية السعودية."
-          : "Explore our comprehensive Odoo services including consultation, implementation, ZATCA integration, customization, migration, and Arabic support for businesses across Saudi Arabia."
+          ? "استكشف خدمات أودو الشاملة من شريك أودو الفضي المعتمد: الاستشارات، التنفيذ، تكامل هيئة الزكاة والضريبة والجمارك، التخصيص، الترحيل، والدعم باللغة العربية للشركات في جميع أنحاء المملكة العربية السعودية."
+          : "Explore comprehensive Odoo services from a certified Silver Partner: consultation, implementation, ZATCA integration, customization, migration, and Arabic support for businesses across Saudi Arabia."
         }
         keywords={[
+          "Accurate Management System services",
           "Odoo services Saudi Arabia", 
-          "Odoo ERP implementation", 
+          "Odoo ERP implementation KSA", 
           "ZATCA e-invoicing Odoo", 
-          "Odoo Silver Partner",
+          "Odoo Silver Partner services",
           "Odoo consulting Riyadh", 
           "Odoo consulting Dammam", 
           "Odoo consulting Jeddah", 
-          "Odoo migration Saudi", 
+          "Odoo migration Saudi Arabia", 
           "Odoo training Arabic", 
-          "Odoo support KSA"
+          "Odoo support KSA",
+          "Aramco Ariba integration",
+          "ERP customization Saudi Arabia"
         ]}
         ogType="website"
+        structuredData={combinedServicesSchema}
       />
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">

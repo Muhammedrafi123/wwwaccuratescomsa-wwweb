@@ -5,6 +5,86 @@ import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function About() {
   const { language } = useLanguage();
+  
+  // Schema markup for About page - emphasizing expertise and credentials
+  const aboutPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "Accurate Management System",
+      "alternateName": "Accurate",
+      "description": "Certified Odoo Silver Partner in Saudi Arabia with over 10 years of experience in ERP implementation and business digital transformation",
+      "url": "https://accurates.com.sa",
+      "logo": "https://accurates.com.sa/accurate-logo.png",
+      "foundingDate": "2014",
+      "expertise": [
+        "Odoo ERP Implementation",
+        "Business Process Analysis", 
+        "Digital Transformation",
+        "ZATCA E-Invoicing Compliance",
+        "Manufacturing Systems",
+        "Inventory Management",
+        "Financial Management",
+        "Customer Relationship Management",
+        "Arabic Localization"
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Professional Certification",
+        "name": "Odoo Silver Partner",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Odoo S.A.",
+          "url": "https://www.odoo.com"
+        }
+      },
+      "location": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "SA",
+          "addressRegion": "Eastern Province",
+          "addressLocality": "Dammam"
+        }
+      },
+      "serviceArea": {
+        "@type": "Country",
+        "name": "Saudi Arabia"
+      },
+      "knowsLanguage": ["English", "Arabic"],
+      "memberOf": {
+        "@type": "Organization",
+        "name": "Odoo Partner Network",
+        "url": "https://www.odoo.com/partners"
+      }
+    }
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://accurates.com.sa"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About Us",
+        "item": "https://accurates.com.sa/about"
+      }
+    ]
+  };
+
+  const combinedAboutSchema = {
+    "@context": "https://schema.org",
+    "@graph": [aboutPageSchema, breadcrumbSchema]
+  };
+
   return (
     <>
       <SEO
@@ -13,20 +93,24 @@ export default function About() {
           : "About Accurate Management System - Certified Odoo Silver Partner"
         }
         description={language === 'ar'
-          ? "تعرف على أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد في المملكة العربية السعودية مع أكثر من 12 عامًا من خبرة تنفيذ أودو ومقرها في الدمام وتخدم جميع المناطق."
-          : "Learn about Accurate Management System, a certified Odoo Silver Partner in Saudi Arabia with 12+ years of Odoo implementation experience based in Dammam and serving all regions."
+          ? "تعرف على أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد في المملكة العربية السعودية مع أكثر من 10 سنوات من الخبرة في تنفيذ أنظمة تخطيط موارد المؤسسات."
+          : "Learn about Accurate Management System, a certified Odoo Silver Partner in Saudi Arabia with over 10 years of experience in ERP implementation and digital transformation."
         }
         keywords={[
-          "Odoo Silver Partner", 
-          "Odoo Saudi Arabia", 
+          "Accurate Management System",
+          "Odoo Silver Partner Saudi Arabia", 
+          "Odoo certified partner KSA", 
+          "ERP implementation expertise",
           "Odoo consultants Dammam", 
           "Odoo consultants Riyadh",
           "Odoo consultants Jeddah", 
           "ZATCA compliant Odoo", 
           "Odoo Arabic support", 
-          "Odoo ERP Saudi"
+          "Digital transformation Saudi Arabia",
+          "Business process optimization"
         ]}
         ogType="website"
+        structuredData={combinedAboutSchema}
       />
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
