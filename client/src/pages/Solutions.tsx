@@ -193,8 +193,8 @@ export default function Solutions() {
               </h2>
               <p className="text-lg mb-8">
                 {language === 'ar'
-                  ? 'دع خبراء أودو المعتمدين لدينا يساعدونك في تنفيذ الحل المناسب لاحتياجات عملك. مع أكثر من 12+ عامًا من الخبرة في خدمة 14+ منطقة في جميع أنحاء المملكة العربية السعودية، نقدم حلولًا مخصصة تدفع الكفاءة والنمو.'
-                  : 'Let our certified Odoo experts help you implement the right solution for your business needs. With over 12+ years of experience serving 14+ regions across Saudi Arabia, we deliver tailored solutions that drive efficiency and growth.'
+                  ? 'دع خبراء أودو المعتمدين لدينا يساعدونك في تنفيذ الحل المناسب لاحتياجات عملك. مع أكثر من 12+ عامًا من الخبرة في جميع أنحاء المملكة العربية السعودية، نقدم حلولًا مخصصة تدفع الكفاءة والنمو.'
+                  : 'Let our certified Odoo experts help you implement the right solution for your business needs. With over 12+ years of experience across Saudi Arabia, we deliver tailored solutions that drive efficiency and growth.'
                 }
               </p>
               <div className={`flex flex-col sm:flex-row justify-center gap-4 ${language === 'ar' ? 'sm:flex-row-reverse' : ''}`}>

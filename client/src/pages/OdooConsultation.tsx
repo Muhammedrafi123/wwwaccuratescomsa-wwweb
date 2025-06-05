@@ -87,8 +87,8 @@ export default function OdooConsultation() {
             </p>
             <p className={`text-lg mb-6 text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
               {language === 'ar'
-                ? <>بصفتنا <span className="font-bold text-primary">شريك أودو الفضي المعتمد في المملكة العربية السعودية</span>، نحن شريكك الموثوق في الإدارة لخدمات التحول الرقمي وأتمتة العمليات التجارية. من خلال خدمة أكثر من 14 منطقة في جميع أنحاء المملكة، ساعدنا العديد من الشركات في المملكة العربية السعودية على الوصول إلى الإمكانات الكاملة لأودو.</>
-                : <>As the <span className="font-bold text-primary">Certified Odoo Silver Partner in Saudi Arabia</span>, we're your trusted management partner for digital transformation and business process automation services. Serving 14+ regions throughout the Kingdom, we've helped numerous businesses across Saudi Arabia access Odoo's full potential.</>
+                ? <>بصفتنا <span className="font-bold text-primary">شريك أودو الفضي المعتمد في المملكة العربية السعودية</span>، نحن شريكك الموثوق في الإدارة لخدمات التحول الرقمي وأتمتة العمليات التجارية. مع أكثر من 10 سنوات من الخبرة في جميع أنحاء المملكة، ساعدنا العديد من الشركات في المملكة العربية السعودية على الوصول إلى الإمكانات الكاملة لأودو.</>
+                : <>As the <span className="font-bold text-primary">Certified Odoo Silver Partner in Saudi Arabia</span>, we're your trusted management partner for digital transformation and business process automation services. With over 10 years of experience throughout the Kingdom, we've helped numerous businesses across Saudi Arabia access Odoo's full potential.</>
               }
             </p>
             <div className={`flex flex-col sm:flex-row gap-4 ${language === 'ar' ? 'justify-center sm:flex-row-reverse' : 'justify-center'}`}>

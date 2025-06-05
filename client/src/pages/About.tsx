@@ -43,8 +43,8 @@ export default function About() {
               </h1>
               <p className={`text-lg mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
-                  ? "مرحبًا بك في أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد الذي يخدم الشركات في أكثر من 14 منطقة في المملكة العربية السعودية. مع أكثر من 12 عامًا من خبرة أودو ERP المتخصصة، نجحنا في تنفيذ أكثر من 120 حل أودو للشركات السعودية من جميع الأحجام."
-                  : "Welcome to Accurate Management System, a Certified Odoo Silver Partner serving businesses across 14+ regions in Saudi Arabia. With over 12 years of specialized Odoo ERP experience, we've successfully implemented 120+ Odoo solutions for Saudi businesses of all sizes."
+                  ? "مرحبًا بك في أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد مع أكثر من 12 عامًا من الخبرة في خدمة الشركات في جميع أنحاء المملكة العربية السعودية. من خلال خبرتنا المتخصصة في أودو ERP، نجحنا في تنفيذ أكثر من 120 حل أودو للشركات السعودية من جميع الأحجام."
+                  : "Welcome to Accurate Management System, a Certified Odoo Silver Partner with over 12 years of experience serving businesses throughout Saudi Arabia. Through our specialized Odoo ERP expertise, we've successfully implemented 120+ Odoo solutions for Saudi businesses of all sizes."
                 }
               </p>
               <div className="flex justify-center my-6">
@@ -191,8 +191,8 @@ export default function About() {
                   </h3>
                   <p>
                     {language === 'ar'
-                      ? "نقدم دعمًا شاملاً لأودو في أكثر من 14 منطقة مع استشاريين وفنيين يتحدثون العربية يخدمون العملاء في جميع أنحاء المملكة."
-                      : "We provide comprehensive Odoo support across 14+ regions with Arabic-speaking consultants and technicians serving clients throughout the Kingdom."
+                      ? "نقدم دعمًا شاملاً لأودو مع أكثر من 10 سنوات من الخبرة ومع استشاريين وفنيين يتحدثون العربية يخدمون العملاء في جميع أنحاء المملكة."
+                      : "We provide comprehensive Odoo support with over 10 years of experience and Arabic-speaking consultants and technicians serving clients throughout the Kingdom."
                     }
                   </p>
                 </div>
