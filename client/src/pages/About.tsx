@@ -226,9 +226,9 @@ export default function About() {
                 </div>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-md">
-                <div className="text-4xl font-black text-primary mb-2">14+</div>
+                <div className="text-4xl font-black text-primary mb-2">100+</div>
                 <div className="text-sm text-gray-600">
-                  {language === 'ar' ? "مناطق نخدمها" : "Regions Served"}
+                  {language === 'ar' ? "عميل راضي" : "Happy Clients"}
                 </div>
               </div>
             </div>
