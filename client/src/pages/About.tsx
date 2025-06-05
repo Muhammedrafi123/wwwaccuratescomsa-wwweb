@@ -9,8 +9,8 @@ export default function About() {
     <>
       <SEO
         title={language === 'ar' 
-          ? "عن أكيوريت - شريك أودو الفضي المعتمد" 
-          : "About Accurate - Certified Odoo Silver Partner"
+          ? "عن أكيوريت لأنظمة الإدارة - شريك أودو الفضي المعتمد" 
+          : "About Accurate Management System - Certified Odoo Silver Partner"
         }
         description={language === 'ar'
           ? "تعرف على أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد في المملكة العربية السعودية مع أكثر من 12 عامًا من خبرة تنفيذ أودو ومقرها في الدمام وتخدم جميع المناطق."
