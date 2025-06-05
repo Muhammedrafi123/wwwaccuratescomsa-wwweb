@@ -16,7 +16,7 @@ export default function About() {
       "alternateName": "Accurate",
       "description": "Certified Odoo Silver Partner in Saudi Arabia with over 10 years of experience in ERP implementation and business digital transformation",
       "url": "https://accurates.com.sa",
-      "logo": "/accurate-logo.png",
+      "logo": "https://accurates.com.sa/assets/accurate-logo-CCMRPRCd.png",
       "foundingDate": "2014",
       "expertise": [
         "Odoo ERP Implementation",
