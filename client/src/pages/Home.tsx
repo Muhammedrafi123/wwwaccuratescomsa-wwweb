@@ -20,19 +20,7 @@ export default function Home() {
     "logo": "https://accurates.com.sa/assets/accurate-logo-CCMRPRCd.png",
     "image": "https://accurates.com.sa/assets/accurate-logo-CCMRPRCd.png",
     "foundingDate": "2014",
-    "numberOfEmployees": "50-100",
-    "slogan": "Your Trusted ERP Implementation Partner",
-    "knowsAbout": [
-      "Odoo ERP Implementation",
-      "Business Process Optimization",
-      "Digital Transformation",
-      "ZATCA E-Invoicing Compliance",
-      "Manufacturing Management",
-      "Inventory Management",
-      "Financial Management",
-      "CRM Solutions",
-      "Arabic Localization"
-    ],
+
     "areaServed": {
       "@type": "Country",
       "name": "Saudi Arabia"
@@ -59,48 +47,7 @@ export default function Home() {
       }
     ],
     "sameAs": [
-      "https://www.linkedin.com/company/accurate-management-system",
-      "https://twitter.com/accuratems"
-    ],
-    "hasCredential": {
-      "@type": "EducationalOccupationalCredential",
-      "credentialCategory": "certification",
-      "recognizedBy": {
-        "@type": "Organization",
-        "name": "Odoo S.A.",
-        "url": "https://www.odoo.com"
-      },
-      "name": "Odoo Silver Partner Certification"
-    },
-    "serviceArea": {
-      "@type": "AdministrativeArea",
-      "name": "Saudi Arabia"
-    },
-    "makesOffer": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Odoo ERP Implementation",
-          "description": "Complete Odoo ERP implementation services including analysis, customization, training, and support"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "ZATCA E-Invoicing Compliance",
-          "description": "ZATCA compliant e-invoicing solutions integrated with Odoo ERP systems"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Business Process Optimization",
-          "description": "Analysis and optimization of business processes through ERP implementation"
-        }
-      }
+      "https://www.linkedin.com/company/accurate-management-system"
     ]
   };
 
