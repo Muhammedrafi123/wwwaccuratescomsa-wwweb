@@ -59,6 +59,7 @@ import EquipmentRental from "@/pages/EquipmentRental";
 import Clients from "@/pages/Clients";
 import Locations from "@/pages/Locations";
 import Admin from "@/pages/Admin";
+import SchemaValidation from "@/pages/SchemaValidation";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
@@ -129,6 +130,7 @@ function Router() {
           <Route path="/blog/odoo-implementation-guide" component={BlogPost} />
           <Route path="/blog/zatca-compliance-odoo" component={BlogPost} />
           <Route path="/admin" component={Admin} />
+          <Route path="/schema-validation" component={SchemaValidation} />
           
           {/* Arabic Routes */}
           <Route path="/ar" component={Home} />
