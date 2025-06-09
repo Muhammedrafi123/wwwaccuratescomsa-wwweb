@@ -144,6 +144,9 @@ export default function OdooLoadingAnimation() {
         ) : (
           /* Call to Action Section */
           <div className="animate-in fade-in duration-800 slide-in-from-bottom-5">
+            <div className="text-white text-2xl md:text-3xl font-light tracking-wider mb-4 opacity-90">
+              {language === 'ar' ? 'أودو' : 'odoo'}
+            </div>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-3 tracking-tight">
               {language === 'ar' ? 'شريك أودو الفضي المعتمد في المملكة العربية السعودية' : 'Certified Odoo Silver Partner in Saudi Arabia'}
             </h2>
