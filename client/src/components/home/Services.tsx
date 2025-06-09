@@ -70,12 +70,21 @@ export default function Services() {
     },
     {
       icon: SupportIcon,
-      title: language === 'en' ? "Training & Support" : "تدريب ودعم",
+      title: language === 'en' ? "Odoo Training" : "تدريب أودو",
       description: language === 'en'
-        ? "Comprehensive training and multilingual support for your Odoo implementation."
-        : "تدريب شامل ودعم متعدد اللغات لتنفيذ أودو الخاص بك.",
+        ? "Comprehensive Odoo training programs for users and administrators in Arabic and English."
+        : "برامج تدريب شاملة على أودو للمستخدمين والمديرين باللغتين العربية والإنجليزية.",
       colorClass: "bg-accent/10 text-accent",
-      url: "/services/odoo-training-support"
+      url: "/services/odoo-training"
+    },
+    {
+      icon: SupportIcon,
+      title: language === 'en' ? "Odoo Support" : "دعم أودو",
+      description: language === 'en'
+        ? "24/7 multilingual technical support and maintenance for your Odoo system."
+        : "دعم فني ومتابعة متعددة اللغات على مدار الساعة لنظام أودو الخاص بك.",
+      colorClass: "bg-primary/10 text-primary",
+      url: "/services/odoo-support"
     }
   ];
 
