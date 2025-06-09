@@ -144,13 +144,19 @@ export default function OdooLoadingAnimation() {
         ) : (
           /* Call to Action Section */
           <div className="animate-in fade-in duration-800 slide-in-from-bottom-5">
-            <h2 className="text-3xl md:text-4xl font-semibold text-white mb-3 tracking-tight">
-              {language === 'ar' ? 'تبحث عن أودو؟' : 'Looking for Odoo?'}
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-3 tracking-tight">
+              {language === 'ar' ? 'شريك أودو الفضي المعتمد في المملكة العربية السعودية' : 'Certified Odoo Silver Partner in Saudi Arabia'}
             </h2>
-            <p className="text-white/80 text-base md:text-lg mb-8 max-w-md mx-auto leading-relaxed px-4">
+            <p className="text-white/90 text-lg md:text-xl mb-4 max-w-2xl mx-auto leading-relaxed px-4 font-medium">
               {language === 'ar' 
-                ? 'حلول تخطيط موارد المؤسسات المتوافقة مع هيئة الزكاة والضريبة والجمارك للشركات السعودية'
-                : 'ZATCA-compliant ERP solutions for Saudi businesses'
+                ? 'مكّن عملك بحلول أودو ERP المخصصة المصممة للشركات السعودية، مع التوافق الكامل مع الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك.'
+                : 'Empower your business with custom Odoo ERP solutions tailored for Saudi businesses, complete with ZATCA e-invoicing compliance.'
+              }
+            </p>
+            <p className="text-white/80 text-base md:text-lg mb-8 max-w-3xl mx-auto leading-relaxed px-4">
+              {language === 'ar' 
+                ? 'حوّل عملك مع حلول أودو ERP الشاملة، تتميز بالتوافق مع هيئة الزكاة والضريبة والجمارك الرائد في الصناعة، ودعم اللغة العربية، وخدمات التنفيذ المتخصصة من خبراء أودو الموثوق بهم في المملكة العربية السعودية.'
+                : 'Transform your business with our comprehensive Odoo ERP solutions, featuring industry-leading ZATCA compliance, Arabic language support, and expert implementation services from Saudi Arabia\'s trusted Odoo experts.'
               }
             </p>
             
