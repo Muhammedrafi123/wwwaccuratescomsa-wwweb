@@ -75,7 +75,7 @@ export default function Services() {
         ? "Comprehensive Odoo training programs for users and administrators in Arabic and English."
         : "برامج تدريب شاملة على أودو للمستخدمين والمديرين باللغتين العربية والإنجليزية.",
       colorClass: "bg-accent/10 text-accent",
-      url: "/services/odoo-training"
+      url: "/services/odoo-training-support"
     },
     {
       icon: SupportIcon,
@@ -84,7 +84,7 @@ export default function Services() {
         ? "24/7 multilingual technical support and maintenance for your Odoo system."
         : "دعم فني ومتابعة متعددة اللغات على مدار الساعة لنظام أودو الخاص بك.",
       colorClass: "bg-primary/10 text-primary",
-      url: "/services/odoo-support"
+      url: "/services/odoo-training-support"
     }
   ];
 
