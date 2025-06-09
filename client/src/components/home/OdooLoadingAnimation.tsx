@@ -54,18 +54,18 @@ export default function OdooLoadingAnimation() {
               {/* Pulse effect */}
               <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 border-2 border-[#714B67]/20 rounded-full animate-pulse-ring"></div>
               {/* Loading ring - progressive circular loading */}
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-24 h-24">
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32">
                 <svg className="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
                   <circle
                     cx="50"
                     cy="50"
-                    r="44"
+                    r="40"
                     fill="none"
                     stroke="#714B67"
-                    strokeWidth="6"
+                    strokeWidth="4"
                     strokeLinecap="round"
-                    strokeDasharray="276"
-                    strokeDashoffset="276"
+                    strokeDasharray="251"
+                    strokeDashoffset="251"
                     className="animate-loading-progress"
                   />
                 </svg>
