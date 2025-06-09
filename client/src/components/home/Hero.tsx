@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
-import HeroIllustration from "@/assets/svg/HeroIllustration";
+import OdooLoadingAnimation from "./OdooLoadingAnimation";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function Hero() {
@@ -38,7 +38,9 @@ export default function Hero() {
             </div>
           </div>
           <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'md:order-1' : ''}`}>
-            <HeroIllustration className={`w-full max-w-xl h-auto rounded-xl shadow-lg ${language === 'ar' ? 'rtl-mirror' : ''}`} />
+            <div className="w-full max-w-xl h-96 rounded-xl shadow-lg bg-gradient-to-br from-gray-50 to-gray-100">
+              <OdooLoadingAnimation />
+            </div>
           </div>
         </div>
       </div>

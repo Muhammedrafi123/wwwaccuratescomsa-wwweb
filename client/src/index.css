@@ -208,3 +208,193 @@ html[dir="rtl"] .mr-4 {
 .animate-scroll-horizontal {
   animation: scroll-horizontal 20s linear infinite;
 }
+
+/* Odoo Loading Animation Keyframes */
+@keyframes glow {
+  0% { 
+    opacity: 0.3;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+  100% { 
+    opacity: 0.8;
+    transform: translate(-50%, -50%) scale(1.2);
+  }
+}
+
+@keyframes pulse-ring {
+  0%, 100% { 
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.7;
+  }
+  50% { 
+    transform: translate(-50%, -50%) scale(1.1);
+    opacity: 0.3;
+  }
+}
+
+@keyframes float-1 {
+  0%, 100% { 
+    opacity: 0;
+    transform: translateY(0px);
+  }
+  25% {
+    opacity: 1;
+    transform: translateY(-20px);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(-40px);
+  }
+  75% {
+    opacity: 0.3;
+    transform: translateY(-60px);
+  }
+}
+
+@keyframes float-2 {
+  0%, 100% { 
+    opacity: 0;
+    transform: translateY(0px);
+  }
+  25% {
+    opacity: 1;
+    transform: translateY(-20px);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(-40px);
+  }
+  75% {
+    opacity: 0.3;
+    transform: translateY(-60px);
+  }
+}
+
+@keyframes float-3 {
+  0%, 100% { 
+    opacity: 0;
+    transform: translateY(0px);
+  }
+  25% {
+    opacity: 1;
+    transform: translateY(-20px);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(-40px);
+  }
+  75% {
+    opacity: 0.3;
+    transform: translateY(-60px);
+  }
+}
+
+@keyframes float-4 {
+  0%, 100% { 
+    opacity: 0;
+    transform: translateY(0px);
+  }
+  25% {
+    opacity: 1;
+    transform: translateY(-20px);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(-40px);
+  }
+  75% {
+    opacity: 0.3;
+    transform: translateY(-60px);
+  }
+}
+
+@keyframes fade-in-out {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+@keyframes progress {
+  0% { width: 0%; }
+  25% { width: 30%; }
+  50% { width: 60%; }
+  75% { width: 85%; }
+  100% { width: 100%; }
+}
+
+@keyframes bg-float {
+  0%, 100% { 
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.3;
+  }
+  50% { 
+    transform: translateY(-30px) rotate(180deg);
+    opacity: 0.6;
+  }
+}
+
+@keyframes trail-particle {
+  0% {
+    opacity: 0.7;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-50px) scale(0);
+  }
+}
+
+/* Animation Classes */
+.animate-glow {
+  animation: glow 3s ease-in-out infinite alternate;
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s ease-in-out infinite;
+}
+
+.animate-float-1 {
+  animation: float-1 4s ease-in-out infinite;
+  animation-delay: 0s;
+}
+
+.animate-float-2 {
+  animation: float-2 4s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+.animate-float-3 {
+  animation: float-3 4s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+.animate-float-4 {
+  animation: float-4 4s ease-in-out infinite;
+  animation-delay: 3s;
+}
+
+.animate-fade-in-out {
+  animation: fade-in-out 3s ease-in-out infinite;
+}
+
+.animate-progress {
+  animation: progress 4s ease-in-out infinite;
+}
+
+.animate-bg-float {
+  animation: bg-float 20s ease-in-out infinite;
+  animation-delay: 0s;
+}
+
+.animate-bg-float-delayed {
+  animation: bg-float 20s ease-in-out infinite;
+  animation-delay: 10s;
+}
+
+.animate-bg-float-mid {
+  animation: bg-float 20s ease-in-out infinite;
+  animation-delay: 5s;
+}
+
+.animate-trail-particle {
+  animation: trail-particle 1s ease-out forwards;
+}

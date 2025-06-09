@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odoo Loading Animation</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+        }
+
+        .loading-container {
+            text-align: center;
+            position: relative;
+        }
+
+        .odoo-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 40px;
+            position: relative;
+            padding: 40px;
+        }
+
+        .letter {
+            font-size: 120px;
+            font-weight: bold;
+            margin: 0 8px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .letter-o {
+            color: #8B4F9F;
+            position: relative;
+            overflow: visible;
+            z-index: 1;
+        }
+
+        .letter-d, .letter-o2, .letter-o3 {
+            color: #6c757d;
+        }
+
+        /* Animated loading ring for the first O */
+        .loading-ring {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 140px;
+            height: 140px;
+            border: 6px solid rgba(139, 79, 159, 0.1);
+            border-top: 6px solid #8B4F9F;
+            border-right: 6px solid rgba(139, 79, 159, 0.3);
+            border-radius: 50%;
+            animation: spin 1.5s linear infinite;
+            z-index: 2;
+        }
+
+        /* Pulsing effect */
+        .pulse-effect {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 160px;
+            height: 160px;
+            border: 2px solid rgba(139, 79, 159, 0.2);
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+            z-index: 1;
+        }
+
+        /* Glowing effect */
+        .glow-effect {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+            background: radial-gradient(circle, rgba(139, 79, 159, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: glow 3s ease-in-out infinite alternate;
+        }
+
+        /* Floating particles */
+        .particle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #8B4F9F;
+            border-radius: 50%;
+            opacity: 0;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .particle:nth-child(1) { 
+            top: 20%; 
+            left: 10%; 
+            animation-delay: 0s; 
+        }
+        .particle:nth-child(2) { 
+            top: 80%; 
+            left: 20%; 
+            animation-delay: 1s; 
+        }
+        .particle:nth-child(3) { 
+            top: 30%; 
+            right: 10%; 
+            animation-delay: 2s; 
+        }
+        .particle:nth-child(4) { 
+            bottom: 20%; 
+            right: 20%; 
+            animation-delay: 3s; 
+        }
+
+        .loading-text {
+            font-size: 24px;
+            color: #8B4F9F;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-top: 30px;
+            opacity: 0;
+            animation: fadeInOut 3s ease-in-out infinite;
+        }
+
+        .progress-bar {
+            width: 300px;
+            height: 4px;
+            background: rgba(139, 79, 159, 0.2);
+            border-radius: 2px;
+            margin: 30px auto;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #8B4F9F 0%, #B565D8 100%);
+            border-radius: 2px;
+            width: 0%;
+            animation: progress 4s ease-in-out infinite;
+        }
+
+        /* Keyframe animations */
+        @keyframes spin {
+            0% { transform: translate(-50%, -50%) rotate(0deg); }
+            100% { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { 
+                transform: translate(-50%, -50%) scale(1);
+                opacity: 0.7;
+            }
+            50% { 
+                transform: translate(-50%, -50%) scale(1.1);
+                opacity: 0.3;
+            }
+        }
+
+        @keyframes glow {
+            0% { 
+                opacity: 0.3;
+                transform: translate(-50%, -50%) scale(0.8);
+            }
+            100% { 
+                opacity: 0.8;
+                transform: translate(-50%, -50%) scale(1.2);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% { 
+                opacity: 0;
+                transform: translateY(0px);
+            }
+            25% {
+                opacity: 1;
+                transform: translateY(-20px);
+            }
+            50% {
+                opacity: 0.7;
+                transform: translateY(-40px);
+            }
+            75% {
+                opacity: 0.3;
+                transform: translateY(-60px);
+            }
+        }
+
+        @keyframes fadeInOut {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        @keyframes progress {
+            0% { width: 0%; }
+            25% { width: 30%; }
+            50% { width: 60%; }
+            75% { width: 85%; }
+            100% { width: 100%; }
+        }
+
+        /* Hover effect for interaction */
+        .loading-container:hover .letter-o {
+            animation: bounce 0.6s ease-in-out;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* Background animated elements */
+        .bg-circle {
+            position: absolute;
+            border-radius: 50%;
+            background: linear-gradient(45deg, rgba(139, 79, 159, 0.1), rgba(181, 101, 216, 0.1));
+            animation: bgFloat 20s ease-in-out infinite;
+        }
+
+        .bg-circle1 {
+            width: 200px;
+            height: 200px;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .bg-circle2 {
+            width: 150px;
+            height: 150px;
+            top: 70%;
+            right: 10%;
+            animation-delay: 10s;
+        }
+
+        .bg-circle3 {
+            width: 100px;
+            height: 100px;
+            top: 30%;
+            right: 30%;
+            animation-delay: 5s;
+        }
+
+        @keyframes bgFloat {
+            0%, 100% { 
+                transform: translateY(0px) rotate(0deg);
+                opacity: 0.3;
+            }
+            50% { 
+                transform: translateY(-30px) rotate(180deg);
+                opacity: 0.6;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background animated circles -->
+    <div class="bg-circle bg-circle1"></div>
+    <div class="bg-circle bg-circle2"></div>
+    <div class="bg-circle bg-circle3"></div>
+
+    <div class="loading-container">
+        <div class="odoo-logo">
+            <div class="letter letter-o">
+                o
+                <div class="glow-effect"></div>
+                <div class="pulse-effect"></div>
+                <div class="loading-ring"></div>
+            </div>
+            <div class="letter letter-d">d</div>
+            <div class="letter letter-o2">o</div>
+            <div class="letter letter-o3">o</div>
+            
+            <!-- Floating particles -->
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        
+        <div class="loading-text">Looking for Odoo?</div>
+        
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+    </div>
+
+    <script>
+        // Add some interactive particles on mouse move
+        document.addEventListener('mousemove', function(e) {
+            if (Math.random() > 0.95) {
+                createTrailParticle(e.clientX, e.clientY);
+            }
+        });
+
+        function createTrailParticle(x, y) {
+            const particle = document.createElement('div');
+            particle.style.position = 'fixed';
+            particle.style.left = x + 'px';
+            particle.style.top = y + 'px';
+            particle.style.width = '4px';
+            particle.style.height = '4px';
+            particle.style.background = '#8B4F9F';
+            particle.style.borderRadius = '50%';
+            particle.style.pointerEvents = 'none';
+            particle.style.opacity = '0.7';
+            particle.style.transition = 'all 1s ease-out';
+            particle.style.zIndex = '1000';
+            
+            document.body.appendChild(particle);
+            
+            setTimeout(() => {
+                particle.style.opacity = '0';
+                particle.style.transform = 'translateY(-50px) scale(0)';
+            }, 50);
+            
+            setTimeout(() => {
+                document.body.removeChild(particle);
+            }, 1000);
+        }
+    </script>
+</body>
+</html>
