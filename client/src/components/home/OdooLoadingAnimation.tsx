@@ -153,12 +153,6 @@ export default function OdooLoadingAnimation() {
                 : 'Empower your business with custom Odoo ERP solutions tailored for Saudi businesses, complete with ZATCA e-invoicing compliance.'
               }
             </p>
-            <p className="text-white/80 text-base md:text-lg mb-8 max-w-3xl mx-auto leading-relaxed px-4">
-              {language === 'ar' 
-                ? 'حوّل عملك مع حلول أودو ERP الشاملة، تتميز بالتوافق مع هيئة الزكاة والضريبة والجمارك الرائد في الصناعة، ودعم اللغة العربية، وخدمات التنفيذ المتخصصة من خبراء أودو الموثوق بهم في المملكة العربية السعودية.'
-                : 'Transform your business with our comprehensive Odoo ERP solutions, featuring industry-leading ZATCA compliance, Arabic language support, and expert implementation services from Saudi Arabia\'s trusted Odoo experts.'
-              }
-            </p>
             
             <Link href="/contact" className="inline-flex items-center gap-2 bg-gradient-to-r from-white to-gray-100 text-teal-600 px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 mb-8 group">
               <span>{language === 'ar' ? 'احجز استشارة مجانية' : 'Schedule Free Consultation'}</span>
