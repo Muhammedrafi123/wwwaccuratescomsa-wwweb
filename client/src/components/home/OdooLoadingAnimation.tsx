@@ -46,38 +46,38 @@ export default function OdooLoadingAnimation() {
         <div className="flex items-center justify-center mb-10 relative p-10">
           {/* Main Odoo Logo */}
           <div className="flex items-center">
-            {/* First O with animations */}
-            <div className="relative text-8xl md:text-9xl font-bold mx-2 text-purple-600 hover:animate-bounce">
+            {/* First O with animations - Official Odoo Purple */}
+            <div className="relative text-8xl md:text-9xl font-bold mx-2 text-[#714B67] hover:animate-bounce">
               o
               {/* Glow effect */}
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-purple-600/20 rounded-full animate-glow"></div>
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-[#714B67]/20 rounded-full animate-glow"></div>
               {/* Pulse effect */}
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 border-2 border-purple-600/20 rounded-full animate-pulse-ring"></div>
-              {/* Loading ring */}
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-28 h-28 border-4 border-purple-600/10 border-t-purple-600 border-r-purple-600/30 rounded-full animate-spin"></div>
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 border-2 border-[#714B67]/20 rounded-full animate-pulse-ring"></div>
+              {/* Loading ring - spinning around the O */}
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-36 h-36 border-4 border-transparent border-t-[#714B67] rounded-full animate-spin"></div>
             </div>
             
-            {/* Other letters */}
-            <div className="text-8xl md:text-9xl font-bold mx-2 text-gray-500">d</div>
-            <div className="text-8xl md:text-9xl font-bold mx-2 text-gray-500">o</div>
-            <div className="text-8xl md:text-9xl font-bold mx-2 text-gray-500">o</div>
+            {/* Other letters - Official Odoo Gray */}
+            <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">d</div>
+            <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">o</div>
+            <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">o</div>
           </div>
 
           {/* Floating particles */}
-          <div className="absolute top-[20%] left-[10%] w-1.5 h-1.5 bg-purple-600 rounded-full animate-float-1"></div>
-          <div className="absolute top-[80%] left-[20%] w-1.5 h-1.5 bg-purple-600 rounded-full animate-float-2"></div>
-          <div className="absolute top-[30%] right-[10%] w-1.5 h-1.5 bg-purple-600 rounded-full animate-float-3"></div>
-          <div className="absolute bottom-[20%] right-[20%] w-1.5 h-1.5 bg-purple-600 rounded-full animate-float-4"></div>
+          <div className="absolute top-[20%] left-[10%] w-1.5 h-1.5 bg-[#714B67] rounded-full animate-float-1"></div>
+          <div className="absolute top-[80%] left-[20%] w-1.5 h-1.5 bg-[#714B67] rounded-full animate-float-2"></div>
+          <div className="absolute top-[30%] right-[10%] w-1.5 h-1.5 bg-[#714B67] rounded-full animate-float-3"></div>
+          <div className="absolute bottom-[20%] right-[20%] w-1.5 h-1.5 bg-[#714B67] rounded-full animate-float-4"></div>
         </div>
 
         {/* Loading text */}
-        <div className="text-xl md:text-2xl text-purple-600 font-light tracking-widest mb-8 animate-fade-in-out">
+        <div className="text-xl md:text-2xl text-[#714B67] font-light tracking-widest mb-8 animate-fade-in-out">
           Looking for Odoo?
         </div>
 
         {/* Progress bar */}
-        <div className="w-72 h-1 bg-purple-600/20 rounded-full mx-auto overflow-hidden">
-          <div className="h-full bg-gradient-to-r from-purple-600 to-purple-400 rounded-full animate-progress"></div>
+        <div className="w-72 h-1 bg-[#714B67]/20 rounded-full mx-auto overflow-hidden">
+          <div className="h-full bg-gradient-to-r from-[#714B67] to-[#8C8C8C] rounded-full animate-progress"></div>
         </div>
       </div>
     </div>
