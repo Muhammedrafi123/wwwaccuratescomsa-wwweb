@@ -54,23 +54,42 @@ export default function ClientsSlider() {
           </p>
         </div>
 
-        {/* Static Client Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
-          {clients.map((client, index) => (
-            <div
-              key={index}
-              className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300"
-            >
-              <div className="h-24 w-full flex items-center justify-center mb-4">
-                <img 
-                  src={client.logo} 
-                  alt={`${client.name} logo`} 
-                  className="h-20 object-contain"
-                />
+        {/* Moving Client Slider */}
+        <div className="relative overflow-hidden">
+          <div className="flex animate-scroll-horizontal">
+            {/* First set of clients */}
+            {clients.map((client, index) => (
+              <div
+                key={`first-${index}`}
+                className="flex-shrink-0 w-64 mx-4 flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300"
+              >
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={client.logo} 
+                    alt={`${client.name} logo`} 
+                    className="h-20 object-contain"
+                  />
+                </div>
+                <h3 className="font-bold text-center text-sm">{client.name}</h3>
               </div>
-              <h3 className="font-bold text-center text-sm">{client.name}</h3>
-            </div>
-          ))}
+            ))}
+            {/* Duplicate set for seamless loop */}
+            {clients.map((client, index) => (
+              <div
+                key={`second-${index}`}
+                className="flex-shrink-0 w-64 mx-4 flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300"
+              >
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={client.logo} 
+                    alt={`${client.name} logo`} 
+                    className="h-20 object-contain"
+                  />
+                </div>
+                <h3 className="font-bold text-center text-sm">{client.name}</h3>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
