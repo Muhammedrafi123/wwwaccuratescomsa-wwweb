@@ -31,11 +31,7 @@ export default function OdooLoadingAnimation() {
     // Simulate loading process
     const simulateLoading = () => {
       setTimeout(() => {
-        setLoadingText(language === 'ar' ? 'أودو' : 'odoo');
-        
-        setTimeout(() => {
-          setShowCTA(true);
-        }, 1500);
+        setShowCTA(true);
       }, 2000);
     };
 
@@ -144,9 +140,6 @@ export default function OdooLoadingAnimation() {
         ) : (
           /* Call to Action Section */
           <div className="animate-in fade-in duration-800 slide-in-from-bottom-5">
-            <div className="text-white text-4xl md:text-6xl font-bold tracking-wider mb-6 opacity-95">
-              {language === 'ar' ? 'أودو' : 'odoo'}
-            </div>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-3 tracking-tight">
               {language === 'ar' ? 'شريك أودو الفضي المعتمد في المملكة العربية السعودية' : 'Certified Odoo Silver Partner in Saudi Arabia'}
             </h2>
