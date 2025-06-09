@@ -49,6 +49,8 @@ export default function OdooLoadingAnimation() {
             {/* First O with animations - Official Odoo Purple */}
             <div className="relative text-8xl md:text-9xl font-bold mx-2 text-[#714B67] hover:animate-bounce">
               o
+              {/* Large O symbol outline around the letter */}
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-44 h-44 border-4 border-[#714B67]/40 rounded-full"></div>
               {/* Glow effect */}
               <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-[#714B67]/20 rounded-full animate-glow"></div>
               {/* Pulse effect */}
