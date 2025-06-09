@@ -47,16 +47,14 @@ export default function OdooLoadingAnimation() {
           {/* Main Odoo Logo */}
           <div className="flex items-center">
             {/* First O with animations - Official Odoo Purple */}
-            <div className="relative text-8xl md:text-9xl font-bold mx-2 text-[#714B67] hover:animate-bounce">
+            <div className="relative text-8xl md:text-9xl font-bold mx-4 text-[#714B67] hover:animate-bounce">
               o
-              {/* Large O symbol outline around the letter */}
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-44 h-44 border-4 border-[#714B67]/40 rounded-full"></div>
               {/* Glow effect */}
               <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-[#714B67]/20 rounded-full animate-glow"></div>
               {/* Pulse effect */}
               <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 border-2 border-[#714B67]/20 rounded-full animate-pulse-ring"></div>
               {/* Loading ring - progressive circular loading */}
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-36 h-36">
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-28 h-28">
                 <svg className="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
                   <circle
                     cx="50"
