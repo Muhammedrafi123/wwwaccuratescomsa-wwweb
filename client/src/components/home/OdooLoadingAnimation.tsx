@@ -31,12 +31,12 @@ export default function OdooLoadingAnimation() {
     // Simulate loading process
     const simulateLoading = () => {
       setTimeout(() => {
-        setLoadingText(language === 'ar' ? 'تقريباً جاهز...' : 'Almost ready...');
+        setLoadingText(language === 'ar' ? 'أودو' : 'odoo');
         
         setTimeout(() => {
           setShowCTA(true);
-        }, 3000);
-      }, 4000);
+        }, 1500);
+      }, 2000);
     };
 
     createParticles();
