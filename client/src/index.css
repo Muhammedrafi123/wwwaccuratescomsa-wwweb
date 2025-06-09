@@ -398,3 +398,16 @@ html[dir="rtl"] .mr-4 {
 .animate-trail-particle {
   animation: trail-particle 1s ease-out forwards;
 }
+
+@keyframes loading-progress {
+  0% {
+    stroke-dashoffset: 289;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-loading-progress {
+  animation: loading-progress 2s ease-in-out infinite;
+}

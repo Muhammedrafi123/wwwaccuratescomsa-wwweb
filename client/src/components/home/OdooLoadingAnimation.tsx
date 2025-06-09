@@ -55,8 +55,23 @@ export default function OdooLoadingAnimation() {
               <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-[#714B67]/20 rounded-full animate-glow"></div>
               {/* Pulse effect */}
               <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 border-2 border-[#714B67]/20 rounded-full animate-pulse-ring"></div>
-              {/* Loading ring - spinning around the O */}
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-36 h-36 border-4 border-transparent border-t-[#714B67] rounded-full animate-spin"></div>
+              {/* Loading ring - progressive circular loading */}
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-36 h-36">
+                <svg className="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
+                  <circle
+                    cx="50"
+                    cy="50"
+                    r="46"
+                    fill="none"
+                    stroke="#714B67"
+                    strokeWidth="4"
+                    strokeLinecap="round"
+                    strokeDasharray="289"
+                    strokeDashoffset="289"
+                    className="animate-loading-progress"
+                  />
+                </svg>
+              </div>
             </div>
             
             {/* Other letters - Official Odoo Gray */}
