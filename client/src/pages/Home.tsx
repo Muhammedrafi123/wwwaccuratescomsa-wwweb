@@ -1,4 +1,4 @@
-import Hero from "@/components/home/Hero";
+import OdooLoadingAnimation from "@/components/home/OdooLoadingAnimation";
 import Services from "@/components/home/Services";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import Solutions from "@/components/home/Solutions";
@@ -132,7 +132,7 @@ export default function Home() {
         structuredData={combinedSchema}
       />
       <main>
-        <Hero />
+        <OdooLoadingAnimation />
         <Services />
         <WhyChooseUs />
         <Solutions />
