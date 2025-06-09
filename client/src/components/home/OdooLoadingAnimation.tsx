@@ -13,7 +13,7 @@ export default function OdooLoadingAnimation() {
       const particlesContainer = document.getElementById('particles');
       if (!particlesContainer) return;
       
-      const particleCount = 15;
+      const particleCount = 8;
       particlesContainer.innerHTML = ''; // Clear existing particles
 
       for (let i = 0; i < particleCount; i++) {
