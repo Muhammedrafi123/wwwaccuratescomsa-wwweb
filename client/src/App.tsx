@@ -60,6 +60,7 @@ import EquipmentRental from "@/pages/EquipmentRental";
 import Clients from "@/pages/Clients";
 import Locations from "@/pages/Locations";
 import Admin from "@/pages/Admin";
+import DatabaseManager from "@/pages/DatabaseManager";
 import SchemaValidation from "@/pages/SchemaValidation";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -119,6 +120,7 @@ function Router() {
           <Route path="/odoo-implementation-in-dammam" component={OdooImplementationDammam} />
           <Route path="/contact" component={Contact} />
           <Route path="/admin" component={Admin} />
+          <Route path="/database" component={DatabaseManager} />
           <Route path="/blog" component={Blog} />
           <Route path="/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
           <Route path="/blog/inventory-valuation-odoo-14" component={InventoryValuationBlogPost} />
