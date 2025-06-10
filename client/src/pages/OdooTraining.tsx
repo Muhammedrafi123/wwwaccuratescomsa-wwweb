@@ -819,10 +819,7 @@ export default function OdooTraining() {
                     </CardHeader>
                     
                     <CardContent>
-                      <div className="flex items-center justify-between">
-                        <Badge variant="outline">
-                          {language === 'en' ? video.category : video.categoryAr}
-                        </Badge>
+                      <div className="flex justify-end">
                         <Button asChild size="sm">
                           <a 
                             href={video.youtubeUrl} 
