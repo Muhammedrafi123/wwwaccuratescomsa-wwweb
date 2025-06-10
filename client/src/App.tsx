@@ -31,6 +31,7 @@ import OdooCustomization from "@/pages/OdooCustomization";
 import OdooImplementation from "@/pages/OdooImplementation";
 import OdooMigration from "@/pages/OdooMigration";
 import OdooTrainingSupport from "@/pages/OdooTrainingSupport";
+import OdooTraining from "@/pages/OdooTraining";
 import OdooIntegration from "@/pages/OdooIntegration";
 import OdooRiyadh from "@/pages/OdooRiyadh";
 import OdooNairyah from "@/pages/OdooNairyah";
