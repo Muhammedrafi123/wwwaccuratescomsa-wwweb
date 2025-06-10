@@ -624,17 +624,15 @@ export default function OdooTraining() {
     }
   ];
 
-  const getLevelColor = (level: string) => {
-    switch (level) {
-      case "Beginner":
-        return "bg-green-100 text-green-800";
-      case "Intermediate":
-        return "bg-yellow-100 text-yellow-800";
-      case "Advanced":
-        return "bg-red-100 text-red-800";
-      default:
-        return "bg-gray-100 text-gray-800";
-    }
+  const getYouTubeVideoId = (url: string) => {
+    const regex = /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^&\n?#]+)/;
+    const match = url.match(regex);
+    return match ? match[1] : null;
+  };
+
+  const getYouTubeThumbnail = (url: string) => {
+    const videoId = getYouTubeVideoId(url);
+    return videoId ? `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg` : null;
   };
 
   const uniqueCategories = new Set(trainingVideos.map(video => language === 'en' ? video.category : video.categoryAr));
@@ -707,59 +705,78 @@ export default function OdooTraining() {
         <section className="pb-16">
           <div className="container mx-auto px-4">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {trainingVideos.map((video) => (
-                <Card key={video.id} className="overflow-hidden hover:shadow-xl transition-shadow duration-300">
-                  <div className="relative">
-                    {/* YouTube Thumbnail Placeholder */}
-                    <div className="aspect-video bg-gradient-to-r from-gray-200 to-gray-300 flex items-center justify-center">
-                      <Play className="w-12 h-12 text-gray-600" />
+              {trainingVideos.map((video) => {
+                const thumbnail = getYouTubeThumbnail(video.youtubeUrl);
+                return (
+                  <Card key={video.id} className="overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div className="relative cursor-pointer" onClick={() => window.open(video.youtubeUrl, '_blank')}>
+                      {/* YouTube Thumbnail */}
+                      {thumbnail ? (
+                        <div className="aspect-video relative group">
+                          <img 
+                            src={thumbnail} 
+                            alt={language === 'en' ? video.title : video.titleAr}
+                            className="w-full h-full object-cover"
+                            onError={(e) => {
+                              // Fallback to medium quality thumbnail if maxres fails
+                              const target = e.target as HTMLImageElement;
+                              const videoId = getYouTubeVideoId(video.youtubeUrl);
+                              if (videoId && target.src.includes('maxresdefault')) {
+                                target.src = `https://img.youtube.com/vi/${videoId}/mqdefault.jpg`;
+                              }
+                            }}
+                          />
+                          {/* Play button overlay */}
+                          <div className="absolute inset-0 bg-black/20 flex items-center justify-center group-hover:bg-black/30 transition-colors">
+                            <div className="bg-red-600 rounded-full p-4 group-hover:scale-110 transition-transform">
+                              <Play className="w-8 h-8 text-white fill-white" />
+                            </div>
+                          </div>
+                        </div>
+                      ) : (
+                        <div className="aspect-video bg-gradient-to-r from-gray-200 to-gray-300 flex items-center justify-center">
+                          <Play className="w-12 h-12 text-gray-600" />
+                        </div>
+                      )}
+                      <div className="absolute bottom-4 right-4">
+                        <Badge variant="secondary" className="bg-black/70 text-white">
+                          <Clock className="w-3 h-3 mr-1" />
+                          {video.duration}
+                        </Badge>
+                      </div>
                     </div>
-                    <div className="absolute top-4 left-4">
-                      <Badge className={getLevelColor(video.level)}>
-                        {language === 'en' ? video.level : 
-                          video.level === 'Beginner' ? 'مبتدئ' :
-                          video.level === 'Intermediate' ? 'متوسط' : 'متقدم'
-                        }
-                      </Badge>
-                    </div>
-                    <div className="absolute bottom-4 right-4">
-                      <Badge variant="secondary">
-                        <Clock className="w-3 h-3 mr-1" />
-                        {video.duration}
-                      </Badge>
-                    </div>
-                  </div>
-                  
-                  <CardHeader>
-                    <CardTitle className="line-clamp-2">
-                      {language === 'en' ? video.title : video.titleAr}
-                    </CardTitle>
-                    <CardDescription className="line-clamp-3">
-                      {language === 'en' ? video.description : video.descriptionAr}
-                    </CardDescription>
-                  </CardHeader>
-                  
-                  <CardContent>
-                    <div className="flex items-center justify-between">
-                      <Badge variant="outline">
-                        {language === 'en' ? video.category : video.categoryAr}
-                      </Badge>
-                      <Button asChild size="sm">
-                        <a 
-                          href={video.youtubeUrl} 
-                          target="_blank" 
-                          rel="noopener noreferrer"
-                          className="flex items-center gap-2"
-                        >
-                          <Play className="w-4 h-4" />
-                          {language === 'en' ? 'Watch' : 'مشاهدة'}
-                          <ExternalLink className="w-3 h-3" />
-                        </a>
-                      </Button>
-                    </div>
-                  </CardContent>
-                </Card>
-              ))}
+                    
+                    <CardHeader>
+                      <CardTitle className="line-clamp-2">
+                        {language === 'en' ? video.title : video.titleAr}
+                      </CardTitle>
+                      <CardDescription className="line-clamp-3">
+                        {language === 'en' ? video.description : video.descriptionAr}
+                      </CardDescription>
+                    </CardHeader>
+                    
+                    <CardContent>
+                      <div className="flex items-center justify-between">
+                        <Badge variant="outline">
+                          {language === 'en' ? video.category : video.categoryAr}
+                        </Badge>
+                        <Button asChild size="sm">
+                          <a 
+                            href={video.youtubeUrl} 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            className="flex items-center gap-2"
+                          >
+                            <Play className="w-4 h-4" />
+                            {language === 'en' ? 'Watch' : 'مشاهدة'}
+                            <ExternalLink className="w-3 h-3" />
+                          </a>
+                        </Button>
+                      </div>
+                    </CardContent>
+                  </Card>
+                );
+              })}
             </div>
           </div>
         </section>
