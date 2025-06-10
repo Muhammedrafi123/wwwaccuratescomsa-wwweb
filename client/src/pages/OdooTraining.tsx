@@ -807,12 +807,6 @@ export default function OdooTraining() {
                           </div>
                         </div>
                       </div>
-                      <div className="absolute bottom-4 right-4">
-                        <Badge variant="secondary" className="bg-black/70 text-white">
-                          <Clock className="w-3 h-3 mr-1" />
-                          {video.duration}
-                        </Badge>
-                      </div>
                     </div>
                     
                     <CardHeader>
