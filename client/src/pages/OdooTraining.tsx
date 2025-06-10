@@ -625,14 +625,18 @@ export default function OdooTraining() {
   ];
 
   const getYouTubeVideoId = (url: string) => {
-    const regex = /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^&\n?#]+)/;
+    // Enhanced regex to handle various YouTube URL formats including parameters
+    const regex = /(?:youtube\.com\/(?:[^\/]+\/.+\/|(?:v|e(?:mbed)?)\/|.*[?&]v=)|youtu\.be\/)([^"&?\/\s]{11})/;
     const match = url.match(regex);
-    return match ? match[1] : null;
+    return match ? match[1].split('?')[0].split('&')[0] : null;
   };
 
   const getYouTubeThumbnail = (url: string) => {
     const videoId = getYouTubeVideoId(url);
-    return videoId ? `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg` : null;
+    if (!videoId) return null;
+    
+    // Try high quality first, will fallback in onError
+    return `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
   };
 
   const uniqueCategories = new Set(trainingVideos.map(video => language === 'en' ? video.category : video.categoryAr));
@@ -711,33 +715,57 @@ export default function OdooTraining() {
                   <Card key={video.id} className="overflow-hidden hover:shadow-xl transition-shadow duration-300">
                     <div className="relative cursor-pointer" onClick={() => window.open(video.youtubeUrl, '_blank')}>
                       {/* YouTube Thumbnail */}
-                      {thumbnail ? (
-                        <div className="aspect-video relative group">
+                      <div className="aspect-video relative group">
+                        {thumbnail ? (
                           <img 
                             src={thumbnail} 
                             alt={language === 'en' ? video.title : video.titleAr}
                             className="w-full h-full object-cover"
+                            loading="lazy"
+                            onLoad={() => {
+                              console.log(`Thumbnail loaded: ${thumbnail}`);
+                            }}
                             onError={(e) => {
-                              // Fallback to medium quality thumbnail if maxres fails
                               const target = e.target as HTMLImageElement;
                               const videoId = getYouTubeVideoId(video.youtubeUrl);
-                              if (videoId && target.src.includes('maxresdefault')) {
-                                target.src = `https://img.youtube.com/vi/${videoId}/mqdefault.jpg`;
+                              console.log(`Thumbnail error for ${video.title}, videoId: ${videoId}, current src: ${target.src}`);
+                              
+                              if (videoId) {
+                                if (target.src.includes('hqdefault')) {
+                                  target.src = `https://img.youtube.com/vi/${videoId}/mqdefault.jpg`;
+                                  console.log(`Trying mqdefault: ${target.src}`);
+                                } else if (target.src.includes('mqdefault')) {
+                                  target.src = `https://img.youtube.com/vi/${videoId}/default.jpg`;
+                                  console.log(`Trying default: ${target.src}`);
+                                } else {
+                                  // Show fallback UI
+                                  target.style.display = 'none';
+                                  const fallback = target.nextElementSibling as HTMLElement;
+                                  if (fallback) fallback.style.display = 'flex';
+                                }
                               }
                             }}
                           />
-                          {/* Play button overlay */}
-                          <div className="absolute inset-0 bg-black/20 flex items-center justify-center group-hover:bg-black/30 transition-colors">
-                            <div className="bg-red-600 rounded-full p-4 group-hover:scale-110 transition-transform">
-                              <Play className="w-8 h-8 text-white fill-white" />
-                            </div>
+                        ) : null}
+                        
+                        {/* Fallback when no thumbnail or load fails */}
+                        <div 
+                          className="absolute inset-0 bg-gradient-to-r from-purple-600 to-pink-600 flex items-center justify-center"
+                          style={{ display: thumbnail ? 'none' : 'flex' }}
+                        >
+                          <div className="text-center text-white">
+                            <Play className="w-12 h-12 mx-auto mb-2" />
+                            <p className="text-sm font-medium">Video Preview</p>
                           </div>
                         </div>
-                      ) : (
-                        <div className="aspect-video bg-gradient-to-r from-gray-200 to-gray-300 flex items-center justify-center">
-                          <Play className="w-12 h-12 text-gray-600" />
+                        
+                        {/* Play button overlay */}
+                        <div className="absolute inset-0 bg-black/20 flex items-center justify-center group-hover:bg-black/30 transition-colors">
+                          <div className="bg-red-600 rounded-full p-4 group-hover:scale-110 transition-transform">
+                            <Play className="w-8 h-8 text-white fill-white" />
+                          </div>
                         </div>
-                      )}
+                      </div>
                       <div className="absolute bottom-4 right-4">
                         <Badge variant="secondary" className="bg-black/70 text-white">
                           <Clock className="w-3 h-3 mr-1" />
