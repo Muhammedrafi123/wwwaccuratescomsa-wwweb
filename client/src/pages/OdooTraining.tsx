@@ -674,26 +674,12 @@ export default function OdooTraining() {
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
                 {language === 'en' ? 'Odoo Training Videos' : 'فيديوهات تدريب أودو'}
               </h1>
-              <p className="text-xl mb-8 opacity-90">
+              <p className="text-lg mb-8 opacity-90 max-w-4xl mx-auto leading-relaxed">
                 {language === 'en' 
-                  ? 'Master Odoo ERP with our comprehensive video training library. Learn at your own pace with expert guidance in Arabic and English.'
-                  : 'أتقن نظام أودو ERP مع مكتبة التدريب المرئي الشاملة. تعلم بوتيرتك الخاصة مع إرشاد الخبراء باللغتين العربية والإنجليزية.'
+                  ? 'Welcome to our Odoo training videos and documentation page! We understand that mastering a software like Odoo ERP can be challenging, with users typically grasping only 20 to 40% during training sessions. To bridge this gap, we offer comprehensive documentation and supporting videos. These resources cover various scenarios encountered in your day-to-day use of Odoo, empowering you to efficiently navigate its functionalities. Explore our collection below and leverage these videos as invaluable aids in maximizing your proficiency with Odoo.'
+                  : 'مرحباً بكم في صفحة فيديوهات ووثائق تدريب أودو! نحن ندرك أن إتقان برنامج مثل أودو ERP يمكن أن يكون تحدياً، حيث يستوعب المستخدمون عادة 20 إلى 40% فقط خلال جلسات التدريب. لسد هذه الفجوة، نقدم وثائق شاملة وفيديوهات داعمة. تغطي هذه الموارد سيناريوهات مختلفة تواجهها في استخدامك اليومي لأودو، مما يمكنك من التنقل بكفاءة في وظائفه. استكشف مجموعتنا أدناه واستفد من هذه الفيديوهات كمساعدات قيمة في تعظيم إتقانك لأودو.'
                 }
               </p>
-              <div className="flex flex-wrap justify-center gap-4 mb-8">
-                <Badge variant="secondary" className="text-lg px-4 py-2">
-                  <Users className="w-4 h-4 mr-2" />
-                  {language === 'en' ? '500+ Students' : '500+ طالب'}
-                </Badge>
-                <Badge variant="secondary" className="text-lg px-4 py-2">
-                  <Star className="w-4 h-4 mr-2" />
-                  {language === 'en' ? '4.9/5 Rating' : 'تقييم 4.9/5'}
-                </Badge>
-                <Badge variant="secondary" className="text-lg px-4 py-2">
-                  <Clock className="w-4 h-4 mr-2" />
-                  {language === 'en' ? '20+ Hours' : '20+ ساعة'}
-                </Badge>
-              </div>
             </div>
           </div>
         </section>
