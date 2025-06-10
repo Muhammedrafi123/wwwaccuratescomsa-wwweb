@@ -1,0 +1,55 @@
+Onboarding	
+Change user language	https://youtu.be/WI0EjLbR4bc?si=Wbl-NnilLun7ZZC9
+Changing or resetting password	https://youtu.be/XFY_rdCnGAI?si=q8akQB8BnU7yaZjb
+ERROR- Unable to send a message	https://youtu.be/IqpGtjU-mUM?si=8r1PLFwrxduuDJAe
+Changing the Password for a User by the Admin	https://youtu.be/u4S81NK0Cfk
+Sales Management	
+Create a product	https://youtu.be/AxuWnWiz_HE?si=5oMON5fq8GR8WH-l
+Customer creation	https://youtu.be/Ob-G3LyfHA4?si=i6vEL0A91ZirkYEy
+Creation of customer with National Address	https://youtu.be/73_X2tE_Ceg?si=6dz4PG0RsvxD7xQm
+Create a quotation	https://youtu.be/jgsJ1bgvWmk?si=celg4qY1IPxChcAg
+Convert a quotation to a sales order	https://youtu.be/-C6-mJNvUqI?si=6z3AT4u-yHjw8Cxl
+Revise a quotation	https://youtu.be/J3QGzxxWA7w?si=Nl4-Ob7p2lft5pV4
+Manage a complete delivery from sales order	https://youtu.be/IHdA1mZjl-4?si=xImgJFB_TSxSQe4P
+Manage a partial delivery	https://youtu.be/dledeQ2BiFI?si=RYdMYJ2LY38LfsmD
+Generating daily sales report	https://youtu.be/585053CgYAA
+Creating Order line Pricelist	https://www.youtube.com/watch?v=383Gk0QliHI
+Accounts Management	
+Create a Partial Invoice	https://youtu.be/Mwb6goI8pLM?si=Xvl1j2gSnmn75jjX
+Create a Full Invoice	https://youtu.be/_hh9Gefe0qU?si=cQ4_cLahO7eCc3ri
+Create an Advanced Invoice	https://youtu.be/q8YwcCuIt6E?si=u1I16eeoOc6AsWcv
+Create a 100% Advanced Invoice	https://youtu.be/XwJVRrB80dQ?si=MobYbnjmRalA3Sic
+Create a Proforma Invoice	https://youtu.be/gsey11m7_Xw?si=qSI-sS_u8BfwP2un
+Register a Payment	https://youtu.be/1jDgsqIejb4?si=mljXTcJFdF3HtKLw
+Add a Bank and Bank Account	https://youtu.be/0OwQx29y7yY?si=dfEJYA9cNfOvtkdV
+Booking Custom Charges	https://youtu.be/pRs1bwQ5l70
+Updating Currency Rates	https://youtu.be/tKMPuUWBVEc
+To Create Credit Note without prior existence of Invoice	https://youtu.be/Sag8hbaKFPI
+To Create Advance Invoice and Its Deduction in Subsequent Invoice	https://youtu.be/lF9Ljg-9aBE
+To Register Expenses of the Company	https://youtu.be/auJR8D-5a2c
+To Create Cash Account	https://youtu.be/fdi9fmumGYM
+To Register Customer Payments and Reconciliation Methods	https://youtu.be/o5uBpBXaoLY
+Deduction of Advance Invoice in the corresponding Invoice	https://youtu.be/zzIyzwzLJWw
+Purchase Mangement	
+Creation of Vendor and Product​	https://youtu.be/i4rmwJbM4Xo?si=YY3BL_RKXaAVP-ye
+Creation of Purchase Request (PR)	https://www.youtube.com/watch?v=-FahuR7DUq4
+Creation of Purchase Order (PO )	https://youtu.be/zxWrWmMaDME
+Creation of RFQ	https://youtu.be/l3Uy4HQWQrM?si=zrVsRV3EMaUVB4-m
+Creation of Purchase Vendor Pricelist	https://www.youtube.com/watch?v=mzSTqLqZt5Q
+Revise a PO	https://youtu.be/7o2rDcIWcEQ?si=_5ZHxuv6PZG7zhNP
+Inventory Mangement	
+Addition of quantity to the products	https://youtu.be/eL8IgBhI7Eg
+Adding bulk quantity of products	https://youtu.be/HRc7QmAj27U
+Bill of Materials	https://youtu.be/w_7JO6WQl4A
+General Features	
+Attaching Support Documents in Odoo	https://youtu.be/YFdPlfrn65U?si=ZdZxFfsP1nuKMBKN
+​To Schedule an activity	https://youtu.be/t8fBHrlbslI?si=W8SYFJyI10oqLd7s
+To Print multiple documents at once	https://youtu.be/LvoXcXoB3S4
+To Duplicate the records (PO, PR, SO, Quotation, etc.)	https://youtu.be/yWtfH-nV1OI
+To Archive, Unarchive the records ( Products, Customers or Vendors)	https://youtu.be/iYMGyXz_xws
+How to use Search	https://youtu.be/y8QzAkArIM8
+How to use Group by	https://youtu.be/-gjmqG6qFB8
+How to use Filter	https://youtu.be/ldxDFrZu2hk
+How to use Favorites	https://youtu.be/MjbpHIO_FMw
+How to use Dashboard for Data Analysis	https://www.youtube.com/watch?v=mnlvknw7RWY
+Invoicing Solution Demo	https://youtu.be/rsIrqPGmToc
