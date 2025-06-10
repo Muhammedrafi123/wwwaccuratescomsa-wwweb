@@ -1,0 +1,58 @@
+Odoo User Training and Support
+Welcome to our Odoo training videos and documentation page! We understand that mastering a software like Odoo ERP can be challenging, with users typically grasping only 20 to 40% during training sessions. To bridge this gap, we offer comprehensive documentation and supporting videos. These resources cover various scenarios encountered in your day-to-day use of Odoo, empowering you to efficiently navigate its functionalities. Explore our collection below and leverage these videos as invaluable aids in maximizing your proficiency with Odoo.
+Onboarding
+Change user language
+Changing or resetting password
+ERROR- Unable to send a message
+Changing the Password for a User by the Admin
+Sales Management
+
+Create a product
+Customer creation
+ Creation of customer with National Address
+Create a quotation
+Convert a quotation to a sales order
+Revise a quotation
+Manage a complete delivery from sales order
+Manage a partial delivery
+Generating daily sales report
+Creating Order line Pricelist
+Accounts Management
+Create a Partial Invoice
+Create a Full Invoice
+Create an Advanced Invoice
+Create a 100% Advanced Invoice
+Create a Proforma Invoice
+Register a Payment
+Add a Bank and Bank Account
+Booking Custom Charges
+Updating Currency Rates 
+To Create Credit Note without prior existence of Invoice 
+To Create Advance Invoice and Its Deduction in Subsequent Invoice
+To Register Expenses of the Company 
+To Create Cash Account
+To Register Customer Payments and Reconciliation Methods  
+ Deduction of Advance Invoice in the corresponding Invoice
+Purchase Mangement
+Creation of Vendor and Product​
+Creation of Purchase Request (PR)
+Creation of Purchase Order (PO )
+Creation of RFQ 
+Creation of Purchase Vendor Pricelist
+Revise a PO
+Inventory Mangement
+Addition of quantity to the products
+Adding bulk quantity of products
+Bill of Materials
+General Features
+ Attaching Support Documents in Odoo
+​To Schedule an activity
+To Print multiple documents at once
+To Duplicate the records (PO, PR, SO, Quotation, etc.)
+To Archive, Unarchive the records ( Products, Customers or Vendors) 
+How to use Search
+How to use Group by
+How to use Filter
+How to use Favorites
+How to use Dashboard for Data Analysis
+Invoicing Solution Demo

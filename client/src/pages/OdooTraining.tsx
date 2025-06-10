@@ -22,79 +22,365 @@ interface TrainingVideo {
 export default function OdooTraining() {
   const { language } = useLanguage();
 
-  // Placeholder structure - replace with your actual YouTube links
   const trainingVideos: TrainingVideo[] = [
+    // Onboarding
     {
-      id: "intro-odoo",
-      title: "Introduction to Odoo ERP",
-      titleAr: "مقدمة في نظام أودو ERP",
-      description: "Learn the basics of Odoo ERP system and its core functionalities",
-      descriptionAr: "تعلم أساسيات نظام أودو ERP ووظائفه الأساسية",
+      id: "change-user-language",
+      title: "Change User Language",
+      titleAr: "تغيير لغة المستخدم",
+      description: "Learn how to change your user interface language in Odoo",
+      descriptionAr: "تعلم كيفية تغيير لغة واجهة المستخدم في أودو",
       youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_1",
-      duration: "15:30",
+      duration: "5:30",
       level: "Beginner",
-      category: "Getting Started",
-      categoryAr: "البداية"
+      category: "Onboarding",
+      categoryAr: "التهيئة الأولية"
     },
     {
-      id: "odoo-sales",
-      title: "Odoo Sales Management",
-      titleAr: "إدارة المبيعات في أودو",
-      description: "Complete guide to managing sales processes in Odoo",
-      descriptionAr: "دليل شامل لإدارة عمليات المبيعات في أودو",
+      id: "reset-password",
+      title: "Changing or Resetting Password",
+      titleAr: "تغيير أو إعادة تعيين كلمة المرور",
+      description: "Step-by-step guide to reset your password in Odoo",
+      descriptionAr: "دليل خطوة بخطوة لإعادة تعيين كلمة المرور في أودو",
       youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_2",
-      duration: "25:45",
-      level: "Intermediate",
-      category: "Sales",
-      categoryAr: "المبيعات"
+      duration: "4:15",
+      level: "Beginner",
+      category: "Onboarding",
+      categoryAr: "التهيئة الأولية"
     },
     {
-      id: "odoo-accounting",
-      title: "Odoo Accounting & Finance",
-      titleAr: "المحاسبة والمالية في أودو",
-      description: "Master Odoo's accounting module with ZATCA compliance",
-      descriptionAr: "أتقن وحدة المحاسبة في أودو مع التوافق مع هيئة الزكاة والضريبة",
+      id: "admin-password-change",
+      title: "Changing Password for User by Admin",
+      titleAr: "تغيير كلمة المرور للمستخدم من قبل المدير",
+      description: "Admin guide to change user passwords in Odoo",
+      descriptionAr: "دليل المدير لتغيير كلمات مرور المستخدمين في أودو",
       youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_3",
-      duration: "35:20",
-      level: "Advanced",
-      category: "Accounting",
-      categoryAr: "المحاسبة"
+      duration: "6:20",
+      level: "Intermediate",
+      category: "Onboarding",
+      categoryAr: "التهيئة الأولية"
     },
+    
+    // Sales Management
     {
-      id: "odoo-inventory",
-      title: "Inventory Management in Odoo",
-      titleAr: "إدارة المخزون في أودو",
-      description: "Learn warehouse and inventory management best practices",
-      descriptionAr: "تعلم أفضل ممارسات إدارة المستودعات والمخزون",
+      id: "create-product",
+      title: "Create a Product",
+      titleAr: "إنشاء منتج",
+      description: "Learn how to create and configure products in Odoo",
+      descriptionAr: "تعلم كيفية إنشاء وتكوين المنتجات في أودو",
       youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_4",
-      duration: "28:15",
-      level: "Intermediate",
-      category: "Inventory",
-      categoryAr: "المخزون"
+      duration: "12:30",
+      level: "Beginner",
+      category: "Sales Management",
+      categoryAr: "إدارة المبيعات"
     },
     {
-      id: "odoo-manufacturing",
-      title: "Odoo Manufacturing Operations",
-      titleAr: "عمليات التصنيع في أودو",
-      description: "Complete manufacturing workflow and production planning",
-      descriptionAr: "سير عمل التصنيع الكامل وتخطيط الإنتاج",
+      id: "customer-creation",
+      title: "Customer Creation",
+      titleAr: "إنشاء عميل",
+      description: "Complete guide to creating customer records in Odoo",
+      descriptionAr: "دليل شامل لإنشاء سجلات العملاء في أودو",
       youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_5",
-      duration: "42:30",
-      level: "Advanced",
-      category: "Manufacturing",
-      categoryAr: "التصنيع"
+      duration: "10:45",
+      level: "Beginner",
+      category: "Sales Management",
+      categoryAr: "إدارة المبيعات"
     },
     {
-      id: "odoo-hrms",
-      title: "Human Resources Management",
-      titleAr: "إدارة الموارد البشرية",
-      description: "HR processes, payroll, and employee management in Odoo",
-      descriptionAr: "عمليات الموارد البشرية والرواتب وإدارة الموظفين في أودو",
+      id: "customer-national-address",
+      title: "Customer Creation with National Address",
+      titleAr: "إنشاء عميل مع العنوان الوطني",
+      description: "Create customers with Saudi National Address integration",
+      descriptionAr: "إنشاء العملاء مع تكامل العنوان الوطني السعودي",
       youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_6",
-      duration: "30:45",
+      duration: "15:20",
       level: "Intermediate",
-      category: "Human Resources",
-      categoryAr: "الموارد البشرية"
+      category: "Sales Management",
+      categoryAr: "إدارة المبيعات"
+    },
+    {
+      id: "create-quotation",
+      title: "Create a Quotation",
+      titleAr: "إنشاء عرض أسعار",
+      description: "Learn to create professional quotations in Odoo",
+      descriptionAr: "تعلم إنشاء عروض الأسعار المهنية في أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_7",
+      duration: "18:15",
+      level: "Beginner",
+      category: "Sales Management",
+      categoryAr: "إدارة المبيعات"
+    },
+    {
+      id: "quotation-to-sales-order",
+      title: "Convert Quotation to Sales Order",
+      titleAr: "تحويل عرض الأسعار إلى أمر مبيعات",
+      description: "Process of converting quotations to confirmed sales orders",
+      descriptionAr: "عملية تحويل عروض الأسعار إلى أوامر مبيعات مؤكدة",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_8",
+      duration: "8:30",
+      level: "Beginner",
+      category: "Sales Management",
+      categoryAr: "إدارة المبيعات"
+    },
+    {
+      id: "manage-complete-delivery",
+      title: "Manage Complete Delivery from Sales Order",
+      titleAr: "إدارة التسليم الكامل من أمر المبيعات",
+      description: "End-to-end delivery process management in Odoo",
+      descriptionAr: "إدارة عملية التسليم من البداية إلى النهاية في أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_9",
+      duration: "22:45",
+      level: "Intermediate",
+      category: "Sales Management",
+      categoryAr: "إدارة المبيعات"
+    },
+    {
+      id: "manage-partial-delivery",
+      title: "Manage Partial Delivery",
+      titleAr: "إدارة التسليم الجزئي",
+      description: "Handle partial deliveries and backorders in Odoo",
+      descriptionAr: "التعامل مع التسليمات الجزئية والطلبات المؤجلة في أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_10",
+      duration: "16:20",
+      level: "Intermediate",
+      category: "Sales Management",
+      categoryAr: "إدارة المبيعات"
+    },
+    {
+      id: "daily-sales-report",
+      title: "Generating Daily Sales Report",
+      titleAr: "إنتاج تقرير المبيعات اليومي",
+      description: "Create and customize daily sales reports in Odoo",
+      descriptionAr: "إنشاء وتخصيص تقارير المبيعات اليومية في أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_11",
+      duration: "14:10",
+      level: "Intermediate",
+      category: "Sales Management",
+      categoryAr: "إدارة المبيعات"
+    },
+    {
+      id: "order-line-pricelist",
+      title: "Creating Order Line Pricelist",
+      titleAr: "إنشاء قائمة أسعار خط الطلب",
+      description: "Set up and manage pricelists for different customer segments",
+      descriptionAr: "إعداد وإدارة قوائم الأسعار لشرائح العملاء المختلفة",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_12",
+      duration: "20:30",
+      level: "Advanced",
+      category: "Sales Management",
+      categoryAr: "إدارة المبيعات"
+    },
+
+    // Accounts Management
+    {
+      id: "create-partial-invoice",
+      title: "Create a Partial Invoice",
+      titleAr: "إنشاء فاتورة جزئية",
+      description: "Learn to create partial invoices for delivered quantities",
+      descriptionAr: "تعلم إنشاء فواتير جزئية للكميات المسلمة",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_13",
+      duration: "12:15",
+      level: "Intermediate",
+      category: "Accounts Management",
+      categoryAr: "إدارة الحسابات"
+    },
+    {
+      id: "create-full-invoice",
+      title: "Create a Full Invoice",
+      titleAr: "إنشاء فاتورة كاملة",
+      description: "Complete invoicing process in Odoo with ZATCA compliance",
+      descriptionAr: "عملية الفوترة الكاملة في أودو مع التوافق مع هيئة الزكاة والضريبة",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_14",
+      duration: "18:45",
+      level: "Beginner",
+      category: "Accounts Management",
+      categoryAr: "إدارة الحسابات"
+    },
+    {
+      id: "create-advanced-invoice",
+      title: "Create an Advanced Invoice",
+      titleAr: "إنشاء فاتورة متقدمة",
+      description: "Advanced invoicing features and customizations",
+      descriptionAr: "ميزات الفوترة المتقدمة والتخصيصات",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_15",
+      duration: "25:30",
+      level: "Advanced",
+      category: "Accounts Management",
+      categoryAr: "إدارة الحسابات"
+    },
+    {
+      id: "register-payment",
+      title: "Register a Payment",
+      titleAr: "تسجيل دفعة",
+      description: "Process customer payments and bank reconciliation",
+      descriptionAr: "معالجة مدفوعات العملاء ومطابقة البنك",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_16",
+      duration: "15:20",
+      level: "Intermediate",
+      category: "Accounts Management",
+      categoryAr: "إدارة الحسابات"
+    },
+    {
+      id: "add-bank-account",
+      title: "Add Bank and Bank Account",
+      titleAr: "إضافة بنك وحساب بنكي",
+      description: "Set up banking information and accounts in Odoo",
+      descriptionAr: "إعداد المعلومات المصرفية والحسابات في أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_17",
+      duration: "11:40",
+      level: "Beginner",
+      category: "Accounts Management",
+      categoryAr: "إدارة الحسابات"
+    },
+
+    // Purchase Management
+    {
+      id: "create-vendor-product",
+      title: "Creation of Vendor and Product",
+      titleAr: "إنشاء مورد ومنتج",
+      description: "Set up vendors and their products in Odoo purchasing",
+      descriptionAr: "إعداد الموردين ومنتجاتهم في مشتريات أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_18",
+      duration: "16:30",
+      level: "Beginner",
+      category: "Purchase Management",
+      categoryAr: "إدارة المشتريات"
+    },
+    {
+      id: "create-purchase-request",
+      title: "Creation of Purchase Request (PR)",
+      titleAr: "إنشاء طلب شراء",
+      description: "Create and manage purchase requests in Odoo",
+      descriptionAr: "إنشاء وإدارة طلبات الشراء في أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_19",
+      duration: "13:45",
+      level: "Intermediate",
+      category: "Purchase Management",
+      categoryAr: "إدارة المشتريات"
+    },
+    {
+      id: "create-purchase-order",
+      title: "Creation of Purchase Order (PO)",
+      titleAr: "إنشاء أمر شراء",
+      description: "Generate purchase orders from requests or directly",
+      descriptionAr: "إنتاج أوامر الشراء من الطلبات أو مباشرة",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_20",
+      duration: "19:20",
+      level: "Intermediate",
+      category: "Purchase Management",
+      categoryAr: "إدارة المشتريات"
+    },
+    {
+      id: "create-rfq",
+      title: "Creation of RFQ",
+      titleAr: "إنشاء طلب عرض أسعار",
+      description: "Request for quotation process in Odoo purchasing",
+      descriptionAr: "عملية طلب عرض الأسعار في مشتريات أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_21",
+      duration: "17:15",
+      level: "Intermediate",
+      category: "Purchase Management",
+      categoryAr: "إدارة المشتريات"
+    },
+
+    // Inventory Management
+    {
+      id: "add-quantity-products",
+      title: "Addition of Quantity to Products",
+      titleAr: "إضافة كمية للمنتجات",
+      description: "Manage stock levels and inventory adjustments",
+      descriptionAr: "إدارة مستويات المخزون وتعديلات الجرد",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_22",
+      duration: "14:30",
+      level: "Beginner",
+      category: "Inventory Management",
+      categoryAr: "إدارة المخزون"
+    },
+    {
+      id: "bulk-quantity-products",
+      title: "Adding Bulk Quantity of Products",
+      titleAr: "إضافة كمية كبيرة من المنتجات",
+      description: "Bulk inventory management and mass updates",
+      descriptionAr: "إدارة المخزون بالجملة والتحديثات الجماعية",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_23",
+      duration: "21:45",
+      level: "Intermediate",
+      category: "Inventory Management",
+      categoryAr: "إدارة المخزون"
+    },
+    {
+      id: "bill-of-materials",
+      title: "Bill of Materials",
+      titleAr: "قائمة المواد",
+      description: "Create and manage bills of materials for manufacturing",
+      descriptionAr: "إنشاء وإدارة قوائم المواد للتصنيع",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_24",
+      duration: "28:20",
+      level: "Advanced",
+      category: "Inventory Management",
+      categoryAr: "إدارة المخزون"
+    },
+
+    // General Features
+    {
+      id: "attach-support-documents",
+      title: "Attaching Support Documents in Odoo",
+      titleAr: "إرفاق المستندات الداعمة في أودو",
+      description: "Learn to attach and manage documents in Odoo records",
+      descriptionAr: "تعلم إرفاق وإدارة المستندات في سجلات أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_25",
+      duration: "9:30",
+      level: "Beginner",
+      category: "General Features",
+      categoryAr: "الميزات العامة"
+    },
+    {
+      id: "schedule-activity",
+      title: "Schedule an Activity",
+      titleAr: "جدولة نشاط",
+      description: "Set up activities and reminders in Odoo",
+      descriptionAr: "إعداد الأنشطة والتذكيرات في أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_26",
+      duration: "12:15",
+      level: "Beginner",
+      category: "General Features",
+      categoryAr: "الميزات العامة"
+    },
+    {
+      id: "print-multiple-documents",
+      title: "Print Multiple Documents at Once",
+      titleAr: "طباعة عدة مستندات في وقت واحد",
+      description: "Batch printing functionality in Odoo",
+      descriptionAr: "وظيفة الطباعة المجمعة في أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_27",
+      duration: "8:45",
+      level: "Intermediate",
+      category: "General Features",
+      categoryAr: "الميزات العامة"
+    },
+    {
+      id: "how-use-search",
+      title: "How to Use Search",
+      titleAr: "كيفية استخدام البحث",
+      description: "Master Odoo's powerful search functionality",
+      descriptionAr: "إتقان وظيفة البحث القوية في أودو",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_28",
+      duration: "11:20",
+      level: "Beginner",
+      category: "General Features",
+      categoryAr: "الميزات العامة"
+    },
+    {
+      id: "how-use-dashboard",
+      title: "How to Use Dashboard for Data Analysis",
+      titleAr: "كيفية استخدام لوحة القيادة لتحليل البيانات",
+      description: "Leverage Odoo dashboards for business insights",
+      descriptionAr: "الاستفادة من لوحات القيادة في أودو للحصول على رؤى تجارية",
+      youtubeUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID_29",
+      duration: "24:30",
+      level: "Advanced",
+      category: "General Features",
+      categoryAr: "الميزات العامة"
     }
   ];
 
