@@ -698,21 +698,7 @@ export default function OdooTraining() {
           </div>
         </section>
 
-        {/* Training Categories */}
-        <section className="py-12">
-          <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-bold text-center mb-8">
-              {language === 'en' ? 'Training Categories' : 'فئات التدريب'}
-            </h2>
-            <div className="flex flex-wrap justify-center gap-4 mb-12">
-              {categories.map((category, index) => (
-                <Badge key={index} variant="outline" className="text-lg px-6 py-3 cursor-pointer hover:bg-primary/10">
-                  {category}
-                </Badge>
-              ))}
-            </div>
-          </div>
-        </section>
+
 
         {/* Category Filter */}
         <section className="py-8 bg-gray-50">
