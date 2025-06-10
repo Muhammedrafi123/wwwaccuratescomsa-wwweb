@@ -87,6 +87,7 @@ function Router() {
           <Route path="/services/odoo-implementation" component={OdooImplementation} />
           <Route path="/services/odoo-migration" component={OdooMigration} />
           <Route path="/services/odoo-training-support" component={OdooTrainingSupport} />
+          <Route path="/training" component={OdooTraining} />
           <Route path="/services/odoo-integration" component={OdooIntegration} />
           <Route path="/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/services/zatca-e-invoicing" component={ZatcaInvoicing} />
