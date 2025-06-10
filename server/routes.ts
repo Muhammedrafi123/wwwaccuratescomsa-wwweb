@@ -109,6 +109,92 @@ Allow: /ar/`);
     }
   });
 
+  // Pages API endpoints
+  app.get("/api/pages", async (req, res) => {
+    try {
+      const pages = await storage.getAllPages();
+      res.json(pages);
+    } catch (error) {
+      console.error("Error fetching pages:", error);
+      res.status(500).json({ message: "Failed to fetch pages" });
+    }
+  });
+
+  app.post("/api/pages", async (req, res) => {
+    try {
+      const page = await storage.createPage(req.body);
+      res.status(201).json(page);
+    } catch (error) {
+      console.error("Error creating page:", error);
+      res.status(500).json({ message: "Failed to create page" });
+    }
+  });
+
+  app.patch("/api/pages/:id", async (req, res) => {
+    try {
+      const id = parseInt(req.params.id);
+      const page = await storage.updatePage(id, req.body);
+      res.json(page);
+    } catch (error) {
+      console.error("Error updating page:", error);
+      res.status(500).json({ message: "Failed to update page" });
+    }
+  });
+
+  app.delete("/api/pages/:id", async (req, res) => {
+    try {
+      const id = parseInt(req.params.id);
+      await storage.deletePage(id);
+      res.status(204).send();
+    } catch (error) {
+      console.error("Error deleting page:", error);
+      res.status(500).json({ message: "Failed to delete page" });
+    }
+  });
+
+  app.post("/api/pages/populate", async (req, res) => {
+    try {
+      // Define all the website pages with their SEO information
+      const websitePages = [
+        // English pages
+        { title: "Home", slug: "/", component: "Home", seoTitle: "Accurate Management System - Certified Odoo Silver Partner in Saudi Arabia", seoDescription: "Leading Odoo ERP solutions provider in Saudi Arabia. Certified Silver Partner offering implementation, customization, and support services for digital transformation.", seoKeywords: "Odoo Saudi Arabia, ERP implementation, Odoo Silver Partner, business automation", isActive: true, language: "en" },
+        { title: "About Us", slug: "/about", component: "About", seoTitle: "About Accurate Management System - Odoo Experts in Saudi Arabia", seoDescription: "Learn about our expertise in Odoo ERP solutions, certified team, and commitment to digital transformation in Saudi Arabia.", seoKeywords: "Odoo experts, ERP consultants, Saudi Arabia, digital transformation", isActive: true, language: "en" },
+        { title: "Services", slug: "/services", component: "Services", seoTitle: "Odoo ERP Services - Implementation, Customization & Support", seoDescription: "Comprehensive Odoo ERP services including implementation, customization, migration, training, and ongoing support for businesses in Saudi Arabia.", seoKeywords: "Odoo services, ERP implementation, customization, migration, support", isActive: true, language: "en" },
+        { title: "Training", slug: "/training", component: "OdooTraining", seoTitle: "Odoo Training - Video Tutorials & Documentation", seoDescription: "Comprehensive Odoo training materials with video tutorials covering all modules. Learn Odoo from basic to advanced level.", seoKeywords: "Odoo training, video tutorials, documentation, learning", isActive: true, language: "en" },
+        { title: "Contact", slug: "/contact", component: "Contact", seoTitle: "Contact Accurate Management System - Get Your Odoo Quote", seoDescription: "Contact our Odoo experts for consultation, implementation quotes, and support. Serving businesses across Saudi Arabia.", seoKeywords: "contact Odoo partner, consultation, quote, Saudi Arabia", isActive: true, language: "en" },
+        { title: "Blog", slug: "/blog", component: "Blog", seoTitle: "Odoo ERP Blog - Tips, Guides & Best Practices", seoDescription: "Stay updated with latest Odoo tips, implementation guides, and ERP best practices from our certified experts.", seoKeywords: "Odoo blog, ERP tips, implementation guides, best practices", isActive: true, language: "en" },
+        
+        // Service pages
+        { title: "Odoo Consultation", slug: "/services/odoo-consultation", component: "OdooConsultation", seoTitle: "Expert Odoo Consultation Services in Saudi Arabia", seoDescription: "Professional Odoo consultation services to assess your business needs and design the perfect ERP solution.", seoKeywords: "Odoo consultation, ERP assessment, business analysis", isActive: true, language: "en" },
+        { title: "Odoo Implementation", slug: "/services/odoo-implementation", component: "OdooImplementation", seoTitle: "Professional Odoo ERP Implementation Services", seoDescription: "End-to-end Odoo implementation services with guaranteed success and minimal business disruption.", seoKeywords: "Odoo implementation, ERP deployment, system integration", isActive: true, language: "en" },
+        { title: "Odoo Customization", slug: "/services/odoo-customization", component: "OdooCustomization", seoTitle: "Custom Odoo Development & Modification Services", seoDescription: "Tailor Odoo to your specific business needs with our expert customization and development services.", seoKeywords: "Odoo customization, custom development, business requirements", isActive: true, language: "en" },
+        { title: "Odoo Training & Support", slug: "/services/odoo-training-support", component: "OdooTrainingSupport", seoTitle: "Odoo Training & Ongoing Support Services", seoDescription: "Comprehensive Odoo training programs and ongoing support to ensure your team masters the system.", seoKeywords: "Odoo training, support services, user education", isActive: true, language: "en" },
+        { title: "ZATCA E-Invoicing", slug: "/services/zatca-e-invoicing", component: "ZatcaInvoicing", seoTitle: "ZATCA E-Invoicing Compliance with Odoo", seoDescription: "Ensure ZATCA compliance with our specialized Odoo e-invoicing solutions for Saudi Arabian businesses.", seoKeywords: "ZATCA compliance, e-invoicing, Saudi Arabia, Odoo integration", isActive: true, language: "en" },
+        
+        // Location pages
+        { title: "Odoo Riyadh", slug: "/odoo-riyadh", component: "OdooRiyadh", seoTitle: "Odoo ERP Services in Riyadh - Implementation & Support", seoDescription: "Leading Odoo ERP services in Riyadh. Professional implementation, customization, and support for businesses.", seoKeywords: "Odoo Riyadh, ERP services Riyadh, Odoo implementation", isActive: true, language: "en" },
+        { title: "Odoo Dammam", slug: "/odoo-dammam", component: "OdooDammam", seoTitle: "Odoo ERP Solutions in Dammam - Expert Implementation", seoDescription: "Professional Odoo ERP services in Dammam. Certified partner providing implementation and ongoing support.", seoKeywords: "Odoo Dammam, ERP Dammam, Odoo services", isActive: true, language: "en" },
+        { title: "Odoo Jeddah", slug: "/odoo-jeddah", component: "OdooJeddah", seoTitle: "Odoo ERP Services in Jeddah - Professional Implementation", seoDescription: "Expert Odoo ERP services in Jeddah. Complete implementation, customization, and support solutions.", seoKeywords: "Odoo Jeddah, ERP services Jeddah, implementation", isActive: true, language: "en" },
+        
+        // Arabic pages
+        { title: "الرئيسية", slug: "/ar", component: "Home", seoTitle: "شركة أكيوريت للإدارة - شريك أودو الفضي المعتمد في السعودية", seoDescription: "مزود حلول أودو الرائد في السعودية. شريك فضي معتمد يقدم خدمات التنفيذ والتخصيص والدعم للتحول الرقمي.", seoKeywords: "أودو السعودية, تنفيذ ERP, شريك أودو فضي, أتمتة الأعمال", isActive: true, language: "ar" },
+        { title: "معلومات عنا", slug: "/ar/about", component: "About", seoTitle: "معلومات عن أكيوريت - خبراء أودو في السعودية", seoDescription: "تعرف على خبرتنا في حلول أودو ERP وفريقنا المعتمد والتزامنا بالتحول الرقمي في السعودية.", seoKeywords: "خبراء أودو, استشاريو ERP, السعودية, التحول الرقمي", isActive: true, language: "ar" },
+        { title: "التدريب", slug: "/ar/training", component: "OdooTraining", seoTitle: "تدريب أودو - دروس فيديو ووثائق", seoDescription: "مواد تدريبية شاملة لأودو مع دروس فيديو تغطي جميع الوحدات. تعلم أودو من المستوى الأساسي إلى المتقدم.", seoKeywords: "تدريب أودو, دروس فيديو, وثائق, تعلم", isActive: true, language: "ar" },
+        { title: "اتصل بنا", slug: "/ar/contact", component: "Contact", seoTitle: "اتصل بأكيوريت - احصل على عرض أسعار أودو", seoDescription: "تواصل مع خبراء أودو لدينا للاستشارة وعروض أسعار التنفيذ والدعم. نخدم الشركات في جميع أنحاء السعودية.", seoKeywords: "تواصل مع شريك أودو, استشارة, عرض أسعار, السعودية", isActive: true, language: "ar" }
+      ];
+
+      // Insert all pages
+      for (const pageData of websitePages) {
+        await storage.createPage(pageData);
+      }
+
+      res.json({ message: `Successfully populated ${websitePages.length} pages` });
+    } catch (error) {
+      console.error("Error populating pages:", error);
+      res.status(500).json({ message: "Failed to populate pages" });
+    }
+  });
+
   // Contact form submission endpoint
   app.post("/api/contact", async (req, res) => {
     try {
