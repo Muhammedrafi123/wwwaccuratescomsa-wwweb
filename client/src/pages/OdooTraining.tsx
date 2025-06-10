@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -21,6 +22,7 @@ interface TrainingVideo {
 
 export default function OdooTraining() {
   const { language } = useLanguage();
+  const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
 
   const trainingVideos: TrainingVideo[] = [
     // Onboarding
@@ -643,6 +645,13 @@ export default function OdooTraining() {
   const categories: string[] = [];
   uniqueCategories.forEach(category => categories.push(category));
 
+  // Filter videos based on selected category
+  const filteredVideos = selectedCategory 
+    ? trainingVideos.filter(video => 
+        (language === 'en' ? video.category : video.categoryAr) === selectedCategory
+      )
+    : trainingVideos;
+
   return (
     <>
       <SEO 
@@ -705,11 +714,50 @@ export default function OdooTraining() {
           </div>
         </section>
 
+        {/* Category Filter */}
+        <section className="py-8 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="flex flex-wrap gap-4 justify-center">
+              <Button
+                variant={selectedCategory === null ? "default" : "outline"}
+                onClick={() => setSelectedCategory(null)}
+                className="mb-2"
+              >
+                {language === 'en' ? 'All Categories' : 'جميع الفئات'}
+              </Button>
+              {categories.map((category) => (
+                <Button
+                  key={category}
+                  variant={selectedCategory === category ? "default" : "outline"}
+                  onClick={() => setSelectedCategory(category)}
+                  className="mb-2"
+                >
+                  {category}
+                </Button>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* Video Library */}
         <section className="pb-16">
           <div className="container mx-auto px-4">
+            <div className="mb-8 text-center">
+              <h3 className="text-2xl font-bold mb-4">
+                {selectedCategory 
+                  ? `${selectedCategory} ${language === 'en' ? 'Videos' : 'فيديوهات'}`
+                  : (language === 'en' ? 'All Training Videos' : 'جميع فيديوهات التدريب')
+                }
+              </h3>
+              <p className="text-gray-600">
+                {language === 'en' 
+                  ? `Showing ${filteredVideos.length} videos`
+                  : `عرض ${filteredVideos.length} فيديو`
+                }
+              </p>
+            </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {trainingVideos.map((video) => {
+              {filteredVideos.map((video) => {
                 const thumbnail = getYouTubeThumbnail(video.youtubeUrl);
                 return (
                   <Card key={video.id} className="overflow-hidden hover:shadow-xl transition-shadow duration-300">
@@ -756,13 +804,6 @@ export default function OdooTraining() {
                           <div className="text-center text-white">
                             <Play className="w-12 h-12 mx-auto mb-2" />
                             <p className="text-sm font-medium">Video Preview</p>
-                          </div>
-                        </div>
-                        
-                        {/* Play button overlay */}
-                        <div className="absolute inset-0 bg-black/20 flex items-center justify-center group-hover:bg-black/30 transition-colors">
-                          <div className="bg-red-600 rounded-full p-4 group-hover:scale-110 transition-transform">
-                            <Play className="w-8 h-8 text-white fill-white" />
                           </div>
                         </div>
                       </div>
