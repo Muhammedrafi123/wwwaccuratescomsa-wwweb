@@ -135,8 +135,8 @@ export default function DatabaseManager() {
       seoTitle: page.seoTitle || '',
       seoDescription: page.seoDescription || '',
       seoKeywords: page.seoKeywords || '',
-      isActive: page.isActive,
-      language: page.language
+      isActive: page.isActive || false,
+      language: (page.language || 'en') as 'en' | 'ar'
     });
   };
 
@@ -297,7 +297,7 @@ export default function DatabaseManager() {
                         </div>
                         <div>
                           <Label className="text-gray-700">Language</Label>
-                          <p className="text-gray-900 mt-1">{page.language}</p>
+                          <p className="text-gray-900 mt-1">{page.language || 'en'}</p>
                         </div>
                         <div>
                           <Label className="text-gray-700">Created</Label>
@@ -371,7 +371,7 @@ export default function DatabaseManager() {
                 <div>
                   <Label htmlFor="language">Language</Label>
                   <Select
-                    value={formData.language}
+                    value={formData.language || 'en'}
                     onValueChange={(value) => setFormData({ ...formData, language: value as 'en' | 'ar' })}
                   >
                     <SelectTrigger>
@@ -389,7 +389,7 @@ export default function DatabaseManager() {
                 <Label htmlFor="seoTitle">SEO Title</Label>
                 <Input
                   id="seoTitle"
-                  value={formData.seoTitle}
+                  value={formData.seoTitle || ''}
                   onChange={(e) => setFormData({ ...formData, seoTitle: e.target.value })}
                   placeholder="Optimized title for search engines"
                 />
@@ -399,7 +399,7 @@ export default function DatabaseManager() {
                 <Label htmlFor="seoDescription">SEO Description</Label>
                 <Textarea
                   id="seoDescription"
-                  value={formData.seoDescription}
+                  value={formData.seoDescription || ''}
                   onChange={(e) => setFormData({ ...formData, seoDescription: e.target.value })}
                   placeholder="Brief description for search results"
                   rows={3}
@@ -410,7 +410,7 @@ export default function DatabaseManager() {
                 <Label htmlFor="seoKeywords">SEO Keywords</Label>
                 <Input
                   id="seoKeywords"
-                  value={formData.seoKeywords}
+                  value={formData.seoKeywords || ''}
                   onChange={(e) => setFormData({ ...formData, seoKeywords: e.target.value })}
                   placeholder="keyword1, keyword2, keyword3"
                 />
@@ -419,7 +419,7 @@ export default function DatabaseManager() {
               <div className="flex items-center space-x-2">
                 <Switch
                   id="isActive"
-                  checked={formData.isActive}
+                  checked={formData.isActive || false}
                   onCheckedChange={(checked) => setFormData({ ...formData, isActive: checked })}
                 />
                 <Label htmlFor="isActive">Active Page</Label>
