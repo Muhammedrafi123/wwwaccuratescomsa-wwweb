@@ -782,7 +782,7 @@ export default function OdooTraining() {
                     </div>
                     
                     <CardHeader>
-                      <CardTitle className="line-clamp-2">
+                      <CardTitle className="line-clamp-2 font-bold text-lg">
                         {language === 'en' ? video.title : video.titleAr}
                       </CardTitle>
                       <CardDescription className="line-clamp-3">
