@@ -86,14 +86,14 @@ export default function OdooLoadingAnimation() {
         </div>
 
         {/* Loading text with logo */}
-        <div className="flex items-center justify-center gap-3 mb-8 animate-fade-in-out">
+        <div className="flex items-center justify-center gap-3 mb-8">
           <span className="text-xl md:text-2xl text-[#714B67] font-light tracking-widest">
             Looking for
           </span>
           <img 
             src="/odoo-logo.png" 
             alt="Odoo Logo" 
-            className="h-8 md:h-10 w-auto animate-logo-bounce"
+            className="h-8 md:h-10 w-auto"
           />
           <span className="text-xl md:text-2xl text-[#714B67] font-light tracking-widest">
             ?
