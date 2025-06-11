@@ -43,16 +43,6 @@ export default function OdooLoadingAnimation() {
       ))}
 
       <div className="text-center relative">
-        <div className="flex items-center justify-center mb-10 relative p-10">
-          {/* Static Odoo Logo */}
-          <div className="flex items-center">
-            <div className="text-8xl md:text-9xl font-bold mx-4 text-[#714B67]">o</div>
-            <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">d</div>
-            <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">o</div>
-            <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">o</div>
-          </div>
-        </div>
-
         {/* Loading text with logo */}
         <div className="flex items-center justify-center gap-3 mb-8">
           <span className="text-xl md:text-2xl text-[#714B67] font-light tracking-widest">
