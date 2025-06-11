@@ -27,23 +27,6 @@ export default function OdooLoadingAnimation() {
   }, []);
 
   return (
-    <div className="relative w-full h-full flex items-center justify-center overflow-hidden">
-      {/* Background animated circles */}
-      <div className="absolute top-[10%] left-[10%] w-48 h-48 rounded-full bg-gradient-to-br from-purple-200/30 to-purple-300/30 animate-bg-float"></div>
-      <div className="absolute top-[70%] right-[10%] w-36 h-36 rounded-full bg-gradient-to-br from-purple-200/30 to-purple-300/30 animate-bg-float-delayed"></div>
-      <div className="absolute top-[30%] right-[30%] w-24 h-24 rounded-full bg-gradient-to-br from-purple-200/30 to-purple-300/30 animate-bg-float-mid"></div>
-
-      {/* Mouse trail particles */}
-      {particles.map(particle => (
-        <div
-          key={particle.id}
-          className="fixed w-1 h-1 bg-purple-600 rounded-full pointer-events-none z-50 animate-trail-particle"
-          style={{ left: particle.x, top: particle.y }}
-        />
-      ))}
-
-
-
-    </div>
+    <div></div>
   );
 }
