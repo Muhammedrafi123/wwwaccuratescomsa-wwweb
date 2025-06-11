@@ -10,6 +10,8 @@ interface TestimonialData {
   name: string;
   title: string;
   titleAr: string;
+  bottomText: string;
+  bottomTextAr: string;
 }
 
 const testimonialData: TestimonialData[] = [
@@ -18,21 +20,27 @@ const testimonialData: TestimonialData[] = [
     quoteAr: "نحن راضون تمامًا عن خدمة ما بعد البيع التي تقدمها شركة أكيوريت لأنظمة الإدارة. بعد الانتقال من مزود خدمة آخر، لاحظنا تحسنًا كبيرًا في جودة الدعم والخدمة. نحن الآن نتعاون مع أكيوريت في مشاريعنا الجديدة وقد أعجبنا بالاحترافية والكفاءة. نوصي بشدة بأكيوريت لأنظمة الإدارة للشركات الأخرى التي تبحث عن حلول موثوقة ومبتكرة.",
     name: "Ahmed Shkoukani",
     title: "Group Finance Director, Tanajib Group, Saudi Arabia",
-    titleAr: "مدير المالية للمجموعة، مجموعة تناجيب، المملكة العربية السعودية"
+    titleAr: "مدير المالية للمجموعة، مجموعة تناجيب، المملكة العربية السعودية",
+    bottomText: "Delivering exceptional after-sales support that exceeds client expectations across Saudi Arabia",
+    bottomTextAr: "تقديم دعم استثنائي لما بعد البيع يفوق توقعات العملاء في جميع أنحاء المملكة العربية السعودية"
   },
   {
     quote: "Accurate Management System has greatly improved our business operations with its ERP solution. It helps manage all aspects of company operations across multiple companies efficiently. Their expertise in multi-company management has streamlined our processes and improved decision-making. The team is professional, supportive, and always available when needed. We are happy with their service and would recommend Accurate to businesses looking for reliable ERP system.",
     quoteAr: "لقد حسّن نظام أكيوريت للإدارة بشكل كبير عمليات أعمالنا من خلال حل تخطيط موارد المؤسسات. يساعد في إدارة جميع جوانب عمليات الشركة عبر شركات متعددة بكفاءة. خبرتهم في إدارة الشركات المتعددة ساهمت في تبسيط عملياتنا وتحسين اتخاذ القرارات. الفريق محترف وداعم ومتاح دائمًا عند الحاجة. نحن سعداء بخدمتهم ونوصي بأكيوريت للشركات التي تبحث عن نظام موثوق لتخطيط موارد المؤسسات.",
     name: "Sirajudheen Thambi",
     title: "General Manager, Industrial Technology Co. Ltd, Saudi Arabia",
-    titleAr: "المدير العام، شركة التكنولوجيا الصناعية المحدودة، المملكة العربية السعودية"
+    titleAr: "المدير العام، شركة التكنولوجيا الصناعية المحدودة، المملكة العربية السعودية",
+    bottomText: "Empowering industrial enterprises with multi-company ERP solutions and expert consulting",
+    bottomTextAr: "تمكين المؤسسات الصناعية بحلول تخطيط موارد المؤسسات متعددة الشركات والاستشارات المتخصصة"
   },
   {
     quote: "I was very pleased with the work and efforts provided. They really have the ground level of understanding of the systems I was working with. I will definitely hire them again.",
     quoteAr: "كنت سعيدًا جدًا بالعمل والجهود المقدمة. لديهم حقًا مستوى أساسي من فهم الأنظمة التي كنت أعمل معها. سأستعين بهم مرة أخرى بالتأكيد.",
     name: "Daniel Santiago",
     title: "Owner, Finally Good IT, USA",
-    titleAr: "المالك، فاينالي جود آي تي، الولايات المتحدة الأمريكية"
+    titleAr: "المالك، فاينالي جود آي تي، الولايات المتحدة الأمريكية",
+    bottomText: "Providing deep technical expertise and reliable international Odoo consulting services",
+    bottomTextAr: "توفير خبرة تقنية عميقة وخدمات استشارية موثوقة لأودو على المستوى الدولي"
   }
 ];
 
@@ -101,8 +109,8 @@ export default function Testimonials() {
             <div className={`mt-8 pt-6 border-t border-gray-100 flex justify-between items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
               <p className="text-primary font-medium hidden md:block">
                 {language === 'en'
-                  ? "Trusted by leading businesses across Saudi Arabia for Odoo ERP excellence"
-                  : "موثوق به من قبل الشركات الرائدة في جميع أنحاء المملكة العربية السعودية للتميز في أودو ERP"
+                  ? testimonialData[activeIndex].bottomText
+                  : testimonialData[activeIndex].bottomTextAr
                 }
               </p>
               <div className="flex gap-2 mx-auto md:mx-0">
