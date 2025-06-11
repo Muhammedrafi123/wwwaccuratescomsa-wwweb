@@ -85,9 +85,19 @@ export default function OdooLoadingAnimation() {
           <div className="absolute bottom-[20%] right-[20%] w-1.5 h-1.5 bg-[#714B67] rounded-full animate-float-4"></div>
         </div>
 
-        {/* Loading text */}
-        <div className="text-xl md:text-2xl text-[#714B67] font-light tracking-widest mb-8 animate-fade-in-out">
-          Looking for Odoo?
+        {/* Loading text with logo */}
+        <div className="flex items-center justify-center gap-3 mb-8 animate-fade-in-out">
+          <span className="text-xl md:text-2xl text-[#714B67] font-light tracking-widest">
+            Looking for
+          </span>
+          <img 
+            src="/odoo-logo.png" 
+            alt="Odoo Logo" 
+            className="h-8 md:h-10 w-auto animate-logo-bounce"
+          />
+          <span className="text-xl md:text-2xl text-[#714B67] font-light tracking-widest">
+            ?
+          </span>
         </div>
 
         {/* Progress bar */}
