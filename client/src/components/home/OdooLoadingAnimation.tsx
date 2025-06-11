@@ -42,27 +42,7 @@ export default function OdooLoadingAnimation() {
         />
       ))}
 
-      <div className="text-center relative">
-        {/* Loading text with logo */}
-        <div className="flex items-center justify-center gap-3 mb-8">
-          <span className="text-xl md:text-2xl text-[#714B67] font-light tracking-widest">
-            Looking for
-          </span>
-          <img 
-            src="/odoo-logo.png" 
-            alt="Odoo Logo" 
-            className="h-8 md:h-10 w-auto"
-          />
-          <span className="text-xl md:text-2xl text-[#714B67] font-light tracking-widest">
-            ?
-          </span>
-        </div>
 
-        {/* Static progress bar */}
-        <div className="w-72 h-1 bg-[#714B67]/20 rounded-full mx-auto overflow-hidden">
-          <div className="h-full bg-gradient-to-r from-[#714B67] to-[#8C8C8C] rounded-full w-full"></div>
-        </div>
-      </div>
     </div>
   );
 }
