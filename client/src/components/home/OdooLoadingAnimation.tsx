@@ -44,45 +44,13 @@ export default function OdooLoadingAnimation() {
 
       <div className="text-center relative">
         <div className="flex items-center justify-center mb-10 relative p-10">
-          {/* Main Odoo Logo */}
+          {/* Static Odoo Logo */}
           <div className="flex items-center">
-            {/* First O with animations - Official Odoo Purple */}
-            <div className="relative text-8xl md:text-9xl font-bold mx-4 text-[#714B67] hover:animate-bounce">
-              o
-              {/* Glow effect */}
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-[#714B67]/20 rounded-full animate-glow"></div>
-              {/* Pulse effect */}
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 border-2 border-[#714B67]/20 rounded-full animate-pulse-ring"></div>
-              {/* Loading ring - progressive circular loading */}
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32">
-                <svg className="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
-                  <circle
-                    cx="50"
-                    cy="50"
-                    r="40"
-                    fill="none"
-                    stroke="#714B67"
-                    strokeWidth="4"
-                    strokeLinecap="round"
-                    strokeDasharray="251"
-                    strokeDashoffset="251"
-                    className="animate-loading-progress"
-                  />
-                </svg>
-              </div>
-            </div>
-            
-            {/* Other letters - Official Odoo Gray */}
+            <div className="text-8xl md:text-9xl font-bold mx-4 text-[#714B67]">o</div>
             <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">d</div>
             <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">o</div>
             <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">o</div>
           </div>
-
-          {/* Floating particles */}
-          <div className="absolute top-[20%] left-[10%] w-1.5 h-1.5 bg-[#714B67] rounded-full animate-float-1"></div>
-          <div className="absolute top-[80%] left-[20%] w-1.5 h-1.5 bg-[#714B67] rounded-full animate-float-2"></div>
-          <div className="absolute top-[30%] right-[10%] w-1.5 h-1.5 bg-[#714B67] rounded-full animate-float-3"></div>
-          <div className="absolute bottom-[20%] right-[20%] w-1.5 h-1.5 bg-[#714B67] rounded-full animate-float-4"></div>
         </div>
 
         {/* Loading text with logo */}
@@ -100,9 +68,9 @@ export default function OdooLoadingAnimation() {
           </span>
         </div>
 
-        {/* Progress bar */}
+        {/* Static progress bar */}
         <div className="w-72 h-1 bg-[#714B67]/20 rounded-full mx-auto overflow-hidden">
-          <div className="h-full bg-gradient-to-r from-[#714B67] to-[#8C8C8C] rounded-full animate-progress"></div>
+          <div className="h-full bg-gradient-to-r from-[#714B67] to-[#8C8C8C] rounded-full w-full"></div>
         </div>
       </div>
     </div>
