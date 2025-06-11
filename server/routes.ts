@@ -66,9 +66,15 @@ export async function registerRoutes(app: Express): Promise<Server> {
   };
 
   // Sitemap.xml for SEO optimization
-  app.get('/sitemap.xml', (req, res) => {
-    res.set('Content-Type', 'application/xml');
-    res.send(generateSitemap());
+  app.get('/sitemap.xml', async (req, res) => {
+    try {
+      res.set('Content-Type', 'application/xml');
+      const sitemapContent = await generateSitemap();
+      res.send(sitemapContent);
+    } catch (error) {
+      console.error('Error generating sitemap:', error);
+      res.status(500).send('Error generating sitemap');
+    }
   });
 
   // Robots.txt for search engine crawling instructions
