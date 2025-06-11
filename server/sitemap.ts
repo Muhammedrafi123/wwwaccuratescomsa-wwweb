@@ -7,7 +7,12 @@ export async function generateSitemap(): Promise<string> {
   try {
     // Get all active pages from database
     const pages = await storage.getAllPages();
-    const activePages = pages.filter(page => page.isActive);
+    const activePages = pages.filter(page => 
+      page.isActive && 
+      !page.slug.includes('/admin') && 
+      !page.slug.includes('/database') && 
+      !page.slug.includes('/schema-validation')
+    );
 
     // Convert database pages to sitemap format with dynamic priorities
     const routes = activePages.map(page => {
