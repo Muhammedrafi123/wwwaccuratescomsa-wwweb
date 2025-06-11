@@ -42,16 +42,7 @@ export default function OdooLoadingAnimation() {
         />
       ))}
 
-      {/* Centered Odoo Logo */}
-      <div className="absolute inset-0 flex items-center justify-center z-10">
-        <img 
-          src="/odoo-logo-simple.png" 
-          alt="Odoo Logo" 
-          className="h-16 md:h-20 w-auto drop-shadow-lg"
-          onError={(e) => console.error('Logo failed to load:', e)}
-          onLoad={() => console.log('Logo loaded successfully')}
-        />
-      </div>
+
 
     </div>
   );
