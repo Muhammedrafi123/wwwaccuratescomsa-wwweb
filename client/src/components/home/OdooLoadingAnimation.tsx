@@ -42,6 +42,14 @@ export default function OdooLoadingAnimation() {
         />
       ))}
 
+      {/* Centered Odoo Logo */}
+      <div className="flex items-center justify-center">
+        <img 
+          src="/odoo-logo-new.png" 
+          alt="Odoo Logo" 
+          className="h-16 md:h-20 w-auto"
+        />
+      </div>
 
     </div>
   );
