@@ -38,7 +38,14 @@ export default function Hero() {
             </div>
           </div>
           <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'md:order-1' : ''}`}>
-            <OdooLoadingAnimation />
+            <div className="transform transition-all duration-700 hover:scale-105 hover:rotate-2">
+              <img 
+                src="/odoo-hero-logo.png" 
+                alt="Odoo ERP Logo" 
+                className="w-80 h-auto opacity-0 animate-fade-in"
+                style={{ animationDelay: '0.5s', animationFillMode: 'forwards' }}
+              />
+            </div>
           </div>
         </div>
       </div>
