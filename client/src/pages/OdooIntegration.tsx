@@ -534,126 +534,193 @@ export default function OdooIntegration() {
                 </li>
                 <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span className="text-gray-700">Documenting specific business rules and requirements</span>
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "توثيق قواعد الأعمال والمتطلبات المحددة" : "Documenting specific business rules and requirements"}
+                  </span>
                 </li>
               </ul>
             </div>
             
             {/* Step 2 */}
-            <div className="relative pl-16 mb-12">
-              <div className="absolute left-0 top-0 border-r-2 border-primary h-full"></div>
-              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">2</div>
-              <h3 className="text-xl font-black mb-3 text-gray-900">Solution Design</h3>
-              <p className="text-gray-700 mb-4">
-                Based on our findings, we design a customized integration solution that includes:
+            <div className={`relative mb-12 ${language === 'ar' ? 'pr-16' : 'pl-16'}`}>
+              <div className={`absolute top-0 h-full border-2 ${language === 'ar' ? 'right-0 border-l-2' : 'left-0 border-r-2'} border-primary`}></div>
+              <div className={`absolute top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold ${language === 'ar' ? 'right-0' : 'left-0'}`}>
+                {language === 'ar' ? '٢' : '2'}
+              </div>
+              <h3 className={`text-xl font-black mb-3 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "تصميم الحل" : "Solution Design"}
+              </h3>
+              <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "بناءً على نتائجنا، نقوم بتصميم حل تكامل مخصص يتضمن:"
+                  : "Based on our findings, we design a customized integration solution that includes:"
+                }
               </p>
               <ul className="space-y-2">
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Selecting appropriate integration methods (APIs, webhooks, etc.)</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "اختيار طرق التكامل المناسبة (واجهات برمجة التطبيقات، الخطافات الويب، إلخ)" : "Selecting appropriate integration methods (APIs, webhooks, etc.)"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Mapping data fields between systems</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "ربط حقول البيانات بين الأنظمة" : "Mapping data fields between systems"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Designing workflows and automation rules</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "تصميم سير العمل وقواعد الأتمتة" : "Designing workflows and automation rules"}
+                  </span>
                 </li>
               </ul>
             </div>
             
             {/* Step 3 */}
-            <div className="relative pl-16 mb-12">
-              <div className="absolute left-0 top-0 border-r-2 border-primary h-full"></div>
-              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">3</div>
-              <h3 className="text-xl font-black mb-3 text-gray-900">Development & Configuration</h3>
-              <p className="text-gray-700 mb-4">
-                Our technical team implements the integration solution:
+            <div className={`relative mb-12 ${language === 'ar' ? 'pr-16' : 'pl-16'}`}>
+              <div className={`absolute top-0 h-full border-2 ${language === 'ar' ? 'right-0 border-l-2' : 'left-0 border-r-2'} border-primary`}></div>
+              <div className={`absolute top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold ${language === 'ar' ? 'right-0' : 'left-0'}`}>
+                {language === 'ar' ? '٣' : '3'}
+              </div>
+              <h3 className={`text-xl font-black mb-3 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "التطوير والتكوين" : "Development & Configuration"}
+              </h3>
+              <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "يقوم فريقنا التقني بتنفيذ حل التكامل:"
+                  : "Our technical team implements the integration solution:"
+                }
               </p>
               <ul className="space-y-2">
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Configuring existing connectors or developing custom ones</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "تكوين الموصلات الموجودة أو تطوير موصلات مخصصة" : "Configuring existing connectors or developing custom ones"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Setting up data transformation rules</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "إعداد قواعد تحويل البيانات" : "Setting up data transformation rules"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Implementing security measures and authentication</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "تنفيذ إجراءات الأمان والمصادقة" : "Implementing security measures and authentication"}
+                  </span>
                 </li>
               </ul>
             </div>
             
             {/* Step 4 */}
-            <div className="relative pl-16 mb-12">
-              <div className="absolute left-0 top-0 border-r-2 border-primary h-full"></div>
-              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">4</div>
-              <h3 className="text-xl font-black mb-3 text-gray-900">Testing & Quality Assurance</h3>
-              <p className="text-gray-700 mb-4">
-                We conduct thorough testing to ensure the integration works flawlessly:
+            <div className={`relative mb-12 ${language === 'ar' ? 'pr-16' : 'pl-16'}`}>
+              <div className={`absolute top-0 h-full border-2 ${language === 'ar' ? 'right-0 border-l-2' : 'left-0 border-r-2'} border-primary`}></div>
+              <div className={`absolute top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold ${language === 'ar' ? 'right-0' : 'left-0'}`}>
+                {language === 'ar' ? '٤' : '4'}
+              </div>
+              <h3 className={`text-xl font-black mb-3 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "الاختبار وضمان الجودة" : "Testing & Quality Assurance"}
+              </h3>
+              <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "نقوم بإجراء اختبارات شاملة للتأكد من أن التكامل يعمل بشكل مثالي:"
+                  : "We conduct thorough testing to ensure the integration works flawlessly:"
+                }
               </p>
               <ul className="space-y-2">
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Testing data transfer accuracy and integrity</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "اختبار دقة وسلامة نقل البيانات" : "Testing data transfer accuracy and integrity"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Verifying workflow automation functions</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "التحقق من وظائف أتمتة سير العمل" : "Verifying workflow automation functions"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Performance and load testing</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "اختبار الأداء والحمولة" : "Performance and load testing"}
+                  </span>
                 </li>
               </ul>
             </div>
             
             {/* Step 5 */}
-            <div className="relative pl-16 mb-12">
-              <div className="absolute left-0 top-0 border-r-2 border-primary h-full"></div>
-              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">5</div>
-              <h3 className="text-xl font-black mb-3 text-gray-900">Deployment & Implementation</h3>
-              <p className="text-gray-700 mb-4">
-                We deploy the integration to your production environment:
+            <div className={`relative mb-12 ${language === 'ar' ? 'pr-16' : 'pl-16'}`}>
+              <div className={`absolute top-0 h-full border-2 ${language === 'ar' ? 'right-0 border-l-2' : 'left-0 border-r-2'} border-primary`}></div>
+              <div className={`absolute top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold ${language === 'ar' ? 'right-0' : 'left-0'}`}>
+                {language === 'ar' ? '٥' : '5'}
+              </div>
+              <h3 className={`text-xl font-black mb-3 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "النشر والتنفيذ" : "Deployment & Implementation"}
+              </h3>
+              <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "نقوم بنشر التكامل في بيئة الإنتاج الخاصة بك:"
+                  : "We deploy the integration to your production environment:"
+                }
               </p>
               <ul className="space-y-2">
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Careful migration to production systems</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "الترحيل الحذر إلى أنظمة الإنتاج" : "Careful migration to production systems"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Initial data synchronization</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "مزامنة البيانات الأولية" : "Initial data synchronization"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">User training and documentation</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "تدريب المستخدمين والتوثيق" : "User training and documentation"}
+                  </span>
                 </li>
               </ul>
             </div>
             
             {/* Step 6 */}
-            <div className="relative pl-16">
-              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">6</div>
-              <h3 className="text-xl font-black mb-3 text-gray-900">Monitoring & Support</h3>
-              <p className="text-gray-700 mb-4">
-                We provide ongoing support to ensure your integration continues to function optimally:
+            <div className={`relative ${language === 'ar' ? 'pr-16' : 'pl-16'}`}>
+              <div className={`absolute top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold ${language === 'ar' ? 'right-0' : 'left-0'}`}>
+                {language === 'ar' ? '٦' : '6'}
+              </div>
+              <h3 className={`text-xl font-black mb-3 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "المراقبة والدعم" : "Monitoring & Support"}
+              </h3>
+              <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "نقدم دعمًا مستمرًا للتأكد من أن التكامل الخاص بك يستمر في العمل بشكل مثالي:"
+                  : "We provide ongoing support to ensure your integration continues to function optimally:"
+                }
               </p>
               <ul className="space-y-2">
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Regular monitoring and maintenance</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "المراقبة والصيانة المنتظمة" : "Regular monitoring and maintenance"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Troubleshooting and issue resolution</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "استكشاف الأخطاء وإصلاحها وحل المشاكل" : "Troubleshooting and issue resolution"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Updates and improvements as needed</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "التحديثات والتحسينات حسب الحاجة" : "Updates and improvements as needed"}
+                  </span>
                 </li>
               </ul>
             </div>
@@ -665,31 +732,46 @@ export default function OdooIntegration() {
       <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Frequently Asked Questions
+            {language === 'ar' ? "الأسئلة الشائعة" : "Frequently Asked Questions"}
           </h2>
           
-          <div className="max-w-3xl mx-auto space-y-6">
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">What is data integration in Odoo, and why is it important?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Odoo data integration is the process of connecting Odoo with other software systems to enable seamless data flow between them. It's crucial because it eliminates data silos, reduces manual data entry, ensures data consistency across systems, and provides a unified view of business operations. Effective integration improves efficiency, reduces errors, and enables better decision-making.
+          <div className={`max-w-3xl mx-auto space-y-6 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300 ${language === 'ar' ? 'left-auto' : 'right-auto'}`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "ما هو تكامل البيانات في أودو، ولماذا هو مهم؟" : "What is data integration in Odoo, and why is it important?"}
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "تكامل بيانات أودو هو عملية ربط أودو مع أنظمة البرامج الأخرى لتمكين تدفق البيانات السلس بينها. إنه أمر بالغ الأهمية لأنه يقضي على عزل البيانات، ويقلل من إدخال البيانات يدوياً، ويضمن اتساق البيانات عبر الأنظمة، ويوفر رؤية موحدة لعمليات الأعمال. التكامل الفعال يحسن الكفاءة، ويقلل الأخطاء، ويمكن من اتخاذ قرارات أفضل."
+                  : "Odoo data integration is the process of connecting Odoo with other software systems to enable seamless data flow between them. It's crucial because it eliminates data silos, reduces manual data entry, ensures data consistency across systems, and provides a unified view of business operations. Effective integration improves efficiency, reduces errors, and enables better decision-making."
+                }
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">How secure is your integration approach?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                We begin with an assessment to understand your integration requirements, then design a custom integration plan using Odoo API. Our team conducts thorough research to ensure the most secure and effective integration methods. We apply industry best practices for security including data encryption, secure authentication protocols, regular security audits, and compliance with relevant data protection regulations. All integrations are thoroughly tested for vulnerabilities before deployment.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300 ${language === 'ar' ? 'left-auto' : 'right-auto'}`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "ما مدى أمان نهج التكامل الخاص بكم؟" : "How secure is your integration approach?"}
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "نبدأ بتقييم لفهم متطلبات التكامل الخاصة بك، ثم نصمم خطة تكامل مخصصة باستخدام واجهة برمجة تطبيقات أودو. يقوم فريقنا بإجراء بحث شامل لضمان أكثر طرق التكامل أماناً وفعالية. نطبق أفضل الممارسات الصناعية للأمان بما في ذلك تشفير البيانات، وبروتوكولات المصادقة الآمنة، وعمليات التدقيق الأمني المنتظمة، والامتثال للوائح حماية البيانات ذات الصلة. يتم اختبار جميع التكاملات بدقة للثغرات الأمنية قبل النشر."
+                  : "We begin with an assessment to understand your integration requirements, then design a custom integration plan using Odoo API. Our team conducts thorough research to ensure the most secure and effective integration methods. We apply industry best practices for security including data encryption, secure authentication protocols, regular security audits, and compliance with relevant data protection regulations. All integrations are thoroughly tested for vulnerabilities before deployment."
+                }
               </p>
             </div>
             
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">How do we get started with your Odoo integration services for Odoo?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Contact us for an initial consultation. We'll review your integration requirements, outline a custom plan, and provide a detailed estimate. Once approved, our development team implements the integration solution following our proven methodology. Throughout the process, we maintain clear communication, providing regular updates on progress and addressing any questions or concerns as they arise.
+            <div className={`bg-white rounded-lg shadow-md p-8 ${language === 'ar' ? 'border-r-4' : 'border-l-4'} border-primary relative group hover:shadow-lg transition-all duration-300`}>
+              <div className={`absolute inset-0 w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300 ${language === 'ar' ? 'left-auto' : 'right-auto'}`}></div>
+              <h3 className={`text-xl font-black text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "كيف نبدأ مع خدمات تكامل أودو الخاصة بكم؟" : "How do we get started with your Odoo integration services for Odoo?"}
+              </h3>
+              <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "تواصل معنا للحصول على استشارة أولية. سنراجع متطلبات التكامل الخاصة بك، ونوضح خطة مخصصة، ونقدم تقديراً مفصلاً. بمجرد الموافقة، يقوم فريق التطوير لدينا بتنفيذ حل التكامل باتباع منهجيتنا المثبتة. طوال العملية، نحافظ على تواصل واضح، ونقدم تحديثات منتظمة عن التقدم ونعالج أي أسئلة أو اهتمامات تنشأ."
+                  : "Contact us for an initial consultation. We'll review your integration requirements, outline a custom plan, and provide a detailed estimate. Once approved, our development team implements the integration solution following our proven methodology. Throughout the process, we maintain clear communication, providing regular updates on progress and addressing any questions or concerns as they arise."
+                }
               </p>
             </div>
           </div>
@@ -710,43 +792,53 @@ export default function OdooIntegration() {
           </svg>
         </div>
         
-        <div className="container mx-auto px-4 text-center relative z-10">
-          <h2 className="text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto">
-            Maximize the power of your Odoo system by connecting it with the tools that matter most to your business.
+        <div className={`container mx-auto px-4 text-center relative z-10 ${language === 'ar' ? 'rtl' : ''}`}>
+          <h2 className={`text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
+            {language === 'ar'
+              ? "استفد من القوة الكاملة لنظام أودو الخاص بك من خلال ربطه بالأدوات الأكثر أهمية لعملك."
+              : "Maximize the power of your Odoo system by connecting it with the tools that matter most to your business."
+            }
           </h2>
           
-          <p className="text-lg mb-10 max-w-2xl mx-auto">
-            Contact us today to learn more about our custom Odoo integration services. Let's create seamless connections between your systems and unlock the full potential of your business data.
+          <p className={`text-lg mb-10 max-w-2xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
+            {language === 'ar'
+              ? "تواصل معنا اليوم لتتعلم المزيد عن خدمات تكامل أودو المخصصة لدينا. دعنا ننشئ اتصالات سلسة بين أنظمتك ونطلق الإمكانات الكاملة لبيانات عملك."
+              : "Contact us today to learn more about our custom Odoo integration services. Let's create seamless connections between your systems and unlock the full potential of your business data."
+            }
           </p>
           
           <div className="flex flex-col sm:flex-row justify-center gap-4 items-center">
             <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
-              <Link href="/contact">Contact Us</Link>
+              <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
+                {language === 'ar' ? "تواصل معنا" : "Contact Us"}
+              </Link>
             </Button>
             
             <Button asChild size="lg" variant="ghost" className="rounded-full border-2 border-white text-white hover:bg-white/10">
-              <Link href="/services">Explore Other Services</Link>
+              <Link href={`${language === 'ar' ? '/ar' : ''}/services`}>
+                {language === 'ar' ? "استكشف الخدمات الأخرى" : "Explore Other Services"}
+              </Link>
             </Button>
           </div>
           
           <div className="mt-12 flex flex-wrap justify-center gap-8">
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>Certified Odoo Experts</span>
+              <span>{language === 'ar' ? "خبراء أودو معتمدون" : "Certified Odoo Experts"}</span>
             </div>
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>Seamless System Integration</span>
+              <span>{language === 'ar' ? "تكامل الأنظمة السلس" : "Seamless System Integration"}</span>
             </div>
-            <div className="flex items-center">
-              <div className="bg-white/20 rounded-full p-2 mr-3">
+            <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>Local Saudi Arabia Support</span>
+              <span>{language === 'ar' ? "دعم محلي في المملكة العربية السعودية" : "Local Saudi Arabia Support"}</span>
             </div>
           </div>
         </div>
