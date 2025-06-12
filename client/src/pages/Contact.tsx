@@ -13,21 +13,31 @@ import { apiRequest } from "@/lib/queryClient";
 import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
 
-const contactFormSchema = z.object({
-  name: z.string().min(2, { message: "Name must be at least 2 characters." }),
-  email: z.string().email({ message: "Please enter a valid email address." }),
-  phone: z.string().min(7, { message: "Please enter a valid phone number." }),
+const getContactFormSchema = (language: string) => z.object({
+  name: z.string().min(2, { 
+    message: language === 'ar' ? "الاسم يجب أن يكون على الأقل حرفين." : "Name must be at least 2 characters." 
+  }),
+  email: z.string().email({ 
+    message: language === 'ar' ? "يرجى إدخال عنوان بريد إلكتروني صحيح." : "Please enter a valid email address." 
+  }),
+  phone: z.string().min(7, { 
+    message: language === 'ar' ? "يرجى إدخال رقم هاتف صحيح." : "Please enter a valid phone number." 
+  }),
   company: z.string().optional(),
   service: z.string().optional(),
-  message: z.string().min(10, { message: "Message must be at least 10 characters." }),
+  message: z.string().min(10, { 
+    message: language === 'ar' ? "الرسالة يجب أن تكون على الأقل 10 أحرف." : "Message must be at least 10 characters." 
+  }),
 });
 
-type ContactFormValues = z.infer<typeof contactFormSchema>;
+type ContactFormValues = z.infer<ReturnType<typeof getContactFormSchema>>;
 
 export default function Contact() {
   const { toast } = useToast();
   const { language } = useLanguage();
   const [isSubmitting, setIsSubmitting] = useState(false);
+
+  const contactFormSchema = getContactFormSchema(language);
 
   const form = useForm<ContactFormValues>({
     resolver: zodResolver(contactFormSchema),
@@ -121,9 +131,19 @@ export default function Contact() {
               </p>
               <div className="flex justify-center mb-6">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-medium">Certified</span>
-                  <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-medium">Silver Partner</span>
+                  {language === 'ar' ? (
+                    <>
+                      <span className="ml-1 font-medium">شريك</span>
+                      <span className="font-black text-xl mx-1">أودو</span>
+                      <span className="mr-1 font-medium">فضي معتمد</span>
+                    </>
+                  ) : (
+                    <>
+                      <span className="mr-1 font-medium">Certified</span>
+                      <span className="font-black text-xl mx-1">Odoo</span>
+                      <span className="ml-1 font-medium">Silver Partner</span>
+                    </>
+                  )}
                 </div>
               </div>
             </div>
