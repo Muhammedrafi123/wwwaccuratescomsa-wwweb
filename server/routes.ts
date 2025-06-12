@@ -8,17 +8,18 @@ import path from "path";
 
 export async function registerRoutes(app: Express): Promise<Server> {
   // Redirect middleware - handle redirects before other routes
-  app.use(async (req, res, next) => {
-    try {
-      const redirect = await storage.getRedirectByFromPath(req.path);
-      if (redirect && redirect.isActive) {
-        return res.redirect(redirect.statusCode || 301, redirect.toPath);
-      }
-    } catch (error) {
-      console.error("Redirect check error:", error);
-    }
-    next();
-  });
+  // Temporarily disabled to resolve database connection issues
+  // app.use(async (req, res, next) => {
+  //   try {
+  //     const redirect = await storage.getRedirectByFromPath(req.path);
+  //     if (redirect && redirect.isActive) {
+  //       return res.redirect(redirect.statusCode || 301, redirect.toPath);
+  //     }
+  //   } catch (error) {
+  //     console.error("Redirect check error:", error);
+  //   }
+  //   next();
+  // });
 
   // Simple session storage for admin authentication
   let isAdminAuthenticated = false;
