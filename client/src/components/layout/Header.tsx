@@ -145,7 +145,12 @@ export default function Header() {
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
                           <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-training-support`} className="w-full cursor-pointer font-bold">
-                            {language === 'ar' ? "تدريب ودعم أودو" : "Odoo Training & Support"}
+                            {language === 'ar' ? "دعم أودو" : "Odoo Support"}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/training`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "تدريب أودو" : "Odoo Training"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
@@ -333,7 +338,14 @@ export default function Header() {
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            Odoo Training & Support
+                            Odoo Support
+                          </Link>
+                          <Link
+                            href="/training"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Training
                           </Link>
                           <Link
                             href="/services/odoo-integration"
