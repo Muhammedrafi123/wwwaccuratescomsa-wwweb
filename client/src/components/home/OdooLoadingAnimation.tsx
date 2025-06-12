@@ -45,33 +45,37 @@ export default function OdooLoadingAnimation() {
       <div className="text-center relative">
         <div className="flex items-center justify-center mb-10 relative p-10">
           {/* Main Odoo Logo */}
-          <div className="relative">
-            <img 
-              src="/odoo-logo-dark.png" 
-              alt="Odoo Logo" 
-              className="h-20 md:h-24 w-auto animate-logo-bounce"
-            />
-            {/* Glow effect */}
-            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-[#714B67]/10 rounded-full animate-glow"></div>
-            {/* Pulse effect */}
-            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-40 h-40 border-2 border-[#714B67]/20 rounded-full animate-pulse-ring"></div>
-            {/* Loading ring - progressive circular loading */}
-            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-40 h-40">
-              <svg className="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
-                <circle
-                  cx="50"
-                  cy="50"
-                  r="45"
-                  fill="none"
-                  stroke="#714B67"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeDasharray="283"
-                  strokeDashoffset="283"
-                  className="animate-loading-progress"
-                />
-              </svg>
+          <div className="flex items-center">
+            {/* First O with animations - Official Odoo Purple */}
+            <div className="relative text-8xl md:text-9xl font-bold mx-4 text-[#714B67] hover:animate-bounce">
+              o
+              {/* Glow effect */}
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-[#714B67]/20 rounded-full animate-glow"></div>
+              {/* Pulse effect */}
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 border-2 border-[#714B67]/20 rounded-full animate-pulse-ring"></div>
+              {/* Loading ring - progressive circular loading */}
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32">
+                <svg className="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
+                  <circle
+                    cx="50"
+                    cy="50"
+                    r="40"
+                    fill="none"
+                    stroke="#714B67"
+                    strokeWidth="4"
+                    strokeLinecap="round"
+                    strokeDasharray="251"
+                    strokeDashoffset="251"
+                    className="animate-loading-progress"
+                  />
+                </svg>
+              </div>
             </div>
+            
+            {/* Other letters - Official Odoo Gray */}
+            <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">d</div>
+            <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">o</div>
+            <div className="text-8xl md:text-9xl font-bold mx-2 text-[#8C8C8C]">o</div>
           </div>
 
           {/* Floating particles */}
