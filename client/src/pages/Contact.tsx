@@ -46,15 +46,15 @@ export default function Contact() {
     try {
       await apiRequest("POST", "/api/contact", data);
       toast({
-        title: "Message sent successfully!",
-        description: "We'll get back to you as soon as possible.",
+        title: language === 'ar' ? "تم إرسال الرسالة بنجاح!" : "Message sent successfully!",
+        description: language === 'ar' ? "سنتواصل معك في أقرب وقت ممكن." : "We'll get back to you as soon as possible.",
         variant: "default",
       });
       form.reset();
     } catch (error) {
       toast({
-        title: "Error sending message",
-        description: "Please try again later or contact us directly.",
+        title: language === 'ar' ? "خطأ في إرسال الرسالة" : "Error sending message",
+        description: language === 'ar' ? "يرجى المحاولة مرة أخرى لاحقاً أو التواصل معنا مباشرة." : "Please try again later or contact us directly.",
         variant: "destructive",
       });
     } finally {
@@ -136,7 +136,9 @@ export default function Contact() {
             <div className="flex flex-col lg:flex-row gap-12">
               {/* Contact Information */}
               <div className="lg:w-1/3">
-                <h2 className="text-2xl font-black text-[#000000] mb-6">Get In Touch</h2>
+                <h2 className="text-2xl font-black text-[#000000] mb-6">
+                  {language === 'ar' ? "تواصل معنا" : "Get In Touch"}
+                </h2>
                 <div className="space-y-6">
                   <div className="flex items-start">
                     <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-4 flex-shrink-0">
@@ -224,9 +226,17 @@ export default function Contact() {
               {/* Contact Form */}
               <div className="lg:w-2/3">
                 <div className="bg-white rounded-xl shadow-md p-8">
-                  <h2 className="text-2xl font-black text-[#000000] mb-4">Get in Touch for Odoo Implementation Services</h2>
+                  <h2 className="text-2xl font-black text-[#000000] mb-4">
+                    {language === 'ar' 
+                      ? "تواصل معنا لخدمات تطبيق أودو"
+                      : "Get in Touch for Odoo Implementation Services"
+                    }
+                  </h2>
                   <p className="mb-6 text-neutral-700">
-                    Do you have any questions about our services or need expert advice on ERP implementation? Our team of Odoo-certified consultants is ready to assist you. Please complete the form below to be contacted.
+                    {language === 'ar'
+                      ? "هل لديك أي أسئلة حول خدماتنا أو تحتاج إلى مشورة خبراء حول تطبيق تخطيط موارد المؤسسات؟ فريقنا من الاستشاريين المعتمدين في أودو مستعد لمساعدتك. يرجى ملء النموذج أدناه للتواصل معك."
+                      : "Do you have any questions about our services or need expert advice on ERP implementation? Our team of Odoo-certified consultants is ready to assist you. Please complete the form below to be contacted."
+                    }
                   </p>
                   
                   <Form {...form}>
@@ -237,9 +247,14 @@ export default function Contact() {
                           name="name"
                           render={({ field }) => (
                             <FormItem>
-                              <FormLabel>Full Name *</FormLabel>
+                              <FormLabel>
+                                {language === 'ar' ? "الاسم الكامل *" : "Full Name *"}
+                              </FormLabel>
                               <FormControl>
-                                <Input placeholder="Your name" {...field} />
+                                <Input 
+                                  placeholder={language === 'ar' ? "اسمك" : "Your name"} 
+                                  {...field} 
+                                />
                               </FormControl>
                               <FormMessage />
                             </FormItem>
@@ -250,9 +265,14 @@ export default function Contact() {
                           name="email"
                           render={({ field }) => (
                             <FormItem>
-                              <FormLabel>Email Address *</FormLabel>
+                              <FormLabel>
+                                {language === 'ar' ? "عنوان البريد الإلكتروني *" : "Email Address *"}
+                              </FormLabel>
                               <FormControl>
-                                <Input placeholder="your.email@example.com" {...field} />
+                                <Input 
+                                  placeholder={language === 'ar' ? "بريدك.الإلكتروني@مثال.com" : "your.email@example.com"} 
+                                  {...field} 
+                                />
                               </FormControl>
                               <FormMessage />
                             </FormItem>
@@ -266,9 +286,14 @@ export default function Contact() {
                           name="phone"
                           render={({ field }) => (
                             <FormItem>
-                              <FormLabel>Phone Number</FormLabel>
+                              <FormLabel>
+                                {language === 'ar' ? "رقم الهاتف" : "Phone Number"}
+                              </FormLabel>
                               <FormControl>
-                                <Input placeholder="Enter your phone number" {...field} />
+                                <Input 
+                                  placeholder={language === 'ar' ? "أدخل رقم هاتفك" : "Enter your phone number"} 
+                                  {...field} 
+                                />
                               </FormControl>
                               <FormMessage />
                             </FormItem>
@@ -279,9 +304,14 @@ export default function Contact() {
                           name="company"
                           render={({ field }) => (
                             <FormItem>
-                              <FormLabel>Company (Optional)</FormLabel>
+                              <FormLabel>
+                                {language === 'ar' ? "الشركة (اختياري)" : "Company (Optional)"}
+                              </FormLabel>
                               <FormControl>
-                                <Input placeholder="Your company name" {...field} />
+                                <Input 
+                                  placeholder={language === 'ar' ? "اسم شركتك" : "Your company name"} 
+                                  {...field} 
+                                />
                               </FormControl>
                               <FormMessage />
                             </FormItem>
@@ -294,9 +324,17 @@ export default function Contact() {
                         name="service"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Service of Interest</FormLabel>
+                            <FormLabel>
+                              {language === 'ar' ? "الخدمة المهتم بها" : "Service of Interest"}
+                            </FormLabel>
                             <FormControl>
-                              <Input placeholder="e.g., Odoo ERP Implementation, ZATCA E-invoicing" {...field} />
+                              <Input 
+                                placeholder={language === 'ar' 
+                                  ? "مثال: تطبيق أودو ERP، الفوترة الإلكترونية زاتكا" 
+                                  : "e.g., Odoo ERP Implementation, ZATCA E-invoicing"
+                                } 
+                                {...field} 
+                              />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -308,10 +346,15 @@ export default function Contact() {
                         name="message"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Your Message *</FormLabel>
+                            <FormLabel>
+                              {language === 'ar' ? "رسالتك *" : "Your Message *"}
+                            </FormLabel>
                             <FormControl>
                               <Textarea 
-                                placeholder="How can we help you with your ERP implementation?" 
+                                placeholder={language === 'ar' 
+                                  ? "كيف يمكننا مساعدتك في تطبيق تخطيط موارد المؤسسات؟" 
+                                  : "How can we help you with your ERP implementation?"
+                                } 
                                 className="min-h-[120px]" 
                                 {...field} 
                               />
@@ -326,7 +369,10 @@ export default function Contact() {
                         className="w-full rounded-full" 
                         disabled={isSubmitting}
                       >
-                        {isSubmitting ? "Sending Message..." : "Send Message"}
+                        {isSubmitting 
+                          ? (language === 'ar' ? "جاري إرسال الرسالة..." : "Sending Message...") 
+                          : (language === 'ar' ? "إرسال الرسالة" : "Send Message")
+                        }
                       </Button>
                     </form>
                   </Form>
