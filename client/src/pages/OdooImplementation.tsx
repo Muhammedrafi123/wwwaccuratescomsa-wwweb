@@ -254,10 +254,15 @@ export default function OdooImplementation() {
                       <path d="M12 6.5V12.5L16 14.5M12 2.5C6.47715 2.5 2 6.97715 2 12.5C2 18.0228 6.47715 22.5 12 22.5C17.5228 22.5 22 18.0228 22 12.5C22 6.97715 17.5228 2.5 12 2.5Z" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">5. Testing & Training</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٥. الاختبار والتدريب' : '5. Testing & Training'}
+                  </h3>
                 </div>
                 <p className="text-gray-700">
-                  We conduct thorough testing of the system and provide comprehensive training to your team in their preferred language (Arabic or English) to ensure a smooth transition.
+                  {language === 'ar'
+                    ? 'نقوم بإجراء اختبار شامل للنظام وتقديم تدريب شامل لفريقك بلغتهم المفضلة (العربية أو الإنجليزية) لضمان انتقال سلس.'
+                    : 'We conduct thorough testing of the system and provide comprehensive training to your team in their preferred language (Arabic or English) to ensure a smooth transition.'
+                  }
                 </p>
               </div>
             </div>
@@ -271,10 +276,15 @@ export default function OdooImplementation() {
                       <path d="M9 12L11 14L15 10M12 3L4.5 10.5L4.5 20.5L19.5 20.5L19.5 10.5L12 3Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">6. Go-Live & Support</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٦. التشغيل والدعم' : '6. Go-Live & Support'}
+                  </h3>
                 </div>
                 <p className="text-gray-700">
-                  We manage the go-live process and provide ongoing support to ensure that your Odoo implementation continues to meet your business needs as you grow.
+                  {language === 'ar'
+                    ? 'ندير عملية التشغيل ونقدم الدعم المستمر لضمان أن تطبيق أودو الخاص بك يستمر في تلبية احتياجات عملك مع نموك.'
+                    : 'We manage the go-live process and provide ongoing support to ensure that your Odoo implementation continues to meet your business needs as you grow.'
+                  }
                 </p>
               </div>
             </div>
