@@ -135,14 +135,19 @@ export default function OdooIntegration() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <ClockIcon className="h-7 w-7" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Real-Time Data Synchronization</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? "مزامنة البيانات في الوقت الفعلي" : "Real-Time Data Synchronization"}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Keep all your systems updated with real-time information flow between applications. Ensure consistent data visibility across all platforms, enabling better decision-making and response to business changes.
+                      {language === 'ar'
+                        ? "حافظ على تحديث جميع أنظمتك مع تدفق المعلومات في الوقت الفعلي بين التطبيقات. اضمن رؤية متسقة للبيانات عبر جميع المنصات، مما يمكن من اتخاذ قرارات أفضل والاستجابة لتغييرات الأعمال."
+                        : "Keep all your systems updated with real-time information flow between applications. Ensure consistent data visibility across all platforms, enabling better decision-making and response to business changes."
+                      }
                     </p>
                   </div>
                 </div>
@@ -153,14 +158,19 @@ export default function OdooIntegration() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <UsersIcon className="h-7 w-7" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Improved Customer Experience</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? "تحسين تجربة العملاء" : "Improved Customer Experience"}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Deliver a seamless customer experience by connecting your customer-facing systems with your internal Odoo system. Enhance service delivery with integrated CRM systems and marketing automation tools.
+                      {language === 'ar'
+                        ? "قدم تجربة عملاء سلسة من خلال ربط أنظمة العملاء الخاصة بك مع نظام أودو الداخلي. عزز تقديم الخدمات مع أنظمة إدارة علاقات العملاء المتكاملة وأدوات أتمتة التسويق."
+                        : "Deliver a seamless customer experience by connecting your customer-facing systems with your internal Odoo system. Enhance service delivery with integrated CRM systems and marketing automation tools."
+                      }
                     </p>
                   </div>
                 </div>
@@ -171,14 +181,19 @@ export default function OdooIntegration() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <SettingsIcon className="h-7 w-7" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Custom Integration Solutions</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? "حلول تكامل مخصصة" : "Custom Integration Solutions"}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Tailored integrations based on your unique requirements and business scenario. We create specific API configurations or custom workflows to perfectly match your business needs and processes.
+                      {language === 'ar'
+                        ? "تكاملات مخصصة بناءً على متطلباتك الفريدة وسيناريو عملك. ننشئ تكوينات واجهة برمجة تطبيقات محددة أو سير عمل مخصص لمطابقة احتياجات وعمليات عملك بشكل مثالي."
+                        : "Tailored integrations based on your unique requirements and business scenario. We create specific API configurations or custom workflows to perfectly match your business needs and processes."
+                      }
                     </p>
                   </div>
                 </div>
@@ -189,16 +204,21 @@ export default function OdooIntegration() {
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <svg className="h-7 w-7 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M16 8V16M12 11V16M8 14V16M6 20H18C19.1046 20 20 19.1046 20 18V6C20 4.89543 19.1046 4 18 4H6C4.89543 4 4 4.89543 4 6V18C4 19.1046 4.89543 20 6 20Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Enhanced Business Intelligence</h3>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? "ذكاء الأعمال المعزز" : "Enhanced Business Intelligence"}
+                    </h3>
                     <p className="text-gray-700 leading-relaxed">
-                      Gain comprehensive insights by consolidating data from multiple sources into unified reporting systems. Leverage the power of integrated analytics for more informed strategic decisions.
+                      {language === 'ar'
+                        ? "احصل على رؤى شاملة من خلال دمج البيانات من مصادر متعددة في أنظمة تقارير موحدة. استفد من قوة التحليلات المتكاملة لاتخاذ قرارات استراتيجية أكثر استنارة."
+                        : "Gain comprehensive insights by consolidating data from multiple sources into unified reporting systems. Leverage the power of integrated analytics for more informed strategic decisions."
+                      }
                     </p>
                   </div>
                 </div>
@@ -480,29 +500,40 @@ export default function OdooIntegration() {
       <section className="py-16">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Our Integration Process
+            {language === 'ar' ? "عملية التكامل لدينا" : "Our Integration Process"}
           </h2>
           
-          <div className="max-w-4xl mx-auto">
+          <div className={`max-w-4xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
             {/* Step 1 */}
-            <div className="relative pl-16 mb-12">
-              <div className="absolute left-0 top-0 border-r-2 border-primary h-full"></div>
-              <div className="absolute left-0 top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold">1</div>
-              <h3 className="text-xl font-black mb-3 text-gray-900">Discovery & Requirements Analysis</h3>
-              <p className="text-gray-700 mb-4">
-                We begin by thoroughly understanding your business processes and systems. This involves:
+            <div className={`relative mb-12 ${language === 'ar' ? 'pr-16' : 'pl-16'}`}>
+              <div className={`absolute top-0 h-full border-2 ${language === 'ar' ? 'right-0 border-l-2' : 'left-0 border-r-2'} border-primary`}></div>
+              <div className={`absolute top-0 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center text-xl font-bold ${language === 'ar' ? 'right-0' : 'left-0'}`}>
+                {language === 'ar' ? '١' : '1'}
+              </div>
+              <h3 className={`text-xl font-black mb-3 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "الاستكشاف وتحليل المتطلبات" : "Discovery & Requirements Analysis"}
+              </h3>
+              <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "نبدأ بفهم عمليات الأعمال والأنظمة الخاصة بك بشكل شامل. يتضمن ذلك:"
+                  : "We begin by thoroughly understanding your business processes and systems. This involves:"
+                }
               </p>
               <ul className="space-y-2">
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Evaluating existing systems and data structures</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "تقييم الأنظمة الموجودة وهياكل البيانات" : "Evaluating existing systems and data structures"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Identifying integration points and data flow requirements</span>
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "تحديد نقاط التكامل ومتطلبات تدفق البيانات" : "Identifying integration points and data flow requirements"}
+                  </span>
                 </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
+                <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-5 w-5 text-primary mt-0.5 shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                   <span className="text-gray-700">Documenting specific business rules and requirements</span>
                 </li>
               </ul>
