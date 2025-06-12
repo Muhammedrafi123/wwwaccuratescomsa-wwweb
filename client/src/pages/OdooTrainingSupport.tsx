@@ -3,35 +3,33 @@ import { Button } from "@/components/ui/button";
 import { SEO } from "@/components/shared/SEO";
 import { 
   CheckIcon, 
-  GraduationCapIcon, 
   Users2Icon, 
   ClockIcon,
   LifeBuoyIcon,
-  HeadphonesIcon,
-  BookOpenIcon
+  HeadphonesIcon
 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function OdooTrainingSupport() {
   const { language } = useLanguage();
-  
+
   return (
     <>
       <SEO 
         title={language === 'ar' 
-          ? "خدمات تدريب ودعم أودو في المملكة العربية السعودية | أكيوريت" 
-          : "Odoo Training & Support Services in Saudi Arabia | Accurate"
+          ? "خدمات دعم أودو في المملكة العربية السعودية | أكيوريت" 
+          : "Odoo Support Services in Saudi Arabia | Accurate"
         }
         description={language === 'ar'
-          ? "خدمات تدريب ودعم أودو الشاملة في المملكة العربية السعودية. تمكين فريقك ببرامج تدريبية مخصصة ودعم فني موثوق."
-          : "Comprehensive Odoo training and support services in Saudi Arabia. Empower your team with customized training programs and reliable technical support."
+          ? "خدمات دعم أودو الشاملة في المملكة العربية السعودية. دعم فني موثوق وخدمات مستمرة لضمان تشغيل نظامك بكفاءة عالية."
+          : "Comprehensive Odoo support services in Saudi Arabia. Reliable technical support and ongoing services to ensure your system runs efficiently."
         }
         keywords={language === 'ar'
-          ? ["تدريب أودو السعودية", "دعم أودو", "دعم فني أودو", "تدريب مستخدمي أودو", "تدريب مسؤولي أودو"]
-          : ["Odoo Training Saudi Arabia", "Odoo Support", "Odoo Technical Support", "Odoo User Training", "Odoo Administrator Training"]
+          ? ["دعم أودو السعودية", "دعم فني أودو", "خدمات دعم أودو", "صيانة أودو"]
+          : ["Odoo Support Saudi Arabia", "Odoo Technical Support", "Odoo Support Services", "Odoo Maintenance"]
         }
       />
-      
+
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
         <div className="container mx-auto px-4 py-16 md:py-24">
@@ -41,27 +39,27 @@ export default function OdooTrainingSupport() {
                 {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                {language === 'ar' ? 'تدريب ودعم أودو' : 'Odoo Training & Support'}
+                {language === 'ar' ? 'دعم أودو' : 'Odoo Support'}
               </h1>
               <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>
                 {language === 'ar' 
-                  ? 'تدريب متخصص ودعم مستمر لضمان تحقيق فريقك لأقصى إمكانات تطبيق أودو الخاص بك.'
-                  : 'Expert training and ongoing support to ensure your team maximizes the potential of your Odoo implementation.'}
+                  ? 'دعم مستمر وموثوق لضمان تشغيل نظام أودو الخاص بك بأقصى كفاءة وبدون انقطاع.'
+                  : 'Reliable ongoing support to ensure your Odoo system operates at maximum efficiency without interruption.'}
               </p>
             </div>
             <div className={`md:w-1/2 flex ${language === 'ar' ? 'justify-start' : 'justify-center'}`}>
               <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
                 <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? 'تمكين فريقك للنجاح' : 'Empowering Your Team for Success'}
+                  {language === 'ar' ? 'دعم شامل لنجاحك' : 'Comprehensive Support for Your Success'}
                 </h3>
                 <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
-                    ? 'تطبيق أودو بنجاح هو مجرد البداية، ضمان أن فريقك مجهز لاستخدام النظام بفعالية أمر ضروري للنجاح على المدى الطويل. خدمات التدريب والدعم لأودو لدينا مصممة لتمكين فريقك بالمعرفة والثقة اللازمة للتنقل في المنصة بثقة.'
-                    : 'Successful implementing Odoo is just the beginning, ensuring that your team is equipped to use the system effectively is critical for long-term success. Our Odoo training and support services are designed to empower your team with the knowledge and confidence needed to navigate the platform confidently.'}
+                    ? 'نحن نقدم خدمات دعم شاملة لضمان أن نظام أودو الخاص بك يعمل بسلاسة ويلبي احتياجات عملك المتطورة. فريق الدعم المتخصص لدينا متاح على مدار الساعة لمساعدتك.'
+                    : 'We provide comprehensive support services to ensure your Odoo system runs smoothly and meets your evolving business needs. Our expert support team is available around the clock to assist you.'}
                 </p>
                 <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
                   <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                    {language === 'ar' ? 'طلب التدريب' : 'Request Training'}
+                    {language === 'ar' ? 'طلب الدعم' : 'Request Support'}
                   </Link>
                 </Button>
               </div>
@@ -69,67 +67,19 @@ export default function OdooTrainingSupport() {
           </div>
         </div>
       </section>
-      
+
       {/* Core Benefits Section */}
       <section id="benefits" className="py-16">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center mb-4 text-gray-900 tracking-tight">
-            Core Benefits of <span className="text-primary">Odoo Training and Support</span>
+            Core Benefits of <span className="text-primary">Odoo Support</span>
           </h2>
           <p className="text-center text-gray-700 mb-12 max-w-3xl mx-auto">
-            Our comprehensive training and support programs are designed to maximize your return on investment and ensure your team can fully leverage Odoo's capabilities.
+            Our comprehensive support programs are designed to maximize your return on investment and ensure your system operates at peak performance.
           </p>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Benefit 1 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="p-8">
-                <div className="flex flex-col items-center text-center gap-4">
-                  <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
-                    <BookOpenIcon className="h-10 w-10" />
-                  </div>
-                  <h3 className="text-xl font-black text-gray-900">Customized Training</h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    Tailored training programs designed around your specific business processes, needs, and team structure. We provide hands-on training for administrators, managers, and end-users.
-                  </p>
-                </div>
-              </div>
-            </div>
-            
-            {/* Benefit 2 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="p-8">
-                <div className="flex flex-col items-center text-center gap-4">
-                  <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
-                    <Users2Icon className="h-10 w-10" />
-                  </div>
-                  <h3 className="text-xl font-black text-gray-900">Hand-On Workshops</h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    Interactive, practical sessions using real-life scenarios and examples. These workshops help users gain confidence through direct experience with the system.
-                  </p>
-                </div>
-              </div>
-            </div>
-            
-            {/* Benefit 3 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="p-8">
-                <div className="flex flex-col items-center text-center gap-4">
-                  <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
-                    <GraduationCapIcon className="h-10 w-10" />
-                  </div>
-                  <h3 className="text-xl font-black text-gray-900">Role-Based Training</h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    Specialized training tracks for different user roles—from end-users to managers and administrators—ensuring each person learns what's relevant to their responsibilities.
-                  </p>
-                </div>
-              </div>
-            </div>
-            
-            {/* Benefit 4 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
@@ -144,8 +94,8 @@ export default function OdooTrainingSupport() {
                 </div>
               </div>
             </div>
-            
-            {/* Benefit 5 */}
+
+            {/* Benefit 2 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
@@ -160,8 +110,8 @@ export default function OdooTrainingSupport() {
                 </div>
               </div>
             </div>
-            
-            {/* Benefit 6 */}
+
+            {/* Benefit 3 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="p-8">
@@ -179,177 +129,14 @@ export default function OdooTrainingSupport() {
           </div>
         </div>
       </section>
-      
-      {/* Training Programs Section */}
-      <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Our Training Programs
-          </h2>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-4xl mx-auto">
-            {/* Program 1 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 p-8 relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <h3 className="text-xl font-black mb-4 text-gray-900 flex items-center">
-                <span className="bg-primary/10 text-primary p-2 rounded-full mr-3">
-                  <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M12 6.5V12.5L16 14.5M12 2.5C6.47715 2.5 2 6.97715 2 12.5C2 18.0228 6.47715 22.5 12 22.5C17.5228 22.5 22 18.0228 22 12.5C22 6.97715 17.5228 2.5 12 2.5Z" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                </span>
-                Basic User Training
-              </h3>
-              <ul className="space-y-2 pl-5">
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Odoo interface navigation and basics</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Essential day-to-day operations</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Data entry and record management</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Basic reporting and dashboard usage</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Best practices for daily tasks</span>
-                </li>
-              </ul>
-              <div className="mt-6">
-                <span className="text-sm text-primary font-semibold">Duration: 1-2 days</span>
-              </div>
-            </div>
-            
-            {/* Program 2 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 p-8 relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <h3 className="text-xl font-black mb-4 text-gray-900 flex items-center">
-                <span className="bg-primary/10 text-primary p-2 rounded-full mr-3">
-                  <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M9 6H20M9 12H20M9 18H20M5 6V6.01M5 12V12.01M5 18V18.01" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                </span>
-                Advanced Administrator Training
-              </h3>
-              <ul className="space-y-2 pl-5">
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">System configuration and customization</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">User management and access controls</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Workflow customization and automation</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Advanced reporting and analysis tools</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Troubleshooting and system maintenance</span>
-                </li>
-              </ul>
-              <div className="mt-6">
-                <span className="text-sm text-primary font-semibold">Duration: 3-5 days</span>
-              </div>
-            </div>
-            
-            {/* Program 3 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 p-8 relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <h3 className="text-xl font-black mb-4 text-gray-900 flex items-center">
-                <span className="bg-primary/10 text-primary p-2 rounded-full mr-3">
-                  <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M16 8V16M12 11V16M8 14V16M6 20H18C19.1046 20 20 19.1046 20 18V6C20 4.89543 19.1046 4 18 4H6C4.89543 4 4 4.89543 4 6V18C4 19.1046 4.89543 20 6 20Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                </span>
-                Module-Specific Training
-              </h3>
-              <ul className="space-y-2 pl-5">
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Focused training on specific Odoo modules</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">In-depth feature exploration</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Module-specific best practices</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Integration with other modules</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Advanced module functionality</span>
-                </li>
-              </ul>
-              <div className="mt-6">
-                <span className="text-sm text-primary font-semibold">Duration: 1-3 days per module</span>
-              </div>
-            </div>
-            
-            {/* Program 4 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 p-8 relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <h3 className="text-xl font-black mb-4 text-gray-900 flex items-center">
-                <span className="bg-primary/10 text-primary p-2 rounded-full mr-3">
-                  <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M19.4 15C19.2669 15.6255 19.0575 16.2352 18.78 16.82C18.3362 17.7113 17.7394 18.5129 17.02 19.18C16.5036 19.636 15.8366 19.9251 15.13 20C14.42 20 13.8 19.5 13.06 19.5C12.31 19.5 11.78 20 11.06 20C10.3486 19.9377 9.67144 19.6451 9.14998 19.18C8.43063 18.5129 7.83379 17.7113 7.38998 16.82C6.70614 15.3145 6.34142 13.6747 6.31998 12C6.35405 10.8186 6.56902 9.65328 6.94998 8.55C7.62489 7.09618 8.91308 6.0926 10.44 6C11.14 6 11.73 6.5 12.48 6.5C13.23 6.5 13.79 6 14.62 6C15.7083 6.08351 16.7249 6.55583 17.46 7.33C16.2755 8.06398 15.5152 9.3107 15.42 10.69M13 3.5C13.4311 3.5 13.8401 3.67446 14.1527 3.98833C14.4653 4.30219 14.64 4.71739 14.64 5.15C14.64 5.58261 14.4653 5.99781 14.1527 6.31167C13.8401 6.62554 13.4311 6.8 13 6.8C12.569 6.8 12.16 6.62554 11.8473 6.31167C11.5347 5.99781 11.36 5.58261 11.36 5.15C11.36 4.71739 11.5347 4.30219 11.8473 3.98833C12.16 3.67446 12.569 3.5 13 3.5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
-                </span>
-                Executive Overview Training
-              </h3>
-              <ul className="space-y-2 pl-5">
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Strategic view of Odoo capabilities</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Business intelligence and reporting</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">ROI maximization strategies</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Key performance indicators</span>
-                </li>
-                <li className="flex items-start">
-                  <CheckIcon className="h-5 w-5 text-primary mt-0.5 mr-2 shrink-0" />
-                  <span className="text-gray-700">Future planning and system scaling</span>
-                </li>
-              </ul>
-              <div className="mt-6">
-                <span className="text-sm text-primary font-semibold">Duration: 1 day</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      
+
       {/* Support Services Section */}
-      <section className="py-16">
+      <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
             Our Support Services
           </h2>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Service 1 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
@@ -367,7 +154,7 @@ export default function OdooTrainingSupport() {
                 </div>
               </div>
             </div>
-            
+
             {/* Service 2 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="p-8">
@@ -384,7 +171,7 @@ export default function OdooTrainingSupport() {
                 </div>
               </div>
             </div>
-            
+
             {/* Service 3 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="p-8">
@@ -403,7 +190,7 @@ export default function OdooTrainingSupport() {
                 </div>
               </div>
             </div>
-            
+
             {/* Service 4 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="p-8">
@@ -423,7 +210,7 @@ export default function OdooTrainingSupport() {
                 </div>
               </div>
             </div>
-            
+
             {/* Service 5 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="p-8">
@@ -442,7 +229,7 @@ export default function OdooTrainingSupport() {
                 </div>
               </div>
             </div>
-            
+
             {/* Service 6 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="p-8">
@@ -465,23 +252,15 @@ export default function OdooTrainingSupport() {
           </div>
         </div>
       </section>
-      
+
       {/* FAQ Section */}
-      <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
+      <section className="py-16">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
             Frequently Asked Questions
           </h2>
-          
+
           <div className="max-w-3xl mx-auto space-y-6">
-            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
-              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">What type of Odoo training does Accurate offer?</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Accurate offers a comprehensive range of Odoo training programs, including basic user training, advanced administrator training, module-specific training, and executive overviews. All our training sessions are customized to address your specific business needs and can be delivered on-site, remotely, or through a blended approach.
-              </p>
-            </div>
-            
             <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
               <h3 className="text-xl font-black text-gray-900 mb-3">Why do you need Odoo ERP support?</h3>
@@ -489,26 +268,34 @@ export default function OdooTrainingSupport() {
                 Odoo ERP support is essential for maintaining optimal system performance, resolving technical issues quickly, and ensuring the ERP solution continues to meet your evolving business needs. It provides continuous operation, security updates, and expert guidance. Businesses experience fewer disruptions, improved user adoption, and a higher return on their Odoo investment with professional support services.
               </p>
             </div>
-            
+
             <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
               <h3 className="text-xl font-black text-gray-900 mb-3">What support services do you offer after Odoo implementation?</h3>
               <p className="text-gray-700 leading-relaxed">
-                After implementation, we offer a comprehensive support package that includes technical troubleshooting, user assistance, system monitoring, regular maintenance, performance optimization, and help desk services. Our support team is available through multiple channels (phone, email, ticket system) to ensure prompt resolution of any issues that arise. We also provide ongoing training and knowledge transfer to keep your team proficient as the system evolves.
+                After implementation, we offer a comprehensive support package that includes technical troubleshooting, user assistance, system monitoring, regular maintenance, performance optimization, and help desk services. Our support team is available through multiple channels (phone, email, ticket system) to ensure prompt resolution of any issues that arise. We also provide ongoing guidance to keep your team proficient as the system evolves.
               </p>
             </div>
-            
+
             <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
               <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
-              <h3 className="text-xl font-black text-gray-900 mb-3">How do we get started with your training and support services?</h3>
+              <h3 className="text-xl font-black text-gray-900 mb-3">How do we get started with your support services?</h3>
               <p className="text-gray-700 leading-relaxed">
-                To get started, contact us on our website, send a request through your account, or give us a call. Our team will assess your needs, create a tailored training or support plan, and begin delivering services according to the agreed schedule. After initial assessment, we'll help you choose between different training formats (in-person, virtual, self-paced) and support tiers that best match your requirements.
+                To get started, contact us on our website, send a request through your account, or give us a call. Our team will assess your needs, create a tailored support plan, and begin delivering services according to the agreed schedule. After initial assessment, we'll help you choose between different support tiers that best match your requirements and business needs.
+              </p>
+            </div>
+
+            <div className="bg-white rounded-lg shadow-md p-8 border-l-4 border-primary relative group hover:shadow-lg transition-all duration-300">
+              <div className="absolute inset-0 right-auto w-1 bg-primary/60 group-hover:bg-primary transition-colors duration-300"></div>
+              <h3 className="text-xl font-black text-gray-900 mb-3">What types of issues can your support team help with?</h3>
+              <p className="text-gray-700 leading-relaxed">
+                Our support team can assist with a wide range of issues including technical problems, system errors, performance optimization, user questions, configuration changes, module updates, data migration support, and integration issues. We also provide preventive maintenance and proactive monitoring to identify and resolve potential issues before they impact your business operations.
               </p>
             </div>
           </div>
         </div>
       </section>
-      
+
       {/* CTA Section */}
       <section className="py-20 bg-gradient-to-br from-primary to-primary/80 text-white relative overflow-hidden">
         {/* Background Pattern */}
@@ -522,26 +309,26 @@ export default function OdooTrainingSupport() {
             <rect width="100%" height="100%" fill="url(#grid)" />
           </svg>
         </div>
-        
+
         <div className="container mx-auto px-4 text-center relative z-10">
           <h2 className="text-3xl md:text-4xl font-black mb-6 tracking-tight max-w-3xl mx-auto">
-            Have questions or need assistance with Odoo? We're here to help!
+            Need assistance with your Odoo system? We're here to help!
           </h2>
-          
+
           <p className="text-lg mb-10 max-w-2xl mx-auto">
-            Reach out to us for more information on our Odoo training and support, and let's communicate directly! Our team of experts is ready to guide you through every aspect of your Odoo journey.
+            Reach out to us for reliable Odoo support services. Our team of experts is ready to ensure your system runs smoothly and efficiently at all times.
           </p>
-          
+
           <div className="flex flex-col sm:flex-row justify-center gap-4 items-center">
             <Button asChild size="lg" variant="secondary" className="rounded-full shadow-lg">
               <Link href="/contact">Contact Us</Link>
             </Button>
-            
+
             <Button asChild size="lg" variant="ghost" className="rounded-full border-2 border-white text-white hover:bg-white/10">
               <Link href="/services">Explore Other Services</Link>
             </Button>
           </div>
-          
+
           <div className="mt-12 flex flex-wrap justify-center gap-8">
             <div className="flex items-center">
               <div className="bg-white/20 rounded-full p-2 mr-3">
@@ -553,7 +340,7 @@ export default function OdooTrainingSupport() {
               <div className="bg-white/20 rounded-full p-2 mr-3">
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>Customized Training Programs</span>
+              <span>Comprehensive Support Services</span>
             </div>
             <div className="flex items-center">
               <div className="bg-white/20 rounded-full p-2 mr-3">
