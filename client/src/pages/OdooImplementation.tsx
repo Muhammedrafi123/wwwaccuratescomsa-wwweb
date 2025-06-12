@@ -84,9 +84,14 @@ export default function OdooImplementation() {
                   <BarChart3Icon className="h-7 w-7" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-black mb-3 text-gray-900">Cost-Effective Digital Transformation</h3>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">
+                    {language === 'ar' ? 'التحول الرقمي الفعال من حيث التكلفة' : 'Cost-Effective Digital Transformation'}
+                  </h3>
                   <p className="text-gray-700 leading-relaxed">
-                    One of the key reasons for Odoo's success in Saudi Arabia is its combination of powerful functionality with cost-effectiveness. As Saudi Arabia's Vision 2030 emphasizes digital transformation and Accurate's ZATCA compliance expertise makes it an optimal choice for businesses looking to grow while maintaining operational efficiency.
+                    {language === 'ar'
+                      ? 'أحد الأسباب الرئيسية لنجاح أودو في المملكة العربية السعودية هو الجمع بين الوظائف القوية والفعالية من حيث التكلفة. مع تأكيد رؤية المملكة العربية السعودية 2030 على التحول الرقمي وخبرة أكيوريت في الامتثال لهيئة الزكاة والضريبة والجمارك، فإنها تمثل خيارًا مثاليًا للشركات التي تسعى للنمو مع الحفاظ على الكفاءة التشغيلية.'
+                      : 'One of the key reasons for Odoo\'s success in Saudi Arabia is its combination of powerful functionality with cost-effectiveness. As Saudi Arabia\'s Vision 2030 emphasizes digital transformation and Accurate\'s ZATCA compliance expertise makes it an optimal choice for businesses looking to grow while maintaining operational efficiency.'
+                    }
                   </p>
                 </div>
               </div>
@@ -99,9 +104,14 @@ export default function OdooImplementation() {
                   <BuildingIcon className="h-7 w-7" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-black mb-3 text-gray-900">Local Expertise & Support</h3>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">
+                    {language === 'ar' ? 'الخبرة والدعم المحلي' : 'Local Expertise & Support'}
+                  </h3>
                   <p className="text-gray-700 leading-relaxed">
-                    With over 10 years of experience across Saudi Arabia, we provide comprehensive support for businesses throughout the Kingdom. Our team understands the local regulatory environment, business practices, and cultural nuances that impact ERP implementation, ensuring a smooth transition and ongoing support tailored to the Saudi market.
+                    {language === 'ar'
+                      ? 'مع أكثر من 10 سنوات من الخبرة في جميع أنحاء المملكة العربية السعودية، نقدم دعمًا شاملاً للشركات في جميع أنحاء المملكة. يفهم فريقنا البيئة التنظيمية المحلية والممارسات التجارية والفروق الثقافية التي تؤثر على تطبيق تخطيط موارد المؤسسات، مما يضمن انتقالًا سلسًا ودعمًا مستمرًا مصممًا للسوق السعودي.'
+                      : 'With over 10 years of experience across Saudi Arabia, we provide comprehensive support for businesses throughout the Kingdom. Our team understands the local regulatory environment, business practices, and cultural nuances that impact ERP implementation, ensuring a smooth transition and ongoing support tailored to the Saudi market.'
+                    }
                   </p>
                 </div>
               </div>
@@ -114,9 +124,14 @@ export default function OdooImplementation() {
                   <UsersIcon className="h-7 w-7" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-black mb-3 text-gray-900">Complete Arabic Localization</h3>
+                  <h3 className="text-xl font-black mb-3 text-gray-900">
+                    {language === 'ar' ? 'التعريب الكامل' : 'Complete Arabic Localization'}
+                  </h3>
                   <p className="text-gray-700 leading-relaxed">
-                    Our Odoo implementations feature comprehensive Arabic language support throughout the system. This includes right-to-left (RTL) interface, Arabic reporting, and bilingual capabilities that allow employees to work in their preferred language while maintaining data consistency across the organization. We also ensure full compliance with local accounting standards and regulatory requirements.
+                    {language === 'ar'
+                      ? 'تتميز تطبيقاتنا لأودو بدعم شامل للغة العربية في جميع أنحاء النظام. يشمل ذلك واجهة من اليمين إلى اليسار (RTL)، والتقارير باللغة العربية، والقدرات ثنائية اللغة التي تسمح للموظفين بالعمل بلغتهم المفضلة مع الحفاظ على اتساق البيانات عبر المؤسسة. كما نضمن الامتثال الكامل لمعايير المحاسبة المحلية والمتطلبات التنظيمية.'
+                      : 'Our Odoo implementations feature comprehensive Arabic language support throughout the system. This includes right-to-left (RTL) interface, Arabic reporting, and bilingual capabilities that allow employees to work in their preferred language while maintaining data consistency across the organization. We also ensure full compliance with local accounting standards and regulatory requirements.'
+                    }
                   </p>
                 </div>
               </div>
@@ -128,8 +143,8 @@ export default function OdooImplementation() {
       {/* Implementation Process */}
       <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Our Odoo Implementation Process
+          <h2 className={`text-3xl font-black text-center mb-12 text-gray-900 tracking-tight ${language === 'ar' ? 'text-right' : ''}`}>
+            {language === 'ar' ? 'عملية تطبيق أودو لدينا' : 'Our Odoo Implementation Process'}
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -143,10 +158,15 @@ export default function OdooImplementation() {
                       <path d="M11 14.414L15.414 10L14 8.586L11 11.586L9.5 10.086L8.086 11.5L11 14.414Z" fill="currentColor"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">1. Discovery & Planning</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '١. الاستكشاف والتخطيط' : '1. Discovery & Planning'}
+                  </h3>
                 </div>
                 <p className="text-gray-700">
-                  We begin by understanding your business processes, goals, and requirements. This phase includes detailed workshops with stakeholders to map current workflows and identify opportunities for improvement.
+                  {language === 'ar'
+                    ? 'نبدأ بفهم عمليات عملك وأهدافك ومتطلباتك. تتضمن هذه المرحلة ورش عمل مفصلة مع أصحاب المصلحة لرسم خرائط سير العمل الحالية وتحديد الفرص للتحسين.'
+                    : 'We begin by understanding your business processes, goals, and requirements. This phase includes detailed workshops with stakeholders to map current workflows and identify opportunities for improvement.'
+                  }
                 </p>
               </div>
             </div>
@@ -163,10 +183,15 @@ export default function OdooImplementation() {
                       <path d="M8 13L12 17L16 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">2. Gap Analysis</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٢. تحليل الفجوات' : '2. Gap Analysis'}
+                  </h3>
                 </div>
                 <p className="text-gray-700">
-                  We evaluate the gap between standard Odoo functionality and your specific requirements, determining what can be addressed with configuration and what might require customization.
+                  {language === 'ar'
+                    ? 'نقوم بتقييم الفجوة بين وظائف أودو المعياريّة ومتطلباتك المحددة، وتحديد ما يمكن معالجته بالتكوين وما قد يتطلب تخصيصًا.'
+                    : 'We evaluate the gap between standard Odoo functionality and your specific requirements, determining what can be addressed with configuration and what might require customization.'
+                  }
                 </p>
               </div>
             </div>
@@ -185,10 +210,15 @@ export default function OdooImplementation() {
                       <path d="M12 18C12 19.1046 11.1046 20 10 20C8.89543 20 8 19.1046 8 18C8 16.8954 8.89543 16 10 16C11.1046 16 12 16.8954 12 18Z" stroke="currentColor" strokeWidth="1.5"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">3. System Configuration</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٣. تكوين النظام' : '3. System Configuration'}
+                  </h3>
                 </div>
                 <p className="text-gray-700">
-                  We configure the Odoo system to match your business requirements, including company structure, workflows, user access rights, and Arabic localization features.
+                  {language === 'ar'
+                    ? 'نقوم بتكوين نظام أودو ليتوافق مع متطلبات عملك، بما في ذلك هيكل الشركة وسير العمل وحقوق الوصول للمستخدمين وميزات التعريب العربي.'
+                    : 'We configure the Odoo system to match your business requirements, including company structure, workflows, user access rights, and Arabic localization features.'
+                  }
                 </p>
               </div>
             </div>
@@ -202,10 +232,15 @@ export default function OdooImplementation() {
                       <path d="M19 15V21M16 18H22M7 9V15M7 15H13M7 15L3 19M17 5V11M17 5H11M17 5L21 9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">4. Data Migration</h3>
+                  <h3 className="text-xl font-black text-gray-900">
+                    {language === 'ar' ? '٤. ترحيل البيانات' : '4. Data Migration'}
+                  </h3>
                 </div>
                 <p className="text-gray-700">
-                  We develop and execute a comprehensive data migration strategy to transfer your existing data to the new Odoo system, ensuring data integrity and consistency.
+                  {language === 'ar'
+                    ? 'نقوم بتطوير وتنفيذ استراتيجية شاملة لترحيل البيانات لنقل بياناتك الحالية إلى نظام أودو الجديد، مما يضمن تكامل البيانات واتساقها.'
+                    : 'We develop and execute a comprehensive data migration strategy to transfer your existing data to the new Odoo system, ensuring data integrity and consistency.'
+                  }
                 </p>
               </div>
             </div>
