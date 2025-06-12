@@ -67,10 +67,18 @@ const getServicesData = (language: Language): ServiceItem[] => [
   {
     id: "training",
     icon: SupportIcon,
-    title: language === 'ar' ? "تدريب ودعم أودو" : "Odoo Training & Support",
+    title: language === 'ar' ? "تدريب أودو" : "Odoo Training",
     description: language === 'ar'
-      ? "اعتمد على فريق دعم أودو المخصص لدينا للحفاظ على سير عملك بسلاسة. نقدم مساعدة موثوقة على مدار الساعة وتدريبًا على أودو لضمان أن فريقك مجهز بالكامل لاستخدام النظام بكفاءة."
-      : "Count on our dedicated Odoo support team to keep your business running smoothly. We provide reliable, round-the-clock assistance and Odoo training to ensure your team is fully equipped to use the system efficiently."
+      ? "احصل على تدريب شامل على أودو مع خبرائنا المعتمدين. نقدم برامج تدريبية مخصصة باللغتين العربية والإنجليزية، مصممة لضمان أن فريقك يتقن استخدام نظام أودو بكفاءة وثقة تامة."
+      : "Get comprehensive Odoo training with our certified experts. We offer customized training programs in both Arabic and English, designed to ensure your team masters Odoo system usage with efficiency and complete confidence."
+  },
+  {
+    id: "support",
+    icon: SupportIcon,
+    title: language === 'ar' ? "دعم أودو" : "Odoo Support",
+    description: language === 'ar'
+      ? "اعتمد على فريق دعم أودو المخصص لدينا للحفاظ على سير عملك بسلاسة. نقدم مساعدة موثوقة على مدار الساعة وصيانة استباقية لضمان أن نظام أودو الخاص بك يعمل بأقصى كفاءة دائمًا."
+      : "Count on our dedicated Odoo support team to keep your business running smoothly. We provide reliable, round-the-clock assistance and proactive maintenance to ensure your Odoo system always operates at peak efficiency."
   },
   {
     id: "integration",
@@ -174,8 +182,16 @@ export default function Services() {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Odoo Support & Training",
-            "description": "Ongoing technical support and user training in English and Arabic"
+            "name": "Odoo Training",
+            "description": "Comprehensive user training programs in English and Arabic for Odoo ERP systems"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Odoo Support",
+            "description": "Round-the-clock technical support and maintenance for Odoo ERP implementations"
           }
         },
         {
@@ -302,7 +318,7 @@ export default function Services() {
                   <div className={language === 'ar' ? 'text-right' : ''}>
                     <h2 className={`text-2xl font-black text-[#000000] mb-4 text-center md:${language === 'ar' ? 'text-right' : 'text-left'}`}>{service.title}</h2>
                     <p className="mb-4">{service.description}</p>
-                    {(service.id === "consultation" || service.id === "gap-analysis" || service.id === "customization" || service.id === "implementation" || service.id === "migration" || service.id === "training" || service.id === "integration" || service.id === "aramco-ariba-integration" || service.id === "zatca-e-invoicing") && (
+                    {(service.id === "consultation" || service.id === "gap-analysis" || service.id === "customization" || service.id === "implementation" || service.id === "migration" || service.id === "training" || service.id === "support" || service.id === "integration" || service.id === "aramco-ariba-integration" || service.id === "zatca-e-invoicing") && (
                       <div className={`mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
                         <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
                           <Link href={`${language === 'ar' ? '/ar' : ''}/services/${
@@ -311,7 +327,8 @@ export default function Services() {
                             service.id === "customization" ? "odoo-customization" :
                             service.id === "implementation" ? "odoo-implementation" :
                             service.id === "migration" ? "odoo-migration" :
-                            service.id === "training" ? "odoo-training-support" :
+                            service.id === "training" ? "odoo-training" :
+                            service.id === "support" ? "odoo-support" :
                             service.id === "integration" ? "odoo-integration" :
                             service.id === "aramco-ariba-integration" ? "aramco-ariba-integration" :
                             service.id === "zatca-e-invoicing" ? "zatca-e-invoicing" :
