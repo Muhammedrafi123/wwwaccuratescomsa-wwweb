@@ -377,6 +377,8 @@ Allow: /ar/`);
       "/services/odoo-customization": "Odoo Customization",
       "/services/odoo-migration": "Odoo Migration",
       "/services/odoo-training-support": "Odoo Training & Support",
+      "/services/odoo-training": "Odoo Training",
+      "/services/odoo-support": "Odoo Support",
       "/services/odoo-integration": "Odoo Integration",
       "/services/aramco-ariba-integration": "Aramco Ariba Integration",
       "/services/zatca-e-invoicing": "ZATCA E-Invoicing"
@@ -487,6 +489,8 @@ function getPageTitle(path: string, component: string): string {
     "/services/odoo-customization": "Odoo Customization",
     "/services/odoo-migration": "Odoo Migration",
     "/services/odoo-training-support": "Odoo Training & Support",
+    "/services/odoo-training": "Odoo Training",
+    "/services/odoo-support": "Odoo Support",
     "/services/odoo-integration": "Odoo Integration",
     "/services/aramco-ariba-integration": "Aramco Ariba Integration",
     "/services/zatca-e-invoicing": "ZATCA E-Invoicing"
