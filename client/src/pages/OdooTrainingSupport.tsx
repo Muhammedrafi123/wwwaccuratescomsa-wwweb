@@ -71,11 +71,17 @@ export default function OdooTrainingSupport() {
       {/* Core Benefits Section */}
       <section id="benefits" className="py-16">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-4 text-gray-900 tracking-tight">
-            Core Benefits of <span className="text-primary">Odoo Support</span>
+          <h2 className={`text-3xl font-black text-center mb-4 text-gray-900 tracking-tight ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar' 
+              ? <>الفوائد الأساسية لـ <span className="text-primary">دعم أودو</span></>
+              : <>Core Benefits of <span className="text-primary">Odoo Support</span></>
+            }
           </h2>
-          <p className="text-center text-gray-700 mb-12 max-w-3xl mx-auto">
-            Our comprehensive support programs are designed to maximize your return on investment and ensure your system operates at peak performance.
+          <p className={`text-center text-gray-700 mb-12 max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar'
+              ? 'برامج الدعم الشاملة لدينا مصممة لتعظيم عائد الاستثمار وضمان تشغيل نظامك بأفضل أداء.'
+              : 'Our comprehensive support programs are designed to maximize your return on investment and ensure your system operates at peak performance.'
+            }
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -87,9 +93,14 @@ export default function OdooTrainingSupport() {
                   <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
                     <ClockIcon className="h-10 w-10" />
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">24/7 Support Availability</h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    Round-the-clock access to our help desk for timely resolution of issues. Our support team is always available when you need assistance with your Odoo system.
+                  <h3 className={`text-xl font-black text-gray-900 ${language === 'ar' ? 'text-center' : ''}`}>
+                    {language === 'ar' ? 'دعم متاح على مدار الساعة' : '24/7 Support Availability'}
+                  </h3>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-center rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'وصول على مدار الساعة إلى مكتب المساعدة لدينا للحل السريع للمشاكل. فريق الدعم لدينا متاح دائماً عندما تحتاج المساعدة مع نظام أودو الخاص بك.'
+                      : 'Round-the-clock access to our help desk for timely resolution of issues. Our support team is always available when you need assistance with your Odoo system.'
+                    }
                   </p>
                 </div>
               </div>
@@ -103,9 +114,14 @@ export default function OdooTrainingSupport() {
                   <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
                     <LifeBuoyIcon className="h-10 w-10" />
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">Issue Resolution and Troubleshooting</h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    Quick diagnosis and resolution of technical issues, system bugs, and configuration problems. Our experienced support team can quickly identify and resolve any issues.
+                  <h3 className={`text-xl font-black text-gray-900 ${language === 'ar' ? 'text-center' : ''}`}>
+                    {language === 'ar' ? 'حل المشاكل واستكشاف الأخطاء' : 'Issue Resolution and Troubleshooting'}
+                  </h3>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-center rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'تشخيص سريع وحل للمشاكل التقنية وأخطاء النظام ومشاكل التكوين. فريق الدعم ذو الخبرة لدينا يمكنه تحديد وحل أي مشاكل بسرعة.'
+                      : 'Quick diagnosis and resolution of technical issues, system bugs, and configuration problems. Our experienced support team can quickly identify and resolve any issues.'
+                    }
                   </p>
                 </div>
               </div>
@@ -119,9 +135,14 @@ export default function OdooTrainingSupport() {
                   <div className="bg-primary/10 p-4 rounded-lg text-primary mb-2">
                     <HeadphonesIcon className="h-10 w-10" />
                   </div>
-                  <h3 className="text-xl font-black text-gray-900">Performance Monitoring and Optimization</h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    Continuous monitoring and system performance reviews to ensure optimal operation. We help identify bottlenecks and recommend improvements for better efficiency.
+                  <h3 className={`text-xl font-black text-gray-900 ${language === 'ar' ? 'text-center' : ''}`}>
+                    {language === 'ar' ? 'مراقبة الأداء والتحسين' : 'Performance Monitoring and Optimization'}
+                  </h3>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-center rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'مراقبة مستمرة ومراجعات أداء النظام لضمان التشغيل الأمثل. نساعد في تحديد العقد الضيقة ونوصي بتحسينات لكفاءة أفضل.'
+                      : 'Continuous monitoring and system performance reviews to ensure optimal operation. We help identify bottlenecks and recommend improvements for better efficiency.'
+                    }
                   </p>
                 </div>
               </div>
@@ -133,22 +154,27 @@ export default function OdooTrainingSupport() {
       {/* Support Services Section */}
       <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            Our Support Services
+          <h2 className={`text-3xl font-black text-center mb-12 text-gray-900 tracking-tight ${language === 'ar' ? 'rtl' : ''}`}>
+            {language === 'ar' ? 'خدمات الدعم لدينا' : 'Our Support Services'}
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Service 1 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <HeadphonesIcon className="h-6 w-6" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Technical Support</h3>
-                    <p className="text-gray-700 leading-relaxed">
-                      Expert assistance for resolving technical issues, system errors, and performance problems. Our team ensures minimal disruption to your business operations.
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? 'الدعم التقني' : 'Technical Support'}
+                    </h3>
+                    <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'rtl' : ''}`}>
+                      {language === 'ar'
+                        ? 'مساعدة خبيرة لحل المشاكل التقنية وأخطاء النظام ومشاكل الأداء. فريقنا يضمن أقل انقطاع لعمليات عملك.'
+                        : 'Expert assistance for resolving technical issues, system errors, and performance problems. Our team ensures minimal disruption to your business operations.'
+                      }
                     </p>
                   </div>
                 </div>
@@ -158,14 +184,19 @@ export default function OdooTrainingSupport() {
             {/* Service 2 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <Users2Icon className="h-6 w-6" />
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">User Support</h3>
-                    <p className="text-gray-700 leading-relaxed">
-                      Dedicated assistance for end-users with day-to-day questions, workflow guidance, and feature clarification. We help your team work efficiently with the system.
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? 'دعم المستخدمين' : 'User Support'}
+                    </h3>
+                    <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'rtl' : ''}`}>
+                      {language === 'ar'
+                        ? 'مساعدة مخصصة للمستخدمين النهائيين مع الأسئلة اليومية وإرشادات سير العمل وتوضيح الميزات. نساعد فريقك على العمل بكفاءة مع النظام.'
+                        : 'Dedicated assistance for end-users with day-to-day questions, workflow guidance, and feature clarification. We help your team work efficiently with the system.'
+                      }
                     </p>
                   </div>
                 </div>
@@ -175,16 +206,21 @@ export default function OdooTrainingSupport() {
             {/* Service 3 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <svg className="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M17 7L15 20L12 17L9 20L7 7M22 10H2M22 7H2" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">Documentation & Resources</h3>
-                    <p className="text-gray-700 leading-relaxed">
-                      Comprehensive documentation, user guides, and knowledge base resources customized for your Odoo implementation, helping users find solutions independently.
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? 'التوثيق والموارد' : 'Documentation & Resources'}
+                    </h3>
+                    <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'rtl' : ''}`}>
+                      {language === 'ar'
+                        ? 'توثيق شامل وأدلة المستخدم وموارد قاعدة المعرفة المخصصة لتطبيق أودو الخاص بك، مما يساعد المستخدمين على إيجاد الحلول بشكل مستقل.'
+                        : 'Comprehensive documentation, user guides, and knowledge base resources customized for your Odoo implementation, helping users find solutions independently.'
+                      }
                     </p>
                   </div>
                 </div>
@@ -194,17 +230,22 @@ export default function OdooTrainingSupport() {
             {/* Service 4 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative group hover:shadow-lg transition-all duration-300">
               <div className="p-8">
-                <div className="flex items-start gap-6">
+                <div className={`flex items-start gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-lg shrink-0 text-primary">
                     <svg className="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                       <path d="M12.0004 5C7.52281 5 3.73253 7.94288 2.45825 12C3.73251 16.0571 7.52281 19 12.0005 19C16.4781 19 20.2684 16.0571 21.5426 12C20.2684 7.94291 16.4781 5 12.0004 5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black mb-3 text-gray-900">System Monitoring</h3>
-                    <p className="text-gray-700 leading-relaxed">
-                      Proactive monitoring of your Odoo system to identify and address potential issues before they impact your business operations.
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-xl font-black mb-3 text-gray-900">
+                      {language === 'ar' ? 'مراقبة النظام' : 'System Monitoring'}
+                    </h3>
+                    <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'rtl' : ''}`}>
+                      {language === 'ar'
+                        ? 'مراقبة استباقية لنظام أودو الخاص بك لتحديد ومعالجة المشاكل المحتملة قبل أن تؤثر على عمليات عملك.'
+                        : 'Proactive monitoring of your Odoo system to identify and address potential issues before they impact your business operations.'
+                      }
                     </p>
                   </div>
                 </div>
