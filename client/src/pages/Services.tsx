@@ -429,7 +429,7 @@ export default function Services() {
                 </ul>
                 <div className={`mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
                   <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
-                    <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/zatca-e-invoicing`}>
+                    <Link href={`${language === 'ar' ? '/ar' : ''}/services/zatca-e-invoicing`}>
                       {language === 'ar' ? "تعرف على المزيد" : "Learn More"}
                     </Link>
                   </Button>
@@ -514,7 +514,7 @@ export default function Services() {
                 </ul>
                 <div className={`mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
                   <Button asChild variant="outline" size="sm" className="rounded-full border-primary text-primary hover:bg-primary/5">
-                    <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/aramco-ariba-integration`}>
+                    <Link href={`${language === 'ar' ? '/ar' : ''}/services/aramco-ariba-integration`}>
                       {language === 'ar' ? "تعرف على المزيد" : "Learn More"}
                     </Link>
                   </Button>
