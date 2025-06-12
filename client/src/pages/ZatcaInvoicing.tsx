@@ -287,47 +287,79 @@ export default function ZatcaInvoicing() {
 
         {/* Process Section */}
         <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">How We Generate Compliant E-Invoices</h2>
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <h2 className={`text-3xl font-black text-[#000000] text-center mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' ? "كيف ننشئ فواتير إلكترونية متوافقة" : "How We Generate Compliant E-Invoices"}
+            </h2>
             
             <div className="grid md:grid-cols-2 gap-12">
               <div>
-                <div className="bg-gray-50 p-6 rounded-lg mb-8">
-                  <h3 className="font-black text-[#000000] mb-4">TLV - Smart Data Initialization</h3>
-                  <p className="text-gray-600">
-                    Ensure your invoice data is properly structured with our automatic TLV formatting system that meets ZATCA requirements for Phase 2.
+                <div className={`bg-gray-50 p-6 rounded-lg mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className={`font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "TLV - تهيئة البيانات الذكية" : "TLV - Smart Data Initialization"}
+                  </h3>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "تأكد من أن بيانات الفاتورة منظمة بشكل صحيح مع نظام تنسيق TLV التلقائي الذي يلبي متطلبات هيئة الزكاة والضريبة والجمارك للمرحلة 2."
+                      : "Ensure your invoice data is properly structured with our automatic TLV formatting system that meets ZATCA requirements for Phase 2."
+                    }
                   </p>
                 </div>
-                <div className="bg-gray-50 p-6 rounded-lg mb-8">
-                  <h3 className="font-black text-[#000000] mb-4">ZATCA Signature Certificate Generation</h3>
-                  <p className="text-gray-600">
-                    Our solution automatically handles digital certificates, from creation to implementation, ensuring each invoice is properly signed.
+                <div className={`bg-gray-50 p-6 rounded-lg mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className={`font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "إنشاء شهادة التوقيع لهيئة الزكاة والضريبة والجمارك" : "ZATCA Signature Certificate Generation"}
+                  </h3>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "يتعامل حلنا تلقائياً مع الشهادات الرقمية، من الإنشاء إلى التطبيق، مما يضمن توقيع كل فاتورة بشكل صحيح."
+                      : "Our solution automatically handles digital certificates, from creation to implementation, ensuring each invoice is properly signed."
+                    }
                   </p>
                 </div>
-                <div className="bg-gray-50 p-6 rounded-lg">
-                  <h3 className="font-black text-[#000000] mb-4">Electronic Invoice Exchange</h3>
-                  <p className="text-gray-600">
-                    Invoices are securely transmitted to ZATCA and properly archived according to regulatory requirements.
+                <div className={`bg-gray-50 p-6 rounded-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className={`font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "تبادل الفواتير الإلكترونية" : "Electronic Invoice Exchange"}
+                  </h3>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "يتم إرسال الفواتير بشكل آمن إلى هيئة الزكاة والضريبة والجمارك وأرشفتها بشكل صحيح وفقاً للمتطلبات التنظيمية."
+                      : "Invoices are securely transmitted to ZATCA and properly archived according to regulatory requirements."
+                    }
                   </p>
                 </div>
               </div>
               <div>
-                <div className="bg-gray-50 p-6 rounded-lg mb-8">
-                  <h3 className="font-black text-[#000000] mb-4">Reporting via ZATCA Integration</h3>
-                  <p className="text-gray-600">
-                    Automated reporting systems ensure all your invoice data is properly submitted to ZATCA authorities with confirmation receipts.
+                <div className={`bg-gray-50 p-6 rounded-lg mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className={`font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "الإبلاغ عبر تكامل هيئة الزكاة والضريبة والجمارك" : "Reporting via ZATCA Integration"}
+                  </h3>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "تضمن أنظمة التقارير الآلية تقديم جميع بيانات الفواتير الخاصة بك بشكل صحيح إلى سلطات هيئة الزكاة والضريبة والجمارك مع إيصالات التأكيد."
+                      : "Automated reporting systems ensure all your invoice data is properly submitted to ZATCA authorities with confirmation receipts."
+                    }
                   </p>
                 </div>
-                <div className="bg-gray-50 p-6 rounded-lg mb-8">
-                  <h3 className="font-black text-[#000000] mb-4">PDF-A3 Standards</h3>
-                  <p className="text-gray-600">
-                    All documents are generated to the strict PDF/A-3 standard with embedded XML as required by Phase 2 of ZATCA implementation.
+                <div className={`bg-gray-50 p-6 rounded-lg mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className={`font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "معايير PDF-A3" : "PDF-A3 Standards"}
+                  </h3>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "يتم إنشاء جميع المستندات وفقاً للمعيار الصارم PDF/A-3 مع XML مضمن كما هو مطلوب في المرحلة 2 من تطبيق هيئة الزكاة والضريبة والجمارك."
+                      : "All documents are generated to the strict PDF/A-3 standard with embedded XML as required by Phase 2 of ZATCA implementation."
+                    }
                   </p>
                 </div>
-                <div className="bg-gray-50 p-6 rounded-lg">
-                  <h3 className="font-black text-[#000000] mb-4">KSA Cloud-Based Storage</h3>
-                  <p className="text-gray-600">
-                    A secure archive stores all your e-invoices in KSA-based cloud servers for the mandatory 6+ years retention period.
+                <div className={`bg-gray-50 p-6 rounded-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className={`font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "التخزين السحابي في المملكة العربية السعودية" : "KSA Cloud-Based Storage"}
+                  </h3>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "أرشيف آمن يخزن جميع فواتيرك الإلكترونية في خوادم سحابية مقرها المملكة العربية السعودية لفترة الاحتفاظ الإلزامية أكثر من 6 سنوات."
+                      : "A secure archive stores all your e-invoices in KSA-based cloud servers for the mandatory 6+ years retention period."
+                    }
                   </p>
                 </div>
               </div>
@@ -337,71 +369,102 @@ export default function ZatcaInvoicing() {
 
         {/* Benefits Section */}
         <section className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4">
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
             <div className="grid md:grid-cols-2 gap-12 items-center">
-              <div>
-                <h2 className="text-3xl font-black text-[#000000] mb-8">Benefits of Odoo ZATCA Approved E-Invoicing Software</h2>
+              <div className={language === 'ar' ? 'text-right' : ''}>
+                <h2 className={`text-3xl font-black text-[#000000] mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "فوائد برنامج الفوترة الإلكترونية المعتمد من هيئة الزكاة والضريبة والجمارك" : "Benefits of Odoo ZATCA Approved E-Invoicing Software"}
+                </h2>
                 <div className="space-y-4">
                   <Feature 
                     icon={Check}
-                    title="Penalty Avoidance"
-                    description="Ensure full compliance and avoid costly ZATCA penalties related to e-invoicing regulations."
+                    title={language === 'ar' ? "تجنب العقوبات" : "Penalty Avoidance"}
+                    description={language === 'ar' 
+                      ? "ضمان الامتثال الكامل وتجنب عقوبات هيئة الزكاة والضريبة والجمارك المكلفة المتعلقة بلوائح الفوترة الإلكترونية."
+                      : "Ensure full compliance and avoid costly ZATCA penalties related to e-invoicing regulations."
+                    }
                   />
                   <Feature 
                     icon={Check}
-                    title="Time and Resource Saving"
-                    description="Automate the entire e-invoicing process to save significant staff time and operating costs."
+                    title={language === 'ar' ? "توفير الوقت والموارد" : "Time and Resource Saving"}
+                    description={language === 'ar'
+                      ? "أتمت عملية الفوترة الإلكترونية بالكامل لتوفير وقت الموظفين وتكاليف التشغيل بشكل كبير."
+                      : "Automate the entire e-invoicing process to save significant staff time and operating costs."
+                    }
                   />
                   <Feature 
                     icon={Check}
-                    title="No Technical Knowledge Required"
-                    description="Our solution handles all technical complexities, allowing you to focus on your core business."
+                    title={language === 'ar' ? "لا حاجة لمعرفة تقنية" : "No Technical Knowledge Required"}
+                    description={language === 'ar'
+                      ? "يتعامل حلنا مع جميع التعقيدات التقنية، مما يتيح لك التركيز على عملك الأساسي."
+                      : "Our solution handles all technical complexities, allowing you to focus on your core business."
+                    }
                   />
                   <Feature 
                     icon={Check}
-                    title="Scalable for Any Business Size"
-                    description="Whether you generate 10 or 10,000 invoices monthly, our solution scales to meet your needs."
+                    title={language === 'ar' ? "قابل للتوسع لأي حجم أعمال" : "Scalable for Any Business Size"}
+                    description={language === 'ar'
+                      ? "سواء كنت تولد 10 أو 10,000 فاتورة شهرياً، يتوسع حلنا لتلبية احتياجاتك."
+                      : "Whether you generate 10 or 10,000 invoices monthly, our solution scales to meet your needs."
+                    }
                   />
                   <Feature 
                     icon={Check}
-                    title="Dedicated KSA Support Team"
-                    description="Get local support from our Saudi-based technical team with deep ZATCA regulation knowledge."
+                    title={language === 'ar' ? "فريق دعم مخصص في المملكة العربية السعودية" : "Dedicated KSA Support Team"}
+                    description={language === 'ar'
+                      ? "احصل على دعم محلي من فريقنا التقني الموجود في المملكة العربية السعودية مع معرفة عميقة بلوائح هيئة الزكاة والضريبة والجمارك."
+                      : "Get local support from our Saudi-based technical team with deep ZATCA regulation knowledge."
+                    }
                   />
                 </div>
                 <div className="mt-8">
                   <Button asChild size="lg" className="rounded-full">
-                    <Link href="/contact">Get Started Today</Link>
+                    <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                      {language === 'ar' ? 'ابدأ اليوم' : 'Get Started Today'}
+                    </Link>
                   </Button>
                 </div>
               </div>
               <div className="relative">
-                <div className="bg-white rounded-lg shadow-lg p-6">
+                <div className={`bg-white rounded-lg shadow-lg p-6 ${language === 'ar' ? 'text-right' : ''}`}>
                   <img 
                     src={invoicingSoftwareImage} 
-                    alt="Odoo ZATCA E-Invoicing on mobile and desktop" 
+                    alt={language === 'ar' ? "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك على الجوال والكمبيوتر" : "Odoo ZATCA E-Invoicing on mobile and desktop"} 
                     className="rounded-lg mb-6 w-full"
                   />
-                  <h3 className="font-black text-[#000000] text-xl mb-4">Full ZATCA Compliance in One Solution</h3>
+                  <h3 className={`font-black text-[#000000] text-xl mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "امتثال كامل لهيئة الزكاة والضريبة والجمارك في حل واحد" : "Full ZATCA Compliance in One Solution"}
+                  </h3>
                   <ul className="space-y-3">
-                    <li className="flex items-center gap-2">
+                    <li className={`flex items-center gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <Check className="text-primary h-5 w-5" />
-                      <span>Automatic QR code generation</span>
+                      <span className={language === 'ar' ? 'text-right' : ''}>
+                        {language === 'ar' ? 'إنشاء رمز QR تلقائي' : 'Automatic QR code generation'}
+                      </span>
                     </li>
-                    <li className="flex items-center gap-2">
+                    <li className={`flex items-center gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <Check className="text-primary h-5 w-5" />
-                      <span>Digital signature and cryptography</span>
+                      <span className={language === 'ar' ? 'text-right' : ''}>
+                        {language === 'ar' ? 'التوقيع الرقمي والتشفير' : 'Digital signature and cryptography'}
+                      </span>
                     </li>
-                    <li className="flex items-center gap-2">
+                    <li className={`flex items-center gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <Check className="text-primary h-5 w-5" />
-                      <span>XML embedded PDF-A3 documents</span>
+                      <span className={language === 'ar' ? 'text-right' : ''}>
+                        {language === 'ar' ? 'مستندات PDF-A3 مع XML مضمن' : 'XML embedded PDF-A3 documents'}
+                      </span>
                     </li>
-                    <li className="flex items-center gap-2">
+                    <li className={`flex items-center gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <Check className="text-primary h-5 w-5" />
-                      <span>Real-time ZATCA reporting</span>
+                      <span className={language === 'ar' ? 'text-right' : ''}>
+                        {language === 'ar' ? 'تقارير هيئة الزكاة والضريبة والجمارك في الوقت الفعلي' : 'Real-time ZATCA reporting'}
+                      </span>
                     </li>
-                    <li className="flex items-center gap-2">
+                    <li className={`flex items-center gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <Check className="text-primary h-5 w-5" />
-                      <span>Continuous compliance updates</span>
+                      <span className={language === 'ar' ? 'text-right' : ''}>
+                        {language === 'ar' ? 'تحديثات الامتثال المستمرة' : 'Continuous compliance updates'}
+                      </span>
                     </li>
                   </ul>
                 </div>
@@ -412,31 +475,53 @@ export default function ZatcaInvoicing() {
 
         {/* FAQ Section */}
         <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">Common Questions About ZATCA E-Invoicing</h2>
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <h2 className={`text-3xl font-black text-[#000000] text-center mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' ? "أسئلة شائعة حول الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك" : "Common Questions About ZATCA E-Invoicing"}
+            </h2>
             <div className="max-w-4xl mx-auto space-y-6">
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="font-black text-[#000000] mb-2">What is ZATCA e-invoicing (Fatoorah)?</h3>
-                <p className="text-gray-600">
-                  ZATCA e-invoicing, also known as Fatoorah, is Saudi Arabia's electronic invoicing system mandated by the Zakat, Tax and Customs Authority. It requires businesses to generate, store and share invoices electronically according to specific technical specifications.
+              <div className={`bg-gray-50 p-6 rounded-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                <h3 className={`font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "ما هي الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك (فاتورة)؟" : "What is ZATCA e-invoicing (Fatoorah)?"}
+                </h3>
+                <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك، المعروفة أيضاً باسم فاتورة، هي نظام الفوترة الإلكترونية في المملكة العربية السعودية الذي تفرضه هيئة الزكاة والضريبة والجمارك. يتطلب من الأعمال إنشاء وتخزين ومشاركة الفواتير إلكترونياً وفقاً لمواصفات تقنية محددة."
+                    : "ZATCA e-invoicing, also known as Fatoorah, is Saudi Arabia's electronic invoicing system mandated by the Zakat, Tax and Customs Authority. It requires businesses to generate, store and share invoices electronically according to specific technical specifications."
+                  }
                 </p>
               </div>
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="font-black text-[#000000] mb-2">When is Phase 2 of ZATCA e-invoicing being implemented?</h3>
-                <p className="text-gray-600">
-                  Phase 2 of ZATCA e-invoicing (the integration phase) began implementation on January 1, 2023. This phase requires additional technical features like cryptographic stamping, digital signatures, and real-time sharing of invoices with the tax authority.
+              <div className={`bg-gray-50 p-6 rounded-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                <h3 className={`font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "متى يتم تطبيق المرحلة 2 من الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك؟" : "When is Phase 2 of ZATCA e-invoicing being implemented?"}
+                </h3>
+                <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? "بدأت المرحلة 2 من الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك (مرحلة التكامل) في 1 يناير 2023. تتطلب هذه المرحلة ميزات تقنية إضافية مثل الختم التشفيري والتوقيعات الرقمية والمشاركة في الوقت الفعلي للفواتير مع السلطة الضريبية."
+                    : "Phase 2 of ZATCA e-invoicing (the integration phase) began implementation on January 1, 2023. This phase requires additional technical features like cryptographic stamping, digital signatures, and real-time sharing of invoices with the tax authority."
+                  }
                 </p>
               </div>
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="font-black text-[#000000] mb-2">Do I need to change my entire ERP system for ZATCA compliance?</h3>
-                <p className="text-gray-600">
-                  No, our solution integrates with your existing ERP system through APIs, eliminating the need for a complete system change. Our middleware handles all technical requirements for ZATCA compliance while your current system continues to operate as usual.
+              <div className={`bg-gray-50 p-6 rounded-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                <h3 className={`font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "هل أحتاج إلى تغيير نظام ERP بالكامل للامتثال لهيئة الزكاة والضريبة والجمارك؟" : "Do I need to change my entire ERP system for ZATCA compliance?"}
+                </h3>
+                <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? "لا، يتكامل حلنا مع نظام ERP الحالي الخاص بك من خلال واجهات برمجة التطبيقات، مما يلغي الحاجة إلى تغيير النظام بالكامل. تتعامل البرمجيات الوسيطة لدينا مع جميع المتطلبات التقنية للامتثال لهيئة الزكاة والضريبة والجمارك بينما يستمر نظامك الحالي في العمل كالمعتاد."
+                    : "No, our solution integrates with your existing ERP system through APIs, eliminating the need for a complete system change. Our middleware handles all technical requirements for ZATCA compliance while your current system continues to operate as usual."
+                  }
                 </p>
               </div>
-              <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="font-black text-[#000000] mb-2">How secure is the e-invoicing solution?</h3>
-                <p className="text-gray-600">
-                  Our solution employs industry-standard encryption, KSA-based secure cloud storage, and follows all ZATCA security protocols. Your invoice data is protected with digital signatures and cryptographic stamping to ensure maximum security and authenticity.
+              <div className={`bg-gray-50 p-6 rounded-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                <h3 className={`font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "ما مدى أمان حل الفوترة الإلكترونية؟" : "How secure is the e-invoicing solution?"}
+                </h3>
+                <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? "يستخدم حلنا التشفير المعياري في الصناعة، والتخزين السحابي الآمن في المملكة العربية السعودية، ويتبع جميع بروتوكولات الأمان لهيئة الزكاة والضريبة والجمارك. بيانات الفواتير الخاصة بك محمية بالتوقيعات الرقمية والختم التشفيري لضمان أقصى قدر من الأمان والمصادقة."
+                    : "Our solution employs industry-standard encryption, KSA-based secure cloud storage, and follows all ZATCA security protocols. Your invoice data is protected with digital signatures and cryptographic stamping to ensure maximum security and authenticity."
+                  }
                 </p>
               </div>
             </div>
@@ -445,13 +530,20 @@ export default function ZatcaInvoicing() {
 
         {/* CTA Section */}
         <section className="py-16 bg-primary text-white">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-black text-white mb-6">Get ZATCA Compliant Today</h2>
-            <p className="text-lg mb-8 max-w-3xl mx-auto">
-              Don't risk penalties for non-compliance. Our team of ZATCA experts can have your business fully e-invoicing compliant quickly and efficiently.
+          <div className={`container mx-auto px-4 text-center ${language === 'ar' ? 'rtl' : ''}`}>
+            <h2 className={`text-3xl font-black text-white mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' ? "احصل على الامتثال لهيئة الزكاة والضريبة والجمارك اليوم" : "Get ZATCA Compliant Today"}
+            </h2>
+            <p className={`text-lg mb-8 max-w-3xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar'
+                ? "لا تخاطر بعقوبات عدم الامتثال. يمكن لفريق خبراء هيئة الزكاة والضريبة والجمارك لدينا جعل عملك متوافقاً بالكامل مع الفوترة الإلكترونية بسرعة وكفاءة."
+                : "Don't risk penalties for non-compliance. Our team of ZATCA experts can have your business fully e-invoicing compliant quickly and efficiently."
+              }
             </p>
             <Button asChild variant="secondary" className="rounded-full" size="lg">
-              <Link href="/contact">Schedule a Consultation</Link>
+              <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                {language === 'ar' ? 'جدولة استشارة' : 'Schedule a Consultation'}
+              </Link>
             </Button>
           </div>
         </section>
