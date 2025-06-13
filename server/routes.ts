@@ -7,6 +7,15 @@ import fs from "fs";
 import path from "path";
 
 export async function registerRoutes(app: Express): Promise<Server> {
+  // Direct redirects
+  app.get("/training", (req, res) => {
+    return res.redirect(301, "/services/odoo-training");
+  });
+
+  app.get("/ar/training", (req, res) => {
+    return res.redirect(301, "/ar/services/odoo-training");
+  });
+
   // Redirect middleware - handle redirects before other routes
   // Temporarily disabled to resolve database connection issues
   // app.use(async (req, res, next) => {

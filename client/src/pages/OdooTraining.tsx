@@ -504,8 +504,8 @@ export default function OdooTraining() {
                 </span>
                 <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                   {language === 'ar' 
-                    ? "تدريب المستخدمين ودعم أودو"
-                    : "Odoo User Training and Support"
+                    ? "فيديوهات تدريب المستخدمين أودو"
+                    : "Odoo User Training Videos"
                   }
                 </h1>
                 <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>

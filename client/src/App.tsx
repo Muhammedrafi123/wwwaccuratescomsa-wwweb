@@ -91,7 +91,7 @@ function Router() {
           <Route path="/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/services/odoo-training" component={OdooTraining} />
           <Route path="/services/odoo-support" component={OdooSupport} />
-          <Route path="/training" component={OdooTraining} />
+
           <Route path="/services/odoo-integration" component={OdooIntegration} />
           <Route path="/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/services/zatca-e-invoicing" component={ZatcaInvoicing} />
@@ -151,7 +151,7 @@ function Router() {
           <Route path="/ar/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/ar/services/odoo-training" component={OdooTraining} />
           <Route path="/ar/services/odoo-support" component={OdooSupport} />
-          <Route path="/ar/training" component={OdooTraining} />
+
           <Route path="/ar/services/odoo-integration" component={OdooIntegration} />
           <Route path="/ar/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/ar/services/zatca-e-invoicing" component={ZatcaInvoicing} />
