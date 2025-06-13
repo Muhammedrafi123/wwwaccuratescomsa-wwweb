@@ -32,7 +32,7 @@ import OdooImplementation from "@/pages/OdooImplementation";
 import OdooMigration from "@/pages/OdooMigration";
 import OdooTrainingSupport from "@/pages/OdooTrainingSupport";
 import OdooTraining from "@/pages/OdooTraining";
-import OdooSupport from "@/pages/OdooSupport";
+
 import OdooIntegration from "@/pages/OdooIntegration";
 import OdooRiyadh from "@/pages/OdooRiyadh";
 import OdooNairyah from "@/pages/OdooNairyah";
@@ -90,7 +90,7 @@ function Router() {
           <Route path="/services/odoo-migration" component={OdooMigration} />
           <Route path="/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/services/odoo-training" component={OdooTraining} />
-          <Route path="/services/odoo-support" component={OdooSupport} />
+
 
           <Route path="/services/odoo-integration" component={OdooIntegration} />
           <Route path="/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
@@ -150,7 +150,7 @@ function Router() {
           <Route path="/ar/services/odoo-migration" component={OdooMigration} />
           <Route path="/ar/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/ar/services/odoo-training" component={OdooTraining} />
-          <Route path="/ar/services/odoo-support" component={OdooSupport} />
+
 
           <Route path="/ar/services/odoo-integration" component={OdooIntegration} />
           <Route path="/ar/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
