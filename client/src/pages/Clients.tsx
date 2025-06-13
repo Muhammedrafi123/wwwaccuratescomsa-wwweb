@@ -479,18 +479,7 @@ export default function Clients() {
           </div>
         </section>
 
-        {/* Call-to-Action Section */}
-        <section className="py-16 bg-primary text-white">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-black mb-4">Ready to Join Our Success Stories?</h2>
-            <p className="text-lg mb-8 max-w-3xl mx-auto">
-              Partner with Accurate Management Systems for your digital transformation journey and experience the same level of excellence that our clients across Saudi Arabia have come to trust.
-            </p>
-            <Button asChild variant="secondary" className="rounded-full" size="lg">
-              <Link href="/contact">Contact Us Today</Link>
-            </Button>
-          </div>
-        </section>
+        
       </main>
     </>
   );
