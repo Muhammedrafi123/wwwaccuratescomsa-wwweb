@@ -442,7 +442,7 @@ export default function OdooTraining() {
         ></iframe>
       </div>
       <div className={`p-4 ${language === 'ar' ? 'text-right' : ''}`}>
-        <h3 className={`font-bold text-lg mb-2 line-clamp-2 ${language === 'ar' ? 'text-right' : ''}`}>
+        <h3 className={`font-bold text-lg mb-2 line-clamp-2 text-black ${language === 'ar' ? 'text-right' : ''}`}>
           {video.title}
         </h3>
         <p className={`text-gray-600 text-sm ${language === 'ar' ? 'text-right' : ''}`}>
