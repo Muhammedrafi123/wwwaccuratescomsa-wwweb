@@ -590,12 +590,12 @@ export default function OdooTraining() {
                   <CheckCircle className="w-8 h-8 text-primary" />
                 </div>
                 <h3 className={`text-xl font-bold text-black mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? "محتوى باللغة العربية" : "Arabic Content"}
+                  {language === 'ar' ? "محتوى شامل" : "Comprehensive Content"}
                 </h3>
                 <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
-                    ? "فيديوهات تدريبية شاملة باللغة العربية لفهم أفضل وأعمق"
-                    : "Comprehensive training videos in Arabic for better understanding"
+                    ? "فيديوهات تدريبية شاملة تغطي جميع وحدات أودو بالتفصيل"
+                    : "Comprehensive training videos covering all Odoo modules in detail"
                   }
                 </p>
               </div>
