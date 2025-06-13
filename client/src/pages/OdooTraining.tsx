@@ -589,7 +589,7 @@ export default function OdooTraining() {
                 <div className="bg-primary/10 p-4 rounded-full w-fit mb-6 mx-auto">
                   <CheckCircle className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className={`text-xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h3 className={`text-xl font-bold text-black mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? "محتوى باللغة العربية" : "Arabic Content"}
                 </h3>
                 <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
@@ -604,7 +604,7 @@ export default function OdooTraining() {
                 <div className="bg-primary/10 p-4 rounded-full w-fit mb-6 mx-auto">
                   <Award className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className={`text-xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h3 className={`text-xl font-bold text-black mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? "خبراء معتمدون" : "Certified Experts"}
                 </h3>
                 <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
@@ -619,7 +619,7 @@ export default function OdooTraining() {
                 <div className="bg-primary/10 p-4 rounded-full w-fit mb-6 mx-auto">
                   <BookOpen className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className={`text-xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h3 className={`text-xl font-bold text-black mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? "تعلم تفاعلي" : "Interactive Learning"}
                 </h3>
                 <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
