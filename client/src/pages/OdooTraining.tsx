@@ -495,48 +495,44 @@ export default function OdooTraining() {
       
       <main>
         {/* Hero Section */}
-        <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
-          <div className="container mx-auto px-4">
-            <div className={`grid md:grid-cols-2 gap-8 items-center ${language === 'ar' ? 'direction-rtl' : ''}`}>
-              <div className={language === 'ar' ? 'rtl text-right' : ''}>
-                <div className="w-16 h-16 mb-6">
-                  <GraduationCap className="w-full h-full text-primary" />
-                </div>
-                <h1 className="text-4xl font-black text-[#000000] mb-4">
+        <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+          <div className="container mx-auto px-4 py-16 md:py-24">
+            <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+              <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
+                <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
+                  {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
+                </span>
+                <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                   {language === 'ar' 
                     ? "تدريب المستخدمين ودعم أودو"
                     : "Odoo User Training and Support"
                   }
                 </h1>
-                <p className="text-lg mb-8 text-gray-700">
+                <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>
                   {language === 'ar'
                     ? "مرحباً بكم في صفحة فيديوهات التدريب والوثائق الخاصة بأودو! نحن ندرك أن إتقان برنامج مثل أودو يمكن أن يكون تحدياً، حيث يستوعب المستخدمون عادة ما بين 20 إلى 40% فقط خلال جلسات التدريب."
                     : "Welcome to our Odoo training videos and documentation page! We understand that mastering a software like Odoo ERP can be challenging, with users typically grasping only 20 to 40% during training sessions."
                   }
                 </p>
-                <div className="flex flex-wrap gap-4">
-                  <Button asChild size="lg" className="rounded-full">
-                    <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
-                      {language === 'ar' ? "طلب تدريب مخصص" : "Request Custom Training"}
-                    </Link>
-                  </Button>
-                  <Button asChild variant="outline" size="lg" className="rounded-full">
-                    <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-support`}>
-                      {language === 'ar' ? "دعم أودو" : "Odoo Support"}
-                    </Link>
-                  </Button>
-                </div>
               </div>
-              <div className="flex justify-center">
-                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 shadow-lg">
+              <div className={`md:w-1/2 flex ${language === 'ar' ? 'justify-start' : 'justify-center'}`}>
+                <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
                   <div className="text-center">
-                    <Video className="w-24 h-24 text-primary mx-auto mb-4" />
-                    <h3 className="text-xl font-bold text-[#000000] mb-2">
-                      {language === 'ar' ? "49 فيديو تدريبي" : "49 Training Videos"}
+                    <GraduationCap className="w-16 h-16 text-white mx-auto mb-4" />
+                    <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? "49 فيديو تدريبي شامل" : "49 Comprehensive Training Videos"}
                     </h3>
-                    <p className="text-gray-600">
-                      {language === 'ar' ? "تغطي جميع وحدات أودو" : "Covering All Odoo Modules"}
+                    <p className={`mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' 
+                        ? "تغطي جميع وحدات أودو من الأساسيات إلى الميزات المتقدمة"
+                        : "Covering all Odoo modules from basics to advanced features"
+                      }
                     </p>
+                    <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
+                      <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
+                        {language === 'ar' ? 'طلب تدريب مخصص' : 'Request Custom Training'}
+                      </Link>
+                    </Button>
                   </div>
                 </div>
               </div>
