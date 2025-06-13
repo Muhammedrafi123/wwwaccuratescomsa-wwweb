@@ -287,6 +287,142 @@ export default function OdooTraining() {
       category: 'general',
       videoId: 'mnlvknw7RWY',
       level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 33,
+      title: language === 'ar' ? 'إنشاء قائمة أسعار للطلبات' : 'Creating Order Line Pricelist',
+      description: language === 'ar' ? 'كيفية إنشاء وإدارة قوائم الأسعار للطلبات' : 'How to create and manage order line pricelists',
+      category: 'sales',
+      videoId: '383Gk0QliHI',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 34,
+      title: language === 'ar' ? 'حجز رسوم مخصصة' : 'Booking Custom Charges',
+      description: language === 'ar' ? 'كيفية حجز وإدارة الرسوم المخصصة' : 'How to book and manage custom charges',
+      category: 'accounting',
+      videoId: 'pRs1bwQ5l70',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 35,
+      title: language === 'ar' ? 'تحديث أسعار العملات' : 'Updating Currency Rates',
+      description: language === 'ar' ? 'كيفية تحديث أسعار صرف العملات' : 'How to update currency exchange rates',
+      category: 'accounting',
+      videoId: 'tKMPuUWBVEc',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 36,
+      title: language === 'ar' ? 'إنشاء مذكرة ائتمان بدون فاتورة' : 'Create Credit Note Without Invoice',
+      description: language === 'ar' ? 'إنشاء مذكرة ائتمان بدون وجود فاتورة مسبقة' : 'Creating credit note without prior existence of invoice',
+      category: 'accounting',
+      videoId: 'Sag8hbaKFPI',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 37,
+      title: language === 'ar' ? 'إنشاء فاتورة مقدمة وخصمها' : 'Create Advance Invoice and Deduction',
+      description: language === 'ar' ? 'إنشاء فاتورة مقدمة وخصمها في الفاتورة اللاحقة' : 'Creating advance invoice and its deduction in subsequent invoice',
+      category: 'accounting',
+      videoId: 'lF9Ljg-9aBE',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 38,
+      title: language === 'ar' ? 'تسجيل مصاريف الشركة' : 'Register Company Expenses',
+      description: language === 'ar' ? 'كيفية تسجيل مصاريف الشركة في النظام' : 'How to register company expenses in the system',
+      category: 'accounting',
+      videoId: 'auJR8D-5a2c',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 39,
+      title: language === 'ar' ? 'إنشاء حساب نقدي' : 'Create Cash Account',
+      description: language === 'ar' ? 'كيفية إنشاء وإدارة الحسابات النقدية' : 'How to create and manage cash accounts',
+      category: 'accounting',
+      videoId: 'fdi9fmumGYM',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 40,
+      title: language === 'ar' ? 'تسجيل مدفوعات العملاء والتسوية' : 'Register Customer Payments and Reconciliation',
+      description: language === 'ar' ? 'تسجيل مدفوعات العملاء وطرق التسوية' : 'Registering customer payments and reconciliation methods',
+      category: 'accounting',
+      videoId: 'o5uBpBXaoLY',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 41,
+      title: language === 'ar' ? 'خصم الفاتورة المقدمة في الفاتورة المقابلة' : 'Deduction of Advance Invoice',
+      description: language === 'ar' ? 'خصم الفاتورة المقدمة في الفاتورة المقابلة' : 'Deduction of advance invoice in corresponding invoice',
+      category: 'accounting',
+      videoId: 'zzIyzwzLJWw',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 42,
+      title: language === 'ar' ? 'إنشاء قائمة أسعار المورد' : 'Create Purchase Vendor Pricelist',
+      description: language === 'ar' ? 'إنشاء وإدارة قوائم أسعار الموردين' : 'Creating and managing vendor pricelists',
+      category: 'purchasing',
+      videoId: 'mzSTqLqZt5Q',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 43,
+      title: language === 'ar' ? 'مراجعة أمر الشراء' : 'Revise Purchase Order',
+      description: language === 'ar' ? 'كيفية مراجعة وتعديل أوامر الشراء' : 'How to revise and modify purchase orders',
+      category: 'purchasing',
+      videoId: '7o2rDcIWcEQ',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 44,
+      title: language === 'ar' ? 'تكرار السجلات' : 'Duplicate Records',
+      description: language === 'ar' ? 'تكرار السجلات (أوامر الشراء، المبيعات، العروض، إلخ)' : 'Duplicating records (PO, PR, SO, Quotation, etc.)',
+      category: 'general',
+      videoId: 'yWtfH-nV1OI',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 45,
+      title: language === 'ar' ? 'أرشفة وإلغاء أرشفة السجلات' : 'Archive/Unarchive Records',
+      description: language === 'ar' ? 'أرشفة وإلغاء أرشفة السجلات (المنتجات، العملاء، الموردين)' : 'Archiving and unarchiving records (Products, Customers, Vendors)',
+      category: 'general',
+      videoId: 'iYMGyXz_xws',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 46,
+      title: language === 'ar' ? 'كيفية استخدام المفضلة' : 'How to Use Favorites',
+      description: language === 'ar' ? 'استخدام خاصية المفضلة لحفظ طرق العرض' : 'Using favorites feature to save views',
+      category: 'general',
+      videoId: 'MjbpHIO_FMw',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 47,
+      title: language === 'ar' ? 'عرض توضيحي لحل الفوترة' : 'Invoicing Solution Demo',
+      description: language === 'ar' ? 'عرض توضيحي شامل لحل الفوترة في أودو' : 'Comprehensive demo of Odoo invoicing solution',
+      category: 'accounting',
+      videoId: 'rsIrqPGmToc',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 48,
+      title: language === 'ar' ? 'إنشاء فاتورة أولية' : 'Create Proforma Invoice',
+      description: language === 'ar' ? 'كيفية إنشاء فاتورة أولية للعملاء' : 'How to create proforma invoice for customers',
+      category: 'accounting',
+      videoId: 'gsey11m7_Xw',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 49,
+      title: language === 'ar' ? 'إنشاء فاتورة مقدمة 100%' : 'Create 100% Advanced Invoice',
+      description: language === 'ar' ? 'إنشاء فاتورة مقدمة بنسبة 100%' : 'Creating 100% advance invoice',
+      category: 'accounting',
+      videoId: 'XwJVRrB80dQ',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
     }
   ];
 
@@ -380,18 +516,18 @@ export default function OdooTraining() {
           <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
             <div className="max-w-4xl mx-auto text-center">
               <div className="flex justify-center mb-6">
-                <Video className="w-16 h-16 text-primary" />
+                <GraduationCap className="w-16 h-16 text-primary" />
               </div>
               <h1 className={`text-4xl font-black text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar' 
-                  ? "مكتبة فيديوهات تدريب أودو الشاملة"
-                  : "Comprehensive Odoo Training Video Library"
+                  ? "تدريب المستخدمين ودعم أودو"
+                  : "Odoo User Training and Support"
                 }
               </h1>
               <p className={`text-lg mb-8 max-w-3xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
-                  ? "تعلم جميع وحدات أودو من خلال فيديوهات تدريبية شاملة باللغتين العربية والإنجليزية. من المبتدئين إلى المحترفين، نوفر محتوى تعليمي متدرج يناسب جميع المستويات."
-                  : "Learn all Odoo modules through comprehensive training videos in Arabic and English. From beginners to professionals, we provide structured educational content suitable for all levels."
+                  ? "مرحباً بكم في صفحة فيديوهات التدريب والوثائق الخاصة بأودو! نحن ندرك أن إتقان برنامج مثل أودو يمكن أن يكون تحدياً، حيث يستوعب المستخدمون عادة ما بين 20 إلى 40% فقط خلال جلسات التدريب. لسد هذه الفجوة، نقدم وثائق شاملة وفيديوهات داعمة تغطي السيناريوهات المختلفة التي قد تواجهونها في الاستخدام اليومي لأودو."
+                  : "Welcome to our Odoo training videos and documentation page! We understand that mastering a software like Odoo ERP can be challenging, with users typically grasping only 20 to 40% during training sessions. To bridge this gap, we offer comprehensive documentation and supporting videos. These resources cover various scenarios encountered in your day-to-day use of Odoo, empowering you to efficiently navigate its functionalities."
                 }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
