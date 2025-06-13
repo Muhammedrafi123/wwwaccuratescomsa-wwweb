@@ -3,12 +3,11 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Play, Clock, Users, Filter, BookOpen, Video, Award, CheckCircle, Search, GraduationCap } from "lucide-react";
+import { BookOpen, Video, Award, CheckCircle, GraduationCap } from "lucide-react";
 
 export default function OdooTraining() {
   const { language } = useLanguage();
   const [selectedCategory, setSelectedCategory] = useState('all');
-  const [searchTerm, setSearchTerm] = useState('');
 
   const categories = [
     { id: 'all', name: language === 'ar' ? 'جميع الفيديوهات' : 'All Videos' },
@@ -427,10 +426,7 @@ export default function OdooTraining() {
   ];
 
   const filteredVideos = trainingVideos.filter(video => {
-    const matchesCategory = selectedCategory === 'all' || video.category === selectedCategory;
-    const matchesSearch = video.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                         video.description.toLowerCase().includes(searchTerm.toLowerCase());
-    return matchesCategory && matchesSearch;
+    return selectedCategory === 'all' || video.category === selectedCategory;
   });
 
   const VideoCard = ({ video }: { video: any }) => (
@@ -444,27 +440,14 @@ export default function OdooTraining() {
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
         ></iframe>
-        <div className="absolute bottom-2 right-2 bg-black bg-opacity-75 text-white text-xs px-2 py-1 rounded">
-          <Clock className="inline w-3 h-3 mr-1" />
-          {video.duration}
-        </div>
       </div>
       <div className={`p-4 ${language === 'ar' ? 'text-right' : ''}`}>
         <h3 className={`font-bold text-lg mb-2 line-clamp-2 ${language === 'ar' ? 'text-right' : ''}`}>
           {video.title}
         </h3>
-        <p className={`text-gray-600 text-sm mb-3 line-clamp-2 ${language === 'ar' ? 'text-right' : ''}`}>
+        <p className={`text-gray-600 text-sm ${language === 'ar' ? 'text-right' : ''}`}>
           {video.description}
         </p>
-        <div className={`flex items-center justify-between text-xs text-gray-500 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-          <span className={`bg-blue-100 text-blue-800 px-2 py-1 rounded ${language === 'ar' ? 'text-right' : ''}`}>
-            {video.level}
-          </span>
-          <span className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-            <Users className="w-3 h-3 mr-1" />
-            {video.views} {language === 'ar' ? 'مشاهدة' : 'views'}
-          </span>
-        </div>
       </div>
     </div>
   );
@@ -546,47 +529,25 @@ export default function OdooTraining() {
           </div>
         </section>
 
-        {/* Search and Filter Section */}
+        {/* Category Tabs Section */}
         <section className="py-8 bg-white border-b">
           <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
-            <div className="max-w-4xl mx-auto">
-              <div className="flex flex-col md:flex-row gap-4 mb-6">
-                {/* Search Input */}
-                <div className="relative flex-1">
-                  <Search className={`absolute top-3 w-5 h-5 text-gray-400 ${language === 'ar' ? 'right-3' : 'left-3'}`} />
-                  <input
-                    type="text"
-                    placeholder={language === 'ar' ? 'ابحث في الفيديوهات...' : 'Search videos...'}
-                    className={`w-full py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary ${language === 'ar' ? 'pr-10 text-right' : 'pl-10'}`}
-                    value={searchTerm}
-                    onChange={(e) => setSearchTerm(e.target.value)}
-                  />
-                </div>
-                
-                {/* Category Filter */}
-                <div className="flex items-center gap-2">
-                  <Filter className="w-5 h-5 text-gray-500" />
-                  <select
-                    value={selectedCategory}
-                    onChange={(e) => setSelectedCategory(e.target.value)}
-                    className={`py-3 px-4 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary ${language === 'ar' ? 'text-right' : ''}`}
+            <div className="max-w-6xl mx-auto">
+              <div className="flex flex-wrap justify-center gap-2 mb-6">
+                {categories.map(category => (
+                  <button
+                    key={category.id}
+                    onClick={() => setSelectedCategory(category.id)}
+                    className={`px-6 py-3 rounded-full font-medium transition-colors ${
+                      selectedCategory === category.id
+                        ? 'bg-primary text-white'
+                        : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                    }`}
                   >
-                    {categories.map(category => (
-                      <option key={category.id} value={category.id}>
-                        {category.name}
-                      </option>
-                    ))}
-                  </select>
-                </div>
+                    {category.name}
+                  </button>
+                ))}
               </div>
-              
-              {/* Results Count */}
-              <p className={`text-gray-600 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                {language === 'ar' 
-                  ? `عرض ${filteredVideos.length} فيديو${filteredVideos.length !== 1 ? 'هات' : ''}`
-                  : `Showing ${filteredVideos.length} video${filteredVideos.length !== 1 ? 's' : ''}`
-                }
-              </p>
             </div>
           </div>
         </section>
