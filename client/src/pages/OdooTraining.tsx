@@ -12,103 +12,281 @@ export default function OdooTraining() {
 
   const categories = [
     { id: 'all', name: language === 'ar' ? 'جميع الفيديوهات' : 'All Videos' },
-    { id: 'basics', name: language === 'ar' ? 'أساسيات أودو' : 'Odoo Basics' },
-    { id: 'sales', name: language === 'ar' ? 'المبيعات' : 'Sales' },
-    { id: 'accounting', name: language === 'ar' ? 'المحاسبة' : 'Accounting' },
-    { id: 'inventory', name: language === 'ar' ? 'المخزون' : 'Inventory' },
-    { id: 'hr', name: language === 'ar' ? 'الموارد البشرية' : 'Human Resources' },
-    { id: 'manufacturing', name: language === 'ar' ? 'التصنيع' : 'Manufacturing' },
-    { id: 'project', name: language === 'ar' ? 'إدارة المشاريع' : 'Project Management' }
+    { id: 'onboarding', name: language === 'ar' ? 'البدء والإعداد' : 'Onboarding' },
+    { id: 'sales', name: language === 'ar' ? 'إدارة المبيعات' : 'Sales Management' },
+    { id: 'accounting', name: language === 'ar' ? 'إدارة الحسابات' : 'Accounts Management' },
+    { id: 'purchasing', name: language === 'ar' ? 'إدارة المشتريات' : 'Purchase Management' },
+    { id: 'inventory', name: language === 'ar' ? 'إدارة المخزون' : 'Inventory Management' },
+    { id: 'general', name: language === 'ar' ? 'الميزات العامة' : 'General Features' }
   ];
 
   const trainingVideos = [
+    // Onboarding
     {
       id: 1,
-      title: language === 'ar' ? 'مقدمة في أودو - الأساسيات' : 'Introduction to Odoo - The Basics',
-      description: language === 'ar' ? 'تعلم أساسيات استخدام نظام أودو وواجهته الرئيسية' : 'Learn the fundamentals of using Odoo and its main interface',
-      duration: '15:30',
-      category: 'basics',
+      title: language === 'ar' ? 'تغيير لغة المستخدم' : 'Change User Language',
+      description: language === 'ar' ? 'تعلم كيفية تغيير لغة واجهة أودو' : 'Learn how to change the Odoo interface language',
+      category: 'onboarding',
       videoId: 'WI0EjLbR4bc',
-      thumbnail: '/api/placeholder/400/225',
-      level: language === 'ar' ? 'مبتدئ' : 'Beginner',
-      views: '2.5K'
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
     },
     {
       id: 2,
-      title: language === 'ar' ? 'إعداد وحدة المبيعات في أودو' : 'Setting Up Odoo Sales Module',
-      description: language === 'ar' ? 'دليل شامل لإعداد وتكوين وحدة المبيعات' : 'Complete guide to setting up and configuring the Sales module',
-      duration: '22:45',
-      category: 'sales',
-      videoId: 'dQw4w9WgXcQ',
-      thumbnail: '/api/placeholder/400/225',
-      level: language === 'ar' ? 'متوسط' : 'Intermediate',
-      views: '1.8K'
+      title: language === 'ar' ? 'تغيير أو إعادة تعيين كلمة المرور' : 'Changing or Resetting Password',
+      description: language === 'ar' ? 'كيفية تغيير وإعادة تعيين كلمة المرور' : 'How to change and reset passwords',
+      category: 'onboarding',
+      videoId: 'XFY_rdCnGAI',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
     },
     {
       id: 3,
-      title: language === 'ar' ? 'إدارة المخزون والمستودعات' : 'Inventory and Warehouse Management',
-      description: language === 'ar' ? 'تعلم كيفية إدارة المخزون بكفاءة باستخدام أودو' : 'Learn how to efficiently manage inventory using Odoo',
-      duration: '28:15',
-      category: 'inventory',
-      videoId: 'dQw4w9WgXcQ',
-      thumbnail: '/api/placeholder/400/225',
-      level: language === 'ar' ? 'متقدم' : 'Advanced',
-      views: '3.2K'
+      title: language === 'ar' ? 'خطأ - غير قادر على إرسال رسالة' : 'ERROR - Unable to Send a Message',
+      description: language === 'ar' ? 'حل مشكلة عدم القدرة على إرسال الرسائل' : 'Solving message sending issues',
+      category: 'onboarding',
+      videoId: 'IqpGtjU-mUM',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
     },
     {
       id: 4,
-      title: language === 'ar' ? 'المحاسبة والتقارير المالية' : 'Accounting and Financial Reporting',
-      description: language === 'ar' ? 'فهم وحدة المحاسبة وإنشاء التقارير المالية' : 'Understanding the Accounting module and creating financial reports',
-      duration: '35:20',
-      category: 'accounting',
-      videoId: 'dQw4w9WgXcQ',
-      thumbnail: '/api/placeholder/400/225',
-      level: language === 'ar' ? 'متوسط' : 'Intermediate',
-      views: '2.1K'
+      title: language === 'ar' ? 'تغيير كلمة المرور من قبل المدير' : 'Changing Password by Admin',
+      description: language === 'ar' ? 'كيفية تغيير كلمة مرور المستخدم من قبل المدير' : 'How admin can change user passwords',
+      category: 'onboarding',
+      videoId: 'u4S81NK0Cfk',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
     },
+    
+    // Sales Management
     {
       id: 5,
-      title: language === 'ar' ? 'إدارة الموارد البشرية' : 'Human Resources Management',
-      description: language === 'ar' ? 'إدارة الموظفين والحضور والإجازات' : 'Managing employees, attendance, and leave requests',
-      duration: '19:40',
-      category: 'hr',
-      videoId: 'dQw4w9WgXcQ',
-      thumbnail: '/api/placeholder/400/225',
-      level: language === 'ar' ? 'مبتدئ' : 'Beginner',
-      views: '1.5K'
+      title: language === 'ar' ? 'إنشاء منتج' : 'Create a Product',
+      description: language === 'ar' ? 'تعلم كيفية إنشاء وإعداد المنتجات في أودو' : 'Learn how to create and configure products in Odoo',
+      category: 'sales',
+      videoId: 'AxuWnWiz_HE',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
     },
     {
       id: 6,
-      title: language === 'ar' ? 'وحدة التصنيع والإنتاج' : 'Manufacturing and Production Module',
-      description: language === 'ar' ? 'إدارة عمليات التصنيع وأوامر الإنتاج' : 'Managing manufacturing operations and production orders',
-      duration: '42:10',
-      category: 'manufacturing',
-      videoId: 'dQw4w9WgXcQ',
-      thumbnail: '/api/placeholder/400/225',
-      level: language === 'ar' ? 'متقدم' : 'Advanced',
-      views: '987'
+      title: language === 'ar' ? 'إنشاء عميل' : 'Customer Creation',
+      description: language === 'ar' ? 'كيفية إضافة عملاء جدد إلى النظام' : 'How to add new customers to the system',
+      category: 'sales',
+      videoId: 'Ob-G3LyfHA4',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
     },
     {
       id: 7,
-      title: language === 'ar' ? 'إدارة المشاريع والمهام' : 'Project and Task Management',
-      description: language === 'ar' ? 'تنظيم المشاريع وتتبع المهام والوقت' : 'Organizing projects and tracking tasks and time',
-      duration: '26:55',
-      category: 'project',
-      videoId: 'dQw4w9WgXcQ',
-      thumbnail: '/api/placeholder/400/225',
-      level: language === 'ar' ? 'متوسط' : 'Intermediate',
-      views: '1.3K'
+      title: language === 'ar' ? 'إنشاء عميل بالعنوان الوطني' : 'Customer with National Address',
+      description: language === 'ar' ? 'إنشاء عميل مع العنوان الوطني السعودي' : 'Creating customer with Saudi National Address',
+      category: 'sales',
+      videoId: '73_X2tE_Ceg',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
     },
     {
       id: 8,
-      title: language === 'ar' ? 'تخصيص أودو للشركات السعودية' : 'Customizing Odoo for Saudi Businesses',
-      description: language === 'ar' ? 'تكييف أودو مع متطلبات السوق السعودي' : 'Adapting Odoo to Saudi market requirements',
-      duration: '33:25',
-      category: 'basics',
-      videoId: 'dQw4w9WgXcQ',
-      thumbnail: '/api/placeholder/400/225',
-      level: language === 'ar' ? 'متقدم' : 'Advanced',
-      views: '2.8K'
+      title: language === 'ar' ? 'إنشاء عرض أسعار' : 'Create a Quotation',
+      description: language === 'ar' ? 'كيفية إنشاء وإدارة عروض الأسعار' : 'How to create and manage quotations',
+      category: 'sales',
+      videoId: 'jgsJ1bgvWmk',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 9,
+      title: language === 'ar' ? 'تحويل عرض الأسعار إلى أمر مبيعات' : 'Convert Quotation to Sales Order',
+      description: language === 'ar' ? 'تحويل عروض الأسعار إلى أوامر مبيعات مؤكدة' : 'Converting quotations to confirmed sales orders',
+      category: 'sales',
+      videoId: '-C6-mJNvUqI',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 10,
+      title: language === 'ar' ? 'مراجعة عرض الأسعار' : 'Revise a Quotation',
+      description: language === 'ar' ? 'كيفية تعديل ومراجعة عروض الأسعار' : 'How to modify and revise quotations',
+      category: 'sales',
+      videoId: 'J3QGzxxWA7w',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 11,
+      title: language === 'ar' ? 'إدارة التسليم الكامل' : 'Complete Delivery Management',
+      description: language === 'ar' ? 'إدارة التسليم الكامل من أمر المبيعات' : 'Managing complete delivery from sales order',
+      category: 'sales',
+      videoId: 'IHdA1mZjl-4',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 12,
+      title: language === 'ar' ? 'إدارة التسليم الجزئي' : 'Partial Delivery Management',
+      description: language === 'ar' ? 'كيفية إدارة التسليم الجزئي للطلبات' : 'How to manage partial delivery of orders',
+      category: 'sales',
+      videoId: 'dledeQ2BiFI',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 13,
+      title: language === 'ar' ? 'إنشاء تقرير المبيعات اليومي' : 'Daily Sales Report',
+      description: language === 'ar' ? 'كيفية إنشاء تقارير المبيعات اليومية' : 'How to generate daily sales reports',
+      category: 'sales',
+      videoId: '585053CgYAA',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    
+    // Accounting
+    {
+      id: 14,
+      title: language === 'ar' ? 'إنشاء فاتورة جزئية' : 'Create Partial Invoice',
+      description: language === 'ar' ? 'كيفية إنشاء فواتير جزئية' : 'How to create partial invoices',
+      category: 'accounting',
+      videoId: 'Mwb6goI8pLM',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 15,
+      title: language === 'ar' ? 'إنشاء فاتورة كاملة' : 'Create Full Invoice',
+      description: language === 'ar' ? 'إنشاء فواتير كاملة للطلبات' : 'Creating full invoices for orders',
+      category: 'accounting',
+      videoId: '_hh9Gefe0qU',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 16,
+      title: language === 'ar' ? 'إنشاء فاتورة مقدمة' : 'Create Advanced Invoice',
+      description: language === 'ar' ? 'كيفية إنشاء فواتير مقدمة' : 'How to create advance invoices',
+      category: 'accounting',
+      videoId: 'q8YwcCuIt6E',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 17,
+      title: language === 'ar' ? 'تسجيل دفعة' : 'Register Payment',
+      description: language === 'ar' ? 'كيفية تسجيل المدفوعات في النظام' : 'How to register payments in the system',
+      category: 'accounting',
+      videoId: '1jDgsqIejb4',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 18,
+      title: language === 'ar' ? 'إضافة بنك وحساب بنكي' : 'Add Bank and Bank Account',
+      description: language === 'ar' ? 'إعداد البنوك والحسابات البنكية' : 'Setting up banks and bank accounts',
+      category: 'accounting',
+      videoId: '0OwQx29y7yY',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    
+    // Purchasing
+    {
+      id: 19,
+      title: language === 'ar' ? 'إنشاء مورد ومنتج' : 'Create Vendor and Product',
+      description: language === 'ar' ? 'كيفية إضافة موردين ومنتجات جديدة' : 'How to add vendors and new products',
+      category: 'purchasing',
+      videoId: 'i4rmwJbM4Xo',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 20,
+      title: language === 'ar' ? 'إنشاء طلب شراء' : 'Create Purchase Request',
+      description: language === 'ar' ? 'كيفية إنشاء طلبات الشراء' : 'How to create purchase requests',
+      category: 'purchasing',
+      videoId: '-FahuR7DUq4',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 21,
+      title: language === 'ar' ? 'إنشاء أمر شراء' : 'Create Purchase Order',
+      description: language === 'ar' ? 'إنشاء وإدارة أوامر الشراء' : 'Creating and managing purchase orders',
+      category: 'purchasing',
+      videoId: 'zxWrWmMaDME',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 22,
+      title: language === 'ar' ? 'إنشاء طلب عرض أسعار' : 'Create RFQ',
+      description: language === 'ar' ? 'كيفية إنشاء طلبات عروض الأسعار' : 'How to create request for quotations',
+      category: 'purchasing',
+      videoId: 'l3Uy4HQWQrM',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    
+    // Inventory
+    {
+      id: 23,
+      title: language === 'ar' ? 'إضافة كمية للمنتجات' : 'Add Product Quantity',
+      description: language === 'ar' ? 'كيفية إضافة كمية للمنتجات في المخزون' : 'How to add quantity to products in inventory',
+      category: 'inventory',
+      videoId: 'eL8IgBhI7Eg',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 24,
+      title: language === 'ar' ? 'إضافة كمية بالجملة' : 'Bulk Add Product Quantity',
+      description: language === 'ar' ? 'إضافة كميات كبيرة من المنتجات دفعة واحدة' : 'Adding bulk quantities of products at once',
+      category: 'inventory',
+      videoId: 'HRc7QmAj27U',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    {
+      id: 25,
+      title: language === 'ar' ? 'قائمة المواد' : 'Bill of Materials',
+      description: language === 'ar' ? 'إنشاء وإدارة قوائم المواد' : 'Creating and managing bills of materials',
+      category: 'inventory',
+      videoId: 'w_7JO6WQl4A',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
+    },
+    
+    // General Features
+    {
+      id: 26,
+      title: language === 'ar' ? 'إرفاق مستندات داعمة' : 'Attach Support Documents',
+      description: language === 'ar' ? 'كيفية إرفاق المستندات في أودو' : 'How to attach documents in Odoo',
+      category: 'general',
+      videoId: 'YFdPlfrn65U',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 27,
+      title: language === 'ar' ? 'جدولة نشاط' : 'Schedule an Activity',
+      description: language === 'ar' ? 'كيفية جدولة الأنشطة والمهام' : 'How to schedule activities and tasks',
+      category: 'general',
+      videoId: 't8fBHrlbslI',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 28,
+      title: language === 'ar' ? 'طباعة مستندات متعددة' : 'Print Multiple Documents',
+      description: language === 'ar' ? 'طباعة عدة مستندات في آن واحد' : 'Printing multiple documents at once',
+      category: 'general',
+      videoId: 'LvoXcXoB3S4',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate'
+    },
+    {
+      id: 29,
+      title: language === 'ar' ? 'كيفية استخدام البحث' : 'How to Use Search',
+      description: language === 'ar' ? 'استخدام خاصية البحث بفعالية' : 'Using search feature effectively',
+      category: 'general',
+      videoId: 'y8QzAkArIM8',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 30,
+      title: language === 'ar' ? 'كيفية استخدام التجميع' : 'How to Use Group By',
+      description: language === 'ar' ? 'استخدام خاصية التجميع لتنظيم البيانات' : 'Using group by feature to organize data',
+      category: 'general',
+      videoId: '-gjmqG6qFB8',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 31,
+      title: language === 'ar' ? 'كيفية استخدام المرشحات' : 'How to Use Filters',
+      description: language === 'ar' ? 'استخدام المرشحات لتصفية البيانات' : 'Using filters to refine data',
+      category: 'general',
+      videoId: 'ldxDFrZu2hk',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner'
+    },
+    {
+      id: 32,
+      title: language === 'ar' ? 'كيفية استخدام لوحة البيانات' : 'How to Use Dashboard',
+      description: language === 'ar' ? 'استخدام لوحة البيانات لتحليل المعلومات' : 'Using dashboard for data analysis',
+      category: 'general',
+      videoId: 'mnlvknw7RWY',
+      level: language === 'ar' ? 'متقدم' : 'Advanced'
     }
   ];
 
