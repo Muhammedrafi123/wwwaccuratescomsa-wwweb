@@ -107,8 +107,11 @@ export default function Footer() {
               <li><Link href="/services#zatca" className="text-neutral-300 hover:text-white transition">
                 {language === 'en' ? 'ZATCA E-Invoicing' : 'الفوترة الإلكترونية'}
               </Link></li>
+              <li><Link href="/services/odoo-training" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Odoo Training' : 'تدريب أودو'}
+              </Link></li>
               <li><Link href="/services/odoo-training-support" className="text-neutral-300 hover:text-white transition">
-                {language === 'en' ? 'Odoo Training & Support' : 'تدريب ودعم أودو'}
+                {language === 'en' ? 'Odoo Support' : 'دعم أودو'}
               </Link></li>
               <li><Link href="/services/odoo-integration" className="text-neutral-300 hover:text-white transition">
                 {language === 'en' ? 'Odoo Integration' : 'تكامل أودو'}
