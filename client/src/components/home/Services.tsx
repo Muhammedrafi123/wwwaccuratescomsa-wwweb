@@ -75,7 +75,7 @@ export default function Services() {
         ? "Comprehensive Odoo training programs for users and administrators in Arabic and English."
         : "برامج تدريب شاملة على أودو للمستخدمين والمديرين باللغتين العربية والإنجليزية.",
       colorClass: "bg-accent/10 text-accent",
-      url: "/training"
+      url: "/services/odoo-training"
     },
     {
       icon: SupportIcon,

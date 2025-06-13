@@ -328,7 +328,7 @@ export default function Services() {
                             service.id === "implementation" ? "odoo-implementation" :
                             service.id === "migration" ? "odoo-migration" :
                             service.id === "training" ? "odoo-training" :
-                            service.id === "support" ? "odoo-support" :
+                            service.id === "support" ? "odoo-training-support" :
                             service.id === "integration" ? "odoo-integration" :
                             service.id === "aramco-ariba-integration" ? "aramco-ariba-integration" :
                             service.id === "zatca-e-invoicing" ? "zatca-e-invoicing" :

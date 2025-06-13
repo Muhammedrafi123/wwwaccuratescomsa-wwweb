@@ -667,7 +667,7 @@ export default function OdooTraining() {
                   </Link>
                 </Button>
                 <Button asChild variant="outline" size="lg" className="rounded-full">
-                  <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-support`}>
+                  <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-training-support`}>
                     {language === 'ar' ? "دعم أودو" : "Odoo Support"}
                   </Link>
                 </Button>
