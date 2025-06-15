@@ -54,13 +54,17 @@ export default function FleetManagement() {
       icon: <BarChart2 className="h-5 w-5" />
     },
     {
-      title: "Vehicle Manufacturers",
-      description: "Manage vehicle makes, models and specifications",
+      title: language === 'ar' ? "مصنعو المركبات" : "Vehicle Manufacturers",
+      description: language === 'ar'
+        ? "إدارة ماركات المركبات والموديلات والمواصفات"
+        : "Manage vehicle makes, models and specifications",
       icon: <Truck className="h-5 w-5" />
     },
     {
-      title: "Cost Analysis Reports",
-      description: "Detailed reports on fleet operating costs and efficiency",
+      title: language === 'ar' ? "تقارير تحليل التكلفة" : "Cost Analysis Reports",
+      description: language === 'ar'
+        ? "تقارير مفصلة عن تكاليف تشغيل الأسطول والكفاءة"
+        : "Detailed reports on fleet operating costs and efficiency",
       icon: <PieChart className="h-5 w-5" />
     }
   ];
@@ -68,43 +72,59 @@ export default function FleetManagement() {
   // Define module highlights
   const moduleHighlights = [
     {
-      title: "Insurance Management",
-      description: "Track insurance policies, renewals, and claims for each vehicle",
+      title: language === 'ar' ? "إدارة التأمين" : "Insurance Management",
+      description: language === 'ar'
+        ? "تتبع بوالص التأمين والتجديدات والمطالبات لكل مركبة"
+        : "Track insurance policies, renewals, and claims for each vehicle",
       icon: <Shield className="h-5 w-5" />
     },
     {
-      title: "Driver Information Management",
-      description: "Maintain driver profiles, licenses, and performance records",
+      title: language === 'ar' ? "إدارة معلومات السائقين" : "Driver Information Management",
+      description: language === 'ar'
+        ? "الاحتفاظ بملفات السائقين والتراخيص وسجلات الأداء"
+        : "Maintain driver profiles, licenses, and performance records",
       icon: <FileText className="h-5 w-5" />
     },
     {
-      title: "Fuel Monitoring",
-      description: "Track fuel consumption, costs, and efficiency across your fleet",
+      title: language === 'ar' ? "مراقبة الوقود" : "Fuel Monitoring",
+      description: language === 'ar'
+        ? "تتبع استهلاك الوقود والتكاليف والكفاءة عبر أسطولك"
+        : "Track fuel consumption, costs, and efficiency across your fleet",
       icon: <TrendingUp className="h-5 w-5" />
     },
     {
-      title: "Configurable Master Data",
-      description: "Customize your fleet data structure to meet specific business needs",
+      title: language === 'ar' ? "البيانات الرئيسية القابلة للتكوين" : "Configurable Master Data",
+      description: language === 'ar'
+        ? "تخصيص هيكل بيانات الأسطول لتلبية احتياجات العمل المحددة"
+        : "Customize your fleet data structure to meet specific business needs",
       icon: <Settings className="h-5 w-5" />
     },
     {
-      title: "Integrated Accounting",
-      description: "Seamlessly connect fleet operations with your financial accounting",
+      title: language === 'ar' ? "المحاسبة المتكاملة" : "Integrated Accounting",
+      description: language === 'ar'
+        ? "ربط عمليات الأسطول بسلاسة مع المحاسبة المالية"
+        : "Seamlessly connect fleet operations with your financial accounting",
       icon: <DollarSign className="h-5 w-5" />
     },
     {
-      title: "Sales & Purchase Integration",
-      description: "Link vehicle acquisitions and disposals with procurement processes",
+      title: language === 'ar' ? "تكامل المبيعات والمشتريات" : "Sales & Purchase Integration",
+      description: language === 'ar'
+        ? "ربط اقتناء المركبات والتخلص منها مع عمليات المشتريات"
+        : "Link vehicle acquisitions and disposals with procurement processes",
       icon: <CreditCard className="h-5 w-5" />
     },
     {
-      title: "Warehouse & Spare Parts Tracking",
-      description: "Manage inventory of vehicle parts and maintenance supplies",
+      title: language === 'ar' ? "تتبع المستودعات وقطع الغيار" : "Warehouse & Spare Parts Tracking",
+      description: language === 'ar'
+        ? "إدارة مخزون قطع غيار المركبات ومستلزمات الصيانة"
+        : "Manage inventory of vehicle parts and maintenance supplies",
       icon: <Layers className="h-5 w-5" />
     },
     {
-      title: "Work Order Creation",
-      description: "Generate and track maintenance and repair work orders",
+      title: language === 'ar' ? "إنشاء أوامر العمل" : "Work Order Creation",
+      description: language === 'ar'
+        ? "إنشاء وتتبع أوامر عمل الصيانة والإصلاح"
+        : "Generate and track maintenance and repair work orders",
       icon: <Clock className="h-5 w-5" />
     }
   ];
@@ -112,20 +132,28 @@ export default function FleetManagement() {
   // Define benefits
   const benefits = [
     {
-      title: "Reduce Operational Costs",
-      description: "Identify cost-saving opportunities and optimize fleet efficiency"
+      title: language === 'ar' ? "تقليل التكاليف التشغيلية" : "Reduce Operational Costs",
+      description: language === 'ar'
+        ? "تحديد فرص توفير التكلفة وتحسين كفاءة الأسطول"
+        : "Identify cost-saving opportunities and optimize fleet efficiency"
     },
     {
-      title: "Improve Fleet Utilization",
-      description: "Maximize vehicle usage and reduce unnecessary idle time"
+      title: language === 'ar' ? "تحسين استخدام الأسطول" : "Improve Fleet Utilization",
+      description: language === 'ar'
+        ? "زيادة استخدام المركبات إلى أقصى حد وتقليل وقت الخمول غير الضروري"
+        : "Maximize vehicle usage and reduce unnecessary idle time"
     },
     {
-      title: "Enhance Maintenance Planning",
-      description: "Prevent breakdowns with proactive maintenance scheduling"
+      title: language === 'ar' ? "تعزيز تخطيط الصيانة" : "Enhance Maintenance Planning",
+      description: language === 'ar'
+        ? "منع الأعطال من خلال جدولة الصيانة الاستباقية"
+        : "Prevent breakdowns with proactive maintenance scheduling"
     },
     {
-      title: "Streamline Administrative Tasks",
-      description: "Automate paperwork and reduce manual data entry"
+      title: language === 'ar' ? "تبسيط المهام الإدارية" : "Streamline Administrative Tasks",
+      description: language === 'ar'
+        ? "أتمتة الأعمال الورقية وتقليل إدخال البيانات اليدوي"
+        : "Automate paperwork and reduce manual data entry"
     }
   ];
 
@@ -602,34 +630,59 @@ export default function FleetManagement() {
                     />
                   </div>
                 </div>
-                <h3 className="text-xl font-black text-[#000000] mb-3">Vehicle Manufacturers</h3>
-                <p className="text-gray-700 mb-4">
-                  Maintain a comprehensive database of vehicle makes, models, and specifications for better fleet standardization and management.
+                <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مصنعو المركبات' : 'Vehicle Manufacturers'}
+                </h3>
+                <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'الحفاظ على قاعدة بيانات شاملة لماركات المركبات والموديلات والمواصفات لتحسين توحيد الأسطول وإدارته.'
+                    : 'Maintain a comprehensive database of vehicle makes, models, and specifications for better fleet standardization and management.'
+                  }
                 </p>
-                <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                <ul className={`space-y-2 ${language === 'ar' ? 'rtl' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Track vehicle makes and models in your fleet</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تتبع ماركات المركبات والموديلات في أسطولك'
+                        : 'Track vehicle makes and models in your fleet'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Store detailed vehicle specifications</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تخزين مواصفات المركبات التفصيلية'
+                        : 'Store detailed vehicle specifications'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Manage warranty information by manufacturer</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'إدارة معلومات الضمان حسب الشركة المصنعة'
+                        : 'Manage warranty information by manufacturer'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Compare performance metrics across different makes</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'مقارنة مقاييس الأداء عبر الماركات المختلفة'
+                        : 'Compare performance metrics across different makes'
+                      }
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -651,22 +704,37 @@ export default function FleetManagement() {
                     />
                   </div>
                 </div>
-                <h3 className="text-xl font-black text-[#000000] mb-3">Cost Analysis Reports</h3>
-                <p className="text-gray-700 mb-4">
-                  Gain deep insights into your fleet operations with comprehensive cost analysis reports and visual dashboards.
+                <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تقارير تحليل التكلفة' : 'Cost Analysis Reports'}
+                </h3>
+                <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'احصل على رؤى عميقة حول عمليات أسطولك مع تقارير تحليل التكلفة الشاملة ولوحات المعلومات المرئية.'
+                    : 'Gain deep insights into your fleet operations with comprehensive cost analysis reports and visual dashboards.'
+                  }
                 </p>
-                <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                <ul className={`space-y-2 ${language === 'ar' ? 'rtl' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Track total cost of ownership for each vehicle</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تتبع إجمالي تكلفة الملكية لكل مركبة'
+                        : 'Track total cost of ownership for each vehicle'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Analyze expenses by category (fuel, maintenance, insurance)</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تحليل المصروفات حسب الفئة (الوقود، الصيانة، التأمين)'
+                        : 'Analyze expenses by category (fuel, maintenance, insurance)'
+                      }
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <div className="mr-2 mt-1">
