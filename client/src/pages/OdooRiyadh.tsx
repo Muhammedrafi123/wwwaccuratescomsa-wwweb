@@ -362,14 +362,14 @@ export default function OdooRiyadh() {
             <BlobShape className="w-96 h-96 text-primary" />
           </div>
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto text-center">
-              <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
+            <div className={`max-w-3xl mx-auto text-center ${language === 'ar' ? 'rtl' : ''}`}>
+              <h1 className={`text-4xl md:text-5xl font-black text-[#000000] mb-6 ${language === 'ar' ? 'text-center' : ''}`}>
                 {language === 'ar' 
                   ? "أودو الرياض: الحل النهائي لإدارة الأعمال"
                   : "Odoo Riyadh: The Ultimate Business Management Solution"
                 }
               </h1>
-              <p className="text-lg text-gray-700 mb-8">
+              <p className={`text-lg text-gray-700 mb-8 ${language === 'ar' ? 'text-center' : ''}`}>
                 {language === 'ar'
                   ? "مزود رائد لحلول أودو لتخطيط موارد المؤسسات ملتزم بمساعدة الشركات في الرياض على تحسين عملياتها من خلال برامج أعمال قوية ومتكاملة. يقدم فريق الخبراء لدينا خدمات كاملة لتنفيذ أودو والتخصيص والدعم لمساعدة شركات الرياض على تحقيق إنتاجية أكبر."
                   : "A leading Odoo ERP solutions provider committed to helping businesses in Riyadh optimize their operations through powerful, integrated business software. Our expert team delivers complete Odoo implementation, customization, and support services to help Riyadh companies achieve greater productivity."
@@ -394,14 +394,19 @@ export default function OdooRiyadh() {
         {/* Services Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Odoo ERP Services by Accurate</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                We offer comprehensive Odoo ERP services tailored to meet the specific needs of businesses in Riyadh, Saudi Arabia.
+            <div className={`text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar' ? "خدمات أودو ERP من أكيوريت" : "Odoo ERP Services by Accurate"}
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "نحن نقدم خدمات أودو ERP الشاملة المصممة خصيصاً لتلبية الاحتياجات المحددة للشركات في الرياض، المملكة العربية السعودية."
+                  : "We offer comprehensive Odoo ERP services tailored to meet the specific needs of businesses in Riyadh, Saudi Arabia."
+                }
               </p>
             </div>
             
-            <div className="space-y-16 max-w-4xl mx-auto">
+            <div className={`space-y-16 max-w-4xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
               {odooServices.map((service) => (
                 <div key={service.id} className="bg-gray-50 rounded-xl p-8 relative overflow-hidden hover:shadow-md transition-shadow duration-300 border border-gray-100 text-center">
                   <div className="flex flex-col items-center gap-6">
@@ -409,11 +414,16 @@ export default function OdooRiyadh() {
                       {service.icon}
                     </div>
                     <div>
-                      <h3 className="text-2xl font-black text-[#000000] mb-4">{service.id}. {service.title}</h3>
-                      <p className="text-gray-700 mb-6 text-lg max-w-2xl mx-auto">{service.description}</p>
+                      <h3 className={`text-2xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                        {service.id}. {service.title}
+                      </h3>
+                      <p className={`text-gray-700 mb-6 text-lg max-w-2xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                        {service.description}
+                      </p>
                       <Button asChild className="rounded-full" size="default">
                         <Link href={service.href}>
-                          {service.buttonText} <ArrowRight className="ml-2 h-5 w-5" />
+                          {service.buttonText} 
+                          <ArrowRight className={`h-5 w-5 ${language === 'ar' ? 'mr-2 rotate-180' : 'ml-2'}`} />
                         </Link>
                       </Button>
                     </div>
@@ -427,23 +437,35 @@ export default function OdooRiyadh() {
         {/* Why Choose Odoo Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Why Choose Odoo ERP for Your Business in Riyadh?</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Odoo provides a comprehensive suite of business applications that integrate seamlessly to address all your operational needs.
+            <div className={`text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar' 
+                  ? "لماذا تختار أودو ERP لعملك في الرياض؟"
+                  : "Why Choose Odoo ERP for Your Business in Riyadh?"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "يوفر أودو مجموعة شاملة من تطبيقات الأعمال التي تتكامل بسلاسة لتلبية جميع احتياجاتك التشغيلية."
+                  : "Odoo provides a comprehensive suite of business applications that integrate seamlessly to address all your operational needs."
+                }
               </p>
             </div>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 ${language === 'ar' ? 'rtl' : ''}`}>
               {benefits.map((benefit, index) => (
                 <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100">
-                  <div className="flex items-center gap-4 mb-4">
+                  <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <div className="bg-primary/10 rounded-full p-2">
                       {benefit.icon}
                     </div>
-                    <h3 className="font-bold text-xl text-[#000000]">{benefit.title}</h3>
+                    <h3 className={`font-bold text-xl text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                      {benefit.title}
+                    </h3>
                   </div>
-                  <p className="text-gray-700 text-lg">{benefit.description}</p>
+                  <p className={`text-gray-700 text-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                    {benefit.description}
+                  </p>
                 </div>
               ))}
             </div>
@@ -453,21 +475,33 @@ export default function OdooRiyadh() {
         {/* Industries Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Odoo ERP for Different Industries in Riyadh</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Our Odoo implementation services are tailored to meet the specific needs of various industries in Riyadh.
+            <div className={`text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar' 
+                  ? "أودو ERP للصناعات المختلفة في الرياض"
+                  : "Odoo ERP for Different Industries in Riyadh"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "خدمات تطبيق أودو لدينا مصممة خصيصاً لتلبية الاحتياجات المحددة للصناعات المختلفة في الرياض."
+                  : "Our Odoo implementation services are tailored to meet the specific needs of various industries in Riyadh."
+                }
               </p>
             </div>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 ${language === 'ar' ? 'rtl' : ''}`}>
               {industries.map((industry, index) => (
                 <div key={index} className="bg-gray-50 rounded-lg p-8 text-center hover:shadow-md transition-shadow duration-300 border border-gray-100">
                   <div className="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mb-6 mx-auto">
                     {industry.icon}
                   </div>
-                  <h3 className="font-bold text-xl text-[#000000] mb-3">{industry.name}</h3>
-                  <p className="text-gray-700 text-base">{industry.description}</p>
+                  <h3 className={`font-bold text-xl text-[#000000] mb-3 ${language === 'ar' ? 'text-center' : ''}`}>
+                    {industry.name}
+                  </h3>
+                  <p className={`text-gray-700 text-base ${language === 'ar' ? 'text-center' : ''}`}>
+                    {industry.description}
+                  </p>
                 </div>
               ))}
             </div>
@@ -477,34 +511,45 @@ export default function OdooRiyadh() {
         {/* Trust Badges Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Certified Odoo Silver Partner</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                With over a decade of experience implementing Odoo ERP solutions in Saudi Arabia, our team delivers customized, ZATCA-compliant systems for businesses across the Kingdom.
+            <div className={`text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar' ? "شريك أودو الفضي المعتمد" : "Certified Odoo Silver Partner"}
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "مع أكثر من عقد من الخبرة في تطبيق حلول أودو ERP في المملكة العربية السعودية، يقدم فريقنا أنظمة مخصصة متوافقة مع زاتكا للشركات في جميع أنحاء المملكة."
+                  : "With over a decade of experience implementing Odoo ERP solutions in Saudi Arabia, our team delivers customized, ZATCA-compliant systems for businesses across the Kingdom."
+                }
               </p>
             </div>
             
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div className={`grid grid-cols-1 md:grid-cols-3 gap-10 ${language === 'ar' ? 'rtl' : ''}`}>
               {trustBadges.map((badge, index) => (
                 <div key={index} className="bg-white rounded-lg shadow-sm p-10 text-center hover:shadow-md transition-shadow duration-300 border border-gray-100">
                   <div className="w-24 h-24 bg-primary/10 rounded-full flex items-center justify-center mb-8 mx-auto">
                     {badge.icon}
                   </div>
-                  <h3 className="font-bold text-2xl text-[#000000] mb-3">{badge.title}</h3>
-                  <p className="text-gray-700 text-lg">{badge.description}</p>
+                  <h3 className={`font-bold text-2xl text-[#000000] mb-3 ${language === 'ar' ? 'text-center' : ''}`}>
+                    {badge.title}
+                  </h3>
+                  <p className={`text-gray-700 text-lg ${language === 'ar' ? 'text-center' : ''}`}>
+                    {badge.description}
+                  </p>
                 </div>
               ))}
             </div>
             
             {/* Statistics */}
-            <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-10">
+            <div className={`mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-10 ${language === 'ar' ? 'rtl' : ''}`}>
               {statistics.map((stat, index) => (
                 <div key={index} className="bg-white rounded-lg p-8 text-center shadow-sm hover:shadow-md transition-shadow duration-300 border border-gray-100">
                   <div className="flex justify-center mb-4">
                     {stat.icon}
                   </div>
                   <h3 className="text-4xl md:text-5xl font-bold text-primary mb-2">{stat.value}</h3>
-                  <p className="text-gray-700 text-lg">{stat.label}</p>
+                  <p className={`text-gray-700 text-lg ${language === 'ar' ? 'text-center' : ''}`}>
+                    {stat.label}
+                  </p>
                 </div>
               ))}
             </div>
@@ -514,25 +559,34 @@ export default function OdooRiyadh() {
         {/* FAQ Section */}
         <section className="py-20 bg-white">
           <div className="container mx-auto px-4 max-w-5xl">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Frequently Asked Questions</h2>
-              <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-                Common questions about Odoo implementation in Riyadh
+            <div className={`text-center mb-16 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar' ? "الأسئلة الشائعة" : "Frequently Asked Questions"}
+              </h2>
+              <p className={`text-xl text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "أسئلة شائعة حول تطبيق أودو في الرياض"
+                  : "Common questions about Odoo implementation in Riyadh"
+                }
               </p>
             </div>
             
-            <div className="space-y-6">
+            <div className={`space-y-6 ${language === 'ar' ? 'rtl' : ''}`}>
               {faqs.map((faq, index) => (
                 <div key={index} className="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
                   <details className="group">
-                    <summary className="flex items-center justify-between gap-4 p-6 bg-white cursor-pointer">
-                      <h3 className="font-semibold text-xl text-[#000000]">{faq.question}</h3>
+                    <summary className={`flex items-center justify-between gap-4 p-6 bg-white cursor-pointer ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 className={`font-semibold text-xl text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                        {faq.question}
+                      </h3>
                       <span className="transition-transform duration-300 group-open:rotate-180">
                         <ChevronDown className="h-6 w-6 text-primary" />
                       </span>
                     </summary>
                     <div className="p-6 pt-2 bg-white">
-                      <p className="text-gray-600 text-lg">{faq.answer}</p>
+                      <p className={`text-gray-600 text-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                        {faq.answer}
+                      </p>
                     </div>
                   </details>
                 </div>
@@ -543,13 +597,23 @@ export default function OdooRiyadh() {
 
         {/* CTA Section */}
         <section className="py-16 bg-primary text-white">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-black mb-4">Odoo Riyadh: Get Started with Accurate</h2>
-            <p className="text-lg mb-8 max-w-3xl mx-auto">
-              Ready to transform your business operations with Odoo ERP? Contact our team of Odoo experts in Riyadh for a personalized consultation.
+          <div className={`container mx-auto px-4 text-center ${language === 'ar' ? 'rtl' : ''}`}>
+            <h2 className={`text-3xl font-black mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+              {language === 'ar' 
+                ? "أودو الرياض: ابدأ مع أكيوريت"
+                : "Odoo Riyadh: Get Started with Accurate"
+              }
+            </h2>
+            <p className={`text-lg mb-8 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+              {language === 'ar'
+                ? "هل أنت مستعد لتحويل عمليات عملك باستخدام أودو ERP؟ اتصل بفريق خبراء أودو لدينا في الرياض للحصول على استشارة شخصية."
+                : "Ready to transform your business operations with Odoo ERP? Contact our team of Odoo experts in Riyadh for a personalized consultation."
+              }
             </p>
             <Button asChild variant="secondary" className="rounded-full" size="lg">
-              <Link href="/contact">Contact Us</Link>
+              <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                {language === 'ar' ? 'اتصل بنا' : 'Contact Us'}
+              </Link>
             </Button>
           </div>
         </section>
