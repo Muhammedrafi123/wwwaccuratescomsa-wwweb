@@ -26,10 +26,16 @@ export default function OdooJeddah() {
   const consultationServices = [
     {
       id: 1,
-      title: "Import/Export Business Solutions",
-      description: "Specialized Odoo consultation for Jeddah's trading companies leveraging the city's position as Saudi Arabia's primary trade gateway.",
+      title: language === 'ar' ? "حلول أعمال الاستيراد والتصدير" : "Import/Export Business Solutions",
+      description: language === 'ar'
+        ? "استشارات أودو المتخصصة لشركات التجارة في جدة الاستفادة من موقع المدينة كبوابة التجارة الأساسية للمملكة العربية السعودية."
+        : "Specialized Odoo consultation for Jeddah's trading companies leveraging the city's position as Saudi Arabia's primary trade gateway.",
       icon: <Globe className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "تحسين عمليات التجارة الدولية",
+        "أتمتة الجمارك والامتثال",
+        "التعامل مع العملات المتعددة والضرائب الدولية"
+      ] : [
         "International trade operations optimization",
         "Customs and compliance automation",
         "Multi-currency and international tax handling"
@@ -37,10 +43,16 @@ export default function OdooJeddah() {
     },
     {
       id: 2,
-      title: "Retail & Hospitality ERP",
-      description: "Tailored Odoo solutions for Jeddah's vibrant retail and hospitality sectors, supporting the city's position as a commercial hub.",
+      title: language === 'ar' ? "تخطيط موارد المؤسسات للتجزئة والضيافة" : "Retail & Hospitality ERP",
+      description: language === 'ar'
+        ? "حلول أودو المخصصة لقطاعات التجزئة والضيافة النابضة بالحياة في جدة، دعماً لموقع المدينة كمركز تجاري."
+        : "Tailored Odoo solutions for Jeddah's vibrant retail and hospitality sectors, supporting the city's position as a commercial hub.",
       icon: <Hotel className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "نقاط بيع متكاملة للتجزئة والضيافة",
+        "إدارة أعمال الزوار والسياحة",
+        "إدارة المخزون متعدد المواقع"
+      ] : [
         "Integrated POS for retail and hospitality",
         "Visitor and tourism business management",
         "Multi-location inventory management"
@@ -48,10 +60,16 @@ export default function OdooJeddah() {
     },
     {
       id: 3,
-      title: "Business Intelligence Integration",
-      description: "Enhanced analytics and reporting solutions to give Jeddah businesses actionable insights from their operational data.",
+      title: language === 'ar' ? "تكامل ذكاء الأعمال" : "Business Intelligence Integration",
+      description: language === 'ar'
+        ? "حلول التحليلات والتقارير المحسنة لتوفير رؤى قابلة للتنفيذ للشركات في جدة من بياناتها التشغيلية."
+        : "Enhanced analytics and reporting solutions to give Jeddah businesses actionable insights from their operational data.",
       icon: <BarChart className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "لوحات معلومات مؤشرات الأداء الرئيسية المخصصة لأسواق جدة",
+        "التحليلات التنبؤية للشركات الموسمية",
+        "مراقبة أداء الأعمال في الوقت الفعلي"
+      ] : [
         "Custom KPI dashboards for Jeddah markets",
         "Predictive analytics for seasonal businesses",
         "Real-time business performance monitoring"
@@ -59,10 +77,16 @@ export default function OdooJeddah() {
     },
     {
       id: 4,
-      title: "Financial Services Solutions",
-      description: "Specialized Odoo implementations for Jeddah's financial service providers, investment firms, and corporate finance departments.",
+      title: language === 'ar' ? "حلول الخدمات المالية" : "Financial Services Solutions",
+      description: language === 'ar'
+        ? "تطبيقات أودو المتخصصة لمقدمي الخدمات المالية وشركات الاستثمار وأقسام التمويل الشركات في جدة."
+        : "Specialized Odoo implementations for Jeddah's financial service providers, investment firms, and corporate finance departments.",
       icon: <Wallet className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "أتمتة الامتثال التنظيمي",
+        "توحيد المالية متعدد الكيانات",
+        "إدارة علاقات المستثمرين"
+      ] : [
         "Regulatory compliance automation",
         "Multi-entity financial consolidation",
         "Investor relationship management"
@@ -72,46 +96,62 @@ export default function OdooJeddah() {
   
   const benefits = [
     {
-      title: "Commercial Hub Expertise",
-      description: "Our consultants understand the unique business landscape of Jeddah as the commercial capital of western Saudi Arabia.",
+      title: language === 'ar' ? "خبرة المركز التجاري" : "Commercial Hub Expertise",
+      description: language === 'ar'
+        ? "يفهم مستشارونا المشهد التجاري الفريد لجدة كعاصمة تجارية لغرب المملكة العربية السعودية."
+        : "Our consultants understand the unique business landscape of Jeddah as the commercial capital of western Saudi Arabia.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
-      title: "International Trade Focus",
-      description: "Specialized knowledge in systems that support international trade operations central to Jeddah's economy.",
+      title: language === 'ar' ? "التركيز على التجارة الدولية" : "International Trade Focus",
+      description: language === 'ar'
+        ? "معرفة متخصصة في الأنظمة التي تدعم عمليات التجارة الدولية المركزية لاقتصاد جدة."
+        : "Specialized knowledge in systems that support international trade operations central to Jeddah's economy.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
-      title: "Hospitality & Tourism Support",
-      description: "Solutions optimized for businesses serving Jeddah's role as a gateway city for Hajj, Umrah, and tourism.",
+      title: language === 'ar' ? "دعم الضيافة والسياحة" : "Hospitality & Tourism Support",
+      description: language === 'ar'
+        ? "حلول محسنة للشركات التي تخدم دور جدة كمدينة بوابة للحج والعمرة والسياحة."
+        : "Solutions optimized for businesses serving Jeddah's role as a gateway city for Hajj, Umrah, and tourism.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
-      title: "Multilingual Implementation",
-      description: "Fully bilingual implementation supporting Jeddah's diverse international business community.",
+      title: language === 'ar' ? "التطبيق متعدد اللغات" : "Multilingual Implementation",
+      description: language === 'ar'
+        ? "تطبيق ثنائي اللغة بالكامل يدعم مجتمع الأعمال الدولي المتنوع في جدة."
+        : "Fully bilingual implementation supporting Jeddah's diverse international business community.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     }
   ];
   
   const industries = [
     {
-      name: "Import & Export Trading",
-      description: "Optimized solutions for trading companies leveraging Jeddah Islamic Port and King Abdulaziz International Airport.",
+      name: language === 'ar' ? "تجارة الاستيراد والتصدير" : "Import & Export Trading",
+      description: language === 'ar'
+        ? "حلول محسنة لشركات التجارة الاستفادة من ميناء جدة الإسلامي ومطار الملك عبدالعزيز الدولي."
+        : "Optimized solutions for trading companies leveraging Jeddah Islamic Port and King Abdulaziz International Airport.",
       icon: <Ship className="h-6 w-6 text-primary" />
     },
     {
-      name: "Retail & E-commerce",
-      description: "Integrated solutions for Jeddah's extensive retail sector, from traditional souks to modern shopping centers.",
+      name: language === 'ar' ? "التجزئة والتجارة الإلكترونية" : "Retail & E-commerce",
+      description: language === 'ar'
+        ? "حلول متكاملة لقطاع التجزئة الواسع في جدة، من الأسواق التقليدية إلى مراكز التسوق الحديثة."
+        : "Integrated solutions for Jeddah's extensive retail sector, from traditional souks to modern shopping centers.",
       icon: <Store className="h-6 w-6 text-primary" />
     },
     {
-      name: "Hospitality & Tourism",
-      description: "Specialized ERP implementations for hotels, tour operators, and hospitality businesses serving Jeddah's visitors.",
+      name: language === 'ar' ? "الضيافة والسياحة" : "Hospitality & Tourism",
+      description: language === 'ar'
+        ? "تطبيقات تخطيط موارد المؤسسات المتخصصة للفنادق ومنظمي الرحلات وشركات الضيافة التي تخدم زوار جدة."
+        : "Specialized ERP implementations for hotels, tour operators, and hospitality businesses serving Jeddah's visitors.",
       icon: <Hotel className="h-6 w-6 text-primary" />
     },
     {
-      name: "Corporate & Financial Services",
-      description: "Tailored solutions for Jeddah's corporate headquarters, financial institutions, and business service providers.",
+      name: language === 'ar' ? "الشركات والخدمات المالية" : "Corporate & Financial Services",
+      description: language === 'ar'
+        ? "حلول مخصصة للمقرات الرئيسية للشركات والمؤسسات المالية ومقدمي الخدمات التجارية في جدة."
+        : "Tailored solutions for Jeddah's corporate headquarters, financial institutions, and business service providers.",
       icon: <Building2 className="h-6 w-6 text-primary" />
     }
   ];
@@ -119,22 +159,22 @@ export default function OdooJeddah() {
   const statistics = [
     {
       value: "100+",
-      label: "Odoo Implementations",
+      label: language === 'ar' ? "تطبيقات أودو" : "Odoo Implementations",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
       value: "12+",
-      label: "Years as Odoo Partner",
+      label: language === 'ar' ? "سنوات كشريك أودو" : "Years as Odoo Partner",
       icon: <Calendar className="h-6 w-6 text-primary" />
     },
     {
       value: "100+",
-      label: "Happy Clients",
+      label: language === 'ar' ? "عملاء راضون" : "Happy Clients",
       icon: <Users className="h-6 w-6 text-primary" />
     },
     {
       value: "15+",
-      label: "Certified Odoo Experts",
+      label: language === 'ar' ? "خبراء أودو معتمدون" : "Certified Odoo Experts",
       icon: <ShieldCheck className="h-6 w-6 text-primary" />
     }
   ];
@@ -151,24 +191,44 @@ export default function OdooJeddah() {
   
   const faqs = [
     {
-      question: "How does your Odoo consultation approach address the unique needs of Jeddah's import/export businesses?",
-      answer: "Our approach for Jeddah's import/export businesses incorporates specialized features that address the unique challenges of operating through Jeddah Islamic Port and King Abdulaziz International Airport. We focus on implementing comprehensive customs documentation management, international shipping tracking, and multi-currency handling capabilities within Odoo. Our consultants in Jeddah have direct experience with the local customs procedures and documentation requirements. We configure Odoo to streamline interactions with customs authorities and shipping agents specific to Jeddah's ports of entry. Additionally, we implement trade compliance checks and international business partner management features tailored to the international trade ecosystem that defines Jeddah's economy."
+      question: language === 'ar'
+        ? "كيف يتعامل نهج استشارات أودو لديكم مع الاحتياجات الفريدة لشركات الاستيراد والتصدير في جدة؟"
+        : "How does your Odoo consultation approach address the unique needs of Jeddah's import/export businesses?",
+      answer: language === 'ar'
+        ? "نهجنا لشركات الاستيراد والتصدير في جدة يدمج ميزات متخصصة تتعامل مع التحديات الفريدة للعمل من خلال ميناء جدة الإسلامي ومطار الملك عبدالعزيز الدولي. نركز على تطبيق إدارة شاملة لوثائق الجمارك وتتبع الشحن الدولي وقدرات التعامل مع العملات المتعددة ضمن أودو. يتمتع مستشارونا في جدة بخبرة مباشرة مع إجراءات الجمارك المحلية ومتطلبات الوثائق. نقوم بتكوين أودو لتبسيط التفاعل مع سلطات الجمارك ووكلاء الشحن المخصصين لموانئ الدخول في جدة. بالإضافة إلى ذلك، ننفذ فحوصات الامتثال التجاري وميزات إدارة الشركاء التجاريين الدوليين المصممة خصيصاً للنظام البيئي للتجارة الدولية الذي يحدد اقتصاد جدة."
+        : "Our approach for Jeddah's import/export businesses incorporates specialized features that address the unique challenges of operating through Jeddah Islamic Port and King Abdulaziz International Airport. We focus on implementing comprehensive customs documentation management, international shipping tracking, and multi-currency handling capabilities within Odoo. Our consultants in Jeddah have direct experience with the local customs procedures and documentation requirements. We configure Odoo to streamline interactions with customs authorities and shipping agents specific to Jeddah's ports of entry. Additionally, we implement trade compliance checks and international business partner management features tailored to the international trade ecosystem that defines Jeddah's economy."
     },
     {
-      question: "Can you support the seasonal nature of many Jeddah businesses related to Hajj and Umrah?",
-      answer: "Absolutely. We have developed specialized Odoo configurations for businesses in Jeddah that experience significant seasonal fluctuations due to Hajj, Umrah, and tourism seasons. Our consultation process includes analyzing your historical seasonal patterns and implementing forecasting tools that help prepare for peak periods. We configure Odoo to handle flexible resource allocation, temporary staff management, and scalable inventory planning. For hospitality and service providers, we implement capacity management features that optimize operations during high-demand periods. Our solutions also include advanced reporting that compares performance across different seasons and years, providing valuable insights for continuous improvement of your seasonal business operations in Jeddah."
+      question: language === 'ar'
+        ? "هل يمكنكم دعم الطبيعة الموسمية للعديد من الشركات في جدة المرتبطة بالحج والعمرة؟"
+        : "Can you support the seasonal nature of many Jeddah businesses related to Hajj and Umrah?",
+      answer: language === 'ar'
+        ? "بالتأكيد. لقد طورنا تكوينات أودو متخصصة للشركات في جدة التي تواجه تقلبات موسمية كبيرة بسبب مواسم الحج والعمرة والسياحة. تتضمن عملية الاستشارة لدينا تحليل أنماطك الموسمية التاريخية وتطبيق أدوات التنبؤ التي تساعد في الاستعداد لفترات الذروة. نقوم بتكوين أودو للتعامل مع تخصيص الموارد المرن وإدارة الموظفين المؤقتين وتخطيط المخزون القابل للتوسع. بالنسبة لمقدمي الضيافة والخدمات، ننفذ ميزات إدارة السعة التي تحسن العمليات خلال فترات الطلب المرتفع. تتضمن حلولنا أيضاً تقارير متقدمة تقارن الأداء عبر مواسم وسنوات مختلفة، مما يوفر رؤى قيمة للتحسين المستمر لعملياتك التجارية الموسمية في جدة."
+        : "Absolutely. We have developed specialized Odoo configurations for businesses in Jeddah that experience significant seasonal fluctuations due to Hajj, Umrah, and tourism seasons. Our consultation process includes analyzing your historical seasonal patterns and implementing forecasting tools that help prepare for peak periods. We configure Odoo to handle flexible resource allocation, temporary staff management, and scalable inventory planning. For hospitality and service providers, we implement capacity management features that optimize operations during high-demand periods. Our solutions also include advanced reporting that compares performance across different seasons and years, providing valuable insights for continuous improvement of your seasonal business operations in Jeddah."
     },
     {
-      question: "How do you handle the multilingual and multicultural requirements of businesses in Jeddah?",
-      answer: "For Jeddah's diverse business environment, we implement fully multilingual Odoo solutions that support Arabic, English, and additional languages as needed. Our interface configurations allow users to switch languages seamlessly while maintaining consistent data across all languages. We implement multilingual document generation for invoices, purchase orders, and customer communications. Our team in Jeddah includes consultants fluent in multiple languages who can provide training and support in the languages most comfortable for your staff. We also configure Odoo to handle the cultural nuances of doing business in Jeddah, including appropriate date formats, calendar integrations (Hijri and Gregorian), and culturally sensitive workflow processes that respect local business customs."
+      question: language === 'ar'
+        ? "كيف تتعاملون مع المتطلبات متعددة اللغات ومتعددة الثقافات للشركات في جدة؟"
+        : "How do you handle the multilingual and multicultural requirements of businesses in Jeddah?",
+      answer: language === 'ar'
+        ? "بالنسبة لبيئة الأعمال المتنوعة في جدة، ننفذ حلول أودو متعددة اللغات بالكامل تدعم العربية والإنجليزية ولغات إضافية حسب الحاجة. تسمح تكوينات واجهتنا للمستخدمين بالتبديل بين اللغات بسلاسة مع الحفاظ على البيانات المتسقة عبر جميع اللغات. ننفذ إنشاء الوثائق متعددة اللغات للفواتير وأوامر الشراء واتصالات العملاء. يضم فريقنا في جدة مستشارين يتقنون عدة لغات ويمكنهم تقديم التدريب والدعم باللغات الأكثر راحة لموظفيك. كما نقوم بتكوين أودو للتعامل مع الفروق الثقافية الدقيقة لممارسة الأعمال في جدة، بما في ذلك تنسيقات التاريخ المناسبة وتكامل التقويم (الهجري والميلادي) وعمليات سير العمل الحساسة ثقافياً التي تحترم العادات التجارية المحلية."
+        : "For Jeddah's diverse business environment, we implement fully multilingual Odoo solutions that support Arabic, English, and additional languages as needed. Our interface configurations allow users to switch languages seamlessly while maintaining consistent data across all languages. We implement multilingual document generation for invoices, purchase orders, and customer communications. Our team in Jeddah includes consultants fluent in multiple languages who can provide training and support in the languages most comfortable for your staff. We also configure Odoo to handle the cultural nuances of doing business in Jeddah, including appropriate date formats, calendar integrations (Hijri and Gregorian), and culturally sensitive workflow processes that respect local business customs."
     },
     {
-      question: "Do you offer specialized retail and e-commerce solutions for Jeddah businesses?",
-      answer: "Yes, we provide comprehensive retail and e-commerce solutions tailored specifically for the Jeddah market. Our implementations include integrated point-of-sale systems that work seamlessly across physical stores in Jeddah's major shopping districts and e-commerce platforms. We configure Odoo to handle the unique aspects of Jeddah's retail environment, including localized payment methods popular in the Western Province, integration with preferred local delivery services, and multichannel inventory management. Our e-commerce solutions support Arabic right-to-left interfaces and content management, while our POS configurations are optimized for the high-volume transactions common in Jeddah's retail centers. We also implement customer loyalty programs tailored to the shopping patterns observed in Jeddah's consumer market."
+      question: language === 'ar'
+        ? "هل تقدمون حلول التجزئة والتجارة الإلكترونية المتخصصة لشركات جدة؟"
+        : "Do you offer specialized retail and e-commerce solutions for Jeddah businesses?",
+      answer: language === 'ar'
+        ? "نعم، نقدم حلول التجزئة والتجارة الإلكترونية الشاملة المصممة خصيصاً لسوق جدة. تتضمن تطبيقاتنا أنظمة نقاط البيع المتكاملة التي تعمل بسلاسة عبر المتاجر الفعلية في أحياء التسوق الرئيسية في جدة ومنصات التجارة الإلكترونية. نقوم بتكوين أودو للتعامل مع الجوانب الفريدة لبيئة التجزئة في جدة، بما في ذلك طرق الدفع المحلية الشائعة في المنطقة الغربية والتكامل مع خدمات التوصيل المحلية المفضلة وإدارة المخزون متعدد القنوات. تدعم حلول التجارة الإلكترونية لدينا واجهات عربية من اليمين إلى اليسار وإدارة المحتوى، بينما تكوينات نقاط البيع لدينا محسنة للمعاملات عالية الحجم الشائعة في مراكز التجزئة في جدة. كما ننفذ برامج ولاء العملاء المصممة خصيصاً لأنماط التسوق الملاحظة في سوق المستهلكين في جدة."
+        : "Yes, we provide comprehensive retail and e-commerce solutions tailored specifically for the Jeddah market. Our implementations include integrated point-of-sale systems that work seamlessly across physical stores in Jeddah's major shopping districts and e-commerce platforms. We configure Odoo to handle the unique aspects of Jeddah's retail environment, including localized payment methods popular in the Western Province, integration with preferred local delivery services, and multichannel inventory management. Our e-commerce solutions support Arabic right-to-left interfaces and content management, while our POS configurations are optimized for the high-volume transactions common in Jeddah's retail centers. We also implement customer loyalty programs tailored to the shopping patterns observed in Jeddah's consumer market."
     },
     {
-      question: "How do you ensure data security and compliance for financial service firms in Jeddah?",
-      answer: "For financial service firms in Jeddah, we implement Odoo with enhanced security measures that meet the strict requirements of the sector. Our implementation includes advanced user permission controls, comprehensive audit trails, and data encryption both in transit and at rest. We ensure compliance with Saudi Arabian Monetary Authority (SAMA) regulations and configure Odoo to generate the required compliance reports automatically. Our team stays current with evolving financial regulations in Saudi Arabia and provides regular system updates to maintain compliance. We implement secure client portal functionalities for financial service providers and ensure that all data handling procedures adhere to best practices for financial data protection. Additionally, we can configure segregated data environments when needed for particular compliance requirements."
+      question: language === 'ar'
+        ? "كيف تضمنون أمان البيانات والامتثال لشركات الخدمات المالية في جدة؟"
+        : "How do you ensure data security and compliance for financial service firms in Jeddah?",
+      answer: language === 'ar'
+        ? "بالنسبة لشركات الخدمات المالية في جدة، ننفذ أودو مع تدابير أمنية معززة تلبي المتطلبات الصارمة للقطاع. يتضمن تطبيقنا ضوابط أذونات المستخدمين المتقدمة ومسارات التدقيق الشاملة وتشفير البيانات أثناء النقل والتخزين. نضمن الامتثال للوائح مؤسسة النقد العربي السعودي (ساما) ونقوم بتكوين أودو لإنشاء تقارير الامتثال المطلوبة تلقائياً. يبقى فريقنا على اطلاع دائم بالوائح المالية المتطورة في المملكة العربية السعودية ويقدم تحديثات نظام منتظمة للحفاظ على الامتثال. ننفذ وظائف بوابات العملاء الآمنة لمقدمي الخدمات المالية ونضمن أن جميع إجراءات التعامل مع البيانات تلتزم بأفضل الممارسات لحماية البيانات المالية. بالإضافة إلى ذلك، يمكننا تكوين بيئات بيانات منفصلة عند الحاجة لمتطلبات امتثال معينة."
+        : "For financial service firms in Jeddah, we implement Odoo with enhanced security measures that meet the strict requirements of the sector. Our implementation includes advanced user permission controls, comprehensive audit trails, and data encryption both in transit and at rest. We ensure compliance with Saudi Arabian Monetary Authority (SAMA) regulations and configure Odoo to generate the required compliance reports automatically. Our team stays current with evolving financial regulations in Saudi Arabia and provides regular system updates to maintain compliance. We implement secure client portal functionalities for financial service providers and ensure that all data handling procedures adhere to best practices for financial data protection. Additionally, we can configure segregated data environments when needed for particular compliance requirements."
     }
   ];
 
@@ -247,24 +307,36 @@ export default function OdooJeddah() {
 
         {/* Benefits Section */}
         <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Why Choose Our Odoo Consultation in Jeddah</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                We deliver specialized Odoo consultation services tailored to Jeddah's unique position as the commercial and tourism gateway of western Saudi Arabia.
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-center' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "لماذا تختار استشارات أودو لدينا في جدة"
+                  : "Why Choose Our Odoo Consultation in Jeddah"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "نقدم خدمات استشارات أودو المتخصصة المصممة خصيصاً لموقع جدة الفريد كبوابة تجارية وسياحية لغرب المملكة العربية السعودية."
+                  : "We deliver specialized Odoo consultation services tailored to Jeddah's unique position as the commercial and tourism gateway of western Saudi Arabia."
+                }
               </p>
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {benefits.map((benefit, index) => (
                 <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100">
-                  <div className="flex items-center gap-4 mb-4">
+                  <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <div className="bg-primary/10 rounded-full p-2">
                       {benefit.icon}
                     </div>
-                    <h3 className="font-bold text-xl text-[#000000]">{benefit.title}</h3>
+                    <h3 className={`font-bold text-xl text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                      {benefit.title}
+                    </h3>
                   </div>
-                  <p className="text-gray-700 text-lg">{benefit.description}</p>
+                  <p className={`text-gray-700 text-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                    {benefit.description}
+                  </p>
                 </div>
               ))}
             </div>
@@ -273,30 +345,42 @@ export default function OdooJeddah() {
 
         {/* Consultation Services Section */}
         <section className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Our Odoo Consultation Services in Jeddah</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Specialized consultation services designed for the diverse business landscape of Jeddah's commercial sector.
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-center' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "خدمات استشارات أودو لدينا في جدة"
+                  : "Our Odoo Consultation Services in Jeddah"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "خدمات استشارية متخصصة مصممة للمشهد التجاري المتنوع في القطاع التجاري لجدة."
+                  : "Specialized consultation services designed for the diverse business landscape of Jeddah's commercial sector."
+                }
               </p>
             </div>
             
             <div className="space-y-16 max-w-4xl mx-auto">
               {consultationServices.map((service) => (
-                <div key={service.id} className="bg-white rounded-xl p-8 relative overflow-hidden hover:shadow-md transition-shadow duration-300 border border-gray-100 text-center">
+                <div key={service.id} className={`bg-white rounded-xl p-8 relative overflow-hidden hover:shadow-md transition-shadow duration-300 border border-gray-100 ${language === 'ar' ? 'text-center' : 'text-center'}`}>
                   <div className="flex flex-col items-center gap-6">
                     <div className="flex-shrink-0 transform scale-125 mb-2 bg-primary/10 rounded-full p-3">
                       {service.icon}
                     </div>
                     <div>
-                      <h3 className="text-2xl font-black text-[#000000] mb-4">{service.id}. {service.title}</h3>
-                      <p className="text-gray-700 mb-6 text-lg max-w-2xl mx-auto">{service.description}</p>
+                      <h3 className={`text-2xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                        {service.id}. {service.title}
+                      </h3>
+                      <p className={`text-gray-700 mb-6 text-lg max-w-2xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                        {service.description}
+                      </p>
                       
                       <div className="bg-gray-50 p-4 rounded-lg">
-                        <ul className="text-left space-y-2">
+                        <ul className={`space-y-2 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
                           {service.features.map((feature, idx) => (
-                            <li key={idx} className="flex items-start">
-                              <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
+                            <li key={idx} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                              <CheckCircle2 className={`h-5 w-5 text-primary mt-0.5 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                               <span className="text-gray-700">{feature}</span>
                             </li>
                           ))}
