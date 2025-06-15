@@ -31,7 +31,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import OdooProjectGuideBlogBanner from "@/assets/svg/OdooProjectGuideBlogBanner";
+import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
 import OdooProjectManagementChart from "@/assets/svg/OdooProjectManagementChart";
 import OdooBenefitsFlowchart from "@/assets/svg/OdooBenefitsFlowchart";
 
