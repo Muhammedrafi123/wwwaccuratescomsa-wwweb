@@ -33,7 +33,7 @@ import zamilPromechLogo from "@assets/ZAMIL PROMECH.png";
 const bechemsGroupLogo = "/bechems-group-logo.png";
 
 export default function Clients() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   // Client data with logos
   const clientsByCategory = {
@@ -186,8 +186,14 @@ export default function Clients() {
   return (
     <>
       <SEO
-        title="Our Clientele | Accurate Management Systems"
-        description="Discover our impressive list of clients across construction, retail, manufacturing, contracting, rental, and transportation sectors in Saudi Arabia."
+        title={language === 'ar' 
+          ? "عملاؤنا | أنظمة الإدارة الدقيقة" 
+          : "Our Clientele | Accurate Management Systems"
+        }
+        description={language === 'ar'
+          ? "اكتشف قائمة عملائنا المثيرة للإعجاب عبر قطاعات البناء والتجارة والتصنيع والمقاولات والتأجير والنقل في المملكة العربية السعودية."
+          : "Discover our impressive list of clients across construction, retail, manufacturing, contracting, rental, and transportation sectors in Saudi Arabia."
+        }
         keywords={[
           "Odoo clients Saudi Arabia", 
           "ERP clients Dammam", 
@@ -205,29 +211,42 @@ export default function Clients() {
         {/* Hero Section */}
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl font-black text-[#000000] mb-4">Our Clientele</h1>
+            <div className={`max-w-4xl mx-auto text-center ${language === 'ar' ? 'rtl' : ''}`}>
+              <h1 className="text-4xl font-black text-[#000000] mb-4">
+                {language === 'ar' ? 'عملاؤنا' : 'Our Clientele'}
+              </h1>
               <p className="text-lg mb-6">
-                Trusted by leading organizations across Saudi Arabia
+                {language === 'ar'
+                  ? 'موثوق بنا من قبل المؤسسات الرائدة في جميع أنحاء المملكة العربية السعودية'
+                  : 'Trusted by leading organizations across Saudi Arabia'
+                }
               </p>
-              <div className="flex justify-center items-center space-x-6 mb-8">
+              <div className={`flex justify-center items-center ${language === 'ar' ? 'space-x-reverse space-x-6' : 'space-x-6'} mb-8`}>
                 <div className="flex flex-col items-center">
                   <span className="text-3xl font-bold text-primary mb-1">100+</span>
-                  <span className="text-sm text-gray-600">Happy Clients</span>
+                  <span className="text-sm text-gray-600">
+                    {language === 'ar' ? 'عميل سعيد' : 'Happy Clients'}
+                  </span>
                 </div>
                 <div className="h-12 w-px bg-gray-300"></div>
                 <div className="flex flex-col items-center">
                   <span className="text-3xl font-bold text-primary mb-1">12+</span>
-                  <span className="text-sm text-gray-600">Years Experience</span>
+                  <span className="text-sm text-gray-600">
+                    {language === 'ar' ? 'سنة خبرة' : 'Years Experience'}
+                  </span>
                 </div>
                 <div className="h-12 w-px bg-gray-300"></div>
                 <div className="flex flex-col items-center">
                   <span className="text-3xl font-bold text-primary mb-1">6</span>
-                  <span className="text-sm text-gray-600">Industries Served</span>
+                  <span className="text-sm text-gray-600">
+                    {language === 'ar' ? 'صناعات نخدمها' : 'Industries Served'}
+                  </span>
                 </div>
               </div>
               <Button asChild size="lg" className="rounded-full">
-                <Link href="/contact">Contact Us</Link>
+                <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
+                  {language === 'ar' ? 'اتصل بنا' : 'Contact Us'}
+                </Link>
               </Button>
             </div>
           </div>
@@ -236,7 +255,9 @@ export default function Clients() {
         {/* Construction Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">CONSTRUCTION</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">
+              {language === 'ar' ? 'البناء' : 'CONSTRUCTION'}
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.construction.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -258,7 +279,9 @@ export default function Clients() {
         {/* Retail Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">RETAIL</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">
+              {language === 'ar' ? 'التجارة' : 'RETAIL'}
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.retail.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -280,7 +303,9 @@ export default function Clients() {
         {/* Manufacturing Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">MANUFACTURING</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">
+              {language === 'ar' ? 'التصنيع' : 'MANUFACTURING'}
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.manufacturing.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -302,7 +327,9 @@ export default function Clients() {
         {/* Contracting Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">CONTRACTING</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">
+              {language === 'ar' ? 'المقاولات' : 'CONTRACTING'}
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.contracting.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -324,7 +351,9 @@ export default function Clients() {
         {/* Rental Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">RENTAL</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">
+              {language === 'ar' ? 'التأجير' : 'RENTAL'}
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.rental.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -346,7 +375,9 @@ export default function Clients() {
         {/* Transportation Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">TRANSPORTATION</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">
+              {language === 'ar' ? 'النقل' : 'TRANSPORTATION'}
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.transportation.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
