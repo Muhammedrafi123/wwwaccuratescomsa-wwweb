@@ -929,91 +929,159 @@ export default function HrmsManagement() {
             
             <div className="grid md:grid-cols-2 gap-12">
               <div>
-                <h3 className="text-2xl font-black text-[#000000] mb-6">Comprehensive Payroll Solution</h3>
-                <p className="text-lg text-gray-700 mb-6">
-                  Streamline your payroll processes with Odoo's integrated payroll management system. Calculate salaries, manage deductions, generate payslips, and process payments all from a single platform.
+                <h3 className={`text-2xl font-black text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'حل الرواتب الشامل' : 'Comprehensive Payroll Solution'}
+                </h3>
+                <p className={`text-lg text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تبسيط عمليات الرواتب الخاصة بك مع نظام إدارة الرواتب المتكامل من أودو. حساب الرواتب وإدارة الخصومات وإنشاء قسائم الراتب ومعالجة المدفوعات جميعها من منصة واحدة.'
+                    : 'Streamline your payroll processes with Odoo\'s integrated payroll management system. Calculate salaries, manage deductions, generate payslips, and process payments all from a single platform.'
+                  }
                 </p>
                 <ul className="space-y-4">
-                  <li className="flex items-start">
-                    <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <div className={`bg-primary/10 p-2 rounded-lg ${language === 'ar' ? 'ml-4' : 'mr-4'}`}>
                       <BarChart2 className="h-5 w-5 text-primary" />
                     </div>
-                    <div>
-                      <h4 className="font-bold text-[#000000]">Automated Salary Calculation</h4>
-                      <p className="text-gray-700">Automatically calculate salaries based on attendance, overtime, bonuses, and deductions</p>
+                    <div className={language === 'ar' ? 'text-right' : ''}>
+                      <h4 className="font-bold text-[#000000]">
+                        {language === 'ar' ? 'حساب الراتب الآلي' : 'Automated Salary Calculation'}
+                      </h4>
+                      <p className="text-gray-700">
+                        {language === 'ar'
+                          ? 'حساب الرواتب تلقائياً بناءً على الحضور والوقت الإضافي والمكافآت والخصومات'
+                          : 'Automatically calculate salaries based on attendance, overtime, bonuses, and deductions'
+                        }
+                      </p>
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <div className={`bg-primary/10 p-2 rounded-lg ${language === 'ar' ? 'ml-4' : 'mr-4'}`}>
                       <FileText className="h-5 w-5 text-primary" />
                     </div>
-                    <div>
-                      <h4 className="font-bold text-[#000000]">Electronic Payslips</h4>
-                      <p className="text-gray-700">Generate and distribute electronic payslips with detailed breakdown of earnings and deductions</p>
+                    <div className={language === 'ar' ? 'text-right' : ''}>
+                      <h4 className="font-bold text-[#000000]">
+                        {language === 'ar' ? 'قسائم الراتب الإلكترونية' : 'Electronic Payslips'}
+                      </h4>
+                      <p className="text-gray-700">
+                        {language === 'ar'
+                          ? 'إنشاء وتوزيع قسائم الراتب الإلكترونية مع تفصيل مفصل للأرباح والخصومات'
+                          : 'Generate and distribute electronic payslips with detailed breakdown of earnings and deductions'
+                        }
+                      </p>
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <div className={`bg-primary/10 p-2 rounded-lg ${language === 'ar' ? 'ml-4' : 'mr-4'}`}>
                       <DollarSign className="h-5 w-5 text-primary" />
                     </div>
-                    <div>
-                      <h4 className="font-bold text-[#000000]">Tax Compliance</h4>
-                      <p className="text-gray-700">Built-in tax calculation and reporting in compliance with Saudi Arabia's tax regulations</p>
+                    <div className={language === 'ar' ? 'text-right' : ''}>
+                      <h4 className="font-bold text-[#000000]">
+                        {language === 'ar' ? 'الامتثال الضريبي' : 'Tax Compliance'}
+                      </h4>
+                      <p className="text-gray-700">
+                        {language === 'ar'
+                          ? 'حساب الضرائب والتقارير المدمجة بما يتوافق مع أنظمة الضرائب في المملكة العربية السعودية'
+                          : 'Built-in tax calculation and reporting in compliance with Saudi Arabia\'s tax regulations'
+                        }
+                      </p>
                     </div>
                   </li>
                 </ul>
               </div>
               
               <div className="bg-white p-8 rounded-xl shadow-md">
-                <h3 className="text-xl font-black text-[#000000] mb-4">Key Features</h3>
+                <h3 className={`text-xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'الميزات الرئيسية' : 'Key Features'}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Integration with attendance and leave management</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'التكامل مع إدارة الحضور والإجازات'
+                        : 'Integration with attendance and leave management'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Multi-currency support for international businesses</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'دعم العملات المتعددة للشركات الدولية'
+                        : 'Multi-currency support for international businesses'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Support for various payment methods including bank transfers</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'دعم طرق دفع متنوعة بما في ذلك التحويلات البنكية'
+                        : 'Support for various payment methods including bank transfers'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Custom salary structures and rules based on job positions</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'هياكل رواتب وقواعد مخصصة بناءً على المناصب الوظيفية'
+                        : 'Custom salary structures and rules based on job positions'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Detailed reporting and analysis of payroll costs</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تقارير وتحليلات مفصلة لتكاليف الرواتب'
+                        : 'Detailed reporting and analysis of payroll costs'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Employee loan and advance management</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'إدارة القروض والسلف للموظفين'
+                        : 'Employee loan and advance management'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>End of service benefits calculation</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'حساب مكافآت نهاية الخدمة'
+                        : 'End of service benefits calculation'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Integration with accounting for automatic journal entries</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'التكامل مع المحاسبة للقيود اليومية التلقائية'
+                        : 'Integration with accounting for automatic journal entries'
+                      }
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -1025,62 +1093,98 @@ export default function HrmsManagement() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Optimize Business Finances with Expense Management
+              {language === 'ar'
+                ? "تحسين الشؤون المالية للأعمال مع إدارة النفقات"
+                : "Optimize Business Finances with Expense Management"
+              }
             </h2>
             
             <div className="flex flex-col md:flex-row gap-12">
               <div className="md:w-1/2">
                 <div className="bg-gray-50 p-8 rounded-xl">
-                  <h3 className="text-xl font-black text-[#000000] mb-4">Streamlined Expense Processing</h3>
-                  <p className="text-gray-700 mb-6">
-                    Simplify expense reporting and reimbursement with our comprehensive expense management solution. Employees can easily submit expenses, managers can review and approve them, and finance teams can process reimbursements efficiently.
+                  <h3 className={`text-xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'معالجة النفقات المبسطة' : 'Streamlined Expense Processing'}
+                  </h3>
+                  <p className={`text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'تبسيط تقارير النفقات والاسترداد مع حل إدارة النفقات الشامل. يمكن للموظفين تقديم النفقات بسهولة، ويمكن للمديرين مراجعتها والموافقة عليها، ويمكن لفرق التمويل معالجة المبالغ المستردة بكفاءة.'
+                      : 'Simplify expense reporting and reimbursement with our comprehensive expense management solution. Employees can easily submit expenses, managers can review and approve them, and finance teams can process reimbursements efficiently.'
+                    }
                   </p>
                   
                   <div className="space-y-4">
                     <div className="bg-white p-4 rounded-lg shadow-sm">
-                      <div className="flex items-start">
-                        <div className="mr-3 mt-1">
+                      <div className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <div className={`mt-1 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                           <Check className="h-5 w-5 text-primary" />
                         </div>
-                        <div>
-                          <h4 className="font-bold text-[#000000]">Mobile Expense Submission</h4>
-                          <p className="text-gray-600 text-sm">Submit expenses on-the-go with receipt photo capture</p>
+                        <div className={language === 'ar' ? 'text-right' : ''}>
+                          <h4 className="font-bold text-[#000000]">
+                            {language === 'ar' ? 'تقديم النفقات عبر الهاتف المحمول' : 'Mobile Expense Submission'}
+                          </h4>
+                          <p className="text-gray-600 text-sm">
+                            {language === 'ar'
+                              ? 'تقديم النفقات أثناء التنقل مع التقاط صور الإيصالات'
+                              : 'Submit expenses on-the-go with receipt photo capture'
+                            }
+                          </p>
                         </div>
                       </div>
                     </div>
                     
                     <div className="bg-white p-4 rounded-lg shadow-sm">
-                      <div className="flex items-start">
-                        <div className="mr-3 mt-1">
+                      <div className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <div className={`mt-1 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                           <Check className="h-5 w-5 text-primary" />
                         </div>
-                        <div>
-                          <h4 className="font-bold text-[#000000]">Multi-level Approval Workflows</h4>
-                          <p className="text-gray-600 text-sm">Configurable approval paths based on amount, category, or department</p>
+                        <div className={language === 'ar' ? 'text-right' : ''}>
+                          <h4 className="font-bold text-[#000000]">
+                            {language === 'ar' ? 'سير عمل الموافقة متعدد المستويات' : 'Multi-level Approval Workflows'}
+                          </h4>
+                          <p className="text-gray-600 text-sm">
+                            {language === 'ar'
+                              ? 'مسارات موافقة قابلة للتكوين بناءً على المبلغ أو الفئة أو القسم'
+                              : 'Configurable approval paths based on amount, category, or department'
+                            }
+                          </p>
                         </div>
                       </div>
                     </div>
                     
                     <div className="bg-white p-4 rounded-lg shadow-sm">
-                      <div className="flex items-start">
-                        <div className="mr-3 mt-1">
+                      <div className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <div className={`mt-1 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                           <Check className="h-5 w-5 text-primary" />
                         </div>
-                        <div>
-                          <h4 className="font-bold text-[#000000]">Expense Policy Enforcement</h4>
-                          <p className="text-gray-600 text-sm">Automated validation against company expense policies</p>
+                        <div className={language === 'ar' ? 'text-right' : ''}>
+                          <h4 className="font-bold text-[#000000]">
+                            {language === 'ar' ? 'تطبيق سياسة النفقات' : 'Expense Policy Enforcement'}
+                          </h4>
+                          <p className="text-gray-600 text-sm">
+                            {language === 'ar'
+                              ? 'التحقق التلقائي من سياسات نفقات الشركة'
+                              : 'Automated validation against company expense policies'
+                            }
+                          </p>
                         </div>
                       </div>
                     </div>
                     
                     <div className="bg-white p-4 rounded-lg shadow-sm">
-                      <div className="flex items-start">
-                        <div className="mr-3 mt-1">
+                      <div className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <div className={`mt-1 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                           <Check className="h-5 w-5 text-primary" />
                         </div>
-                        <div>
-                          <h4 className="font-bold text-[#000000]">Expense Analytics</h4>
-                          <p className="text-gray-600 text-sm">Comprehensive reporting for budget tracking and cost analysis</p>
+                        <div className={language === 'ar' ? 'text-right' : ''}>
+                          <h4 className="font-bold text-[#000000]">
+                            {language === 'ar' ? 'تحليلات النفقات' : 'Expense Analytics'}
+                          </h4>
+                          <p className="text-gray-600 text-sm">
+                            {language === 'ar'
+                              ? 'تقارير شاملة لتتبع الميزانية وتحليل التكاليف'
+                              : 'Comprehensive reporting for budget tracking and cost analysis'
+                            }
+                          </p>
                         </div>
                       </div>
                     </div>
@@ -1090,42 +1194,72 @@ export default function HrmsManagement() {
               
               <div className="md:w-1/2">
                 <div className="bg-white p-8 rounded-xl shadow-md h-full">
-                  <h3 className="text-xl font-black text-[#000000] mb-4">Benefits of Integrated Expense Management</h3>
+                  <h3 className={`text-xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'فوائد إدارة النفقات المتكاملة' : 'Benefits of Integrated Expense Management'}
+                  </h3>
                   <ul className="space-y-4">
-                    <li className="flex items-start">
-                      <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <div className={`bg-primary/10 p-2 rounded-lg ${language === 'ar' ? 'ml-4' : 'mr-4'}`}>
                         <Clock className="h-5 w-5 text-primary" />
                       </div>
-                      <div>
-                        <h4 className="font-bold text-[#000000]">Time Savings</h4>
-                        <p className="text-gray-700">Reduce processing time by up to 75% with automated expense workflows</p>
+                      <div className={language === 'ar' ? 'text-right' : ''}>
+                        <h4 className="font-bold text-[#000000]">
+                          {language === 'ar' ? 'توفير الوقت' : 'Time Savings'}
+                        </h4>
+                        <p className="text-gray-700">
+                          {language === 'ar'
+                            ? 'تقليل وقت المعالجة بنسبة تصل إلى 75% مع سير عمل النفقات التلقائي'
+                            : 'Reduce processing time by up to 75% with automated expense workflows'
+                          }
+                        </p>
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <div className={`bg-primary/10 p-2 rounded-lg ${language === 'ar' ? 'ml-4' : 'mr-4'}`}>
                         <DollarSign className="h-5 w-5 text-primary" />
                       </div>
-                      <div>
-                        <h4 className="font-bold text-[#000000]">Cost Control</h4>
-                        <p className="text-gray-700">Better visibility into spending patterns helps identify cost-saving opportunities</p>
+                      <div className={language === 'ar' ? 'text-right' : ''}>
+                        <h4 className="font-bold text-[#000000]">
+                          {language === 'ar' ? 'التحكم في التكاليف' : 'Cost Control'}
+                        </h4>
+                        <p className="text-gray-700">
+                          {language === 'ar'
+                            ? 'رؤية أفضل لأنماط الإنفاق تساعد في تحديد فرص توفير التكاليف'
+                            : 'Better visibility into spending patterns helps identify cost-saving opportunities'
+                          }
+                        </p>
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <div className={`bg-primary/10 p-2 rounded-lg ${language === 'ar' ? 'ml-4' : 'mr-4'}`}>
                         <FileText className="h-5 w-5 text-primary" />
                       </div>
-                      <div>
-                        <h4 className="font-bold text-[#000000]">Compliance</h4>
-                        <p className="text-gray-700">Ensure adherence to company policies and tax regulations</p>
+                      <div className={language === 'ar' ? 'text-right' : ''}>
+                        <h4 className="font-bold text-[#000000]">
+                          {language === 'ar' ? 'الامتثال' : 'Compliance'}
+                        </h4>
+                        <p className="text-gray-700">
+                          {language === 'ar'
+                            ? 'ضمان الالتزام بسياسات الشركة والأنظمة الضريبية'
+                            : 'Ensure adherence to company policies and tax regulations'
+                          }
+                        </p>
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <div className="bg-primary/10 p-2 rounded-lg mr-4">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <div className={`bg-primary/10 p-2 rounded-lg ${language === 'ar' ? 'ml-4' : 'mr-4'}`}>
                         <Users className="h-5 w-5 text-primary" />
                       </div>
-                      <div>
-                        <h4 className="font-bold text-[#000000]">Employee Satisfaction</h4>
-                        <p className="text-gray-700">Faster reimbursements and transparent process improve employee experience</p>
+                      <div className={language === 'ar' ? 'text-right' : ''}>
+                        <h4 className="font-bold text-[#000000]">
+                          {language === 'ar' ? 'رضا الموظفين' : 'Employee Satisfaction'}
+                        </h4>
+                        <p className="text-gray-700">
+                          {language === 'ar'
+                            ? 'المبالغ المستردة الأسرع والعملية الشفافة تحسن تجربة الموظفين'
+                            : 'Faster reimbursements and transparent process improve employee experience'
+                          }
+                        </p>
                       </div>
                     </li>
                   </ul>
