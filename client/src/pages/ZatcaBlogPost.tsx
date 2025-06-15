@@ -27,7 +27,7 @@ import {
 } from "@/components/ui/popover";
 import PatternBackground from "@/assets/svg/PatternBackground";
 import ZatcaComplianceChart from "@/assets/svg/ZatcaComplianceChart";
-import ZatcaBlogBanner from "@/assets/svg/ZatcaBlogBanner";
+import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
 
 export default function ZatcaBlogPost() {
   const [copied, setCopied] = useState(false);

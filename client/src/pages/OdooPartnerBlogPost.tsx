@@ -27,7 +27,7 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import PatternBackground from "@/assets/svg/PatternBackground";
-import OdooPartnerBlogBanner from "@/assets/svg/OdooPartnerBlogBanner";
+import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
 
 export default function OdooPartnerBlogPost() {
   const [copied, setCopied] = useState(false);
