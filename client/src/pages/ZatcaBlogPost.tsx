@@ -27,7 +27,7 @@ import {
 } from "@/components/ui/popover";
 import PatternBackground from "@/assets/svg/PatternBackground";
 import ZatcaComplianceChart from "@/assets/svg/ZatcaComplianceChart";
-import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
+import ZatcaBlogBanner from "@/assets/svg/ZatcaBlogBanner";
 
 export default function ZatcaBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -102,11 +102,7 @@ export default function ZatcaBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <AccuratesBlogBanner 
-              className="w-full" 
-              title="ZATCA Compliance with Odoo ERP"
-              subtitle="Complete guide to Saudi Arabian e-invoicing requirements"
-            />
+            <ZatcaBlogBanner className="w-full" />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">

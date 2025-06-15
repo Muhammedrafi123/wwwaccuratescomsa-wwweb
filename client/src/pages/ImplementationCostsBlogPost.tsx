@@ -113,11 +113,7 @@ export default function ImplementationCostsBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <AccuratesBlogBanner 
-              className="w-full" 
-              title="Comprehensive Breakdown of Odoo ERP Implementation Costs"
-              subtitle="Understanding investment requirements for successful deployment"
-            />
+            <ImplementationCostsBlogBanner className="w-full" />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">

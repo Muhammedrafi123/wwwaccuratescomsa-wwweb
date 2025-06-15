@@ -27,7 +27,7 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import PatternBackground from "@/assets/svg/PatternBackground";
-import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
+import OdooPartnerBlogBanner from "@/assets/svg/OdooPartnerBlogBanner";
 
 export default function OdooPartnerBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -102,11 +102,7 @@ export default function OdooPartnerBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <AccuratesBlogBanner 
-              className="w-full" 
-              title="How to Choose the Right Odoo Partner in Saudi Arabia"
-              subtitle="Essential guide to selecting certified implementation experts"
-            />
+            <OdooPartnerBlogBanner className="w-full" />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
