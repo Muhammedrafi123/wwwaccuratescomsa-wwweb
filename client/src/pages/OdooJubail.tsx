@@ -25,10 +25,16 @@ export default function OdooJubail() {
   const consultationServices = [
     {
       id: 1,
-      title: "Industrial ERP Assessment",
-      description: "Comprehensive analysis of your Jubail industrial business to identify optimization opportunities with Odoo ERP.",
+      title: language === 'ar' ? "تقييم تخطيط موارد المؤسسات الصناعية" : "Industrial ERP Assessment",
+      description: language === 'ar' 
+        ? "تحليل شامل لأعمالك الصناعية في الجبيل لتحديد فرص التحسين باستخدام أودو ERP."
+        : "Comprehensive analysis of your Jubail industrial business to identify optimization opportunities with Odoo ERP.",
       icon: <Factory className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "تقييم العمليات الصناعية",
+        "تقييم الامتثال التنظيمي",
+        "توصيات تعزيز الكفاءة"
+      ] : [
         "Industrial process evaluation",
         "Regulatory compliance assessment",
         "Efficiency enhancement recommendations"
@@ -36,10 +42,16 @@ export default function OdooJubail() {
     },
     {
       id: 2,
-      title: "Chemical Industry Solutions",
-      description: "Specialized Odoo configurations for Jubail's chemical and petrochemical manufacturers.",
+      title: language === 'ar' ? "حلول الصناعات الكيميائية" : "Chemical Industry Solutions",
+      description: language === 'ar'
+        ? "تكوينات أودو المتخصصة لمصنعي المواد الكيميائية والبتروكيماويات في الجبيل."
+        : "Specialized Odoo configurations for Jubail's chemical and petrochemical manufacturers.",
       icon: <Beaker className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "إدارة الإنتاج المتقطع",
+        "تتبع المخزون الكيميائي",
+        "عمليات مراقبة الجودة"
+      ] : [
         "Batch production management",
         "Chemical inventory tracking",
         "Quality control processes"
@@ -47,10 +59,16 @@ export default function OdooJubail() {
     },
     {
       id: 3,
-      title: "Safety & Compliance Integration",
-      description: "Implement Odoo solutions that maintain the high safety and compliance standards required in Jubail Industrial City.",
+      title: language === 'ar' ? "تكامل السلامة والامتثال" : "Safety & Compliance Integration",
+      description: language === 'ar'
+        ? "تطبيق حلول أودو التي تحافظ على معايير السلامة والامتثال العالية المطلوبة في مدينة الجبيل الصناعية."
+        : "Implement Odoo solutions that maintain the high safety and compliance standards required in Jubail Industrial City.",
       icon: <HardHat className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "توثيق إجراءات السلامة",
+        "تتبع الامتثال والتقارير",
+        "سير عمل إدارة الحوادث"
+      ] : [
         "Safety procedure documentation",
         "Compliance tracking and reporting",
         "Incident management workflows"
@@ -58,10 +76,16 @@ export default function OdooJubail() {
     },
     {
       id: 4,
-      title: "Industrial Project Management",
-      description: "Tailored Odoo Project implementation for complex industrial and engineering projects in Jubail.",
+      title: language === 'ar' ? "إدارة المشاريع الصناعية" : "Industrial Project Management",
+      description: language === 'ar'
+        ? "تطبيق أودو مخصص للمشاريع الصناعية والهندسية المعقدة في الجبيل."
+        : "Tailored Odoo Project implementation for complex industrial and engineering projects in Jubail.",
       icon: <Briefcase className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "جدولة المشاريع الصناعية",
+        "تخصيص الموارد للفرق المتخصصة",
+        "تتبع التقدم للمشاريع المعقدة"
+      ] : [
         "Industrial project scheduling",
         "Resource allocation for specialized teams",
         "Progress tracking for complex projects"
@@ -71,46 +95,62 @@ export default function OdooJubail() {
   
   const benefits = [
     {
-      title: "Industrial Expertise",
-      description: "Our consultants have specialized knowledge of Jubail's industrial ecosystem and requirements.",
+      title: language === 'ar' ? "الخبرة الصناعية" : "Industrial Expertise",
+      description: language === 'ar'
+        ? "يتمتع مستشارونا بمعرفة متخصصة بالنظام البيئي الصناعي ومتطلبات الجبيل."
+        : "Our consultants have specialized knowledge of Jubail's industrial ecosystem and requirements.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
-      title: "Regulatory Compliance",
-      description: "Solutions that adhere to Royal Commission for Jubail regulations and HSSE standards.",
+      title: language === 'ar' ? "الامتثال التنظيمي" : "Regulatory Compliance",
+      description: language === 'ar'
+        ? "حلول تلتزم بلوائح الهيئة الملكية للجبيل ومعايير الصحة والسلامة والبيئة."
+        : "Solutions that adhere to Royal Commission for Jubail regulations and HSSE standards.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
-      title: "Integration Capabilities",
-      description: "Seamless integration with specialized industrial systems common in Jubail's manufacturing sector.",
+      title: language === 'ar' ? "قدرات التكامل" : "Integration Capabilities",
+      description: language === 'ar'
+        ? "تكامل سلس مع الأنظمة الصناعية المتخصصة الشائعة في قطاع التصنيع بالجبيل."
+        : "Seamless integration with specialized industrial systems common in Jubail's manufacturing sector.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
-      title: "Industrial City Experience",
-      description: "Proven track record implementing ERP systems within Jubail Industrial City's unique infrastructure.",
+      title: language === 'ar' ? "خبرة المدينة الصناعية" : "Industrial City Experience",
+      description: language === 'ar'
+        ? "سجل حافل في تطبيق أنظمة تخطيط موارد المؤسسات ضمن البنية التحتية الفريدة لمدينة الجبيل الصناعية."
+        : "Proven track record implementing ERP systems within Jubail Industrial City's unique infrastructure.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     }
   ];
   
   const industries = [
     {
-      name: "Petrochemicals",
-      description: "Optimize production, quality control, and compliance for petrochemical operations in Jubail Industrial City.",
+      name: language === 'ar' ? "البتروكيماويات" : "Petrochemicals",
+      description: language === 'ar'
+        ? "تحسين الإنتاج ومراقبة الجودة والامتثال لعمليات البتروكيماويات في مدينة الجبيل الصناعية."
+        : "Optimize production, quality control, and compliance for petrochemical operations in Jubail Industrial City.",
       icon: <Beaker className="h-6 w-6 text-primary" />
     },
     {
-      name: "Manufacturing",
-      description: "Streamline operations for metal fabrication, machinery, and industrial equipment manufacturers in Jubail.",
+      name: language === 'ar' ? "التصنيع" : "Manufacturing",
+      description: language === 'ar'
+        ? "تبسيط العمليات لمصنعي تصنيع المعادن والآلات والمعدات الصناعية في الجبيل."
+        : "Streamline operations for metal fabrication, machinery, and industrial equipment manufacturers in Jubail.",
       icon: <Factory className="h-6 w-6 text-primary" />
     },
     {
-      name: "Industrial Services",
-      description: "Enhance service delivery for maintenance, engineering, and technical service providers in Jubail.",
+      name: language === 'ar' ? "الخدمات الصناعية" : "Industrial Services",
+      description: language === 'ar'
+        ? "تعزيز تقديم الخدمات لمقدمي خدمات الصيانة والهندسة والخدمات التقنية في الجبيل."
+        : "Enhance service delivery for maintenance, engineering, and technical service providers in Jubail.",
       icon: <Sparkles className="h-6 w-6 text-primary" />
     },
     {
-      name: "Engineering & Construction",
-      description: "Optimize project management and resource allocation for Jubail's engineering and construction companies.",
+      name: language === 'ar' ? "الهندسة والإنشاءات" : "Engineering & Construction",
+      description: language === 'ar'
+        ? "تحسين إدارة المشاريع وتخصيص الموارد لشركات الهندسة والإنشاءات في الجبيل."
+        : "Optimize project management and resource allocation for Jubail's engineering and construction companies.",
       icon: <Building2 className="h-6 w-6 text-primary" />
     }
   ];
@@ -118,22 +158,22 @@ export default function OdooJubail() {
   const statistics = [
     {
       value: "100+",
-      label: "Odoo Implementations",
+      label: language === 'ar' ? "تطبيقات أودو" : "Odoo Implementations",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
       value: "12+",
-      label: "Years as Odoo Partner",
+      label: language === 'ar' ? "سنوات كشريك أودو" : "Years as Odoo Partner",
       icon: <Calendar className="h-6 w-6 text-primary" />
     },
     {
       value: "100+",
-      label: "Happy Clients",
+      label: language === 'ar' ? "عملاء راضون" : "Happy Clients",
       icon: <Users className="h-6 w-6 text-primary" />
     },
     {
       value: "15+",
-      label: "Certified Odoo Experts",
+      label: language === 'ar' ? "خبراء أودو معتمدون" : "Certified Odoo Experts",
       icon: <ShieldCheck className="h-6 w-6 text-primary" />
     }
   ];
@@ -150,24 +190,44 @@ export default function OdooJubail() {
   
   const faqs = [
     {
-      question: "How is your Odoo consultation approach specialized for Jubail industrial businesses?",
-      answer: "Our approach for Jubail industrial businesses is specifically tailored to address the unique challenges of operating within one of the world's largest industrial cities. Our consultants have extensive experience working with petrochemical, manufacturing, and industrial service companies within the Jubail Industrial City ecosystem. We understand the strict regulatory requirements imposed by the Royal Commission for Jubail and ensure that all Odoo implementations comply with these standards. Our consultation process includes specialized assessments for industrial safety protocols, hazardous material handling processes, and the complex supply chain requirements unique to Jubail's industrial landscape."
+      question: language === 'ar' 
+        ? "كيف يتخصص نهج استشارات أودو لديكم للشركات الصناعية في الجبيل؟"
+        : "How is your Odoo consultation approach specialized for Jubail industrial businesses?",
+      answer: language === 'ar'
+        ? "نهجنا للشركات الصناعية في الجبيل مصمم خصيصاً لمعالجة التحديات الفريدة للعمل ضمن إحدى أكبر المدن الصناعية في العالم. يتمتع مستشارونا بخبرة واسعة في العمل مع شركات البتروكيماويات والتصنيع والخدمات الصناعية ضمن نظام مدينة الجبيل الصناعية. نحن نفهم المتطلبات التنظيمية الصارمة المفروضة من قبل الهيئة الملكية للجبيل ونضمن أن جميع تطبيقات أودو تتوافق مع هذه المعايير. تتضمن عملية الاستشارة لدينا تقييمات متخصصة لبروتوكولات السلامة الصناعية وعمليات التعامل مع المواد الخطرة ومتطلبات سلسلة التوريد المعقدة الفريدة للمشهد الصناعي في الجبيل."
+        : "Our approach for Jubail industrial businesses is specifically tailored to address the unique challenges of operating within one of the world's largest industrial cities. Our consultants have extensive experience working with petrochemical, manufacturing, and industrial service companies within the Jubail Industrial City ecosystem. We understand the strict regulatory requirements imposed by the Royal Commission for Jubail and ensure that all Odoo implementations comply with these standards. Our consultation process includes specialized assessments for industrial safety protocols, hazardous material handling processes, and the complex supply chain requirements unique to Jubail's industrial landscape."
     },
     {
-      question: "Can Odoo handle the compliance requirements for petrochemical companies in Jubail?",
-      answer: "Yes, our Odoo implementations for Jubail's petrochemical sector include robust compliance management features. We configure Odoo to maintain detailed records required for regulatory reporting, implement quality management systems that align with industry standards like ISO 9001 and ISO 14001, and create dashboards for monitoring compliance status in real-time. Our team has experience integrating Odoo with specialized industrial compliance tools used in the Jubail petrochemical sector. We can also implement workflows for managing SABIC and Royal Commission compliance requirements, ensuring your Odoo system supports your regulatory obligations in the petrochemical industry."
+      question: language === 'ar'
+        ? "هل يمكن لأودو التعامل مع متطلبات الامتثال لشركات البتروكيماويات في الجبيل؟"
+        : "Can Odoo handle the compliance requirements for petrochemical companies in Jubail?",
+      answer: language === 'ar'
+        ? "نعم، تتضمن تطبيقات أودو لدينا لقطاع البتروكيماويات في الجبيل ميزات إدارة امتثال قوية. نقوم بتكوين أودو للاحتفاظ بسجلات مفصلة مطلوبة للتقارير التنظيمية، وتطبيق أنظمة إدارة الجودة التي تتماشى مع معايير الصناعة مثل ISO 9001 و ISO 14001، وإنشاء لوحات معلومات لمراقبة حالة الامتثال في الوقت الفعلي. يتمتع فريقنا بخبرة في دمج أودو مع أدوات الامتثال الصناعية المتخصصة المستخدمة في قطاع البتروكيماويات في الجبيل. يمكننا أيضاً تطبيق سير عمل لإدارة متطلبات الامتثال لسابك والهيئة الملكية، مما يضمن أن نظام أودو الخاص بك يدعم التزاماتك التنظيمية في صناعة البتروكيماويات."
+        : "Yes, our Odoo implementations for Jubail's petrochemical sector include robust compliance management features. We configure Odoo to maintain detailed records required for regulatory reporting, implement quality management systems that align with industry standards like ISO 9001 and ISO 14001, and create dashboards for monitoring compliance status in real-time. Our team has experience integrating Odoo with specialized industrial compliance tools used in the Jubail petrochemical sector. We can also implement workflows for managing SABIC and Royal Commission compliance requirements, ensuring your Odoo system supports your regulatory obligations in the petrochemical industry."
     },
     {
-      question: "How does your team handle the implementation of Odoo in industrial environments with heightened security concerns?",
-      answer: "For Jubail's industrial clients with stringent security requirements, we implement a multi-layered approach. First, we conduct a comprehensive security assessment specific to your industrial environment. We then configure Odoo with advanced security protocols including role-based access controls, data encryption, and secure API integrations. For clients in Jubail Industrial City, we design implementations that can operate on segregated networks when required and comply with the cybersecurity standards mandated for critical industrial infrastructure. Our team includes consultants with industrial cybersecurity expertise who ensure that your Odoo implementation maintains the highest security standards without compromising functionality."
+      question: language === 'ar'
+        ? "كيف يتعامل فريقكم مع تطبيق أودو في البيئات الصناعية ذات مخاوف الأمان المتزايدة؟"
+        : "How does your team handle the implementation of Odoo in industrial environments with heightened security concerns?",
+      answer: language === 'ar'
+        ? "بالنسبة لعملاء الجبيل الصناعيين ذوي متطلبات الأمان الصارمة، ننفذ نهجاً متعدد الطبقات. أولاً، نجري تقييماً أمنياً شاملاً خاصاً ببيئتك الصناعية. ثم نقوم بتكوين أودو مع بروتوكولات أمنية متقدمة تشمل ضوابط الوصول القائمة على الأدوار وتشفير البيانات وتكامل واجهات برمجة التطبيقات الآمنة. بالنسبة للعملاء في مدينة الجبيل الصناعية، نصمم تطبيقات يمكنها العمل على شبكات منفصلة عند الحاجة وتتوافق مع معايير الأمن السيبراني المطلوبة للبنية التحتية الصناعية الحرجة. يضم فريقنا مستشارين ذوي خبرة في الأمن السيبراني الصناعي الذين يضمنون أن تطبيق أودو الخاص بك يحافظ على أعلى معايير الأمان دون المساس بالوظائف."
+        : "For Jubail's industrial clients with stringent security requirements, we implement a multi-layered approach. First, we conduct a comprehensive security assessment specific to your industrial environment. We then configure Odoo with advanced security protocols including role-based access controls, data encryption, and secure API integrations. For clients in Jubail Industrial City, we design implementations that can operate on segregated networks when required and comply with the cybersecurity standards mandated for critical industrial infrastructure. Our team includes consultants with industrial cybersecurity expertise who ensure that your Odoo implementation maintains the highest security standards without compromising functionality."
     },
     {
-      question: "Can you integrate Odoo with specialized industrial systems common in Jubail factories?",
-      answer: "Absolutely. We have extensive experience integrating Odoo with industrial systems prevalent in Jubail's manufacturing sector. This includes SCADA systems, DCS (Distributed Control Systems), laboratory information management systems (LIMS), and specialized equipment with proprietary interfaces. Our team has developed custom API connectors for many industrial systems used in Jubail Industrial City. We ensure seamless data flow between your production equipment, quality control systems, and your Odoo ERP, providing a unified information ecosystem. Our integration approach focuses on real-time data synchronization, allowing for informed decision-making across your industrial operations."
+      question: language === 'ar'
+        ? "هل يمكنكم دمج أودو مع الأنظمة الصناعية المتخصصة الشائعة في مصانع الجبيل؟"
+        : "Can you integrate Odoo with specialized industrial systems common in Jubail factories?",
+      answer: language === 'ar'
+        ? "بالتأكيد. لدينا خبرة واسعة في دمج أودو مع الأنظمة الصناعية السائدة في قطاع التصنيع في الجبيل. يشمل ذلك أنظمة SCADA وأنظمة التحكم الموزعة (DCS) وأنظمة إدارة معلومات المختبرات (LIMS) والمعدات المتخصصة ذات الواجهات الملكية. طور فريقنا موصلات API مخصصة للعديد من الأنظمة الصناعية المستخدمة في مدينة الجبيل الصناعية. نضمن تدفق البيانات السلس بين معدات الإنتاج وأنظمة مراقبة الجودة وتخطيط موارد المؤسسات أودو، مما يوفر نظاماً بيئياً معلوماتياً موحداً. يركز نهج التكامل لدينا على مزامنة البيانات في الوقت الفعلي، مما يسمح باتخاذ قرارات مدروسة عبر عملياتك الصناعية."
+        : "Absolutely. We have extensive experience integrating Odoo with industrial systems prevalent in Jubail's manufacturing sector. This includes SCADA systems, DCS (Distributed Control Systems), laboratory information management systems (LIMS), and specialized equipment with proprietary interfaces. Our team has developed custom API connectors for many industrial systems used in Jubail Industrial City. We ensure seamless data flow between your production equipment, quality control systems, and your Odoo ERP, providing a unified information ecosystem. Our integration approach focuses on real-time data synchronization, allowing for informed decision-making across your industrial operations."
     },
     {
-      question: "Do you offer specialized training for industrial staff in Jubail?",
-      answer: "Yes, we provide tailored training programs specifically designed for industrial workforce needs in Jubail. Our training approach recognizes the unique characteristics of industrial shift work, safety protocols, and technical backgrounds. We offer specialized sessions for production teams, maintenance staff, quality control personnel, and management. All training materials can be customized to incorporate your specific industrial processes and terminology. We provide multi-language training options, including Arabic and English, and can conduct sessions on-site in Jubail Industrial City, minimizing disruption to your operations. We also develop custom training materials that align with industrial standard operating procedures."
+      question: language === 'ar'
+        ? "هل تقدمون تدريبا متخصصا للموظفين الصناعيين في الجبيل؟"
+        : "Do you offer specialized training for industrial staff in Jubail?",
+      answer: language === 'ar'
+        ? "نعم، نقدم برامج تدريب مخصصة مصممة خصيصاً لاحتياجات القوى العاملة الصناعية في الجبيل. يدرك نهج التدريب لدينا الخصائص الفريدة للعمل الصناعي بنظام الورديات وبروتوكولات السلامة والخلفيات التقنية. نقدم جلسات متخصصة لفرق الإنتاج وموظفي الصيانة وموظفي مراقبة الجودة والإدارة. يمكن تخصيص جميع مواد التدريب لتشمل عملياتك الصناعية المحددة والمصطلحات الخاصة بك. نقدم خيارات تدريب متعددة اللغات، بما في ذلك العربية والإنجليزية، ويمكننا إجراء جلسات في الموقع في مدينة الجبيل الصناعية، مما يقلل من تعطيل عملياتك. كما نطور مواد تدريبية مخصصة تتماشى مع إجراءات التشغيل المعيارية الصناعية."
+        : "Yes, we provide tailored training programs specifically designed for industrial workforce needs in Jubail. Our training approach recognizes the unique characteristics of industrial shift work, safety protocols, and technical backgrounds. We offer specialized sessions for production teams, maintenance staff, quality control personnel, and management. All training materials can be customized to incorporate your specific industrial processes and terminology. We provide multi-language training options, including Arabic and English, and can conduct sessions on-site in Jubail Industrial City, minimizing disruption to your operations. We also develop custom training materials that align with industrial standard operating procedures."
     }
   ];
 
@@ -246,24 +306,36 @@ export default function OdooJubail() {
 
         {/* Benefits Section */}
         <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Why Choose Our Odoo Consultation in Jubail</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                We deliver specialized Odoo consultation services tailored to the unique industrial environment of Jubail.
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-center' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "لماذا تختار استشارات أودو لدينا في الجبيل"
+                  : "Why Choose Our Odoo Consultation in Jubail"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "نقدم خدمات استشارات أودو المتخصصة المصممة خصيصاً للبيئة الصناعية الفريدة للجبيل."
+                  : "We deliver specialized Odoo consultation services tailored to the unique industrial environment of Jubail."
+                }
               </p>
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {benefits.map((benefit, index) => (
-                <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100">
-                  <div className="flex items-center gap-4 mb-4">
+                <div key={index} className={`bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100`}>
+                  <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <div className="bg-primary/10 rounded-full p-2">
                       {benefit.icon}
                     </div>
-                    <h3 className="font-bold text-xl text-[#000000]">{benefit.title}</h3>
+                    <h3 className={`font-bold text-xl text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                      {benefit.title}
+                    </h3>
                   </div>
-                  <p className="text-gray-700 text-lg">{benefit.description}</p>
+                  <p className={`text-gray-700 text-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                    {benefit.description}
+                  </p>
                 </div>
               ))}
             </div>
