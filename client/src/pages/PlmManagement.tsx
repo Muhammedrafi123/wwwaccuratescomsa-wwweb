@@ -22,28 +22,39 @@ import {
 } from "lucide-react";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function PlmManagement() {
+  const { language } = useLanguage();
+  
   // Define key features of Odoo PLM
   const endToEndCoverage = [
     {
-      title: "Concept Development",
-      description: "Capture ideas, design and requirements in a central repository",
+      title: language === 'ar' ? "تطوير المفهوم" : "Concept Development",
+      description: language === 'ar' 
+        ? "التقاط الأفكار والتصميم والمتطلبات في مستودع مركزي"
+        : "Capture ideas, design and requirements in a central repository",
       icon: <PenTool className="h-5 w-5" />
     },
     {
-      title: "Manufacturing",
-      description: "Translate designs into detailed manufacturing plans",
+      title: language === 'ar' ? "التصنيع" : "Manufacturing",
+      description: language === 'ar'
+        ? "ترجمة التصاميم إلى خطط تصنيع مفصلة"
+        : "Translate designs into detailed manufacturing plans",
       icon: <Settings className="h-5 w-5" />
     },
     {
-      title: "Marketing & Launch",
-      description: "Create promotional materials and go-to-market strategies",
+      title: language === 'ar' ? "التسويق والإطلاق" : "Marketing & Launch",
+      description: language === 'ar'
+        ? "إنشاء مواد ترويجية واستراتيجيات دخول السوق"
+        : "Create promotional materials and go-to-market strategies",
       icon: <Tag className="h-5 w-5" />
     },
     {
-      title: "Post-Launch Maintenance",
-      description: "Manage updates, issues and product improvements",
+      title: language === 'ar' ? "الصيانة بعد الإطلاق" : "Post-Launch Maintenance",
+      description: language === 'ar'
+        ? "إدارة التحديثات والمشاكل وتحسينات المنتج"
+        : "Manage updates, issues and product improvements",
       icon: <RefreshCw className="h-5 w-5" />
     }
   ];
@@ -51,9 +62,16 @@ export default function PlmManagement() {
   // Define key features
   const keyFeatures = [
     {
-      title: "PLM Dashboard & Overview",
-      description: "Centralized view of all product lifecycle data and activities",
-      details: [
+      title: language === 'ar' ? "لوحة معلومات إدارة دورة حياة المنتج ونظرة عامة" : "PLM Dashboard & Overview",
+      description: language === 'ar' 
+        ? "عرض مركزي لجميع بيانات وأنشطة دورة حياة المنتج"
+        : "Centralized view of all product lifecycle data and activities",
+      details: language === 'ar' ? [
+        "لوحة معلومات بديهية لإدارة التغييرات الهندسية",
+        "تتبع مرئي للحالة لمراحل تطوير المنتج",
+        "عروض قابلة للتخصيص لأصحاب المصلحة المختلفين",
+        "مقاييس المنتج في الوقت الفعلي وإحصائيات التطوير"
+      ] : [
         "Intuitive dashboard for engineering change management",
         "Visual status tracking for product development phases",
         "Customizable views for different stakeholders",
@@ -61,9 +79,17 @@ export default function PlmManagement() {
       ]
     },
     {
-      title: "Bill of Materials (BOM) Management",
-      description: "Comprehensive management of product structures and components",
-      details: [
+      title: language === 'ar' ? "إدارة قائمة المواد (BOM)" : "Bill of Materials (BOM) Management",
+      description: language === 'ar'
+        ? "إدارة شاملة لهياكل المنتجات والمكونات"
+        : "Comprehensive management of product structures and components",
+      details: language === 'ar' ? [
+        "إنشاء وتصور هيكل قائمة المواد متعدد المستويات",
+        "التحكم في الإصدار لقوائم المواد والمكونات",
+        "موافقة سهلة على دورة حياة قائمة المواد حسب الدور",
+        "قدرات التحديثات الجماعية والاستيراد",
+        "تحليل المخزون والتكاليف المتكامل"
+      ] : [
         "Multi-level BOM structure creation and visualization",
         "Version control of BOMs and components",
         "Easy approval BOM lifecycle by role",
@@ -72,9 +98,17 @@ export default function PlmManagement() {
       ]
     },
     {
-      title: "Engineering Change Orders (ECOs)",
-      description: "Streamlined change management processes and approvals",
-      details: [
+      title: language === 'ar' ? "أوامر التغيير الهندسي (ECOs)" : "Engineering Change Orders (ECOs)",
+      description: language === 'ar'
+        ? "عمليات وموافقات إدارة التغيير المبسطة"
+        : "Streamlined change management processes and approvals",
+      details: language === 'ar' ? [
+        "سير عمل موافقة مخصصة لأوامر التغيير الهندسي",
+        "التحكم في المراجعة وإدارة الإصدارات",
+        "مرفقات الوثائق لتغييرات التصميم",
+        "تحليل التأثير للتعديلات المقترحة",
+        "الإشعارات التلقائية وتعيين المهام"
+      ] : [
         "Custom approval ECO workflows",
         "Revision control and version management",
         "Document attachments for design changes",
@@ -83,9 +117,16 @@ export default function PlmManagement() {
       ]
     },
     {
-      title: "Product Catalog Integration",
-      description: "Unified product information management across all systems",
-      details: [
+      title: language === 'ar' ? "تكامل كتالوج المنتجات" : "Product Catalog Integration",
+      description: language === 'ar'
+        ? "إدارة موحدة لمعلومات المنتج عبر جميع الأنظمة"
+        : "Unified product information management across all systems",
+      details: language === 'ar' ? [
+        "سهولة تنظيم خصائص المنتج المتاحة",
+        "إنشاء ووصول سريع للأجزاء والتجميعات",
+        "عروض قابلة للتكوين لمعلومات المنتج",
+        "التكامل مع المخزون والمبيعات"
+      ] : [
         "Easy to organize available product attributes",
         "Quick creation and access for parts and assemblies",
         "Configurable views of product information",
@@ -93,9 +134,16 @@ export default function PlmManagement() {
       ]
     },
     {
-      title: "Work Centers Configuration",
-      description: "Define and manage production resources and capabilities",
-      details: [
+      title: language === 'ar' ? "تكوين مراكز العمل" : "Work Centers Configuration",
+      description: language === 'ar'
+        ? "تحديد وإدارة موارد الإنتاج والقدرات"
+        : "Define and manage production resources and capabilities",
+      details: language === 'ar' ? [
+        "تحديد العمليات التصنيعية المتخصصة",
+        "إنشاء مسار الإنتاج التلقائي",
+        "تخطيط تحميل الموارد وتتبع السعة",
+        "مقاييس مراقبة الأداء"
+      ] : [
         "Define specialized manufacturing operations",
         "Automated production routing creation",
         "Resource load planning and capacity tracking",
@@ -107,18 +155,24 @@ export default function PlmManagement() {
   // Define business benefits
   const businessBenefits = [
     {
-      title: "Digitize your product workflows",
-      description: "Transform manual processes into efficient digital workflows",
+      title: language === 'ar' ? "رقمنة سير عمل منتجاتك" : "Digitize your product workflows",
+      description: language === 'ar'
+        ? "تحويل العمليات اليدوية إلى سير عمل رقمي فعال"
+        : "Transform manual processes into efficient digital workflows",
       icon: <Monitor className="h-8 w-8 text-white" />
     },
     {
-      title: "Improve engineering-to-production collaboration",
-      description: "Break down silos between design and manufacturing teams",
+      title: language === 'ar' ? "تحسين التعاون بين الهندسة والإنتاج" : "Improve engineering-to-production collaboration",
+      description: language === 'ar'
+        ? "كسر الحواجز بين فرق التصميم والتصنيع"
+        : "Break down silos between design and manufacturing teams",
       icon: <Workflow className="h-8 w-8 text-white" />
     },
     {
-      title: "Stay audit-ready and reduce risks",
-      description: "Maintain compliance with documented change histories",
+      title: language === 'ar' ? "البقاء جاهزاً للمراجعة وتقليل المخاطر" : "Stay audit-ready and reduce risks",
+      description: language === 'ar'
+        ? "الحفاظ على الامتثال مع تواريخ التغيير الموثقة"
+        : "Maintain compliance with documented change histories",
       icon: <CheckCircle className="h-8 w-8 text-white" />
     }
   ];
@@ -144,29 +198,42 @@ export default function PlmManagement() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4 py-16 md:py-24">
-            <div className="flex flex-col md:flex-row md:items-center">
-              <div className="md:w-1/2 mb-10 md:mb-0">
-                <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                  CERTIFIED ODOO SILVER PARTNER
+            <div className={`flex flex-col md:flex-row md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+              <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
+                <span className={`bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
                 </span>
-                <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                  Odoo Product Lifecycle Management
+                <h1 className={`text-4xl md:text-5xl font-black mb-4 tracking-tight ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'إدارة دورة حياة المنتج أودو' : 'Odoo Product Lifecycle Management'}
                 </h1>
-                <p className="text-xl mb-6 font-medium text-teal-50">
-                  Accelerate Innovation with Collaborative, Agile Product Management
+                <p className={`text-xl mb-6 font-medium text-teal-50 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' 
+                    ? 'تسريع الابتكار بإدارة منتجات تعاونية ومرنة'
+                    : 'Accelerate Innovation with Collaborative, Agile Product Management'
+                  }
                 </p>
-                <p className="text-lg mb-6 max-w-xl">
-                  Streamline your product development journey from concept to launch with our integrated PLM solution. Enhance collaboration between design, engineering, and manufacturing teams while ensuring product quality and compliance.
+                <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تبسيط رحلة تطوير منتجاتك من المفهوم إلى الإطلاق مع حل إدارة دورة حياة المنتج المتكامل. تعزيز التعاون بين فرق التصميم والهندسة والتصنيع مع ضمان جودة المنتج والامتثال.'
+                    : 'Streamline your product development journey from concept to launch with our integrated PLM solution. Enhance collaboration between design, engineering, and manufacturing teams while ensuring product quality and compliance.'
+                  }
                 </p>
               </div>
               <div className="md:w-1/2 flex justify-center">
                 <div className="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 max-w-md">
-                  <h3 className="text-xl font-bold mb-3">Transform Your Product Development</h3>
-                  <p className="mb-6">
-                    Odoo PLM helps you centralize product data, streamline workflows, and improve collaboration across departments. Reduce time-to-market while maintaining quality and reducing errors.
+                  <h3 className={`text-xl font-bold mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'حول تطوير منتجاتك' : 'Transform Your Product Development'}
+                  </h3>
+                  <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'يساعدك أودو إدارة دورة حياة المنتج على مركزة بيانات المنتج وتبسيط سير العمل وتحسين التعاون عبر الأقسام. قلل الوقت اللازم للوصول إلى السوق مع الحفاظ على الجودة وتقليل الأخطاء.'
+                      : 'Odoo PLM helps you centralize product data, streamline workflows, and improve collaboration across departments. Reduce time-to-market while maintaining quality and reducing errors.'
+                    }
                   </p>
                   <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
-                    <Link href="/contact">Request Demo</Link>
+                    <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                      {language === 'ar' ? 'طلب عرض توضيحي' : 'Request Demo'}
+                    </Link>
                   </Button>
                 </div>
               </div>
