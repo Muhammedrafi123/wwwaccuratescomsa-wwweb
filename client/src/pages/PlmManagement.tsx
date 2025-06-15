@@ -244,11 +244,11 @@ export default function PlmManagement() {
         {/* End-to-End Coverage Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              End-to-End Product Lifecycle Coverage
+            <h2 className={`text-3xl font-black text-center text-[#000000] mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              {language === 'ar' ? 'تغطية شاملة لدورة حياة المنتج' : 'End-to-End Product Lifecycle Coverage'}
             </h2>
             
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div className={`grid grid-cols-2 md:grid-cols-4 gap-8 ${language === 'ar' ? 'rtl' : ''}`}>
               {endToEndCoverage.map((item, index) => (
                 <div key={index} className="bg-gray-50 p-6 rounded-xl">
                   <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -256,8 +256,12 @@ export default function PlmManagement() {
                       {item.icon}
                     </div>
                   </div>
-                  <h3 className="font-black text-[#000000] text-lg text-center mb-2">{item.title}</h3>
-                  <p className="text-gray-600 text-sm text-center">{item.description}</p>
+                  <h3 className={`font-black text-[#000000] text-lg text-center mb-2 ${language === 'ar' ? 'text-right' : 'text-center'}`}>
+                    {item.title}
+                  </h3>
+                  <p className={`text-gray-600 text-sm ${language === 'ar' ? 'text-right' : 'text-center'}`}>
+                    {item.description}
+                  </p>
                 </div>
               ))}
             </div>
@@ -267,13 +271,13 @@ export default function PlmManagement() {
         {/* Key Features Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Key Features of Odoo PLM
+            <h2 className={`text-3xl font-black text-center text-[#000000] mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              {language === 'ar' ? 'الميزات الرئيسية لإدارة دورة حياة المنتج أودو' : 'Key Features of Odoo PLM'}
             </h2>
             
             {keyFeatures.map((feature, index) => (
               <div key={index} className="mb-16 last:mb-0">
-                <div className="flex flex-col md:flex-row gap-8 items-start">
+                <div className={`flex flex-col md:flex-row gap-8 items-start ${language === 'ar' && index % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
                   <div className="md:w-1/2">
                     <div className="bg-white rounded-lg shadow-md overflow-hidden">
                       <div className="p-1 bg-primary/10">
@@ -293,13 +297,17 @@ export default function PlmManagement() {
                     </div>
                   </div>
                   
-                  <div className="md:w-1/2">
-                    <h3 className="text-2xl font-black text-[#000000] mb-3">{feature.title}</h3>
-                    <p className="text-lg text-gray-700 mb-4">{feature.description}</p>
-                    <ul className="space-y-2">
+                  <div className={`md:w-1/2 ${language === 'ar' ? 'text-right' : ''}`}>
+                    <h3 className={`text-2xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {feature.title}
+                    </h3>
+                    <p className={`text-lg text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {feature.description}
+                    </p>
+                    <ul className={`space-y-2 ${language === 'ar' ? 'rtl' : ''}`}>
                       {feature.details.map((detail, idx) => (
-                        <li key={idx} className="flex items-start">
-                          <div className="mr-2 mt-1">
+                        <li key={idx} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                          <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                             <Check className="h-5 w-5 text-primary" />
                           </div>
                           <span>{detail}</span>
@@ -316,21 +324,24 @@ export default function PlmManagement() {
         {/* Authentic Odoo PLM System Showcase */}
         <section className="py-20 bg-white">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl font-black text-[#000000] mb-6">
-                Explore Odoo PLM System in Action
+            <div className={`text-center mb-16 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-4xl font-black text-[#000000] mb-6 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar' ? 'استكشف نظام إدارة دورة حياة المنتج أودو في العمل' : 'Explore Odoo PLM System in Action'}
               </h2>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Browse authentic screenshots from Odoo PLM system and discover how our advanced platform transforms product lifecycle management
+              <p className={`text-xl text-gray-600 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? 'تصفح لقطات الشاشة الحقيقية من نظام إدارة دورة حياة المنتج أودو واكتشف كيف تحول منصتنا المتقدمة إدارة دورة حياة المنتج'
+                  : 'Browse authentic screenshots from Odoo PLM system and discover how our advanced platform transforms product lifecycle management'
+                }
               </p>
             </div>
 
             {/* PLM Overview & Product Management */}
             <div className="mb-16">
-              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
-                PLM Overview & Product Management
+              <h3 className={`text-2xl font-bold text-center text-[#000000] mb-8 ${language === 'ar' ? 'rtl' : ''}`}>
+                {language === 'ar' ? 'نظرة عامة على إدارة دورة حياة المنتج وإدارة المنتجات' : 'PLM Overview & Product Management'}
               </h3>
-              <div className="grid md:grid-cols-2 gap-8">
+              <div className={`grid md:grid-cols-2 gap-8 ${language === 'ar' ? 'rtl' : ''}`}>
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
                   <div className="p-6">
                     <img
@@ -338,11 +349,14 @@ export default function PlmManagement() {
                       alt="PLM Overview Dashboard"
                       className="w-full h-auto rounded-md min-h-[350px] object-cover"
                     />
-                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
-                      PLM Overview Dashboard
+                    <h4 className={`font-bold text-[#000000] mt-3 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'لوحة معلومات نظرة عامة على إدارة دورة حياة المنتج' : 'PLM Overview Dashboard'}
                     </h4>
-                    <p className="text-sm text-gray-600">
-                      Central dashboard for managing product introductions and BOM updates with engineering change tracking
+                    <p className={`text-sm text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? 'لوحة معلومات مركزية لإدارة إدخال المنتجات وتحديثات قائمة المواد مع تتبع التغييرات الهندسية'
+                        : 'Central dashboard for managing product introductions and BOM updates with engineering change tracking'
+                      }
                     </p>
                   </div>
                 </div>
@@ -354,11 +368,14 @@ export default function PlmManagement() {
                       alt="Product Catalog Management"
                       className="w-full h-auto rounded-md min-h-[350px] object-cover"
                     />
-                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
-                      Product Catalog
+                    <h4 className={`font-bold text-[#000000] mt-3 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'كتالوج المنتجات' : 'Product Catalog'}
                     </h4>
-                    <p className="text-sm text-gray-600">
-                      Comprehensive product catalog with visual representation, pricing, and inventory management
+                    <p className={`text-sm text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? 'كتالوج منتجات شامل مع تمثيل مرئي وإدارة التسعير والمخزون'
+                        : 'Comprehensive product catalog with visual representation, pricing, and inventory management'
+                      }
                     </p>
                   </div>
                 </div>
@@ -367,10 +384,10 @@ export default function PlmManagement() {
 
             {/* Bill of Materials & Work Centers */}
             <div className="mb-16">
-              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
-                Bill of Materials & Manufacturing
+              <h3 className={`text-2xl font-bold text-center text-[#000000] mb-8 ${language === 'ar' ? 'rtl' : ''}`}>
+                {language === 'ar' ? 'قائمة المواد والتصنيع' : 'Bill of Materials & Manufacturing'}
               </h3>
-              <div className="grid md:grid-cols-2 gap-8">
+              <div className={`grid md:grid-cols-2 gap-8 ${language === 'ar' ? 'rtl' : ''}`}>
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
                   <div className="p-6">
                     <img
@@ -378,11 +395,14 @@ export default function PlmManagement() {
                       alt="Bill of Materials Management"
                       className="w-full h-auto rounded-md min-h-[350px] object-cover"
                     />
-                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
-                      Bill of Materials (BoM)
+                    <h4 className={`font-bold text-[#000000] mt-3 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'قائمة المواد (BOM)' : 'Bill of Materials (BoM)'}
                     </h4>
-                    <p className="text-sm text-gray-600">
-                      Detailed BOM management with component tracking, assembly references, and manufacturing routing
+                    <p className={`text-sm text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? 'إدارة مفصلة لقائمة المواد مع تتبع المكونات ومراجع التجميع ومسار التصنيع'
+                        : 'Detailed BOM management with component tracking, assembly references, and manufacturing routing'
+                      }
                     </p>
                   </div>
                 </div>
@@ -394,11 +414,14 @@ export default function PlmManagement() {
                       alt="Work Centers Configuration"
                       className="w-full h-auto rounded-md min-h-[350px] object-cover"
                     />
-                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
-                      Work Centers Configuration
+                    <h4 className={`font-bold text-[#000000] mt-3 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'تكوين مراكز العمل' : 'Work Centers Configuration'}
                     </h4>
-                    <p className="text-sm text-gray-600">
-                      Manufacturing work center setup with capacity planning, cost analysis, and efficiency tracking
+                    <p className={`text-sm text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? 'إعداد مراكز العمل التصنيعية مع تخطيط السعة وتحليل التكلفة وتتبع الكفاءة'
+                        : 'Manufacturing work center setup with capacity planning, cost analysis, and efficiency tracking'
+                      }
                     </p>
                   </div>
                 </div>
@@ -407,10 +430,10 @@ export default function PlmManagement() {
 
             {/* Engineering Change Orders */}
             <div>
-              <h3 className="text-2xl font-bold text-center text-[#000000] mb-8">
-                Engineering Change Management
+              <h3 className={`text-2xl font-bold text-center text-[#000000] mb-8 ${language === 'ar' ? 'rtl' : ''}`}>
+                {language === 'ar' ? 'إدارة التغيير الهندسي' : 'Engineering Change Management'}
               </h3>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div className={`grid md:grid-cols-2 lg:grid-cols-3 gap-8 ${language === 'ar' ? 'rtl' : ''}`}>
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden">
                   <div className="p-6">
                     <img
@@ -418,11 +441,14 @@ export default function PlmManagement() {
                       alt="ECO Types Configuration"
                       className="w-full h-auto rounded-md min-h-[300px] object-cover"
                     />
-                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
-                      ECO Types
+                    <h4 className={`font-bold text-[#000000] mt-3 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'أنواع أوامر التغيير الهندسي' : 'ECO Types'}
                     </h4>
-                    <p className="text-sm text-gray-600">
-                      Engineering Change Order types configuration for different change categories
+                    <p className={`text-sm text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? 'تكوين أنواع أوامر التغيير الهندسي لفئات التغيير المختلفة'
+                        : 'Engineering Change Order types configuration for different change categories'
+                      }
                     </p>
                   </div>
                 </div>
@@ -434,29 +460,35 @@ export default function PlmManagement() {
                       alt="ECO Stages Management"
                       className="w-full h-auto rounded-md min-h-[300px] object-cover"
                     />
-                    <h4 className="font-bold text-[#000000] mt-3 mb-2">
-                      ECO Stages
+                    <h4 className={`font-bold text-[#000000] mt-3 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'مراحل أوامر التغيير الهندسي' : 'ECO Stages'}
                     </h4>
-                    <p className="text-sm text-gray-600">
-                      Engineering change workflow stages with approval roles and process management
+                    <p className={`text-sm text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? 'مراحل سير عمل التغيير الهندسي مع أدوار الموافقة وإدارة العمليات'
+                        : 'Engineering change workflow stages with approval roles and process management'
+                      }
                     </p>
                   </div>
                 </div>
 
                 <div className="bg-white rounded-lg shadow-lg overflow-hidden lg:col-span-1 md:col-span-2 lg:col-start-2">
                   <div className="p-6">
-                    <div className="bg-gradient-to-br from-[#1ea18c]/10 to-[#0d8d78]/10 rounded-lg p-8 text-center">
-                      <h4 className="font-bold text-[#000000] mb-3">
-                        Complete Engineering Change Control
+                    <div className={`bg-gradient-to-br from-[#1ea18c]/10 to-[#0d8d78]/10 rounded-lg p-8 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                      <h4 className={`font-bold text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : 'text-center'}`}>
+                        {language === 'ar' ? 'التحكم الكامل في التغيير الهندسي' : 'Complete Engineering Change Control'}
                       </h4>
-                      <p className="text-gray-600 mb-4">
-                        Manage engineering changes with structured approval workflows, version control, and impact analysis
+                      <p className={`text-gray-600 mb-4 ${language === 'ar' ? 'text-right' : 'text-center'}`}>
+                        {language === 'ar'
+                          ? 'إدارة التغييرات الهندسية مع سير عمل موافقة منظم والتحكم في الإصدار وتحليل التأثير'
+                          : 'Manage engineering changes with structured approval workflows, version control, and impact analysis'
+                        }
                       </p>
-                      <ul className="text-sm text-gray-600 space-y-2">
-                        <li>• Structured change approval process</li>
-                        <li>• Role-based access control</li>
-                        <li>• Impact analysis and documentation</li>
-                        <li>• Automated workflow transitions</li>
+                      <ul className={`text-sm text-gray-600 space-y-2 ${language === 'ar' ? 'text-right list-none' : ''}`}>
+                        <li>{language === 'ar' ? '• عملية موافقة منظمة للتغيير' : '• Structured change approval process'}</li>
+                        <li>{language === 'ar' ? '• التحكم في الوصول القائم على الأدوار' : '• Role-based access control'}</li>
+                        <li>{language === 'ar' ? '• تحليل التأثير والتوثيق' : '• Impact analysis and documentation'}</li>
+                        <li>{language === 'ar' ? '• انتقالات سير العمل التلقائية' : '• Automated workflow transitions'}</li>
                       </ul>
                     </div>
                   </div>
@@ -468,27 +500,34 @@ export default function PlmManagement() {
 
         {/* Value Proposition Section */}
         <section className="py-16 bg-white">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-black text-[#000000] mb-4">
-              Collaborate. Iterate. Deliver.
+          <div className={`container mx-auto px-4 text-center ${language === 'ar' ? 'rtl' : ''}`}>
+            <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+              {language === 'ar' ? 'تعاون. كرر. سلم.' : 'Collaborate. Iterate. Deliver.'}
             </h2>
-            <p className="text-lg text-gray-700 max-w-3xl mx-auto mb-10">
-              Odoo PLM transforms your product development process with a collaborative environment where engineering, manufacturing, and business teams work together. Accelerate time-to-market and create superior products through enhanced visibility and control.
+            <p className={`text-lg text-gray-700 max-w-3xl mx-auto mb-10 ${language === 'ar' ? 'text-center' : ''}`}>
+              {language === 'ar'
+                ? 'يحول أودو إدارة دورة حياة المنتج عملية تطوير منتجاتك ببيئة تعاونية حيث تعمل فرق الهندسة والتصنيع والأعمال معاً. تسريع الوقت للوصول إلى السوق وإنشاء منتجات متفوقة من خلال الرؤية والتحكم المعزز.'
+                : 'Odoo PLM transforms your product development process with a collaborative environment where engineering, manufacturing, and business teams work together. Accelerate time-to-market and create superior products through enhanced visibility and control.'
+              }
             </p>
             
             <div className="bg-gray-50 p-8 rounded-xl max-w-3xl mx-auto">
-              <h3 className="text-xl font-black text-[#000000] mb-6">
-                Ready to Reinvent Product Development?
+              <h3 className={`text-xl font-black text-[#000000] mb-6 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar' ? 'مستعد لإعادة اختراع تطوير المنتجات؟' : 'Ready to Reinvent Product Development?'}
               </h3>
               
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div className={`grid grid-cols-1 md:grid-cols-3 gap-6 ${language === 'ar' ? 'rtl' : ''}`}>
                 {businessBenefits.map((benefit, index) => (
                   <div key={index} className="bg-primary p-5 rounded-lg text-white">
                     <div className="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4">
                       {benefit.icon}
                     </div>
-                    <h4 className="font-bold mb-2">{benefit.title}</h4>
-                    <p className="text-sm text-white/90">{benefit.description}</p>
+                    <h4 className={`font-bold mb-2 ${language === 'ar' ? 'text-center' : ''}`}>
+                      {benefit.title}
+                    </h4>
+                    <p className={`text-sm text-white/90 ${language === 'ar' ? 'text-center' : ''}`}>
+                      {benefit.description}
+                    </p>
                   </div>
                 ))}
               </div>
