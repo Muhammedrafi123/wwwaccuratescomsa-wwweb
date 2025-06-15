@@ -27,7 +27,7 @@ import {
 import PatternBackground from "@/assets/svg/PatternBackground";
 import OdooBenefitsChart from "@/assets/svg/OdooBenefitsChart";
 import OdooFeaturesDiagram from "@/assets/svg/OdooFeaturesDiagram";
-import OdooBlogBanner from "@/assets/svg/OdooBlogBanner";
+import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
 
 export default function BlogPost() {
   const [copied, setCopied] = useState(false);
@@ -102,7 +102,11 @@ export default function BlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <OdooBlogBanner className="w-full" />
+            <AccuratesBlogBanner 
+              className="w-full" 
+              title="Complete Guide to Successful Odoo ERP Implementation"
+              subtitle="Expert insights from certified Odoo Silver Partners"
+            />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">

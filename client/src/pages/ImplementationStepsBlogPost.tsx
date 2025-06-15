@@ -27,7 +27,7 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import PatternBackground from "@/assets/svg/PatternBackground";
-import ImplementationStepsBlogBanner from "@/assets/svg/ImplementationStepsBlogBanner";
+import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
 
 export default function ImplementationStepsBlogPost() {
   const [copied, setCopied] = useState(false);

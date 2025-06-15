@@ -38,7 +38,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import ImplementationApproachesBlogBanner from "@/assets/svg/ImplementationApproachesBlogBanner";
+import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
 import ImplementationApproachesComparisonChart from "@/assets/svg/ImplementationApproachesComparisonChart";
 
 export default function ImplementationApproachesBlogPost() {

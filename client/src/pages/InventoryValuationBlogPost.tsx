@@ -26,7 +26,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import InventoryValuationBlogBanner from "@/assets/svg/InventoryValuationBlogBanner";
+import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
 
 export default function InventoryValuationBlogPost() {
   const { language } = useLanguage();

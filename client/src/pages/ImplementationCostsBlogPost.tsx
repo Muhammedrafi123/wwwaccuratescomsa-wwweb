@@ -36,7 +36,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import ImplementationCostsBlogBanner from "@/assets/svg/ImplementationCostsBlogBanner";
+import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
 
 export default function ImplementationCostsBlogPost() {
   const [copied, setCopied] = useState(false);

@@ -27,7 +27,7 @@ import {
 } from "@/components/ui/popover";
 import PatternBackground from "@/assets/svg/PatternBackground";
 import OdooBenefitsChart from "@/assets/svg/OdooBenefitsChart";
-import OdooBenefitsBanner from "@/assets/svg/OdooBenefitsBanner";
+import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
 
 export default function BenefitsOfOdooBlogPost() {
   const [copied, setCopied] = useState(false);
