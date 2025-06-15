@@ -102,7 +102,11 @@ export default function ZatcaBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <ZatcaBlogBanner className="w-full" />
+            <AccuratesBlogBanner 
+              className="w-full" 
+              title="ZATCA Compliance with Odoo ERP"
+              subtitle="Complete guide to Saudi Arabian e-invoicing requirements"
+            />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">

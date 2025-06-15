@@ -104,6 +104,7 @@ This is a full-stack web application for Accurate Management System, a certified
 
 ## Changelog
 
+- June 15, 2025. Updated all blog banners to use unified Accurates template design
 - June 13, 2025. Initial setup
 
 ## User Preferences

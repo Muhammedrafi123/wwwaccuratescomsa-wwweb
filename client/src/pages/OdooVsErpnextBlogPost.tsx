@@ -115,7 +115,11 @@ export default function OdooVsErpnextBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <OdooVsErpnextBlogBanner className="w-full" />
+            <AccuratesBlogBanner 
+              className="w-full" 
+              title="Odoo vs ERPNext: Which ERP Solution is Right for Your Business?"
+              subtitle="Comprehensive comparison for informed decision making"
+            />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
