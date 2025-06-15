@@ -399,7 +399,9 @@ export default function Clients() {
         {/* Chemical Clients */}
         <section className="py-12 border-b border-gray-200">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">CHEMICAL</h2>
+            <h2 className="text-xl font-black text-[#000000] uppercase mb-8 text-center">
+              {language === 'ar' ? 'الكيماويات' : 'CHEMICAL'}
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {clientsByCategory.chemical.map((client, index) => (
                 <div key={index} className="flex flex-col items-center justify-center p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow">
@@ -424,38 +426,68 @@ export default function Clients() {
         {/* Trust Badges Section */}
         <section className="py-12 bg-white border-t border-b border-gray-200">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-2xl font-black text-[#000000] mb-8">Why Clients Trust Us</h2>
+            <h2 className="text-2xl font-black text-[#000000] mb-8">
+              {language === 'ar' ? 'لماذا يثق العملاء بنا' : 'Why Clients Trust Us'}
+            </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="flex flex-col items-center">
                 <div className="h-16 w-16 rounded-full bg-primary/10 flex items-center justify-center mb-3">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path><path d="m14.5 9-5 5"></path><path d="m9.5 9 5 5"></path></svg>
                 </div>
-                <h3 className="font-bold">Certified Odoo Partner</h3>
-                <p className="text-sm text-gray-600 mt-1">Official Odoo Silver Partner in Saudi Arabia</p>
+                <h3 className={`font-bold ${language === 'ar' ? 'text-center' : ''}`}>
+                  {language === 'ar' ? 'شريك أودو معتمد' : 'Certified Odoo Partner'}
+                </h3>
+                <p className={`text-sm text-gray-600 mt-1 ${language === 'ar' ? 'text-center' : ''}`}>
+                  {language === 'ar' 
+                    ? 'شريك أودو الفضي الرسمي في المملكة العربية السعودية'
+                    : 'Official Odoo Silver Partner in Saudi Arabia'
+                  }
+                </p>
               </div>
               
               <div className="flex flex-col items-center">
                 <div className="h-16 w-16 rounded-full bg-primary/10 flex items-center justify-center mb-3">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary"><path d="M12 3c1.2 0 2.4.6 3 1.5a4 4 0 0 0 5.5 5.5c.9.6 1.5 1.8 1.5 3s-.6 2.4-1.5 3a4 4 0 0 0-5.5 5.5c-.6.9-1.8 1.5-3 1.5s-2.4-.6-3-1.5a4 4 0 0 0-5.5-5.5C3.6 15.4 3 14.2 3 13s.6-2.4 1.5-3a4 4 0 0 0 5.5-5.5C10.6 3.6 10.8 3 12 3"></path><circle cx="12" cy="13" r="2"></circle></svg>
                 </div>
-                <h3 className="font-bold">ZATCA Compliance</h3>
-                <p className="text-sm text-gray-600 mt-1">Fully compliant with e-invoicing regulations</p>
+                <h3 className={`font-bold ${language === 'ar' ? 'text-center' : ''}`}>
+                  {language === 'ar' ? 'امتثال زاتكا' : 'ZATCA Compliance'}
+                </h3>
+                <p className={`text-sm text-gray-600 mt-1 ${language === 'ar' ? 'text-center' : ''}`}>
+                  {language === 'ar'
+                    ? 'متوافق بالكامل مع أنظمة الفوترة الإلكترونية'
+                    : 'Fully compliant with e-invoicing regulations'
+                  }
+                </p>
               </div>
               
               <div className="flex flex-col items-center">
                 <div className="h-16 w-16 rounded-full bg-primary/10 flex items-center justify-center mb-3">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4c0-1.1.9-2 2-2h8a2 2 0 0 1 2 2v5Z"></path><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"></path></svg>
                 </div>
-                <h3 className="font-bold">Local Support</h3>
-                <p className="text-sm text-gray-600 mt-1">24/7 support in both Arabic and English</p>
+                <h3 className={`font-bold ${language === 'ar' ? 'text-center' : ''}`}>
+                  {language === 'ar' ? 'دعم محلي' : 'Local Support'}
+                </h3>
+                <p className={`text-sm text-gray-600 mt-1 ${language === 'ar' ? 'text-center' : ''}`}>
+                  {language === 'ar'
+                    ? 'دعم على مدار الساعة طوال أيام الأسبوع باللغتين العربية والإنجليزية'
+                    : '24/7 support in both Arabic and English'
+                  }
+                </p>
               </div>
               
               <div className="flex flex-col items-center">
                 <div className="h-16 w-16 rounded-full bg-primary/10 flex items-center justify-center mb-3">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path><path d="M8 11h6"></path><path d="M11 8v6"></path></svg>
                 </div>
-                <h3 className="font-bold">Custom Solutions</h3>
-                <p className="text-sm text-gray-600 mt-1">Tailored to Saudi business requirements</p>
+                <h3 className={`font-bold ${language === 'ar' ? 'text-center' : ''}`}>
+                  {language === 'ar' ? 'حلول مخصصة' : 'Custom Solutions'}
+                </h3>
+                <p className={`text-sm text-gray-600 mt-1 ${language === 'ar' ? 'text-center' : ''}`}>
+                  {language === 'ar'
+                    ? 'مصممة خصيصاً لمتطلبات الأعمال السعودية'
+                    : 'Tailored to Saudi business requirements'
+                  }
+                </p>
               </div>
             </div>
           </div>
@@ -464,33 +496,67 @@ export default function Clients() {
         {/* FAQ Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">Frequently Asked Questions</h2>
-            <div className="max-w-3xl mx-auto space-y-6">
+            <h2 className="text-3xl font-black text-[#000000] text-center mb-12">
+              {language === 'ar' ? 'الأسئلة الشائعة' : 'Frequently Asked Questions'}
+            </h2>
+            <div className={`max-w-3xl mx-auto space-y-6 ${language === 'ar' ? 'rtl' : ''}`}>
               <div className="bg-white p-6 rounded-lg shadow-sm">
-                <h3 className="text-lg font-black text-[#000000] mb-2">How does Accurate select its clients?</h3>
-                <p className="text-gray-700">
-                  We work with businesses of all sizes across Saudi Arabia and beyond. Our client selection focuses on organizations committed to digital transformation and looking for long-term partnerships rather than just software vendors.
+                <h3 className={`text-lg font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' 
+                    ? 'كيف تختار أكيوريت عملاءها؟'
+                    : 'How does Accurate select its clients?'
+                  }
+                </h3>
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نعمل مع الشركات من جميع الأحجام في جميع أنحاء المملكة العربية السعودية وخارجها. يركز اختيار عملائنا على المؤسسات الملتزمة بالتحول الرقمي والباحثة عن شراكات طويلة الأمد وليس مجرد موردي برمجيات.'
+                    : 'We work with businesses of all sizes across Saudi Arabia and beyond. Our client selection focuses on organizations committed to digital transformation and looking for long-term partnerships rather than just software vendors.'
+                  }
                 </p>
               </div>
               
               <div className="bg-white p-6 rounded-lg shadow-sm">
-                <h3 className="text-lg font-black text-[#000000] mb-2">What industries does Accurate specialize in?</h3>
-                <p className="text-gray-700">
-                  While we serve clients across various sectors, we have deep expertise in construction, manufacturing, retail, contracting, rental, and transportation industries with specialized Odoo configurations for each sector.
+                <h3 className={`text-lg font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'ما هي الصناعات التي تتخصص فيها أكيوريت؟'
+                    : 'What industries does Accurate specialize in?'
+                  }
+                </h3>
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'بينما نخدم العملاء عبر قطاعات مختلفة، لدينا خبرة عميقة في صناعات البناء والتصنيع والتجارة والمقاولات والتأجير والنقل مع تكوينات أودو متخصصة لكل قطاع.'
+                    : 'While we serve clients across various sectors, we have deep expertise in construction, manufacturing, retail, contracting, rental, and transportation industries with specialized Odoo configurations for each sector.'
+                  }
                 </p>
               </div>
               
               <div className="bg-white p-6 rounded-lg shadow-sm">
-                <h3 className="text-lg font-black text-[#000000] mb-2">Do you provide support after implementation?</h3>
-                <p className="text-gray-700">
-                  Absolutely. We offer comprehensive post-implementation support and maintenance services. Our support team is available 24/7 in both Arabic and English to assist with any issues that may arise.
+                <h3 className={`text-lg font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'هل تقدمون الدعم بعد التنفيذ؟'
+                    : 'Do you provide support after implementation?'
+                  }
+                </h3>
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'بالطبع. نقدم خدمات شاملة للدعم والصيانة بعد التنفيذ. فريق الدعم الخاص بنا متاح على مدار الساعة طوال أيام الأسبوع باللغتين العربية والإنجليزية لمساعدتك في أي مشكلة قد تنشأ.'
+                    : 'Absolutely. We offer comprehensive post-implementation support and maintenance services. Our support team is available 24/7 in both Arabic and English to assist with any issues that may arise.'
+                  }
                 </p>
               </div>
               
               <div className="bg-white p-6 rounded-lg shadow-sm">
-                <h3 className="text-lg font-black text-[#000000] mb-2">How long does a typical implementation take?</h3>
-                <p className="text-gray-700">
-                  Implementation timelines vary based on the complexity of your business needs. Simple implementations can be completed in 4-6 weeks, while more complex enterprise deployments may take 3-6 months. We provide detailed timelines during our consultation process.
+                <h3 className={`text-lg font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'كم من الوقت يستغرق التنفيذ عادة؟'
+                    : 'How long does a typical implementation take?'
+                  }
+                </h3>
+                <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تختلف جداول التنفيذ الزمنية بناءً على تعقيد احتياجات أعمالك. يمكن إكمال التطبيقات البسيطة في 4-6 أسابيع، بينما قد تستغرق عمليات النشر المؤسسية الأكثر تعقيداً 3-6 أشهر. نوفر جداول زمنية مفصلة أثناء عملية الاستشارة.'
+                    : 'Implementation timelines vary based on the complexity of your business needs. Simple implementations can be completed in 4-6 weeks, while more complex enterprise deployments may take 3-6 months. We provide detailed timelines during our consultation process.'
+                  }
                 </p>
               </div>
             </div>
@@ -500,12 +566,19 @@ export default function Clients() {
         {/* CTA Section */}
         <section className="py-16 bg-primary text-white">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-black text-white mb-6">Join Our Growing List of Clients</h2>
-            <p className="text-lg mb-8 max-w-3xl mx-auto">
-              Partner with Accurate Management Systems for your digital transformation journey and experience the same level of excellence that our clients across Saudi Arabia have come to trust.
+            <h2 className="text-3xl font-black text-white mb-6">
+              {language === 'ar' ? 'انضم إلى قائمة عملائنا المتنامية' : 'Join Our Growing List of Clients'}
+            </h2>
+            <p className={`text-lg mb-8 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+              {language === 'ar'
+                ? 'تشارك مع أنظمة الإدارة الدقيقة في رحلة التحول الرقمي الخاصة بك واختبر نفس مستوى التميز الذي اعتاد عليه عملاؤنا في جميع أنحاء المملكة العربية السعودية.'
+                : 'Partner with Accurate Management Systems for your digital transformation journey and experience the same level of excellence that our clients across Saudi Arabia have come to trust.'
+              }
             </p>
             <Button asChild variant="secondary" className="rounded-full" size="lg">
-              <Link href="/contact">Contact Us Today</Link>
+              <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                {language === 'ar' ? 'تواصل معنا اليوم' : 'Contact Us Today'}
+              </Link>
             </Button>
           </div>
         </section>
