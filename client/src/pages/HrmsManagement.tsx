@@ -440,61 +440,104 @@ export default function HrmsManagement() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Effortless Attendance and Time Tracking Solution
+              {language === 'ar'
+                ? "حل تتبع الحضور والوقت بدون عناء"
+                : "Effortless Attendance and Time Tracking Solution"
+              }
             </h2>
             
             <div className="grid md:grid-cols-2 gap-12">
               <div className="space-y-6">
                 <div className="bg-white p-6 rounded-xl shadow-sm">
-                  <h3 className="text-xl font-black text-[#000000] mb-3">Advanced Time Tracking</h3>
-                  <p className="text-gray-700 mb-4">
-                    Track employee attendance, working hours, and breaks with our comprehensive time management system. Support for multiple check-in/check-out methods including biometric integration.
+                  <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'تتبع الوقت المتقدم' : 'Advanced Time Tracking'}
+                  </h3>
+                  <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'تتبع حضور الموظفين وساعات العمل والاستراحات مع نظام إدارة الوقت الشامل. دعم طرق متعددة للدخول والخروج بما في ذلك التكامل البيومتري.'
+                      : 'Track employee attendance, working hours, and breaks with our comprehensive time management system. Support for multiple check-in/check-out methods including biometric integration.'
+                    }
                   </p>
                   <ul className="space-y-2">
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Multiple attendance recording methods (manual, kiosk, biometric)</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'طرق متعددة لتسجيل الحضور (يدوي، كشك، بيومتري)'
+                          : 'Multiple attendance recording methods (manual, kiosk, biometric)'
+                        }
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Overtime calculation and management</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'حساب وإدارة الوقت الإضافي'
+                          : 'Overtime calculation and management'
+                        }
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Real-time attendance dashboards</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'لوحات معلومات الحضور في الوقت الفعلي'
+                          : 'Real-time attendance dashboards'
+                        }
+                      </span>
                     </li>
                   </ul>
                 </div>
                 
                 <div className="bg-white p-6 rounded-xl shadow-sm">
-                  <h3 className="text-xl font-black text-[#000000] mb-3">Custom Work Schedules</h3>
-                  <p className="text-gray-700 mb-4">
-                    Create and manage flexible work schedules including shifts, rotations, and custom working hours. Support for Saudi labor law compliance with automatic worktime calculations.
+                  <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'جداول العمل المخصصة' : 'Custom Work Schedules'}
+                  </h3>
+                  <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'إنشاء وإدارة جداول عمل مرنة بما في ذلك النوبات والتناوب وساعات العمل المخصصة. دعم الامتثال لقانون العمل السعودي مع حسابات وقت العمل التلقائية.'
+                      : 'Create and manage flexible work schedules including shifts, rotations, and custom working hours. Support for Saudi labor law compliance with automatic worktime calculations.'
+                    }
                   </p>
                   <ul className="space-y-2">
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Shift planning and management</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'تخطيط وإدارة النوبات'
+                          : 'Shift planning and management'
+                        }
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Resource allocation and scheduling</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'تخصيص الموارد والجدولة'
+                          : 'Resource allocation and scheduling'
+                        }
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Compliance with Saudi labor regulations</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'الامتثال لأنظمة العمل السعودية'
+                          : 'Compliance with Saudi labor regulations'
+                        }
+                      </span>
                     </li>
                   </ul>
                 </div>
@@ -502,55 +545,95 @@ export default function HrmsManagement() {
               
               <div className="space-y-6">
                 <div className="bg-white p-6 rounded-xl shadow-sm">
-                  <h3 className="text-xl font-black text-[#000000] mb-3">Comprehensive Reporting</h3>
-                  <p className="text-gray-700 mb-4">
-                    Generate detailed attendance reports, analyze trends, and identify patterns with our powerful reporting tools. Export reports in multiple formats for easy sharing and analysis.
+                  <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'التقارير الشاملة' : 'Comprehensive Reporting'}
+                  </h3>
+                  <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'إنشاء تقارير حضور مفصلة وتحليل الاتجاهات وتحديد الأنماط مع أدوات التقارير القوية. تصدير التقارير بتنسيقات متعددة للمشاركة والتحليل السهل.'
+                      : 'Generate detailed attendance reports, analyze trends, and identify patterns with our powerful reporting tools. Export reports in multiple formats for easy sharing and analysis.'
+                    }
                   </p>
                   <ul className="space-y-2">
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Customizable attendance reports</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'تقارير حضور قابلة للتخصيص'
+                          : 'Customizable attendance reports'
+                        }
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Tardiness and absence analysis</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'تحليل التأخير والغياب'
+                          : 'Tardiness and absence analysis'
+                        }
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Working hours analysis by department/team</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'تحليل ساعات العمل حسب القسم/الفريق'
+                          : 'Working hours analysis by department/team'
+                        }
+                      </span>
                     </li>
                   </ul>
                 </div>
                 
                 <div className="bg-white p-6 rounded-xl shadow-sm">
-                  <h3 className="text-xl font-black text-[#000000] mb-3">Mobile Access</h3>
-                  <p className="text-gray-700 mb-4">
-                    Empower employees to manage their attendance and time tracking from anywhere with our mobile application. Support for geofencing and location-based check-ins.
+                  <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'الوصول عبر الهاتف المحمول' : 'Mobile Access'}
+                  </h3>
+                  <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'تمكين الموظفين من إدارة حضورهم وتتبع الوقت من أي مكان مع تطبيق الهاتف المحمول. دعم للحدود الجغرافية وتسجيل الدخول القائم على الموقع.'
+                      : 'Empower employees to manage their attendance and time tracking from anywhere with our mobile application. Support for geofencing and location-based check-ins.'
+                    }
                   </p>
                   <ul className="space-y-2">
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Mobile check-in/check-out capability</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'إمكانية تسجيل الدخول/الخروج عبر الهاتف المحمول'
+                          : 'Mobile check-in/check-out capability'
+                        }
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Geofencing for location verification</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'الحدود الجغرافية للتحقق من الموقع'
+                          : 'Geofencing for location verification'
+                        }
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Real-time notifications and alerts</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'إشعارات وتنبيهات في الوقت الفعلي'
+                          : 'Real-time notifications and alerts'
+                        }
+                      </span>
                     </li>
                   </ul>
                 </div>
@@ -563,7 +646,10 @@ export default function HrmsManagement() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Simplify Employee Leave Management
+              {language === 'ar'
+                ? "تبسيط إدارة إجازات الموظفين"
+                : "Simplify Employee Leave Management"
+              }
             </h2>
             
             <div className="flex flex-col md:flex-row gap-12 items-center">
@@ -589,30 +675,50 @@ export default function HrmsManagement() {
               <div className="md:w-1/2">
                 <div className="space-y-6">
                   <div>
-                    <h3 className="text-xl font-black text-[#000000] mb-3">Comprehensive Leave System</h3>
-                    <p className="text-gray-700">
-                      Manage all types of employee leaves including annual, sick, maternity/paternity, unpaid, and custom leave types specific to your organization's policies.
+                    <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'نظام إجازات شامل' : 'Comprehensive Leave System'}
+                    </h3>
+                    <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? 'إدارة جميع أنواع إجازات الموظفين بما في ذلك السنوية والمرضية وإجازة الأمومة/الأبوة وغير مدفوعة الأجر وأنواع الإجازات المخصصة الخاصة بسياسات مؤسستك.'
+                        : 'Manage all types of employee leaves including annual, sick, maternity/paternity, unpaid, and custom leave types specific to your organization\'s policies.'
+                      }
                     </p>
                   </div>
                   
                   <div>
-                    <h3 className="text-xl font-black text-[#000000] mb-3">Automated Approval Workflows</h3>
-                    <p className="text-gray-700">
-                      Configure multi-level approval workflows based on your organization's hierarchy. Automatic notifications keep both employees and managers informed about leave status changes.
+                    <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'سير عمل الموافقة الآلي' : 'Automated Approval Workflows'}
+                    </h3>
+                    <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? 'تكوين سير عمل الموافقة متعدد المستويات بناءً على التسلسل الهرمي لمؤسستك. الإشعارات التلقائية تبقي كلاً من الموظفين والمديرين على علم بتغييرات حالة الإجازة.'
+                        : 'Configure multi-level approval workflows based on your organization\'s hierarchy. Automatic notifications keep both employees and managers informed about leave status changes.'
+                      }
                     </p>
                   </div>
                   
                   <div>
-                    <h3 className="text-xl font-black text-[#000000] mb-3">Leave Balance Tracking</h3>
-                    <p className="text-gray-700">
-                      Automatically calculate and track employee leave balances. Configurable rules for leave accrual, carry-over, and expiration based on your company policies.
+                    <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'تتبع أرصدة الإجازات' : 'Leave Balance Tracking'}
+                    </h3>
+                    <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? 'حساب وتتبع أرصدة إجازات الموظفين تلقائياً. قواعد قابلة للتكوين لاستحقاق الإجازة والترحيل وانتهاء الصلاحية بناءً على سياسات شركتك.'
+                        : 'Automatically calculate and track employee leave balances. Configurable rules for leave accrual, carry-over, and expiration based on your company policies.'
+                      }
                     </p>
                   </div>
                   
                   <div>
-                    <h3 className="text-xl font-black text-[#000000] mb-3">Calendar Integration</h3>
-                    <p className="text-gray-700">
-                      Synchronize leave information with team calendars to improve resource planning and project scheduling.
+                    <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'تكامل التقويم' : 'Calendar Integration'}
+                    </h3>
+                    <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? 'مزامنة معلومات الإجازة مع تقويمات الفريق لتحسين تخطيط الموارد وجدولة المشاريع.'
+                        : 'Synchronize leave information with team calendars to improve resource planning and project scheduling.'
+                      }
                     </p>
                   </div>
                 </div>
