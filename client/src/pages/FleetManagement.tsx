@@ -736,17 +736,27 @@ export default function FleetManagement() {
                       }
                     </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Compare vehicle performance and identify cost outliers</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'مقارنة أداء المركبات وتحديد القيم الشاذة في التكلفة'
+                        : 'Compare vehicle performance and identify cost outliers'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Generate custom reports for management decision-making</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'إنشاء تقارير مخصصة لاتخاذ القرارات الإدارية'
+                        : 'Generate custom reports for management decision-making'
+                      }
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -757,8 +767,8 @@ export default function FleetManagement() {
         {/* Additional Highlights Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Additional Highlights
+            <h2 className={`text-3xl font-black text-center text-[#000000] mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              {language === 'ar' ? 'المميزات الإضافية' : 'Additional Highlights'}
             </h2>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -780,18 +790,22 @@ export default function FleetManagement() {
         {/* Why Choose Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-black text-center text-[#000000] mb-12">
-              Why Choose Odoo Fleet Management Module?
+            <h2 className={`text-3xl font-black text-center text-[#000000] mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              {language === 'ar' ? 'لماذا تختار وحدة إدارة الأسطول أودو؟' : 'Why Choose Odoo Fleet Management Module?'}
             </h2>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 ${language === 'ar' ? 'rtl' : ''}`}>
               {benefits.map((benefit, index) => (
                 <div key={index} className="bg-gray-50 p-6 rounded-xl">
                   <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
                     <span className="text-2xl font-bold text-primary">{index + 1}</span>
                   </div>
-                  <h3 className="text-lg font-black text-[#000000] mb-2">{benefit.title}</h3>
-                  <p className="text-gray-600">{benefit.description}</p>
+                  <h3 className={`text-lg font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {benefit.title}
+                  </h3>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {benefit.description}
+                  </p>
                 </div>
               ))}
             </div>
