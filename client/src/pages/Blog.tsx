@@ -7,6 +7,21 @@ import { Link } from "wouter";
 import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
 
+// Type definitions for blog posts
+interface BlogPost {
+  id: string;
+  title: string;
+  titleAr?: string;
+  excerpt: string;
+  excerptAr?: string;
+  date: string;
+  readTime: string;
+  readTimeAr?: string;
+  category: string;
+  categoryAr?: string;
+  thumbnail?: React.ReactNode;
+}
+
 // Sample blog posts structure - in production this would come from an API
 // Import the blog thumbnail at the top of the file
 import BlogThumbnail from "@/assets/svg/BlogThumbnail";
@@ -22,7 +37,7 @@ import ImplementationApproachesBlogThumbnail from "@/assets/svg/ImplementationAp
 import OdooVsErpnextBlogThumbnail from "@/assets/svg/OdooVsErpnextBlogThumbnail";
 import OdooProjectGuideBlogThumbnail from "@/assets/svg/OdooProjectGuideBlogThumbnail";
 
-const BLOG_POSTS = [
+const BLOG_POSTS: BlogPost[] = [
   {
     id: "odoo-project-example-guide",
     title: "Odoo Project Example: A Step-by-Step Guide with Odoo 17",
@@ -282,15 +297,18 @@ export default function Blog() {
       <main>
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white py-20 px-4">
           <div className="container mx-auto">
-            <div className="max-w-4xl mx-auto text-center">
+            <div className={`max-w-4xl mx-auto text-center ${language === 'ar' ? 'rtl' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                CERTIFIED ODOO SILVER PARTNER
+                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-6 tracking-tight">
-                Odoo Insights Blog
+                {language === 'ar' ? 'مدونة رؤى أودو' : 'Odoo Insights Blog'}
               </h1>
               <p className="text-lg mb-8 max-w-2xl mx-auto">
-                Expert insights, implementation tips, and Odoo best practices from certified Odoo Silver Partners specializing in Saudi Arabia business requirements.
+                {language === 'ar'
+                  ? 'رؤى الخبراء ونصائح التطبيق وأفضل ممارسات أودو من شركاء أودو الفضيين المعتمدين المتخصصين في متطلبات الأعمال السعودية.'
+                  : 'Expert insights, implementation tips, and Odoo best practices from certified Odoo Silver Partners specializing in Saudi Arabia business requirements.'
+                }
               </p>
             </div>
           </div>
@@ -302,18 +320,18 @@ export default function Blog() {
             <div className="mb-12 flex flex-wrap gap-2 justify-center">
               {CATEGORIES.map((category) => (
                 <Button
-                  key={category}
-                  variant={activeCategory === category ? "default" : "outline"}
-                  className={`rounded-full ${activeCategory === category ? "" : "hover:bg-primary/5 border-primary text-primary"}`}
-                  onClick={() => setActiveCategory(category)}
+                  key={category.en}
+                  variant={activeCategory === category.en ? "default" : "outline"}
+                  className={`rounded-full ${activeCategory === category.en ? "" : "hover:bg-primary/5 border-primary text-primary"}`}
+                  onClick={() => setActiveCategory(category.en)}
                 >
-                  {category}
+                  {language === 'ar' ? category.ar : category.en}
                 </Button>
               ))}
             </div>
 
             {/* Blog posts grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 ${language === 'ar' ? 'rtl' : ''}`}>
               {filteredPosts.map((post) => (
                 <Card key={post.id} className="overflow-hidden border-0 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 hover:translate-y-[-5px]">
                   {post.thumbnail && (
@@ -327,23 +345,26 @@ export default function Blog() {
                   <CardContent className="p-6">
                     <div className="mb-2">
                       <span className="inline-block bg-primary/10 text-primary text-xs px-3 py-1 rounded-full font-medium">
-                        {post.category}
+                        {language === 'ar' ? post.categoryAr : post.category}
                       </span>
                     </div>
-                    <h3 className="text-xl font-black text-[#000000] mb-3 line-clamp-2 hover:text-primary transition-colors">
-                      {post.title}
+                    <h3 className={`text-xl font-black text-[#000000] mb-3 line-clamp-2 hover:text-primary transition-colors ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? post.titleAr : post.title}
                     </h3>
-                    <p className="text-gray-600 mb-4 line-clamp-3">{post.excerpt}</p>
-                    <div className="flex items-center justify-end pt-4 border-t border-gray-100 mt-4 text-sm text-gray-500">
-                      <div className="flex items-center">
-                        <Clock className="h-4 w-4 mr-1 text-primary/70" />
-                        <span>{post.readTime}</span>
+                    <p className={`text-gray-600 mb-4 line-clamp-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? post.excerptAr : post.excerpt}
+                    </p>
+                    <div className={`flex items-center ${language === 'ar' ? 'justify-start' : 'justify-end'} pt-4 border-t border-gray-100 mt-4 text-sm text-gray-500`}>
+                      <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <Clock className={`h-4 w-4 text-primary/70 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                        <span>{language === 'ar' ? post.readTimeAr : post.readTime}</span>
                       </div>
                     </div>
                     <div className="mt-6">
                       <Button variant="outline" className="w-full rounded-full border-primary text-primary hover:bg-primary hover:text-white transition-colors" asChild>
-                        <Link href={`/blog/${post.id}`}>
-                          Read Article <ArrowRight className="ml-2 h-4 w-4" />
+                        <Link href={language === 'ar' ? `/ar/blog/${post.id}` : `/blog/${post.id}`}>
+                          {language === 'ar' ? 'اقرأ المقال' : 'Read Article'} 
+                          <ArrowRight className={`h-4 w-4 ${language === 'ar' ? 'mr-2' : 'ml-2'}`} />
                         </Link>
                       </Button>
                     </div>
@@ -354,9 +375,16 @@ export default function Blog() {
 
             {/* Empty state */}
             {filteredPosts.length === 0 && (
-              <div className="text-center py-12">
-                <h3 className="text-xl font-black text-[#000000] mb-2">No articles found</h3>
-                <p className="text-gray-600">No articles found for the selected category. Please try another category.</p>
+              <div className={`text-center py-12 ${language === 'ar' ? 'rtl' : ''}`}>
+                <h3 className="text-xl font-black text-[#000000] mb-2">
+                  {language === 'ar' ? 'لم يتم العثور على مقالات' : 'No articles found'}
+                </h3>
+                <p className="text-gray-600">
+                  {language === 'ar' 
+                    ? 'لم يتم العثور على مقالات للفئة المحددة. يرجى المحاولة مع فئة أخرى.'
+                    : 'No articles found for the selected category. Please try another category.'
+                  }
+                </p>
               </div>
             )}
 
