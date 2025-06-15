@@ -268,61 +268,105 @@ export default function FleetManagement() {
               </div>
               
               <div className="bg-gray-50 p-6 rounded-xl">
-                <h3 className="text-xl font-black text-[#000000] mb-4">Vehicle Overview</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                <h3 className={`text-xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'نظرة عامة على المركبات' : 'Vehicle Overview'}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'rtl' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Comprehensive vehicle information storage and access</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تخزين ووصول شامل لمعلومات المركبات'
+                        : 'Comprehensive vehicle information storage and access'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Real-time vehicle status tracking</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تتبع حالة المركبات في الوقت الفعلي'
+                        : 'Real-time vehicle status tracking'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Documentation management (registration, insurance)</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'إدارة الوثائق (التسجيل، التأمين)'
+                        : 'Documentation management (registration, insurance)'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Vehicle assignment and availability tracking</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تعيين المركبات وتتبع التوفر'
+                        : 'Vehicle assignment and availability tracking'
+                      }
+                    </span>
                   </li>
                 </ul>
               </div>
               
               <div className="bg-gray-50 p-6 rounded-xl">
-                <h3 className="text-xl font-black text-[#000000] mb-4">Service Records</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                <h3 className={`text-xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'سجلات الخدمة' : 'Service Records'}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'rtl' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Complete maintenance history tracking</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تتبع تاريخ الصيانة الكامل'
+                        : 'Complete maintenance history tracking'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Service scheduling and reminders</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'جدولة الخدمات والتذكيرات'
+                        : 'Service scheduling and reminders'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Repair cost tracking and analysis</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تتبع وتحليل تكاليف الإصلاح'
+                        : 'Repair cost tracking and analysis'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-5 w-5 text-primary" />
                     </div>
-                    <span>Vendor and service provider management</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'إدارة الموردين ومقدمي الخدمات'
+                        : 'Vendor and service provider management'
+                      }
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -351,34 +395,59 @@ export default function FleetManagement() {
                     />
                   </div>
                 </div>
-                <h3 className="text-xl font-black text-[#000000] mb-3">Fuel Monitoring</h3>
-                <p className="text-gray-700 mb-4">
-                  Track and manage fuel consumption, costs, and efficiency across your entire fleet with our comprehensive fuel monitoring system.
+                <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مراقبة الوقود' : 'Fuel Monitoring'}
+                </h3>
+                <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تتبع وإدارة استهلاك الوقود والتكاليف والكفاءة عبر أسطولك بالكامل مع نظام مراقبة الوقود الشامل.'
+                    : 'Track and manage fuel consumption, costs, and efficiency across your entire fleet with our comprehensive fuel monitoring system.'
+                  }
                 </p>
-                <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                <ul className={`space-y-2 ${language === 'ar' ? 'rtl' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Record and track fuel purchases and consumption</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تسجيل وتتبع مشتريات الوقود والاستهلاك'
+                        : 'Record and track fuel purchases and consumption'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Monitor fuel efficiency and identify anomalies</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'مراقبة كفاءة الوقود وتحديد الشذوذات'
+                        : 'Monitor fuel efficiency and identify anomalies'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Generate detailed fuel consumption reports</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'إنشاء تقارير مفصلة لاستهلاك الوقود'
+                        : 'Generate detailed fuel consumption reports'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Analyze fuel costs by vehicle, driver, or department</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تحليل تكاليف الوقود حسب المركبة أو السائق أو القسم'
+                        : 'Analyze fuel costs by vehicle, driver, or department'
+                      }
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -400,34 +469,59 @@ export default function FleetManagement() {
                     />
                   </div>
                 </div>
-                <h3 className="text-xl font-black text-[#000000] mb-3">Odometer Readings</h3>
-                <p className="text-gray-700 mb-4">
-                  Accurately track vehicle mileage and usage to optimize maintenance schedules and monitor vehicle utilization.
+                <h3 className={`text-xl font-black text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'قراءات عداد المسافات' : 'Odometer Readings'}
+                </h3>
+                <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تتبع دقيق لمسافة المركبة واستخدامها لتحسين جداول الصيانة ومراقبة استخدام المركبات.'
+                    : 'Accurately track vehicle mileage and usage to optimize maintenance schedules and monitor vehicle utilization.'
+                  }
                 </p>
-                <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                <ul className={`space-y-2 ${language === 'ar' ? 'rtl' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Log and track odometer readings automatically or manually</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'تسجيل وتتبع قراءات العداد تلقائياً أو يدوياً'
+                        : 'Log and track odometer readings automatically or manually'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Set up maintenance alerts based on mileage thresholds</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'إعداد تنبيهات الصيانة على أساس عتبات المسافة المقطوعة'
+                        : 'Set up maintenance alerts based on mileage thresholds'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Monitor vehicle usage patterns and trends</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'مراقبة أنماط واتجاهات استخدام المركبات'
+                        : 'Monitor vehicle usage patterns and trends'
+                      }
+                    </span>
                   </li>
-                  <li className="flex items-start">
-                    <div className="mr-2 mt-1">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                       <Check className="h-4 w-4 text-primary" />
                     </div>
-                    <span>Calculate cost per kilometer for accurate expense tracking</span>
+                    <span>
+                      {language === 'ar'
+                        ? 'حساب التكلفة لكل كيلومتر لتتبع دقيق للمصروفات'
+                        : 'Calculate cost per kilometer for accurate expense tracking'
+                      }
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -771,7 +865,7 @@ export default function FleetManagement() {
               {language === 'ar' ? 'المميزات الإضافية' : 'Additional Highlights'}
             </h2>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 ${language === 'ar' ? 'rtl' : ''}`}>
               {moduleHighlights.map((highlight, index) => (
                 <div key={index} className="bg-white p-6 rounded-xl shadow-sm">
                   <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
@@ -779,8 +873,12 @@ export default function FleetManagement() {
                       {highlight.icon}
                     </div>
                   </div>
-                  <h3 className="text-lg font-black text-[#000000] mb-2">{highlight.title}</h3>
-                  <p className="text-gray-600 text-sm">{highlight.description}</p>
+                  <h3 className={`text-lg font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {highlight.title}
+                  </h3>
+                  <p className={`text-gray-600 text-sm ${language === 'ar' ? 'text-right' : ''}`}>
+                    {highlight.description}
+                  </p>
                 </div>
               ))}
             </div>
