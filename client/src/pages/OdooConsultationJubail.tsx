@@ -306,24 +306,36 @@ export default function OdooConsultationJubail() {
 
         {/* Benefits Section */}
         <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Why Choose Our Odoo Consultation in Jubail</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                We deliver specialized Odoo consultation services tailored to the unique industrial environment of Jubail.
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-center' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "لماذا تختار استشارات أودو لدينا في الجبيل"
+                  : "Why Choose Our Odoo Consultation in Jubail"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "نقدم خدمات استشارات أودو المتخصصة المصممة خصيصاً للبيئة الصناعية الفريدة للجبيل."
+                  : "We deliver specialized Odoo consultation services tailored to the unique industrial environment of Jubail."
+                }
               </p>
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {benefits.map((benefit, index) => (
-                <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100">
-                  <div className="flex items-center gap-4 mb-4">
+                <div key={index} className={`bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100`}>
+                  <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <div className="bg-primary/10 rounded-full p-2">
                       {benefit.icon}
                     </div>
-                    <h3 className="font-bold text-xl text-[#000000]">{benefit.title}</h3>
+                    <h3 className={`font-bold text-xl text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                      {benefit.title}
+                    </h3>
                   </div>
-                  <p className="text-gray-700 text-lg">{benefit.description}</p>
+                  <p className={`text-gray-700 text-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                    {benefit.description}
+                  </p>
                 </div>
               ))}
             </div>
@@ -332,30 +344,42 @@ export default function OdooConsultationJubail() {
 
         {/* Consultation Services Section */}
         <section className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Our Odoo Consultation Services in Jubail</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Expert consultation services designed specifically for the industrial companies operating in Jubail.
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-center' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "خدمات استشارات أودو لدينا في الجبيل"
+                  : "Our Odoo Consultation Services in Jubail"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "خدمات استشارية خبيرة مصممة خصيصاً للشركات الصناعية العاملة في الجبيل."
+                  : "Expert consultation services designed specifically for the industrial companies operating in Jubail."
+                }
               </p>
             </div>
             
             <div className="space-y-16 max-w-4xl mx-auto">
               {consultationServices.map((service) => (
-                <div key={service.id} className="bg-white rounded-xl p-8 relative overflow-hidden hover:shadow-md transition-shadow duration-300 border border-gray-100 text-center">
+                <div key={service.id} className={`bg-white rounded-xl p-8 relative overflow-hidden hover:shadow-md transition-shadow duration-300 border border-gray-100 ${language === 'ar' ? 'text-center' : 'text-center'}`}>
                   <div className="flex flex-col items-center gap-6">
                     <div className="flex-shrink-0 transform scale-125 mb-2 bg-primary/10 rounded-full p-3">
                       {service.icon}
                     </div>
                     <div>
-                      <h3 className="text-2xl font-black text-[#000000] mb-4">{service.id}. {service.title}</h3>
-                      <p className="text-gray-700 mb-6 text-lg max-w-2xl mx-auto">{service.description}</p>
+                      <h3 className={`text-2xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                        {service.id}. {service.title}
+                      </h3>
+                      <p className={`text-gray-700 mb-6 text-lg max-w-2xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                        {service.description}
+                      </p>
                       
                       <div className="bg-gray-50 p-4 rounded-lg">
-                        <ul className="text-left space-y-2">
+                        <ul className={`space-y-2 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
                           {service.features.map((feature, idx) => (
-                            <li key={idx} className="flex items-start">
-                              <CheckCircle2 className="h-5 w-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
+                            <li key={idx} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                              <CheckCircle2 className={`h-5 w-5 text-primary mt-0.5 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                               <span className="text-gray-700">{feature}</span>
                             </li>
                           ))}
@@ -371,24 +395,36 @@ export default function OdooConsultationJubail() {
 
         {/* Industry Focus Section */}
         <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Industries We Serve in Jubail</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Our Odoo consultation services are specialized for these key industries in Jubail Industrial City.
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-center' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "الصناعات التي نخدمها في الجبيل"
+                  : "Industries We Serve in Jubail"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "خدمات استشارات أودو لدينا متخصصة لهذه الصناعات الرئيسية في مدينة الجبيل الصناعية."
+                  : "Our Odoo consultation services are specialized for these key industries in Jubail Industrial City."
+                }
               </p>
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
               {industries.map((industry, index) => (
-                <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100">
-                  <div className="flex items-center gap-4 mb-4">
+                <div key={index} className={`bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100`}>
+                  <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <div className="bg-primary/10 rounded-full p-2">
                       {industry.icon}
                     </div>
-                    <h3 className="font-bold text-xl text-[#000000]">{industry.name}</h3>
+                    <h3 className={`font-bold text-xl text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                      {industry.name}
+                    </h3>
                   </div>
-                  <p className="text-gray-700">{industry.description}</p>
+                  <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {industry.description}
+                  </p>
                 </div>
               ))}
             </div>
@@ -397,24 +433,34 @@ export default function OdooConsultationJubail() {
 
         {/* Statistics Section */}
         <section className="py-16 bg-primary/5">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Our Expertise in Numbers</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                As a leading Odoo Silver Partner in Saudi Arabia, we bring extensive experience to Jubail businesses.
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-center' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "خبرتنا بالأرقام"
+                  : "Our Expertise in Numbers"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "كشريك أودو الفضي الرائد في المملكة العربية السعودية، نجلب خبرة واسعة للشركات في الجبيل."
+                  : "As a leading Odoo Silver Partner in Saudi Arabia, we bring extensive experience to Jubail businesses."
+                }
               </p>
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {statistics.map((stat, index) => (
-                <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100 text-center">
+                <div key={index} className={`bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100 ${language === 'ar' ? 'text-center' : 'text-center'}`}>
                   <div className="flex justify-center mb-4">
                     <div className="bg-primary/10 rounded-full p-3">
                       {stat.icon}
                     </div>
                   </div>
                   <h3 className="text-3xl font-black text-primary mb-2">{stat.value}</h3>
-                  <p className="text-gray-700 font-medium">{stat.label}</p>
+                  <p className={`text-gray-700 font-medium ${language === 'ar' ? 'text-center' : ''}`}>
+                    {stat.label}
+                  </p>
                 </div>
               ))}
             </div>
@@ -423,11 +469,19 @@ export default function OdooConsultationJubail() {
 
         {/* Other Locations Section */}
         <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">We Serve All Major Cities in Saudi Arabia</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Our Odoo consultation services are available in all major industrial and commercial centers across the Kingdom.
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-center' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "نخدم جميع المدن الرئيسية في المملكة العربية السعودية"
+                  : "We Serve All Major Cities in Saudi Arabia"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "خدمات استشارات أودو لدينا متاحة في جميع المراكز الصناعية والتجارية الرئيسية عبر المملكة."
+                  : "Our Odoo consultation services are available in all major industrial and commercial centers across the Kingdom."
+                }
               </p>
             </div>
             
@@ -440,7 +494,7 @@ export default function OdooConsultationJubail() {
                   className="rounded-full"
                 >
                   <Link href={language === 'ar' ? `/ar${city.href}` : city.href}>
-                    {city.name}
+                    {language === 'ar' ? `خدمات أودو في ${city.name}` : `Odoo Services in ${city.name}`}
                   </Link>
                 </Button>
               ))}
@@ -450,11 +504,19 @@ export default function OdooConsultationJubail() {
 
         {/* FAQ Section */}
         <section className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Frequently Asked Questions</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Common questions about our Odoo consultation services in Jubail Industrial City.
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-center' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "الأسئلة الشائعة"
+                  : "Frequently Asked Questions"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "أسئلة شائعة حول خدمات استشارات أودو لدينا في مدينة الجبيل الصناعية."
+                  : "Common questions about our Odoo consultation services in Jubail Industrial City."
+                }
               </p>
             </div>
             
@@ -462,13 +524,17 @@ export default function OdooConsultationJubail() {
               {faqs.map((faq, index) => (
                 <div key={index} className="bg-white rounded-lg shadow-sm p-6 border border-gray-100">
                   <details className="group">
-                    <summary className="flex justify-between items-center font-medium cursor-pointer list-none">
-                      <span className="text-lg font-bold text-[#000000]">{faq.question}</span>
+                    <summary className={`flex items-center font-medium cursor-pointer list-none ${language === 'ar' ? 'justify-between flex-row-reverse' : 'justify-between'}`}>
+                      <span className={`text-lg font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                        {faq.question}
+                      </span>
                       <span className="transition group-open:rotate-180">
                         <ChevronDown className="h-5 w-5 text-primary" />
                       </span>
                     </summary>
-                    <p className="text-gray-700 mt-4 text-lg">{faq.answer}</p>
+                    <p className={`text-gray-700 mt-4 text-lg ${language === 'ar' ? 'text-right' : ''}`}>
+                      {faq.answer}
+                    </p>
                   </details>
                 </div>
               ))}
@@ -478,11 +544,19 @@ export default function OdooConsultationJubail() {
 
         {/* CTA Section */}
         <section className="py-16 bg-gradient-to-r from-primary/10 to-primary/5">
-          <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto text-center">
-              <h2 className="text-3xl font-black text-[#000000] mb-6">Ready to Transform Your Jubail Business?</h2>
-              <p className="text-lg text-gray-700 mb-8">
-                Get in touch with our industrial Odoo experts today for a personalized consultation tailored to your Jubail business needs.
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : 'text-center'}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-6 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "هل أنت مستعد لتحويل عملك في الجبيل؟"
+                  : "Ready to Transform Your Jubail Business?"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 mb-8 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "تواصل مع خبراء أودو الصناعيين لدينا اليوم للحصول على استشارة شخصية مصممة لاحتياجات عملك في الجبيل."
+                  : "Get in touch with our industrial Odoo experts today for a personalized consultation tailored to your Jubail business needs."
+                }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button asChild className="rounded-full" size="lg">
@@ -491,7 +565,7 @@ export default function OdooConsultationJubail() {
                   </Link>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full" size="lg">
-                  <Link href="/odoo-implementation-in-jubail">
+                  <Link href={language === 'ar' ? "/ar/odoo-implementation-in-jubail" : "/odoo-implementation-in-jubail"}>
                     {language === 'ar' ? "أعرف المزيد عن تنفيذ أودو" : "Learn About Implementation"}
                   </Link>
                 </Button>
