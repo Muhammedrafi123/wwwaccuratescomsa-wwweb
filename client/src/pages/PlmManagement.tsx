@@ -538,17 +538,22 @@ export default function PlmManagement() {
         {/* CTA Section */}
         <section className="py-12 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4">
-            <div className="flex flex-col md:flex-row items-center justify-between">
-              <div>
-                <h2 className="text-2xl md:text-3xl font-black mb-2">
-                  Request a PLM Demo Today
+            <div className={`flex flex-col md:flex-row items-center justify-between ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+              <div className={language === 'ar' ? 'text-right' : ''}>
+                <h2 className={`text-2xl md:text-3xl font-black mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'اطلب عرضاً توضيحياً لإدارة دورة حياة المنتج اليوم' : 'Request a PLM Demo Today'}
                 </h2>
-                <p className="text-white/80">
-                  See how Odoo PLM can transform your product development process
+                <p className={`text-white/80 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'شاهد كيف يمكن لأودو إدارة دورة حياة المنتج تحويل عملية تطوير منتجاتك'
+                    : 'See how Odoo PLM can transform your product development process'
+                  }
                 </p>
               </div>
               <Button asChild size="lg" variant="secondary" className="mt-4 md:mt-0 rounded-full px-8 shadow-lg">
-                <Link href="/contact">Contact Us</Link>
+                <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                  {language === 'ar' ? 'اتصل بنا' : 'Contact Us'}
+                </Link>
               </Button>
             </div>
           </div>
