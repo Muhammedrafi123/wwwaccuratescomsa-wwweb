@@ -1,0 +1,111 @@
+# Replit.md - Accurate Management System
+
+## Overview
+
+This is a full-stack web application for Accurate Management System, a certified Odoo Silver Partner in Saudi Arabia. The application is built with React (frontend) and Express.js (backend), serving as a comprehensive business website and client management platform with multi-language support (English/Arabic).
+
+## System Architecture
+
+**Frontend Architecture:**
+- React with TypeScript using Vite as the build tool
+- TailwindCSS with custom design system and RTL support for Arabic
+- Wouter for client-side routing
+- React Query for state management and API calls
+- React Hook Form with Zod validation for forms
+- Shadcn/ui component library with Radix UI primitives
+
+**Backend Architecture:**
+- Express.js server with TypeScript
+- RESTful API design with middleware for logging and error handling
+- Email service integration (Gmail SMTP and SendGrid)
+- Static file serving for assets and attachments
+- SEO optimization with sitemap generation
+
+**Styling & UI:**
+- Custom CSS variables for consistent theming
+- Primary color: #1EA18C (teal), Secondary: #714B67 (purple)
+- Responsive design with mobile-first approach
+- Arabic RTL support with proper text alignment and layout
+
+## Key Components
+
+**Database Layer:**
+- Drizzle ORM with PostgreSQL
+- Schema includes: users, pages, redirects, contact submissions
+- Configured for Neon serverless PostgreSQL
+
+**Content Management:**
+- Dynamic page management system
+- SEO-optimized pages with meta tags and structured data
+- Multi-language content support
+- Contact form with email notifications
+
+**Authentication:**
+- Simple admin authentication for content management
+- Session-based authentication (currently in-memory)
+
+**Email System:**
+- Dual email provider setup (Gmail and SendGrid)
+- Contact form auto-responses
+- HTML email templates
+
+## Data Flow
+
+1. **Client Request Flow:**
+   - Vite dev server handles client-side routing
+   - API requests go to Express backend at `/api/*`
+   - Static assets served from `/attached_assets`
+
+2. **Form Submission Flow:**
+   - React Hook Form → Zod validation → API endpoint
+   - Database storage → Email notification → Success response
+
+3. **Content Delivery:**
+   - Static pages rendered with React components
+   - Dynamic content from database via API
+   - SEO data injected at component level
+
+## External Dependencies
+
+**Core Dependencies:**
+- React ecosystem: react, react-dom, wouter
+- UI Components: @radix-ui/* components, class-variance-authority
+- Backend: express, drizzle-orm, @neondatabase/serverless
+- Email: nodemailer, @sendgrid/mail
+- Validation: zod, @hookform/resolvers
+- Styling: tailwindcss, @tailwindcss/vite
+
+**Analytics & SEO:**
+- Google Analytics integration (GA4)
+- Google Search Console verification
+- Structured data markup for SEO
+
+**Development Tools:**
+- TypeScript for type safety
+- ESBuild for production bundling
+- TSX for development server
+
+## Deployment Strategy
+
+**Build Process:**
+- Frontend: Vite builds to `dist/public`
+- Backend: ESBuild bundles server to `dist/index.js`
+- Assets: Static files served from `attached_assets`
+
+**Environment Configuration:**
+- DATABASE_URL for PostgreSQL connection
+- Email credentials (GMAIL_EMAIL, GMAIL_APP_PASSWORD, SENDGRID_API_KEY)
+- VITE_GA_MEASUREMENT_ID for analytics
+
+**Replit Deployment:**
+- Configured for Replit autoscale deployment
+- PostgreSQL-16 module for database
+- Port 5000 mapped to external port 80
+
+## Changelog
+
+- June 13, 2025. Initial setup
+
+## User Preferences
+
+Preferred communication style: Simple, everyday language.

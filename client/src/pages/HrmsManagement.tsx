@@ -311,44 +311,52 @@ export default function HrmsManagement() {
                   </p>
                   <div className="space-y-4">
                     <div className="bg-white p-4 rounded-lg shadow-sm">
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center mr-3">
+                      <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <div className={`w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                           <span className="text-primary font-bold">1</span>
                         </div>
-                        <h4 className="font-bold">Job Requisition</h4>
+                        <h4 className="font-bold">
+                          {language === 'ar' ? 'طلب الوظيفة' : 'Job Requisition'}
+                        </h4>
                       </div>
                     </div>
                     <div className="flex justify-center">
                       <div className="h-6 w-px border-l-2 border-dashed border-primary"></div>
                     </div>
                     <div className="bg-white p-4 rounded-lg shadow-sm">
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center mr-3">
+                      <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <div className={`w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                           <span className="text-primary font-bold">2</span>
                         </div>
-                        <h4 className="font-bold">Application Review</h4>
+                        <h4 className="font-bold">
+                          {language === 'ar' ? 'مراجعة الطلبات' : 'Application Review'}
+                        </h4>
                       </div>
                     </div>
                     <div className="flex justify-center">
                       <div className="h-6 w-px border-l-2 border-dashed border-primary"></div>
                     </div>
                     <div className="bg-white p-4 rounded-lg shadow-sm">
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center mr-3">
+                      <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <div className={`w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                           <span className="text-primary font-bold">3</span>
                         </div>
-                        <h4 className="font-bold">Interview Scheduling</h4>
+                        <h4 className="font-bold">
+                          {language === 'ar' ? 'جدولة المقابلات' : 'Interview Scheduling'}
+                        </h4>
                       </div>
                     </div>
                     <div className="flex justify-center">
                       <div className="h-6 w-px border-l-2 border-dashed border-primary"></div>
                     </div>
                     <div className="bg-white p-4 rounded-lg shadow-sm">
-                      <div className="flex items-center">
-                        <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center mr-3">
+                      <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <div className={`w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                           <span className="text-primary font-bold">4</span>
                         </div>
-                        <h4 className="font-bold">Offer & Onboarding</h4>
+                        <h4 className="font-bold">
+                          {language === 'ar' ? 'العرض والتأهيل' : 'Offer & Onboarding'}
+                        </h4>
                       </div>
                     </div>
                   </div>
@@ -373,31 +381,53 @@ export default function HrmsManagement() {
                   </div>
                 </div>
                 <div className="mt-6 bg-gray-50 p-6 rounded-xl">
-                  <h4 className="font-bold text-[#000000] mb-3">Key Benefits:</h4>
+                  <h4 className={`font-bold text-[#000000] mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'الفوائد الرئيسية:' : 'Key Benefits:'}
+                  </h4>
                   <ul className="space-y-2">
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Reduce time-to-hire by up to 40% with streamlined processes</span>
+                      <span>
+                        {language === 'ar' 
+                          ? 'تقليل وقت التوظيف بنسبة تصل إلى 40% مع العمليات المبسطة'
+                          : 'Reduce time-to-hire by up to 40% with streamlined processes'
+                        }
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Improve candidate experience with automated communications</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'تحسين تجربة المرشحين مع التواصل الآلي'
+                          : 'Improve candidate experience with automated communications'
+                        }
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Enhance collaboration between HR and hiring managers</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'تعزيز التعاون بين الموارد البشرية ومديري التوظيف'
+                          : 'Enhance collaboration between HR and hiring managers'
+                        }
+                      </span>
                     </li>
-                    <li className="flex items-start">
-                      <div className="mr-2 mt-1">
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <div className={`mt-1 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <Check className="h-4 w-4 text-primary" />
                       </div>
-                      <span>Generate insightful recruitment analytics and reports</span>
+                      <span>
+                        {language === 'ar'
+                          ? 'إنشاء تقارير وتحليلات توظيف ثاقبة'
+                          : 'Generate insightful recruitment analytics and reports'
+                        }
+                      </span>
                     </li>
                   </ul>
                 </div>
