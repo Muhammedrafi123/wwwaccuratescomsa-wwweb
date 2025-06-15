@@ -38,7 +38,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
+import ImplementationApproachesBlogBanner from "@/assets/svg/ImplementationApproachesBlogBanner";
 import ImplementationApproachesComparisonChart from "@/assets/svg/ImplementationApproachesComparisonChart";
 
 export default function ImplementationApproachesBlogPost() {
@@ -116,11 +116,7 @@ export default function ImplementationApproachesBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <AccuratesBlogBanner 
-              className="w-full" 
-              title="ERP Implementation Approaches"
-              subtitle="Choosing the Best Strategy for Your Business"
-            />
+            <ImplementationApproachesBlogBanner className="w-full" />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">

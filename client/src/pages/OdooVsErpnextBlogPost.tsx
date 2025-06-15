@@ -38,7 +38,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
+import OdooVsErpnextBlogBanner from "@/assets/svg/OdooVsErpnextBlogBanner";
 
 export default function OdooVsErpnextBlogPost() {
   const [copied, setCopied] = useState(false);

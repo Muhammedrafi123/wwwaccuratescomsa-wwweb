@@ -399,7 +399,29 @@ export default function Blog() {
           </div>
         </section>
 
-        
+        {/* Newsletter subscription */}
+        <section className="py-16 bg-[#714B67] text-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-3xl mx-auto bg-white/10 p-8 md:p-12 rounded-2xl backdrop-blur-sm border border-white/20">
+              <div className="text-center">
+                <h2 className="text-3xl font-black mb-4">Subscribe to Our Newsletter</h2>
+                <p className="text-gray-100 mb-8 max-w-2xl mx-auto">
+                  Stay updated with the latest Odoo ERP insights, ZATCA compliance updates, and implementation best practices from our certified Odoo experts.
+                </p>
+                <div className="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto">
+                  <input 
+                    type="email" 
+                    placeholder="Your email address" 
+                    className="flex h-12 w-full rounded-full border border-white/30 bg-white/10 px-5 py-3 text-white ring-offset-background placeholder:text-white/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                  />
+                  <Button size="lg" className="rounded-full bg-white text-[#714B67] hover:bg-gray-100 font-medium min-w-[120px]">
+                    Subscribe
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
     </>
   );

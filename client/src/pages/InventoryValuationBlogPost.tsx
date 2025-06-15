@@ -26,7 +26,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import AccuratesBlogBanner from "@/assets/svg/AccuratesBlogBanner";
+import InventoryValuationBlogBanner from "@/assets/svg/InventoryValuationBlogBanner";
 
 export default function InventoryValuationBlogPost() {
   const { language } = useLanguage();
@@ -101,11 +101,7 @@ export default function InventoryValuationBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <AccuratesBlogBanner 
-              className="w-full" 
-              title="Inventory Valuation in Odoo 14"
-              subtitle="Understanding Your Stock Value"
-            />
+            <InventoryValuationBlogBanner className="w-full" />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
