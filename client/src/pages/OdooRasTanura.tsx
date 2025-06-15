@@ -27,10 +27,16 @@ export default function OdooRasTanura() {
   const consultationServices = [
     {
       id: 1,
-      title: "Oil & Gas Operations Optimization",
-      description: "Tailored Odoo ERP configuration for Ras Tanura's oil refining and export operations to enhance efficiency and compliance.",
+      title: language === 'ar' ? "تحسين عمليات النفط والغاز" : "Oil & Gas Operations Optimization",
+      description: language === 'ar'
+        ? "تكوين أودو ERP مخصص لعمليات تكرير النفط والتصدير في رأس تنورة لتعزيز الكفاءة والامتثال."
+        : "Tailored Odoo ERP configuration for Ras Tanura's oil refining and export operations to enhance efficiency and compliance.",
       icon: <Flame className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "إدارة عمليات المحطات والمصافي",
+        "جدولة ومتابعة الصيانة",
+        "إدارة دورة حياة المعدات"
+      ] : [
         "Terminal and refinery operations management",
         "Maintenance scheduling and tracking",
         "Equipment lifecycle management"
@@ -38,10 +44,16 @@ export default function OdooRasTanura() {
     },
     {
       id: 2,
-      title: "Safety & Compliance Solutions",
-      description: "Specialized Odoo implementations focusing on the strict safety and compliance requirements of Ras Tanura's petrochemical industry.",
+      title: language === 'ar' ? "حلول السلامة والامتثال" : "Safety & Compliance Solutions",
+      description: language === 'ar'
+        ? "تطبيقات أودو المتخصصة التي تركز على متطلبات السلامة والامتثال الصارمة لصناعة البتروكيماويات في رأس تنورة."
+        : "Specialized Odoo implementations focusing on the strict safety and compliance requirements of Ras Tanura's petrochemical industry.",
       icon: <Shield className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "توثيق إجراءات السلامة",
+        "الإبلاغ عن الحوادث وإدارتها",
+        "تتبع الامتثال والتقارير"
+      ] : [
         "Safety procedure documentation",
         "Incident reporting and management",
         "Compliance tracking and reporting"
@@ -49,10 +61,16 @@ export default function OdooRasTanura() {
     },
     {
       id: 3,
-      title: "Cloud & Remote Access Solutions",
-      description: "Secure cloud-based Odoo implementations enabling remote operations management essential for Ras Tanura's industrial environment.",
+      title: language === 'ar' ? "حلول السحابة والوصول عن بُعد" : "Cloud & Remote Access Solutions",
+      description: language === 'ar'
+        ? "تطبيقات أودو السحابية الآمنة التي تمكن إدارة العمليات عن بُعد الضرورية للبيئة الصناعية في رأس تنورة."
+        : "Secure cloud-based Odoo implementations enabling remote operations management essential for Ras Tanura's industrial environment.",
       icon: <UploadCloud className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "بروتوكولات الوصول الآمن عن بُعد",
+        "إدارة العمليات المحمولة",
+        "مزامنة البيانات في الوقت الفعلي"
+      ] : [
         "Secure remote access protocols",
         "Mobile operations management",
         "Real-time data synchronization"
@@ -60,10 +78,16 @@ export default function OdooRasTanura() {
     },
     {
       id: 4,
-      title: "Maintenance & Asset Management",
-      description: "Comprehensive Odoo solutions for managing and maintaining the extensive industrial assets in Ras Tanura's facilities.",
+      title: language === 'ar' ? "إدارة الصيانة والأصول" : "Maintenance & Asset Management",
+      description: language === 'ar'
+        ? "حلول أودو الشاملة لإدارة وصيانة الأصول الصناعية الواسعة في منشآت رأس تنورة."
+        : "Comprehensive Odoo solutions for managing and maintaining the extensive industrial assets in Ras Tanura's facilities.",
       icon: <Wrench className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "جدولة الصيانة الوقائية",
+        "تحسين مخزون قطع الغيار",
+        "تنسيق فرق الصيانة"
+      ] : [
         "Preventive maintenance scheduling",
         "Spare parts inventory optimization",
         "Maintenance team coordination"
@@ -73,46 +97,62 @@ export default function OdooRasTanura() {
   
   const benefits = [
     {
-      title: "Petroleum Industry Expertise",
-      description: "Our consultants understand the unique requirements of Ras Tanura's oil refining and export operations.",
+      title: language === 'ar' ? "خبرة صناعة البترول" : "Petroleum Industry Expertise",
+      description: language === 'ar'
+        ? "يفهم مستشارونا المتطلبات الفريدة لعمليات تكرير النفط والتصدير في رأس تنورة."
+        : "Our consultants understand the unique requirements of Ras Tanura's oil refining and export operations.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
-      title: "Safety-Critical Systems Experience",
-      description: "Implementation expertise for systems that maintain the highest safety standards in industrial environments.",
+      title: language === 'ar' ? "خبرة الأنظمة الحرجة للسلامة" : "Safety-Critical Systems Experience",
+      description: language === 'ar'
+        ? "خبرة التطبيق للأنظمة التي تحافظ على أعلى معايير السلامة في البيئات الصناعية."
+        : "Implementation expertise for systems that maintain the highest safety standards in industrial environments.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
-      title: "Secure Remote Operations",
-      description: "Solutions designed for secure remote management of operations in sensitive industrial facilities.",
+      title: language === 'ar' ? "العمليات الآمنة عن بُعد" : "Secure Remote Operations",
+      description: language === 'ar'
+        ? "حلول مصممة للإدارة الآمنة عن بُعد للعمليات في المنشآت الصناعية الحساسة."
+        : "Solutions designed for secure remote management of operations in sensitive industrial facilities.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
-      title: "Local Implementation Support",
-      description: "On-site implementation and support team familiar with Ras Tanura's industrial operations.",
+      title: language === 'ar' ? "دعم التطبيق المحلي" : "Local Implementation Support",
+      description: language === 'ar'
+        ? "فريق التطبيق والدعم في الموقع المألوف بالعمليات الصناعية في رأس تنورة."
+        : "On-site implementation and support team familiar with Ras Tanura's industrial operations.",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     }
   ];
   
   const industries = [
     {
-      name: "Oil Refining",
-      description: "Specialized Odoo solutions for refinery operations management, maintenance, and compliance in Ras Tanura.",
+      name: language === 'ar' ? "تكرير النفط" : "Oil Refining",
+      description: language === 'ar'
+        ? "حلول أودو المتخصصة لإدارة عمليات المصافي والصيانة والامتثال في رأس تنورة."
+        : "Specialized Odoo solutions for refinery operations management, maintenance, and compliance in Ras Tanura.",
       icon: <Droplet className="h-6 w-6 text-primary" />
     },
     {
-      name: "Petrochemicals",
-      description: "Tailored ERP implementations for petrochemical production, quality control, and distribution in the Eastern Province.",
+      name: language === 'ar' ? "البتروكيماويات" : "Petrochemicals",
+      description: language === 'ar'
+        ? "تطبيقات تخطيط موارد المؤسسات المخصصة لإنتاج البتروكيماويات ومراقبة الجودة والتوزيع في المنطقة الشرقية."
+        : "Tailored ERP implementations for petrochemical production, quality control, and distribution in the Eastern Province.",
       icon: <Beaker className="h-6 w-6 text-primary" />
     },
     {
-      name: "Terminal Operations",
-      description: "Specialized solutions for managing Ras Tanura's oil export terminal and associated logistics operations.",
+      name: language === 'ar' ? "عمليات المحطات" : "Terminal Operations",
+      description: language === 'ar'
+        ? "حلول متخصصة لإدارة محطة تصدير النفط في رأس تنورة وعمليات اللوجستيات المرتبطة بها."
+        : "Specialized solutions for managing Ras Tanura's oil export terminal and associated logistics operations.",
       icon: <Ship className="h-6 w-6 text-primary" />
     },
     {
-      name: "Support Services",
-      description: "ERP systems for companies providing maintenance, engineering, and support services to Ras Tanura's industrial complex.",
+      name: language === 'ar' ? "خدمات الدعم" : "Support Services",
+      description: language === 'ar'
+        ? "أنظمة تخطيط موارد المؤسسات للشركات التي تقدم خدمات الصيانة والهندسة والدعم للمجمع الصناعي في رأس تنورة."
+        : "ERP systems for companies providing maintenance, engineering, and support services to Ras Tanura's industrial complex.",
       icon: <Building2 className="h-6 w-6 text-primary" />
     }
   ];
@@ -120,22 +160,22 @@ export default function OdooRasTanura() {
   const statistics = [
     {
       value: "100+",
-      label: "Odoo Implementations",
+      label: language === 'ar' ? "تطبيقات أودو" : "Odoo Implementations",
       icon: <CheckCircle2 className="h-6 w-6 text-primary" />
     },
     {
       value: "12+",
-      label: "Years as Odoo Partner",
+      label: language === 'ar' ? "سنوات كشريك أودو" : "Years as Odoo Partner",
       icon: <Calendar className="h-6 w-6 text-primary" />
     },
     {
       value: "100+",
-      label: "Happy Clients",
+      label: language === 'ar' ? "عملاء راضون" : "Happy Clients",
       icon: <Users className="h-6 w-6 text-primary" />
     },
     {
       value: "15+",
-      label: "Certified Odoo Experts",
+      label: language === 'ar' ? "خبراء أودو معتمدون" : "Certified Odoo Experts",
       icon: <ShieldCheck className="h-6 w-6 text-primary" />
     }
   ];
@@ -152,24 +192,44 @@ export default function OdooRasTanura() {
   
   const faqs = [
     {
-      question: "How do your Odoo solutions address the specialized needs of oil refining operations in Ras Tanura?",
-      answer: "Our Odoo solutions for Ras Tanura's oil refining operations include specialized configurations for managing complex refinery processes. We implement custom modules for processing unit management, blending operations tracking, and quality control workflows specific to petroleum products. Our system integrates maintenance management with production scheduling to minimize downtime of critical refinery equipment. We've developed specialized inventory management features for petroleum products with tracking of product specifications and batch quality parameters. Additionally, our implementations include regulatory compliance features specific to the petroleum industry in Saudi Arabia, with automated reporting for governmental authorities and environmental compliance documentation."
+      question: language === 'ar'
+        ? "كيف تتعامل حلول أودو لديكم مع الاحتياجات المتخصصة لعمليات تكرير النفط في رأس تنورة؟"
+        : "How do your Odoo solutions address the specialized needs of oil refining operations in Ras Tanura?",
+      answer: language === 'ar'
+        ? "تتضمن حلول أودو لدينا لعمليات تكرير النفط في رأس تنورة تكوينات متخصصة لإدارة عمليات المصافي المعقدة. ننفذ وحدات مخصصة لإدارة وحدات المعالجة وتتبع عمليات الخلط وسير عمل مراقبة الجودة الخاص بالمنتجات البترولية. يدمج نظامنا إدارة الصيانة مع جدولة الإنتاج لتقليل توقف المعدات الحرجة للمصفاة. طورنا ميزات إدارة مخزون متخصصة للمنتجات البترولية مع تتبع مواصفات المنتج ومعايير جودة المجموعة. بالإضافة إلى ذلك، تتضمن تطبيقاتنا ميزات الامتثال التنظيمي الخاصة بصناعة البترول في المملكة العربية السعودية، مع التقارير الآلية للسلطات الحكومية ووثائق الامتثال البيئي."
+        : "Our Odoo solutions for Ras Tanura's oil refining operations include specialized configurations for managing complex refinery processes. We implement custom modules for processing unit management, blending operations tracking, and quality control workflows specific to petroleum products. Our system integrates maintenance management with production scheduling to minimize downtime of critical refinery equipment. We've developed specialized inventory management features for petroleum products with tracking of product specifications and batch quality parameters. Additionally, our implementations include regulatory compliance features specific to the petroleum industry in Saudi Arabia, with automated reporting for governmental authorities and environmental compliance documentation."
     },
     {
-      question: "Can your Odoo implementation handle the high safety standards required in Ras Tanura's facilities?",
-      answer: "Absolutely. Safety is paramount in our Odoo implementations for Ras Tanura's facilities. We configure robust safety management modules that include incident reporting, near-miss tracking, and corrective action management. Our system implements permit-to-work processes essential for high-risk industrial environments, with electronic approvals and verification steps. We configure dashboards that provide real-time visibility of safety metrics and compliance status. For maintenance operations, our system includes safety procedure documentation, lockout-tagout processes, and integration with safety equipment inspections. Our implementations also support safety audit management with scheduling, findings tracking, and remediation workflows designed specifically for the stringent safety requirements of oil and gas facilities."
+      question: language === 'ar'
+        ? "هل يمكن لتطبيق أودو لديكم التعامل مع معايير السلامة العالية المطلوبة في منشآت رأس تنورة؟"
+        : "Can your Odoo implementation handle the high safety standards required in Ras Tanura's facilities?",
+      answer: language === 'ar'
+        ? "بالتأكيد. السلامة لها الأولوية القصوى في تطبيقات أودو لدينا لمنشآت رأس تنورة. نقوم بتكوين وحدات إدارة السلامة القوية التي تشمل الإبلاغ عن الحوادث وتتبع الحوادث الوشيكة وإدارة الإجراءات التصحيحية. ينفذ نظامنا عمليات تصريح العمل الضرورية لبيئات صناعية عالية المخاطر، مع الموافقات الإلكترونية وخطوات التحقق. نقوم بتكوين لوحات معلومات توفر رؤية في الوقت الفعلي لمؤشرات السلامة وحالة الامتثال. بالنسبة لعمليات الصيانة، يتضمن نظامنا توثيق إجراءات السلامة وعمليات القفل والعزل والتكامل مع فحوصات معدات السلامة. تدعم تطبيقاتنا أيضاً إدارة تدقيق السلامة مع الجدولة وتتبع النتائج وسير عمل المعالجة المصمم خصيصاً لمتطلبات السلامة الصارمة لمنشآت النفط والغاز."
+        : "Absolutely. Safety is paramount in our Odoo implementations for Ras Tanura's facilities. We configure robust safety management modules that include incident reporting, near-miss tracking, and corrective action management. Our system implements permit-to-work processes essential for high-risk industrial environments, with electronic approvals and verification steps. We configure dashboards that provide real-time visibility of safety metrics and compliance status. For maintenance operations, our system includes safety procedure documentation, lockout-tagout processes, and integration with safety equipment inspections. Our implementations also support safety audit management with scheduling, findings tracking, and remediation workflows designed specifically for the stringent safety requirements of oil and gas facilities."
     },
     {
-      question: "How do you ensure data security for implementations in sensitive industrial facilities like Ras Tanura?",
-      answer: "For sensitive industrial facilities in Ras Tanura, we implement multi-layered security protocols. This begins with network security assessments and secure deployment architectures that can include air-gapped systems when required. We implement rigorous access control with role-based permissions that limit access to sensitive operational data based on job requirements. All data transmissions are secured with enterprise-grade encryption, and we implement secure authentication methods including multi-factor authentication for critical systems. Our implementations also include comprehensive audit logging of all system actions, regular security assessments, and compliance with industrial control system security standards. We work closely with your IT security team to ensure our implementation meets the specific security requirements of your Ras Tanura operations."
+      question: language === 'ar'
+        ? "كيف تضمنون أمان البيانات للتطبيقات في المنشآت الصناعية الحساسة مثل رأس تنورة؟"
+        : "How do you ensure data security for implementations in sensitive industrial facilities like Ras Tanura?",
+      answer: language === 'ar'
+        ? "بالنسبة للمنشآت الصناعية الحساسة في رأس تنورة، ننفذ بروتوكولات أمنية متعددة الطبقات. يبدأ هذا بتقييمات أمان الشبكة وهياكل النشر الآمنة التي يمكن أن تشمل أنظمة معزولة هوائياً عند الحاجة. ننفذ ضوابط وصول صارمة مع أذونات قائمة على الأدوار تحد من الوصول إلى البيانات التشغيلية الحساسة بناءً على متطلبات الوظيفة. جميع عمليات نقل البيانات مؤمنة بتشفير من الدرجة المؤسسية، وننفذ طرق مصادقة آمنة تشمل المصادقة متعددة العوامل للأنظمة الحرجة. تتضمن تطبيقاتنا أيضاً تسجيل تدقيق شامل لجميع إجراءات النظام وتقييمات أمنية منتظمة والامتثال لمعايير أمان أنظمة التحكم الصناعية. نعمل بشكل وثيق مع فريق أمان تكنولوجيا المعلومات لديك لضمان أن تطبيقنا يلبي متطلبات الأمان المحددة لعمليات رأس تنورة."
+        : "For sensitive industrial facilities in Ras Tanura, we implement multi-layered security protocols. This begins with network security assessments and secure deployment architectures that can include air-gapped systems when required. We implement rigorous access control with role-based permissions that limit access to sensitive operational data based on job requirements. All data transmissions are secured with enterprise-grade encryption, and we implement secure authentication methods including multi-factor authentication for critical systems. Our implementations also include comprehensive audit logging of all system actions, regular security assessments, and compliance with industrial control system security standards. We work closely with your IT security team to ensure our implementation meets the specific security requirements of your Ras Tanura operations."
     },
     {
-      question: "Do you provide on-site implementation and support in Ras Tanura?",
-      answer: "Yes, we provide dedicated on-site implementation and support services in Ras Tanura. Our team includes consultants with the necessary security clearances and safety certifications to work within industrial facilities in the Eastern Province. We conduct on-site requirements gathering, system configuration, and user training to ensure successful implementation. For ongoing operations, we offer various support models including on-site support staff for critical operations, regular site visits for system health checks, and 24/7 emergency support with guaranteed response times. Our support team understands the operational criticality of systems in Ras Tanura's industrial environment and prioritizes issues accordingly to minimize any impact on your operations."
+      question: language === 'ar'
+        ? "هل تقدمون تطبيق ودعم في الموقع في رأس تنورة؟"
+        : "Do you provide on-site implementation and support in Ras Tanura?",
+      answer: language === 'ar'
+        ? "نعم، نقدم خدمات تطبيق ودعم مخصصة في الموقع في رأس تنورة. يضم فريقنا مستشارين يحملون التصاريح الأمنية اللازمة وشهادات السلامة للعمل ضمن المنشآت الصناعية في المنطقة الشرقية. نجري جمع المتطلبات في الموقع وتكوين النظام وتدريب المستخدمين لضمان التطبيق الناجح. بالنسبة للعمليات المستمرة، نقدم نماذج دعم مختلفة تشمل موظفي الدعم في الموقع للعمليات الحرجة وزيارات منتظمة للموقع لفحوصات سلامة النظام ودعم طوارئ على مدار الساعة طوال أيام الأسبوع مع أوقات استجابة مضمونة. يفهم فريق الدعم لدينا الأهمية التشغيلية للأنظمة في البيئة الصناعية لرأس تنورة ويعطي الأولوية للمشاكل وفقاً لذلك لتقليل أي تأثير على عملياتك."
+        : "Yes, we provide dedicated on-site implementation and support services in Ras Tanura. Our team includes consultants with the necessary security clearances and safety certifications to work within industrial facilities in the Eastern Province. We conduct on-site requirements gathering, system configuration, and user training to ensure successful implementation. For ongoing operations, we offer various support models including on-site support staff for critical operations, regular site visits for system health checks, and 24/7 emergency support with guaranteed response times. Our support team understands the operational criticality of systems in Ras Tanura's industrial environment and prioritizes issues accordingly to minimize any impact on your operations."
     },
     {
-      question: "How do you handle integration with specialized industrial systems common in Ras Tanura's facilities?",
-      answer: "We have extensive experience integrating Odoo with the specialized industrial systems typical in Ras Tanura's facilities. This includes integration with process control systems (DCS/SCADA), laboratory information management systems (LIMS), and specialized maintenance management tools. We develop secure integration interfaces using industry standards like OPC UA for industrial equipment communication where applicable. For terminal management, we've developed custom integrations with loading systems and shipping documentation platforms. Our integration approach emphasizes data integrity and security, with appropriate validation and error handling to maintain system reliability. We work closely with your technical team and third-party system vendors to ensure robust, maintainable integration solutions that enhance the overall value of your Odoo implementation in Ras Tanura's complex industrial environment."
+      question: language === 'ar'
+        ? "كيف تتعاملون مع التكامل مع الأنظمة الصناعية المتخصصة الشائعة في منشآت رأس تنورة؟"
+        : "How do you handle integration with specialized industrial systems common in Ras Tanura's facilities?",
+      answer: language === 'ar'
+        ? "لدينا خبرة واسعة في دمج أودو مع الأنظمة الصناعية المتخصصة النموذجية في منشآت رأس تنورة. يشمل ذلك التكامل مع أنظمة التحكم في العمليات (DCS/SCADA) وأنظمة إدارة معلومات المختبرات (LIMS) وأدوات إدارة الصيانة المتخصصة. نطور واجهات تكامل آمنة باستخدام معايير الصناعة مثل OPC UA لاتصال المعدات الصناعية حيثما ينطبق. بالنسبة لإدارة المحطات، طورنا تكاملات مخصصة مع أنظمة التحميل ومنصات وثائق الشحن. يركز نهج التكامل لدينا على سلامة البيانات والأمان، مع التحقق المناسب ومعالجة الأخطاء للحفاظ على موثوقية النظام. نعمل بشكل وثيق مع فريقك التقني وموردي الأنظمة الطرف الثالث لضمان حلول تكامل قوية وقابلة للصيانة تعزز القيمة الإجمالية لتطبيق أودو في البيئة الصناعية المعقدة لرأس تنورة."
+        : "We have extensive experience integrating Odoo with the specialized industrial systems typical in Ras Tanura's facilities. This includes integration with process control systems (DCS/SCADA), laboratory information management systems (LIMS), and specialized maintenance management tools. We develop secure integration interfaces using industry standards like OPC UA for industrial equipment communication where applicable. For terminal management, we've developed custom integrations with loading systems and shipping documentation platforms. Our integration approach emphasizes data integrity and security, with appropriate validation and error handling to maintain system reliability. We work closely with your technical team and third-party system vendors to ensure robust, maintainable integration solutions that enhance the overall value of your Odoo implementation in Ras Tanura's complex industrial environment."
     }
   ];
 
@@ -216,15 +276,15 @@ export default function OdooRasTanura() {
           <div className="absolute top-0 right-0 -z-10 opacity-20">
             <BlobShape className="w-96 h-96 text-primary" />
           </div>
-          <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto text-center">
-              <h1 className="text-4xl md:text-5xl font-black text-[#000000] mb-6">
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`max-w-3xl mx-auto text-center ${language === 'ar' ? 'text-center' : ''}`}>
+              <h1 className={`text-4xl md:text-5xl font-black text-[#000000] mb-6 ${language === 'ar' ? 'text-center' : ''}`}>
                 {language === 'ar' 
                   ? "استشارات أودو في رأس تنورة"
                   : "Odoo Consultation in Ras Tanura"
                 }
               </h1>
-              <p className="text-lg text-gray-700 mb-8">
+              <p className={`text-lg text-gray-700 mb-8 ${language === 'ar' ? 'text-center' : ''}`}>
                 {language === 'ar'
                   ? "خدمات استشارات أودو المتخصصة لتخطيط موارد المؤسسات لعمليات البترول والصناعة في رأس تنورة. يقدم مستشارونا الخبراء حلولًا مخصصة لتكرير النفط وعمليات المحطات وخدمات الدعم مع ميزات السلامة والامتثال الخاصة بالصناعة."
                   : "Specialized Odoo ERP consultation services for Ras Tanura's petroleum and industrial operations. Our expert consultants provide tailored solutions for oil refining, terminal operations, and support services with industry-specific safety and compliance features."
@@ -248,24 +308,32 @@ export default function OdooRasTanura() {
 
         {/* Benefits Section */}
         <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Why Choose Our Odoo Consultation in Ras Tanura</h2>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                We deliver specialized Odoo consultation services tailored to the unique industrial environment of Ras Tanura's petroleum facilities.
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-center' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "لماذا تختار استشارات أودو لدينا في رأس تنورة"
+                  : "Why Choose Our Odoo Consultation in Ras Tanura"
+                }
+              </h2>
+              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
+                {language === 'ar'
+                  ? "نقدم خدمات استشارات أودو المتخصصة المصممة خصيصاً للبيئة الصناعية الفريدة لمنشآت البترول في رأس تنورة."
+                  : "We deliver specialized Odoo consultation services tailored to the unique industrial environment of Ras Tanura's petroleum facilities."
+                }
               </p>
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {benefits.map((benefit, index) => (
                 <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100">
-                  <div className="flex items-center gap-4 mb-4">
+                  <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                     <div className="bg-primary/10 rounded-full p-2">
                       {benefit.icon}
                     </div>
-                    <h3 className="font-bold text-xl text-[#000000]">{benefit.title}</h3>
+                    <h3 className={`font-bold text-xl text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>{benefit.title}</h3>
                   </div>
-                  <p className="text-gray-700 text-lg">{benefit.description}</p>
+                  <p className={`text-gray-700 text-lg ${language === 'ar' ? 'text-right' : ''}`}>{benefit.description}</p>
                 </div>
               ))}
             </div>
