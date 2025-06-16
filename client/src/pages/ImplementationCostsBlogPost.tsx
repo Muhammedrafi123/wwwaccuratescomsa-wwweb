@@ -255,31 +255,45 @@ export default function ImplementationCostsBlogPost() {
               {/* Table of Contents */}
               <Card className="mb-8">
                 <CardContent className="p-6">
-                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
+                  <h3 className={`font-black text-lg mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'جدول المحتويات' : 'Table of Contents'}
+                  </h3>
                   <ul className="space-y-2 text-gray-700">
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#introduction" className="hover:text-primary transition-colors">Introduction: Why Odoo ERP?</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#introduction" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'مقدمة: لماذا أودو تخطيط موارد المؤسسات؟' : 'Introduction: Why Odoo ERP?'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#key-factors" className="hover:text-primary transition-colors">Key Factors Influencing Odoo Implementation Costs</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#key-factors" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'العوامل الرئيسية المؤثرة على تكاليف تطبيق أودو' : 'Key Factors Influencing Odoo Implementation Costs'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#cost-breakdown" className="hover:text-primary transition-colors">Odoo Implementation Cost Breakdown</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#cost-breakdown" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'تفصيل تكاليف تطبيق أودو' : 'Odoo Implementation Cost Breakdown'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#roi" className="hover:text-primary transition-colors">ROI Highlights of Odoo ERP Implementation</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#roi" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'عائد الاستثمار المميز لتطبيق أودو تخطيط موارد المؤسسات' : 'ROI Highlights of Odoo ERP Implementation'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#how-accurate-helps" className="hover:text-primary transition-colors">How Accurate's Services Help</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#how-accurate-helps" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'كيف تساعد خدمات أنظمة الإدارة الدقيقة' : "How Accurate's Services Help"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#why-choose" className="hover:text-primary transition-colors">Why Choose Accurate for Odoo ERP Implementation?</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#why-choose" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'لماذا تختار أنظمة الإدارة الدقيقة لتطبيق أودو تخطيط موارد المؤسسات؟' : 'Why Choose Accurate for Odoo ERP Implementation?'}
+                      </a>
                     </li>
                   </ul>
                 </CardContent>
@@ -293,206 +307,340 @@ export default function ImplementationCostsBlogPost() {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <div className="prose prose-lg prose-teal max-w-none">
-                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">Introduction: Why Odoo ERP?</h2>
+                <h2 id="introduction" className={`scroll-mt-20 font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مقدمة: لماذا أودو تخطيط موارد المؤسسات؟' : 'Introduction: Why Odoo ERP?'}
+                </h2>
                 <p>
-                  In today's competitive business landscape, digital transformation through ERP (Enterprise Resource Planning) implementation has become essential for businesses aiming to optimize operations, enhance productivity, and drive growth. Odoo, with its comprehensive suite of business applications, stands out as a flexible and scalable solution for organizations of all sizes across various industries.
+                  {language === 'ar'
+                    ? "في بيئة الأعمال التنافسية اليوم، أصبح التحول الرقمي من خلال تطبيق تخطيط موارد المؤسسات ضرورياً للشركات التي تهدف إلى تحسين العمليات وتعزيز الإنتاجية ودفع النمو. أودو، بمجموعة تطبيقات الأعمال الشاملة الخاصة به، يبرز كحل مرن وقابل للتوسع للمؤسسات من جميع الأحجام عبر الصناعات المختلفة."
+                    : "In today's competitive business landscape, digital transformation through ERP (Enterprise Resource Planning) implementation has become essential for businesses aiming to optimize operations, enhance productivity, and drive growth. Odoo, with its comprehensive suite of business applications, stands out as a flexible and scalable solution for organizations of all sizes across various industries."
+                  }
                 </p>
                 <p>
-                  However, understanding the cost structure of an Odoo ERP implementation project is critical for businesses to plan effectively and ensure a successful deployment. Unlike some ERP solutions with opaque pricing models, Odoo offers transparency in its licensing costs, but the total implementation expenses depend on various factors specific to each organization's needs and circumstances.
+                  {language === 'ar'
+                    ? "ومع ذلك، فإن فهم هيكل تكلفة مشروع تطبيق أودو تخطيط موارد المؤسسات أمر بالغ الأهمية للشركات للتخطيط بفعالية وضمان النشر الناجح. على عكس بعض حلول تخطيط موارد المؤسسات ذات نماذج التسعير الغامضة، يقدم أودو الشفافية في تكاليف الترخيص، لكن نفقات التطبيق الإجمالية تعتمد على عوامل مختلفة خاصة باحتياجات وظروف كل مؤسسة."
+                    : "However, understanding the cost structure of an Odoo ERP implementation project is critical for businesses to plan effectively and ensure a successful deployment. Unlike some ERP solutions with opaque pricing models, Odoo offers transparency in its licensing costs, but the total implementation expenses depend on various factors specific to each organization's needs and circumstances."
+                  }
                 </p>
                 <p>
-                  This comprehensive guide breaks down the costs associated with Odoo ERP implementation, helping decision-makers develop realistic budget expectations and plan for a successful digital transformation journey.
+                  {language === 'ar'
+                    ? "يفصل هذا الدليل الشامل التكاليف المرتبطة بتطبيق أودو تخطيط موارد المؤسسات، مما يساعد صناع القرار على وضع توقعات ميزانية واقعية والتخطيط لرحلة تحول رقمي ناجحة."
+                    : "This comprehensive guide breaks down the costs associated with Odoo ERP implementation, helping decision-makers develop realistic budget expectations and plan for a successful digital transformation journey."
+                  }
                 </p>
                 
-                <h2 id="key-factors" className="scroll-mt-20 font-black text-[#000000] mt-8">Key Factors Influencing Odoo Implementation Costs</h2>
+                <h2 id="key-factors" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'العوامل الرئيسية المؤثرة على تكاليف تطبيق أودو' : 'Key Factors Influencing Odoo Implementation Costs'}
+                </h2>
                 <p>
-                  Several critical factors determine the overall cost of an Odoo ERP implementation project:
+                  {language === 'ar'
+                    ? "عدة عوامل حاسمة تحدد التكلفة الإجمالية لمشروع تطبيق أودو تخطيط موارد المؤسسات:"
+                    : "Several critical factors determine the overall cost of an Odoo ERP implementation project:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Business Size and Complexity</h3>
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'حجم الأعمال وتعقيدها' : 'Business Size and Complexity'}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Company Size:</strong> Larger organizations typically require more complex implementations, additional users, and extensive data migration, which increase costs.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'حجم الشركة:' : 'Company Size:'}
+                      </strong> {language === 'ar'
+                        ? 'المؤسسات الأكبر تتطلب عادة تطبيقات أكثر تعقيداً ومستخدمين إضافيين وترحيل بيانات واسع النطاق، مما يزيد التكاليف.'
+                        : 'Larger organizations typically require more complex implementations, additional users, and extensive data migration, which increase costs.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Business Processes:</strong> The complexity of your existing business processes and the need for process re-engineering will impact implementation time and costs.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'العمليات التجارية:' : 'Business Processes:'}
+                      </strong> {language === 'ar'
+                        ? 'تعقيد عملياتك التجارية الحالية والحاجة لإعادة هندسة العمليات سيؤثر على وقت التطبيق والتكاليف.'
+                        : 'The complexity of your existing business processes and the need for process re-engineering will impact implementation time and costs.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Number of Users:</strong> Odoo licensing costs scale with the number of users, directly influencing the total project budget.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'عدد المستخدمين:' : 'Number of Users:'}
+                      </strong> {language === 'ar'
+                        ? 'تكاليف ترخيص أودو تزداد مع عدد المستخدمين، مما يؤثر مباشرة على إجمالي ميزانية المشروع.'
+                        : 'Odoo licensing costs scale with the number of users, directly influencing the total project budget.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Deployment Options</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'خيارات النشر' : 'Deployment Options'}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Cloud vs. On-premises:</strong> Odoo Cloud offers convenience with lower initial costs and automatic updates, while on-premises deployment provides more control but requires additional infrastructure and maintenance expenses.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'السحابة مقابل المحلي:' : 'Cloud vs. On-premises:'}
+                      </strong> {language === 'ar'
+                        ? 'أودو السحابي يوفر الراحة مع تكاليف أولية أقل وتحديثات تلقائية، بينما النشر المحلي يوفر مزيد من التحكم لكن يتطلب نفقات إضافية للبنية التحتية والصيانة.'
+                        : 'Odoo Cloud offers convenience with lower initial costs and automatic updates, while on-premises deployment provides more control but requires additional infrastructure and maintenance expenses.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Community vs. Enterprise:</strong> The free Community edition offers basic functionality but lacks enterprise features, support, and long-term version stability, which can impact total cost of ownership.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'المجتمعي مقابل المؤسسي:' : 'Community vs. Enterprise:'}
+                      </strong> {language === 'ar'
+                        ? 'الإصدار المجتمعي المجاني يقدم وظائف أساسية لكنه يفتقر لميزات المؤسسات والدعم واستقرار الإصدار طويل المدى، مما يمكن أن يؤثر على إجمالي تكلفة الملكية.'
+                        : 'The free Community edition offers basic functionality but lacks enterprise features, support, and long-term version stability, which can impact total cost of ownership.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Customization Requirements</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'متطلبات التخصيص' : 'Customization Requirements'}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Standard vs. Custom:</strong> Using Odoo's standard functionality is more cost-effective than extensive customizations, which require additional development time and resources.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'المعياري مقابل المخصص:' : 'Standard vs. Custom:'}
+                      </strong> {language === 'ar'
+                        ? 'استخدام وظائف أودو المعيارية أكثر فعالية من ناحية التكلفة من التخصيصات الواسعة، والتي تتطلب وقت تطوير إضافي وموارد.'
+                        : "Using Odoo's standard functionality is more cost-effective than extensive customizations, which require additional development time and resources."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Custom Modules:</strong> The need for custom module development to address specific business requirements significantly impacts implementation costs.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الوحدات المخصصة:' : 'Custom Modules:'}
+                      </strong> {language === 'ar'
+                        ? 'الحاجة لتطوير وحدات مخصصة لمعالجة متطلبات الأعمال المحددة تؤثر بشكل كبير على تكاليف التطبيق.'
+                        : 'The need for custom module development to address specific business requirements significantly impacts implementation costs.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Integrations:</strong> Connecting Odoo with existing systems (CRM, e-commerce platforms, payment gateways, etc.) adds complexity and cost to the implementation.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'التكاملات:' : 'Integrations:'}
+                      </strong> {language === 'ar'
+                        ? 'ربط أودو مع الأنظمة الحالية (إدارة علاقات العملاء، منصات التجارة الإلكترونية، بوابات الدفع، إلخ) يضيف تعقيداً وتكلفة للتطبيق.'
+                        : 'Connecting Odoo with existing systems (CRM, e-commerce platforms, payment gateways, etc.) adds complexity and cost to the implementation.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Implementation Approach</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'نهج التطبيق' : 'Implementation Approach'}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Phased vs. Big Bang:</strong> A phased implementation approach spread over time may reduce initial costs but can extend the overall project timeline, while a big bang approach requires more resources upfront.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'المرحلي مقابل البيج بانج:' : 'Phased vs. Big Bang:'}
+                      </strong> {language === 'ar'
+                        ? 'نهج التطبيق المرحلي المنتشر عبر الزمن قد يقلل التكاليف الأولية لكن يمكن أن يمدد الجدول الزمني الإجمالي للمشروع، بينما نهج البيج بانج يتطلب موارد أكثر مقدماً.'
+                        : 'A phased implementation approach spread over time may reduce initial costs but can extend the overall project timeline, while a big bang approach requires more resources upfront.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">In-house vs. Partner:</strong> Working with a certified Odoo partner provides expertise but adds professional service costs, while in-house implementation may save on service fees but risk project delays and inefficiencies.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'داخلي مقابل الشريك:' : 'In-house vs. Partner:'}
+                      </strong> {language === 'ar'
+                        ? 'العمل مع شريك أودو معتمد يوفر الخبرة لكن يضيف تكاليف خدمات احترافية، بينما التطبيق الداخلي قد يوفر رسوم الخدمات لكن يخاطر بتأخير المشروع وعدم الكفاءة.'
+                        : 'Working with a certified Odoo partner provides expertise but adds professional service costs, while in-house implementation may save on service fees but risk project delays and inefficiencies.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Project Management:</strong> The quality and experience of project management can significantly impact the efficiency and overall cost of the implementation.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'إدارة المشروع:' : 'Project Management:'}
+                      </strong> {language === 'ar'
+                        ? 'جودة وخبرة إدارة المشروع يمكن أن تؤثر بشكل كبير على كفاءة والتكلفة الإجمالية للتطبيق.'
+                        : 'The quality and experience of project management can significantly impact the efficiency and overall cost of the implementation.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Training Needs</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'احتياجات التدريب' : 'Training Needs'}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">User Training:</strong> Comprehensive training programs ensure successful adoption but add to the implementation costs.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تدريب المستخدمين:' : 'User Training:'}
+                      </strong> {language === 'ar'
+                        ? 'برامج التدريب الشاملة تضمن الاعتماد الناجح لكن تضيف لتكاليف التطبيق.'
+                        : 'Comprehensive training programs ensure successful adoption but add to the implementation costs.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Admin Training:</strong> Technical training for system administrators is essential for long-term system management and maintenance.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تدريب المديرين:' : 'Admin Training:'}
+                      </strong> {language === 'ar'
+                        ? 'التدريب التقني لمديري النظام ضروري لإدارة النظام طويل المدى والصيانة.'
+                        : 'Technical training for system administrators is essential for long-term system management and maintenance.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Documentation:</strong> Creating comprehensive user documentation adds costs but improves adoption and reduces long-term support needs.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'التوثيق:' : 'Documentation:'}
+                      </strong> {language === 'ar'
+                        ? 'إنشاء توثيق شامل للمستخدمين يضيف تكاليف لكن يحسن الاعتماد ويقلل احتياجات الدعم طويل المدى.'
+                        : 'Creating comprehensive user documentation adds costs but improves adoption and reduces long-term support needs.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="cost-breakdown" className="scroll-mt-20 font-black text-[#000000] mt-8">Odoo Implementation Cost Breakdown</h2>
+                <h2 id="cost-breakdown" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تفصيل تكاليف تطبيق أودو' : 'Odoo Implementation Cost Breakdown'}
+                </h2>
                 <p>
-                  To help you understand the financial implications of an Odoo ERP implementation, let's break down the costs into specific categories with typical price ranges based on business size:
+                  {language === 'ar'
+                    ? "لمساعدتك في فهم الآثار المالية لتطبيق أودو تخطيط موارد المؤسسات، دعنا نفصل التكاليف إلى فئات محددة مع نطاقات أسعار نموذجية بناءً على حجم الأعمال:"
+                    : "To help you understand the financial implications of an Odoo ERP implementation, let's break down the costs into specific categories with typical price ranges based on business size:"
+                  }
                 </p>
                 
                 <div className="overflow-x-auto my-8">
                   <Table>
-                    <TableCaption>Odoo Implementation Cost Breakdown by Business Size</TableCaption>
+                    <TableCaption>
+                      {language === 'ar' ? "تفصيل تكاليف تطبيق أودو حسب حجم الأعمال" : "Odoo Implementation Cost Breakdown by Business Size"}
+                    </TableCaption>
                     <TableHeader className="bg-primary/10">
                       <TableRow>
-                        <TableHead className="w-[200px] font-bold">Cost Component</TableHead>
-                        <TableHead className="font-bold">Small Business<br/>(5-50 employees)</TableHead>
-                        <TableHead className="font-bold">Medium Business<br/>(51-200 employees)</TableHead>
-                        <TableHead className="font-bold">Large Business<br/>(201+ employees)</TableHead>
+                        <TableHead className={`w-[200px] font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "مكون التكلفة" : "Cost Component"}
+                        </TableHead>
+                        <TableHead className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "الأعمال الصغيرة\n(5-50 موظف)" : "Small Business\n(5-50 employees)"}
+                        </TableHead>
+                        <TableHead className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "الأعمال المتوسطة\n(51-200 موظف)" : "Medium Business\n(51-200 employees)"}
+                        </TableHead>
+                        <TableHead className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "الأعمال الكبيرة\n(201+ موظف)" : "Large Business\n(201+ employees)"}
+                        </TableHead>
                       </TableRow>
                     </TableHeader>
                     <TableBody>
                       <TableRow>
-                        <TableCell className="font-semibold">Licensing (Annual)</TableCell>
-                        <TableCell>$5,000 - $15,000</TableCell>
-                        <TableCell>$15,000 - $50,000</TableCell>
-                        <TableCell>$50,000 - $150,000+</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "الترخيص (سنوي)" : "Licensing (Annual)"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$5,000 - $15,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$15,000 - $50,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$50,000 - $150,000+</TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Implementation Services</TableCell>
-                        <TableCell>$10,000 - $30,000</TableCell>
-                        <TableCell>$30,000 - $100,000</TableCell>
-                        <TableCell>$100,000 - $300,000+</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "خدمات التطبيق" : "Implementation Services"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$10,000 - $30,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$30,000 - $100,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$100,000 - $300,000+</TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Customization</TableCell>
-                        <TableCell>$5,000 - $20,000</TableCell>
-                        <TableCell>$20,000 - $80,000</TableCell>
-                        <TableCell>$80,000 - $250,000+</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "التخصيص" : "Customization"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$5,000 - $20,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$20,000 - $80,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$80,000 - $250,000+</TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Data Migration</TableCell>
-                        <TableCell>$2,000 - $8,000</TableCell>
-                        <TableCell>$8,000 - $25,000</TableCell>
-                        <TableCell>$25,000 - $100,000+</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "ترحيل البيانات" : "Data Migration"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$2,000 - $8,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$8,000 - $25,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$25,000 - $100,000+</TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Training</TableCell>
-                        <TableCell>$2,000 - $5,000</TableCell>
-                        <TableCell>$5,000 - $15,000</TableCell>
-                        <TableCell>$15,000 - $50,000+</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "التدريب" : "Training"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$2,000 - $5,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$5,000 - $15,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$15,000 - $50,000+</TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Integrations</TableCell>
-                        <TableCell>$3,000 - $10,000</TableCell>
-                        <TableCell>$10,000 - $40,000</TableCell>
-                        <TableCell>$40,000 - $150,000+</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "التكاملات" : "Integrations"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$3,000 - $10,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$10,000 - $40,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$40,000 - $150,000+</TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Infrastructure <br/>(On-premises only)</TableCell>
-                        <TableCell>$5,000 - $15,000</TableCell>
-                        <TableCell>$15,000 - $50,000</TableCell>
-                        <TableCell>$50,000 - $200,000+</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "البنية التحتية\n(محلي فقط)" : "Infrastructure\n(On-premises only)"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$5,000 - $15,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$15,000 - $50,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$50,000 - $200,000+</TableCell>
                       </TableRow>
                       <TableRow className="bg-gray-50">
-                        <TableCell className="font-bold">Total First Year</TableCell>
-                        <TableCell className="font-bold">$27,000 - $103,000</TableCell>
-                        <TableCell className="font-bold">$103,000 - $360,000</TableCell>
-                        <TableCell className="font-bold">$360,000 - $1,200,000+</TableCell>
+                        <TableCell className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "المجموع السنة الأولى" : "Total First Year"}
+                        </TableCell>
+                        <TableCell className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>$27,000 - $103,000</TableCell>
+                        <TableCell className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>$103,000 - $360,000</TableCell>
+                        <TableCell className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>$360,000 - $1,200,000+</TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Annual Recurring <br/>(Licenses + Support)</TableCell>
-                        <TableCell>$7,000 - $20,000</TableCell>
-                        <TableCell>$20,000 - $70,000</TableCell>
-                        <TableCell>$70,000 - $200,000+</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "التكرار السنوي\n(التراخيص + الدعم)" : "Annual Recurring\n(Licenses + Support)"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$7,000 - $20,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$20,000 - $70,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$70,000 - $200,000+</TableCell>
                       </TableRow>
                     </TableBody>
                   </Table>
                 </div>
                 
-                <p className="text-sm text-gray-500 italic">
-                  Note: These figures are approximate ranges and can vary based on specific business requirements, regional factors, and the chosen implementation partner. The costs are in USD and represent typical ranges for businesses in Saudi Arabia and the Middle East.
+                <p className={`text-sm text-gray-500 italic ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? "ملاحظة: هذه الأرقام نطاقات تقريبية ويمكن أن تختلف بناءً على متطلبات الأعمال المحددة والعوامل الإقليمية وشريك التطبيق المختار. التكاليف بالدولار الأمريكي وتمثل النطاقات النموذجية للشركات في المملكة العربية السعودية والشرق الأوسط."
+                    : "Note: These figures are approximate ranges and can vary based on specific business requirements, regional factors, and the chosen implementation partner. The costs are in USD and represent typical ranges for businesses in Saudi Arabia and the Middle East."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000] mt-6">Detailed Explanation of Cost Components</h3>
+                <h3 className={`font-bold text-[#000000] mt-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'شرح مفصل لمكونات التكلفة' : 'Detailed Explanation of Cost Components'}
+                </h3>
                 
                 <h4 className="font-semibold text-[#000000]">1. Licensing Costs</h4>
                 <ul className="space-y-2">
