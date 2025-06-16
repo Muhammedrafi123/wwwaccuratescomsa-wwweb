@@ -313,144 +313,73 @@ export default function OdooTrainingService() {
           backgroundColor="bg-gray-50"
         />
 
-        {/* Training Benefits */}
-        <section className="py-20">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                {language === 'ar' ? 'فوائد التدريب' : 'Training Benefits'}
-              </h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                {language === 'ar'
-                  ? 'استثمر في تدريب فريقك واحصل على عائد مضمون من خلال تحسين الأداء والإنتاجية'
-                  : 'Invest in your team training and get guaranteed returns through improved performance and productivity'
-                }
-              </p>
-            </div>
+        <ServiceBenefits
+          title={{
+            en: 'Training Benefits',
+            ar: 'فوائد التدريب'
+          }}
+          subtitle={{
+            en: 'Invest in your team training and get guaranteed returns through improved performance and productivity',
+            ar: 'استثمر في تدريب فريقك واحصل على عائد مضمون من خلال تحسين الأداء والإنتاجية'
+          }}
+          benefits={trainingBenefits}
+          backgroundColor="bg-white"
+        />
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {trainingBenefits.map((benefit, index) => (
-                <div key={index} className="text-center">
-                  <div className="bg-primary/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <div className="text-primary">{benefit.icon}</div>
-                  </div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                    {benefit.title}
-                  </h3>
-                  <p className="text-gray-600">
-                    {benefit.description}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <ServiceMethods
+          title={{
+            en: 'Training Methodology',
+            ar: 'منهجية التدريب'
+          }}
+          subtitle={{
+            en: 'We follow the latest training methodologies to ensure effective and productive learning experience',
+            ar: 'نتبع أحدث المنهجيات التدريبية لضمان تجربة تعلم فعالة ومثمرة'
+          }}
+          methods={trainingMethods}
+          backgroundColor="bg-gray-50"
+        />
 
-        {/* Training Methods */}
-        <section className="py-20 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                {language === 'ar' ? 'منهجية التدريب' : 'Training Methodology'}
-              </h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                {language === 'ar'
-                  ? 'نتبع أحدث المنهجيات التدريبية لضمان تجربة تعلم فعالة ومثمرة'
-                  : 'We follow the latest training methodologies to ensure effective and productive learning experience'
-                }
-              </p>
-            </div>
+        <ServiceCurriculum
+          title={{
+            en: 'Training Curriculum',
+            ar: 'محتوى التدريب'
+          }}
+          subtitle={{
+            en: 'Comprehensive training curriculum covering all aspects of Odoo from basics to advanced levels',
+            ar: 'منهج تدريبي شامل يغطي جميع جوانب نظام أودو من الأساسيات إلى المستويات المتقدمة'
+          }}
+          modules={curriculumModules}
+          backgroundColor="bg-white"
+        />
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {trainingMethods.map((method, index) => (
-                <Card key={index} className="text-center h-full">
-                  <CardContent className="pt-6">
-                    <div className="bg-secondary/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <div className="text-secondary">{method.icon}</div>
-                    </div>
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                      {method.title}
-                    </h3>
-                    <p className="text-gray-600">
-                      {method.description}
-                    </p>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Curriculum Overview */}
-        <section className="py-20">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                {language === 'ar' ? 'محتوى التدريب' : 'Training Curriculum'}
-              </h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                {language === 'ar'
-                  ? 'منهج تدريبي شامل يغطي جميع جوانب نظام أودو من الأساسيات إلى المستويات المتقدمة'
-                  : 'Comprehensive training curriculum covering all aspects of Odoo from basics to advanced levels'
-                }
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {curriculumModules.map((module, index) => (
-                <Card key={index}>
-                  <CardHeader>
-                    <CardTitle className="flex items-center gap-3">
-                      <div className="bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold">
-                        {index + 1}
-                      </div>
-                      {module.module}
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <ul className="space-y-3">
-                      {module.topics.map((topic, topicIndex) => (
-                        <li key={topicIndex} className="flex items-start gap-2">
-                          <CheckCircle className="h-4 w-4 text-green-500 mt-0.5 flex-shrink-0" />
-                          <span className="text-gray-700">{topic}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* CTA Section */}
-        <section className="py-20 bg-gradient-to-r from-primary to-secondary text-white">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              {language === 'ar' 
-                ? 'ابدأ رحلة التدريب الآن' 
-                : 'Start Your Training Journey Today'
-              }
-            </h2>
-            <p className="text-xl mb-8 opacity-90 max-w-3xl mx-auto">
-              {language === 'ar'
-                ? 'استثمر في مستقبل شركتك من خلال تدريب فريقك على أحدث تقنيات أودو. تواصل معنا اليوم للحصول على خطة تدريب مخصصة.'
-                : 'Invest in your company\'s future by training your team on the latest Odoo technologies. Contact us today for a customized training plan.'
-              }
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" variant="secondary" className="text-lg px-8 py-3">
-                <Calendar className="mr-2 h-5 w-5" />
-                {language === 'ar' ? 'احجز استشارة مجانية' : 'Book Free Consultation'}
-              </Button>
-              <Button size="lg" variant="outline" className="text-lg px-8 py-3 border-white text-white hover:bg-white hover:text-primary" asChild>
-                <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
-                  {language === 'ar' ? 'تواصل معنا' : 'Contact Us'}
-                </Link>
-              </Button>
-            </div>
-          </div>
-        </section>
+        <ServiceCTA
+          title={{
+            en: 'Start Your Training Journey Today',
+            ar: 'ابدأ رحلة التدريب الآن'
+          }}
+          subtitle={{
+            en: 'Invest in your company\'s future by training your team on the latest Odoo technologies. Contact us today for a customized training plan.',
+            ar: 'استثمر في مستقبل شركتك من خلال تدريب فريقك على أحدث تقنيات أودو. تواصل معنا اليوم للحصول على خطة تدريب مخصصة.'
+          }}
+          buttons={[
+            {
+              text: {
+                en: 'Book Free Consultation',
+                ar: 'احجز استشارة مجانية'
+              },
+              icon: <Calendar className="h-5 w-5" />,
+              variant: 'secondary'
+            },
+            {
+              text: {
+                en: 'Contact Us',
+                ar: 'تواصل معنا'
+              },
+              variant: 'outline',
+              href: `${language === 'ar' ? '/ar' : ''}/contact`
+            }
+          ]}
+        />
       </div>
     </>
   );
