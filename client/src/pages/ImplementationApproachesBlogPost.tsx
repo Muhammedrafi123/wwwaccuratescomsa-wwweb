@@ -133,23 +133,24 @@ export default function ImplementationApproachesBlogPost() {
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-5xl mx-auto">
-              <div className="flex flex-wrap items-center gap-3 mb-3">
+              <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
-                  ERP Strategy
+                  {language === 'ar' ? "استراتيجية تخطيط موارد المؤسسات" : "ERP Strategy"}
                 </span>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Calendar className="h-4 w-4 mr-1" />
-                  <span>March 22, 2024</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? "22 مارس 2024" : "March 22, 2024"}</span>
                 </div>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Clock className="h-4 w-4 mr-1" />
-                  <span>6 min read</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? "6 دقائق قراءة" : "6 min read"}</span>
                 </div>
-                <div className="flex items-center ml-auto">
+                <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
                     <PopoverTrigger asChild>
                       <Button variant="outline" className="rounded-full" size="sm">
-                        <Share2 className="h-4 w-4 mr-2" /> Share
+                        <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                        {language === 'ar' ? "مشاركة" : "Share"}
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-2" side="bottom" align="end">
@@ -193,23 +194,36 @@ export default function ImplementationApproachesBlogPost() {
                 </div>
               </div>
               
-              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
-                ERP Implementation Approaches: Choosing the Best Strategy for Your Business
+              <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? "مناهج تطبيق تخطيط موارد المؤسسات: اختيار أفضل استراتيجية لعملك"
+                  : "ERP Implementation Approaches: Choosing the Best Strategy for Your Business"
+                }
               </h1>
               
-              <p className="text-xl text-gray-700 mb-6">
-                Explore different ERP implementation strategies and methodologies to determine which approach aligns best with your organization's goals, resources, and timelines.
+              <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "استكشف استراتيجيات ومنهجيات تطبيق تخطيط موارد المؤسسات المختلفة لتحديد النهج الذي يتماشى بشكل أفضل مع أهداف مؤسستك ومواردها والجداول الزمنية."
+                  : "Explore different ERP implementation strategies and methodologies to determine which approach aligns best with your organization's goals, resources, and timelines."
+                }
               </p>
               
               {/* Author Info */}
-              <div className="flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg">
+              <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                 <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
                 <div>
-                  <h3 className="font-black text-lg">Mohammed Roshan</h3>
-                  <p className="text-gray-600 text-sm mb-1">Odoo Functional Consultant | Accurate Management Systems</p>
-                  <div className="flex items-center gap-3">
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? "محمد روشان" : "Mohammed Roshan"}
+                  </h3>
+                  <p className="text-gray-600 text-sm mb-1">
+                    {language === 'ar' 
+                      ? "مستشار أودو الوظيفي | أنظمة الإدارة الدقيقة"
+                      : "Odoo Functional Consultant | Accurate Management Systems"
+                    }
+                  </p>
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <Linkedin className="w-4 h-4" />
                     </a>
@@ -226,47 +240,71 @@ export default function ImplementationApproachesBlogPost() {
                 </div>
               </div>
               
-              <div className="flex justify-start mb-4">
+              <div className={`flex mb-4 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-black">Certified</span>
+                  <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                    {language === 'ar' ? "معتمد" : "Certified"}
+                  </span>
                   <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-black">Silver Partner</span>
+                  <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
+                    {language === 'ar' ? "شريك فضي" : "Silver Partner"}
+                  </span>
                 </div>
               </div>
               
               {/* Table of Contents */}
               <Card className="mb-8">
-                <CardContent className="p-6">
-                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
+                <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-black text-lg mb-4">
+                    {language === 'ar' ? "جدول المحتويات" : "Table of Contents"}
+                  </h3>
                   <ul className="space-y-2 text-gray-700">
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#introduction" className="hover:text-primary transition-colors">Introduction: Why ERP Implementation Matters</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#introduction" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "المقدمة: لماذا يهم تطبيق تخطيط موارد المؤسسات" : "Introduction: Why ERP Implementation Matters"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#key-approaches" className="hover:text-primary transition-colors">Key ERP Implementation Approaches</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#key-approaches" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "مناهج تطبيق تخطيط موارد المؤسسات الرئيسية" : "Key ERP Implementation Approaches"}
+                      </a>
                     </li>
-                    <li className="flex items-start">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary mt-1" />
-                      <div className="flex flex-col">
-                        <a href="#big-bang" className="hover:text-primary transition-colors">1. Big Bang Implementation</a>
-                        <a href="#phased" className="hover:text-primary transition-colors ml-5 text-sm">2. Phased Rollout Implementation</a>
-                        <a href="#parallel" className="hover:text-primary transition-colors ml-5 text-sm">3. Parallel Implementation</a>
-                        <a href="#hybrid" className="hover:text-primary transition-colors ml-5 text-sm">4. Hybrid Implementation</a>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary mt-1 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <div className={`flex flex-col ${language === 'ar' ? 'text-right' : ''}`}>
+                        <a href="#big-bang" className="hover:text-primary transition-colors">
+                          {language === 'ar' ? "1. تطبيق البيج بانج (الانتقال الكامل)" : "1. Big Bang Implementation"}
+                        </a>
+                        <a href="#phased" className={`hover:text-primary transition-colors text-sm ${language === 'ar' ? 'mr-5' : 'ml-5'}`}>
+                          {language === 'ar' ? "2. تطبيق الطرح المرحلي" : "2. Phased Rollout Implementation"}
+                        </a>
+                        <a href="#parallel" className={`hover:text-primary transition-colors text-sm ${language === 'ar' ? 'mr-5' : 'ml-5'}`}>
+                          {language === 'ar' ? "3. التطبيق المتوازي" : "3. Parallel Implementation"}
+                        </a>
+                        <a href="#hybrid" className={`hover:text-primary transition-colors text-sm ${language === 'ar' ? 'mr-5' : 'ml-5'}`}>
+                          {language === 'ar' ? "4. التطبيق الهجين" : "4. Hybrid Implementation"}
+                        </a>
                       </div>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#comparison" className="hover:text-primary transition-colors">Approach Comparison Matrix</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#comparison" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "مصفوفة مقارنة المناهج" : "Approach Comparison Matrix"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#how-to-choose" className="hover:text-primary transition-colors">How to Choose the Right ERP Implementation Approach</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#how-to-choose" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "كيفية اختيار النهج المناسب لتطبيق تخطيط موارد المؤسسات" : "How to Choose the Right ERP Implementation Approach"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#conclusion" className="hover:text-primary transition-colors">Conclusion</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#conclusion" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "الخلاصة" : "Conclusion"}
+                      </a>
                     </li>
                   </ul>
                 </CardContent>
@@ -279,47 +317,85 @@ export default function ImplementationApproachesBlogPost() {
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="prose prose-lg prose-teal max-w-none">
-                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">Introduction: Why ERP Implementation Matters</h2>
+              <div className={`prose prose-lg prose-teal max-w-none ${language === 'ar' ? 'text-right' : ''}`}>
+                <h2 id="introduction" className={`scroll-mt-20 font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "المقدمة: لماذا يهم تطبيق تخطيط موارد المؤسسات" : "Introduction: Why ERP Implementation Matters"}
+                </h2>
                 <p>
-                  Enterprise Resource Planning (ERP) systems are the backbone of modern business operations, integrating various departments and functions into a unified platform. However, the path to a successful ERP implementation is fraught with challenges, and selecting the right implementation approach is one of the most critical decisions an organization must make.
+                  {language === 'ar'
+                    ? "تُعتبر أنظمة تخطيط موارد المؤسسات (ERP) العمود الفقري لعمليات الأعمال الحديثة، حيث تدمج الأقسام والوظائف المختلفة في منصة موحدة. ومع ذلك، فإن الطريق إلى تطبيق ناجح لتخطيط موارد المؤسسات مليء بالتحديات، واختيار النهج المناسب للتطبيق هو أحد أهم القرارات التي يجب على المؤسسة اتخاذها."
+                    : "Enterprise Resource Planning (ERP) systems are the backbone of modern business operations, integrating various departments and functions into a unified platform. However, the path to a successful ERP implementation is fraught with challenges, and selecting the right implementation approach is one of the most critical decisions an organization must make."
+                  }
                 </p>
                 <p>
-                  The implementation strategy you choose significantly impacts the timeline, resource requirements, risk profile, and ultimately, the success of your ERP project. A poorly chosen approach can lead to extended downtime, budget overruns, user resistance, and even implementation failure. According to industry research, approximately 60% of ERP implementations face significant delays or budgetary issues, with the implementation approach being a key contributing factor.
+                  {language === 'ar'
+                    ? "تؤثر استراتيجية التطبيق التي تختارها بشكل كبير على الجدول الزمني ومتطلبات الموارد وملف المخاطر، وفي النهاية، على نجاح مشروع تخطيط موارد المؤسسات الخاص بك. يمكن أن يؤدي اختيار النهج الخاطئ إلى توقف ممتد، وتجاوز الميزانية، ومقاومة المستخدمين، وحتى فشل التطبيق. وفقاً لأبحاث الصناعة، حوالي 60% من تطبيقات تخطيط موارد المؤسسات تواجه تأخيرات كبيرة أو مشاكل في الميزانية، مع كون نهج التطبيق عاملاً مساهماً رئيسياً."
+                    : "The implementation strategy you choose significantly impacts the timeline, resource requirements, risk profile, and ultimately, the success of your ERP project. A poorly chosen approach can lead to extended downtime, budget overruns, user resistance, and even implementation failure. According to industry research, approximately 60% of ERP implementations face significant delays or budgetary issues, with the implementation approach being a key contributing factor."
+                  }
                 </p>
                 <p>
-                  This comprehensive guide explores the various ERP implementation approaches, their advantages and disadvantages, and provides a framework to help you select the most suitable strategy for your organization's unique needs and constraints.
+                  {language === 'ar'
+                    ? "يستكشف هذا الدليل الشامل مناهج تطبيق تخطيط موارد المؤسسات المختلفة، ومزاياها وعيوبها، ويوفر إطار عمل لمساعدتك في اختيار الاستراتيجية الأنسب للاحتياجات والقيود الفريدة لمؤسستك."
+                    : "This comprehensive guide explores the various ERP implementation approaches, their advantages and disadvantages, and provides a framework to help you select the most suitable strategy for your organization's unique needs and constraints."
+                  }
                 </p>
                 
-                <h2 id="key-approaches" className="scroll-mt-20 font-black text-[#000000] mt-8">Key ERP Implementation Approaches</h2>
+                <h2 id="key-approaches" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "مناهج تطبيق تخطيط موارد المؤسسات الرئيسية" : "Key ERP Implementation Approaches"}
+                </h2>
                 <p>
-                  There are four primary approaches to ERP implementation that organizations typically consider:
+                  {language === 'ar'
+                    ? "هناك أربعة مناهج أساسية لتطبيق تخطيط موارد المؤسسات تأخذها المؤسسات عادة في الاعتبار:"
+                    : "There are four primary approaches to ERP implementation that organizations typically consider:"
+                  }
                 </p>
                 
-                <h3 id="big-bang" className="scroll-mt-20 font-bold text-[#000000] mt-6">1. Big Bang Implementation</h3>
+                <h3 id="big-bang" className={`scroll-mt-20 font-bold text-[#000000] mt-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "1. تطبيق البيج بانج (الانتقال الكامل)" : "1. Big Bang Implementation"}
+                </h3>
                 <p>
-                  In a Big Bang implementation, the entire ERP system is deployed across the organization all at once. This approach involves implementing all modules and functionality simultaneously, with a single go-live date when the legacy systems are switched off and the new ERP system takes over.
+                  {language === 'ar'
+                    ? "في تطبيق البيج بانج، يتم نشر نظام تخطيط موارد المؤسسات بأكمله عبر المؤسسة دفعة واحدة. يتضمن هذا النهج تطبيق جميع الوحدات والوظائف في وقت واحد، مع تاريخ تشغيل واحد حيث يتم إيقاف الأنظمة القديمة ويتولى نظام تخطيط موارد المؤسسات الجديد العمل."
+                    : "In a Big Bang implementation, the entire ERP system is deployed across the organization all at once. This approach involves implementing all modules and functionality simultaneously, with a single go-live date when the legacy systems are switched off and the new ERP system takes over."
+                  }
                 </p>
                 
                 <div className="bg-gray-50 p-6 rounded-lg my-6">
-                  <h4 className="font-semibold text-[#000000]">Key Characteristics:</h4>
+                  <h4 className={`font-semibold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "الخصائص الرئيسية:" : "Key Characteristics:"}
+                  </h4>
                   <ul className="space-y-2 mt-3">
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Single Cutover Date:</strong> The entire organization transitions from legacy systems to the new ERP system on a predetermined date.
+                        <strong className="text-black">
+                          {language === 'ar' ? "تاريخ انتقال واحد:" : "Single Cutover Date:"}
+                        </strong> {language === 'ar' 
+                          ? "تنتقل المؤسسة بأكملها من الأنظمة القديمة إلى نظام تخطيط موارد المؤسسات الجديد في تاريخ محدد مسبقاً."
+                          : "The entire organization transitions from legacy systems to the new ERP system on a predetermined date."
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Complete System Switch:</strong> All modules and functionality are implemented and activated simultaneously.
+                        <strong className="text-black">
+                          {language === 'ar' ? "تبديل كامل للنظام:" : "Complete System Switch:"}
+                        </strong> {language === 'ar'
+                          ? "يتم تطبيق وتفعيل جميع الوحدات والوظائف في وقت واحد."
+                          : "All modules and functionality are implemented and activated simultaneously."
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Organization-wide Impact:</strong> All departments and business units are affected at the same time.
+                        <strong className="text-black">
+                          {language === 'ar' ? "تأثير على مستوى المؤسسة:" : "Organization-wide Impact:"}
+                        </strong> {language === 'ar'
+                          ? "جميع الأقسام ووحدات الأعمال تتأثر في نفس الوقت."
+                          : "All departments and business units are affected at the same time."
+                        }
                       </div>
                     </li>
                   </ul>
