@@ -642,279 +642,502 @@ export default function ImplementationCostsBlogPost() {
                   {language === 'ar' ? 'شرح مفصل لمكونات التكلفة' : 'Detailed Explanation of Cost Components'}
                 </h3>
                 
-                <h4 className="font-semibold text-[#000000]">1. Licensing Costs</h4>
+                <h4 className={`font-semibold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '1. تكاليف الترخيص' : '1. Licensing Costs'}
+                </h4>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>User-based pricing:</strong> Odoo Enterprise licenses typically cost $24-36 per user per month (billed annually), depending on the number of users and apps.
+                      <strong>
+                        {language === 'ar' ? 'التسعير القائم على المستخدم:' : 'User-based pricing:'}
+                      </strong> {language === 'ar'
+                        ? 'تراخيص أودو المؤسسي تكلف عادة 24-36 دولار لكل مستخدم شهرياً (تُفوتر سنوياً)، اعتماداً على عدد المستخدمين والتطبيقات.'
+                        : 'Odoo Enterprise licenses typically cost $24-36 per user per month (billed annually), depending on the number of users and apps.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>App selection:</strong> Each additional Odoo app adds to the licensing cost, though volume discounts are available.
+                      <strong>
+                        {language === 'ar' ? 'اختيار التطبيقات:' : 'App selection:'}
+                      </strong> {language === 'ar'
+                        ? 'كل تطبيق أودو إضافي يضيف لتكلفة الترخيص، رغم توفر خصومات الكمية.'
+                        : 'Each additional Odoo app adds to the licensing cost, though volume discounts are available.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Community Edition:</strong> The open-source Community Edition has no licensing costs but lacks many enterprise features and official support.
+                      <strong>
+                        {language === 'ar' ? 'إصدار المجتمع:' : 'Community Edition:'}
+                      </strong> {language === 'ar'
+                        ? 'الإصدار المجتمعي مفتوح المصدر ليس له تكاليف ترخيص لكنه يفتقر للعديد من ميزات المؤسسات والدعم الرسمي.'
+                        : 'The open-source Community Edition has no licensing costs but lacks many enterprise features and official support.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h4 className="font-semibold text-[#000000] mt-4">2. Implementation Services</h4>
+                <h4 className={`font-semibold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '2. خدمات التطبيق' : '2. Implementation Services'}
+                </h4>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Discovery and planning:</strong> Business analysis, requirement gathering, and solution design ($5,000-$30,000+).
+                      <strong>
+                        {language === 'ar' ? 'الاكتشاف والتخطيط:' : 'Discovery and planning:'}
+                      </strong> {language === 'ar'
+                        ? 'تحليل الأعمال وجمع المتطلبات وتصميم الحلول (5,000-30,000+ دولار).'
+                        : 'Business analysis, requirement gathering, and solution design ($5,000-$30,000+).'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Configuration:</strong> Setting up Odoo to match business processes ($5,000-$50,000+).
+                      <strong>
+                        {language === 'ar' ? 'التهيئة:' : 'Configuration:'}
+                      </strong> {language === 'ar'
+                        ? 'إعداد أودو لمطابقة العمليات التجارية (5,000-50,000+ دولار).'
+                        : 'Setting up Odoo to match business processes ($5,000-$50,000+).'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Project management:</strong> Typically 15-25% of the total implementation cost.
+                      <strong>
+                        {language === 'ar' ? 'إدارة المشروع:' : 'Project management:'}
+                      </strong> {language === 'ar'
+                        ? 'عادة 15-25% من إجمالي تكلفة التطبيق.'
+                        : 'Typically 15-25% of the total implementation cost.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Testing and quality assurance:</strong> Ensuring the system meets requirements ($3,000-$40,000+).
+                      <strong>
+                        {language === 'ar' ? 'الاختبار وضمان الجودة:' : 'Testing and quality assurance:'}
+                      </strong> {language === 'ar'
+                        ? 'ضمان أن النظام يلبي المتطلبات (3,000-40,000+ دولار).'
+                        : 'Ensuring the system meets requirements ($3,000-$40,000+).'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h4 className="font-semibold text-[#000000] mt-4">3. Customization</h4>
+                <h4 className={`font-semibold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '3. التخصيص' : '3. Customization'}
+                </h4>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Custom module development:</strong> Typically $80-150 per hour, with custom modules ranging from $5,000 to $50,000+ depending on complexity.
+                      <strong>
+                        {language === 'ar' ? 'تطوير الوحدات المخصصة:' : 'Custom module development:'}
+                      </strong> {language === 'ar'
+                        ? 'عادة 80-150 دولار في الساعة، مع الوحدات المخصصة تتراوح من 5,000 إلى 50,000+ دولار اعتماداً على التعقيد.'
+                        : 'Typically $80-150 per hour, with custom modules ranging from $5,000 to $50,000+ depending on complexity.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>UI/UX modifications:</strong> Custom interfaces and user experience enhancements ($2,000-$20,000+).
+                      <strong>
+                        {language === 'ar' ? 'تعديلات واجهة المستخدم/التجربة:' : 'UI/UX modifications:'}
+                      </strong> {language === 'ar'
+                        ? 'واجهات مخصصة وتحسينات تجربة المستخدم (2,000-20,000+ دولار).'
+                        : 'Custom interfaces and user experience enhancements ($2,000-$20,000+).'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Reports and dashboards:</strong> Custom reporting solutions ($1,000-$15,000+).
+                      <strong>
+                        {language === 'ar' ? 'التقارير ولوحات المعلومات:' : 'Reports and dashboards:'}
+                      </strong> {language === 'ar'
+                        ? 'حلول التقارير المخصصة (1,000-15,000+ دولار).'
+                        : 'Custom reporting solutions ($1,000-$15,000+).'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h4 className="font-semibold text-[#000000] mt-4">4. Data Migration</h4>
+                <h4 className={`font-semibold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '4. ترحيل البيانات' : '4. Data Migration'}
+                </h4>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Data cleaning and preparation:</strong> Often overlooked but crucial for successful migration ($1,000-$20,000+).
+                      <strong>
+                        {language === 'ar' ? 'تنظيف وإعداد البيانات:' : 'Data cleaning and preparation:'}
+                      </strong> {language === 'ar'
+                        ? 'غالباً ما يُتجاهل لكنه بالغ الأهمية للترحيل الناجح (1,000-20,000+ دولار).'
+                        : 'Often overlooked but crucial for successful migration ($1,000-$20,000+).'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Data mapping and transformation:</strong> Converting data to match Odoo's structure ($1,000-$30,000+).
+                      <strong>
+                        {language === 'ar' ? 'تخطيط وتحويل البيانات:' : 'Data mapping and transformation:'}
+                      </strong> {language === 'ar'
+                        ? 'تحويل البيانات لتطابق هيكل أودو (1,000-30,000+ دولار).'
+                        : "Converting data to match Odoo's structure ($1,000-$30,000+)."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Migration execution and validation:</strong> Ensuring data accuracy after migration ($2,000-$50,000+).
+                      <strong>
+                        {language === 'ar' ? 'تنفيذ وتحقق الترحيل:' : 'Migration execution and validation:'}
+                      </strong> {language === 'ar'
+                        ? 'ضمان دقة البيانات بعد الترحيل (2,000-50,000+ دولار).'
+                        : 'Ensuring data accuracy after migration ($2,000-$50,000+).'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h4 className="font-semibold text-[#000000] mt-4">5. Training</h4>
+                <h4 className={`font-semibold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '5. التدريب' : '5. Training'}
+                </h4>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>End-user training:</strong> Role-based training for staff ($100-$300 per user).
+                      <strong>
+                        {language === 'ar' ? 'تدريب المستخدمين النهائيين:' : 'End-user training:'}
+                      </strong> {language === 'ar'
+                        ? 'تدريب قائم على الأدوار للموظفين (100-300 دولار لكل مستخدم).'
+                        : 'Role-based training for staff ($100-$300 per user).'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Admin training:</strong> Technical training for system administrators ($2,000-$10,000).
+                      <strong>
+                        {language === 'ar' ? 'تدريب المديرين:' : 'Admin training:'}
+                      </strong> {language === 'ar'
+                        ? 'تدريب تقني لمديري النظام (2,000-10,000 دولار).'
+                        : 'Technical training for system administrators ($2,000-$10,000).'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Documentation:</strong> Custom user manuals and process guides ($1,000-$15,000).
+                      <strong>
+                        {language === 'ar' ? 'التوثيق:' : 'Documentation:'}
+                      </strong> {language === 'ar'
+                        ? 'دلائل المستخدمين المخصصة وأدلة العمليات (1,000-15,000 دولار).'
+                        : 'Custom user manuals and process guides ($1,000-$15,000).'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h4 className="font-semibold text-[#000000] mt-4">6. Ongoing Support and Maintenance</h4>
+                <h4 className={`font-semibold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '6. الدعم والصيانة المستمرة' : '6. Ongoing Support and Maintenance'}
+                </h4>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Support packages:</strong> Typically 15-25% of the license cost annually.
+                      <strong>
+                        {language === 'ar' ? 'حزم الدعم:' : 'Support packages:'}
+                      </strong> {language === 'ar'
+                        ? 'عادة 15-25% من تكلفة الترخيص سنوياً.'
+                        : 'Typically 15-25% of the license cost annually.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Updates and upgrades:</strong> Managing version updates and ensuring customizations remain compatible.
+                      <strong>
+                        {language === 'ar' ? 'التحديثات والترقيات:' : 'Updates and upgrades:'}
+                      </strong> {language === 'ar'
+                        ? 'إدارة تحديثات الإصدار وضمان بقاء التخصيصات متوافقة.'
+                        : 'Managing version updates and ensuring customizations remain compatible.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <DollarSign className="h-4 w-4 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <DollarSign className={`h-4 w-4 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong>Hosting and infrastructure:</strong> Monthly costs for cloud hosting or maintaining on-premises servers.
+                      <strong>
+                        {language === 'ar' ? 'الاستضافة والبنية التحتية:' : 'Hosting and infrastructure:'}
+                      </strong> {language === 'ar'
+                        ? 'التكاليف الشهرية للاستضافة السحابية أو صيانة الخوادم المحلية.'
+                        : 'Monthly costs for cloud hosting or maintaining on-premises servers.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="roi" className="scroll-mt-20 font-black text-[#000000] mt-8">ROI Highlights of Odoo ERP Implementation</h2>
+                <h2 id="roi" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'عائد الاستثمار المميز لتطبيق أودو تخطيط موارد المؤسسات' : 'ROI Highlights of Odoo ERP Implementation'}
+                </h2>
                 <p>
-                  While the costs of implementing Odoo ERP may seem significant, it's essential to consider the return on investment (ROI) that businesses typically achieve:
+                  {language === 'ar'
+                    ? "بينما قد تبدو تكاليف تطبيق أودو تخطيط موارد المؤسسات كبيرة، من الضروري النظر في عائد الاستثمار الذي تحققه الشركات عادة:"
+                    : "While the costs of implementing Odoo ERP may seem significant, it's essential to consider the return on investment (ROI) that businesses typically achieve:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Cost Savings</h3>
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'توفير التكاليف' : 'Cost Savings'}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Operational Efficiency:</strong> Businesses typically report 15-30% improvement in operational efficiency through process automation and streamlining.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الكفاءة التشغيلية:' : 'Operational Efficiency:'}
+                      </strong> {language === 'ar'
+                        ? 'الشركات تقرر عادة تحسن 15-30% في الكفاءة التشغيلية من خلال أتمتة العمليات وتبسيطها.'
+                        : 'Businesses typically report 15-30% improvement in operational efficiency through process automation and streamlining.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Reduced IT Costs:</strong> Consolidating multiple systems into one integrated ERP solution can reduce IT maintenance costs by 20-35%.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تقليل تكاليف تقنية المعلومات:' : 'Reduced IT Costs:'}
+                      </strong> {language === 'ar'
+                        ? 'دمج أنظمة متعددة في حل تخطيط موارد مؤسسات متكامل واحد يمكن أن يقلل تكاليف صيانة تقنية المعلومات بنسبة 20-35%.'
+                        : 'Consolidating multiple systems into one integrated ERP solution can reduce IT maintenance costs by 20-35%.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Inventory Optimization:</strong> Better inventory management often leads to 10-25% reduction in inventory holding costs.
-                    </div>
-                  </li>
-                </ul>
-                
-                <h3 className="font-bold text-[#000000] mt-4">Revenue Enhancement</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Improved Customer Service:</strong> Enhanced CRM capabilities and streamlined operations typically improve customer satisfaction and retention by 15-25%.
-                    </div>
-                  </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Better Decision Making:</strong> Real-time analytics and reporting enable faster, data-driven decisions that can increase profitability by 5-15%.
-                    </div>
-                  </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Scalability:</strong> Odoo's modular approach allows businesses to scale operations and enter new markets more efficiently, supporting revenue growth.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تحسين المخزون:' : 'Inventory Optimization:'}
+                      </strong> {language === 'ar'
+                        ? 'إدارة المخزون الأفضل غالباً ما تؤدي إلى تقليل 10-25% في تكاليف حفظ المخزون.'
+                        : 'Better inventory management often leads to 10-25% reduction in inventory holding costs.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Typical ROI Timeframe</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تعزيز الإيرادات' : 'Revenue Enhancement'}
+                </h3>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Small Businesses:</strong> Typically achieve ROI within 6-18 months after implementation.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تحسين خدمة العملاء:' : 'Improved Customer Service:'}
+                      </strong> {language === 'ar'
+                        ? 'قدرات إدارة علاقات العملاء المحسنة والعمليات المبسطة تحسن عادة رضا العملاء والاحتفاظ بهم بنسبة 15-25%.'
+                        : 'Enhanced CRM capabilities and streamlined operations typically improve customer satisfaction and retention by 15-25%.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Medium Businesses:</strong> Usually see ROI within 12-24 months.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'اتخاذ قرارات أفضل:' : 'Better Decision Making:'}
+                      </strong> {language === 'ar'
+                        ? 'التحليلات والتقارير في الوقت الفعلي تمكن من قرارات أسرع قائمة على البيانات يمكن أن تزيد الربحية بنسبة 5-15%.'
+                        : 'Real-time analytics and reporting enable faster, data-driven decisions that can increase profitability by 5-15%.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Large Enterprises:</strong> Typically experience ROI within 18-36 months, with longer-term strategic benefits continuing beyond.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'قابلية التوسع:' : 'Scalability:'}
+                      </strong> {language === 'ar'
+                        ? 'نهج أودو المعياري يسمح للشركات بتوسيع العمليات ودخول أسواق جديدة بكفاءة أكبر، مما يدعم نمو الإيرادات.'
+                        : "Odoo's modular approach allows businesses to scale operations and enter new markets more efficiently, supporting revenue growth."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="how-accurate-helps" className="scroll-mt-20 font-black text-[#000000] mt-8">How Accurate's Services Help</h2>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'الإطار الزمني النموذجي لعائد الاستثمار' : 'Typical ROI Timeframe'}
+                </h3>
+                <ul className="space-y-3">
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الشركات الصغيرة:' : 'Small Businesses:'}
+                      </strong> {language === 'ar'
+                        ? 'تحقق عادة عائد الاستثمار خلال 6-18 شهر بعد التطبيق.'
+                        : 'Typically achieve ROI within 6-18 months after implementation.'
+                      }
+                    </div>
+                  </li>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الشركات المتوسطة:' : 'Medium Businesses:'}
+                      </strong> {language === 'ar'
+                        ? 'ترى عادة عائد الاستثمار خلال 12-24 شهر.'
+                        : 'Usually see ROI within 12-24 months.'
+                      }
+                    </div>
+                  </li>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? 'المؤسسات الكبيرة:' : 'Large Enterprises:'}
+                      </strong> {language === 'ar'
+                        ? 'تختبر عادة عائد الاستثمار خلال 18-36 شهر، مع فوائد استراتيجية طويلة المدى تستمر بعد ذلك.'
+                        : 'Typically experience ROI within 18-36 months, with longer-term strategic benefits continuing beyond.'
+                      }
+                    </div>
+                  </li>
+                </ul>
+                
+                <h2 id="how-accurate-helps" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'كيف تساعد خدمات أنظمة الإدارة الدقيقة' : "How Accurate's Services Help"}
+                </h2>
                 <p>
-                  As a certified Odoo Silver Partner in Saudi Arabia, Accurate Management Systems offers several advantages that can help optimize your Odoo implementation costs while maximizing value:
+                  {language === 'ar'
+                    ? "كشريك أودو فضي معتمد في المملكة العربية السعودية، تقدم أنظمة الإدارة الدقيقة عدة مزايا يمكنها المساعدة في تحسين تكاليف تطبيق أودو الخاص بك بينما تحقق أقصى قيمة:"
+                    : "As a certified Odoo Silver Partner in Saudi Arabia, Accurate Management Systems offers several advantages that can help optimize your Odoo implementation costs while maximizing value:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Fixed Price Implementation</h3>
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تطبيق بسعر ثابت' : 'Fixed Price Implementation'}
+                </h3>
                 <p>
-                  We offer fixed-price implementation packages that provide cost certainty and eliminate the risk of budget overruns. Our transparent pricing model ensures you know exactly what you're paying for and why.
+                  {language === 'ar'
+                    ? "نقدم حزم تطبيق بسعر ثابت توفر يقين التكلفة وتزيل مخاطر تجاوز الميزانية. نموذج التسعير الشفاف الخاص بنا يضمن معرفتك بالضبط ما تدفع مقابله ولماذا."
+                    : "We offer fixed-price implementation packages that provide cost certainty and eliminate the risk of budget overruns. Our transparent pricing model ensures you know exactly what you're paying for and why."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Phased Approach</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'النهج المرحلي' : 'Phased Approach'}
+                </h3>
                 <p>
-                  Our recommended phased implementation approach allows you to spread costs over time while prioritizing the most critical business areas first. This approach delivers value faster while managing cash flow more effectively.
+                  {language === 'ar'
+                    ? "نهج التطبيق المرحلي الموصى به لدينا يسمح لك بتوزيع التكاليف عبر الزمن بينما تعطي الأولوية لمجالات الأعمال الأكثر أهمية أولاً. هذا النهج يقدم القيمة أسرع بينما يدير التدفق النقدي بفعالية أكبر."
+                    : "Our recommended phased implementation approach allows you to spread costs over time while prioritizing the most critical business areas first. This approach delivers value faster while managing cash flow more effectively."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Local Expertise</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'الخبرة المحلية' : 'Local Expertise'}
+                </h3>
                 <p>
-                  Our deep understanding of the Saudi Arabian business environment, including regulatory requirements, local business practices, and cultural factors, helps avoid costly rework and ensures your Odoo implementation is optimized for the local market.
+                  {language === 'ar'
+                    ? "فهمنا العميق لبيئة الأعمال السعودية، بما في ذلك المتطلبات التنظيمية والممارسات التجارية المحلية والعوامل الثقافية، يساعد في تجنب إعادة العمل المكلفة ويضمن تحسين تطبيق أودو الخاص بك للسوق المحلي."
+                    : "Our deep understanding of the Saudi Arabian business environment, including regulatory requirements, local business practices, and cultural factors, helps avoid costly rework and ensures your Odoo implementation is optimized for the local market."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Customization Optimization</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تحسين التخصيص' : 'Customization Optimization'}
+                </h3>
                 <p>
-                  We help you leverage Odoo's standard functionality wherever possible, minimizing unnecessary customizations while ensuring your critical business requirements are met. This approach reduces both initial implementation costs and long-term maintenance expenses.
+                  {language === 'ar'
+                    ? "نساعدك في الاستفادة من وظائف أودو المعيارية حيثما أمكن، مع تقليل التخصيصات غير الضرورية بينما نضمن تلبية متطلبات أعمالك الحاسمة. هذا النهج يقلل كلاً من تكاليف التطبيق الأولية ونفقات الصيانة طويلة المدى."
+                    : "We help you leverage Odoo's standard functionality wherever possible, minimizing unnecessary customizations while ensuring your critical business requirements are met. This approach reduces both initial implementation costs and long-term maintenance expenses."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Post-Implementation Support</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'دعم ما بعد التطبيق' : 'Post-Implementation Support'}
+                </h3>
                 <p>
-                  Our flexible support packages ensure your Odoo system continues to deliver value after go-live, with options tailored to your specific needs and budget.
+                  {language === 'ar'
+                    ? "حزم الدعم المرنة الخاصة بنا تضمن استمرار نظام أودو الخاص بك في تقديم القيمة بعد التشغيل، مع خيارات مصممة خصيصاً لاحتياجاتك وميزانيتك المحددة."
+                    : "Our flexible support packages ensure your Odoo system continues to deliver value after go-live, with options tailored to your specific needs and budget."
+                  }
                 </p>
                 
-                <h2 id="why-choose" className="scroll-mt-20 font-black text-[#000000] mt-8">Why Choose Accurate for Odoo ERP Implementation?</h2>
+                <h2 id="why-choose" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'لماذا تختار أنظمة الإدارة الدقيقة لتطبيق أودو تخطيط موارد المؤسسات؟' : 'Why Choose Accurate for Odoo ERP Implementation?'}
+                </h2>
                 <p>
-                  At Accurate Management Systems, we differentiate ourselves by providing cost-effective Odoo implementations without compromising on quality:
+                  {language === 'ar'
+                    ? "في أنظمة الإدارة الدقيقة، نميز أنفسنا بتقديم تطبيقات أودو فعالة التكلفة دون التنازل عن الجودة:"
+                    : "At Accurate Management Systems, we differentiate ourselves by providing cost-effective Odoo implementations without compromising on quality:"
+                  }
                 </p>
                 
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Certified Expertise:</strong> As a certified Odoo Silver Partner, our team possesses the technical knowledge and implementation experience to ensure your project's success.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الخبرة المعتمدة:' : 'Certified Expertise:'}
+                      </strong> {language === 'ar'
+                        ? 'كشريك أودو فضي معتمد، يمتلك فريقنا المعرفة التقنية وخبرة التطبيق لضمان نجاح مشروعك.'
+                        : "As a certified Odoo Silver Partner, our team possesses the technical knowledge and implementation experience to ensure your project's success."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Local Presence:</strong> Our strong presence in Saudi Arabia means we understand the local business environment, regulatory requirements, and cultural nuances, minimizing implementation challenges.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الحضور المحلي:' : 'Local Presence:'}
+                      </strong> {language === 'ar'
+                        ? 'حضورنا القوي في المملكة العربية السعودية يعني أننا نفهم بيئة الأعمال المحلية والمتطلبات التنظيمية والفروق الثقافية، مما يقلل تحديات التطبيق.'
+                        : 'Our strong presence in Saudi Arabia means we understand the local business environment, regulatory requirements, and cultural nuances, minimizing implementation challenges.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Proven Methodology:</strong> Our structured implementation methodology, refined through numerous successful projects, ensures efficient use of resources and predictable outcomes.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'منهجية مثبتة:' : 'Proven Methodology:'}
+                      </strong> {language === 'ar'
+                        ? 'منهجية التطبيق المنظمة لدينا، المحسنة من خلال مشاريع ناجحة عديدة، تضمن الاستخدام الفعال للموارد ونتائج قابلة للتنبؤ.'
+                        : 'Our structured implementation methodology, refined through numerous successful projects, ensures efficient use of resources and predictable outcomes.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Industry Experience:</strong> Our team's extensive experience across various industries allows us to provide tailored solutions that address specific sector requirements and challenges.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'خبرة الصناعة:' : 'Industry Experience:'}
+                      </strong> {language === 'ar'
+                        ? 'خبرة فريقنا الواسعة عبر صناعات مختلفة تسمح لنا بتقديم حلول مصممة خصيصاً تعالج متطلبات وتحديات القطاع المحددة.'
+                        : "Our team's extensive experience across various industries allows us to provide tailored solutions that address specific sector requirements and challenges."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Customer-Centric Approach:</strong> We prioritize understanding your business objectives and challenges, ensuring the implementation delivers tangible value aligned with your goals.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'نهج محوره العميل:' : 'Customer-Centric Approach:'}
+                      </strong> {language === 'ar'
+                        ? 'نعطي الأولوية لفهم أهداف أعمالك وتحدياتها، مما يضمن أن التطبيق يقدم قيمة ملموسة متوافقة مع أهدافك.'
+                        : 'We prioritize understanding your business objectives and challenges, ensuring the implementation delivers tangible value aligned with your goals.'
+                      }
                     </div>
                   </li>
                 </ul>
