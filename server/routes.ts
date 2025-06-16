@@ -75,6 +75,11 @@ export function generatePageMetaTags(urlPath: string): { title: string; descript
       description: "Comprehensive HR management solutions with Odoo including employee management, payroll, attendance, and performance tracking.",
       keywords: "Odoo HRMS, human resources, payroll management, employee management, attendance tracking"
     },
+    "/resources": {
+      title: "Odoo Resources | Training Videos, Blog Articles & Demos",
+      description: "Comprehensive Odoo resources including professional training videos, expert blog articles, live demos, and implementation samples from certified Silver Partner.",
+      keywords: "Odoo resources, training videos, blog articles, demos, implementation samples, ERP resources Saudi Arabia"
+    },
     "/resources/training-videos": {
       title: "Odoo Training Videos | Comprehensive Learning Resources",
       description: "Access comprehensive Odoo training videos and documentation covering all modules. Learn Odoo from basic to advanced levels.",

@@ -34,6 +34,7 @@ import OdooMigration from "@/pages/OdooMigration";
 import OdooTrainingSupport from "@/pages/OdooTrainingSupport";
 import OdooTraining from "@/pages/OdooTraining";
 import OdooTrainingService from "@/pages/OdooTrainingService";
+import Resources from "@/pages/Resources";
 
 import OdooIntegration from "@/pages/OdooIntegration";
 import OdooRiyadh from "@/pages/OdooRiyadh";
@@ -95,6 +96,7 @@ function Router() {
           <Route path="/services/odoo-migration" component={OdooMigration} />
           <Route path="/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/services/odoo-training" component={OdooTrainingService} />
+          <Route path="/resources" component={Resources} />
           <Route path="/resources/training-videos" component={OdooTraining} />
 
 
@@ -156,6 +158,7 @@ function Router() {
           <Route path="/ar/services/odoo-migration" component={OdooMigration} />
           <Route path="/ar/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/ar/services/odoo-training" component={OdooTrainingService} />
+          <Route path="/ar/resources" component={Resources} />
           <Route path="/ar/resources/training-videos" component={OdooTraining} />
 
 
