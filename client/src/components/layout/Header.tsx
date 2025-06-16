@@ -149,8 +149,8 @@ export default function Header() {
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/training`} className="w-full cursor-pointer font-bold">
-                            {language === 'ar' ? "تدريب أودو" : "Odoo Training"}
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/resources/training-videos`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "فيديوهات التدريب" : "Training Videos"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
