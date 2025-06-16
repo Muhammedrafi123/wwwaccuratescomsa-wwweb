@@ -107,7 +107,8 @@ export default function InventoryValuationBlogPost() {
             <div className="max-w-6xl mx-auto">
               <Link href="/blog">
                 <Button variant="secondary" className="mb-4 rounded-full" size="sm">
-                  <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
+                  <ArrowLeft className={`h-4 w-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} /> 
+                  {language === 'ar' ? 'العودة إلى المدونة' : 'Back to Blog'}
                 </Button>
               </Link>
             </div>
@@ -118,29 +119,32 @@ export default function InventoryValuationBlogPost() {
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-5xl mx-auto">
-              <div className="flex flex-wrap items-center gap-3 mb-3">
+              <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
-                  Inventory Management
+                  {language === 'ar' ? 'إدارة المخزون' : 'Inventory Management'}
                 </span>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Calendar className="h-4 w-4 mr-1" />
-                  <span>February 20, 2024</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? '20 فبراير 2024' : 'February 20, 2024'}</span>
                 </div>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Clock className="h-4 w-4 mr-1" />
-                  <span>7 min read</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? '7 دقائق قراءة' : '7 min read'}</span>
                 </div>
-                <div className="flex items-center ml-auto">
+                <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
                     <PopoverTrigger asChild>
                       <Button variant="outline" className="rounded-full" size="sm">
-                        <Share2 className="h-4 w-4 mr-2" /> Share
+                        <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                        {language === 'ar' ? 'مشاركة' : 'Share'}
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-2" side="bottom" align="end">
                       <div className="grid gap-2">
                         <div className="flex items-center justify-between p-2">
-                          <h4 className="font-semibold text-sm">Share this article</h4>
+                          <h4 className="font-semibold text-sm">
+                            {language === 'ar' ? 'مشاركة هذا المقال' : 'Share this article'}
+                          </h4>
                           <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
                             <X className="h-4 w-4" />
                           </Button>
@@ -178,22 +182,35 @@ export default function InventoryValuationBlogPost() {
                 </div>
               </div>
               
-              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
-                Inventory Valuation in Odoo 14: Understanding Your Stock Value
+              <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'تقييم المخزون في أودو 14: فهم قيمة مخزونك'
+                  : 'Inventory Valuation in Odoo 14: Understanding Your Stock Value'
+                }
               </h1>
               
-              <p className="text-xl text-gray-700 mb-6">
-                Discover how Odoo 14 handles inventory valuation, the different valuation methods available, and how to configure and use them to accurately track and manage your stock value.
+              <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'اكتشف كيف يتعامل أودو 14 مع تقييم المخزون، وطرق التقييم المختلفة المتاحة، وكيفية تكوينها واستخدامها لتتبع وإدارة قيمة مخزونك بدقة.'
+                  : 'Discover how Odoo 14 handles inventory valuation, the different valuation methods available, and how to configure and use them to accurately track and manage your stock value.'
+                }
               </p>
               
               {/* Author Info */}
-              <div className="flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg">
+              <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                 <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
                 <div>
-                  <h3 className="font-black text-lg">Mohammed Roshan</h3>
-                  <p className="text-gray-600 text-sm mb-1">Odoo Functional Consultant | Accurate Management Systems</p>
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? 'محمد روشان' : 'Mohammed Roshan'}
+                  </h3>
+                  <p className="text-gray-600 text-sm mb-1">
+                    {language === 'ar' 
+                      ? 'مستشار أودو الوظيفي | أنظمة الإدارة الدقيقة'
+                      : 'Odoo Functional Consultant | Accurate Management Systems'
+                    }
+                  </p>
                   <div className="flex items-center gap-3">
                     <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <Linkedin className="w-4 h-4" />
@@ -211,50 +228,72 @@ export default function InventoryValuationBlogPost() {
                 </div>
               </div>
               
-              <div className="flex justify-start mb-4">
+              <div className={`flex mb-4 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-black">Certified</span>
+                  <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                    {language === 'ar' ? 'معتمد' : 'Certified'}
+                  </span>
                   <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-black">Silver Partner</span>
+                  <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
+                    {language === 'ar' ? 'شريك فضي' : 'Silver Partner'}
+                  </span>
                 </div>
               </div>
               
               {/* Table of Contents */}
               <Card className="mb-8">
                 <CardContent className="p-6">
-                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
+                  <h3 className={`font-black text-lg mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'جدول المحتويات' : 'Table of Contents'}
+                  </h3>
                   <ul className="space-y-2 text-gray-700">
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#introduction" className="hover:text-primary transition-colors">Introduction to Inventory Valuation</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#introduction" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'مقدمة في تقييم المخزون' : 'Introduction to Inventory Valuation'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#valuation-methods" className="hover:text-primary transition-colors">Inventory Valuation Methods in Odoo 14</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#valuation-methods" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'طرق تقييم المخزون في أودو 14' : 'Inventory Valuation Methods in Odoo 14'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#configuration" className="hover:text-primary transition-colors">Configuring Inventory Valuation in Odoo</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#configuration" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'تكوين تقييم المخزون في أودو' : 'Configuring Inventory Valuation in Odoo'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#reporting" className="hover:text-primary transition-colors">Inventory Valuation Reports</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#reporting" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'تقارير تقييم المخزون' : 'Inventory Valuation Reports'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#realtime" className="hover:text-primary transition-colors">Real-time Inventory Valuation</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#realtime" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'تقييم المخزون في الوقت الفعلي' : 'Real-time Inventory Valuation'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#advantages" className="hover:text-primary transition-colors">Advantages of Odoo's Inventory Valuation</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#advantages" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'مزايا تقييم المخزون في أودو' : 'Advantages of Odoo\'s Inventory Valuation'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#common-issues" className="hover:text-primary transition-colors">Common Issues and Solutions</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#common-issues" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'المشاكل الشائعة والحلول' : 'Common Issues and Solutions'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#conclusion" className="hover:text-primary transition-colors">Conclusion</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#conclusion" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'الخلاصة' : 'Conclusion'}
+                      </a>
                     </li>
                   </ul>
                 </CardContent>
@@ -268,15 +307,26 @@ export default function InventoryValuationBlogPost() {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <div className="prose prose-lg prose-teal max-w-none">
-                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">Introduction to Inventory Valuation</h2>
+                <h2 id="introduction" className={`scroll-mt-20 font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مقدمة في تقييم المخزون' : 'Introduction to Inventory Valuation'}
+                </h2>
                 <p>
-                  Inventory valuation is a critical aspect of business management, especially for companies that deal with physical products. It refers to the process of assigning monetary values to inventory items and determining the total value of inventory at a specific point in time. Accurate inventory valuation is essential for financial reporting, tax compliance, and making informed business decisions.
+                  {language === 'ar'
+                    ? "تقييم المخزون جانب حيوي من إدارة الأعمال، خاصة للشركات التي تتعامل مع المنتجات المادية. يشير إلى عملية تخصيص قيم نقدية لعناصر المخزون وتحديد القيمة الإجمالية للمخزون في نقطة زمنية محددة. تقييم المخزون الدقيق ضروري للتقارير المالية والامتثال الضريبي واتخاذ قرارات أعمال مدروسة."
+                    : "Inventory valuation is a critical aspect of business management, especially for companies that deal with physical products. It refers to the process of assigning monetary values to inventory items and determining the total value of inventory at a specific point in time. Accurate inventory valuation is essential for financial reporting, tax compliance, and making informed business decisions."
+                  }
                 </p>
                 <p>
-                  In Odoo 14, inventory valuation is tightly integrated with accounting, providing businesses with real-time insights into their stock value. This integration ensures that your inventory records are always in sync with your financial statements, eliminating the need for manual reconciliation and reducing the risk of errors.
+                  {language === 'ar'
+                    ? "في أودو 14، تقييم المخزون متكامل بإحكام مع المحاسبة، مما يوفر للأعمال رؤى في الوقت الفعلي حول قيمة مخزونها. هذا التكامل يضمن أن سجلات المخزون الخاصة بك دائماً متزامنة مع بياناتك المالية، مما يلغي الحاجة للمطابقة اليدوية ويقلل مخاطر الأخطاء."
+                    : "In Odoo 14, inventory valuation is tightly integrated with accounting, providing businesses with real-time insights into their stock value. This integration ensures that your inventory records are always in sync with your financial statements, eliminating the need for manual reconciliation and reducing the risk of errors."
+                  }
                 </p>
                 <p>
-                  This article will explore how inventory valuation works in Odoo 14, the different valuation methods available, how to configure them, and how to use Odoo's reporting tools to gain valuable insights into your inventory value.
+                  {language === 'ar'
+                    ? "سيستكشف هذا المقال كيف يعمل تقييم المخزون في أودو 14، وطرق التقييم المختلفة المتاحة، وكيفية تكوينها، وكيفية استخدام أدوات التقارير في أودو للحصول على رؤى قيمة حول قيمة مخزونك."
+                    : "This article will explore how inventory valuation works in Odoo 14, the different valuation methods available, how to configure them, and how to use Odoo's reporting tools to gain valuable insights into your inventory value."
+                  }
                 </p>
                 
                 <h2 id="valuation-methods" className="scroll-mt-20 font-black text-[#000000] mt-8">Inventory Valuation Methods in Odoo 14</h2>
