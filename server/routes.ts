@@ -166,38 +166,67 @@ function generatePageMetaTags(urlPath: string): { title: string; description: st
   };
 }
 
-export async function registerRoutes(app: Express): Promise<Server> {
-  // SEO Meta Tag Injection Middleware - must be before other routes
-  app.get("*", (req, res, next) => {
-    if (req.accepts('html') && !req.path.startsWith('/api/') && !req.path.startsWith('/attached_assets/')) {
-      const metaTags = generatePageMetaTags(req.path);
-      
-      // Store meta tags in request for use by client-side rendering
-      res.locals.metaTags = metaTags;
-      
-      // Inject meta tags into HTML response for social media crawlers
-      const originalSend = res.send;
-      res.send = function(data: any) {
-        if (typeof data === 'string' && data.includes('<head>')) {
-          const metaTagsHtml = `
-            <title>${metaTags.title}</title>
-            <meta name="description" content="${metaTags.description}">
-            <meta name="keywords" content="${metaTags.keywords}">
-            <meta property="og:title" content="${metaTags.title}">
-            <meta property="og:description" content="${metaTags.description}">
-            <meta property="og:type" content="website">
-            <meta property="og:url" content="${req.protocol}://${req.get('host')}${req.originalUrl}">
-            <meta name="twitter:card" content="summary_large_image">
-            <meta name="twitter:title" content="${metaTags.title}">
-            <meta name="twitter:description" content="${metaTags.description}">
-          `;
-          data = data.replace('<head>', `<head>${metaTagsHtml}`);
-        }
-        return originalSend.call(this, data);
-      };
+export function registerSeoMiddleware(app: Express): void {
+  // SEO Meta Tag Injection Middleware - must be before Vite middleware
+  app.use("*", (req, res, next) => {
+    // Skip API routes, static files, and special routes
+    if (req.path.startsWith("/api/") || 
+        req.path.startsWith("/attached_assets/") || 
+        req.path.includes(".") ||
+        req.path === "/sitemap.xml" ||
+        req.path === "/robots.txt") {
+      return next();
     }
+
+    // Generate dynamic meta tags for the page
+    const metaTags = generatePageMetaTags(req.path);
+    
+    // Override the response to inject meta tags into HTML
+    const originalSend = res.send;
+    res.send = function(data: any) {
+      if (typeof data === 'string' && data.includes('<html')) {
+        // Replace default meta tags with page-specific ones
+        data = data.replace(
+          /<title>.*?<\/title>/,
+          `<title>${metaTags.title}</title>`
+        );
+        
+        data = data.replace(
+          /<meta name="description" content=".*?" \/>/,
+          `<meta name="description" content="${metaTags.description}" />`
+        );
+        
+        data = data.replace(
+          /<meta name="keywords" content=".*?" \/>/,
+          `<meta name="keywords" content="${metaTags.keywords}" />`
+        );
+        
+        // Add Open Graph and Twitter Card meta tags after existing meta tags
+        const socialMetaTags = `
+    <meta property="og:title" content="${metaTags.title}" />
+    <meta property="og:description" content="${metaTags.description}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://accurates.com.sa${req.path}" />
+    <meta property="og:image" content="https://accurates.com.sa/accurate-logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${metaTags.title}" />
+    <meta name="twitter:description" content="${metaTags.description}" />
+    <meta name="twitter:image" content="https://accurates.com.sa/accurate-logo.png" />`;
+        
+        // Insert social meta tags after the existing meta tags
+        data = data.replace(
+          /(<meta name="keywords"[^>]*>)/,
+          `$1${socialMetaTags}`
+        );
+      }
+      return originalSend.call(this, data);
+    };
+    
     next();
   });
+}
+
+export async function registerRoutes(app: Express): Promise<Server> {
 
   // Contact form submission
   app.post("/api/contact", async (req, res) => {

@@ -51,6 +51,10 @@ app.use((req, res, next) => {
   // Update sitemap dates on server startup
   await updateSitemapDates();
   
+  // Register SEO meta tag injection middleware BEFORE Vite setup
+  const { registerSeoMiddleware } = await import("./routes");
+  registerSeoMiddleware(app);
+  
   const server = await registerRoutes(app);
 
   app.use((err: any, _req: Request, res: Response, _next: NextFunction) => {
