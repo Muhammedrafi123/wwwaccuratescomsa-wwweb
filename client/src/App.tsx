@@ -8,6 +8,7 @@ import NotFound from "@/pages/not-found";
 import { useEffect } from "react";
 import { initGA } from "./lib/analytics";
 import { useAnalytics } from "./hooks/use-analytics";
+import { useSEO } from "./hooks/useSEO";
 import Home from "@/pages/Home";
 import About from "@/pages/About";
 import Services from "@/pages/Services";
@@ -73,6 +74,9 @@ import ScrollToTop from "@/components/ScrollToTop";
 function Router() {
   // Track page views when routes change
   useAnalytics();
+  
+  // Update SEO meta tags for current page
+  useSEO();
   
   return (
     <div className="flex flex-col min-h-screen">
