@@ -533,175 +533,316 @@ export default function OdooVsErpnextBlogPost() {
                   }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">ERPNext:</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "ERPNext:" : "ERPNext:"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Built on Frappe framework:</strong> ERPNext's Python-based Frappe framework allows users to create custom apps without modifying the core code, making customizations more maintainable across upgrades.
+                      <strong className="text-black">
+                        {language === 'ar' ? "مبني على إطار عمل Frappe:" : "Built on Frappe framework:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يسمح إطار عمل Frappe المبني على Python في ERPNext للمستخدمين بإنشاء تطبيقات مخصصة دون تعديل الكود الأساسي، مما يجعل التخصيصات أكثر قابلية للصيانة عبر التحديثات."
+                        : "ERPNext's Python-based Frappe framework allows users to create custom apps without modifying the core code, making customizations more maintainable across upgrades."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Customization tools:</strong> Offers built-in customization tools for creating custom fields, forms, reports, and workflows without coding knowledge.
+                      <strong className="text-black">
+                        {language === 'ar' ? "أدوات التخصيص:" : "Customization tools:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يقدم أدوات تخصيص مدمجة لإنشاء حقول وأشكال وتقارير وسير عمل مخصصة دون الحاجة لمعرفة البرمجة."
+                        : "Offers built-in customization tools for creating custom fields, forms, reports, and workflows without coding knowledge."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-gray-400 mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <Minus className={`h-5 w-5 text-gray-400 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Development complexity:</strong> While powerful, the Frappe framework has a steeper learning curve for developers compared to Odoo's architecture.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تعقيد التطوير:" : "Development complexity:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "رغم قوته، فإن إطار عمل Frappe له منحنى تعلم أكثر انحداراً للمطورين مقارنة بهندسة أودو."
+                        : "While powerful, the Frappe framework has a steeper learning curve for developers compared to Odoo's architecture."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Odoo:</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "أودو:" : "Odoo:"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Modular architecture:</strong> Odoo's flexible architecture makes it easier to develop custom modules that extend or modify existing functionality without altering core modules.
+                      <strong className="text-black">
+                        {language === 'ar' ? "الهندسة المعيارية:" : "Modular architecture:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تجعل الهندسة المرنة لأودو من الأسهل تطوير وحدات مخصصة تمدد أو تعدل الوظائف الموجودة دون تغيير الوحدات الأساسية."
+                        : "Odoo's flexible architecture makes it easier to develop custom modules that extend or modify existing functionality without altering core modules."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Studio tool:</strong> Odoo Enterprise includes Studio, a drag-and-drop tool that allows non-technical users to customize views, workflows, and business logic without coding.
+                      <strong className="text-black">
+                        {language === 'ar' ? "أداة Studio:" : "Studio tool:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يتضمن أودو Enterprise أداة Studio، وهي أداة السحب والإفلات التي تسمح للمستخدمين غير التقنيين بتخصيص العروض وسير العمل ومنطق الأعمال دون برمجة."
+                        : "Odoo Enterprise includes Studio, a drag-and-drop tool that allows non-technical users to customize views, workflows, and business logic without coding."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Developer-friendly:</strong> Odoo's Python/JavaScript framework and extensive documentation make it more accessible for developers to create custom solutions.
+                      <strong className="text-black">
+                        {language === 'ar' ? "مناسب للمطورين:" : "Developer-friendly:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يجعل إطار عمل Python/JavaScript والوثائق الشاملة لأودو منه أكثر سهولة للمطورين لإنشاء حلول مخصصة."
+                        : "Odoo's Python/JavaScript framework and extensive documentation make it more accessible for developers to create custom solutions."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="modules" className="scroll-mt-20 font-black text-[#000000] mt-8">3. Core Odoo ERP Modules and Their Impact</h2>
+                <h2 id="modules" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "3. وحدات أودو الأساسية وتأثيرها" : "3. Core Odoo ERP Modules and Their Impact"}
+                </h2>
                 <p>
-                  Both platforms offer a comprehensive set of business applications, but there are differences in module maturity, coverage, and integration:
+                  {language === 'ar'
+                    ? "كلا المنصتين تقدمان مجموعة شاملة من تطبيقات الأعمال، لكن هناك اختلافات في نضج الوحدات والتغطية والتكامل:"
+                    : "Both platforms offer a comprehensive set of business applications, but there are differences in module maturity, coverage, and integration:"
+                  }
                 </p>
                 
                 {/* Image for Odoo Modules */}
                 <div className="my-8 text-center">
                   <img src="/odoo-erp-modules.png" alt="Core Odoo ERP Modules and Their Impact" className="mx-auto max-w-full" />
-                  <p className="text-sm text-gray-500 mt-2">Core Odoo modules and their business impact</p>
+                  <p className={`text-sm text-gray-500 mt-2 ${language === 'ar' ? 'text-center' : ''}`}>
+                    {language === 'ar' ? "وحدات أودو الأساسية وتأثيرها على الأعمال" : "Core Odoo modules and their business impact"}
+                  </p>
                 </div>
                 
-                <h3 className="font-bold text-[#000000]">Module Comparison:</h3>
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "مقارنة الوحدات:" : "Module Comparison:"}
+                </h3>
                 <div className="overflow-x-auto my-8">
                   <Table>
-                    <TableCaption>Module Comparison Between Odoo and ERPNext</TableCaption>
+                    <TableCaption>
+                      {language === 'ar' ? "مقارنة الوحدات بين أودو وERPNext" : "Module Comparison Between Odoo and ERPNext"}
+                    </TableCaption>
                     <TableHeader className="bg-primary/10">
                       <TableRow>
-                        <TableHead className="w-[150px] font-bold">Module</TableHead>
-                        <TableHead className="font-bold">Odoo</TableHead>
-                        <TableHead className="font-bold">ERPNext</TableHead>
+                        <TableHead className={`w-[150px] font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "الوحدة" : "Module"}
+                        </TableHead>
+                        <TableHead className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "أودو" : "Odoo"}
+                        </TableHead>
+                        <TableHead className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          ERPNext
+                        </TableHead>
                       </TableRow>
                     </TableHeader>
                     <TableBody>
                       <TableRow>
-                        <TableCell className="font-semibold">Accounting</TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <CheckCircle2 className="text-green-600 mr-2" />
-                            <span>Comprehensive, multi-currency, tax automation, full compliance for many countries</span>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "المحاسبة" : "Accounting"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <CheckCircle2 className={`text-green-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "شامل، متعدد العملات، أتمتة الضرائب، امتثال كامل للعديد من البلدان"
+                                : "Comprehensive, multi-currency, tax automation, full compliance for many countries"
+                              }
+                            </span>
                           </div>
                         </TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <CheckCircle2 className="text-green-600 mr-2" />
-                            <span>Solid functionality but less automated and fewer localization options</span>
-                          </div>
-                        </TableCell>
-                      </TableRow>
-                      <TableRow>
-                        <TableCell className="font-semibold">Inventory</TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <CheckCircle2 className="text-green-600 mr-2" />
-                            <span>Advanced with barcode scanning, multi-warehouse, lot/serial tracking</span>
-                          </div>
-                        </TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <CheckCircle2 className="text-green-600 mr-2" />
-                            <span>Good core functionality but fewer advanced features</span>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <CheckCircle2 className={`text-green-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "وظائف قوية لكنها أقل أتمتة وخيارات توطين أقل"
+                                : "Solid functionality but less automated and fewer localization options"
+                              }
+                            </span>
                           </div>
                         </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Sales & CRM</TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <CheckCircle2 className="text-green-600 mr-2" />
-                            <span>Robust with pipeline management, marketing automation, website integration</span>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "المخزون" : "Inventory"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <CheckCircle2 className={`text-green-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "متقدم مع مسح الباركود، متعدد المستودعات، تتبع الدفعات/الأرقام التسلسلية"
+                                : "Advanced with barcode scanning, multi-warehouse, lot/serial tracking"
+                              }
+                            </span>
                           </div>
                         </TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <Minus className="text-yellow-600 mr-2" />
-                            <span>Basic functionality, less comprehensive than Odoo</span>
-                          </div>
-                        </TableCell>
-                      </TableRow>
-                      <TableRow>
-                        <TableCell className="font-semibold">Manufacturing</TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <CheckCircle2 className="text-green-600 mr-2" />
-                            <span>Comprehensive with MRP, PLM, quality control, maintenance</span>
-                          </div>
-                        </TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <CheckCircle2 className="text-green-600 mr-2" />
-                            <span>Good manufacturing capabilities with BOM and work orders</span>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <CheckCircle2 className={`text-green-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "وظائف أساسية جيدة لكن ميزات متقدمة أقل"
+                                : "Good core functionality but fewer advanced features"
+                              }
+                            </span>
                           </div>
                         </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">HR & Payroll</TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <CheckCircle2 className="text-green-600 mr-2" />
-                            <span>Comprehensive with recruitment, appraisals, time tracking, expenses</span>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "المبيعات وإدارة علاقات العملاء" : "Sales & CRM"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <CheckCircle2 className={`text-green-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "قوي مع إدارة خط الأنابيب، أتمتة التسويق، تكامل الموقع الإلكتروني"
+                                : "Robust with pipeline management, marketing automation, website integration"
+                              }
+                            </span>
                           </div>
                         </TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <Minus className="text-yellow-600 mr-2" />
-                            <span>Basic HR functionality, limited payroll capabilities</span>
-                          </div>
-                        </TableCell>
-                      </TableRow>
-                      <TableRow>
-                        <TableCell className="font-semibold">E-commerce</TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <CheckCircle2 className="text-green-600 mr-2" />
-                            <span>Feature-rich with theme options, payment gateways, marketing tools</span>
-                          </div>
-                        </TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <XCircle className="text-red-500 mr-2" />
-                            <span>Limited native e-commerce capabilities, requires third-party integration</span>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <Minus className={`text-yellow-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "وظائف أساسية، أقل شمولية من أودو"
+                                : "Basic functionality, less comprehensive than Odoo"
+                              }
+                            </span>
                           </div>
                         </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Project Management</TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <CheckCircle2 className="text-green-600 mr-2" />
-                            <span>Advanced with Gantt charts, timesheets, budgeting, forecasting</span>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "التصنيع" : "Manufacturing"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <CheckCircle2 className={`text-green-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "شامل مع MRP، PLM، مراقبة الجودة، الصيانة"
+                                : "Comprehensive with MRP, PLM, quality control, maintenance"
+                              }
+                            </span>
                           </div>
                         </TableCell>
-                        <TableCell>
-                          <div className="flex items-center">
-                            <CheckCircle2 className="text-green-600 mr-2" />
-                            <span>Solid project management with Gantt charts and timesheet tracking</span>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <CheckCircle2 className={`text-green-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "قدرات تصنيع جيدة مع BOM وأوامر العمل"
+                                : "Good manufacturing capabilities with BOM and work orders"
+                              }
+                            </span>
+                          </div>
+                        </TableCell>
+                      </TableRow>
+                      <TableRow>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "الموارد البشرية والمرتبات" : "HR & Payroll"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <CheckCircle2 className={`text-green-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "شامل مع التوظيف، التقييمات، تتبع الوقت، المصروفات"
+                                : "Comprehensive with recruitment, appraisals, time tracking, expenses"
+                              }
+                            </span>
+                          </div>
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <Minus className={`text-yellow-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "وظائف موارد بشرية أساسية، قدرات مرتبات محدودة"
+                                : "Basic HR functionality, limited payroll capabilities"
+                              }
+                            </span>
+                          </div>
+                        </TableCell>
+                      </TableRow>
+                      <TableRow>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "التجارة الإلكترونية" : "E-commerce"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <CheckCircle2 className={`text-green-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "غني بالميزات مع خيارات القوالب، بوابات الدفع، أدوات التسويق"
+                                : "Feature-rich with theme options, payment gateways, marketing tools"
+                              }
+                            </span>
+                          </div>
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <XCircle className={`text-red-500 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "قدرات تجارة إلكترونية محلية محدودة، تتطلب تكامل طرف ثالث"
+                                : "Limited native e-commerce capabilities, requires third-party integration"
+                              }
+                            </span>
+                          </div>
+                        </TableCell>
+                      </TableRow>
+                      <TableRow>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "إدارة المشاريع" : "Project Management"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <CheckCircle2 className={`text-green-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "متقدم مع مخططات غانت، جداول زمنية، وضع الميزانية، التنبؤ"
+                                : "Advanced with Gantt charts, timesheets, budgeting, forecasting"
+                              }
+                            </span>
+                          </div>
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                            <CheckCircle2 className={`text-green-600 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                            <span>
+                              {language === 'ar' 
+                                ? "إدارة مشاريع قوية مع مخططات غانت وتتبع الجداول الزمنية"
+                                : "Solid project management with Gantt charts and timesheet tracking"
+                              }
+                            </span>
                           </div>
                         </TableCell>
                       </TableRow>
@@ -709,66 +850,124 @@ export default function OdooVsErpnextBlogPost() {
                   </Table>
                 </div>
                 
-                <h2 id="scalability" className="scroll-mt-20 font-black text-[#000000] mt-8">4. Scalability and Performance</h2>
+                <h2 id="scalability" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "4. قابلية التوسع والأداء" : "4. Scalability and Performance"}
+                </h2>
                 <p>
-                  As your business grows, your ERP system must be able to handle increased load efficiently:
+                  {language === 'ar'
+                    ? "مع نمو عملك، يجب أن يكون نظام تخطيط موارد المؤسسات قادراً على التعامل مع الحمل المتزايد بكفاءة:"
+                    : "As your business grows, your ERP system must be able to handle increased load efficiently:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">ERPNext:</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "ERPNext:" : "ERPNext:"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Scalability:</strong> Performs well for small to mid-sized businesses but may require significant optimization for large enterprises.
+                      <strong className="text-black">
+                        {language === 'ar' ? "قابلية التوسع:" : "Scalability:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يؤدي بشكل جيد للشركات الصغيرة إلى المتوسطة لكن قد يتطلب تحسينات كبيرة للمؤسسات الكبيرة."
+                        : "Performs well for small to mid-sized businesses but may require significant optimization for large enterprises."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-gray-400 mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <Minus className={`h-5 w-5 text-gray-400 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Performance:</strong> Offers a clean, lightweight interface with good performance for typical business operations, though some users report performance issues with large datasets.
+                      <strong className="text-black">
+                        {language === 'ar' ? "الأداء:" : "Performance:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يقدم واجهة نظيفة وخفيفة مع أداء جيد لعمليات الأعمال النموذجية، رغم أن بعض المستخدمين يبلغون عن مشاكل أداء مع مجموعات البيانات الكبيرة."
+                        : "Offers a clean, lightweight interface with good performance for typical business operations, though some users report performance issues with large datasets."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-gray-400 mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <Minus className={`h-5 w-5 text-gray-400 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Technical requirements:</strong> The complexity of ERPNext's architecture can make scaling more challenging, often requiring specialized technical expertise.
+                      <strong className="text-black">
+                        {language === 'ar' ? "المتطلبات التقنية:" : "Technical requirements:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يمكن أن يجعل تعقيد هندسة ERPNext التوسع أكثر تحدياً، وغالباً ما يتطلب خبرة تقنية متخصصة."
+                        : "The complexity of ERPNext's architecture can make scaling more challenging, often requiring specialized technical expertise."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Odoo:</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "أودو:" : "Odoo:"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Proven scalability:</strong> Odoo has been implemented in large enterprises with thousands of users, demonstrating its ability to scale effectively.
+                      <strong className="text-black">
+                        {language === 'ar' ? "قابلية توسع مثبتة:" : "Proven scalability:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تم تنفيذ أودو في مؤسسات كبيرة مع آلاف المستخدمين، مما يظهر قدرته على التوسع بفعالية."
+                        : "Odoo has been implemented in large enterprises with thousands of users, demonstrating its ability to scale effectively."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Performance optimization:</strong> The Enterprise edition includes performance optimizations and caching mechanisms that enhance speed and responsiveness.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تحسين الأداء:" : "Performance optimization:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يتضمن إصدار Enterprise تحسينات الأداء وآليات التخزين المؤقت التي تعزز السرعة والاستجابة."
+                        : "The Enterprise edition includes performance optimizations and caching mechanisms that enhance speed and responsiveness."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Cloud infrastructure:</strong> Odoo.sh (Odoo's PaaS solution) offers automatic scaling based on demand, simplifying infrastructure management for growing businesses.
+                      <strong className="text-black">
+                        {language === 'ar' ? "البنية التحتية السحابية:" : "Cloud infrastructure:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يقدم Odoo.sh (حل PaaS من أودو) توسعاً تلقائياً بناءً على الطلب، مما يبسط إدارة البنية التحتية للشركات النامية."
+                        : "Odoo.sh (Odoo's PaaS solution) offers automatic scaling based on demand, simplifying infrastructure management for growing businesses."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="integrations" className="scroll-mt-20 font-black text-[#000000] mt-8">5. Integrations and Extensibility</h2>
+                <h2 id="integrations" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "5. التكاملات والقابلية للتوسع" : "5. Integrations and Extensibility"}
+                </h2>
                 <p>
-                  Modern businesses often need their ERP system to integrate with other software and platforms:
+                  {language === 'ar'
+                    ? "غالباً ما تحتاج الشركات الحديثة إلى دمج نظام تخطيط موارد المؤسسات مع برمجيات ومنصات أخرى:"
+                    : "Modern businesses often need their ERP system to integrate with other software and platforms:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">ERPNext:</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "ERPNext:" : "ERPNext:"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Integration capabilities:</strong> Offers REST API access for integrations with third-party applications, though with fewer out-of-the-box connectors than Odoo.
+                      <strong className="text-black">
+                        {language === 'ar' ? "قدرات التكامل:" : "Integration capabilities:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يقدم وصول REST API للتكاملات مع تطبيقات الطرف الثالث، رغم وجود موصلات جاهزة أقل من أودو."
+                        : "Offers REST API access for integrations with third-party applications, though with fewer out-of-the-box connectors than Odoo."
+                      }
                     </div>
                   </li>
                   <li className="flex items-start">
