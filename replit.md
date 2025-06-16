@@ -104,6 +104,8 @@ This is a full-stack web application for Accurate Management System, a certified
 
 ## Changelog
 
+- June 16, 2025. Completed comprehensive Arabic translation of Al-Ahsa Odoo consultation page (OdooConsultationAlAhsa.tsx) with full RTL support, bringing total translated location pages to 10. All major location pages now feature complete bilingual functionality.
+- June 15, 2025. Completed Arabic translations for 9 location-specific Odoo pages (Riyadh, Khobar, Dammam, Jubail, Jeddah, Ras Tanura, Hafuf, Nairyah) with RTL formatting and industry-specific content.
 - June 13, 2025. Initial setup
 
 ## User Preferences

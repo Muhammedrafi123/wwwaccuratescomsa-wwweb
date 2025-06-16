@@ -498,15 +498,15 @@ export default function OdooConsultationAlAhsa() {
 
         {/* FAQs Section */}
         <section className="py-16 md:py-24 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-16 ${language === 'ar' ? 'text-center' : ''}`}>
               <Badge className="mb-4">
                 <TranslatedText
                   en="FREQUENTLY ASKED QUESTIONS"
                   ar="الأسئلة المتكررة"
                 />
               </Badge>
-              <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
+              <h2 className={`text-3xl md:text-4xl font-bold text-black mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
                 <TranslatedText
                   en="Common Questions About Odoo Consultation in Al Ahsa"
                   ar="أسئلة شائعة حول استشارات أودو في الأحساء"
@@ -518,10 +518,10 @@ export default function OdooConsultationAlAhsa() {
               <Accordion type="single" collapsible className="w-full">
                 {faqs.map((faq, index) => (
                   <AccordionItem key={index} value={`item-${index}`}>
-                    <AccordionTrigger className="text-left font-semibold text-lg">
+                    <AccordionTrigger className={`font-semibold text-lg ${language === 'ar' ? 'text-right' : 'text-left'}`}>
                       {faq.question}
                     </AccordionTrigger>
-                    <AccordionContent className="text-gray-600">
+                    <AccordionContent className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
                       {faq.answer}
                     </AccordionContent>
                   </AccordionItem>
@@ -533,15 +533,15 @@ export default function OdooConsultationAlAhsa() {
 
         {/* CTA Section */}
         <section className="py-16 md:py-24 bg-primary">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`max-w-4xl mx-auto text-center ${language === 'ar' ? 'text-center' : ''}`}>
+              <h2 className={`text-3xl md:text-4xl font-bold text-white mb-6 ${language === 'ar' ? 'text-center' : ''}`}>
                 <TranslatedText
                   en="Ready to Transform Your Al Ahsa Business with Odoo?"
                   ar="هل أنت مستعد لتحويل عملك في الأحساء مع أودو؟"
                 />
               </h2>
-              <p className="text-xl text-white mb-8 opacity-90">
+              <p className={`text-xl text-white mb-8 opacity-90 ${language === 'ar' ? 'text-center' : ''}`}>
                 <TranslatedText
                   en="Contact our experts today for a personalized consultation tailored to your business needs."
                   ar="تواصل مع خبرائنا اليوم للحصول على استشارة مخصصة تناسب احتياجات عملك."
@@ -549,7 +549,7 @@ export default function OdooConsultationAlAhsa() {
               </p>
               <div className="flex flex-col sm:flex-row justify-center gap-4">
                 <Button asChild size="lg" className="bg-white text-primary hover:bg-gray-100 text-base">
-                  <Link href="/contact">
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
                     <TranslatedText
                       en="Schedule a Consultation"
                       ar="جدولة استشارة"
@@ -557,8 +557,8 @@ export default function OdooConsultationAlAhsa() {
                   </Link>
                 </Button>
                 <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-primary text-base">
-                  <Link href="/contact">
-                    <Phone className="mr-2 h-5 w-5" />
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                    <Phone className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <TranslatedText
                       en="Contact Us"
                       ar="اتصل بنا"
