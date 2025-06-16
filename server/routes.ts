@@ -7,7 +7,7 @@ import fs from "fs";
 import path from "path";
 
 // Generate page-specific meta tags for SEO
-function generatePageMetaTags(urlPath: string): { title: string; description: string; keywords: string } {
+export function generatePageMetaTags(urlPath: string): { title: string; description: string; keywords: string } {
   // Comprehensive meta data for all pages
   const pageMetaData: { [key: string]: { title: string; description: string; keywords: string } } = {
     "/": {

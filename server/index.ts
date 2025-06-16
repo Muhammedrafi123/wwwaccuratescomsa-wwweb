@@ -51,9 +51,62 @@ app.use((req, res, next) => {
   // Update sitemap dates on server startup
   await updateSitemapDates();
   
-  // Register SEO meta tag injection middleware BEFORE Vite setup
-  const { registerSeoMiddleware } = await import("./routes");
-  registerSeoMiddleware(app);
+  // SEO meta tag injection for social media crawlers
+  app.use(async (req, res, next) => {
+    // Skip API routes, static files, and special routes
+    if (req.path.startsWith("/api/") || 
+        req.path.startsWith("/attached_assets/") || 
+        req.path.includes(".") ||
+        req.path === "/sitemap.xml" ||
+        req.path === "/robots.txt") {
+      return next();
+    }
+
+    // Detect social media crawlers
+    const userAgent = req.get('User-Agent') || '';
+    const isCrawler = /facebookexternalhit|twitterbot|whatsapp|linkedinbot|slackbot|telegrambot/i.test(userAgent);
+    
+    if (isCrawler) {
+      try {
+        const { generatePageMetaTags } = await import("./routes");
+        const metaTags = generatePageMetaTags(req.path);
+        
+        // Send custom HTML for crawlers with proper meta tags
+        const crawlerHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>${metaTags.title}</title>
+    <meta name="description" content="${metaTags.description}" />
+    <meta name="keywords" content="${metaTags.keywords}" />
+    <meta property="og:title" content="${metaTags.title}" />
+    <meta property="og:description" content="${metaTags.description}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://accurates.com.sa${req.path}" />
+    <meta property="og:image" content="https://accurates.com.sa/accurate-logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${metaTags.title}" />
+    <meta name="twitter:description" content="${metaTags.description}" />
+    <meta name="twitter:image" content="https://accurates.com.sa/accurate-logo.png" />
+    <link rel="canonical" href="https://accurates.com.sa${req.path}" />
+</head>
+<body>
+    <h1>${metaTags.title}</h1>
+    <p>${metaTags.description}</p>
+    <script>window.location.href = 'https://accurates.com.sa${req.path}';</script>
+</body>
+</html>`;
+        
+        res.setHeader('Content-Type', 'text/html');
+        return res.send(crawlerHtml);
+      } catch (error) {
+        console.error('Error generating crawler HTML:', error);
+      }
+    }
+    
+    next();
+  });
   
   const server = await registerRoutes(app);
 
