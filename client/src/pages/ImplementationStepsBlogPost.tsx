@@ -933,26 +933,37 @@ export default function ImplementationStepsBlogPost() {
                 </ul>
                 
                 <p className="mt-6">
-                  Implementing Odoo ERP is a transformative journey that requires careful planning, execution, and ongoing support. By following the steps and best practices outlined in this guide, you can maximize the chances of a successful implementation that delivers tangible business benefits.
+                  {language === 'ar'
+                    ? "تطبيق أودو ERP رحلة تحويلية تتطلب تخطيط دقيق وتنفيذ ودعم مستمر. باتباع الخطوات وأفضل الممارسات الموضحة في هذا الدليل، يمكنك تحقيق أقصى فرص النجاح للتطبيق الذي يحقق فوائد تجارية ملموسة."
+                    : "Implementing Odoo ERP is a transformative journey that requires careful planning, execution, and ongoing support. By following the steps and best practices outlined in this guide, you can maximize the chances of a successful implementation that delivers tangible business benefits."
+                  }
                 </p>
                 <p>
-                  As certified Odoo Silver Partners, Accurate Management Systems has extensive experience implementing Odoo for businesses across various industries in Saudi Arabia. Our structured approach, combined with deep Odoo expertise and industry knowledge, ensures that your implementation is smooth, on time, and delivers the expected business outcomes.
+                  {language === 'ar'
+                    ? "كشركاء أودو الفضيين المعتمدين، أنظمة الإدارة الدقيقة لديها خبرة واسعة في تطبيق أودو للشركات عبر صناعات مختلفة في المملكة العربية السعودية. نهجنا المنظم، مقترن بخبرة أودو العميقة ومعرفة الصناعة، يضمن أن تطبيقك سلس وفي الوقت المحدد ويحقق النتائج التجارية المتوقعة."
+                    : "As certified Odoo Silver Partners, Accurate Management Systems has extensive experience implementing Odoo for businesses across various industries in Saudi Arabia. Our structured approach, combined with deep Odoo expertise and industry knowledge, ensures that your implementation is smooth, on time, and delivers the expected business outcomes."
+                  }
                 </p>
                 
                 <div className="bg-gray-50 p-6 rounded-lg mt-10">
-                  <h3 className="font-black text-lg text-[#000000] mb-4">Ready to Start Your Odoo Implementation Journey?</h3>
-                  <p className="mb-4">
-                    Contact our expert team today to discuss your Odoo implementation needs and discover how we can help you achieve a successful ERP deployment.
+                  <h3 className={`font-black text-lg text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'مستعد لبدء رحلة تطبيق أودو؟' : 'Ready to Start Your Odoo Implementation Journey?'}
+                  </h3>
+                  <p className={`mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "تواصل مع فريق الخبراء لدينا اليوم لمناقشة احتياجات تطبيق أودو واكتشف كيف يمكننا مساعدتك في تحقيق نشر ERP ناجح."
+                      : "Contact our expert team today to discuss your Odoo implementation needs and discover how we can help you achieve a successful ERP deployment."
+                    }
                   </p>
-                  <div className="flex flex-wrap gap-3">
+                  <div className={`flex flex-wrap gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <Link href="/contact">
                       <Button className="rounded-full">
-                        Contact Us
+                        {language === 'ar' ? 'تواصل معنا' : 'Contact Us'}
                       </Button>
                     </Link>
                     <Link href="/services/odoo-implementation">
                       <Button variant="outline" className="rounded-full">
-                        Learn About Our Implementation Services
+                        {language === 'ar' ? 'تعرف على خدمات التطبيق لدينا' : 'Learn About Our Implementation Services'}
                       </Button>
                     </Link>
                   </div>
@@ -961,41 +972,61 @@ export default function ImplementationStepsBlogPost() {
               
               {/* Related Articles */}
               <div className="mt-12 pt-8 border-t border-gray-200">
-                <h3 className="font-black text-2xl text-[#000000] mb-6">Related Articles</h3>
+                <h3 className={`font-black text-2xl text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مقالات ذات صلة' : 'Related Articles'}
+                </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
-                    <CardContent className="p-6">
+                    <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
                       <h4 className="font-black text-lg text-[#000000] mb-2">
                         <Link href="/blog/choosing-odoo-partner-saudi-arabia" className="hover:text-primary">
-                          Choosing the Right Odoo Partner in Saudi Arabia
+                          {language === 'ar' 
+                            ? 'اختيار شريك أودو المناسب في المملكة العربية السعودية'
+                            : 'Choosing the Right Odoo Partner in Saudi Arabia'
+                          }
                         </Link>
                       </h4>
                       <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        Selecting the right Odoo implementation partner is crucial for ERP success. Learn the key factors to consider when choosing a certified Odoo partner in Saudi Arabia.
+                        {language === 'ar'
+                          ? 'اختيار شريك تطبيق أودو المناسب أمر بالغ الأهمية لنجاح ERP. تعلم العوامل الرئيسية التي يجب مراعاتها عند اختيار شريك أودو معتمد في المملكة العربية السعودية.'
+                          : 'Selecting the right Odoo implementation partner is crucial for ERP success. Learn the key factors to consider when choosing a certified Odoo partner in Saudi Arabia.'
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">February 15, 2024</span>
-                        <Link href="/blog/choosing-odoo-partner-saudi-arabia" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? '15 فبراير 2024' : 'February 15, 2024'}
+                        </span>
+                        <Link href="/blog/choosing-odoo-partner-saudi-arabia" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? 'اقرأ أكثر' : 'Read More'} 
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
                   </Card>
                   
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
-                    <CardContent className="p-6">
+                    <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
                       <h4 className="font-black text-lg text-[#000000] mb-2">
                         <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className="hover:text-primary">
-                          Benefits of Odoo ERP Implementation Services in Saudi Arabia
+                          {language === 'ar'
+                            ? 'فوائد خدمات تطبيق أودو ERP في المملكة العربية السعودية'
+                            : 'Benefits of Odoo ERP Implementation Services in Saudi Arabia'
+                          }
                         </Link>
                       </h4>
                       <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia with localized solutions and expert support.
+                        {language === 'ar'
+                          ? 'اكتشف كيف يمكن لتطبيق أودو ERP تحسين الكفاءة وتبسيط العمليات ودفع النمو للشركات في المملكة العربية السعودية مع الحلول المحلية والدعم الخبير.'
+                          : 'Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia with localized solutions and expert support.'
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">November 15, 2023</span>
-                        <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? '15 نوفمبر 2023' : 'November 15, 2023'}
+                        </span>
+                        <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? 'اقرأ أكثر' : 'Read More'} 
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
@@ -1008,20 +1039,28 @@ export default function ImplementationStepsBlogPost() {
         
         {/* Call to Action */}
         <section className="py-12 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
-          <div className="container mx-auto px-4 text-center max-w-3xl">
-            <h2 className="text-3xl font-black text-[#000000] mb-4">Start Your Odoo ERP Implementation Journey Today</h2>
+          <div className={`container mx-auto px-4 text-center max-w-3xl ${language === 'ar' ? 'rtl' : ''}`}>
+            <h2 className="text-3xl font-black text-[#000000] mb-4">
+              {language === 'ar' 
+                ? 'ابدأ رحلة تطبيق أودو ERP اليوم'
+                : 'Start Your Odoo ERP Implementation Journey Today'
+              }
+            </h2>
             <p className="text-lg text-gray-700 mb-6">
-              Our experienced team of Odoo specialists will guide you through each step of the implementation process, ensuring a smooth transition and maximum ROI.
+              {language === 'ar'
+                ? 'فريقنا ذو الخبرة من متخصصي أودو سيرشدك خلال كل خطوة من عملية التطبيق، مما يضمن انتقال سلس وأقصى عائد على الاستثمار.'
+                : 'Our experienced team of Odoo specialists will guide you through each step of the implementation process, ensuring a smooth transition and maximum ROI.'
+              }
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link href="/contact">
                 <Button className="rounded-full" size="lg">
-                  Get a Free Consultation
+                  {language === 'ar' ? 'احصل على استشارة مجانية' : 'Get a Free Consultation'}
                 </Button>
               </Link>
               <Link href="/services/odoo-implementation">
                 <Button variant="outline" className="rounded-full" size="lg">
-                  View Our Implementation Services
+                  {language === 'ar' ? 'اطلع على خدمات التطبيق لدينا' : 'View Our Implementation Services'}
                 </Button>
               </Link>
             </div>
