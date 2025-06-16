@@ -692,328 +692,614 @@ export default function OdooProjectGuideBlogPost() {
                   }
                 </p>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Infrastructure Setup</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "إعداد البنية التحتية" : "Infrastructure Setup"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Odoo.sh Project Creation:</strong> Established the production project on Odoo.sh platform, including development, staging, and production branches for proper development workflow.
+                      <strong className="text-black">
+                        {language === 'ar' ? "إنشاء مشروع Odoo.sh:" : "Odoo.sh Project Creation:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تأسيس مشروع الإنتاج على منصة Odoo.sh، بما في ذلك فروع التطوير والاختبار والإنتاج لسير عمل التطوير المناسب."
+                        : "Established the production project on Odoo.sh platform, including development, staging, and production branches for proper development workflow."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Environment Configuration:</strong> Configured development environments for the implementation team with appropriate access rights and version control.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تكوين البيئة:" : "Environment Configuration:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تكوين بيئات التطوير لفريق التنفيذ مع حقوق الوصول المناسبة والتحكم في الإصدارات."
+                        : "Configured development environments for the implementation team with appropriate access rights and version control."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Module Installation:</strong> Installed all required modules from the Odoo App Store and configured preliminary integration between them.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تثبيت الوحدات:" : "Module Installation:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تثبيت جميع الوحدات المطلوبة من متجر تطبيقات أودو وتكوين التكامل الأولي بينها."
+                        : "Installed all required modules from the Odoo App Store and configured preliminary integration between them."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Base Configuration</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "التكوين الأساسي" : "Base Configuration"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Company Information:</strong> Set up the company profile, including legal information, logo, and address details.
+                      <strong className="text-black">
+                        {language === 'ar' ? "معلومات الشركة:" : "Company Information:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إعداد ملف الشركة، بما في ذلك المعلومات القانونية والشعار وتفاصيل العنوان."
+                        : "Set up the company profile, including legal information, logo, and address details."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">User Access:</strong> Created user accounts for the implementation team with appropriate access rights based on roles.
+                      <strong className="text-black">
+                        {language === 'ar' ? "وصول المستخدمين:" : "User Access:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إنشاء حسابات مستخدمين لفريق التنفيذ مع حقوق الوصول المناسبة بناءً على الأدوار."
+                        : "Created user accounts for the implementation team with appropriate access rights based on roles."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Master Data:</strong> Established core master data elements:
-                      <ul className="ml-6 mt-2 space-y-1">
-                        <li>• Chart of Accounts</li>
-                        <li>• Product Categories</li>
-                        <li>• Units of Measure</li>
-                        <li>• Payment Terms</li>
-                        <li>• Warehouse Structure</li>
+                      <strong className="text-black">
+                        {language === 'ar' ? "البيانات الرئيسية:" : "Master Data:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تأسيس عناصر البيانات الرئيسية الأساسية:"
+                        : "Established core master data elements:"
+                      }
+                      <ul className={`mt-2 space-y-1 ${language === 'ar' ? 'mr-6' : 'ml-6'}`}>
+                        <li>• {language === 'ar' ? "دليل الحسابات" : "Chart of Accounts"}</li>
+                        <li>• {language === 'ar' ? "فئات المنتجات" : "Product Categories"}</li>
+                        <li>• {language === 'ar' ? "وحدات القياس" : "Units of Measure"}</li>
+                        <li>• {language === 'ar' ? "شروط الدفع" : "Payment Terms"}</li>
+                        <li>• {language === 'ar' ? "هيكل المستودع" : "Warehouse Structure"}</li>
                       </ul>
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="step3" className="scroll-mt-20 font-black text-[#000000] mt-8">Step 3: Configuration & Customization</h2>
+                <h2 id="step3" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الخطوة 3: التكوين والتخصيص" : "Step 3: Configuration & Customization"}
+                </h2>
                 <p>
-                  With the base system in place, we proceeded to detailed configuration and necessary customizations:
+                  {language === 'ar'
+                    ? "مع وضع النظام الأساسي في مكانه، شرعنا في التكوين التفصيلي والتخصيصات الضرورية:"
+                    : "With the base system in place, we proceeded to detailed configuration and necessary customizations:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Module Configuration</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "تكوين الوحدات" : "Module Configuration"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Inventory & Warehouse:</strong> Configured multiple warehouse locations, routing rules, reordering rules, and inventory valuation methods (FIFO for this retail client).
+                      <strong className="text-black">
+                        {language === 'ar' ? "المخزون والمستودع:" : "Inventory & Warehouse:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تكوين مواقع مستودعات متعددة وقواعد التوجيه وقواعد إعادة الطلب وطرق تقييم المخزون (FIFO لعميل التجزئة هذا)."
+                        : "Configured multiple warehouse locations, routing rules, reordering rules, and inventory valuation methods (FIFO for this retail client)."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Sales & CRM:</strong> Set up sales teams, sales channels, opportunity stages, and automated lead scoring based on client's sales process.
+                      <strong className="text-black">
+                        {language === 'ar' ? "المبيعات وإدارة علاقات العملاء:" : "Sales & CRM:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إعداد فرق المبيعات وقنوات المبيعات ومراحل الفرص والتسجيل الآلي للعملاء المحتملين بناءً على عملية مبيعات العميل."
+                        : "Set up sales teams, sales channels, opportunity stages, and automated lead scoring based on client's sales process."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Point of Sale:</strong> Configured POS terminals, payment methods, receipt layouts, and integrated hardware (barcode scanners, receipt printers).
+                      <strong className="text-black">
+                        {language === 'ar' ? "نقطة البيع:" : "Point of Sale:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تكوين محطات نقاط البيع وطرق الدفع وتخطيطات الإيصالات ودمج الأجهزة (ماسحات الباركود وطابعات الإيصالات)."
+                        : "Configured POS terminals, payment methods, receipt layouts, and integrated hardware (barcode scanners, receipt printers)."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">E-commerce:</strong> Set up the online store with product catalog, payment providers, shipping methods, and customized website theme matching the company's brand.
+                      <strong className="text-black">
+                        {language === 'ar' ? "التجارة الإلكترونية:" : "E-commerce:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إعداد المتجر الإلكتروني مع كتالوج المنتجات ومقدمي الدفع وطرق الشحن وموضوع الموقع المخصص المطابق لعلامة الشركة التجارية."
+                        : "Set up the online store with product catalog, payment providers, shipping methods, and customized website theme matching the company's brand."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Accounting:</strong> Configured fiscal years, tax rates, payment methods, and automated bank reconciliation processes.
+                      <strong className="text-black">
+                        {language === 'ar' ? "المحاسبة:" : "Accounting:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تكوين السنوات المالية ومعدلات الضرائب وطرق الدفع وعمليات تسوية البنك الآلية."
+                        : "Configured fiscal years, tax rates, payment methods, and automated bank reconciliation processes."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Customization Development</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "تطوير التخصيص" : "Customization Development"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Custom Reports:</strong> Developed specialized sales analytics reports and inventory turnover dashboards to meet specific management requirements.
+                      <strong className="text-black">
+                        {language === 'ar' ? "التقارير المخصصة:" : "Custom Reports:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تطوير تقارير تحليلات مبيعات متخصصة ولوحات معلومات دوران المخزون لتلبية متطلبات الإدارة المحددة."
+                        : "Developed specialized sales analytics reports and inventory turnover dashboards to meet specific management requirements."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">API Integrations:</strong> Created custom integrations with:
-                      <ul className="ml-6 mt-2 space-y-1">
-                        <li>• Shipping carrier APIs for real-time shipping calculations</li>
-                        <li>• Payment gateway for specialized processing</li>
-                        <li>• Third-party loyalty program system</li>
+                      <strong className="text-black">
+                        {language === 'ar' ? "تكاملات API:" : "API Integrations:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إنشاء تكاملات مخصصة مع:"
+                        : "Created custom integrations with:"
+                      }
+                      <ul className={`mt-2 space-y-1 ${language === 'ar' ? 'mr-6' : 'ml-6'}`}>
+                        <li>• {language === 'ar' ? "واجهات برمجة تطبيقات شركات الشحن لحسابات الشحن في الوقت الفعلي" : "Shipping carrier APIs for real-time shipping calculations"}</li>
+                        <li>• {language === 'ar' ? "بوابة الدفع للمعالجة المتخصصة" : "Payment gateway for specialized processing"}</li>
+                        <li>• {language === 'ar' ? "نظام برنامج الولاء للطرف الثالث" : "Third-party loyalty program system"}</li>
                       </ul>
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Custom Workflows:</strong> Implemented a custom approval process for purchase orders above certain thresholds and special discount approvals for sales.
+                      <strong className="text-black">
+                        {language === 'ar' ? "سير العمل المخصص:" : "Custom Workflows:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تنفيذ عملية موافقة مخصصة لأوامر الشراء أعلى من عتبات معينة وموافقات خصم خاصة للمبيعات."
+                        : "Implemented a custom approval process for purchase orders above certain thresholds and special discount approvals for sales."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Testing</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الاختبار" : "Testing"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Unit Testing:</strong> Tested individual configurations and customizations to ensure proper functioning.
+                      <strong className="text-black">
+                        {language === 'ar' ? "اختبار الوحدة:" : "Unit Testing:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "اختبار التكوينات والتخصيصات الفردية لضمان الأداء السليم."
+                        : "Tested individual configurations and customizations to ensure proper functioning."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Integration Testing:</strong> Tested the interaction between different modules to ensure seamless data flow.
+                      <strong className="text-black">
+                        {language === 'ar' ? "اختبار التكامل:" : "Integration Testing:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "اختبار التفاعل بين الوحدات المختلفة لضمان تدفق البيانات بسلاسة."
+                        : "Tested the interaction between different modules to ensure seamless data flow."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">User Acceptance Testing (UAT):</strong> Conducted UAT with key users from each department to validate that the system met business requirements.
+                      <strong className="text-black">
+                        {language === 'ar' ? "اختبار قبول المستخدم (UAT):" : "User Acceptance Testing (UAT):"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إجراء اختبار قبول المستخدم مع المستخدمين الرئيسيين من كل قسم للتحقق من أن النظام يلبي متطلبات الأعمال."
+                        : "Conducted UAT with key users from each department to validate that the system met business requirements."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="step4" className="scroll-mt-20 font-black text-[#000000] mt-8">Step 4: Data Migration</h2>
+                <h2 id="step4" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الخطوة 4: ترحيل البيانات" : "Step 4: Data Migration"}
+                </h2>
                 <p>
-                  A critical phase in any implementation is the transfer of existing business data to the new system:
+                  {language === 'ar'
+                    ? "مرحلة حاسمة في أي تنفيذ هي نقل بيانات الأعمال الموجودة إلى النظام الجديد:"
+                    : "A critical phase in any implementation is the transfer of existing business data to the new system:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Data Preparation</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "إعداد البيانات" : "Data Preparation"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Data Cleansing:</strong> Cleaned and standardized data from legacy systems, removing duplicates and resolving inconsistencies.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تنظيف البيانات:" : "Data Cleansing:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تنظيف وتوحيد البيانات من الأنظمة القديمة، وإزالة التكرارات وحل التناقضات."
+                        : "Cleaned and standardized data from legacy systems, removing duplicates and resolving inconsistencies."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Data Mapping:</strong> Created detailed field mappings between legacy systems and Odoo, identifying transformations needed during migration.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تخطيط البيانات:" : "Data Mapping:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إنشاء تخطيطات حقول مفصلة بين الأنظمة القديمة وأودو، وتحديد التحويلات المطلوبة أثناء الترحيل."
+                        : "Created detailed field mappings between legacy systems and Odoo, identifying transformations needed during migration."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Migration Strategy:</strong> Developed a phased data migration approach aligned with the module implementation sequence.
-                    </div>
-                  </li>
-                </ul>
-                
-                <h3 className="font-bold text-[#000000] mt-4">Migration Execution</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Migration Scripts:</strong> Created and tested ETL (Extract, Transform, Load) scripts for each data type to be migrated.
-                    </div>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Test Migrations:</strong> Performed multiple test migrations to the staging environment to identify and resolve issues.
-                    </div>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Data Validation:</strong> Established a comprehensive validation process to ensure data integrity after migration, including automated checks and manual verification by business users.
-                    </div>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Final Migration:</strong> Executed the final data migration during the go-live window for each phase, following a detailed cutover plan.
+                      <strong className="text-black">
+                        {language === 'ar' ? "استراتيجية الترحيل:" : "Migration Strategy:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تطوير نهج ترحيل بيانات متدرج متماشٍ مع تسلسل تنفيذ الوحدات."
+                        : "Developed a phased data migration approach aligned with the module implementation sequence."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Training and Go-Live Support</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "تنفيذ الترحيل" : "Migration Execution"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Training Program:</strong> Developed role-based training materials and conducted training sessions for different user groups.
+                      <strong className="text-black">
+                        {language === 'ar' ? "سكريبتات الترحيل:" : "Migration Scripts:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إنشاء واختبار سكريبتات ETL (استخراج، تحويل، تحميل) لكل نوع بيانات يتم ترحيله."
+                        : "Created and tested ETL (Extract, Transform, Load) scripts for each data type to be migrated."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Go-Live Checklist:</strong> Created and verified a comprehensive go-live checklist for each phase to ensure all prerequisites were met.
+                      <strong className="text-black">
+                        {language === 'ar' ? "ترحيلات الاختبار:" : "Test Migrations:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تنفيذ ترحيلات اختبار متعددة إلى بيئة التدريج لتحديد وحل المشاكل."
+                        : "Performed multiple test migrations to the staging environment to identify and resolve issues."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Support Team:</strong> Established a dedicated support team for the first few weeks after each phase go-live to quickly address issues.
+                      <strong className="text-black">
+                        {language === 'ar' ? "التحقق من صحة البيانات:" : "Data Validation:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تأسيس عملية تحقق شاملة لضمان سلامة البيانات بعد الترحيل، بما في ذلك الفحوصات الآلية والتحقق اليدوي من قبل مستخدمي الأعمال."
+                        : "Established a comprehensive validation process to ensure data integrity after migration, including automated checks and manual verification by business users."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Documentation:</strong> Provided comprehensive user guides, SOPs (Standard Operating Procedures), and system documentation.
+                      <strong className="text-black">
+                        {language === 'ar' ? "الترحيل النهائي:" : "Final Migration:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تنفيذ ترحيل البيانات النهائي خلال نافزة التشغيل المباشر لكل مرحلة، مع اتباع خطة انتقال مفصلة."
+                        : "Executed the final data migration during the go-live window for each phase, following a detailed cutover plan."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="odoo-project-management" className="scroll-mt-20 font-black text-[#000000] mt-8">Odoo Project Management</h2>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "التدريب ودعم البدء المباشر" : "Training and Go-Live Support"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? "برنامج التدريب:" : "Training Program:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تطوير مواد تدريب قائمة على الأدوار وإجراء جلسات تدريب لمجموعات مستخدمين مختلفة."
+                        : "Developed role-based training materials and conducted training sessions for different user groups."
+                      }
+                    </div>
+                  </li>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? "قائمة مراجعة البدء المباشر:" : "Go-Live Checklist:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إنشاء والتحقق من قائمة مراجعة شاملة للبدء المباشر لكل مرحلة لضمان تلبية جميع المتطلبات المسبقة."
+                        : "Created and verified a comprehensive go-live checklist for each phase to ensure all prerequisites were met."
+                      }
+                    </div>
+                  </li>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? "فريق الدعم:" : "Support Team:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تأسيس فريق دعم مخصص لأول بضعة أسابيع بعد البدء المباشر لكل مرحلة لمعالجة المشاكل بسرعة."
+                        : "Established a dedicated support team for the first few weeks after each phase go-live to quickly address issues."
+                      }
+                    </div>
+                  </li>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? "التوثيق:" : "Documentation:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "توفير أدلة مستخدم شاملة وإجراءات تشغيل قياسية وتوثيق النظام."
+                        : "Provided comprehensive user guides, SOPs (Standard Operating Procedures), and system documentation."
+                      }
+                    </div>
+                  </li>
+                </ul>
+                
+                <h2 id="odoo-project-management" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "إدارة مشاريع أودو" : "Odoo Project Management"}
+                </h2>
                 <p>
-                  A key advantage of using Odoo 17 for implementation projects is leveraging its own project management capabilities to plan and track the implementation:
+                  {language === 'ar'
+                    ? "ميزة رئيسية لاستخدام أودو 17 لمشاريع التنفيذ هي الاستفادة من قدرات إدارة المشاريع الخاصة به للتخطيط وتتبع التنفيذ:"
+                    : "A key advantage of using Odoo 17 for implementation projects is leveraging its own project management capabilities to plan and track the implementation:"
+                  }
                 </p>
                 
                 {/* Project Management Chart */}
                 <div className="my-8 text-center">
                   <OdooProjectManagementChart className="mx-auto max-w-full h-auto" />
-                  <p className="text-sm text-gray-500 mt-2">Odoo 17 Project Management Workflow</p>
+                  <p className="text-sm text-gray-500 mt-2">
+                    {language === 'ar' ? "سير عمل إدارة مشاريع أودو 17" : "Odoo 17 Project Management Workflow"}
+                  </p>
                 </div>
                 
-                <h3 className="font-bold text-[#000000]">How We Managed the Project in Odoo 17</h3>
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "كيف أدرنا المشروع في أودو 17" : "How We Managed the Project in Odoo 17"}
+                </h3>
                 <p>
-                  For our retail business implementation, we utilized Odoo's Project Management module in the following ways:
+                  {language === 'ar'
+                    ? "لتنفيذ أعمال التجزئة الخاص بنا، استخدمنا وحدة إدارة المشاريع في أودو بالطرق التالية:"
+                    : "For our retail business implementation, we utilized Odoo's Project Management module in the following ways:"
+                  }
                 </p>
                 
-                <h4 className="font-semibold text-[#000000] mt-4">Project Structure</h4>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h4 className={`font-semibold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "هيكل المشروع" : "Project Structure"}
+                </h4>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Master Project:</strong> Created an overall implementation project with phases as sub-projects.
+                      <strong className="text-black">
+                        {language === 'ar' ? "المشروع الرئيسي:" : "Master Project:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إنشاء مشروع تنفيذ شامل مع المراحل كمشاريع فرعية."
+                        : "Created an overall implementation project with phases as sub-projects."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Task Hierarchy:</strong> Established a hierarchical task structure with main deliverables broken down into sub-tasks.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تسلسل المهام:" : "Task Hierarchy:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تأسيس هيكل مهام هرمي مع تقسيم المخرجات الرئيسية إلى مهام فرعية."
+                        : "Established a hierarchical task structure with main deliverables broken down into sub-tasks."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Task Dependencies:</strong> Configured dependencies between tasks to manage the critical path and ensure proper sequencing.
-                    </div>
-                  </li>
-                </ul>
-                
-                <h4 className="font-semibold text-[#000000] mt-4">Progress Tracking</h4>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Burndown Charts:</strong> Used burndown charts to track progress against planned timelines for each phase.
-                    </div>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Status Reporting:</strong> Generated automated weekly status reports for stakeholder communication.
-                    </div>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Resource Allocation:</strong> Tracked team member workloads and adjusted resource allocations to address bottlenecks.
-                    </div>
-                  </li>
-                </ul>
-                
-                <h4 className="font-semibold text-[#000000] mt-4">Collaboration Features</h4>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Task Discussions:</strong> Used the integrated discussion feature for each task to maintain communication history and decisions.
-                    </div>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Document Sharing:</strong> Attached relevant documents, specifications, and test results directly to tasks for easy reference.
-                    </div>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
-                    <div>
-                      <strong className="text-black">Approval Workflows:</strong> Implemented approval processes for key deliverables and milestones.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تبعيات المهام:" : "Task Dependencies:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تكوين التبعيات بين المهام لإدارة المسار الحرج وضمان التسلسل المناسب."
+                        : "Configured dependencies between tasks to manage the critical path and ensure proper sequencing."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h4 className="font-semibold text-[#000000] mt-4">Issue Management</h4>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h4 className={`font-semibold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "تتبع التقدم" : "Progress Tracking"}
+                </h4>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Issue Tracking:</strong> Created a dedicated project for tracking issues identified during testing and implementation.
+                      <strong className="text-black">
+                        {language === 'ar' ? "مخططات الإنجاز:" : "Burndown Charts:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "استخدام مخططات الإنجاز لتتبع التقدم مقابل الجداول الزمنية المخططة لكل مرحلة."
+                        : "Used burndown charts to track progress against planned timelines for each phase."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Priority System:</strong> Used priority tagging to ensure critical issues were addressed first.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تقارير الحالة:" : "Status Reporting:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إنتاج تقارير حالة أسبوعية آلية للتواصل مع أصحاب المصلحة."
+                        : "Generated automated weekly status reports for stakeholder communication."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Resolution Tracking:</strong> Maintained metrics on issue resolution time and categorized issues to identify patterns.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تخصيص الموارد:" : "Resource Allocation:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تتبع أعباء عمل أعضاء الفريق وتعديل تخصيصات الموارد لمعالجة الاختناقات."
+                        : "Tracked team member workloads and adjusted resource allocations to address bottlenecks."
+                      }
+                    </div>
+                  </li>
+                </ul>
+                
+                <h4 className={`font-semibold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "ميزات التعاون" : "Collaboration Features"}
+                </h4>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? "مناقشات المهام:" : "Task Discussions:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "استخدام ميزة المناقشة المدمجة لكل مهمة للحفاظ على تاريخ التواصل والقرارات."
+                        : "Used the integrated discussion feature for each task to maintain communication history and decisions."
+                      }
+                    </div>
+                  </li>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? "مشاركة المستندات:" : "Document Sharing:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إرفاق المستندات والمواصفات ونتائج الاختبار ذات الصلة مباشرة بالمهام للمراجعة السهلة."
+                        : "Attached relevant documents, specifications, and test results directly to tasks for easy reference."
+                      }
+                    </div>
+                  </li>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? "سير عمل الموافقات:" : "Approval Workflows:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تنفيذ عمليات موافقة للمخرجات والمعالم الرئيسية."
+                        : "Implemented approval processes for key deliverables and milestones."
+                      }
+                    </div>
+                  </li>
+                </ul>
+                
+                <h4 className={`font-semibold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "إدارة المشاكل" : "Issue Management"}
+                </h4>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? "تتبع المشاكل:" : "Issue Tracking:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إنشاء مشروع مخصص لتتبع المشاكل المحددة أثناء الاختبار والتنفيذ."
+                        : "Created a dedicated project for tracking issues identified during testing and implementation."
+                      }
+                    </div>
+                  </li>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? "نظام الأولويات:" : "Priority System:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "استخدام تصنيف الأولويات لضمان معالجة المشاكل الحرجة أولاً."
+                        : "Used priority tagging to ensure critical issues were addressed first."
+                      }
+                    </div>
+                  </li>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <div>
+                      <strong className="text-black">
+                        {language === 'ar' ? "تتبع الحلول:" : "Resolution Tracking:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "الحفاظ على مقاييس وقت حل المشاكل وتصنيف المشاكل لتحديد الأنماط."
+                        : "Maintained metrics on issue resolution time and categorized issues to identify patterns."
+                      }
                     </div>
                   </li>
                 </ul>
