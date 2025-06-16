@@ -217,12 +217,20 @@ export default function OdooConsultationAlAhsa() {
         : "Yes, we have a team of bilingual consultants fluent in both Arabic and English. This ensures clear communication throughout the consultation process and helps us better understand the unique business terminology and practices in Al Ahsa. Our local expertise combined with bilingual capabilities makes our consultation services particularly effective for businesses in the region."
     },
     {
-      question: "How much does Odoo consultation cost for Al Ahsa businesses?",
-      answer: "Our consultation fees are structured based on the scope and complexity of your business needs. For small businesses in Al Ahsa, we offer streamlined consultation packages starting from SAR 5,000. For medium to large enterprises with more complex requirements, we provide customized quotes after an initial discovery meeting. We're committed to delivering value that exceeds the investment in our consultation services."
+      question: language === 'ar'
+        ? "كم تكلف استشارات أودو لشركات الأحساء؟"
+        : "How much does Odoo consultation cost for Al Ahsa businesses?",
+      answer: language === 'ar'
+        ? "رسوم الاستشارة لدينا منظمة بناءً على نطاق وتعقيد احتياجات عملك. للشركات الصغيرة في الأحساء، نقدم حزم استشارية مبسطة تبدأ من 5,000 ريال سعودي. للمؤسسات المتوسطة والكبيرة ذات المتطلبات الأكثر تعقيداً، نقدم عروض أسعار مخصصة بعد اجتماع استكشافي أولي. نحن ملتزمون بتقديم قيمة تتجاوز الاستثمار في خدمات الاستشارة لدينا."
+        : "Our consultation fees are structured based on the scope and complexity of your business needs. For small businesses in Al Ahsa, we offer streamlined consultation packages starting from SAR 5,000. For medium to large enterprises with more complex requirements, we provide customized quotes after an initial discovery meeting. We're committed to delivering value that exceeds the investment in our consultation services."
     },
     {
-      question: "What makes your Odoo consultation services unique for Al Ahsa businesses?",
-      answer: "Our consultation services for Al Ahsa businesses stand out due to our deep understanding of the local agricultural ecosystem, traditional industries, and tourism sector. We have consultants who understand the unique challenges of businesses in Al Ahsa, from date farms to traditional crafts and heritage tourism operations. Additionally, we offer bilingual consultations and have experience with the specific regulatory requirements affecting businesses in the region."
+      question: language === 'ar'
+        ? "ما الذي يجعل خدمات استشارات أودو لديكم فريدة لشركات الأحساء؟"
+        : "What makes your Odoo consultation services unique for Al Ahsa businesses?",
+      answer: language === 'ar'
+        ? "تتميز خدمات الاستشارة لدينا لشركات الأحساء بفهمنا العميق للنظام البيئي الزراعي المحلي والصناعات التقليدية وقطاع السياحة. لدينا مستشارون يفهمون التحديات الفريدة للشركات في الأحساء، من مزارع التمور إلى الحرف التقليدية وعمليات السياحة التراثية. بالإضافة إلى ذلك، نقدم استشارات ثنائية اللغة ولدينا خبرة في المتطلبات التنظيمية المحددة التي تؤثر على الشركات في المنطقة."
+        : "Our consultation services for Al Ahsa businesses stand out due to our deep understanding of the local agricultural ecosystem, traditional industries, and tourism sector. We have consultants who understand the unique challenges of businesses in Al Ahsa, from date farms to traditional crafts and heritage tourism operations. Additionally, we offer bilingual consultations and have experience with the specific regulatory requirements affecting businesses in the region."
     }
   ];
 
@@ -269,8 +277,8 @@ export default function OdooConsultationAlAhsa() {
         
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white py-16 md:py-24">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`max-w-4xl mx-auto text-center ${language === 'ar' ? 'text-center' : ''}`}>
               <h1 className="text-4xl md:text-5xl font-black mb-6">
                 <TranslatedText
                   en="Odoo Consultation Services in Al Ahsa"
@@ -307,8 +315,8 @@ export default function OdooConsultationAlAhsa() {
 
         {/* Services Section */}
         <section className="py-16 md:py-24 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-16 ${language === 'ar' ? 'text-center' : ''}`}>
               <Badge className="mb-4 text-sm font-medium px-4 py-1">
                 <TranslatedText
                   en="SPECIALIZED FOR AL AHSA"
@@ -332,17 +340,17 @@ export default function OdooConsultationAlAhsa() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
               {consultationServices.map((service) => (
                 <Card key={service.id} className="border border-gray-200 hover:border-primary hover:shadow-md transition-all overflow-hidden">
-                  <CardContent className="p-6">
+                  <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
                     <div className="p-2 bg-primary bg-opacity-10 rounded-full w-12 h-12 flex items-center justify-center mb-6">
                       {service.icon}
                     </div>
-                    <h3 className="text-xl font-bold text-black mb-3">{service.title}</h3>
-                    <p className="text-gray-600 mb-4">{service.description}</p>
+                    <h3 className={`text-xl font-bold text-black mb-3 ${language === 'ar' ? 'text-right' : ''}`}>{service.title}</h3>
+                    <p className={`text-gray-600 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>{service.description}</p>
                     <ul className="space-y-2">
                       {service.features.map((feature, i) => (
-                        <li key={i} className="flex items-start">
-                          <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mr-2" />
-                          <span className="text-gray-700">{feature}</span>
+                        <li key={i} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          <CheckCircle2 className={`h-5 w-5 text-primary shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                          <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>{feature}</span>
                         </li>
                       ))}
                     </ul>
@@ -355,8 +363,8 @@ export default function OdooConsultationAlAhsa() {
 
         {/* Consultation Process Section */}
         <section className="py-16 md:py-24 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-16 ${language === 'ar' ? 'text-center' : ''}`}>
               <Badge className="mb-4 text-sm font-medium px-4 py-1">
                 <TranslatedText
                   en="OUR APPROACH"
@@ -379,15 +387,17 @@ export default function OdooConsultationAlAhsa() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {consultationProcess.map((step) => (
-                <div key={step.id} className="bg-white p-6 rounded-lg border border-gray-200 flex flex-col h-full">
-                  <div className="mb-4 flex items-center">
-                    <div className="w-12 h-12 bg-primary bg-opacity-10 rounded-full flex items-center justify-center mr-4">
+                <div key={step.id} className={`bg-white p-6 rounded-lg border border-gray-200 flex flex-col h-full ${language === 'ar' ? 'text-right' : ''}`}>
+                  <div className={`mb-4 flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <div className={`w-12 h-12 bg-primary bg-opacity-10 rounded-full flex items-center justify-center ${language === 'ar' ? 'ml-4' : 'mr-4'}`}>
                       {step.icon}
                     </div>
-                    <span className="text-primary font-bold text-lg">Step {step.id}</span>
+                    <span className="text-primary font-bold text-lg">
+                      {language === 'ar' ? `الخطوة ${step.id}` : `Step ${step.id}`}
+                    </span>
                   </div>
-                  <h3 className="text-xl font-bold text-black mb-3">{step.title}</h3>
-                  <p className="text-gray-600">{step.description}</p>
+                  <h3 className={`text-xl font-bold text-black mb-3 ${language === 'ar' ? 'text-right' : ''}`}>{step.title}</h3>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>{step.description}</p>
                 </div>
               ))}
             </div>
@@ -396,8 +406,8 @@ export default function OdooConsultationAlAhsa() {
 
         {/* Regional Services Section */}
         <section className="py-16 md:py-24 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
+            <div className={`text-center mb-16 ${language === 'ar' ? 'text-center' : ''}`}>
               <Badge className="mb-4 text-sm font-medium px-4 py-1">
                 <TranslatedText
                   en="REGIONAL COVERAGE"
