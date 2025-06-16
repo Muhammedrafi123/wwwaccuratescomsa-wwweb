@@ -132,23 +132,24 @@ export default function OdooVsErpnextBlogPost() {
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-5xl mx-auto">
-              <div className="flex flex-wrap items-center gap-3 mb-3">
+              <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
-                  ERP Comparison
+                  {language === 'ar' ? "مقارنة تخطيط موارد المؤسسات" : "ERP Comparison"}
                 </span>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Calendar className="h-4 w-4 mr-1" />
-                  <span>February 15, 2024</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? "15 فبراير 2024" : "February 15, 2024"}</span>
                 </div>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Clock className="h-4 w-4 mr-1" />
-                  <span>7 min read</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? "7 دقائق قراءة" : "7 min read"}</span>
                 </div>
-                <div className="flex items-center ml-auto">
+                <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
                     <PopoverTrigger asChild>
                       <Button variant="outline" className="rounded-full" size="sm">
-                        <Share2 className="h-4 w-4 mr-2" /> Share
+                        <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                        {language === 'ar' ? "مشاركة" : "Share"}
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-2" side="bottom" align="end">
@@ -192,23 +193,36 @@ export default function OdooVsErpnextBlogPost() {
                 </div>
               </div>
               
-              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
-                Odoo vs ERPNext: Which ERP Solution is Right for Your Business?
+              <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? "أودو مقابل ERPNext: أي حل تخطيط موارد المؤسسات مناسب لعملك؟"
+                  : "Odoo vs ERPNext: Which ERP Solution is Right for Your Business?"
+                }
               </h1>
               
-              <p className="text-xl text-gray-700 mb-6">
-                When it comes to Enterprise Resource Planning (ERP) solutions, Odoo and ERPNext are two leading open-source options. This comprehensive comparison will help you determine which platform better suits your business needs.
+              <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "عندما يتعلق الأمر بحلول تخطيط موارد المؤسسات (ERP)، فإن أودو وERPNext هما خياران رائدان مفتوحا المصدر. ستساعدك هذه المقارنة الشاملة على تحديد أي منصة تناسب احتياجات عملك بشكل أفضل."
+                  : "When it comes to Enterprise Resource Planning (ERP) solutions, Odoo and ERPNext are two leading open-source options. This comprehensive comparison will help you determine which platform better suits your business needs."
+                }
               </p>
               
               {/* Author Info */}
-              <div className="flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg">
+              <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                 <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
                 <div>
-                  <h3 className="font-black text-lg">Mohammed Roshan</h3>
-                  <p className="text-gray-600 text-sm mb-1">Odoo Functional Consultant | Accurate Management Systems</p>
-                  <div className="flex items-center gap-3">
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? "محمد روشان" : "Mohammed Roshan"}
+                  </h3>
+                  <p className="text-gray-600 text-sm mb-1">
+                    {language === 'ar' 
+                      ? "مستشار أودو الوظيفي | أنظمة الإدارة الدقيقة"
+                      : "Odoo Functional Consultant | Accurate Management Systems"
+                    }
+                  </p>
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <Linkedin className="w-4 h-4" />
                     </a>
@@ -225,54 +239,78 @@ export default function OdooVsErpnextBlogPost() {
                 </div>
               </div>
               
-              <div className="flex justify-start mb-4">
+              <div className={`flex mb-4 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-black">Certified</span>
+                  <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                    {language === 'ar' ? "معتمد" : "Certified"}
+                  </span>
                   <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-black">Silver Partner</span>
+                  <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
+                    {language === 'ar' ? "شريك فضي" : "Silver Partner"}
+                  </span>
                 </div>
               </div>
               
               {/* Table of Contents */}
               <Card className="mb-8">
-                <CardContent className="p-6">
-                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
+                <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-black text-lg mb-4">
+                    {language === 'ar' ? "جدول المحتويات" : "Table of Contents"}
+                  </h3>
                   <ul className="space-y-2 text-gray-700">
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#introduction" className="hover:text-primary transition-colors">Introduction</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#introduction" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "المقدمة" : "Introduction"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#licensing-cost" className="hover:text-primary transition-colors">1. Licensing and Cost</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#licensing-cost" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "1. التراخيص والتكلفة" : "1. Licensing and Cost"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#customization-flexibility" className="hover:text-primary transition-colors">2. Customization and Flexibility</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#customization-flexibility" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "2. التخصيص والمرونة" : "2. Customization and Flexibility"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#modules" className="hover:text-primary transition-colors">3. Core Odoo ERP Modules and Their Impact</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#modules" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "3. وحدات أودو الأساسية وتأثيرها" : "3. Core Odoo ERP Modules and Their Impact"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#scalability" className="hover:text-primary transition-colors">4. Scalability and Performance</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#scalability" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "4. قابلية التوسع والأداء" : "4. Scalability and Performance"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#integrations" className="hover:text-primary transition-colors">5. Integrations and Extensibility</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#integrations" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "5. التكاملات والقابلية للتوسع" : "5. Integrations and Extensibility"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#community" className="hover:text-primary transition-colors">6. Community and Support</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#community" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "6. المجتمع والدعم" : "6. Community and Support"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#which-to-choose" className="hover:text-primary transition-colors">Odoo vs ERPNext: Which Should You Choose?</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#which-to-choose" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "أودو مقابل ERPNext: أيهما تختار؟" : "Odoo vs ERPNext: Which Should You Choose?"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#conclusion" className="hover:text-primary transition-colors">Conclusion</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#conclusion" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "الخلاصة" : "Conclusion"}
+                      </a>
                     </li>
                   </ul>
                 </CardContent>
@@ -285,63 +323,119 @@ export default function OdooVsErpnextBlogPost() {
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="prose prose-lg prose-teal max-w-none">
-                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">Introduction</h2>
+              <div className={`prose prose-lg prose-teal max-w-none ${language === 'ar' ? 'text-right' : ''}`}>
+                <h2 id="introduction" className={`scroll-mt-20 font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "المقدمة" : "Introduction"}
+                </h2>
                 <p>
-                  When it comes to Enterprise Resource Planning (ERP) solutions, Odoo and ERPNext are two leading open-source options that have gained significant popularity among businesses of all sizes. Both platforms offer comprehensive suites of business applications, but they differ in critical aspects that could influence your decision.
+                  {language === 'ar'
+                    ? "عندما يتعلق الأمر بحلول تخطيط موارد المؤسسات (ERP)، فإن أودو وERPNext هما خياران رائدان مفتوحا المصدر اكتسبا شعبية كبيرة بين الشركات من جميع الأحجام. كلا المنصتين تقدمان حزم شاملة من تطبيقات الأعمال، لكنهما يختلفان في جوانب حاسمة يمكن أن تؤثر على قرارك."
+                    : "When it comes to Enterprise Resource Planning (ERP) solutions, Odoo and ERPNext are two leading open-source options that have gained significant popularity among businesses of all sizes. Both platforms offer comprehensive suites of business applications, but they differ in critical aspects that could influence your decision."
+                  }
                 </p>
                 <p>
-                  As businesses grow and operations become more complex, implementing an ERP system becomes essential for streamlining processes, improving efficiency, and enabling data-driven decision-making. However, choosing the right ERP solution is a significant decision that requires careful evaluation of various factors, including cost, features, scalability, and support.
+                  {language === 'ar'
+                    ? "مع نمو الشركات وازدياد تعقيد العمليات، يصبح تنفيذ نظام تخطيط موارد المؤسسات أمراً ضرورياً لتبسيط العمليات وتحسين الكفاءة وتمكين اتخاذ القرارات المدعومة بالبيانات. ومع ذلك، فإن اختيار حل تخطيط موارد المؤسسات المناسب قرار مهم يتطلب تقييماً دقيقاً لعوامل مختلفة، بما في ذلك التكلفة والميزات وقابلية التوسع والدعم."
+                    : "As businesses grow and operations become more complex, implementing an ERP system becomes essential for streamlining processes, improving efficiency, and enabling data-driven decision-making. However, choosing the right ERP solution is a significant decision that requires careful evaluation of various factors, including cost, features, scalability, and support."
+                  }
                 </p>
                 <p>
-                  This comprehensive comparison will analyze Odoo and ERPNext across key dimensions to help you determine which platform better aligns with your specific business requirements and objectives.
+                  {language === 'ar'
+                    ? "ستقوم هذه المقارنة الشاملة بتحليل أودو وERPNext عبر أبعاد رئيسية لمساعدتك في تحديد أي منصة تتماشى بشكل أفضل مع متطلبات عملك وأهدافك المحددة."
+                    : "This comprehensive comparison will analyze Odoo and ERPNext across key dimensions to help you determine which platform better aligns with your specific business requirements and objectives."
+                  }
                 </p>
                 
-                <h2 id="licensing-cost" className="scroll-mt-20 font-black text-[#000000] mt-8">1. Licensing and Cost</h2>
+                <h2 id="licensing-cost" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "1. التراخيص والتكلفة" : "1. Licensing and Cost"}
+                </h2>
                 <p>
-                  Cost considerations are typically a primary factor in ERP selection decisions. Let's examine how Odoo and ERPNext compare in terms of licensing models and overall cost structures:
+                  {language === 'ar'
+                    ? "اعتبارات التكلفة هي عادة عامل أساسي في قرارات اختيار تخطيط موارد المؤسسات. دعونا نفحص كيف يقارن أودو وERPNext من حيث نماذج الترخيص وهياكل التكلفة الإجمالية:"
+                    : "Cost considerations are typically a primary factor in ERP selection decisions. Let's examine how Odoo and ERPNext compare in terms of licensing models and overall cost structures:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">ERPNext:</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "ERPNext:" : "ERPNext:"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Completely open-source:</strong> ERPNext is offered under the GNU General Public License v3, making it free to use without licensing fees. Businesses can freely modify and customize the source code.
+                      <strong className="text-black">
+                        {language === 'ar' ? "مفتوح المصدر بالكامل:" : "Completely open-source:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يُقدم ERPNext تحت رخصة GNU General Public License v3، مما يجعله مجانياً للاستخدام بدون رسوم ترخيص. يمكن للشركات تعديل وتخصيص كود المصدر بحرية."
+                        : "ERPNext is offered under the GNU General Public License v3, making it free to use without licensing fees. Businesses can freely modify and customize the source code."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Self-hosting options:</strong> You can deploy ERPNext on your own servers without additional cost. This offers full control but requires technical expertise for setup and maintenance.
+                      <strong className="text-black">
+                        {language === 'ar' ? "خيارات الاستضافة الذاتية:" : "Self-hosting options:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يمكنك نشر ERPNext على خوادمك الخاصة بدون تكلفة إضافية. هذا يوفر تحكماً كاملاً لكنه يتطلب خبرة تقنية للإعداد والصيانة."
+                        : "You can deploy ERPNext on your own servers without additional cost. This offers full control but requires technical expertise for setup and maintenance."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Cloud hosting costs:</strong> If you prefer cloud hosting, ERPNext offers subscription plans starting from approximately $10 per user per month, which includes hosting and basic support.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تكاليف الاستضافة السحابية:" : "Cloud hosting costs:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إذا كنت تفضل الاستضافة السحابية، يقدم ERPNext خطط اشتراك تبدأ من حوالي 10 دولار لكل مستخدم شهرياً، والتي تشمل الاستضافة والدعم الأساسي."
+                        : "If you prefer cloud hosting, ERPNext offers subscription plans starting from approximately $10 per user per month, which includes hosting and basic support."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Odoo:</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "أودو:" : "Odoo:"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Dual edition model:</strong> Odoo offers both Community (free) and Enterprise (paid) editions. The Community edition is open-source and free to use but lacks many advanced features available in the Enterprise version.
+                      <strong className="text-black">
+                        {language === 'ar' ? "نموذج الإصدار المزدوج:" : "Dual edition model:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "يقدم أودو إصدارين Community (مجاني) وEnterprise (مدفوع). إصدار Community مفتوح المصدر ومجاني للاستخدام لكنه يفتقر إلى العديد من الميزات المتقدمة المتاحة في إصدار Enterprise."
+                        : "Odoo offers both Community (free) and Enterprise (paid) editions. The Community edition is open-source and free to use but lacks many advanced features available in the Enterprise version."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Enterprise licensing:</strong> Enterprise edition pricing starts at approximately $20-28 per user per month (billed annually) depending on the number of users and apps required. Additional modules may incur extra costs.
+                      <strong className="text-black">
+                        {language === 'ar' ? "ترخيص Enterprise:" : "Enterprise licensing:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تبدأ أسعار إصدار Enterprise من حوالي 20-28 دولار لكل مستخدم شهرياً (مدفوعة سنوياً) اعتماداً على عدد المستخدمين والتطبيقات المطلوبة. قد تتكبد الوحدات الإضافية تكاليف إضافية."
+                        : "Enterprise edition pricing starts at approximately $20-28 per user per month (billed annually) depending on the number of users and apps required. Additional modules may incur extra costs."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Implementation and support costs:</strong> While self-implementation is possible, most businesses work with Odoo partners for implementation, customization, and support, which adds to the total cost of ownership.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تكاليف التنفيذ والدعم:" : "Implementation and support costs:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "في حين أن التنفيذ الذاتي ممكن، تعمل معظم الشركات مع شركاء أودو للتنفيذ والتخصيص والدعم، مما يضيف إلى التكلفة الإجمالية للملكية."
+                        : "While self-implementation is possible, most businesses work with Odoo partners for implementation, customization, and support, which adds to the total cost of ownership."
+                      }
                     </div>
                   </li>
                 </ul>
@@ -349,42 +443,94 @@ export default function OdooVsErpnextBlogPost() {
                 {/* Cost Comparison Table */}
                 <div className="overflow-x-auto my-8">
                   <Table>
-                    <TableCaption>Cost Comparison Between Odoo and ERPNext</TableCaption>
+                    <TableCaption>
+                      {language === 'ar' ? "مقارنة التكلفة بين أودو وERPNext" : "Cost Comparison Between Odoo and ERPNext"}
+                    </TableCaption>
                     <TableHeader className="bg-primary/10">
                       <TableRow>
-                        <TableHead className="w-[200px] font-bold">Cost Factor</TableHead>
-                        <TableHead className="font-bold">Odoo</TableHead>
-                        <TableHead className="font-bold">ERPNext</TableHead>
+                        <TableHead className={`w-[200px] font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "عامل التكلفة" : "Cost Factor"}
+                        </TableHead>
+                        <TableHead className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "أودو" : "Odoo"}
+                        </TableHead>
+                        <TableHead className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          ERPNext
+                        </TableHead>
                       </TableRow>
                     </TableHeader>
                     <TableBody>
                       <TableRow>
-                        <TableCell className="font-semibold">Licensing</TableCell>
-                        <TableCell>Community: Free<br/>Enterprise: $20-28/user/month</TableCell>
-                        <TableCell>Free (open-source)</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "الترخيص" : "Licensing"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' 
+                            ? "Community: مجاني<br/>Enterprise: 20-28 دولار/مستخدم/شهر"
+                            : "Community: Free<br/>Enterprise: $20-28/user/month"
+                          }
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "مجاني (مفتوح المصدر)" : "Free (open-source)"}
+                        </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Cloud Hosting</TableCell>
-                        <TableCell>Included with Odoo.sh or SaaS plans</TableCell>
-                        <TableCell>~$10/user/month</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "الاستضافة السحابية" : "Cloud Hosting"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' 
+                            ? "مشمولة مع Odoo.sh أو خطط SaaS"
+                            : "Included with Odoo.sh or SaaS plans"
+                          }
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "~10 دولار/مستخدم/شهر" : "~$10/user/month"}
+                        </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Implementation Services</TableCell>
-                        <TableCell>$10,000 - $100,000+<br/>(depending on complexity)</TableCell>
-                        <TableCell>$5,000 - $50,000+<br/>(depending on complexity)</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "خدمات التنفيذ" : "Implementation Services"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' 
+                            ? "10,000 - 100,000+ دولار<br/>(حسب التعقيد)"
+                            : "$10,000 - $100,000+<br/>(depending on complexity)"
+                          }
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' 
+                            ? "5,000 - 50,000+ دولار<br/>(حسب التعقيد)"
+                            : "$5,000 - $50,000+<br/>(depending on complexity)"
+                          }
+                        </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Annual Support</TableCell>
-                        <TableCell>15-25% of license cost<br/>(with partner support)</TableCell>
-                        <TableCell>Optional (varies by provider)</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "الدعم السنوي" : "Annual Support"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' 
+                            ? "15-25% من تكلفة الترخيص<br/>(مع دعم الشريك)"
+                            : "15-25% of license cost<br/>(with partner support)"
+                          }
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "اختياري (يختلف حسب المقدم)" : "Optional (varies by provider)"}
+                        </TableCell>
                       </TableRow>
                     </TableBody>
                   </Table>
                 </div>
                 
-                <h2 id="customization-flexibility" className="scroll-mt-20 font-black text-[#000000] mt-8">2. Customization and Flexibility</h2>
+                <h2 id="customization-flexibility" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "2. التخصيص والمرونة" : "2. Customization and Flexibility"}
+                </h2>
                 <p>
-                  Both ERP systems offer customization capabilities, but there are important differences in their approaches and flexibility:
+                  {language === 'ar'
+                    ? "كلا نظامي تخطيط موارد المؤسسات يقدمان قدرات تخصيص، لكن هناك اختلافات مهمة في منهجياتهما ومرونتهما:"
+                    : "Both ERP systems offer customization capabilities, but there are important differences in their approaches and flexibility:"
+                  }
                 </p>
                 
                 <h3 className="font-bold text-[#000000]">ERPNext:</h3>
