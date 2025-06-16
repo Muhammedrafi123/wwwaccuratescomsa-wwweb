@@ -540,50 +540,92 @@ export default function OdooImplementationServicesBlogPost() {
                   </li>
                 </ul>
                 
-                <h2 id="faq" className="scroll-mt-20 font-black text-[#000000] mt-8">Frequently Asked Questions</h2>
+                <h2 id="faq" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'الأسئلة الشائعة' : 'Frequently Asked Questions'}
+                </h2>
                 
-                <div className="bg-gray-50 rounded-lg p-6 my-6">
-                  <h3 className="font-bold text-[#000000] mb-2">How long does Odoo ERP implementation take?</h3>
+                <div className={`bg-gray-50 rounded-lg p-6 my-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-bold text-[#000000] mb-2">
+                    {language === 'ar' 
+                      ? 'كم من الوقت يستغرق تطبيق نظام أودو لتخطيط موارد المؤسسات؟'
+                      : 'How long does Odoo ERP implementation take?'
+                    }
+                  </h3>
                   <p className="mb-0">
-                    The implementation timeline varies depending on the complexity of your business requirements, the number of modules being implemented, and the level of customization needed. Typically, a basic implementation can take 2-3 months, while more complex projects may take 4-6 months or longer.
+                    {language === 'ar'
+                      ? 'يختلف الجدول الزمني للتطبيق اعتماداً على تعقيد متطلبات عملك وعدد الوحدات التي يتم تطبيقها ومستوى التخصيص المطلوب. عادة، يمكن أن يستغرق التطبيق الأساسي من 2-3 أشهر، بينما قد تستغرق المشاريع الأكثر تعقيداً من 4-6 أشهر أو أكثر.'
+                      : 'The implementation timeline varies depending on the complexity of your business requirements, the number of modules being implemented, and the level of customization needed. Typically, a basic implementation can take 2-3 months, while more complex projects may take 4-6 months or longer.'
+                    }
                   </p>
                 </div>
                 
-                <div className="bg-gray-50 rounded-lg p-6 my-6">
-                  <h3 className="font-bold text-[#000000] mb-2">Is Odoo suitable for small businesses in Saudi Arabia?</h3>
+                <div className={`bg-gray-50 rounded-lg p-6 my-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-bold text-[#000000] mb-2">
+                    {language === 'ar'
+                      ? 'هل أودو مناسب للشركات الصغيرة في المملكة العربية السعودية؟'
+                      : 'Is Odoo suitable for small businesses in Saudi Arabia?'
+                    }
+                  </h3>
                   <p className="mb-0">
-                    Yes, Odoo is highly suitable for small businesses in Saudi Arabia due to its modular approach, which allows you to implement only the functionalities you need. The system can grow with your business, making it a scalable solution for companies of all sizes.
+                    {language === 'ar'
+                      ? 'نعم، أودو مناسب جداً للشركات الصغيرة في المملكة العربية السعودية بسبب نهجه المعياري، والذي يسمح لك بتطبيق الوظائف التي تحتاجها فقط. يمكن للنظام أن ينمو مع عملك، مما يجعله حلاً قابلاً للتوسع للشركات من جميع الأحجام.'
+                      : 'Yes, Odoo is highly suitable for small businesses in Saudi Arabia due to its modular approach, which allows you to implement only the functionalities you need. The system can grow with your business, making it a scalable solution for companies of all sizes.'
+                    }
                   </p>
                 </div>
                 
-                <div className="bg-gray-50 rounded-lg p-6 my-6">
-                  <h3 className="font-bold text-[#000000] mb-2">Does Odoo support Arabic language and Saudi regulations?</h3>
+                <div className={`bg-gray-50 rounded-lg p-6 my-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-bold text-[#000000] mb-2">
+                    {language === 'ar'
+                      ? 'هل يدعم أودو اللغة العربية واللوائح السعودية؟'
+                      : 'Does Odoo support Arabic language and Saudi regulations?'
+                    }
+                  </h3>
                   <p className="mb-0">
-                    Yes, Odoo fully supports Arabic language including right-to-left (RTL) interface. It can also be configured to comply with Saudi regulations such as ZATCA (Zakat, Tax and Customs Authority) requirements, e-invoicing, and local labor laws.
+                    {language === 'ar'
+                      ? 'نعم، يدعم أودو بالكامل اللغة العربية بما في ذلك واجهة من اليمين إلى اليسار (RTL). كما يمكن تكوينه للامتثال للوائح السعودية مثل متطلبات هيئة الزكاة والضريبة والجمارك (ZATCA) والفوترة الإلكترونية وقوانين العمل المحلية.'
+                      : 'Yes, Odoo fully supports Arabic language including right-to-left (RTL) interface. It can also be configured to comply with Saudi regulations such as ZATCA (Zakat, Tax and Customs Authority) requirements, e-invoicing, and local labor laws.'
+                    }
                   </p>
                 </div>
                 
-                <div className="bg-gray-50 rounded-lg p-6 my-6">
-                  <h3 className="font-bold text-[#000000] mb-2">What support is available after implementation?</h3>
+                <div className={`bg-gray-50 rounded-lg p-6 my-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-bold text-[#000000] mb-2">
+                    {language === 'ar'
+                      ? 'ما هو الدعم المتاح بعد التطبيق؟'
+                      : 'What support is available after implementation?'
+                    }
+                  </h3>
                   <p className="mb-0">
-                    As a certified Odoo Silver Partner, Accurate Management Systems provides comprehensive post-implementation support, including user training, technical assistance, system maintenance, updates, and ongoing optimization to ensure your Odoo ERP system continues to meet your evolving business needs.
+                    {language === 'ar'
+                      ? 'كشريك أودو الفضي المعتمد، تقدم أنظمة الإدارة الدقيقة دعماً شاملاً بعد التطبيق، بما في ذلك تدريب المستخدمين والمساعدة التقنية وصيانة النظام والتحديثات والتحسين المستمر لضمان استمرار نظام أودو لتخطيط موارد المؤسسات في تلبية احتياجات عملك المتطورة.'
+                      : 'As a certified Odoo Silver Partner, Accurate Management Systems provides comprehensive post-implementation support, including user training, technical assistance, system maintenance, updates, and ongoing optimization to ensure your Odoo ERP system continues to meet your evolving business needs.'
+                    }
                   </p>
                 </div>
                 
-                <div className="bg-gray-50 p-6 rounded-lg mt-10">
-                  <h3 className="font-black text-lg text-[#000000] mb-4">Ready to Implement Odoo ERP for Your Business?</h3>
+                <div className={`bg-gray-50 p-6 rounded-lg mt-10 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-black text-lg text-[#000000] mb-4">
+                    {language === 'ar'
+                      ? 'هل أنت مستعد لتطبيق نظام أودو لتخطيط موارد المؤسسات لأعمالك؟'
+                      : 'Ready to Implement Odoo ERP for Your Business?'
+                    }
+                  </h3>
                   <p className="mb-4">
-                    Transform your business operations with our expert Odoo ERP implementation services. Contact us today for a free consultation to discuss your specific requirements.
+                    {language === 'ar'
+                      ? 'حوّل عمليات أعمالك مع خدمات تطبيق نظام أودو لتخطيط موارد المؤسسات الخبيرة لدينا. اتصل بنا اليوم للحصول على استشارة مجانية لمناقشة متطلباتك المحددة.'
+                      : 'Transform your business operations with our expert Odoo ERP implementation services. Contact us today for a free consultation to discuss your specific requirements.'
+                    }
                   </p>
-                  <div className="flex flex-wrap gap-3">
+                  <div className={`flex flex-wrap gap-3 ${language === 'ar' ? 'justify-end' : ''}`}>
                     <Link href="/contact">
                       <Button className="rounded-full">
-                        Contact Us
+                        {language === 'ar' ? 'تواصل معنا' : 'Contact Us'}
                       </Button>
                     </Link>
                     <Link href="/services/odoo-implementation">
                       <Button variant="outline" className="rounded-full">
-                        Learn About Our Odoo Services
+                        {language === 'ar' ? 'تعرف على خدمات أودو لدينا' : 'Learn About Our Odoo Services'}
                       </Button>
                     </Link>
                   </div>
@@ -591,42 +633,62 @@ export default function OdooImplementationServicesBlogPost() {
               </div>
               
               {/* Related Articles */}
-              <div className="mt-12 pt-8 border-t border-gray-200">
-                <h3 className="font-black text-2xl text-[#000000] mb-6">Related Articles</h3>
+              <div className={`mt-12 pt-8 border-t border-gray-200 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h3 className="font-black text-2xl text-[#000000] mb-6">
+                  {language === 'ar' ? 'المقالات ذات الصلة' : 'Related Articles'}
+                </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
-                    <CardContent className="p-6">
+                    <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
                       <h4 className="font-black text-lg text-[#000000] mb-2">
                         <Link href="/blog/odoo-implementation-guide" className="hover:text-primary">
-                          Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia
+                          {language === 'ar'
+                            ? 'دليل شامل لتطبيق نظام أودو لتخطيط موارد المؤسسات بنجاح في المملكة العربية السعودية'
+                            : 'Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia'
+                          }
                         </Link>
                       </h4>
                       <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process.
+                        {language === 'ar'
+                          ? 'يمكن لتطبيق نظام أودو لتخطيط موارد المؤسسات أن يحول عمليات أعمالك. تعلم الخطوات الرئيسية لضمان عملية تطبيق سلسة وناجحة.'
+                          : 'Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process.'
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">May 15, 2023</span>
-                        <Link href="/blog/odoo-implementation-guide" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? '15 مايو 2023' : 'May 15, 2023'}
+                        </span>
+                        <Link href="/blog/odoo-implementation-guide" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? 'اقرأ المزيد' : 'Read More'} 
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
                   </Card>
                   
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
-                    <CardContent className="p-6">
+                    <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
                       <h4 className="font-black text-lg text-[#000000] mb-2">
                         <Link href="/blog/zatca-compliance-odoo" className="hover:text-primary">
-                          ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know
+                          {language === 'ar'
+                            ? 'الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو: ما تحتاج الشركات السعودية لمعرفته'
+                            : 'ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know'
+                          }
                         </Link>
                       </h4>
                       <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo.
+                        {language === 'ar'
+                          ? 'فهم متطلبات الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك أمر أساسي للشركات في المملكة العربية السعودية. يغطي هذا الدليل كل ما تحتاج لمعرفته حول تحقيق الامتثال مع أودو.'
+                          : 'Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo.'
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">June 22, 2023</span>
-                        <Link href="/blog/zatca-compliance-odoo" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? '22 يونيو 2023' : 'June 22, 2023'}
+                        </span>
+                        <Link href="/blog/zatca-compliance-odoo" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? 'اقرأ المزيد' : 'Read More'} 
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
@@ -639,20 +701,28 @@ export default function OdooImplementationServicesBlogPost() {
         
         {/* Call to Action */}
         <section className="py-12 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
-          <div className="container mx-auto px-4 text-center max-w-3xl">
-            <h2 className="text-3xl font-black text-[#000000] mb-4">Ready to Transform Your Business with Odoo ERP?</h2>
+          <div className={`container mx-auto px-4 text-center max-w-3xl ${language === 'ar' ? 'rtl' : ''}`}>
+            <h2 className="text-3xl font-black text-[#000000] mb-4">
+              {language === 'ar' 
+                ? 'هل أنت مستعد لتحويل أعمالك مع نظام أودو لتخطيط موارد المؤسسات؟'
+                : 'Ready to Transform Your Business with Odoo ERP?'
+              }
+            </h2>
             <p className="text-lg text-gray-700 mb-6">
-              Our certified Odoo experts can help you implement a tailored solution that meets your specific business requirements in Saudi Arabia.
+              {language === 'ar'
+                ? 'يمكن لخبراء أودو المعتمدين لدينا مساعدتك في تطبيق حل مخصص يلبي متطلبات عملك المحددة في المملكة العربية السعودية.'
+                : 'Our certified Odoo experts can help you implement a tailored solution that meets your specific business requirements in Saudi Arabia.'
+              }
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link href="/contact">
                 <Button className="rounded-full" size="lg">
-                  Get a Free Consultation
+                  {language === 'ar' ? 'احصل على استشارة مجانية' : 'Get a Free Consultation'}
                 </Button>
               </Link>
               <Link href="/services/odoo-implementation">
                 <Button variant="outline" className="rounded-full" size="lg">
-                  Explore Our Odoo Services
+                  {language === 'ar' ? 'استكشف خدمات أودو لدينا' : 'Explore Our Odoo Services'}
                 </Button>
               </Link>
             </div>
