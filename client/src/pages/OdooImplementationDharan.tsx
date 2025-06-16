@@ -28,36 +28,60 @@ export default function OdooImplementationDharan() {
   const { language } = useLanguage();
   const implementationPhases = [
     {
-      title: "Knowledge-Based Discovery",
-      description: "Our specialists work closely with your organization to understand the unique aspects of Dharan's knowledge economy.",
-      steps: [
+      title: language === 'ar' ? "اكتشاف قائم على المعرفة" : "Knowledge-Based Discovery",
+      description: language === 'ar'
+        ? "يعمل متخصصونا بشكل وثيق مع مؤسستك لفهم الجوانب الفريدة لاقتصاد المعرفة في الظهران."
+        : "Our specialists work closely with your organization to understand the unique aspects of Dharan's knowledge economy.",
+      steps: language === 'ar' ? [
+        "تحليل عمليات المؤسسات التعليمية",
+        "رسم خرائط سير العمل للمنظمات البحثية",
+        "تقييم إدارة المعرفة للرعاية الصحية والشركات"
+      ] : [
         "Educational institution process analysis",
         "Research organization workflow mapping",
         "Healthcare and corporate knowledge management assessment"
       ]
     },
     {
-      title: "Knowledge System Architecture",
-      description: "We design an Odoo solution optimized for Dharan's educational, research, and knowledge-based organizations.",
-      steps: [
+      title: language === 'ar' ? "هندسة أنظمة المعرفة" : "Knowledge System Architecture",
+      description: language === 'ar'
+        ? "نصمم حل أودو محسن للمؤسسات التعليمية والبحثية والقائمة على المعرفة في الظهران."
+        : "We design an Odoo solution optimized for Dharan's educational, research, and knowledge-based organizations.",
+      steps: language === 'ar' ? [
+        "تكامل إطار إدارة المعرفة",
+        "تصميم دعم العمليات البحثية والأكاديمية",
+        "تخطيط التكامل مع الأنظمة التعليمية والبحثية المتخصصة"
+      ] : [
         "Knowledge management framework integration",
         "Research and academic process support design",
         "Integration planning with specialized educational and research systems"
       ]
     },
     {
-      title: "Knowledge-Centric Implementation",
-      description: "Our team deploys Odoo with special focus on knowledge acquisition, management, and dissemination processes.",
-      steps: [
+      title: language === 'ar' ? "تطبيق محوره المعرفة" : "Knowledge-Centric Implementation",
+      description: language === 'ar'
+        ? "ينشر فريقنا أودو مع التركيز الخاص على عمليات اكتساب المعرفة وإدارتها ونشرها."
+        : "Our team deploys Odoo with special focus on knowledge acquisition, management, and dissemination processes.",
+      steps: language === 'ar' ? [
+        "تكوين مستودع المعرفة ونظام التصنيف",
+        "تطبيق إدارة المشاريع البحثية",
+        "إعداد العمليات التعليمية وإدارة الطلاب"
+      ] : [
         "Knowledge repository and classification system configuration",
         "Research project management implementation",
         "Educational process and student management setup"
       ]
     },
     {
-      title: "Expert User Enablement",
-      description: "We provide specialized training for knowledge workers, educators, and researchers in your organization.",
-      steps: [
+      title: language === 'ar' ? "تمكين المستخدمين الخبراء" : "Expert User Enablement",
+      description: language === 'ar'
+        ? "نقدم تدريباً متخصصاً لعمال المعرفة والمعلمين والباحثين في مؤسستك."
+        : "We provide specialized training for knowledge workers, educators, and researchers in your organization.",
+      steps: language === 'ar' ? [
+        "تدريب خاص بالأدوار للموظفين الأكاديميين والبحثيين",
+        "تعليمات سير عمل إدارة المعرفة",
+        "إدارة الأنظمة المتقدمة للخبراء الداخليين"
+      ] : [
         "Role-specific training for academic and research personnel",
         "Knowledge management workflow instruction",
         "Advanced system administration for internal experts"
@@ -67,23 +91,31 @@ export default function OdooImplementationDharan() {
 
   const benefitsData = [
     {
-      title: "Academic Excellence Support",
-      description: "Specialized configurations for educational institutions and academic departments in Dharan.",
+      title: language === 'ar' ? "دعم التميز الأكاديمي" : "Academic Excellence Support",
+      description: language === 'ar'
+        ? "تكوينات متخصصة للمؤسسات التعليمية والأقسام الأكاديمية في الظهران."
+        : "Specialized configurations for educational institutions and academic departments in Dharan.",
       icon: GraduationCap
     },
     {
-      title: "Research Process Optimization",
-      description: "Custom implementations for research organizations and R&D departments operating in Dharan.",
+      title: language === 'ar' ? "تحسين العمليات البحثية" : "Research Process Optimization",
+      description: language === 'ar'
+        ? "تطبيقات مخصصة للمنظمات البحثية وأقسام البحث والتطوير العاملة في الظهران."
+        : "Custom implementations for research organizations and R&D departments operating in Dharan.",
       icon: Microscope
     },
     {
-      title: "Healthcare Management",
-      description: "Tailored solutions for Dharan's healthcare institutions and medical research facilities.",
+      title: language === 'ar' ? "إدارة الرعاية الصحية" : "Healthcare Management",
+      description: language === 'ar'
+        ? "حلول مخصصة لمؤسسات الرعاية الصحية ومرافق البحث الطبي في الظهران."
+        : "Tailored solutions for Dharan's healthcare institutions and medical research facilities.",
       icon: HeartPulse
     },
     {
-      title: "Corporate Knowledge Systems",
-      description: "Knowledge management solutions for Dharan's corporate and professional service organizations.",
+      title: language === 'ar' ? "أنظمة المعرفة المؤسسية" : "Corporate Knowledge Systems",
+      description: language === 'ar'
+        ? "حلول إدارة المعرفة لمنظمات الخدمات المؤسسية والمهنية في الظهران."
+        : "Knowledge management solutions for Dharan's corporate and professional service organizations.",
       icon: Briefcase
     }
   ];
@@ -91,60 +123,88 @@ export default function OdooImplementationDharan() {
   const implementationProcessSteps = [
     {
       number: "01",
-      title: "Knowledge Needs Assessment",
-      description: "We analyze your organization's knowledge workflows, requirements, and special considerations in Dharan."
+      title: language === 'ar' ? "تقييم احتياجات المعرفة" : "Knowledge Needs Assessment",
+      description: language === 'ar'
+        ? "نحلل سير عمل المعرفة ومتطلبات مؤسستك والاعتبارات الخاصة في الظهران."
+        : "We analyze your organization's knowledge workflows, requirements, and special considerations in Dharan."
     },
     {
       number: "02",
-      title: "Knowledge Classification",
-      description: "Our team maps your knowledge assets and processes to create an effective organizational structure."
+      title: language === 'ar' ? "تصنيف المعرفة" : "Knowledge Classification",
+      description: language === 'ar'
+        ? "يقوم فريقنا برسم خريطة أصول ومعالجات المعرفة لديك لإنشاء هيكل تنظيمي فعال."
+        : "Our team maps your knowledge assets and processes to create an effective organizational structure."
     },
     {
       number: "03",
-      title: "Knowledge System Design",
-      description: "We architect an Odoo solution optimized for your knowledge-based activities in Dharan."
+      title: language === 'ar' ? "تصميم نظام المعرفة" : "Knowledge System Design",
+      description: language === 'ar'
+        ? "نصمم حل أودو محسن لأنشطتك القائمة على المعرفة في الظهران."
+        : "We architect an Odoo solution optimized for your knowledge-based activities in Dharan."
     },
     {
       number: "04",
-      title: "Educational Process Configuration",
-      description: "Our specialists configure Odoo to support academic, research, or professional knowledge processes."
+      title: language === 'ar' ? "تكوين العمليات التعليمية" : "Educational Process Configuration",
+      description: language === 'ar'
+        ? "يقوم متخصصونا بتكوين أودو لدعم العمليات الأكاديمية أو البحثية أو المعرفية المهنية."
+        : "Our specialists configure Odoo to support academic, research, or professional knowledge processes."
     },
     {
       number: "05",
-      title: "Knowledge Repository Setup",
-      description: "We implement systems for effectively storing, retrieving, and managing your organization's knowledge."
+      title: language === 'ar' ? "إعداد مستودع المعرفة" : "Knowledge Repository Setup",
+      description: language === 'ar'
+        ? "ننفذ أنظمة لتخزين واسترداد وإدارة معرفة مؤسستك بفعالية."
+        : "We implement systems for effectively storing, retrieving, and managing your organization's knowledge."
     },
     {
       number: "06",
-      title: "Knowledge Worker Training",
-      description: "Your team receives specialized training focused on knowledge management and academic processes."
+      title: language === 'ar' ? "تدريب عمال المعرفة" : "Knowledge Worker Training",
+      description: language === 'ar'
+        ? "يتلقى فريقك تدريباً متخصصاً يركز على إدارة المعرفة والعمليات الأكاديمية."
+        : "Your team receives specialized training focused on knowledge management and academic processes."
     },
     {
       number: "07",
-      title: "Guided Knowledge Transition",
-      description: "We provide careful support during the migration of your knowledge assets to the new system."
+      title: language === 'ar' ? "انتقال المعرفة الموجه" : "Guided Knowledge Transition",
+      description: language === 'ar'
+        ? "نقدم دعماً دقيقاً أثناء نقل أصول المعرفة لديك إلى النظام الجديد."
+        : "We provide careful support during the migration of your knowledge assets to the new system."
     },
     {
       number: "08",
-      title: "Continuous Knowledge Enhancement",
-      description: "Our team supports ongoing refinement of your knowledge management capabilities."
+      title: language === 'ar' ? "تعزيز المعرفة المستمر" : "Continuous Knowledge Enhancement",
+      description: language === 'ar'
+        ? "يدعم فريقنا التحسين المستمر لقدرات إدارة المعرفة لديك."
+        : "Our team supports ongoing refinement of your knowledge management capabilities."
     }
   ];
 
   const caseStudies = [
     {
-      company: "Dharan Academic Institute",
-      industry: "Higher Education",
-      challenge: "Complex academic program management with research project tracking and student progress monitoring",
-      solution: "Implemented Odoo with customized education management, research project tracking, and student lifecycle management",
-      results: "Reduced administrative workload by 42%, improved research project visibility, streamlined student services"
+      company: language === 'ar' ? "معهد الظهران الأكاديمي" : "Dharan Academic Institute",
+      industry: language === 'ar' ? "التعليم العالي" : "Higher Education",
+      challenge: language === 'ar'
+        ? "إدارة البرامج الأكاديمية المعقدة مع تتبع المشاريع البحثية ومراقبة تقدم الطلاب"
+        : "Complex academic program management with research project tracking and student progress monitoring",
+      solution: language === 'ar'
+        ? "تم تطبيق أودو مع إدارة تعليمية مخصصة وتتبع المشاريع البحثية وإدارة دورة حياة الطلاب"
+        : "Implemented Odoo with customized education management, research project tracking, and student lifecycle management",
+      results: language === 'ar'
+        ? "تقليل عبء العمل الإداري بنسبة 42%، تحسين رؤية المشاريع البحثية، تبسيط خدمات الطلاب"
+        : "Reduced administrative workload by 42%, improved research project visibility, streamlined student services"
     },
     {
-      company: "Dharan Medical Research Center",
-      industry: "Healthcare Research",
-      challenge: "Research protocol management, grant tracking, and compliance documentation for medical studies",
-      solution: "Deployed Odoo with specialized research management, compliance tracking, and scientific publication management",
-      results: "Accelerated research protocol approval by 35%, improved grant utilization tracking, enhanced compliance documentation"
+      company: language === 'ar' ? "مركز الظهران للبحوث الطبية" : "Dharan Medical Research Center",
+      industry: language === 'ar' ? "البحوث الصحية" : "Healthcare Research",
+      challenge: language === 'ar'
+        ? "إدارة بروتوكولات البحث وتتبع المنح وتوثيق الامتثال للدراسات الطبية"
+        : "Research protocol management, grant tracking, and compliance documentation for medical studies",
+      solution: language === 'ar'
+        ? "تم نشر أودو مع إدارة بحثية متخصصة وتتبع الامتثال وإدارة المنشورات العلمية"
+        : "Deployed Odoo with specialized research management, compliance tracking, and scientific publication management",
+      results: language === 'ar'
+        ? "تسريع الموافقة على بروتوكول البحث بنسبة 35%، تحسين تتبع استخدام المنح، تعزيز توثيق الامتثال"
+        : "Accelerated research protocol approval by 35%, improved grant utilization tracking, enhanced compliance documentation"
     }
   ];
 
