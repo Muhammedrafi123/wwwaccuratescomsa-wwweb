@@ -28,36 +28,60 @@ export default function OdooImplementationJubail() {
   const { language } = useLanguage();
   const implementationPhases = [
     {
-      title: "Industrial Assessment & Planning",
-      description: "Our specialists conduct a thorough analysis of your industrial operations in Jubail's specialized environment.",
-      steps: [
+      title: language === 'ar' ? "التقييم والتخطيط الصناعي" : "Industrial Assessment & Planning",
+      description: language === 'ar'
+        ? "يجري متخصصونا تحليلاً شاملاً لعملياتك الصناعية في البيئة المتخصصة للجبيل."
+        : "Our specialists conduct a thorough analysis of your industrial operations in Jubail's specialized environment.",
+      steps: language === 'ar' ? [
+        "تحليل العمليات الصناعية متماشياً مع معايير الهيئة الملكية",
+        "رسم خرائط متطلبات الامتثال لقطاعات البتروكيماويات والتصنيع",
+        "تقييم العمليات التشغيلية للبيئة عالية الأمان"
+      ] : [
         "Industrial process analysis aligned with Royal Commission standards",
         "Compliance requirement mapping for petrochemical and manufacturing sectors",
         "High-safety environment operational assessment"
       ]
     },
     {
-      title: "Industrial Solution Architecture",
-      description: "We design an Odoo solution specifically for Jubail Industrial City's operational demands.",
-      steps: [
+      title: language === 'ar' ? "هندسة الحلول الصناعية" : "Industrial Solution Architecture",
+      description: language === 'ar'
+        ? "نصمم حل أودو مخصص لمتطلبات التشغيل في مدينة الجبيل الصناعية."
+        : "We design an Odoo solution specifically for Jubail Industrial City's operational demands.",
+      steps: language === 'ar' ? [
+        "هندسة أنظمة عالية الموثوقية للعمليات الصناعية الحرجة",
+        "تكامل إطار عمل السلامة والامتثال",
+        "اختيار وتخطيط تكوين الوحدات الخاصة بالصناعة"
+      ] : [
         "High-reliability system architecture for critical industrial processes",
         "Safety and compliance framework integration",
         "Industry-specific module selection and configuration planning"
       ]
     },
     {
-      title: "Safety-First Implementation",
-      description: "Our industrial experts deploy Odoo with Jubail's stringent safety and quality requirements as priorities.",
-      steps: [
+      title: language === 'ar' ? "تطبيق يركز على السلامة أولاً" : "Safety-First Implementation",
+      description: language === 'ar'
+        ? "ينشر خبراؤنا الصناعيون أودو مع جعل متطلبات السلامة والجودة الصارمة في الجبيل كأولويات."
+        : "Our industrial experts deploy Odoo with Jubail's stringent safety and quality requirements as priorities.",
+      steps: language === 'ar' ? [
+        "تطبيق مرحلي يقلل من تعطيل العمليات الصناعية",
+        "التحقق من الامتثال في كل معلم تطبيق",
+        "التحقق والتوثيق للعمليات الحرجة للسلامة"
+      ] : [
         "Phased implementation minimizing industrial process disruption",
         "Compliance validation at each implementation milestone",
         "Safety-critical process verification and documentation"
       ]
     },
     {
-      title: "Industrial Operation Training",
-      description: "We deliver specialized training for your Jubail industrial workforce.",
-      steps: [
+      title: language === 'ar' ? "تدريب العمليات الصناعية" : "Industrial Operation Training",
+      description: language === 'ar'
+        ? "نقدم تدريباً متخصصاً للقوى العاملة الصناعية في الجبيل."
+        : "We deliver specialized training for your Jubail industrial workforce.",
+      steps: language === 'ar' ? [
+        "تدريب محدد الأدوار لموظفي العمليات الصناعية",
+        "توثيق إجراءات السلامة والامتثال",
+        "جدولة تدريب متوافقة مع الورديات تستوعب العمليات على مدار 24/7"
+      ] : [
         "Role-specific training for industrial operations personnel",
         "Safety and compliance procedure documentation",
         "Shift-compatible training schedule accommodating 24/7 operations"
@@ -67,23 +91,31 @@ export default function OdooImplementationJubail() {
 
   const benefitsData = [
     {
-      title: "Industrial Compliance Assurance",
-      description: "Implementation aligned with Royal Commission for Jubail regulations and international industrial standards.",
+      title: language === 'ar' ? "ضمان الامتثال الصناعي" : "Industrial Compliance Assurance",
+      description: language === 'ar'
+        ? "تطبيق متماشي مع لوائح الهيئة الملكية للجبيل والمعايير الصناعية الدولية."
+        : "Implementation aligned with Royal Commission for Jubail regulations and international industrial standards.",
       icon: Shield
     },
     {
-      title: "Petrochemical Process Optimization",
-      description: "Specialized configurations for petrochemical production, quality control, and distribution operations.",
+      title: language === 'ar' ? "تحسين العمليات البتروكيماوية" : "Petrochemical Process Optimization",
+      description: language === 'ar'
+        ? "تكوينات متخصصة لإنتاج البتروكيماويات ومراقبة الجودة وعمليات التوزيع."
+        : "Specialized configurations for petrochemical production, quality control, and distribution operations.",
       icon: Flame
     },
     {
-      title: "Industrial Safety Integration",
-      description: "Safety management systems fully integrated with operational processes for high-risk environments.",
+      title: language === 'ar' ? "تكامل السلامة الصناعية" : "Industrial Safety Integration",
+      description: language === 'ar'
+        ? "أنظمة إدارة السلامة متكاملة بالكامل مع العمليات التشغيلية للبيئات عالية المخاطر."
+        : "Safety management systems fully integrated with operational processes for high-risk environments.",
       icon: HardHat
     },
     {
-      title: "Industrial Maintenance Excellence",
-      description: "Advanced maintenance management for complex industrial equipment and facilities in Jubail.",
+      title: language === 'ar' ? "تميز الصيانة الصناعية" : "Industrial Maintenance Excellence",
+      description: language === 'ar'
+        ? "إدارة صيانة متقدمة للمعدات والمرافق الصناعية المعقدة في الجبيل."
+        : "Advanced maintenance management for complex industrial equipment and facilities in Jubail.",
       icon: Wrench
     }
   ];
@@ -91,83 +123,131 @@ export default function OdooImplementationJubail() {
   const implementationProcessSteps = [
     {
       number: "01",
-      title: "Industrial Consultation",
-      description: "We meet with your operational team to understand your specific industrial processes in Jubail."
+      title: language === 'ar' ? "الاستشارة الصناعية" : "Industrial Consultation",
+      description: language === 'ar'
+        ? "نلتقي مع فريقك التشغيلي لفهم عملياتك الصناعية المحددة في الجبيل."
+        : "We meet with your operational team to understand your specific industrial processes in Jubail."
     },
     {
       number: "02",
-      title: "Compliance Assessment",
-      description: "Our experts map current operations against Royal Commission and industry regulatory requirements."
+      title: language === 'ar' ? "تقييم الامتثال" : "Compliance Assessment",
+      description: language === 'ar'
+        ? "يقوم خبراؤنا برسم خريطة العمليات الحالية مقابل متطلبات الهيئة الملكية واللوائح الصناعية."
+        : "Our experts map current operations against Royal Commission and industry regulatory requirements."
     },
     {
       number: "03",
-      title: "Industrial Solution Design",
-      description: "We architect an Odoo solution specifically for your Jubail industrial operations and compliance needs."
+      title: language === 'ar' ? "تصميم الحل الصناعي" : "Industrial Solution Design",
+      description: language === 'ar'
+        ? "نهندس حل أودو مخصص لعملياتك الصناعية واحتياجات الامتثال في الجبيل."
+        : "We architect an Odoo solution specifically for your Jubail industrial operations and compliance needs."
     },
     {
       number: "04",
-      title: "Safety-Critical Configuration",
-      description: "Our team configures Odoo with safety and compliance as foundational elements for all processes."
+      title: language === 'ar' ? "تكوين حرج للسلامة" : "Safety-Critical Configuration",
+      description: language === 'ar'
+        ? "يكون فريقنا أودو مع السلامة والامتثال كعناصر أساسية لجميع العمليات."
+        : "Our team configures Odoo with safety and compliance as foundational elements for all processes."
     },
     {
       number: "05",
-      title: "Industrial Systems Integration",
-      description: "We integrate Odoo with your existing industrial control systems, laboratory information systems, and more."
+      title: language === 'ar' ? "تكامل الأنظمة الصناعية" : "Industrial Systems Integration",
+      description: language === 'ar'
+        ? "نكامل أودو مع أنظمة التحكم الصناعية الموجودة لديك وأنظمة معلومات المختبر والمزيد."
+        : "We integrate Odoo with your existing industrial control systems, laboratory information systems, and more."
     },
     {
       number: "06",
-      title: "Operational Team Training",
-      description: "Your industrial workforce receives specialized training aligned with operational roles and shifts."
+      title: language === 'ar' ? "تدريب الفريق التشغيلي" : "Operational Team Training",
+      description: language === 'ar'
+        ? "تتلقى قوتك العاملة الصناعية تدريباً متخصصاً متماشياً مع الأدوار والورديات التشغيلية."
+        : "Your industrial workforce receives specialized training aligned with operational roles and shifts."
     },
     {
       number: "07",
-      title: "Controlled Go-Live",
-      description: "We implement a carefully managed transition to ensure continuous industrial operations."
+      title: language === 'ar' ? "التشغيل المحكوم" : "Controlled Go-Live",
+      description: language === 'ar'
+        ? "ننفذ انتقالاً مُدار بعناية لضمان العمليات الصناعية المستمرة."
+        : "We implement a carefully managed transition to ensure continuous industrial operations."
     },
     {
       number: "08",
-      title: "Operational Excellence Support",
-      description: "Our team provides ongoing optimization to maximize safety, compliance, and efficiency."
+      title: language === 'ar' ? "دعم التميز التشغيلي" : "Operational Excellence Support",
+      description: language === 'ar'
+        ? "يوفر فريقنا تحسيناً مستمراً لتعظيم السلامة والامتثال والكفاءة."
+        : "Our team provides ongoing optimization to maximize safety, compliance, and efficiency."
     }
   ];
 
   const caseStudies = [
     {
-      company: "Jubail Petrochemical Manufacturers",
-      industry: "Petrochemicals",
-      challenge: "Complex compliance documentation requirements across multiple production units with high-safety concerns",
-      solution: "Implemented Odoo Manufacturing with integrated compliance management, automated safety protocols, and regulatory reporting",
-      results: "Reduced compliance documentation time by 68%, eliminated safety procedure documentation errors, improved audit readiness"
+      company: language === 'ar' ? "مصنعي البتروكيماويات الجبيل" : "Jubail Petrochemical Manufacturers",
+      industry: language === 'ar' ? "البتروكيماويات" : "Petrochemicals",
+      challenge: language === 'ar'
+        ? "متطلبات توثيق الامتثال المعقدة عبر وحدات إنتاج متعددة مع مخاوف أمان عالية"
+        : "Complex compliance documentation requirements across multiple production units with high-safety concerns",
+      solution: language === 'ar'
+        ? "تم تطبيق تصنيع أودو مع إدارة الامتثال المتكاملة والبروتوكولات الأمان الآلية والتقارير التنظيمية"
+        : "Implemented Odoo Manufacturing with integrated compliance management, automated safety protocols, and regulatory reporting",
+      results: language === 'ar'
+        ? "تقليل وقت توثيق الامتثال بنسبة 68%، القضاء على أخطاء توثيق إجراءات السلامة، تحسين جاهزية المراجعة"
+        : "Reduced compliance documentation time by 68%, eliminated safety procedure documentation errors, improved audit readiness"
     },
     {
-      company: "Royal Industrial Services",
-      industry: "Industrial Maintenance",
-      challenge: "Coordination of specialized maintenance crews across multiple industrial facilities with strict permit requirements",
-      solution: "Deployed Odoo Field Service with integrated permit-to-work, safety qualification tracking, and equipment certification management",
-      results: "Reduced maintenance scheduling time by 47%, improved technician utilization by 32%, eliminated permit compliance issues"
+      company: language === 'ar' ? "الخدمات الصناعية الملكية" : "Royal Industrial Services",
+      industry: language === 'ar' ? "الصيانة الصناعية" : "Industrial Maintenance",
+      challenge: language === 'ar'
+        ? "تنسيق أطقم الصيانة المتخصصة عبر مرافق صناعية متعددة مع متطلبات تصاريح صارمة"
+        : "Coordination of specialized maintenance crews across multiple industrial facilities with strict permit requirements",
+      solution: language === 'ar'
+        ? "تم نشر خدمة الميدان أودو مع تصريح العمل المتكامل وتتبع مؤهلات السلامة وإدارة شهادات المعدات"
+        : "Deployed Odoo Field Service with integrated permit-to-work, safety qualification tracking, and equipment certification management",
+      results: language === 'ar'
+        ? "تقليل وقت جدولة الصيانة بنسبة 47%، تحسين استخدام الفنيين بنسبة 32%، القضاء على مشاكل الامتثال للتصاريح"
+        : "Reduced maintenance scheduling time by 47%, improved technician utilization by 32%, eliminated permit compliance issues"
     }
   ];
 
   const faqs = [
     {
-      question: "How does your Odoo implementation approach address the stringent safety requirements in Jubail Industrial City?",
-      answer: "Our implementation approach for Jubail Industrial City prioritizes safety as a fundamental element rather than an add-on feature. We begin with a comprehensive safety-first assessment that maps all critical safety processes in your operation. Our implementation team includes safety management specialists with experience in the petrochemical and industrial sectors specific to Jubail. We configure Odoo with integrated safety management features including permit-to-work systems, safety procedure documentation, incident reporting and investigation workflows, and safety compliance dashboards. For high-risk operations common in Jubail, we implement verification steps and approval workflows that ensure proper safety protocols are followed. Our approach includes safety culture elements that encourage reporting and continuous improvement, with specialized mobile access for field personnel to access safety information. Throughout implementation, we conduct safety-focused testing scenarios to verify that all critical safety processes function as required in real-world conditions."
+      question: language === 'ar'
+        ? "كيف يعالج نهج تطبيق أودو لديكم متطلبات السلامة الصارمة في مدينة الجبيل الصناعية؟"
+        : "How does your Odoo implementation approach address the stringent safety requirements in Jubail Industrial City?",
+      answer: language === 'ar'
+        ? "يعطي نهج التطبيق لدينا لمدينة الجبيل الصناعية أولوية للسلامة كعنصر أساسي وليس كميزة إضافية. نبدأ بتقييم شامل يركز على السلامة أولاً يرسم خريطة جميع عمليات السلامة الحرجة في عمليتك. يتضمن فريق التطبيق لدينا متخصصين في إدارة السلامة بخبرة في قطاعات البتروكيماويات والصناعة المحددة للجبيل. نكون أودو مع ميزات إدارة السلامة المتكاملة بما في ذلك أنظمة تصاريح العمل وتوثيق إجراءات السلامة وسير عمل الإبلاغ عن الحوادث والتحقيق ولوحات معلومات الامتثال للسلامة. للعمليات عالية المخاطر الشائعة في الجبيل، ننفذ خطوات التحقق وسير عمل الموافقة التي تضمن اتباع بروتوكولات السلامة المناسبة. يتضمن نهجنا عناصر ثقافة السلامة التي تشجع الإبلاغ والتحسين المستمر، مع وصول متنقل متخصص لموظفي الميدان للوصول لمعلومات السلامة. طوال التطبيق، نجري سيناريوهات اختبار تركز على السلامة للتحقق من أن جميع عمليات السلامة الحرجة تعمل كما هو مطلوب في ظروف العالم الحقيقي."
+        : "Our implementation approach for Jubail Industrial City prioritizes safety as a fundamental element rather than an add-on feature. We begin with a comprehensive safety-first assessment that maps all critical safety processes in your operation. Our implementation team includes safety management specialists with experience in the petrochemical and industrial sectors specific to Jubail. We configure Odoo with integrated safety management features including permit-to-work systems, safety procedure documentation, incident reporting and investigation workflows, and safety compliance dashboards. For high-risk operations common in Jubail, we implement verification steps and approval workflows that ensure proper safety protocols are followed. Our approach includes safety culture elements that encourage reporting and continuous improvement, with specialized mobile access for field personnel to access safety information. Throughout implementation, we conduct safety-focused testing scenarios to verify that all critical safety processes function as required in real-world conditions."
     },
     {
-      question: "Can your Odoo implementation handle the complex compliance requirements for petrochemical companies in Jubail?",
-      answer: "Yes, our Odoo implementations for Jubail's petrochemical sector are specifically designed to address the multi-layered compliance requirements these operations face. We configure comprehensive compliance management systems that address Royal Commission for Jubail Industrial regulations, Ministry of Energy requirements, international standards like ISO 9001, ISO 14001, and ISO 45001, and company-specific policies. Our system implements automated compliance tracking that monitors hundreds of compliance obligations with scheduled verification tasks and documentation requirements. For petrochemical-specific needs, we configure specialized modules for handling material safety data, emissions tracking, waste management documentation, and production quality parameters. Our reporting systems generate regulatory submissions in required formats, with audit trails for all compliance-related activities. Throughout implementation, we work closely with your compliance team to ensure all requirements are properly mapped and addressed, with regular compliance validation testing as part of our implementation methodology."
+      question: language === 'ar'
+        ? "هل يمكن لتطبيق أودو لديكم التعامل مع متطلبات الامتثال المعقدة لشركات البتروكيماويات في الجبيل؟"
+        : "Can your Odoo implementation handle the complex compliance requirements for petrochemical companies in Jubail?",
+      answer: language === 'ar'
+        ? "نعم، تطبيقات أودو لدينا لقطاع البتروكيماويات في الجبيل مصممة خصيصاً لمعالجة متطلبات الامتثال متعددة الطبقات التي تواجهها هذه العمليات. نكون أنظمة إدارة الامتثال الشاملة التي تعالج لوائح الهيئة الملكية للجبيل الصناعي ومتطلبات وزارة الطاقة والمعايير الدولية مثل ISO 9001 و ISO 14001 و ISO 45001 والسياسات الخاصة بالشركة. ينفذ نظامنا تتبع الامتثال الآلي الذي يراقب مئات التزامات الامتثال مع مهام التحقق المجدولة ومتطلبات التوثيق. للاحتياجات الخاصة بالبتروكيماويات، نكون وحدات متخصصة للتعامل مع بيانات سلامة المواد وتتبع الانبعاثات وتوثيق إدارة النفايات ومعاملات جودة الإنتاج. تولد أنظمة التقارير لدينا مذكرات تنظيمية بالتنسيقات المطلوبة، مع مسارات مراجعة لجميع الأنشطة المتعلقة بالامتثال. طوال التطبيق، نعمل بشكل وثيق مع فريق الامتثال لديك لضمان رسم خريطة جميع المتطلبات ومعالجتها بشكل صحيح، مع اختبار التحقق من الامتثال المنتظم كجزء من منهجية التطبيق لدينا."
+        : "Yes, our Odoo implementations for Jubail's petrochemical sector are specifically designed to address the multi-layered compliance requirements these operations face. We configure comprehensive compliance management systems that address Royal Commission for Jubail Industrial regulations, Ministry of Energy requirements, international standards like ISO 9001, ISO 14001, and ISO 45001, and company-specific policies. Our system implements automated compliance tracking that monitors hundreds of compliance obligations with scheduled verification tasks and documentation requirements. For petrochemical-specific needs, we configure specialized modules for handling material safety data, emissions tracking, waste management documentation, and production quality parameters. Our reporting systems generate regulatory submissions in required formats, with audit trails for all compliance-related activities. Throughout implementation, we work closely with your compliance team to ensure all requirements are properly mapped and addressed, with regular compliance validation testing as part of our implementation methodology."
     },
     {
-      question: "How do you integrate Odoo with industrial control systems and specialized equipment in Jubail facilities?",
-      answer: "Our integration approach for Jubail's industrial facilities is built on extensive experience connecting Odoo with the specialized industrial systems common in petrochemical and manufacturing environments. We implement secure, reliable integrations with distributed control systems (DCS), SCADA systems, laboratory information management systems (LIMS), and specialized equipment with proprietary interfaces. Our integration architecture employs industrial standards like OPC UA where applicable, with proper security measures for operational technology connections. For critical production data, we implement bidirectional near-real-time synchronization with appropriate validation to maintain data integrity between systems. Our approach includes designing appropriate operational boundaries between systems, ensuring each system maintains authority over its primary domain while sharing necessary information. Throughout the integration process, we work closely with both your IT and OT teams, respecting the different requirements and protocols of both domains, and ensuring that integrations meet the stringent reliability requirements of industrial operations in Jubail."
+      question: language === 'ar'
+        ? "كيف تدمجون أودو مع أنظمة التحكم الصناعية والمعدات المتخصصة في مرافق الجبيل؟"
+        : "How do you integrate Odoo with industrial control systems and specialized equipment in Jubail facilities?",
+      answer: language === 'ar'
+        ? "نهج التكامل لدينا لمرافق الجبيل الصناعية مبني على خبرة واسعة في ربط أودو مع الأنظمة الصناعية المتخصصة الشائعة في بيئات البتروكيماويات والتصنيع. ننفذ تكاملات آمنة وموثوقة مع أنظمة التحكم الموزعة (DCS) وأنظمة SCADA وأنظمة إدارة معلومات المختبر (LIMS) والمعدات المتخصصة مع واجهات مملوكة. تستخدم هندسة التكامل لدينا المعايير الصناعية مثل OPC UA حيثما أمكن، مع تدابير أمان مناسبة لاتصالات تكنولوجيا العمليات. للبيانات الإنتاجية الحرجة، ننفذ مزامنة ثنائية الاتجاه في الوقت شبه الحقيقي مع التحقق المناسب للحفاظ على سلامة البيانات بين الأنظمة. يتضمن نهجنا تصميم الحدود التشغيلية المناسبة بين الأنظمة، مما يضمن احتفاظ كل نظام بالسلطة على نطاقه الأساسي مع مشاركة المعلومات الضرورية. طوال عملية التكامل، نعمل بشكل وثيق مع فرق تكنولوجيا المعلومات والتكنولوجيا التشغيلية لديك، مع احترام المتطلبات والبروتوكولات المختلفة لكلا المجالين، وضمان أن التكاملات تلبي متطلبات الموثوقية الصارمة للعمليات الصناعية في الجبيل."
+        : "Our integration approach for Jubail's industrial facilities is built on extensive experience connecting Odoo with the specialized industrial systems common in petrochemical and manufacturing environments. We implement secure, reliable integrations with distributed control systems (DCS), SCADA systems, laboratory information management systems (LIMS), and specialized equipment with proprietary interfaces. Our integration architecture employs industrial standards like OPC UA where applicable, with proper security measures for operational technology connections. For critical production data, we implement bidirectional near-real-time synchronization with appropriate validation to maintain data integrity between systems. Our approach includes designing appropriate operational boundaries between systems, ensuring each system maintains authority over its primary domain while sharing necessary information. Throughout the integration process, we work closely with both your IT and OT teams, respecting the different requirements and protocols of both domains, and ensuring that integrations meet the stringent reliability requirements of industrial operations in Jubail."
     },
     {
-      question: "How do you handle training for shift workers in 24/7 industrial operations?",
-      answer: "For Jubail's 24/7 industrial operations, we've developed a specialized training approach that accommodates continuous shift operations without disrupting production. We structure training programs around your shift patterns, providing identical training across all shifts to ensure consistency. Our training is modular and role-based, allowing focused sessions tailored to specific operational responsibilities. We develop comprehensive training materials available both online and offline that shift workers can access on their own schedule, complemented by scheduled hands-on sessions. For critical operations, we implement training environments that simulate actual workflows without affecting production systems. We also train shift supervisors as system champions who can provide ongoing support within their teams. Throughout implementation, we coordinate closely with operations management to design a training schedule that ensures comprehensive coverage while respecting the operational demands of continuous production environments common in Jubail Industrial City."
+      question: language === 'ar'
+        ? "كيف تتعاملون مع التدريب لعمال الورديات في العمليات الصناعية على مدار 24/7؟"
+        : "How do you handle training for shift workers in 24/7 industrial operations?",
+      answer: language === 'ar'
+        ? "للعمليات الصناعية على مدار 24/7 في الجبيل، طورنا نهج تدريب متخصص يستوعب عمليات الورديات المستمرة دون تعطيل الإنتاج. نهيكل برامج التدريب حول أنماط الورديات لديك، ونقدم تدريباً متطابقاً عبر جميع الورديات لضمان الاتساق. تدريبنا معياري وقائم على الأدوار، مما يسمح بجلسات مركزة مصممة خصيصاً للمسؤوليات التشغيلية المحددة. نطور مواد تدريبية شاملة متاحة عبر الإنترنت وخارجه يمكن لعمال الورديات الوصول إليها في جدولهم الخاص، مكملة بجلسات عملية مجدولة. للعمليات الحرجة، ننفذ بيئات تدريب تحاكي سير العمل الفعلي دون التأثير على أنظمة الإنتاج. نقوم أيضاً بتدريب مشرفي الورديات كأبطال النظام الذين يمكنهم تقديم الدعم المستمر داخل فرقهم. طوال التطبيق، ننسق بشكل وثيق مع إدارة العمليات لتصميم جدول تدريب يضمن التغطية الشاملة مع احترام المتطلبات التشغيلية لبيئات الإنتاج المستمر الشائعة في مدينة الجبيل الصناعية."
+        : "For Jubail's 24/7 industrial operations, we've developed a specialized training approach that accommodates continuous shift operations without disrupting production. We structure training programs around your shift patterns, providing identical training across all shifts to ensure consistency. Our training is modular and role-based, allowing focused sessions tailored to specific operational responsibilities. We develop comprehensive training materials available both online and offline that shift workers can access on their own schedule, complemented by scheduled hands-on sessions. For critical operations, we implement training environments that simulate actual workflows without affecting production systems. We also train shift supervisors as system champions who can provide ongoing support within their teams. Throughout implementation, we coordinate closely with operations management to design a training schedule that ensures comprehensive coverage while respecting the operational demands of continuous production environments common in Jubail Industrial City."
     },
     {
-      question: "What specific features do you implement for maintenance management in Jubail's industrial facilities?",
-      answer: "For Jubail's industrial facilities, we implement comprehensive maintenance management capabilities tailored to the complex equipment and critical operational requirements in these environments. Our implementations include preventive maintenance scheduling aligned with equipment criticality and operational windows, with integration to spare parts inventory management optimized for industrial equipment. We configure specialized workflows for managing permit-to-work requirements essential in high-risk environments, including isolation procedures, confined space entries, and hot work permits. For specialized technical teams, we implement mobile access that provides critical information and documentation in the field. Our system incorporates reliability-centered maintenance principles, with failure mode tracking and analysis capabilities. We also implement integration with condition monitoring systems where available, enabling predictive maintenance approaches. Throughout implementation, we work closely with maintenance leadership to ensure the system supports both planned maintenance excellence and efficient response to unplanned maintenance needs, with appropriate KPIs and reporting to drive continuous improvement in maintenance effectiveness essential for industrial operations in Jubail."
+      question: language === 'ar'
+        ? "ما الميزات المحددة التي تطبقونها لإدارة الصيانة في المرافق الصناعية في الجبيل؟"
+        : "What specific features do you implement for maintenance management in Jubail's industrial facilities?",
+      answer: language === 'ar'
+        ? "للمرافق الصناعية في الجبيل، ننفذ قدرات إدارة صيانة شاملة مصممة خصيصاً للمعدات المعقدة والمتطلبات التشغيلية الحرجة في هذه البيئات. تشمل تطبيقاتنا جدولة الصيانة الوقائية متماشية مع أهمية المعدات والنوافذ التشغيلية، مع التكامل لإدارة مخزون قطع الغيار المحسنة للمعدات الصناعية. نكون سير عمل متخصص لإدارة متطلبات تصاريح العمل الأساسية في البيئات عالية المخاطر، بما في ذلك إجراءات العزل ودخول الأماكن المحصورة وتصاريح العمل الساخن. للفرق التقنية المتخصصة، ننفذ وصولاً متنقلاً يوفر معلومات وتوثيق حرج في الميدان. يدمج نظامنا مبادئ الصيانة المركزة على الموثوقية، مع قدرات تتبع وتحليل أنماط الفشل. كما ننفذ التكامل مع أنظمة مراقبة الحالة حيثما أمكن، مما يمكن نهج الصيانة التنبؤية. طوال التطبيق، نعمل بشكل وثيق مع قيادة الصيانة لضمان أن النظام يدعم تميز الصيانة المخططة والاستجابة الفعالة لاحتياجات الصيانة غير المخططة، مع مؤشرات الأداء الرئيسية والتقارير المناسبة لدفع التحسين المستمر في فعالية الصيانة الأساسية للعمليات الصناعية في الجبيل."
+        : "For Jubail's industrial facilities, we implement comprehensive maintenance management capabilities tailored to the complex equipment and critical operational requirements in these environments. Our implementations include preventive maintenance scheduling aligned with equipment criticality and operational windows, with integration to spare parts inventory management optimized for industrial equipment. We configure specialized workflows for managing permit-to-work requirements essential in high-risk environments, including isolation procedures, confined space entries, and hot work permits. For specialized technical teams, we implement mobile access that provides critical information and documentation in the field. Our system incorporates reliability-centered maintenance principles, with failure mode tracking and analysis capabilities. We also implement integration with condition monitoring systems where available, enabling predictive maintenance approaches. Throughout implementation, we work closely with maintenance leadership to ensure the system supports both planned maintenance excellence and efficient response to unplanned maintenance needs, with appropriate KPIs and reporting to drive continuous improvement in maintenance effectiveness essential for industrial operations in Jubail."
     }
   ];
 
