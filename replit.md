@@ -104,6 +104,7 @@ This is a full-stack web application for Accurate Management System, a certified
 
 ## Changelog
 
+- June 16, 2025. RENAMED "Training Services" to "Odoo Training" in navigation menu for clearer branding consistency with other Odoo services. Updated both desktop and mobile navigation with Arabic translation "تدريب أودو" for better service identification.
 - June 16, 2025. MOVED training videos from Services dropdown to Resources dropdown, organizing educational content under Resources section. Updated both desktop and mobile navigation to include Training Videos and Blog under Resources menu for better content categorization.
 - June 16, 2025. REMOVED training videos from navigation menu, keeping only Blog under Resources dropdown. Simplified menu structure while maintaining logical content organization with Resources section containing blog content only.
 - June 16, 2025. RESTRUCTURED navigation menu to organize content under "Resources" dropdown, moving training videos and blog from top-level navigation to Resources submenu. Updated Header component to include Resources dropdown with Training Videos and Blog options in both desktop and mobile navigation. Enhanced menu organization for better user experience with logical content grouping under Resources section.
