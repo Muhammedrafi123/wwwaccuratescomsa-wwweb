@@ -738,253 +738,469 @@ export default function ImplementationApproachesBlogPost() {
                     </TableHeader>
                     <TableBody>
                       <TableRow>
-                        <TableCell className="font-semibold">Implementation Speed</TableCell>
-                        <TableCell>Fast</TableCell>
-                        <TableCell>Slow</TableCell>
-                        <TableCell>Medium</TableCell>
-                        <TableCell>Varies</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "سرعة التطبيق" : "Implementation Speed"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "سريع" : "Fast"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "بطيء" : "Slow"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متوسط" : "Medium"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متغير" : "Varies"}
+                        </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Risk Level</TableCell>
-                        <TableCell>High</TableCell>
-                        <TableCell>Medium</TableCell>
-                        <TableCell>Low</TableCell>
-                        <TableCell>Medium</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "مستوى المخاطر" : "Risk Level"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "عالي" : "High"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متوسط" : "Medium"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "منخفض" : "Low"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متوسط" : "Medium"}
+                        </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Resource Requirements</TableCell>
-                        <TableCell>High intensity, short duration</TableCell>
-                        <TableCell>Medium intensity, long duration</TableCell>
-                        <TableCell>High intensity, medium duration</TableCell>
-                        <TableCell>Varies by phase</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "متطلبات الموارد" : "Resource Requirements"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "كثافة عالية، مدة قصيرة" : "High intensity, short duration"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "كثافة متوسطة، مدة طويلة" : "Medium intensity, long duration"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "كثافة عالية، مدة متوسطة" : "High intensity, medium duration"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متغير حسب المرحلة" : "Varies by phase"}
+                        </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">User Training Complexity</TableCell>
-                        <TableCell>High (all at once)</TableCell>
-                        <TableCell>Low (gradual)</TableCell>
-                        <TableCell>Medium</TableCell>
-                        <TableCell>Varies</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "تعقيد تدريب المستخدمين" : "User Training Complexity"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "عالي (الكل مرة واحدة)" : "High (all at once)"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "منخفض (تدريجي)" : "Low (gradual)"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متوسط" : "Medium"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متغير" : "Varies"}
+                        </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Business Disruption</TableCell>
-                        <TableCell>Significant but short-term</TableCell>
-                        <TableCell>Minimal but prolonged</TableCell>
-                        <TableCell>Minimal</TableCell>
-                        <TableCell>Moderate</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "تعطيل الأعمال" : "Business Disruption"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "كبير لكن قصير المدى" : "Significant but short-term"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "ضئيل لكن مطول" : "Minimal but prolonged"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "ضئيل" : "Minimal"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "معتدل" : "Moderate"}
+                        </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Integration Complexity</TableCell>
-                        <TableCell>Low (one-time cutover)</TableCell>
-                        <TableCell>High (multiple integrations)</TableCell>
-                        <TableCell>Medium</TableCell>
-                        <TableCell>Medium to High</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "تعقيد التكامل" : "Integration Complexity"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "منخفض (انتقال لمرة واحدة)" : "Low (one-time cutover)"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "عالي (تكاملات متعددة)" : "High (multiple integrations)"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متوسط" : "Medium"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متوسط إلى عالي" : "Medium to High"}
+                        </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Value Realization</TableCell>
-                        <TableCell>Delayed start, rapid completion</TableCell>
-                        <TableCell>Early start, gradual completion</TableCell>
-                        <TableCell>Delayed but reliable</TableCell>
-                        <TableCell>Varies by component</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "تحقيق القيمة" : "Value Realization"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "بداية متأخرة، إنجاز سريع" : "Delayed start, rapid completion"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "بداية مبكرة، إنجاز تدريجي" : "Early start, gradual completion"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متأخر لكن موثوق" : "Delayed but reliable"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متغير حسب المكون" : "Varies by component"}
+                        </TableCell>
                       </TableRow>
                       <TableRow>
-                        <TableCell className="font-semibold">Adaptability</TableCell>
-                        <TableCell>Low</TableCell>
-                        <TableCell>High</TableCell>
-                        <TableCell>Medium</TableCell>
-                        <TableCell>Very High</TableCell>
+                        <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "القابلية للتكيف" : "Adaptability"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "منخفضة" : "Low"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "عالية" : "High"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "متوسطة" : "Medium"}
+                        </TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>
+                          {language === 'ar' ? "عالية جداً" : "Very High"}
+                        </TableCell>
                       </TableRow>
                     </TableBody>
                   </Table>
                 </div>
                 
                 <p>
-                  For a visual representation of how these approaches compare in terms of risk and implementation speed, consider the following chart:
+                  {language === 'ar'
+                    ? "للحصول على تمثيل بصري لكيفية مقارنة هذه المناهج من ناحية المخاطر وسرعة التطبيق، انظر إلى الرسم البياني التالي:"
+                    : "For a visual representation of how these approaches compare in terms of risk and implementation speed, consider the following chart:"
+                  }
                 </p>
                 
                 <div className="my-8 text-center">
                   <ImplementationApproachesComparisonChart className="mx-auto max-w-full" />
-                  <p className="text-sm text-gray-500 mt-2">Comparison chart of implementation approaches based on resource intensity and implementation speed</p>
+                  <p className="text-sm text-gray-500 mt-2">
+                    {language === 'ar'
+                      ? "رسم بياني مقارن لمناهج التطبيق بناءً على كثافة الموارد وسرعة التطبيق"
+                      : "Comparison chart of implementation approaches based on resource intensity and implementation speed"
+                    }
+                  </p>
                 </div>
                 
-                <h2 id="how-to-choose" className="scroll-mt-20 font-black text-[#000000] mt-8">How to Choose the Right ERP Implementation Approach</h2>
+                <h2 id="how-to-choose" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "كيفية اختيار النهج المناسب لتطبيق تخطيط موارد المؤسسات" : "How to Choose the Right ERP Implementation Approach"}
+                </h2>
                 <p>
-                  Selecting the most appropriate implementation approach requires careful consideration of several organizational factors:
+                  {language === 'ar'
+                    ? "اختيار النهج الأنسب للتطبيق يتطلب النظر بعناية في عدة عوامل تنظيمية:"
+                    : "Selecting the most appropriate implementation approach requires careful consideration of several organizational factors:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000] mt-4">1. Organizational Size and Complexity</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "1. حجم المؤسسة وتعقيدها" : "1. Organizational Size and Complexity"}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Small organizations</strong> with simpler processes may benefit from a Big Bang approach.
+                      <strong className="text-black">
+                        {language === 'ar' ? "المؤسسات الصغيرة" : "Small organizations"}
+                      </strong> {language === 'ar' 
+                        ? "ذات العمليات الأبسط قد تستفيد من نهج البيج بانج."
+                        : "with simpler processes may benefit from a Big Bang approach."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Large, complex organizations</strong> typically fare better with a phased or hybrid approach.
+                      <strong className="text-black">
+                        {language === 'ar' ? "المؤسسات الكبيرة والمعقدة" : "Large, complex organizations"}
+                      </strong> {language === 'ar'
+                        ? "عادة ما تحقق نتائج أفضل مع النهج المرحلي أو الهجين."
+                        : "typically fare better with a phased or hybrid approach."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Companies with diverse business units</strong> may need different approaches for different units.
+                      <strong className="text-black">
+                        {language === 'ar' ? "الشركات ذات وحدات الأعمال المتنوعة" : "Companies with diverse business units"}
+                      </strong> {language === 'ar'
+                        ? "قد تحتاج مناهج مختلفة لوحدات مختلفة."
+                        : "may need different approaches for different units."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">2. Resource Availability</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "2. توفر الموارد" : "2. Resource Availability"}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Limited resources</strong> over a longer period favor a phased approach.
+                      <strong className="text-black">
+                        {language === 'ar' ? "الموارد المحدودة" : "Limited resources"}
+                      </strong> {language === 'ar'
+                        ? "على فترة أطول تفضل النهج المرحلي."
+                        : "over a longer period favor a phased approach."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Significant upfront resources</strong> make a Big Bang implementation more feasible.
+                      <strong className="text-black">
+                        {language === 'ar' ? "الموارد الكبيرة المقدمة" : "Significant upfront resources"}
+                      </strong> {language === 'ar'
+                        ? "تجعل تطبيق البيج بانج أكثر قابلية للتنفيذ."
+                        : "make a Big Bang implementation more feasible."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Dual-system capacity</strong> (resources to maintain two systems) is necessary for parallel implementation.
+                      <strong className="text-black">
+                        {language === 'ar' ? "قدرة النظام المزدوج" : "Dual-system capacity"}
+                      </strong> {language === 'ar'
+                        ? "(موارد للحفاظ على نظامين) ضرورية للتطبيق المتوازي."
+                        : "(resources to maintain two systems) is necessary for parallel implementation."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">3. Risk Tolerance</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "3. تحمل المخاطر" : "3. Risk Tolerance"}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Low risk tolerance</strong> organizations should consider parallel or phased implementations.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تحمل منخفض للمخاطر" : "Low risk tolerance"}
+                      </strong> {language === 'ar'
+                        ? "المؤسسات يجب أن تنظر في التطبيقات المتوازية أو المرحلية."
+                        : "organizations should consider parallel or phased implementations."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Companies with regulatory compliance requirements</strong> often need the validation provided by parallel systems.
+                      <strong className="text-black">
+                        {language === 'ar' ? "الشركات ذات متطلبات الامتثال التنظيمي" : "Companies with regulatory compliance requirements"}
+                      </strong> {language === 'ar'
+                        ? "غالباً ما تحتاج التحقق الذي توفره الأنظمة المتوازية."
+                        : "often need the validation provided by parallel systems."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Mission-critical operations</strong> may require lower-risk approaches to avoid business disruption.
+                      <strong className="text-black">
+                        {language === 'ar' ? "العمليات المهمة للغاية" : "Mission-critical operations"}
+                      </strong> {language === 'ar'
+                        ? "قد تتطلب مناهج أقل مخاطرة لتجنب تعطيل الأعمال."
+                        : "may require lower-risk approaches to avoid business disruption."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">4. Timeline Considerations</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "4. اعتبارات الجدول الزمني" : "4. Timeline Considerations"}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Urgent system replacement needs</strong> may necessitate a Big Bang approach despite the risks.
+                      <strong className="text-black">
+                        {language === 'ar' ? "احتياجات استبدال النظام العاجلة" : "Urgent system replacement needs"}
+                      </strong> {language === 'ar'
+                        ? "قد تستلزم نهج البيج بانج رغم المخاطر."
+                        : "may necessitate a Big Bang approach despite the risks."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Flexible timelines</strong> allow for phased implementations that minimize risk.
+                      <strong className="text-black">
+                        {language === 'ar' ? "الجداول الزمنية المرنة" : "Flexible timelines"}
+                      </strong> {language === 'ar'
+                        ? "تسمح بالتطبيقات المرحلية التي تقلل المخاطر."
+                        : "allow for phased implementations that minimize risk."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Strategic timing considerations</strong> (e.g., fiscal year-end, peak business periods) should influence the approach selection.
+                      <strong className="text-black">
+                        {language === 'ar' ? "اعتبارات التوقيت الاستراتيجي" : "Strategic timing considerations"}
+                      </strong> {language === 'ar'
+                        ? "(مثل نهاية السنة المالية، فترات الذروة التجارية) يجب أن تؤثر على اختيار النهج."
+                        : "(e.g., fiscal year-end, peak business periods) should influence the approach selection."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">5. System Complexity and Customization</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "5. تعقيد النظام والتخصيص" : "5. System Complexity and Customization"}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Highly customized solutions</strong> often benefit from phased implementations to manage complexity.
+                      <strong className="text-black">
+                        {language === 'ar' ? "الحلول عالية التخصيص" : "Highly customized solutions"}
+                      </strong> {language === 'ar'
+                        ? "غالباً ما تستفيد من التطبيقات المرحلية لإدارة التعقيد."
+                        : "often benefit from phased implementations to manage complexity."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Standard implementations</strong> with minimal customization may be suitable for Big Bang approaches.
+                      <strong className="text-black">
+                        {language === 'ar' ? "التطبيقات المعيارية" : "Standard implementations"}
+                      </strong> {language === 'ar'
+                        ? "مع تخصيص أدنى قد تكون مناسبة لمناهج البيج بانج."
+                        : "with minimal customization may be suitable for Big Bang approaches."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Complex integrations with legacy systems</strong> may require phased or parallel implementations.
+                      <strong className="text-black">
+                        {language === 'ar' ? "التكاملات المعقدة مع الأنظمة القديمة" : "Complex integrations with legacy systems"}
+                      </strong> {language === 'ar'
+                        ? "قد تتطلب تطبيقات مرحلية أو متوازية."
+                        : "may require phased or parallel implementations."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">6. Organizational Change Readiness</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "6. استعداد المؤسسة للتغيير" : "6. Organizational Change Readiness"}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Change-resistant cultures</strong> may require gradual implementations (phased approach).
+                      <strong className="text-black">
+                        {language === 'ar' ? "الثقافات المقاومة للتغيير" : "Change-resistant cultures"}
+                      </strong> {language === 'ar'
+                        ? "قد تتطلب تطبيقات تدريجية (النهج المرحلي)."
+                        : "may require gradual implementations (phased approach)."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Technology-savvy organizations</strong> might adapt more readily to a Big Bang implementation.
+                      <strong className="text-black">
+                        {language === 'ar' ? "المؤسسات ذات الخبرة التقنية" : "Technology-savvy organizations"}
+                      </strong> {language === 'ar'
+                        ? "قد تتكيف بسهولة أكبر مع تطبيق البيج بانج."
+                        : "might adapt more readily to a Big Bang implementation."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Minus className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Minus className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Leadership support and commitment</strong> are especially critical for faster implementation approaches.
+                      <strong className="text-black">
+                        {language === 'ar' ? "دعم والتزام القيادة" : "Leadership support and commitment"}
+                      </strong> {language === 'ar'
+                        ? "أمران بالغا الأهمية خاصة لمناهج التطبيق الأسرع."
+                        : "are especially critical for faster implementation approaches."
+                      }
                     </div>
                   </li>
                 </ul>
                 
                 <div className="bg-primary/10 p-6 rounded-lg my-8">
-                  <h3 className="font-bold text-[#000000]">Decision Framework: Key Questions to Ask</h3>
-                  <p className="mt-2 mb-4">
-                    To help determine the most appropriate implementation approach for your organization, consider these essential questions:
+                  <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "إطار اتخاذ القرار: الأسئلة الرئيسية التي يجب طرحها" : "Decision Framework: Key Questions to Ask"}
+                  </h3>
+                  <p className={`mt-2 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "للمساعدة في تحديد النهج الأنسب للتطبيق لمؤسستك، انظر في هذه الأسئلة الأساسية:"
+                      : "To help determine the most appropriate implementation approach for your organization, consider these essential questions:"
+                    }
                   </p>
-                  <ol className="space-y-3 ml-6 list-decimal">
-                    <li>What is your organization's risk tolerance level for business disruption?</li>
-                    <li>How quickly do you need to realize the benefits of the new ERP system?</li>
-                    <li>What resource constraints (budget, personnel, time) affect your implementation?</li>
-                    <li>How complex is your business and the ERP solution you're implementing?</li>
-                    <li>What is your organization's capacity for change?</li>
-                    <li>Are there any regulatory or compliance requirements to consider?</li>
-                    <li>What dependencies exist between different business processes or modules?</li>
-                    <li>How critical is the ERP system to your daily operations?</li>
+                  <ol className={`space-y-3 list-decimal ${language === 'ar' ? 'mr-6 text-right' : 'ml-6'}`}>
+                    <li>{language === 'ar' ? "ما هو مستوى تحمل المؤسسة للمخاطر في تعطيل الأعمال؟" : "What is your organization's risk tolerance level for business disruption?"}</li>
+                    <li>{language === 'ar' ? "ما مدى سرعة حاجتك لتحقيق فوائد نظام تخطيط موارد المؤسسات الجديد؟" : "How quickly do you need to realize the benefits of the new ERP system?"}</li>
+                    <li>{language === 'ar' ? "ما قيود الموارد (الميزانية، الموظفين، الوقت) التي تؤثر على تطبيقك؟" : "What resource constraints (budget, personnel, time) affect your implementation?"}</li>
+                    <li>{language === 'ar' ? "ما مدى تعقيد عملك وحل تخطيط موارد المؤسسات الذي تطبقه؟" : "How complex is your business and the ERP solution you're implementing?"}</li>
+                    <li>{language === 'ar' ? "ما قدرة مؤسستك على التغيير؟" : "What is your organization's capacity for change?"}</li>
+                    <li>{language === 'ar' ? "هل هناك أي متطلبات تنظيمية أو امتثال يجب مراعاتها؟" : "Are there any regulatory or compliance requirements to consider?"}</li>
+                    <li>{language === 'ar' ? "ما التبعيات الموجودة بين العمليات التجارية أو الوحدات المختلفة؟" : "What dependencies exist between different business processes or modules?"}</li>
+                    <li>{language === 'ar' ? "ما مدى أهمية نظام تخطيط موارد المؤسسات لعملياتك اليومية؟" : "How critical is the ERP system to your daily operations?"}</li>
                   </ol>
                 </div>
                 
-                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">Conclusion</h2>
+                <h2 id="conclusion" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الخلاصة" : "Conclusion"}
+                </h2>
                 <p>
-                  Choosing the right ERP implementation approach is a critical decision that significantly impacts the success of your digital transformation journey. While there's no one-size-fits-all solution, understanding the characteristics, advantages, and disadvantages of each approach helps you make an informed decision aligned with your organization's specific needs, constraints, and objectives.
+                  {language === 'ar'
+                    ? "اختيار النهج المناسب لتطبيق تخطيط موارد المؤسسات قرار بالغ الأهمية يؤثر بشكل كبير على نجاح رحلة التحول الرقمي الخاصة بك. بينما لا يوجد حل واحد يناسب الجميع، فإن فهم خصائص ومزايا وعيوب كل نهج يساعدك على اتخاذ قرار مدروس يتماشى مع احتياجات وقيود وأهداف مؤسستك المحددة."
+                    : "Choosing the right ERP implementation approach is a critical decision that significantly impacts the success of your digital transformation journey. While there's no one-size-fits-all solution, understanding the characteristics, advantages, and disadvantages of each approach helps you make an informed decision aligned with your organization's specific needs, constraints, and objectives."
+                  }
                 </p>
                 <p>
-                  At Accurate Management Systems, our experience as a certified Odoo Silver Partner has shown that successful implementations often combine elements from different approaches to create a tailored strategy. Our consultants work closely with clients to evaluate their unique circumstances and develop implementation plans that balance risk, speed, and resource considerations.
+                  {language === 'ar'
+                    ? "في أنظمة الإدارة الدقيقة، أظهرت خبرتنا كشريك أودو فضي معتمد أن التطبيقات الناجحة غالباً ما تدمج عناصر من مناهج مختلفة لإنشاء استراتيجية مصممة خصيصاً. يعمل استشارونا بشكل وثيق مع العملاء لتقييم ظروفهم الفريدة وتطوير خطط تطبيق توازن بين المخاطر والسرعة واعتبارات الموارد."
+                    : "At Accurate Management Systems, our experience as a certified Odoo Silver Partner has shown that successful implementations often combine elements from different approaches to create a tailored strategy. Our consultants work closely with clients to evaluate their unique circumstances and develop implementation plans that balance risk, speed, and resource considerations."
+                  }
                 </p>
                 <p>
-                  Remember that the implementation approach is just one aspect of a successful ERP project. Equally important are factors such as strong project management, executive sponsorship, effective change management, comprehensive testing, and user training. By addressing all these elements with a well-thought-out strategy, your organization can maximize the chances of a successful ERP implementation that delivers the expected business benefits.
+                  {language === 'ar'
+                    ? "تذكر أن نهج التطبيق هو مجرد جانب واحد من مشروع تخطيط موارد المؤسسات الناجح. العوامل المهمة بنفس القدر تشمل إدارة المشروع القوية، والرعاية التنفيذية، وإدارة التغيير الفعالة، والاختبار الشامل، وتدريب المستخدمين. من خلال معالجة كل هذه العناصر بإستراتيجية مدروسة جيداً، يمكن لمؤسستك زيادة فرص تطبيق ناجح لتخطيط موارد المؤسسات يحقق الفوائد التجارية المتوقعة."
+                    : "Remember that the implementation approach is just one aspect of a successful ERP project. Equally important are factors such as strong project management, executive sponsorship, effective change management, comprehensive testing, and user training. By addressing all these elements with a well-thought-out strategy, your organization can maximize the chances of a successful ERP implementation that delivers the expected business benefits."
+                  }
                 </p>
                 
                 <div className="bg-gray-50 p-6 rounded-lg mt-10">
-                  <h3 className="font-black text-lg text-[#000000] mb-4">Need Help Determining the Best Implementation Approach?</h3>
-                  <p className="mb-4">
-                    Our team of Odoo experts can help you evaluate your specific needs and develop a tailored implementation strategy that aligns with your business goals and constraints.
+                  <h3 className={`font-black text-lg text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "تحتاج مساعدة في تحديد أفضل نهج للتطبيق؟" : "Need Help Determining the Best Implementation Approach?"}
+                  </h3>
+                  <p className={`mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "يمكن لفريق خبراء أودو لدينا مساعدتك في تقييم احتياجاتك المحددة وتطوير استراتيجية تطبيق مصممة خصيصاً تتماشى مع أهداف عملك وقيودك."
+                      : "Our team of Odoo experts can help you evaluate your specific needs and develop a tailored implementation strategy that aligns with your business goals and constraints."
+                    }
                   </p>
-                  <div className="flex flex-wrap gap-3">
+                  <div className={`flex flex-wrap gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <Link href="/contact">
                       <Button className="rounded-full">
-                        Contact Us for a Free Consultation
+                        {language === 'ar' ? "اتصل بنا للحصول على استشارة مجانية" : "Contact Us for a Free Consultation"}
                       </Button>
                     </Link>
                     <Link href="/services/odoo-implementation">
                       <Button variant="outline" className="rounded-full">
-                        Learn More About Our Implementation Services
+                        {language === 'ar' ? "تعرف على المزيد حول خدمات التطبيق" : "Learn More About Our Implementation Services"}
                       </Button>
                     </Link>
                   </div>
@@ -993,22 +1209,33 @@ export default function ImplementationApproachesBlogPost() {
               
               {/* Related Articles */}
               <div className="mt-12 pt-8 border-t border-gray-200">
-                <h3 className="font-black text-2xl text-[#000000] mb-6">Related Articles</h3>
+                <h3 className={`font-black text-2xl text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "مقالات ذات صلة" : "Related Articles"}
+                </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
                     <CardContent className="p-6">
-                      <h4 className="font-black text-lg text-[#000000] mb-2">
+                      <h4 className={`font-black text-lg text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                         <Link href="/blog/odoo-implementation-steps-guide" className="hover:text-primary">
-                          Streamlined Odoo ERP Implementation: Your Complete Guide
+                          {language === 'ar' 
+                            ? "تطبيق أودو تخطيط موارد المؤسسات المبسط: دليلك الكامل"
+                            : "Streamlined Odoo ERP Implementation: Your Complete Guide"
+                          }
                         </Link>
                       </h4>
-                      <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        A comprehensive guide to implementing Odoo ERP in your organization, from preparation to go-live and beyond.
+                      <p className={`text-gray-600 text-sm mb-3 line-clamp-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar'
+                          ? "دليل شامل لتطبيق أودو تخطيط موارد المؤسسات في مؤسستك، من التحضير إلى التشغيل وما بعده."
+                          : "A comprehensive guide to implementing Odoo ERP in your organization, from preparation to go-live and beyond."
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">March 10, 2024</span>
-                        <Link href="/blog/odoo-implementation-steps-guide" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? "10 مارس 2024" : "March 10, 2024"}
+                        </span>
+                        <Link href="/blog/odoo-implementation-steps-guide" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? "اقرأ المزيد" : "Read More"} 
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
@@ -1016,18 +1243,27 @@ export default function ImplementationApproachesBlogPost() {
                   
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
                     <CardContent className="p-6">
-                      <h4 className="font-black text-lg text-[#000000] mb-2">
+                      <h4 className={`font-black text-lg text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                         <Link href="/blog/odoo-erp-implementation-costs" className="hover:text-primary">
-                          Comprehensive Breakdown of Odoo ERP Implementation Costs
+                          {language === 'ar'
+                            ? "تفصيل شامل لتكاليف تطبيق أودو تخطيط موارد المؤسسات"
+                            : "Comprehensive Breakdown of Odoo ERP Implementation Costs"
+                          }
                         </Link>
                       </h4>
-                      <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        Understanding the factors that influence Odoo ERP implementation costs and how to budget effectively for your digital transformation project.
+                      <p className={`text-gray-600 text-sm mb-3 line-clamp-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar'
+                          ? "فهم العوامل التي تؤثر على تكاليف تطبيق أودو تخطيط موارد المؤسسات وكيفية وضع الميزانية بفعالية لمشروع التحول الرقمي الخاص بك."
+                          : "Understanding the factors that influence Odoo ERP implementation costs and how to budget effectively for your digital transformation project."
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">January 15, 2024</span>
-                        <Link href="/blog/odoo-erp-implementation-costs" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? "15 يناير 2024" : "January 15, 2024"}
+                        </span>
+                        <Link href="/blog/odoo-erp-implementation-costs" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? "اقرأ المزيد" : "Read More"} 
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
