@@ -797,226 +797,395 @@ export default function InventoryValuationBlogPost() {
                 <div className="my-8 bg-gray-100 p-4 rounded-md text-center">
                   <img 
                     src="/inventory-valuation-report-example.png" 
-                    alt="Inventory Valuation Report Example" 
+                    alt={language === 'ar' ? 'مثال على تقرير تقييم المخزون' : 'Inventory Valuation Report Example'}
                     className="mx-auto max-w-full h-auto"
                   />
-                  <p className="text-sm text-gray-500 mt-2">Example of Odoo's Inventory Valuation Report showing product costs and total stock value</p>
+                  <p className="text-sm text-gray-500 mt-2">
+                    {language === 'ar'
+                      ? 'مثال على تقرير تقييم المخزون في أودو يُظهر تكاليف المنتجات وقيمة المخزون الإجمالية'
+                      : "Example of Odoo's Inventory Valuation Report showing product costs and total stock value"
+                    }
+                  </p>
                 </div>
                 
-                <h2 id="realtime" className="scroll-mt-20 font-black text-[#000000] mt-8">Real-time Inventory Valuation</h2>
+                <h2 id="realtime" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تقييم المخزون في الوقت الفعلي' : 'Real-time Inventory Valuation'}
+                </h2>
                 <p>
-                  One of the key advantages of Odoo 14's inventory valuation system is its real-time nature:
+                  {language === 'ar'
+                    ? "إحدى المزايا الرئيسية لنظام تقييم المخزون في أودو 14 هي طبيعته في الوقت الفعلي:"
+                    : "One of the key advantages of Odoo 14's inventory valuation system is its real-time nature:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">How Real-time Valuation Works</h3>
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'كيف يعمل التقييم في الوقت الفعلي' : 'How Real-time Valuation Works'}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Immediate Updates:</strong> Every inventory movement (receipt, delivery, adjustment) immediately updates both the physical quantity and the financial value of your inventory.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'التحديثات الفورية:' : 'Immediate Updates:'}
+                      </strong> {language === 'ar'
+                        ? 'كل حركة مخزون (استلام، تسليم، تعديل) تحدث فوراً كلاً من الكمية المادية والقيمة المالية لمخزونك.'
+                        : 'Every inventory movement (receipt, delivery, adjustment) immediately updates both the physical quantity and the financial value of your inventory.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Automated Accounting Entries:</strong> When automated valuation is enabled, Odoo automatically generates the appropriate accounting entries for each inventory transaction.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الإدخالات المحاسبية التلقائية:' : 'Automated Accounting Entries:'}
+                      </strong> {language === 'ar'
+                        ? 'عند تفعيل التقييم التلقائي، ينشئ أودو تلقائياً الإدخالات المحاسبية المناسبة لكل معاملة مخزون.'
+                        : 'When automated valuation is enabled, Odoo automatically generates the appropriate accounting entries for each inventory transaction.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Up-to-date Reporting:</strong> All inventory valuation reports reflect the current state of your inventory, including the latest transactions.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'التقارير المحدثة:' : 'Up-to-date Reporting:'}
+                      </strong> {language === 'ar'
+                        ? 'جميع تقارير تقييم المخزون تعكس الحالة الحالية لمخزونك، بما في ذلك أحدث المعاملات.'
+                        : 'All inventory valuation reports reflect the current state of your inventory, including the latest transactions.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Benefits of Real-time Valuation</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'فوائد التقييم في الوقت الفعلي' : 'Benefits of Real-time Valuation'}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Reduced Period-end Workload:</strong> Eliminates the need for manual inventory valuation adjustments at the end of accounting periods.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تقليل عبء نهاية الفترة:' : 'Reduced Period-end Workload:'}
+                      </strong> {language === 'ar'
+                        ? 'يلغي الحاجة لتعديلات تقييم المخزون اليدوية في نهاية الفترات المحاسبية.'
+                        : 'Eliminates the need for manual inventory valuation adjustments at the end of accounting periods.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Improved Decision-Making:</strong> Provides up-to-date information on inventory costs and values for making timely business decisions.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تحسين اتخاذ القرارات:' : 'Improved Decision-Making:'}
+                      </strong> {language === 'ar'
+                        ? 'يوفر معلومات محدثة حول تكاليف وقيم المخزون لاتخاذ قرارات أعمال في الوقت المناسب.'
+                        : 'Provides up-to-date information on inventory costs and values for making timely business decisions.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Accounting Accuracy:</strong> Ensures that your financial statements always reflect the accurate value of your inventory assets.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'دقة المحاسبة:' : 'Accounting Accuracy:'}
+                      </strong> {language === 'ar'
+                        ? 'يضمن أن بياناتك المالية تعكس دائماً القيمة الدقيقة لأصول مخزونك.'
+                        : 'Ensures that your financial statements always reflect the accurate value of your inventory assets.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="advantages" className="scroll-mt-20 font-black text-[#000000] mt-8">Advantages of Odoo's Inventory Valuation</h2>
+                <h2 id="advantages" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مزايا تقييم المخزون في أودو' : 'Advantages of Odoo\'s Inventory Valuation'}
+                </h2>
                 <p>
-                  Odoo 14's inventory valuation system offers several advantages over traditional inventory valuation methods:
+                  {language === 'ar'
+                    ? "يوفر نظام تقييم المخزون في أودو 14 عدة مزايا مقارنة بطرق تقييم المخزون التقليدية:"
+                    : "Odoo 14's inventory valuation system offers several advantages over traditional inventory valuation methods:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Integration</h3>
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'التكامل' : 'Integration'}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Seamless Accounting Integration:</strong> Inventory operations automatically create the appropriate accounting entries, eliminating the need for manual journal entries.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'التكامل المحاسبي السلس:' : 'Seamless Accounting Integration:'}
+                      </strong> {language === 'ar'
+                        ? 'عمليات المخزون تنشئ تلقائياً الإدخالات المحاسبية المناسبة، مما يلغي الحاجة لإدخالات اليومية اليدوية.'
+                        : 'Inventory operations automatically create the appropriate accounting entries, eliminating the need for manual journal entries.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Procurement Connection:</strong> Inventory valuation is linked to purchase orders, providing accurate landed cost calculations.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'اتصال المشتريات:' : 'Procurement Connection:'}
+                      </strong> {language === 'ar'
+                        ? 'تقييم المخزون مرتبط بأوامر الشراء، مما يوفر حسابات دقيقة للتكلفة المؤداة.'
+                        : 'Inventory valuation is linked to purchase orders, providing accurate landed cost calculations.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Sales Integration:</strong> Cost of goods sold is automatically calculated based on the valuation method when products are sold.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تكامل المبيعات:' : 'Sales Integration:'}
+                      </strong> {language === 'ar'
+                        ? 'تكلفة البضائع المباعة تُحسب تلقائياً بناءً على طريقة التقييم عند بيع المنتجات.'
+                        : 'Cost of goods sold is automatically calculated based on the valuation method when products are sold.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Flexibility</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'المرونة' : 'Flexibility'}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Multiple Valuation Methods:</strong> Different product categories can use different valuation methods based on business needs.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'طرق تقييم متعددة:' : 'Multiple Valuation Methods:'}
+                      </strong> {language === 'ar'
+                        ? 'فئات منتجات مختلفة يمكن أن تستخدم طرق تقييم مختلفة بناءً على احتياجات العمل.'
+                        : 'Different product categories can use different valuation methods based on business needs.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Multi-location Support:</strong> Inventory valuation can be tracked across multiple warehouses and locations.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'دعم المواقع المتعددة:' : 'Multi-location Support:'}
+                      </strong> {language === 'ar'
+                        ? 'يمكن تتبع تقييم المخزون عبر مستودعات ومواقع متعددة.'
+                        : 'Inventory valuation can be tracked across multiple warehouses and locations.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Multi-currency Handling:</strong> Odoo properly handles inventory valuation in different currencies, converting values appropriately.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'التعامل مع العملات المتعددة:' : 'Multi-currency Handling:'}
+                      </strong> {language === 'ar'
+                        ? 'أودو يتعامل بشكل صحيح مع تقييم المخزون بعملات مختلفة، ويحول القيم بشكل مناسب.'
+                        : 'Odoo properly handles inventory valuation in different currencies, converting values appropriately.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Automation</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'الأتمتة' : 'Automation'}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Automated Cost Updates:</strong> For FIFO and Average methods, product costs are automatically updated with each receipt.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تحديثات التكلفة التلقائية:' : 'Automated Cost Updates:'}
+                      </strong> {language === 'ar'
+                        ? 'لطرق الوارد أولاً يصرف أولاً والمتوسط، تُحدث تكاليف المنتجات تلقائياً مع كل استلام.'
+                        : 'For FIFO and Average methods, product costs are automatically updated with each receipt.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Landed Cost Distribution:</strong> Additional costs (shipping, customs, etc.) can be automatically distributed across received products.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'توزيع التكلفة المؤداة:' : 'Landed Cost Distribution:'}
+                      </strong> {language === 'ar'
+                        ? 'التكاليف الإضافية (الشحن، الجمارك، إلخ) يمكن توزيعها تلقائياً عبر المنتجات المستلمة.'
+                        : 'Additional costs (shipping, customs, etc.) can be automatically distributed across received products.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Valuation Adjustments:</strong> Inventory adjustments automatically create the appropriate valuation entries.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تعديلات التقييم:' : 'Valuation Adjustments:'}
+                      </strong> {language === 'ar'
+                        ? 'تعديلات المخزون تنشئ تلقائياً إدخالات التقييم المناسبة.'
+                        : 'Inventory adjustments automatically create the appropriate valuation entries.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="common-issues" className="scroll-mt-20 font-black text-[#000000] mt-8">Common Issues and Solutions</h2>
+                <h2 id="common-issues" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'المشاكل الشائعة والحلول' : 'Common Issues and Solutions'}
+                </h2>
                 <p>
-                  While Odoo's inventory valuation system is robust, you may encounter some challenges. Here are common issues and their solutions:
+                  {language === 'ar'
+                    ? "بينما نظام تقييم المخزون في أودو قوي، قد تواجه بعض التحديات. إليك المشاكل الشائعة وحلولها:"
+                    : "While Odoo's inventory valuation system is robust, you may encounter some challenges. Here are common issues and their solutions:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Valuation Discrepancies</h3>
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تناقضات التقييم' : 'Valuation Discrepancies'}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Issue:</strong> Differences between inventory valuation reports and accounting records.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'المشكلة:' : 'Issue:'}
+                      </strong> {language === 'ar'
+                        ? 'اختلافات بين تقارير تقييم المخزون والسجلات المحاسبية.'
+                        : 'Differences between inventory valuation reports and accounting records.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Solution:</strong> Run the "Stock Valuation" report and compare it with the balance in your inventory account. Investigate any unprocessed inventory movements or accounting entries. If necessary, perform an inventory adjustment and reconcile the accounting entries.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الحل:' : 'Solution:'}
+                      </strong> {language === 'ar'
+                        ? 'شغّل تقرير "تقييم المخزون" وقارنه مع الرصيد في حساب مخزونك. تحقق من أي حركات مخزون أو إدخالات محاسبية غير معالجة. إذا لزم الأمر، قم بتعديل المخزون ووفق الإدخالات المحاسبية.'
+                        : 'Run the "Stock Valuation" report and compare it with the balance in your inventory account. Investigate any unprocessed inventory movements or accounting entries. If necessary, perform an inventory adjustment and reconcile the accounting entries.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Initial Setup Challenges</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تحديات الإعداد الأولي' : 'Initial Setup Challenges'}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Issue:</strong> Difficulty setting up the initial inventory with the correct valuation.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'المشكلة:' : 'Issue:'}
+                      </strong> {language === 'ar'
+                        ? 'صعوبة إعداد المخزون الأولي بالتقييم الصحيح.'
+                        : 'Difficulty setting up the initial inventory with the correct valuation.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Solution:</strong> Use inventory adjustments to set the initial stock levels, ensuring that each product has the correct cost set before performing the adjustment. Verify that the appropriate accounting entries are created for the initial stock.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الحل:' : 'Solution:'}
+                      </strong> {language === 'ar'
+                        ? 'استخدم تعديلات المخزون لتعيين مستويات المخزون الأولية، مع التأكد من أن كل منتج لديه التكلفة الصحيحة محددة قبل إجراء التعديل. تحقق من إنشاء الإدخالات المحاسبية المناسبة للمخزون الأولي.'
+                        : 'Use inventory adjustments to set the initial stock levels, ensuring that each product has the correct cost set before performing the adjustment. Verify that the appropriate accounting entries are created for the initial stock.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">FIFO Complexity</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تعقيد الوارد أولاً يصرف أولاً' : 'FIFO Complexity'}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Issue:</strong> FIFO valuation can be complex to track and understand, especially with numerous inventory movements.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'المشكلة:' : 'Issue:'}
+                      </strong> {language === 'ar'
+                        ? 'تقييم الوارد أولاً يصرف أولاً يمكن أن يكون معقداً للتتبع والفهم، خاصة مع حركات المخزون الكثيرة.'
+                        : 'FIFO valuation can be complex to track and understand, especially with numerous inventory movements.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Solution:</strong> Use the "Inventory Valuation" report with the "Group by Layer" option to see the different FIFO layers for each product. For detailed analysis, review the stock move valuation lines to track how specific cost layers were consumed.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الحل:' : 'Solution:'}
+                      </strong> {language === 'ar'
+                        ? 'استخدم تقرير "تقييم المخزون" مع خيار "تجميع حسب الطبقة" لرؤية طبقات الوارد أولاً يصرف أولاً المختلفة لكل منتج. للتحليل المفصل، راجع خطوط تقييم حركة المخزون لتتبع كيف تم استهلاك طبقات التكلفة المحددة.'
+                        : 'Use the "Inventory Valuation" report with the "Group by Layer" option to see the different FIFO layers for each product. For detailed analysis, review the stock move valuation lines to track how specific cost layers were consumed.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Performance Issues</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مشاكل الأداء' : 'Performance Issues'}
+                </h3>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Issue:</strong> Slow performance when running inventory valuation reports for large inventories.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'المشكلة:' : 'Issue:'}
+                      </strong> {language === 'ar'
+                        ? 'أداء بطيء عند تشغيل تقارير تقييم المخزون للمخزونات الكبيرة.'
+                        : 'Slow performance when running inventory valuation reports for large inventories.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Solution:</strong> Apply filters to limit the report scope, such as focusing on specific product categories or locations. Schedule resource-intensive reports to run during off-peak hours. Consider database optimization if performance issues persist.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الحل:' : 'Solution:'}
+                      </strong> {language === 'ar'
+                        ? 'طبق مرشحات لتحديد نطاق التقرير، مثل التركيز على فئات منتجات أو مواقع محددة. جدول التقارير كثيفة الموارد لتعمل خلال ساعات منخفضة الذروة. فكر في تحسين قاعدة البيانات إذا استمرت مشاكل الأداء.'
+                        : 'Apply filters to limit the report scope, such as focusing on specific product categories or locations. Schedule resource-intensive reports to run during off-peak hours. Consider database optimization if performance issues persist.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">Conclusion</h2>
+                <h2 id="conclusion" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'الخلاصة' : 'Conclusion'}
+                </h2>
                 <p>
-                  Inventory valuation in Odoo 14 offers a comprehensive solution for tracking and managing the financial value of your inventory. The system's real-time integration with accounting, flexible valuation methods, and detailed reporting capabilities provide businesses with the tools needed to maintain accurate inventory records and make informed decisions.
+                  {language === 'ar'
+                    ? "تقييم المخزون في أودو 14 يوفر حلاً شاملاً لتتبع وإدارة القيمة المالية لمخزونك. التكامل في الوقت الفعلي للنظام مع المحاسبة وطرق التقييم المرنة وقدرات التقارير المفصلة توفر للشركات الأدوات اللازمة للحفاظ على سجلات مخزون دقيقة واتخاذ قرارات مدروسة."
+                    : "Inventory valuation in Odoo 14 offers a comprehensive solution for tracking and managing the financial value of your inventory. The system's real-time integration with accounting, flexible valuation methods, and detailed reporting capabilities provide businesses with the tools needed to maintain accurate inventory records and make informed decisions."
+                  }
                 </p>
                 <p>
-                  When implementing inventory valuation in Odoo, it's important to carefully consider which valuation method best suits your business needs and to configure the system properly from the start. With the right setup and regular monitoring, Odoo's inventory valuation system can significantly streamline your inventory management processes and enhance financial accuracy.
+                  {language === 'ar'
+                    ? "عند تنفيذ تقييم المخزون في أودو، من المهم النظر بعناية في طريقة التقييم التي تناسب احتياجات عملك وتكوين النظام بشكل صحيح من البداية. مع الإعداد الصحيح والمراقبة المنتظمة، يمكن لنظام تقييم المخزون في أودو تبسيط عمليات إدارة المخزون بشكل كبير وتعزيز الدقة المالية."
+                    : "When implementing inventory valuation in Odoo, it's important to carefully consider which valuation method best suits your business needs and to configure the system properly from the start. With the right setup and regular monitoring, Odoo's inventory valuation system can significantly streamline your inventory management processes and enhance financial accuracy."
+                  }
                 </p>
                 <p>
-                  As a certified Odoo Silver Partner, Accurate Management Systems has extensive experience implementing and optimizing inventory valuation in Odoo for businesses across various industries in Saudi Arabia. Our team of experts can help you configure the appropriate valuation method for your business, ensure proper accounting integration, and train your team to effectively use Odoo's inventory valuation tools.
+                  {language === 'ar'
+                    ? "كشريك أودو الفضي المعتمد، تمتلك شركة أنظمة الإدارة الدقيقة خبرة واسعة في تنفيذ وتحسين تقييم المخزون في أودو للشركات عبر مختلف الصناعات في المملكة العربية السعودية. يمكن لفريق خبرائنا مساعدتك في تكوين طريقة التقييم المناسبة لعملك وضمان التكامل المحاسبي المناسب وتدريب فريقك لاستخدام أدوات تقييم المخزون في أودو بفعالية."
+                    : "As a certified Odoo Silver Partner, Accurate Management Systems has extensive experience implementing and optimizing inventory valuation in Odoo for businesses across various industries in Saudi Arabia. Our team of experts can help you configure the appropriate valuation method for your business, ensure proper accounting integration, and train your team to effectively use Odoo's inventory valuation tools."
+                  }
                 </p>
                 
                 <div className="bg-gray-50 p-6 rounded-lg mt-10">
-                  <h3 className="font-black text-lg text-[#000000] mb-4">Need Help with Odoo Inventory Valuation?</h3>
+                  <h3 className={`font-black text-lg text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'تحتاج مساعدة في تقييم المخزون في أودو؟' : 'Need Help with Odoo Inventory Valuation?'}
+                  </h3>
                   <p className="mb-4">
-                    Contact our expert team today to discuss your specific inventory management needs and discover how we can help you implement an efficient and accurate inventory valuation system in Odoo.
+                    {language === 'ar'
+                      ? "تواصل مع فريق خبرائنا اليوم لمناقشة احتياجات إدارة المخزون المحددة لديك واكتشف كيف يمكننا مساعدتك في تنفيذ نظام تقييم مخزون فعال ودقيق في أودو."
+                      : "Contact our expert team today to discuss your specific inventory management needs and discover how we can help you implement an efficient and accurate inventory valuation system in Odoo."
+                    }
                   </p>
                   <div className="flex flex-wrap gap-3">
                     <Link href="/contact">
                       <Button className="rounded-full">
-                        Contact Us
+                        {language === 'ar' ? 'تواصل معنا' : 'Contact Us'}
                       </Button>
                     </Link>
                     <Link href="/services/odoo-implementation">
                       <Button variant="outline" className="rounded-full">
-                        Learn About Our Implementation Services
+                        {language === 'ar' ? 'تعرف على خدمات التنفيذ لدينا' : 'Learn About Our Implementation Services'}
                       </Button>
                     </Link>
                   </div>
@@ -1025,22 +1194,33 @@ export default function InventoryValuationBlogPost() {
               
               {/* Related Articles */}
               <div className="mt-12 pt-8 border-t border-gray-200">
-                <h3 className="font-black text-2xl text-[#000000] mb-6">Related Articles</h3>
+                <h3 className={`font-black text-2xl text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مقالات ذات صلة' : 'Related Articles'}
+                </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
                     <CardContent className="p-6">
-                      <h4 className="font-black text-lg text-[#000000] mb-2">
+                      <h4 className={`font-black text-lg text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                         <Link href="/blog/odoo-implementation-steps-guide" className="hover:text-primary">
-                          Streamlined Odoo ERP Implementation: Your Complete Guide
+                          {language === 'ar' 
+                            ? 'تنفيذ أودو ERP المبسط: دليلك الشامل'
+                            : 'Streamlined Odoo ERP Implementation: Your Complete Guide'
+                          }
                         </Link>
                       </h4>
-                      <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        A comprehensive guide to implementing Odoo ERP in your organization, from preparation to go-live and beyond.
+                      <p className={`text-gray-600 text-sm mb-3 line-clamp-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar'
+                          ? 'دليل شامل لتنفيذ أودو ERP في مؤسستك، من التحضير إلى البدء والمتابعة.'
+                          : 'A comprehensive guide to implementing Odoo ERP in your organization, from preparation to go-live and beyond.'
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">March 10, 2024</span>
-                        <Link href="/blog/odoo-implementation-steps-guide" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? '10 مارس 2024' : 'March 10, 2024'}
+                        </span>
+                        <Link href="/blog/odoo-implementation-steps-guide" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? 'اقرأ المزيد' : 'Read More'} 
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
@@ -1048,18 +1228,27 @@ export default function InventoryValuationBlogPost() {
                   
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
                     <CardContent className="p-6">
-                      <h4 className="font-black text-lg text-[#000000] mb-2">
+                      <h4 className={`font-black text-lg text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                         <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className="hover:text-primary">
-                          Benefits of Odoo ERP Implementation Services in Saudi Arabia
+                          {language === 'ar'
+                            ? 'فوائد خدمات تنفيذ أودو ERP في المملكة العربية السعودية'
+                            : 'Benefits of Odoo ERP Implementation Services in Saudi Arabia'
+                          }
                         </Link>
                       </h4>
-                      <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia.
+                      <p className={`text-gray-600 text-sm mb-3 line-clamp-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar'
+                          ? 'اكتشف كيف يمكن لتنفيذ أودو ERP تحسين الكفاءة وتبسيط العمليات ودفع النمو للشركات في المملكة العربية السعودية.'
+                          : 'Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia.'
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">November 15, 2023</span>
-                        <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? '15 نوفمبر 2023' : 'November 15, 2023'}
+                        </span>
+                        <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? 'اقرأ المزيد' : 'Read More'} 
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
