@@ -1078,83 +1078,139 @@ export default function OdooProjectGuideBlogPost() {
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Financial Benefits</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الفوائد المالية" : "Financial Benefits"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Cost Reduction:</strong> 12% overall decrease in operational costs through optimized processes and reduced manual work.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تقليل التكاليف:" : "Cost Reduction:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "انخفاض شامل بنسبة 12% في التكاليف التشغيلية من خلال تحسين العمليات وتقليل العمل اليدوي."
+                        : "12% overall decrease in operational costs through optimized processes and reduced manual work."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Inventory Carrying Costs:</strong> Reduced by 18% through improved forecasting and inventory optimization.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تكاليف حمل المخزون:" : "Inventory Carrying Costs:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "انخفضت بنسبة 18% من خلال تحسين التنبؤ وتحسين المخزون."
+                        : "Reduced by 18% through improved forecasting and inventory optimization."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Revenue Increase:</strong> 15% growth in online sales within three months of e-commerce module deployment.
+                      <strong className="text-black">
+                        {language === 'ar' ? "زيادة الإيرادات:" : "Revenue Increase:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "نمو بنسبة 15% في المبيعات عبر الإنترنت خلال ثلاثة أشهر من نشر وحدة التجارة الإلكترونية."
+                        : "15% growth in online sales within three months of e-commerce module deployment."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Customer Experience</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "تجربة العملاء" : "Customer Experience"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Order Accuracy:</strong> Improved to 99.5% with integrated systems and reduced manual data entry.
+                      <strong className="text-black">
+                        {language === 'ar' ? "دقة الطلبات:" : "Order Accuracy:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تحسنت إلى 99.5% مع الأنظمة المتكاملة وتقليل إدخال البيانات اليدوي."
+                        : "Improved to 99.5% with integrated systems and reduced manual data entry."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Customer Service Response Time:</strong> Decreased from hours to minutes with centralized customer information access.
+                      <strong className="text-black">
+                        {language === 'ar' ? "وقت الاستجابة لخدمة العملاء:" : "Customer Service Response Time:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "انخفض من ساعات إلى دقائق مع الوصول المركزي لمعلومات العملاء."
+                        : "Decreased from hours to minutes with centralized customer information access."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Omnichannel Experience:</strong> Seamless shopping experience across physical stores and online platforms led to a 25% increase in customer satisfaction scores.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تجربة القنوات المتعددة:" : "Omnichannel Experience:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تجربة تسوق سلسة عبر المتاجر الفعلية والمنصات الإلكترونية أدت إلى زيادة 25% في درجات رضا العملاء."
+                        : "Seamless shopping experience across physical stores and online platforms led to a 25% increase in customer satisfaction scores."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">Conclusion</h2>
+                <h2 id="conclusion" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الخلاصة" : "Conclusion"}
+                </h2>
                 <p>
-                  This Odoo 17 project example demonstrates the transformative potential of a well-planned and executed implementation for retail businesses. The key success factors in this implementation included:
+                  {language === 'ar'
+                    ? "يوضح مثال مشروع أودو 17 هذا الإمكانات التحويلية للتنفيذ المخطط جيداً والمنفذ بشكل صحيح لأعمال التجزئة. تشمل عوامل النجاح الرئيسية في هذا التنفيذ:"
+                    : "This Odoo 17 project example demonstrates the transformative potential of a well-planned and executed implementation for retail businesses. The key success factors in this implementation included:"
+                  }
                 </p>
-                <ul className="space-y-2">
-                  <li>• Thorough planning and requirements analysis</li>
-                  <li>• A phased implementation approach that managed risk while delivering early benefits</li>
-                  <li>• Strong project governance and stakeholder engagement</li>
-                  <li>• Effective use of Odoo's project management capabilities to manage the implementation</li>
-                  <li>• Comprehensive testing and data validation</li>
-                  <li>• Focused user training and change management</li>
+                <ul className={`space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li>• {language === 'ar' ? "التخطيط الشامل وتحليل المتطلبات" : "Thorough planning and requirements analysis"}</li>
+                  <li>• {language === 'ar' ? "نهج تنفيذ متدرج يدير المخاطر مع تقديم فوائد مبكرة" : "A phased implementation approach that managed risk while delivering early benefits"}</li>
+                  <li>• {language === 'ar' ? "حوكمة مشروع قوية ومشاركة أصحاب المصلحة" : "Strong project governance and stakeholder engagement"}</li>
+                  <li>• {language === 'ar' ? "الاستخدام الفعال لقدرات إدارة المشاريع في أودو لإدارة التنفيذ" : "Effective use of Odoo's project management capabilities to manage the implementation"}</li>
+                  <li>• {language === 'ar' ? "الاختبار الشامل والتحقق من صحة البيانات" : "Comprehensive testing and data validation"}</li>
+                  <li>• {language === 'ar' ? "تدريب المستخدمين المركز وإدارة التغيير" : "Focused user training and change management"}</li>
                 </ul>
                 <p className="mt-4">
-                  By following a structured approach similar to this case study, businesses can maximize the chances of a successful Odoo implementation and achieve significant operational, financial, and customer experience improvements.
+                  {language === 'ar'
+                    ? "من خلال اتباع نهج منظم مماثل لدراسة الحالة هذه، يمكن للشركات تعظيم فرص تنفيذ أودو الناجح وتحقيق تحسينات كبيرة في التشغيل والمالية وتجربة العملاء."
+                    : "By following a structured approach similar to this case study, businesses can maximize the chances of a successful Odoo implementation and achieve significant operational, financial, and customer experience improvements."
+                  }
                 </p>
                 <p className="mt-4">
-                  As a certified Odoo Silver Partner, Accurate Management Systems specializes in implementing Odoo solutions for businesses across Saudi Arabia and the Middle East. Our team brings extensive experience in retail and other industries, ensuring that your Odoo implementation is tailored to your specific business needs and delivers maximum value.
+                  {language === 'ar'
+                    ? "كشريك فضي معتمد لأودو، تختص أنظمة الإدارة الدقيقة في تنفيذ حلول أودو للشركات عبر المملكة العربية السعودية والشرق الأوسط. يجلب فريقنا خبرة واسعة في التجزئة والصناعات الأخرى، مما يضمن أن تنفيذ أودو الخاص بك مصمم لاحتياجات عملك المحددة ويحقق أقصى قيمة."
+                    : "As a certified Odoo Silver Partner, Accurate Management Systems specializes in implementing Odoo solutions for businesses across Saudi Arabia and the Middle East. Our team brings extensive experience in retail and other industries, ensuring that your Odoo implementation is tailored to your specific business needs and delivers maximum value."
+                  }
                 </p>
                 
-                <div className="bg-gray-50 p-6 rounded-lg mt-10">
-                  <h3 className="font-black text-lg text-[#000000] mb-4">Ready to Start Your Odoo 17 Implementation Journey?</h3>
+                <div className={`bg-gray-50 p-6 rounded-lg mt-10 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-black text-lg text-[#000000] mb-4">
+                    {language === 'ar' ? "هل أنت مستعد لبدء رحلة تنفيذ أودو 17؟" : "Ready to Start Your Odoo 17 Implementation Journey?"}
+                  </h3>
                   <p className="mb-4">
-                    Contact our team of Odoo experts today to discuss how we can help you plan and execute a successful Odoo 17 implementation for your business.
+                    {language === 'ar'
+                      ? "تواصل مع فريق خبراء أودو لدينا اليوم لمناقشة كيف يمكننا مساعدتك في تخطيط وتنفيذ تنفيذ ناجح لأودو 17 لعملك."
+                      : "Contact our team of Odoo experts today to discuss how we can help you plan and execute a successful Odoo 17 implementation for your business."
+                    }
                   </p>
-                  <div className="flex flex-wrap gap-3">
+                  <div className={`flex flex-wrap gap-3 ${language === 'ar' ? 'justify-end' : ''}`}>
                     <Link href="/contact">
                       <Button className="rounded-full">
-                        Request a Free Consultation
+                        {language === 'ar' ? "اطلب استشارة مجانية" : "Request a Free Consultation"}
                       </Button>
                     </Link>
                     <Link href="/services/odoo-implementation">
                       <Button variant="outline" className="rounded-full">
-                        Learn About Our Implementation Services
+                        {language === 'ar' ? "تعرف على خدمات التنفيذ لدينا" : "Learn About Our Implementation Services"}
                       </Button>
                     </Link>
                   </div>
@@ -1163,41 +1219,61 @@ export default function OdooProjectGuideBlogPost() {
               
               {/* Related Articles */}
               <div className="mt-12 pt-8 border-t border-gray-200">
-                <h3 className="font-black text-2xl text-[#000000] mb-6">Related Articles</h3>
+                <h3 className={`font-black text-2xl text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "مقالات ذات صلة" : "Related Articles"}
+                </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
-                    <CardContent className="p-6">
+                    <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
                       <h4 className="font-black text-lg text-[#000000] mb-2">
                         <Link href="/blog/erp-implementation-approaches" className="hover:text-primary">
-                          ERP Implementation Approaches: Choosing the Best Strategy
+                          {language === 'ar'
+                            ? "مناهج تنفيذ تخطيط موارد المؤسسات: اختيار أفضل استراتيجية"
+                            : "ERP Implementation Approaches: Choosing the Best Strategy"
+                          }
                         </Link>
                       </h4>
                       <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        Explore different ERP implementation strategies and methodologies to determine which approach aligns best with your organization's goals.
+                        {language === 'ar'
+                          ? "استكشف استراتيجيات ومنهجيات تنفيذ تخطيط موارد المؤسسات المختلفة لتحديد النهج الذي يتماشى بشكل أفضل مع أهداف مؤسستك."
+                          : "Explore different ERP implementation strategies and methodologies to determine which approach aligns best with your organization's goals."
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">March 22, 2024</span>
-                        <Link href="/blog/erp-implementation-approaches" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? "22 مارس 2024" : "March 22, 2024"}
+                        </span>
+                        <Link href="/blog/erp-implementation-approaches" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? "اقرأ المزيد" : "Read More"} 
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
                   </Card>
                   
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
-                    <CardContent className="p-6">
+                    <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
                       <h4 className="font-black text-lg text-[#000000] mb-2">
                         <Link href="/blog/odoo-erp-implementation-costs" className="hover:text-primary">
-                          Comprehensive Breakdown of Odoo ERP Implementation Costs
+                          {language === 'ar'
+                            ? "تفصيل شامل لتكاليف تنفيذ أودو ERP"
+                            : "Comprehensive Breakdown of Odoo ERP Implementation Costs"
+                          }
                         </Link>
                       </h4>
                       <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        Understanding the factors that influence Odoo ERP implementation costs and how to budget effectively for your project.
+                        {language === 'ar'
+                          ? "فهم العوامل التي تؤثر على تكاليف تنفيذ أودو ERP وكيفية وضع الميزانية بفعالية لمشروعك."
+                          : "Understanding the factors that influence Odoo ERP implementation costs and how to budget effectively for your project."
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">January 15, 2024</span>
-                        <Link href="/blog/odoo-erp-implementation-costs" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? "15 يناير 2024" : "January 15, 2024"}
+                        </span>
+                        <Link href="/blog/odoo-erp-implementation-costs" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? "اقرأ المزيد" : "Read More"}
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
@@ -1210,20 +1286,25 @@ export default function OdooProjectGuideBlogPost() {
         
         {/* Call to Action */}
         <section className="py-12 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
-          <div className="container mx-auto px-4 text-center max-w-3xl">
-            <h2 className="text-3xl font-black text-[#000000] mb-4">Transform Your Business with Odoo 17</h2>
+          <div className={`container mx-auto px-4 text-center max-w-3xl ${language === 'ar' ? 'text-right' : ''}`}>
+            <h2 className="text-3xl font-black text-[#000000] mb-4">
+              {language === 'ar' ? "حول أعمالك مع أودو 17" : "Transform Your Business with Odoo 17"}
+            </h2>
             <p className="text-lg text-gray-700 mb-6">
-              Let our team of experienced Odoo consultants guide you through a successful implementation that delivers real business value and ROI.
+              {language === 'ar'
+                ? "دع فريقنا من استشاريي أودو ذوي الخبرة يرشدك عبر تنفيذ ناجح يحقق قيمة تجارية حقيقية وعائد على الاستثمار."
+                : "Let our team of experienced Odoo consultants guide you through a successful implementation that delivers real business value and ROI."
+              }
             </p>
-            <div className="flex flex-wrap justify-center gap-4">
+            <div className={`flex flex-wrap gap-4 ${language === 'ar' ? 'justify-center' : 'justify-center'}`}>
               <Link href="/contact">
                 <Button className="rounded-full" size="lg">
-                  Start Your Odoo Journey Today
+                  {language === 'ar' ? "ابدأ رحلة أودو اليوم" : "Start Your Odoo Journey Today"}
                 </Button>
               </Link>
               <Link href="/services/odoo-implementation">
                 <Button variant="outline" className="rounded-full" size="lg">
-                  Explore Our Implementation Process
+                  {language === 'ar' ? "استكشف عملية التنفيذ لدينا" : "Explore Our Implementation Process"}
                 </Button>
               </Link>
             </div>
