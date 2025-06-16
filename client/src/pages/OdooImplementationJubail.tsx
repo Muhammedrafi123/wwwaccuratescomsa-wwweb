@@ -304,7 +304,7 @@ export default function OdooImplementationJubail() {
         ogType="website"
       />
 
-      <main className="overflow-hidden">
+      <main className="overflow-hidden" dir={language === 'ar' ? 'rtl' : 'ltr'}>
         {/* Breadcrumb Navigation */}
         <div className="bg-gray-50 py-4">
           <div className="container mx-auto">
@@ -329,7 +329,7 @@ export default function OdooImplementationJubail() {
         
         {/* Hero Section */}
         <section className="relative py-16 md:py-24 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
-          <div className="absolute top-0 right-0 -z-10 opacity-20">
+          <div className={`absolute top-0 -z-10 opacity-20 ${language === 'ar' ? 'left-0' : 'right-0'}`}>
             <BlobShape className="w-96 h-96 text-primary" />
           </div>
           <div className="container mx-auto px-4">
@@ -346,7 +346,7 @@ export default function OdooImplementationJubail() {
                   : "Industrial-strength Odoo ERP implementation services tailored for Jubail Industrial City's demanding environment. Our solutions optimize operations for petrochemical, manufacturing, and industrial service businesses with safety and compliance at the core."
                 }
               </p>
-              <div className="flex flex-wrap justify-center gap-4">
+              <div className={`flex flex-wrap justify-center gap-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <Button asChild className="rounded-full" size="lg">
                   <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
                     {language === 'ar' ? "جدولة استشارة" : "Schedule a Consultation"}
@@ -365,14 +365,22 @@ export default function OdooImplementationJubail() {
         {/* Benefits Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Benefits of Our Jubail Implementation Services</h2>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
+              <h2 className="text-3xl font-black text-[#000000] mb-4">
+                {language === 'ar' 
+                  ? "فوائد خدمات التطبيق في الجبيل"
+                  : "Benefits of Our Jubail Implementation Services"
+                }
+              </h2>
               <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Our implementations are specifically designed to address the demanding requirements of operating in Jubail Industrial City.
+                {language === 'ar'
+                  ? "تطبيقاتنا مصممة خصيصاً لمعالجة المتطلبات الصعبة للعمل في مدينة الجبيل الصناعية."
+                  : "Our implementations are specifically designed to address the demanding requirements of operating in Jubail Industrial City."
+                }
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 ${language === 'ar' ? 'text-right' : ''}`}>
               {benefitsData.map((benefit, index) => (
                 <Benefit
                   key={index}
@@ -388,14 +396,22 @@ export default function OdooImplementationJubail() {
         {/* Implementation Process Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Our Industrial Implementation Process</h2>
+            <div className={`text-center mb-16 ${language === 'ar' ? 'text-right' : ''}`}>
+              <h2 className="text-3xl font-black text-[#000000] mb-4">
+                {language === 'ar'
+                  ? "عملية التطبيق الصناعي"
+                  : "Our Industrial Implementation Process"
+                }
+              </h2>
               <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                A methodical approach to implementing Odoo ERP for industrial businesses in Jubail, designed for safety, compliance, and operational excellence.
+                {language === 'ar'
+                  ? "نهج منهجي لتطبيق تخطيط موارد المؤسسات أودو للشركات الصناعية في الجبيل، مصمم للسلامة والامتثال والتميز التشغيلي."
+                  : "A methodical approach to implementing Odoo ERP for industrial businesses in Jubail, designed for safety, compliance, and operational excellence."
+                }
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 ${language === 'ar' ? 'text-right' : ''}`}>
               {implementationProcessSteps.slice(0, 4).map((step) => (
                 <div key={step.number} className="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 border border-gray-100">
                   <div className="text-3xl font-black text-primary mb-4">{step.number}</div>
@@ -405,7 +421,7 @@ export default function OdooImplementationJubail() {
               ))}
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-8">
+            <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
               {implementationProcessSteps.slice(4).map((step) => (
                 <div key={step.number} className="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 border border-gray-100">
                   <div className="text-3xl font-black text-primary mb-4">{step.number}</div>
@@ -420,17 +436,25 @@ export default function OdooImplementationJubail() {
         {/* Implementation Phases Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Implementation Phases</h2>
+            <div className={`text-center mb-16 ${language === 'ar' ? 'text-right' : ''}`}>
+              <h2 className="text-3xl font-black text-[#000000] mb-4">
+                {language === 'ar' 
+                  ? "مراحل التطبيق"
+                  : "Implementation Phases"
+                }
+              </h2>
               <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Our structured implementation methodology ensures a successful Odoo deployment for your Jubail industrial operation.
+                {language === 'ar'
+                  ? "منهجية التطبيق المنظمة لدينا تضمن نشر أودو ناجح لعمليتك الصناعية في الجبيل."
+                  : "Our structured implementation methodology ensures a successful Odoo deployment for your Jubail industrial operation."
+                }
               </p>
             </div>
 
             <div className="space-y-10">
               {implementationPhases.map((phase, index) => (
                 <div key={index} className="bg-gray-50 rounded-lg p-8 relative border border-gray-100">
-                  <div className="flex flex-col md:flex-row gap-6">
+                  <div className={`flex flex-col md:flex-row gap-6 ${language === 'ar' ? 'md:flex-row-reverse text-right' : ''}`}>
                     <div className="bg-primary text-white w-12 h-12 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-lg">
                       {index + 1}
                     </div>
@@ -439,8 +463,8 @@ export default function OdooImplementationJubail() {
                       <p className="text-gray-700 mb-6">{phase.description}</p>
                       <ul className="space-y-3">
                         {phase.steps.map((step, stepIndex) => (
-                          <li key={stepIndex} className="flex items-start">
-                            <CheckCircle2 className="h-6 w-6 text-primary mr-2 flex-shrink-0 mt-0.5" />
+                          <li key={stepIndex} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                            <CheckCircle2 className={`h-6 w-6 text-primary flex-shrink-0 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                             <span className="text-gray-700">{step}</span>
                           </li>
                         ))}
@@ -456,17 +480,25 @@ export default function OdooImplementationJubail() {
         {/* Case Studies Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Success Stories in Jubail</h2>
+            <div className={`text-center mb-16 ${language === 'ar' ? 'text-right' : ''}`}>
+              <h2 className="text-3xl font-black text-[#000000] mb-4">
+                {language === 'ar' 
+                  ? "قصص نجاح في الجبيل"
+                  : "Success Stories in Jubail"
+                }
+              </h2>
               <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Real results from our Odoo implementations for industrial businesses in Jubail.
+                {language === 'ar'
+                  ? "نتائج حقيقية من تطبيقات أودو لدينا للشركات الصناعية في الجبيل."
+                  : "Real results from our Odoo implementations for industrial businesses in Jubail."
+                }
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className={`grid grid-cols-1 md:grid-cols-2 gap-8 ${language === 'ar' ? 'text-right' : ''}`}>
               {caseStudies.map((study, index) => (
                 <div key={index} className="bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 p-8 border border-gray-100">
-                  <div className="flex items-center gap-4 mb-4">
+                  <div className={`flex items-center gap-4 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <div className="bg-primary/10 rounded-full p-2">
                       <Building2 className="h-6 w-6 text-primary" />
                     </div>
@@ -479,15 +511,21 @@ export default function OdooImplementationJubail() {
                   </div>
                   <div className="space-y-4">
                     <div>
-                      <h4 className="text-md font-semibold mb-2">Challenge:</h4>
+                      <h4 className="text-md font-semibold mb-2">
+                        {language === 'ar' ? "التحدي:" : "Challenge:"}
+                      </h4>
                       <p className="text-gray-600">{study.challenge}</p>
                     </div>
                     <div>
-                      <h4 className="text-md font-semibold mb-2">Solution:</h4>
+                      <h4 className="text-md font-semibold mb-2">
+                        {language === 'ar' ? "الحل:" : "Solution:"}
+                      </h4>
                       <p className="text-gray-600">{study.solution}</p>
                     </div>
                     <div>
-                      <h4 className="text-md font-semibold mb-2">Results:</h4>
+                      <h4 className="text-md font-semibold mb-2">
+                        {language === 'ar' ? "النتائج:" : "Results:"}
+                      </h4>
                       <p className="text-gray-600">{study.results}</p>
                     </div>
                   </div>
@@ -500,29 +538,45 @@ export default function OdooImplementationJubail() {
         {/* Statistics Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Why Choose Us for Your Jubail Implementation</h2>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
+              <h2 className="text-3xl font-black text-[#000000] mb-4">
+                {language === 'ar'
+                  ? "لماذا تختارنا لتطبيق الجبيل"
+                  : "Why Choose Us for Your Jubail Implementation"
+                }
+              </h2>
               <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                We bring extensive industrial experience and specialized expertise to every implementation project in Jubail.
+                {language === 'ar'
+                  ? "نجلب خبرة صناعية واسعة وخبرة متخصصة لكل مشروع تطبيق في الجبيل."
+                  : "We bring extensive industrial experience and specialized expertise to every implementation project in Jubail."
+                }
               </p>
             </div>
             
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+            <div className={`grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
               <div className="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition-shadow duration-300 border border-gray-100">
                 <div className="text-4xl font-bold text-primary mb-2">20+</div>
-                <p className="text-gray-700">Industrial Implementations</p>
+                <p className="text-gray-700">
+                  {language === 'ar' ? "تطبيقات صناعية" : "Industrial Implementations"}
+                </p>
               </div>
               <div className="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition-shadow duration-300 border border-gray-100">
                 <div className="text-4xl font-bold text-primary mb-2">100%</div>
-                <p className="text-gray-700">Compliance Success Rate</p>
+                <p className="text-gray-700">
+                  {language === 'ar' ? "معدل نجاح الامتثال" : "Compliance Success Rate"}
+                </p>
               </div>
               <div className="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition-shadow duration-300 border border-gray-100">
                 <div className="text-4xl font-bold text-primary mb-2">24/7</div>
-                <p className="text-gray-700">Industrial Support</p>
+                <p className="text-gray-700">
+                  {language === 'ar' ? "دعم صناعي" : "Industrial Support"}
+                </p>
               </div>
               <div className="bg-gray-50 rounded-lg p-6 text-center hover:shadow-md transition-shadow duration-300 border border-gray-100">
                 <div className="text-4xl font-bold text-primary mb-2">10+</div>
-                <p className="text-gray-700">Safety Certified Experts</p>
+                <p className="text-gray-700">
+                  {language === 'ar' ? "خبراء معتمدون للسلامة" : "Safety Certified Experts"}
+                </p>
               </div>
             </div>
           </div>
@@ -531,18 +585,32 @@ export default function OdooImplementationJubail() {
         {/* Other Implementations Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Our Implementation Services Throughout Saudi Arabia</h2>
+            <div className={`text-center mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
+              <h2 className="text-3xl font-black text-[#000000] mb-4">
+                {language === 'ar'
+                  ? "خدمات التطبيق في جميع أنحاء المملكة العربية السعودية"
+                  : "Our Implementation Services Throughout Saudi Arabia"
+                }
+              </h2>
               <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Beyond Jubail, we provide expert Odoo implementation services across the Kingdom
+                {language === 'ar'
+                  ? "بالإضافة إلى الجبيل، نقدم خدمات تطبيق أودو المتخصصة في جميع أنحاء المملكة"
+                  : "Beyond Jubail, we provide expert Odoo implementation services across the Kingdom"
+                }
               </p>
             </div>
             
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+            <div className={`grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
               {locations.map((location, index) => (
                 <Button key={index} variant="outline" asChild className="border-primary/20 hover:bg-primary/5">
                   <Link href={location.href}>
-                    Odoo Implementation in {location.name}
+                    {language === 'ar' 
+                      ? `تطبيق أودو في ${location.name === "Nairyah" ? "النعيرية" : 
+                         location.name === "Al Ahsa" ? "الأحساء" : 
+                         location.name === "Dharan" ? "الظهران" : 
+                         location.name === "Dammam" ? "الدمام" : location.name}`
+                      : `Odoo Implementation in ${location.name}`
+                    }
                   </Link>
                 </Button>
               ))}
@@ -553,10 +621,18 @@ export default function OdooImplementationJubail() {
         {/* FAQ Section */}
         <section className="py-20 bg-white">
           <div className="container mx-auto px-4 max-w-5xl">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl font-black text-[#000000] mb-4">Frequently Asked Questions</h2>
+            <div className={`text-center mb-16 ${language === 'ar' ? 'text-right' : ''}`}>
+              <h2 className="text-3xl font-black text-[#000000] mb-4">
+                {language === 'ar' 
+                  ? "الأسئلة الشائعة"
+                  : "Frequently Asked Questions"
+                }
+              </h2>
               <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-                Common questions about our industrial Odoo implementation services in Jubail
+                {language === 'ar'
+                  ? "أسئلة شائعة حول خدمات تطبيق أودو الصناعية في الجبيل"
+                  : "Common questions about our industrial Odoo implementation services in Jubail"
+                }
               </p>
             </div>
             
@@ -564,13 +640,13 @@ export default function OdooImplementationJubail() {
               {faqs.map((faq, index) => (
                 <div key={index} className="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300">
                   <details className="group">
-                    <summary className="flex items-center justify-between gap-4 p-6 bg-gray-50 cursor-pointer">
+                    <summary className={`flex items-center justify-between gap-4 p-6 bg-gray-50 cursor-pointer ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                       <h3 className="font-semibold text-xl">{faq.question}</h3>
                       <span className="transition-transform duration-300 group-open:rotate-180">
                         <ChevronDown className="h-6 w-6 text-primary" />
                       </span>
                     </summary>
-                    <div className="p-6 bg-white">
+                    <div className={`p-6 bg-white ${language === 'ar' ? 'text-right' : ''}`}>
                       <p className="text-gray-600">{faq.answer}</p>
                     </div>
                   </details>
@@ -582,13 +658,23 @@ export default function OdooImplementationJubail() {
 
         {/* CTA Section */}
         <section className="py-16 bg-primary text-white">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-black mb-4">Ready to Transform Your Jubail Industrial Operations with Odoo?</h2>
+          <div className={`container mx-auto px-4 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+            <h2 className="text-3xl font-black mb-4">
+              {language === 'ar'
+                ? "هل أنت مستعد لتحويل عملياتك الصناعية في الجبيل باستخدام أودو؟"
+                : "Ready to Transform Your Jubail Industrial Operations with Odoo?"
+              }
+            </h2>
             <p className="text-lg mb-8 max-w-3xl mx-auto">
-              Contact our industrial implementation specialists today to discuss how we can optimize your operations with a safety-first, compliance-focused Odoo ERP solution.
+              {language === 'ar'
+                ? "اتصل بمتخصصي التطبيق الصناعي لدينا اليوم لمناقشة كيف يمكننا تحسين عملياتك بحل تخطيط موارد المؤسسات أودو الذي يركز على السلامة أولاً والامتثال."
+                : "Contact our industrial implementation specialists today to discuss how we can optimize your operations with a safety-first, compliance-focused Odoo ERP solution."
+              }
             </p>
             <Button asChild variant="secondary" className="rounded-full" size="lg">
-              <Link href="/contact">Contact Us</Link>
+              <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                {language === 'ar' ? "اتصل بنا" : "Contact Us"}
+              </Link>
             </Button>
           </div>
         </section>
