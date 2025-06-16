@@ -89,7 +89,7 @@ function Router() {
           <Route path="/services/odoo-implementation" component={OdooImplementation} />
           <Route path="/services/odoo-migration" component={OdooMigration} />
           <Route path="/services/odoo-training-support" component={OdooTrainingSupport} />
-          <Route path="/services/odoo-training" component={OdooTraining} />
+          <Route path="/resources/training-videos" component={OdooTraining} />
 
 
           <Route path="/services/odoo-integration" component={OdooIntegration} />
@@ -149,7 +149,7 @@ function Router() {
           <Route path="/ar/services/odoo-implementation" component={OdooImplementation} />
           <Route path="/ar/services/odoo-migration" component={OdooMigration} />
           <Route path="/ar/services/odoo-training-support" component={OdooTrainingSupport} />
-          <Route path="/ar/services/odoo-training" component={OdooTraining} />
+          <Route path="/ar/resources/training-videos" component={OdooTraining} />
 
 
           <Route path="/ar/services/odoo-integration" component={OdooIntegration} />

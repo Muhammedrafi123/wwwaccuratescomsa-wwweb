@@ -341,11 +341,11 @@ export default function Header() {
                             Odoo Support
                           </Link>
                           <Link
-                            href="/services/odoo-training"
+                            href="/resources/training-videos"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            Odoo Training
+                            Training Videos
                           </Link>
                           <Link
                             href="/services/odoo-integration"
