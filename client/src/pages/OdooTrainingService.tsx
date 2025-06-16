@@ -285,9 +285,11 @@ export default function OdooTrainingService() {
                 }
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" className="text-lg px-8 py-3">
-                  <Calendar className="mr-2 h-5 w-5" />
-                  {language === 'ar' ? 'احجز تدريبك الآن' : 'Book Your Training'}
+                <Button size="lg" className="text-lg px-8 py-3" asChild>
+                  <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
+                    <Calendar className="mr-2 h-5 w-5" />
+                    {language === 'ar' ? 'احجز تدريبك الآن' : 'Book Your Training'}
+                  </Link>
                 </Button>
                 <Button variant="outline" size="lg" className="text-lg px-8 py-3" asChild>
                   <Link href={`${language === 'ar' ? '/ar' : ''}/resources/training-videos`}>
