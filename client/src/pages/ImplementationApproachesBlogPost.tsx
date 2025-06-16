@@ -403,60 +403,87 @@ export default function ImplementationApproachesBlogPost() {
                 
                 <div className="grid md:grid-cols-2 gap-6 my-6">
                   <div className="bg-green-50 p-5 rounded-lg">
-                    <h4 className="font-semibold text-green-700 flex items-center">
-                      <Check className="h-5 w-5 mr-2" /> Advantages
+                    <h4 className={`font-semibold text-green-700 flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Check className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      {language === 'ar' ? "المزايا" : "Advantages"}
                     </h4>
-                    <ul className="mt-3 space-y-2">
-                      <li>Shorter overall implementation timeline</li>
-                      <li>Avoids the need for temporary integrations between old and new systems</li>
-                      <li>Uniform training and change management across the organization</li>
-                      <li>Quicker realization of benefits from the complete system</li>
-                      <li>No prolonged period of maintaining multiple systems</li>
+                    <ul className={`mt-3 space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <li>{language === 'ar' ? "جدول زمني أقصر للتطبيق الإجمالي" : "Shorter overall implementation timeline"}</li>
+                      <li>{language === 'ar' ? "تجنب الحاجة لعمليات تكامل مؤقتة بين الأنظمة القديمة والجديدة" : "Avoids the need for temporary integrations between old and new systems"}</li>
+                      <li>{language === 'ar' ? "تدريب موحد وإدارة تغيير متسقة عبر المؤسسة" : "Uniform training and change management across the organization"}</li>
+                      <li>{language === 'ar' ? "تحقيق أسرع للفوائد من النظام الكامل" : "Quicker realization of benefits from the complete system"}</li>
+                      <li>{language === 'ar' ? "عدم وجود فترة مطولة لصيانة أنظمة متعددة" : "No prolonged period of maintaining multiple systems"}</li>
                     </ul>
                   </div>
                   
                   <div className="bg-red-50 p-5 rounded-lg">
-                    <h4 className="font-semibold text-red-700 flex items-center">
-                      <AlertCircle className="h-5 w-5 mr-2" /> Disadvantages
+                    <h4 className={`font-semibold text-red-700 flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <AlertCircle className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      {language === 'ar' ? "العيوب" : "Disadvantages"}
                     </h4>
-                    <ul className="mt-3 space-y-2">
-                      <li>Higher risk of system-wide failures</li>
-                      <li>Greater potential for business disruption</li>
-                      <li>Limited opportunity to learn from early implementation phases</li>
-                      <li>Requires significant resources concentrated in a short period</li>
-                      <li>Can overwhelm users with too much change at once</li>
+                    <ul className={`mt-3 space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <li>{language === 'ar' ? "مخاطر أعلى لفشل النظام على نطاق واسع" : "Higher risk of system-wide failures"}</li>
+                      <li>{language === 'ar' ? "إمكانية أكبر لتعطيل الأعمال" : "Greater potential for business disruption"}</li>
+                      <li>{language === 'ar' ? "فرصة محدودة للتعلم من مراحل التطبيق المبكرة" : "Limited opportunity to learn from early implementation phases"}</li>
+                      <li>{language === 'ar' ? "يتطلب موارد كبيرة مركزة في فترة قصيرة" : "Requires significant resources concentrated in a short period"}</li>
+                      <li>{language === 'ar' ? "يمكن أن يطغى على المستخدمين بتغييرات كثيرة دفعة واحدة" : "Can overwhelm users with too much change at once"}</li>
                     </ul>
                   </div>
                 </div>
                 
                 <p>
-                  <strong>Ideal For:</strong> Smaller organizations with less complex business processes, companies with limited resources for a prolonged implementation, or organizations seeking to minimize the duration of system transition.
+                  <strong>{language === 'ar' ? "مثالي لـ:" : "Ideal For:"}</strong> {language === 'ar'
+                    ? "المؤسسات الصغيرة ذات العمليات التجارية الأقل تعقيداً، والشركات ذات الموارد المحدودة للتطبيق المطول، أو المؤسسات التي تسعى لتقليل مدة انتقال النظام."
+                    : "Smaller organizations with less complex business processes, companies with limited resources for a prolonged implementation, or organizations seeking to minimize the duration of system transition."
+                  }
                 </p>
                 
-                <h3 id="phased" className="scroll-mt-20 font-bold text-[#000000] mt-8">2. Phased Rollout Implementation</h3>
+                <h3 id="phased" className={`scroll-mt-20 font-bold text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "2. تطبيق الطرح المرحلي" : "2. Phased Rollout Implementation"}
+                </h3>
                 <p>
-                  The phased rollout approach breaks down the ERP implementation into manageable segments, either by modules, business processes, or geographical locations. Each phase has its own timeline, resources, and go-live date, with subsequent phases building upon the completed ones.
+                  {language === 'ar'
+                    ? "يقسم نهج الطرح المرحلي تطبيق تخطيط موارد المؤسسات إلى أجزاء قابلة للإدارة، إما حسب الوحدات أو العمليات التجارية أو المواقع الجغرافية. كل مرحلة لها جدولها الزمني ومواردها وتاريخ تشغيلها الخاص، مع بناء المراحل اللاحقة على المراحل المكتملة."
+                    : "The phased rollout approach breaks down the ERP implementation into manageable segments, either by modules, business processes, or geographical locations. Each phase has its own timeline, resources, and go-live date, with subsequent phases building upon the completed ones."
+                  }
                 </p>
                 
                 <div className="bg-gray-50 p-6 rounded-lg my-6">
-                  <h4 className="font-semibold text-[#000000]">Key Characteristics:</h4>
+                  <h4 className={`font-semibold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "الخصائص الرئيسية:" : "Key Characteristics:"}
+                  </h4>
                   <ul className="space-y-2 mt-3">
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Sequential Implementation:</strong> Modules or functions are implemented one after another according to a predefined sequence.
+                        <strong className="text-black">
+                          {language === 'ar' ? "التطبيق المتسلسل:" : "Sequential Implementation:"}
+                        </strong> {language === 'ar'
+                          ? "يتم تطبيق الوحدات أو الوظائف واحدة تلو الأخرى وفقاً لتسلسل محدد مسبقاً."
+                          : "Modules or functions are implemented one after another according to a predefined sequence."
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Multiple Go-Live Dates:</strong> Different components of the system go live at different times.
+                        <strong className="text-black">
+                          {language === 'ar' ? "تواريخ تشغيل متعددة:" : "Multiple Go-Live Dates:"}
+                        </strong> {language === 'ar'
+                          ? "مكونات مختلفة من النظام تنطلق في أوقات مختلفة."
+                          : "Different components of the system go live at different times."
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Incremental Change:</strong> Users adapt to changes gradually as new functionality is introduced over time.
+                        <strong className="text-black">
+                          {language === 'ar' ? "التغيير التدريجي:" : "Incremental Change:"}
+                        </strong> {language === 'ar'
+                          ? "يتكيف المستخدمون مع التغييرات تدريجياً مع إدخال وظائف جديدة مع مرور الوقت."
+                          : "Users adapt to changes gradually as new functionality is introduced over time."
+                        }
                       </div>
                     </li>
                   </ul>
@@ -464,60 +491,87 @@ export default function ImplementationApproachesBlogPost() {
                 
                 <div className="grid md:grid-cols-2 gap-6 my-6">
                   <div className="bg-green-50 p-5 rounded-lg">
-                    <h4 className="font-semibold text-green-700 flex items-center">
-                      <Check className="h-5 w-5 mr-2" /> Advantages
+                    <h4 className={`font-semibold text-green-700 flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Check className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      {language === 'ar' ? "المزايا" : "Advantages"}
                     </h4>
-                    <ul className="mt-3 space-y-2">
-                      <li>Lower risk profile with limited exposure at each phase</li>
-                      <li>More manageable change for users and the organization</li>
-                      <li>Opportunity to learn from early phases and apply lessons to later phases</li>
-                      <li>More even distribution of resources over the implementation period</li>
-                      <li>Earlier benefits realization from completed modules</li>
+                    <ul className={`mt-3 space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <li>{language === 'ar' ? "ملف مخاطر أقل مع تعرض محدود في كل مرحلة" : "Lower risk profile with limited exposure at each phase"}</li>
+                      <li>{language === 'ar' ? "تغيير أكثر قابلية للإدارة للمستخدمين والمؤسسة" : "More manageable change for users and the organization"}</li>
+                      <li>{language === 'ar' ? "فرصة للتعلم من المراحل المبكرة وتطبيق الدروس على المراحل اللاحقة" : "Opportunity to learn from early phases and apply lessons to later phases"}</li>
+                      <li>{language === 'ar' ? "توزيع أكثر توازناً للموارد خلال فترة التطبيق" : "More even distribution of resources over the implementation period"}</li>
+                      <li>{language === 'ar' ? "تحقيق مبكر للفوائد من الوحدات المكتملة" : "Earlier benefits realization from completed modules"}</li>
                     </ul>
                   </div>
                   
                   <div className="bg-red-50 p-5 rounded-lg">
-                    <h4 className="font-semibold text-red-700 flex items-center">
-                      <AlertCircle className="h-5 w-5 mr-2" /> Disadvantages
+                    <h4 className={`font-semibold text-red-700 flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <AlertCircle className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      {language === 'ar' ? "العيوب" : "Disadvantages"}
                     </h4>
-                    <ul className="mt-3 space-y-2">
-                      <li>Longer overall implementation timeline</li>
-                      <li>Requires temporary integrations between legacy and new systems</li>
-                      <li>Multiple training cycles and change management efforts</li>
-                      <li>Delayed realization of benefits from the complete integrated system</li>
-                      <li>Potential for scope creep as requirements evolve during the extended timeline</li>
+                    <ul className={`mt-3 space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <li>{language === 'ar' ? "جدول زمني أطول للتطبيق الإجمالي" : "Longer overall implementation timeline"}</li>
+                      <li>{language === 'ar' ? "يتطلب تكاملات مؤقتة بين الأنظمة القديمة والجديدة" : "Requires temporary integrations between legacy and new systems"}</li>
+                      <li>{language === 'ar' ? "دورات تدريب متعددة وجهود إدارة تغيير" : "Multiple training cycles and change management efforts"}</li>
+                      <li>{language === 'ar' ? "تأخير في تحقيق الفوائد من النظام المتكامل الكامل" : "Delayed realization of benefits from the complete integrated system"}</li>
+                      <li>{language === 'ar' ? "إمكانية زحف النطاق مع تطور المتطلبات خلال الجدول الزمني الممتد" : "Potential for scope creep as requirements evolve during the extended timeline"}</li>
                     </ul>
                   </div>
                 </div>
                 
                 <p>
-                  <strong>Ideal For:</strong> Medium to large organizations with complex business processes, companies with limited resources that need to spread the implementation effort over time, or organizations that prioritize risk mitigation over speedy implementation.
+                  <strong>{language === 'ar' ? "مثالي لـ:" : "Ideal For:"}</strong> {language === 'ar'
+                    ? "المؤسسات المتوسطة إلى الكبيرة ذات العمليات التجارية المعقدة، والشركات ذات الموارد المحدودة التي تحتاج لنشر جهد التطبيق عبر الزمن، أو المؤسسات التي تعطي الأولوية لتخفيف المخاطر على التطبيق السريع."
+                    : "Medium to large organizations with complex business processes, companies with limited resources that need to spread the implementation effort over time, or organizations that prioritize risk mitigation over speedy implementation."
+                  }
                 </p>
                 
-                <h3 id="parallel" className="scroll-mt-20 font-bold text-[#000000] mt-8">3. Parallel Implementation</h3>
+                <h3 id="parallel" className={`scroll-mt-20 font-bold text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "3. التطبيق المتوازي" : "3. Parallel Implementation"}
+                </h3>
                 <p>
-                  In a parallel implementation, both the legacy system and the new ERP system run simultaneously for a period of time. Users work with both systems, allowing for direct comparison of outputs and validation of the new system's accuracy before fully transitioning.
+                  {language === 'ar'
+                    ? "في التطبيق المتوازي، يعمل كل من النظام القديم ونظام تخطيط موارد المؤسسات الجديد في وقت واحد لفترة من الزمن. يعمل المستخدمون مع كلا النظامين، مما يسمح بالمقارنة المباشرة للمخرجات والتحقق من دقة النظام الجديد قبل الانتقال الكامل."
+                    : "In a parallel implementation, both the legacy system and the new ERP system run simultaneously for a period of time. Users work with both systems, allowing for direct comparison of outputs and validation of the new system's accuracy before fully transitioning."
+                  }
                 </p>
                 
                 <div className="bg-gray-50 p-6 rounded-lg my-6">
-                  <h4 className="font-semibold text-[#000000]">Key Characteristics:</h4>
+                  <h4 className={`font-semibold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "الخصائص الرئيسية:" : "Key Characteristics:"}
+                  </h4>
                   <ul className="space-y-2 mt-3">
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Dual System Operation:</strong> Both old and new systems run concurrently for a defined period.
+                        <strong className="text-black">
+                          {language === 'ar' ? "تشغيل النظام المزدوج:" : "Dual System Operation:"}
+                        </strong> {language === 'ar'
+                          ? "كلا النظامين القديم والجديد يعملان بشكل متزامن لفترة محددة."
+                          : "Both old and new systems run concurrently for a defined period."
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Result Verification:</strong> Outputs from both systems are compared to ensure accuracy before fully switching.
+                        <strong className="text-black">
+                          {language === 'ar' ? "التحقق من النتائج:" : "Result Verification:"}
+                        </strong> {language === 'ar'
+                          ? "تتم مقارنة المخرجات من كلا النظامين لضمان الدقة قبل التبديل الكامل."
+                          : "Outputs from both systems are compared to ensure accuracy before fully switching."
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Gradual Transition:</strong> Users become familiar with the new system while still having access to the familiar legacy system.
+                        <strong className="text-black">
+                          {language === 'ar' ? "الانتقال التدريجي:" : "Gradual Transition:"}
+                        </strong> {language === 'ar'
+                          ? "يصبح المستخدمون مألوفين مع النظام الجديد بينما لا يزال بإمكانهم الوصول إلى النظام القديم المألوف."
+                          : "Users become familiar with the new system while still having access to the familiar legacy system."
+                        }
                       </div>
                     </li>
                   </ul>
@@ -525,60 +579,87 @@ export default function ImplementationApproachesBlogPost() {
                 
                 <div className="grid md:grid-cols-2 gap-6 my-6">
                   <div className="bg-green-50 p-5 rounded-lg">
-                    <h4 className="font-semibold text-green-700 flex items-center">
-                      <Check className="h-5 w-5 mr-2" /> Advantages
+                    <h4 className={`font-semibold text-green-700 flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Check className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      {language === 'ar' ? "المزايا" : "Advantages"}
                     </h4>
-                    <ul className="mt-3 space-y-2">
-                      <li>Lowest risk of data loss or system failure</li>
-                      <li>Direct validation of the new system against the legacy system</li>
-                      <li>Ability to fall back to the legacy system if issues arise</li>
-                      <li>Less disruptive to business operations</li>
-                      <li>Users can gradually adapt to the new system</li>
+                    <ul className={`mt-3 space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <li>{language === 'ar' ? "أقل مخاطر فقدان البيانات أو فشل النظام" : "Lowest risk of data loss or system failure"}</li>
+                      <li>{language === 'ar' ? "التحقق المباشر للنظام الجديد مقابل النظام القديم" : "Direct validation of the new system against the legacy system"}</li>
+                      <li>{language === 'ar' ? "القدرة على العودة للنظام القديم في حالة ظهور مشاكل" : "Ability to fall back to the legacy system if issues arise"}</li>
+                      <li>{language === 'ar' ? "أقل تعطيلاً لعمليات الأعمال" : "Less disruptive to business operations"}</li>
+                      <li>{language === 'ar' ? "يمكن للمستخدمين التكيف تدريجياً مع النظام الجديد" : "Users can gradually adapt to the new system"}</li>
                     </ul>
                   </div>
                   
                   <div className="bg-red-50 p-5 rounded-lg">
-                    <h4 className="font-semibold text-red-700 flex items-center">
-                      <AlertCircle className="h-5 w-5 mr-2" /> Disadvantages
+                    <h4 className={`font-semibold text-red-700 flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <AlertCircle className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      {language === 'ar' ? "العيوب" : "Disadvantages"}
                     </h4>
-                    <ul className="mt-3 space-y-2">
-                      <li>Significantly increased workload for users who must maintain both systems</li>
-                      <li>Higher cost of running and maintaining two systems simultaneously</li>
-                      <li>Complexity in reconciling differences between systems</li>
-                      <li>Extended implementation timeline</li>
-                      <li>Potential for confusion among users working with dual systems</li>
+                    <ul className={`mt-3 space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <li>{language === 'ar' ? "زيادة كبيرة في عبء العمل للمستخدمين الذين يجب عليهم إدارة كلا النظامين" : "Significantly increased workload for users who must maintain both systems"}</li>
+                      <li>{language === 'ar' ? "تكلفة أعلى لتشغيل وصيانة نظامين في وقت واحد" : "Higher cost of running and maintaining two systems simultaneously"}</li>
+                      <li>{language === 'ar' ? "تعقيد في تسوية الاختلافات بين النظامين" : "Complexity in reconciling differences between systems"}</li>
+                      <li>{language === 'ar' ? "جدول زمني ممتد للتطبيق" : "Extended implementation timeline"}</li>
+                      <li>{language === 'ar' ? "إمكانية حدوث ارتباك بين المستخدمين الذين يعملون مع أنظمة مزدوجة" : "Potential for confusion among users working with dual systems"}</li>
                     </ul>
                   </div>
                 </div>
                 
                 <p>
-                  <strong>Ideal For:</strong> Organizations with mission-critical operations that cannot risk downtime, companies with regulatory requirements necessitating system validation, or businesses where data accuracy is paramount.
+                  <strong>{language === 'ar' ? "مثالي لـ:" : "Ideal For:"}</strong> {language === 'ar'
+                    ? "المؤسسات ذات العمليات المهمة التي لا تستطيع المخاطرة بوقت التوقف، والشركات ذات المتطلبات التنظيمية التي تستلزم التحقق من النظام، أو الأعمال التي تكون فيها دقة البيانات أمراً بالغ الأهمية."
+                    : "Organizations with mission-critical operations that cannot risk downtime, companies with regulatory requirements necessitating system validation, or businesses where data accuracy is paramount."
+                  }
                 </p>
                 
-                <h3 id="hybrid" className="scroll-mt-20 font-bold text-[#000000] mt-8">4. Hybrid Implementation</h3>
+                <h3 id="hybrid" className={`scroll-mt-20 font-bold text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "4. التطبيق الهجين" : "4. Hybrid Implementation"}
+                </h3>
                 <p>
-                  A hybrid implementation combines elements from two or more of the above approaches, tailored to an organization's specific needs. For example, a company might implement core financial modules using a big bang approach, while rolling out operational modules in phases.
+                  {language === 'ar'
+                    ? "يجمع التطبيق الهجين عناصر من منهجين أو أكثر من المناهج المذكورة أعلاه، مصمم خصيصاً لتلبية احتياجات المؤسسة المحددة. على سبيل المثال، قد تطبق شركة وحدات المالية الأساسية باستخدام نهج البيج بانج، بينما تطرح الوحدات التشغيلية على مراحل."
+                    : "A hybrid implementation combines elements from two or more of the above approaches, tailored to an organization's specific needs. For example, a company might implement core financial modules using a big bang approach, while rolling out operational modules in phases."
+                  }
                 </p>
                 
                 <div className="bg-gray-50 p-6 rounded-lg my-6">
-                  <h4 className="font-semibold text-[#000000]">Key Characteristics:</h4>
+                  <h4 className={`font-semibold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "الخصائص الرئيسية:" : "Key Characteristics:"}
+                  </h4>
                   <ul className="space-y-2 mt-3">
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Customized Approach:</strong> Tailored combination of implementation strategies based on organizational needs.
+                        <strong className="text-black">
+                          {language === 'ar' ? "نهج مخصص:" : "Customized Approach:"}
+                        </strong> {language === 'ar'
+                          ? "مزيج مصمم خصيصاً من استراتيجيات التطبيق بناءً على احتياجات المؤسسة."
+                          : "Tailored combination of implementation strategies based on organizational needs."
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Flexible Strategy:</strong> Different parts of the organization or different modules may follow different implementation approaches.
+                        <strong className="text-black">
+                          {language === 'ar' ? "استراتيجية مرنة:" : "Flexible Strategy:"}
+                        </strong> {language === 'ar'
+                          ? "أجزاء مختلفة من المؤسسة أو وحدات مختلفة قد تتبع مناهج تطبيق مختلفة."
+                          : "Different parts of the organization or different modules may follow different implementation approaches."
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Balanced Risk and Speed:</strong> Critical elements may use lower-risk approaches while less critical areas might use faster approaches.
+                        <strong className="text-black">
+                          {language === 'ar' ? "توازن المخاطر والسرعة:" : "Balanced Risk and Speed:"}
+                        </strong> {language === 'ar'
+                          ? "العناصر الحرجة قد تستخدم مناهج أقل مخاطرة بينما المناطق الأقل أهمية قد تستخدم مناهج أسرع."
+                          : "Critical elements may use lower-risk approaches while less critical areas might use faster approaches."
+                        }
                       </div>
                     </li>
                   </ul>
@@ -586,51 +667,73 @@ export default function ImplementationApproachesBlogPost() {
                 
                 <div className="grid md:grid-cols-2 gap-6 my-6">
                   <div className="bg-green-50 p-5 rounded-lg">
-                    <h4 className="font-semibold text-green-700 flex items-center">
-                      <Check className="h-5 w-5 mr-2" /> Advantages
+                    <h4 className={`font-semibold text-green-700 flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Check className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      {language === 'ar' ? "المزايا" : "Advantages"}
                     </h4>
-                    <ul className="mt-3 space-y-2">
-                      <li>Optimizes the implementation strategy for each business area</li>
-                      <li>Balances risk, speed, and resource constraints</li>
-                      <li>Provides flexibility to adapt to organizational needs</li>
-                      <li>Can prioritize critical business functions</li>
-                      <li>Allows for strategic allocation of resources</li>
+                    <ul className={`mt-3 space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <li>{language === 'ar' ? "يحسن استراتيجية التطبيق لكل منطقة عمل" : "Optimizes the implementation strategy for each business area"}</li>
+                      <li>{language === 'ar' ? "يوازن بين المخاطر والسرعة وقيود الموارد" : "Balances risk, speed, and resource constraints"}</li>
+                      <li>{language === 'ar' ? "يوفر المرونة للتكيف مع احتياجات المؤسسة" : "Provides flexibility to adapt to organizational needs"}</li>
+                      <li>{language === 'ar' ? "يمكن إعطاء الأولوية للوظائف التجارية الحرجة" : "Can prioritize critical business functions"}</li>
+                      <li>{language === 'ar' ? "يسمح بالتخصيص الاستراتيجي للموارد" : "Allows for strategic allocation of resources"}</li>
                     </ul>
                   </div>
                   
                   <div className="bg-red-50 p-5 rounded-lg">
-                    <h4 className="font-semibold text-red-700 flex items-center">
-                      <AlertCircle className="h-5 w-5 mr-2" /> Disadvantages
+                    <h4 className={`font-semibold text-red-700 flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <AlertCircle className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      {language === 'ar' ? "العيوب" : "Disadvantages"}
                     </h4>
-                    <ul className="mt-3 space-y-2">
-                      <li>More complex project management</li>
-                      <li>Requires careful planning and coordination</li>
-                      <li>Can lead to confusion with different approaches across the organization</li>
-                      <li>May complicate system integrations during transition periods</li>
-                      <li>Potentially inconsistent user experience across departments</li>
+                    <ul className={`mt-3 space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <li>{language === 'ar' ? "إدارة مشروع أكثر تعقيداً" : "More complex project management"}</li>
+                      <li>{language === 'ar' ? "يتطلب تخطيطاً وتنسيقاً دقيقاً" : "Requires careful planning and coordination"}</li>
+                      <li>{language === 'ar' ? "يمكن أن يؤدي إلى ارتباك مع مناهج مختلفة عبر المؤسسة" : "Can lead to confusion with different approaches across the organization"}</li>
+                      <li>{language === 'ar' ? "قد يعقد تكاملات الأنظمة خلال فترات الانتقال" : "May complicate system integrations during transition periods"}</li>
+                      <li>{language === 'ar' ? "تجربة مستخدم غير متسقة محتملة عبر الأقسام" : "Potentially inconsistent user experience across departments"}</li>
                     </ul>
                   </div>
                 </div>
                 
                 <p>
-                  <strong>Ideal For:</strong> Complex organizations with varying needs across departments, companies with diverse business units or locations, or organizations with a mix of critical and non-critical processes.
+                  <strong>{language === 'ar' ? "مثالي لـ:" : "Ideal For:"}</strong> {language === 'ar'
+                    ? "المؤسسات المعقدة ذات الاحتياجات المتنوعة عبر الأقسام، والشركات ذات وحدات الأعمال أو المواقع المتنوعة، أو المؤسسات التي لديها مزيج من العمليات الحرجة وغير الحرجة."
+                    : "Complex organizations with varying needs across departments, companies with diverse business units or locations, or organizations with a mix of critical and non-critical processes."
+                  }
                 </p>
                 
-                <h2 id="comparison" className="scroll-mt-20 font-black text-[#000000] mt-8">Approach Comparison Matrix</h2>
+                <h2 id="comparison" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "مصفوفة مقارنة المناهج" : "Approach Comparison Matrix"}
+                </h2>
                 <p>
-                  To help you understand how each implementation approach compares across key factors, we've created this comprehensive comparison matrix:
+                  {language === 'ar'
+                    ? "لمساعدتك في فهم كيفية مقارنة كل نهج تطبيق عبر العوامل الرئيسية، قمنا بإنشاء هذه المصفوفة الشاملة للمقارنة:"
+                    : "To help you understand how each implementation approach compares across key factors, we've created this comprehensive comparison matrix:"
+                  }
                 </p>
                 
                 <div className="overflow-x-auto my-8">
                   <Table>
-                    <TableCaption>Comparison of ERP Implementation Approaches</TableCaption>
+                    <TableCaption>
+                      {language === 'ar' ? "مقارنة مناهج تطبيق تخطيط موارد المؤسسات" : "Comparison of ERP Implementation Approaches"}
+                    </TableCaption>
                     <TableHeader className="bg-primary/10">
                       <TableRow>
-                        <TableHead className="w-[200px] font-bold">Factor</TableHead>
-                        <TableHead className="font-bold">Big Bang</TableHead>
-                        <TableHead className="font-bold">Phased Rollout</TableHead>
-                        <TableHead className="font-bold">Parallel</TableHead>
-                        <TableHead className="font-bold">Hybrid</TableHead>
+                        <TableHead className={`w-[200px] font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "العامل" : "Factor"}
+                        </TableHead>
+                        <TableHead className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "البيج بانج" : "Big Bang"}
+                        </TableHead>
+                        <TableHead className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "الطرح المرحلي" : "Phased Rollout"}
+                        </TableHead>
+                        <TableHead className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "المتوازي" : "Parallel"}
+                        </TableHead>
+                        <TableHead className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
+                          {language === 'ar' ? "الهجين" : "Hybrid"}
+                        </TableHead>
                       </TableRow>
                     </TableHeader>
                     <TableBody>
