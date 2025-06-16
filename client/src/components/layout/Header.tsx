@@ -154,11 +154,6 @@ export default function Header() {
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/resources/training-videos`} className="w-full cursor-pointer font-bold">
-                            {language === 'ar' ? "فيديوهات التدريب" : "Training Videos"}
-                          </Link>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem asChild>
                           <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-integration`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? "تكامل أودو" : "Odoo Integration"}
                           </Link>
@@ -186,6 +181,11 @@ export default function Header() {
                         <ChevronDown className="ml-1 h-3 w-3" />
                       </DropdownMenuTrigger>
                       <DropdownMenuContent className={language === 'ar' ? 'text-right' : ''}>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/resources/training-videos`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "فيديوهات التدريب" : "Training Videos"}
+                          </Link>
+                        </DropdownMenuItem>
                         <DropdownMenuItem asChild>
                           <Link href={`${language === 'ar' ? '/ar' : ''}/blog`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? "المدونة" : "Blog"}
@@ -370,13 +370,6 @@ export default function Header() {
                             Training Services
                           </Link>
                           <Link
-                            href="/resources/training-videos"
-                            className="block text-base font-bold text-neutral-600 hover:text-primary"
-                            onClick={() => setMobileMenuOpen(false)}
-                          >
-                            Training Videos
-                          </Link>
-                          <Link
                             href="/services/odoo-integration"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
@@ -415,6 +408,13 @@ export default function Header() {
                           {item.label}
                         </Link>
                         <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                          <Link
+                            href="/resources/training-videos"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Training Videos
+                          </Link>
                           <Link
                             href="/blog"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
