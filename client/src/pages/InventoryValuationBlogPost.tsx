@@ -1262,19 +1262,24 @@ export default function InventoryValuationBlogPost() {
         {/* Call to Action */}
         <section className="py-12 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
           <div className="container mx-auto px-4 text-center max-w-3xl">
-            <h2 className="text-3xl font-black text-[#000000] mb-4">Optimize Your Inventory Management with Odoo</h2>
-            <p className="text-lg text-gray-700 mb-6">
-              Our team of Odoo experts can help you implement the right inventory valuation method for your business and ensure proper integration with your accounting system.
+            <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' ? 'حسّن إدارة مخزونك مع أودو' : 'Optimize Your Inventory Management with Odoo'}
+            </h2>
+            <p className={`text-lg text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar'
+                ? "يمكن لفريق خبراء أودو لدينا مساعدتك في تنفيذ طريقة تقييم المخزون المناسبة لعملك وضمان التكامل المناسب مع نظامك المحاسبي."
+                : "Our team of Odoo experts can help you implement the right inventory valuation method for your business and ensure proper integration with your accounting system."
+              }
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link href="/contact">
                 <Button className="rounded-full" size="lg">
-                  Get a Free Consultation
+                  {language === 'ar' ? 'احصل على استشارة مجانية' : 'Get a Free Consultation'}
                 </Button>
               </Link>
               <Link href="/services/odoo-implementation">
                 <Button variant="outline" className="rounded-full" size="lg">
-                  Explore Our Services
+                  {language === 'ar' ? 'استكشف خدماتنا' : 'Explore Our Services'}
                 </Button>
               </Link>
             </div>
