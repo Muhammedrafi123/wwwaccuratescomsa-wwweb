@@ -104,11 +104,12 @@ export default function OdooPartnerBlogPost() {
           <div className="w-full h-auto">
             <OdooPartnerBlogBanner className="w-full" />
           </div>
-          <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
+          <div className={`container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10 ${language === 'ar' ? 'rtl' : ''}`}>
             <div className="max-w-6xl mx-auto">
               <Link href="/blog">
                 <Button variant="secondary" className="mb-4 rounded-full" size="sm">
-                  <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
+                  <ArrowLeft className={`h-4 w-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} /> 
+                  {language === 'ar' ? 'العودة إلى المدونة' : 'Back to Blog'}
                 </Button>
               </Link>
             </div>
@@ -117,31 +118,34 @@ export default function OdooPartnerBlogPost() {
         
         {/* Blog Header */}
         <section className="py-8 bg-white">
-          <div className="container mx-auto px-4">
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
             <div className="max-w-5xl mx-auto">
-              <div className="flex flex-wrap items-center gap-3 mb-3">
+              <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
-                  Odoo Partner Selection
+                  {language === 'ar' ? 'اختيار شريك أودو' : 'Odoo Partner Selection'}
                 </span>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Calendar className="h-4 w-4 mr-1" />
-                  <span>February 15, 2024</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? '15 فبراير 2024' : 'February 15, 2024'}</span>
                 </div>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Clock className="h-4 w-4 mr-1" />
-                  <span>8 min read</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? '8 دقائق قراءة' : '8 min read'}</span>
                 </div>
-                <div className="flex items-center ml-auto">
+                <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
                     <PopoverTrigger asChild>
                       <Button variant="outline" className="rounded-full" size="sm">
-                        <Share2 className="h-4 w-4 mr-2" /> Share
+                        <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                        {language === 'ar' ? 'مشاركة' : 'Share'}
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-2" side="bottom" align="end">
                       <div className="grid gap-2">
-                        <div className="flex items-center justify-between p-2">
-                          <h4 className="font-semibold text-sm">Share this article</h4>
+                        <div className={`flex items-center justify-between p-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          <h4 className="font-semibold text-sm">
+                            {language === 'ar' ? 'شارك هذا المقال' : 'Share this article'}
+                          </h4>
                           <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
                             <X className="h-4 w-4" />
                           </Button>
@@ -179,23 +183,36 @@ export default function OdooPartnerBlogPost() {
                 </div>
               </div>
               
-              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
-                Choosing the Right Odoo Partner in Saudi Arabia
+              <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'اختيار شريك أودو المناسب في المملكة العربية السعودية'
+                  : 'Choosing the Right Odoo Partner in Saudi Arabia'
+                }
               </h1>
               
-              <p className="text-xl text-gray-700 mb-6">
-                Selecting the right Odoo implementation partner is crucial for ERP success. Learn the key factors to consider when choosing a certified Odoo partner in Saudi Arabia.
+              <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'اختيار شريك تطبيق أودو المناسب أمر بالغ الأهمية لنجاح ERP. تعلم العوامل الرئيسية التي يجب مراعاتها عند اختيار شريك أودو معتمد في المملكة العربية السعودية.'
+                  : 'Selecting the right Odoo implementation partner is crucial for ERP success. Learn the key factors to consider when choosing a certified Odoo partner in Saudi Arabia.'
+                }
               </p>
               
               {/* Author Info */}
-              <div className="flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg">
+              <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                 <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
                 <div>
-                  <h3 className="font-black text-lg">Mohammed Roshan</h3>
-                  <p className="text-gray-600 text-sm mb-1">Odoo Functional Consultant | Accurate Management Systems</p>
-                  <div className="flex items-center gap-3">
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? 'محمد روشان' : 'Mohammed Roshan'}
+                  </h3>
+                  <p className="text-gray-600 text-sm mb-1">
+                    {language === 'ar' 
+                      ? 'مستشار أودو الوظيفي | أنظمة الإدارة الدقيقة'
+                      : 'Odoo Functional Consultant | Accurate Management Systems'
+                    }
+                  </p>
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <Linkedin className="w-4 h-4" />
                     </a>
@@ -212,66 +229,96 @@ export default function OdooPartnerBlogPost() {
                 </div>
               </div>
               
-              <div className="flex justify-start mb-4">
+              <div className={`flex mb-4 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-black">Certified</span>
+                  <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                    {language === 'ar' ? 'معتمد' : 'Certified'}
+                  </span>
                   <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-black">Silver Partner</span>
+                  <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
+                    {language === 'ar' ? 'شريك فضي' : 'Silver Partner'}
+                  </span>
                 </div>
               </div>
               
               {/* Table of Contents */}
               <Card className="mb-8">
-                <CardContent className="p-6">
-                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
+                <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-black text-lg mb-4">
+                    {language === 'ar' ? 'جدول المحتويات' : 'Table of Contents'}
+                  </h3>
                   <ul className="space-y-2 text-gray-700">
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#intro" className="hover:text-primary transition-colors">Introduction</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#intro" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'مقدمة' : 'Introduction'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#evaluation" className="hover:text-primary transition-colors">Odoo Partner Evaluation</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#evaluation" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'تقييم شريك أودو' : 'Odoo Partner Evaluation'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#expertise" className="hover:text-primary transition-colors">Industry Expertise</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#expertise" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'خبرة الصناعة' : 'Industry Expertise'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#certified" className="hover:text-primary transition-colors">Certified Odoo Partner</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#certified" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'شريك أودو معتمد' : 'Certified Odoo Partner'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#local" className="hover:text-primary transition-colors">Local Presence and Understanding</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#local" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'التواجد المحلي والفهم' : 'Local Presence and Understanding'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#customization" className="hover:text-primary transition-colors">Customization Capabilities</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#customization" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'قدرات التخصيص' : 'Customization Capabilities'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#support" className="hover:text-primary transition-colors">Support and Maintenance Services</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#support" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'خدمات الدعم والصيانة' : 'Support and Maintenance Services'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#references" className="hover:text-primary transition-colors">References and Client Testimonials</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#references" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'المراجع وشهادات العملاء' : 'References and Client Testimonials'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#management" className="hover:text-primary transition-colors">Project Management Approach</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#management" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'نهج إدارة المشاريع' : 'Project Management Approach'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#training" className="hover:text-primary transition-colors">Training Capabilities</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#training" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'قدرات التدريب' : 'Training Capabilities'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#cost" className="hover:text-primary transition-colors">Cost Transparency</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#cost" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'شفافية التكلفة' : 'Cost Transparency'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#conclusion" className="hover:text-primary transition-colors">Conclusion</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#conclusion" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'خاتمة' : 'Conclusion'}
+                      </a>
                     </li>
                   </ul>
                 </CardContent>
@@ -282,59 +329,99 @@ export default function OdooPartnerBlogPost() {
         
         {/* Blog Content */}
         <section className="py-8 bg-white">
-          <div className="container mx-auto px-4">
+          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
             <div className="max-w-4xl mx-auto">
-              <div className="prose prose-lg prose-teal max-w-none">
-                <h2 id="intro" className="scroll-mt-20 font-black text-[#000000]">Introduction</h2>
+              <div className={`prose prose-lg prose-teal max-w-none ${language === 'ar' ? 'text-right' : ''}`}>
+                <h2 id="intro" className="scroll-mt-20 font-black text-[#000000]">
+                  {language === 'ar' ? 'مقدمة' : 'Introduction'}
+                </h2>
                 <p>
-                  Choosing the right Odoo ERP implementation partner is a critical decision that can significantly impact the success of your digital transformation journey. For businesses in Saudi Arabia looking to implement Odoo, selecting a partner with the right expertise, local knowledge, and technical capabilities is essential.
+                  {language === 'ar'
+                    ? 'اختيار شريك تطبيق أودو ERP المناسب قرار بالغ الأهمية يمكن أن يؤثر بشكل كبير على نجاح رحلة التحول الرقمي. للشركات في المملكة العربية السعودية التي تتطلع إلى تطبيق أودو، اختيار شريك بالخبرة المناسبة والمعرفة المحلية والقدرات التقنية أمر أساسي.'
+                    : 'Choosing the right Odoo ERP implementation partner is a critical decision that can significantly impact the success of your digital transformation journey. For businesses in Saudi Arabia looking to implement Odoo, selecting a partner with the right expertise, local knowledge, and technical capabilities is essential.'
+                  }
                 </p>
                 <p>
-                  This guide will walk you through the key factors to consider when evaluating and selecting an Odoo partner in Saudi Arabia, helping you make an informed decision that aligns with your business needs and objectives.
+                  {language === 'ar'
+                    ? 'سيرشدك هذا الدليل عبر العوامل الرئيسية التي يجب مراعاتها عند تقييم واختيار شريك أودو في المملكة العربية السعودية، مما يساعدك على اتخاذ قرار مدروس يتماشى مع احتياجات وأهداف عملك.'
+                    : 'This guide will walk you through the key factors to consider when evaluating and selecting an Odoo partner in Saudi Arabia, helping you make an informed decision that aligns with your business needs and objectives.'
+                  }
                 </p>
                 
-                <h2 id="evaluation" className="scroll-mt-20 font-black text-[#000000] mt-8">Odoo Partner Evaluation</h2>
+                <h2 id="evaluation" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'تقييم شريك أودو' : 'Odoo Partner Evaluation'}
+                </h2>
                 <p>
-                  When evaluating potential Odoo partners in Saudi Arabia, it's important to consider several key factors to ensure you select a partner that can deliver a successful implementation. Look for a partner that demonstrates:
+                  {language === 'ar'
+                    ? 'عند تقييم شركاء أودو المحتملين في المملكة العربية السعودية، من المهم مراعاة عدة عوامل رئيسية لضمان اختيار شريك يمكنه تحقيق تطبيق ناجح. ابحث عن شريك يُظهر:'
+                    : "When evaluating potential Odoo partners in Saudi Arabia, it's important to consider several key factors to ensure you select a partner that can deliver a successful implementation. Look for a partner that demonstrates:"
+                  }
                 </p>
                 
                 {/* Partner Evaluation Checklist image */}
                 <div className="my-8 bg-gray-100 p-4 rounded-md text-center">
                   <img 
                     src="/odoo-partner-evaluation-checklist.png" 
-                    alt="Odoo Partner Evaluation Checklist" 
+                    alt={language === 'ar' ? 'قائمة تحقق تقييم شريك أودو' : 'Odoo Partner Evaluation Checklist'}
                     className="mx-auto max-w-full h-auto"
                   />
-                  <p className="text-sm text-gray-500 mt-2">Odoo Partner Evaluation Checklist</p>
+                  <p className="text-sm text-gray-500 mt-2">
+                    {language === 'ar' ? 'قائمة تحقق تقييم شريك أودو' : 'Odoo Partner Evaluation Checklist'}
+                  </p>
                 </div>
                 
-                <h2 id="expertise" className="scroll-mt-20 font-black text-[#000000] mt-8">Industry Expertise</h2>
+                <h2 id="expertise" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'خبرة الصناعة' : 'Industry Expertise'}
+                </h2>
                 <p>
-                  The best Odoo partners bring industry-specific knowledge and experience that can enhance your implementation. Look for partners who have:
+                  {language === 'ar'
+                    ? 'أفضل شركاء أودو يجلبون المعرفة والخبرة الخاصة بالصناعة التي يمكن أن تعزز تطبيقك. ابحث عن شركاء لديهم:'
+                    : 'The best Odoo partners bring industry-specific knowledge and experience that can enhance your implementation. Look for partners who have:'
+                  }
                 </p>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Previous experience in your industry:</strong> Partners who understand your industry's specific processes and challenges can provide more valuable insights and solutions.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'خبرة سابقة في صناعتك:' : 'Previous experience in your industry:'}
+                      </strong> {language === 'ar'
+                        ? 'الشركاء الذين يفهمون العمليات والتحديات الخاصة بصناعتك يمكنهم تقديم رؤى وحلول أكثر قيمة.'
+                        : "Partners who understand your industry's specific processes and challenges can provide more valuable insights and solutions."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Relevant case studies:</strong> Ask for examples of successful implementations in businesses similar to yours in size and industry.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'دراسات حالة ذات صلة:' : 'Relevant case studies:'}
+                      </strong> {language === 'ar'
+                        ? 'اطلب أمثلة على التطبيقات الناجحة في الشركات المشابهة لك في الحجم والصناعة.'
+                        : 'Ask for examples of successful implementations in businesses similar to yours in size and industry.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Knowledge of industry regulations:</strong> Especially important for industries with specific compliance requirements in Saudi Arabia.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'معرفة لوائح الصناعة:' : 'Knowledge of industry regulations:'}
+                      </strong> {language === 'ar'
+                        ? 'مهم بشكل خاص للصناعات ذات متطلبات الامتثال المحددة في المملكة العربية السعودية.'
+                        : 'Especially important for industries with specific compliance requirements in Saudi Arabia.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Industry-specific modules and customizations:</strong> Experience developing or implementing specialized solutions for your industry.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'وحدات وتخصيصات خاصة بالصناعة:' : 'Industry-specific modules and customizations:'}
+                      </strong> {language === 'ar'
+                        ? 'خبرة في تطوير أو تطبيق حلول متخصصة لصناعتك.'
+                        : 'Experience developing or implementing specialized solutions for your industry.'
+                      }
                     </div>
                   </li>
                 </ul>
