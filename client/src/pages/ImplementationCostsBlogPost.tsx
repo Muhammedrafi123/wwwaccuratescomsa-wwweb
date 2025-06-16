@@ -1143,23 +1143,31 @@ export default function ImplementationCostsBlogPost() {
                 </ul>
                 
                 <p className="mt-6">
-                  Implementing Odoo ERP represents a significant investment, but when properly planned and executed, it delivers substantial returns through improved efficiency, enhanced decision-making, and sustainable growth. By understanding the cost factors and working with an experienced partner like Accurate Management Systems, businesses can optimize their investment while maximizing the benefits of their digital transformation journey.
+                  {language === 'ar'
+                    ? "تطبيق أودو تخطيط موارد المؤسسات يمثل استثماراً كبيراً، لكن عندما يُخطط له وينفذ بشكل صحيح، يقدم عوائد كبيرة من خلال تحسين الكفاءة وتعزيز اتخاذ القرارات والنمو المستدام. بفهم عوامل التكلفة والعمل مع شريك ذو خبرة مثل أنظمة الإدارة الدقيقة، يمكن للشركات تحسين استثمارها بينما تحقق أقصى فوائد من رحلة التحول الرقمي."
+                    : "Implementing Odoo ERP represents a significant investment, but when properly planned and executed, it delivers substantial returns through improved efficiency, enhanced decision-making, and sustainable growth. By understanding the cost factors and working with an experienced partner like Accurate Management Systems, businesses can optimize their investment while maximizing the benefits of their digital transformation journey."
+                  }
                 </p>
                 
                 <div className="bg-gray-50 p-6 rounded-lg mt-10">
-                  <h3 className="font-black text-lg text-[#000000] mb-4">Ready to Start Your Odoo Implementation Journey?</h3>
+                  <h3 className={`font-black text-lg text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'هل أنت مستعد لبدء رحلة تطبيق أودو؟' : 'Ready to Start Your Odoo Implementation Journey?'}
+                  </h3>
                   <p className="mb-4">
-                    Contact our expert team today for a personalized consultation and detailed cost estimate tailored to your specific business requirements. We'll help you develop a budget-friendly implementation plan that delivers maximum value.
+                    {language === 'ar'
+                      ? "تواصل مع فريق الخبراء لدينا اليوم للحصول على استشارة شخصية وتقدير تكلفة مفصل مصمم خصيصاً لمتطلبات أعمالك المحددة. سنساعدك في وضع خطة تطبيق صديقة للميزانية تقدم أقصى قيمة."
+                      : "Contact our expert team today for a personalized consultation and detailed cost estimate tailored to your specific business requirements. We'll help you develop a budget-friendly implementation plan that delivers maximum value."
+                    }
                   </p>
-                  <div className="flex flex-wrap gap-3">
+                  <div className={`flex flex-wrap gap-3 ${language === 'ar' ? 'justify-end' : ''}`}>
                     <Link href="/contact">
                       <Button className="rounded-full">
-                        Get a Free Cost Estimate
+                        {language === 'ar' ? 'احصل على تقدير تكلفة مجاني' : 'Get a Free Cost Estimate'}
                       </Button>
                     </Link>
                     <Link href="/services/odoo-implementation">
                       <Button variant="outline" className="rounded-full">
-                        Learn More About Our Implementation Services
+                        {language === 'ar' ? 'تعرف على المزيد حول خدمات التطبيق لدينا' : 'Learn More About Our Implementation Services'}
                       </Button>
                     </Link>
                   </div>
@@ -1168,22 +1176,33 @@ export default function ImplementationCostsBlogPost() {
               
               {/* Related Articles */}
               <div className="mt-12 pt-8 border-t border-gray-200">
-                <h3 className="font-black text-2xl text-[#000000] mb-6">Related Articles</h3>
+                <h3 className={`font-black text-2xl text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مقالات ذات صلة' : 'Related Articles'}
+                </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
                     <CardContent className="p-6">
-                      <h4 className="font-black text-lg text-[#000000] mb-2">
+                      <h4 className={`font-black text-lg text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                         <Link href="/blog/odoo-implementation-steps-guide" className="hover:text-primary">
-                          Streamlined Odoo ERP Implementation: Your Complete Guide
+                          {language === 'ar' 
+                            ? 'تطبيق أودو تخطيط موارد المؤسسات المبسط: دليلك الشامل'
+                            : 'Streamlined Odoo ERP Implementation: Your Complete Guide'
+                          }
                         </Link>
                       </h4>
-                      <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        A comprehensive guide to implementing Odoo ERP in your organization, from preparation to go-live and beyond.
+                      <p className={`text-gray-600 text-sm mb-3 line-clamp-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar'
+                          ? 'دليل شامل لتطبيق أودو تخطيط موارد المؤسسات في مؤسستك، من التحضير إلى التشغيل وما بعده.'
+                          : 'A comprehensive guide to implementing Odoo ERP in your organization, from preparation to go-live and beyond.'
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">March 10, 2024</span>
-                        <Link href="/blog/odoo-implementation-steps-guide" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : 'justify-between'}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? '10 مارس 2024' : 'March 10, 2024'}
+                        </span>
+                        <Link href="/blog/odoo-implementation-steps-guide" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? 'اقرأ المزيد' : 'Read More'} 
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
@@ -1191,18 +1210,27 @@ export default function ImplementationCostsBlogPost() {
                   
                   <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
                     <CardContent className="p-6">
-                      <h4 className="font-black text-lg text-[#000000] mb-2">
+                      <h4 className={`font-black text-lg text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                         <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className="hover:text-primary">
-                          Benefits of Odoo ERP Implementation Services in Saudi Arabia
+                          {language === 'ar'
+                            ? 'فوائد خدمات تطبيق أودو تخطيط موارد المؤسسات في المملكة العربية السعودية'
+                            : 'Benefits of Odoo ERP Implementation Services in Saudi Arabia'
+                          }
                         </Link>
                       </h4>
-                      <p className="text-gray-600 text-sm mb-3 line-clamp-2">
-                        Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia.
+                      <p className={`text-gray-600 text-sm mb-3 line-clamp-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar'
+                          ? 'اكتشف كيف يمكن لتطبيق أودو تخطيط موارد المؤسسات تحسين الكفاءة وتبسيط العمليات ودفع النمو للشركات في المملكة العربية السعودية.'
+                          : 'Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia.'
+                        }
                       </p>
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs text-gray-500">November 15, 2023</span>
-                        <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                      <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : 'justify-between'}`}>
+                        <span className="text-xs text-gray-500">
+                          {language === 'ar' ? '15 نوفمبر 2023' : 'November 15, 2023'}
+                        </span>
+                        <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          {language === 'ar' ? 'اقرأ المزيد' : 'Read More'} 
+                          <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
                     </CardContent>
@@ -1215,20 +1243,28 @@ export default function ImplementationCostsBlogPost() {
         
         {/* Call to Action */}
         <section className="py-12 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
-          <div className="container mx-auto px-4 text-center max-w-3xl">
-            <h2 className="text-3xl font-black text-[#000000] mb-4">Get a Personalized Cost Estimate for Your Odoo Implementation</h2>
-            <p className="text-lg text-gray-700 mb-6">
-              Our team of Odoo experts will analyze your business requirements and provide a detailed cost breakdown tailored to your specific needs.
+          <div className={`container mx-auto px-4 max-w-3xl ${language === 'ar' ? 'text-center' : 'text-center'}`}>
+            <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
+              {language === 'ar' 
+                ? 'احصل على تقدير تكلفة شخصي لتطبيق أودو الخاص بك'
+                : 'Get a Personalized Cost Estimate for Your Odoo Implementation'
+              }
+            </h2>
+            <p className={`text-lg text-gray-700 mb-6 ${language === 'ar' ? 'text-center' : ''}`}>
+              {language === 'ar'
+                ? 'سيقوم فريق خبراء أودو لدينا بتحليل متطلبات أعمالك وتقديم تفصيل تكلفة مفصل مصمم خصيصاً لاحتياجاتك المحددة.'
+                : 'Our team of Odoo experts will analyze your business requirements and provide a detailed cost breakdown tailored to your specific needs.'
+              }
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link href="/contact">
                 <Button className="rounded-full" size="lg">
-                  Request a Free Consultation
+                  {language === 'ar' ? 'اطلب استشارة مجانية' : 'Request a Free Consultation'}
                 </Button>
               </Link>
               <Link href="/services/odoo-implementation">
                 <Button variant="outline" className="rounded-full" size="lg">
-                  Explore Our Implementation Services
+                  {language === 'ar' ? 'استكشف خدمات التطبيق لدينا' : 'Explore Our Implementation Services'}
                 </Button>
               </Link>
             </div>
