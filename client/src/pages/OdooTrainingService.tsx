@@ -1,9 +1,12 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
 import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
+import ServicePrograms from "@/components/services/ServicePrograms";
+import ServiceBenefits from "@/components/services/ServiceBenefits";
+import ServiceMethods from "@/components/services/ServiceMethods";
+import ServiceCurriculum from "@/components/services/ServiceCurriculum";
+import ServiceCTA from "@/components/services/ServiceCTA";
 import { 
   BookOpen,
   Users,
@@ -297,69 +300,18 @@ export default function OdooTrainingService() {
           </div>
         </section>
 
-        {/* Training Programs */}
-        <section className="py-20 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                {language === 'ar' ? 'برامج التدريب المتاحة' : 'Available Training Programs'}
-              </h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                {language === 'ar'
-                  ? 'نقدم مجموعة شاملة من برامج التدريب المصممة لتلبية احتياجات مختلف المستويات والأدوار في مؤسستك'
-                  : 'We offer a comprehensive range of training programs designed to meet different levels and roles in your organization'
-                }
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {trainingPrograms.map((program) => (
-                <Card key={program.id} className="h-full hover:shadow-lg transition-shadow">
-                  <CardHeader>
-                    <div className="flex items-start justify-between mb-4">
-                      <CardTitle className="text-xl font-bold">{program.title}</CardTitle>
-                      <Badge variant="secondary">{program.level}</Badge>
-                    </div>
-                    <CardDescription className="text-base">
-                      {program.description}
-                    </CardDescription>
-                  </CardHeader>
-                  <CardContent>
-                    <div className="grid grid-cols-2 gap-4 mb-6">
-                      <div className="flex items-center gap-2">
-                        <Clock className="h-4 w-4 text-primary" />
-                        <span className="text-sm text-gray-600">{program.duration}</span>
-                      </div>
-                      <div className="flex items-center gap-2">
-                        <Users className="h-4 w-4 text-primary" />
-                        <span className="text-sm text-gray-600">{program.participants}</span>
-                      </div>
-                    </div>
-                    <div className="mb-4">
-                      <p className="text-sm font-medium text-gray-700 mb-2">
-                        {language === 'ar' ? 'صيغة التدريب:' : 'Training Format:'}
-                      </p>
-                      <p className="text-sm text-gray-600">{program.format}</p>
-                    </div>
-                    <div>
-                      <p className="text-sm font-medium text-gray-700 mb-3">
-                        {language === 'ar' ? 'محتويات البرنامج:' : 'Program Content:'}
-                      </p>
-                      <ul className="space-y-2">
-                        {program.features.map((feature, index) => (
-                          <li key={index} className="flex items-start gap-2">
-                            <CheckCircle className="h-4 w-4 text-green-500 mt-0.5 flex-shrink-0" />
-                            <span className="text-sm text-gray-600">{feature}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          </div>
-        </section>
+        <ServicePrograms
+          title={{
+            en: 'Available Training Programs',
+            ar: 'برامج التدريب المتاحة'
+          }}
+          subtitle={{
+            en: 'We offer a comprehensive range of training programs designed to meet different levels and roles in your organization',
+            ar: 'نقدم مجموعة شاملة من برامج التدريب المصممة لتلبية احتياجات مختلف المستويات والأدوار في مؤسستك'
+          }}
+          programs={trainingPrograms}
+          backgroundColor="bg-gray-50"
+        />
 
         {/* Training Benefits */}
         <section className="py-20">
