@@ -29,7 +29,7 @@ export default function Header() {
     { label: t('nav.services'), href: `${language === 'ar' ? '/ar' : ''}/services` },
     { label: t('nav.solutions'), href: `${language === 'ar' ? '/ar' : ''}/solutions` },
     { label: t('nav.clients'), href: `${language === 'ar' ? '/ar' : ''}/clients` },
-    { label: t('nav.blog'), href: `${language === 'ar' ? '/ar' : ''}/blog` },
+    { label: language === 'ar' ? 'الموارد' : 'Resources', href: `${language === 'ar' ? '/ar' : ''}/resources` },
     { label: t('nav.contact'), href: `${language === 'ar' ? '/ar' : ''}/contact` }
   ];
 
@@ -176,7 +176,29 @@ export default function Header() {
                       </DropdownMenuContent>
                     </DropdownMenu>
                   );
-
+                } else if (item.href.includes('/resources')) {
+                  return (
+                    <DropdownMenu key={item.href}>
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                        isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
+                      }`}>
+                        {item.label}
+                        <ChevronDown className="ml-1 h-3 w-3" />
+                      </DropdownMenuTrigger>
+                      <DropdownMenuContent className={language === 'ar' ? 'text-right' : ''}>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/resources/training-videos`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "فيديوهات التدريب" : "Training Videos"}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/blog`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "المدونة" : "Blog"}
+                          </Link>
+                        </DropdownMenuItem>
+                      </DropdownMenuContent>
+                    </DropdownMenu>
+                  );
                 } else {
                   return (
                     <Link 
@@ -383,7 +405,38 @@ export default function Header() {
                         </div>
                       </div>
                     );
-
+                  } else if (item.href.includes('/resources')) {
+                    return (
+                      <div key={item.href} className="space-y-3">
+                        <Link
+                          href={item.href}
+                          className={`text-lg font-black transition-colors ${
+                            isActive(item.href)
+                              ? "text-primary"
+                              : "text-neutral-800 hover:text-primary"
+                          }`}
+                          onClick={() => setMobileMenuOpen(false)}
+                        >
+                          {item.label}
+                        </Link>
+                        <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                          <Link
+                            href="/resources/training-videos"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Training Videos
+                          </Link>
+                          <Link
+                            href="/blog"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Blog
+                          </Link>
+                        </div>
+                      </div>
+                    );
                   } else {
                     return (
                       <Link
