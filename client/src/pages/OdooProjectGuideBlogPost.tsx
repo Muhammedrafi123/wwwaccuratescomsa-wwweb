@@ -105,7 +105,7 @@ export default function OdooProjectGuideBlogPost() {
         }
         ogType="article"
       />
-      <main className="pb-8">
+      <main className="pb-8" dir={language === 'ar' ? 'rtl' : 'ltr'}>
         {/* Hero Section */}
         {/* Banner */}
         <section className="relative">
@@ -114,9 +114,13 @@ export default function OdooProjectGuideBlogPost() {
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
-              <Link href="/blog">
+              <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
                 <Button variant="secondary" className="mb-4 rounded-full" size="sm">
-                  <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
+                  {language === 'ar' ? (
+                    <>العودة إلى المدونة <ArrowRight className="h-4 w-4 ml-2" /></>
+                  ) : (
+                    <><ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog</>
+                  )}
                 </Button>
               </Link>
             </div>
@@ -127,34 +131,37 @@ export default function OdooProjectGuideBlogPost() {
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-5xl mx-auto">
-              <div className="flex flex-wrap items-center gap-3 mb-3">
+              <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
-                  Odoo Implementation
+                  {language === 'ar' ? "تطبيق أودو" : "Odoo Implementation"}
                 </span>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Calendar className="h-4 w-4 mr-1" />
-                  <span>April 12, 2024</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? "12 أبريل 2024" : "April 12, 2024"}</span>
                 </div>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Clock className="h-4 w-4 mr-1" />
-                  <span>8 min read</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? "8 دقائق قراءة" : "8 min read"}</span>
                 </div>
-                <div className="flex items-center ml-auto">
+                <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
                     <PopoverTrigger asChild>
                       <Button variant="outline" className="rounded-full" size="sm">
-                        <Share2 className="h-4 w-4 mr-2" /> Share
+                        <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                        {language === 'ar' ? "شارك" : "Share"}
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-2" side="bottom" align="end">
                       <div className="grid gap-2">
-                        <div className="flex items-center justify-between p-2">
-                          <h4 className="font-semibold text-sm">Share this article</h4>
+                        <div className={`flex items-center justify-between p-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          <h4 className="font-semibold text-sm">
+                            {language === 'ar' ? "شارك هذا المقال" : "Share this article"}
+                          </h4>
                           <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
                             <X className="h-4 w-4" />
                           </Button>
                         </div>
-                        <div className="flex gap-2 p-2">
+                        <div className={`flex gap-2 p-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                           <Button onClick={shareViaTwitter} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#1DA1F2] hover:bg-[#1DA1F2]/90 text-white">
                             <Twitter className="h-4 w-4" />
                           </Button>
@@ -170,15 +177,15 @@ export default function OdooProjectGuideBlogPost() {
                             </svg>
                           </Button>
                         </div>
-                        <div className="flex items-center rounded-md border p-2">
+                        <div className={`flex items-center rounded-md border p-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                           <input
-                            className="w-full flex-1 bg-transparent text-sm outline-none"
+                            className={`w-full flex-1 bg-transparent text-sm outline-none ${language === 'ar' ? 'text-right' : ''}`}
                             type="text"
                             value={currentUrl}
                             readOnly
                           />
                           <Button onClick={handleCopyLink} variant="ghost" size="icon" className="h-6 w-6">
-                            {copied ? <span className="text-xs text-green-600">Copied!</span> : <Copy className="h-3 w-3" />}
+                            {copied ? <span className="text-xs text-green-600">{language === 'ar' ? 'تم النسخ!' : 'Copied!'}</span> : <Copy className="h-3 w-3" />}
                           </Button>
                         </div>
                       </div>
@@ -187,23 +194,36 @@ export default function OdooProjectGuideBlogPost() {
                 </div>
               </div>
               
-              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
-                Odoo Project Example: A Step-by-Step Guide with Odoo 17
+              <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? "مثال على مشروع أودو: دليل خطوة بخطوة مع أودو 17"
+                  : "Odoo Project Example: A Step-by-Step Guide with Odoo 17"
+                }
               </h1>
               
-              <p className="text-xl text-gray-700 mb-6">
-                A practical walkthrough of implementing an Odoo 17 project, featuring a retail business case study and detailed implementation steps to help you understand Odoo's project management capabilities.
+              <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "جولة عملية لتنفيذ مشروع أودو 17، تتضمن دراسة حالة لأعمال البيع بالتجزئة وخطوات التنفيذ التفصيلية لمساعدتك على فهم قدرات إدارة المشاريع في أودو."
+                  : "A practical walkthrough of implementing an Odoo 17 project, featuring a retail business case study and detailed implementation steps to help you understand Odoo's project management capabilities."
+                }
               </p>
               
               {/* Author Info */}
-              <div className="flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg">
+              <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                 <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
                 <div>
-                  <h3 className="font-black text-lg">Mohammed Roshan</h3>
-                  <p className="text-gray-600 text-sm mb-1">Odoo Functional Consultant | Accurate Management Systems</p>
-                  <div className="flex items-center gap-3">
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? "محمد روشان" : "Mohammed Roshan"}
+                  </h3>
+                  <p className="text-gray-600 text-sm mb-1">
+                    {language === 'ar' 
+                      ? "استشاري أودو الوظيفي | أنظمة الإدارة الدقيقة" 
+                      : "Odoo Functional Consultant | Accurate Management Systems"
+                    }
+                  </p>
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <Linkedin className="w-4 h-4" />
                     </a>
@@ -232,58 +252,84 @@ export default function OdooProjectGuideBlogPost() {
                 </div>
               </div>
               
-              <div className="flex justify-start mb-4">
+              <div className={`flex mb-4 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-black">Certified</span>
+                  <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                    {language === 'ar' ? "معتمد" : "Certified"}
+                  </span>
                   <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-black">Silver Partner</span>
+                  <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
+                    {language === 'ar' ? "شريك فضي" : "Silver Partner"}
+                  </span>
                 </div>
               </div>
               
               {/* Table of Contents */}
               <Card className="mb-8">
                 <CardContent className="p-6">
-                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
-                  <ul className="space-y-2 text-gray-700">
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#introduction" className="hover:text-primary transition-colors">Introduction</a>
+                  <h3 className={`font-black text-lg mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "جدول المحتويات" : "Table of Contents"}
+                  </h3>
+                  <ul className={`space-y-2 text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#introduction" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "المقدمة" : "Introduction"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#understanding-odoo-projects" className="hover:text-primary transition-colors">Understanding Odoo Projects</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#understanding-odoo-projects" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "فهم مشاريع أودو" : "Understanding Odoo Projects"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#retail-example" className="hover:text-primary transition-colors">Odoo Project Example: A Retail Business Implementation</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#retail-example" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "مثال مشروع أودو: تنفيذ أعمال التجزئة" : "Odoo Project Example: A Retail Business Implementation"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#step1" className="hover:text-primary transition-colors">Step 1: Project Planning</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#step1" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "الخطوة 1: تخطيط المشروع" : "Step 1: Project Planning"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#step2" className="hover:text-primary transition-colors">Step 2: System Setup</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#step2" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "الخطوة 2: إعداد النظام" : "Step 2: System Setup"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#step3" className="hover:text-primary transition-colors">Step 3: Configuration & Customization</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#step3" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "الخطوة 3: التكوين والتخصيص" : "Step 3: Configuration & Customization"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#step4" className="hover:text-primary transition-colors">Step 4: Data Migration</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#step4" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "الخطوة 4: ترحيل البيانات" : "Step 4: Data Migration"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#odoo-project-management" className="hover:text-primary transition-colors">Odoo Project Management</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#odoo-project-management" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "إدارة مشاريع أودو" : "Odoo Project Management"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#benefits" className="hover:text-primary transition-colors">Benefits Achieved with Odoo 17</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#benefits" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "الفوائد المحققة مع أودو 17" : "Benefits Achieved with Odoo 17"}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#conclusion" className="hover:text-primary transition-colors">Conclusion</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#conclusion" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "الخلاصة" : "Conclusion"}
+                      </a>
                     </li>
                   </ul>
                 </CardContent>
@@ -296,205 +342,354 @@ export default function OdooProjectGuideBlogPost() {
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="prose prose-lg prose-teal max-w-none">
-                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">Introduction</h2>
+              <div className={`prose prose-lg prose-teal max-w-none ${language === 'ar' ? 'text-right' : ''}`}>
+                <h2 id="introduction" className={`scroll-mt-20 font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "المقدمة" : "Introduction"}
+                </h2>
                 <p>
-                  Odoo 17, the latest version of the popular open-source ERP platform, introduces powerful features and enhancements that make project implementation more efficient and effective than ever before. Whether you're planning to implement Odoo for the first time or upgrading from a previous version, understanding the practical steps involved in an Odoo project is essential for success.
+                  {language === 'ar'
+                    ? "يقدم أودو 17، الإصدار الأحدث من منصة تخطيط موارد المؤسسات مفتوحة المصدر الشهيرة، ميزات وتحسينات قوية تجعل تنفيذ المشروع أكثر كفاءة وفعالية من أي وقت مضى. سواء كنت تخطط لتنفيذ أودو لأول مرة أو الترقية من إصدار سابق، فإن فهم الخطوات العملية المتضمنة في مشروع أودو أمر أساسي للنجاح."
+                    : "Odoo 17, the latest version of the popular open-source ERP platform, introduces powerful features and enhancements that make project implementation more efficient and effective than ever before. Whether you're planning to implement Odoo for the first time or upgrading from a previous version, understanding the practical steps involved in an Odoo project is essential for success."
+                  }
                 </p>
                 <p>
-                  This comprehensive guide will walk you through a real-world Odoo implementation project using version 17, focusing on a retail business scenario. We'll explore the key phases of the project lifecycle, demonstrate how to utilize Odoo's project management capabilities, and highlight the benefits achieved through successful implementation.
+                  {language === 'ar'
+                    ? "سيأخذك هذا الدليل الشامل عبر مشروع تنفيذ أودو حقيقي باستخدام الإصدار 17، مع التركيز على سيناريو أعمال التجزئة. سنستكشف المراحل الرئيسية لدورة حياة المشروع، ونوضح كيفية استخدام قدرات إدارة المشاريع في أودو، ونسلط الضوء على الفوائد المحققة من خلال التنفيذ الناجح."
+                    : "This comprehensive guide will walk you through a real-world Odoo implementation project using version 17, focusing on a retail business scenario. We'll explore the key phases of the project lifecycle, demonstrate how to utilize Odoo's project management capabilities, and highlight the benefits achieved through successful implementation."
+                  }
                 </p>
                 <p>
-                  By the end of this guide, you'll have a clear understanding of how to approach an Odoo 17 implementation project, the critical steps involved, and the potential business improvements you can expect to achieve.
+                  {language === 'ar'
+                    ? "بنهاية هذا الدليل، ستكون لديك فهم واضح لكيفية التعامل مع مشروع تنفيذ أودو 17، والخطوات الحاسمة المتضمنة، والتحسينات التجارية المحتملة التي يمكنك توقع تحقيقها."
+                    : "By the end of this guide, you'll have a clear understanding of how to approach an Odoo 17 implementation project, the critical steps involved, and the potential business improvements you can expect to achieve."
+                  }
                 </p>
                 
-                <h2 id="understanding-odoo-projects" className="scroll-mt-20 font-black text-[#000000] mt-8">Understanding Odoo Projects</h2>
+                <h2 id="understanding-odoo-projects" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "فهم مشاريع أودو" : "Understanding Odoo Projects"}
+                </h2>
                 <p>
-                  Before diving into our example implementation, let's clarify what constitutes an Odoo project and the key components involved:
+                  {language === 'ar'
+                    ? "قبل الغوص في مثال التنفيذ الخاص بنا، دعنا نوضح ما يشكل مشروع أودو والمكونات الرئيسية المتضمنة:"
+                    : "Before diving into our example implementation, let's clarify what constitutes an Odoo project and the key components involved:"
+                  }
                 </p>
                 
                 {/* Project Components Image */}
                 <div className="my-8 bg-gray-50 p-6 rounded-lg">
-                  <h3 className="font-bold text-center text-[#000000] mb-4">Key Components of Odoo Projects</h3>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  <h3 className={`font-bold text-center text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "المكونات الرئيسية لمشاريع أودو" : "Key Components of Odoo Projects"}
+                  </h3>
+                  <div className={`grid grid-cols-1 md:grid-cols-3 gap-6 ${language === 'ar' ? 'text-right' : ''}`}>
                     <div className="flex flex-col items-center text-center">
                       <div className="p-4 bg-primary/10 rounded-full mb-3">
                         <Settings className="h-8 w-8 text-primary" />
                       </div>
-                      <h4 className="font-semibold text-lg">Requirements Analysis</h4>
+                      <h4 className="font-semibold text-lg">
+                        {language === 'ar' ? "تحليل المتطلبات" : "Requirements Analysis"}
+                      </h4>
                       <p className="text-sm text-gray-600">
-                        Identifying business needs, processes, and defining project scope and objectives
+                        {language === 'ar'
+                          ? "تحديد احتياجات الأعمال والعمليات وتعريف نطاق المشروع والأهداف"
+                          : "Identifying business needs, processes, and defining project scope and objectives"
+                        }
                       </p>
                     </div>
                     <div className="flex flex-col items-center text-center">
                       <div className="p-4 bg-primary/10 rounded-full mb-3">
                         <ListChecks className="h-8 w-8 text-primary" />
                       </div>
-                      <h4 className="font-semibold text-lg">Project Planning</h4>
+                      <h4 className="font-semibold text-lg">
+                        {language === 'ar' ? "تخطيط المشروع" : "Project Planning"}
+                      </h4>
                       <p className="text-sm text-gray-600">
-                        Creating timelines, allocating resources, and establishing deliverables and milestones
+                        {language === 'ar'
+                          ? "إنشاء الجداول الزمنية وتخصيص الموارد وتحديد المخرجات والمعالم"
+                          : "Creating timelines, allocating resources, and establishing deliverables and milestones"
+                        }
                       </p>
                     </div>
                     <div className="flex flex-col items-center text-center">
                       <div className="p-4 bg-primary/10 rounded-full mb-3">
                         <BarChart2 className="h-8 w-8 text-primary" />
                       </div>
-                      <h4 className="font-semibold text-lg">Implementation</h4>
+                      <h4 className="font-semibold text-lg">
+                        {language === 'ar' ? "التنفيذ" : "Implementation"}
+                      </h4>
                       <p className="text-sm text-gray-600">
-                        System configuration, customization, data migration, testing, and deployment
+                        {language === 'ar'
+                          ? "تكوين النظام والتخصيص وترحيل البيانات والاختبار والنشر"
+                          : "System configuration, customization, data migration, testing, and deployment"
+                        }
                       </p>
                     </div>
                   </div>
                 </div>
                 
                 <p>
-                  Odoo projects typically involve several phases, including requirements gathering, system setup, configuration, customization, data migration, testing, user training, and go-live support. The specific approach may vary based on the implementation methodology chosen (such as agile, waterfall, or hybrid), but the core components remain consistent.
+                  {language === 'ar'
+                    ? "عادة ما تتضمن مشاريع أودو عدة مراحل، بما في ذلك جمع المتطلبات وإعداد النظام والتكوين والتخصيص وترحيل البيانات والاختبار وتدريب المستخدمين ودعم البدء المباشر. قد يختلف النهج المحدد بناءً على منهجية التنفيذ المختارة (مثل الرشيق أو الشلال أو المختلط)، ولكن المكونات الأساسية تبقى متسقة."
+                    : "Odoo projects typically involve several phases, including requirements gathering, system setup, configuration, customization, data migration, testing, user training, and go-live support. The specific approach may vary based on the implementation methodology chosen (such as agile, waterfall, or hybrid), but the core components remain consistent."
+                  }
                 </p>
                 <p>
-                  In Odoo 17, the project management capabilities have been enhanced to provide better visibility, tracking, and collaboration throughout the implementation process. These improvements enable teams to manage dependencies, track progress, and address issues more effectively.
+                  {language === 'ar'
+                    ? "في أودو 17، تم تحسين قدرات إدارة المشاريع لتوفير رؤية وتتبع وتعاون أفضل طوال عملية التنفيذ. تمكن هذه التحسينات الفرق من إدارة التبعيات وتتبع التقدم ومعالجة المشاكل بشكل أكثر فعالية."
+                    : "In Odoo 17, the project management capabilities have been enhanced to provide better visibility, tracking, and collaboration throughout the implementation process. These improvements enable teams to manage dependencies, track progress, and address issues more effectively."
+                  }
                 </p>
                 
-                <h2 id="retail-example" className="scroll-mt-20 font-black text-[#000000] mt-8">Odoo Project Example: A Retail Business Implementation</h2>
+                <h2 id="retail-example" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "مثال مشروع أودو: تنفيذ أعمال التجزئة" : "Odoo Project Example: A Retail Business Implementation"}
+                </h2>
                 <p>
-                  For our case study, we'll focus on implementing Odoo 17 for a mid-sized retail business with the following characteristics:
+                  {language === 'ar'
+                    ? "لدراسة الحالة الخاصة بنا، سنركز على تنفيذ أودو 17 لأعمال التجزئة متوسطة الحجم مع الخصائص التالية:"
+                    : "For our case study, we'll focus on implementing Odoo 17 for a mid-sized retail business with the following characteristics:"
+                  }
                 </p>
                 
-                <div className="bg-gray-50 p-6 rounded-lg my-6">
-                  <h3 className="font-bold text-[#000000]">Project Overview:</h3>
+                <div className={`bg-gray-50 p-6 rounded-lg my-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-bold text-[#000000]">
+                    {language === 'ar' ? "نظرة عامة على المشروع:" : "Project Overview:"}
+                  </h3>
                   <ul className="space-y-2 mt-3">
-                    <li className="flex items-start">
-                      <ShoppingBag className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ShoppingBag className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Business Type:</strong> Multi-location retail operation with both physical stores and e-commerce presence
+                        <strong className="text-black">
+                          {language === 'ar' ? "نوع الأعمال:" : "Business Type:"}
+                        </strong>{" "}
+                        {language === 'ar'
+                          ? "عملية تجزئة متعددة المواقع مع وجود متاجر فعلية ووجود تجارة إلكترونية"
+                          : "Multi-location retail operation with both physical stores and e-commerce presence"
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <ShoppingBag className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ShoppingBag className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Company Size:</strong> 50-100 employees across stores, warehouses, and central office
+                        <strong className="text-black">
+                          {language === 'ar' ? "حجم الشركة:" : "Company Size:"}
+                        </strong>{" "}
+                        {language === 'ar'
+                          ? "50-100 موظف عبر المتاجر والمستودعات والمكتب المركزي"
+                          : "50-100 employees across stores, warehouses, and central office"
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <ShoppingBag className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ShoppingBag className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Project Scope:</strong> Implementation of Inventory, Sales, POS, E-commerce, Accounting, and CRM modules
+                        <strong className="text-black">
+                          {language === 'ar' ? "نطاق المشروع:" : "Project Scope:"}
+                        </strong>{" "}
+                        {language === 'ar'
+                          ? "تنفيذ وحدات المخزون والمبيعات ونقاط البيع والتجارة الإلكترونية والمحاسبة وإدارة علاقات العملاء"
+                          : "Implementation of Inventory, Sales, POS, E-commerce, Accounting, and CRM modules"
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <ShoppingBag className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ShoppingBag className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Timeline:</strong> 4-month implementation with phased go-live for different modules
+                        <strong className="text-black">
+                          {language === 'ar' ? "الجدول الزمني:" : "Timeline:"}
+                        </strong>{" "}
+                        {language === 'ar'
+                          ? "تنفيذ لمدة 4 أشهر مع بدء تشغيل متدرج لوحدات مختلفة"
+                          : "4-month implementation with phased go-live for different modules"
+                        }
                       </div>
                     </li>
-                    <li className="flex items-start">
-                      <ShoppingBag className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ShoppingBag className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <div>
-                        <strong className="text-black">Key Challenges:</strong> Data migration from legacy systems, complex inventory management, multi-store operations, and staff training
+                        <strong className="text-black">
+                          {language === 'ar' ? "التحديات الرئيسية:" : "Key Challenges:"}
+                        </strong>{" "}
+                        {language === 'ar'
+                          ? "ترحيل البيانات من الأنظمة القديمة وإدارة المخزون المعقدة وعمليات متعددة المتاجر وتدريب الموظفين"
+                          : "Data migration from legacy systems, complex inventory management, multi-store operations, and staff training"
+                        }
                       </div>
                     </li>
                   </ul>
                 </div>
                 
                 <p>
-                  Now, let's break down the implementation process into step-by-step phases:
+                  {language === 'ar'
+                    ? "الآن، دعنا نقسم عملية التنفيذ إلى مراحل خطوة بخطوة:"
+                    : "Now, let's break down the implementation process into step-by-step phases:"
+                  }
                 </p>
                 
-                <h2 id="step1" className="scroll-mt-20 font-black text-[#000000] mt-8">Step 1: Project Planning</h2>
+                <h2 id="step1" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الخطوة 1: تخطيط المشروع" : "Step 1: Project Planning"}
+                </h2>
                 <p>
-                  The first phase of our Odoo 17 implementation focuses on comprehensive planning to ensure project success:
+                  {language === 'ar'
+                    ? "تركز المرحلة الأولى من تنفيذ أودو 17 على التخطيط الشامل لضمان نجاح المشروع:"
+                    : "The first phase of our Odoo 17 implementation focuses on comprehensive planning to ensure project success:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Requirements Gathering and Analysis</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "جمع وتحليل المتطلبات" : "Requirements Gathering and Analysis"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Business Process Documentation:</strong> Documented current workflows in sales, inventory management, purchasing, accounting, and customer service.
+                      <strong className="text-black">
+                        {language === 'ar' ? "توثيق العمليات التجارية:" : "Business Process Documentation:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "توثيق سير العمل الحالي في المبيعات وإدارة المخزون والمشتريات والمحاسبة وخدمة العملاء."
+                        : "Documented current workflows in sales, inventory management, purchasing, accounting, and customer service."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Gap Analysis:</strong> Identified gaps between current processes and Odoo's standard functionality, determining where customization would be needed.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تحليل الفجوات:" : "Gap Analysis:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تحديد الفجوات بين العمليات الحالية ووظائف أودو القياسية، وتحديد المجالات التي تحتاج إلى تخصيص."
+                        : "Identified gaps between current processes and Odoo's standard functionality, determining where customization would be needed."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Module Selection:</strong> Selected Odoo 17 Enterprise with the following modules:
-                      <ul className="ml-6 mt-2 space-y-1">
-                        <li>• Inventory Management</li>
-                        <li>• Sales</li>
-                        <li>• Point of Sale (POS)</li>
-                        <li>• E-commerce</li>
-                        <li>• Accounting</li>
-                        <li>• CRM</li>
-                        <li>• Purchase</li>
-                        <li>• Reporting & Analytics</li>
+                      <strong className="text-black">
+                        {language === 'ar' ? "اختيار الوحدات:" : "Module Selection:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "اختيار أودو 17 Enterprise مع الوحدات التالية:"
+                        : "Selected Odoo 17 Enterprise with the following modules:"
+                      }
+                      <ul className={`mt-2 space-y-1 ${language === 'ar' ? 'mr-6' : 'ml-6'}`}>
+                        <li>• {language === 'ar' ? "إدارة المخزون" : "Inventory Management"}</li>
+                        <li>• {language === 'ar' ? "المبيعات" : "Sales"}</li>
+                        <li>• {language === 'ar' ? "نقطة البيع" : "Point of Sale (POS)"}</li>
+                        <li>• {language === 'ar' ? "التجارة الإلكترونية" : "E-commerce"}</li>
+                        <li>• {language === 'ar' ? "المحاسبة" : "Accounting"}</li>
+                        <li>• {language === 'ar' ? "إدارة علاقات العملاء" : "CRM"}</li>
+                        <li>• {language === 'ar' ? "المشتريات" : "Purchase"}</li>
+                        <li>• {language === 'ar' ? "التقارير والتحليلات" : "Reporting & Analytics"}</li>
                       </ul>
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Project Team and Governance</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "فريق المشروع والحوكمة" : "Project Team and Governance"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Team Formation:</strong> Established a cross-functional implementation team consisting of:
-                      <ul className="ml-6 mt-2 space-y-1">
-                        <li>• Project Manager (Odoo Certified)</li>
-                        <li>• Business Analyst</li>
-                        <li>• Technical Consultant (Developer)</li>
-                        <li>• Department Representatives (Sales, Finance, Operations)</li>
-                        <li>• End User Representatives</li>
+                      <strong className="text-black">
+                        {language === 'ar' ? "تشكيل الفريق:" : "Team Formation:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تأسيس فريق تنفيذ متعدد الوظائف يتكون من:"
+                        : "Established a cross-functional implementation team consisting of:"
+                      }
+                      <ul className={`mt-2 space-y-1 ${language === 'ar' ? 'mr-6' : 'ml-6'}`}>
+                        <li>• {language === 'ar' ? "مدير المشروع (معتمد أودو)" : "Project Manager (Odoo Certified)"}</li>
+                        <li>• {language === 'ar' ? "محلل أعمال" : "Business Analyst"}</li>
+                        <li>• {language === 'ar' ? "استشاري تقني (مطور)" : "Technical Consultant (Developer)"}</li>
+                        <li>• {language === 'ar' ? "ممثلو الأقسام (المبيعات، المالية، العمليات)" : "Department Representatives (Sales, Finance, Operations)"}</li>
+                        <li>• {language === 'ar' ? "ممثلو المستخدمين النهائيين" : "End User Representatives"}</li>
                       </ul>
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Governance Structure:</strong> Created a project steering committee with key stakeholders to oversee the implementation, approve changes, and resolve issues.
+                      <strong className="text-black">
+                        {language === 'ar' ? "هيكل الحوكمة:" : "Governance Structure:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إنشاء لجنة توجيهية للمشروع مع أصحاب المصلحة الرئيسيين للإشراف على التنفيذ واعتماد التغييرات وحل المشاكل."
+                        : "Created a project steering committee with key stakeholders to oversee the implementation, approve changes, and resolve issues."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Communication Plan:</strong> Established regular status meetings, reporting templates, and communication channels for the project team and stakeholders.
+                      <strong className="text-black">
+                        {language === 'ar' ? "خطة التواصل:" : "Communication Plan:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تأسيس اجتماعات حالة منتظمة وقوالب تقارير وقنوات تواصل لفريق المشروع وأصحاب المصلحة."
+                        : "Established regular status meetings, reporting templates, and communication channels for the project team and stakeholders."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">Implementation Approach</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "نهج التنفيذ" : "Implementation Approach"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Phased Approach:</strong> Decided on a phased implementation approach with the following sequence:
-                      <ol className="ml-6 mt-2 space-y-1 list-decimal">
-                        <li>Inventory, Purchase, Sales (Phase 1)</li>
-                        <li>Accounting and CRM (Phase 2)</li>
-                        <li>POS and E-commerce (Phase 3)</li>
+                      <strong className="text-black">
+                        {language === 'ar' ? "النهج المتدرج:" : "Phased Approach:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "قرار باتباع نهج تنفيذ متدرج بالتسلسل التالي:"
+                        : "Decided on a phased implementation approach with the following sequence:"
+                      }
+                      <ol className={`mt-2 space-y-1 list-decimal ${language === 'ar' ? 'mr-6' : 'ml-6'}`}>
+                        <li>{language === 'ar' ? "المخزون، المشتريات، المبيعات (المرحلة 1)" : "Inventory, Purchase, Sales (Phase 1)"}</li>
+                        <li>{language === 'ar' ? "المحاسبة وإدارة علاقات العملاء (المرحلة 2)" : "Accounting and CRM (Phase 2)"}</li>
+                        <li>{language === 'ar' ? "نقطة البيع والتجارة الإلكترونية (المرحلة 3)" : "POS and E-commerce (Phase 3)"}</li>
                       </ol>
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Deployment Strategy:</strong> Opted for Odoo.sh cloud deployment for ease of management, scalability, and reduced IT infrastructure requirements.
+                      <strong className="text-black">
+                        {language === 'ar' ? "استراتيجية النشر:" : "Deployment Strategy:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "اختيار نشر أودو السحابي للسهولة في الإدارة وقابلية التوسع وتقليل متطلبات البنية التحتية لتكنولوجيا المعلومات."
+                        : "Opted for Odoo.sh cloud deployment for ease of management, scalability, and reduced IT infrastructure requirements."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Timeline Development:</strong> Created a detailed project timeline with milestones, dependencies, and resource allocations using Odoo's Project Management module.
+                      <strong className="text-black">
+                        {language === 'ar' ? "تطوير الجدول الزمني:" : "Timeline Development:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "إنشاء جدول زمني مفصل للمشروع مع المعالم والتبعيات وتخصيص الموارد باستخدام وحدة إدارة المشاريع في أودو."
+                        : "Created a detailed project timeline with milestones, dependencies, and resource allocations using Odoo's Project Management module."
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="step2" className="scroll-mt-20 font-black text-[#000000] mt-8">Step 2: System Setup</h2>
+                <h2 id="step2" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الخطوة 2: إعداد النظام" : "Step 2: System Setup"}
+                </h2>
                 <p>
-                  With planning complete, we proceeded to set up the Odoo 17 environment and baseline configuration:
+                  {language === 'ar'
+                    ? "مع اكتمال التخطيط، شرعنا في إعداد بيئة أودو 17 والتكوين الأساسي:"
+                    : "With planning complete, we proceeded to set up the Odoo 17 environment and baseline configuration:"
+                  }
                 </p>
                 
                 <h3 className="font-bold text-[#000000] mt-4">Infrastructure Setup</h3>
@@ -823,35 +1018,62 @@ export default function OdooProjectGuideBlogPost() {
                   </li>
                 </ul>
                 
-                <h2 id="benefits" className="scroll-mt-20 font-black text-[#000000] mt-8">Benefits Achieved with Odoo 17</h2>
+                <h2 id="benefits" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الفوائد المحققة مع أودو 17" : "Benefits Achieved with Odoo 17"}
+                </h2>
                 <p>
-                  Following the successful implementation, our retail client experienced significant improvements across multiple business areas:
+                  {language === 'ar'
+                    ? "بعد التنفيذ الناجح، شهد عميل التجزئة لدينا تحسينات كبيرة عبر مجالات أعمال متعددة:"
+                    : "Following the successful implementation, our retail client experienced significant improvements across multiple business areas:"
+                  }
                 </p>
                 
                 {/* Benefits Flowchart */}
                 <div className="my-8 text-center">
                   <OdooBenefitsFlowchart className="mx-auto max-w-full h-auto" />
-                  <p className="text-sm text-gray-500 mt-2">Benefits Achieved with Odoo 17 Implementation</p>
+                  <p className="text-sm text-gray-500 mt-2">
+                    {language === 'ar' ? "الفوائد المحققة مع تنفيذ أودو 17" : "Benefits Achieved with Odoo 17 Implementation"}
+                  </p>
                 </div>
                 
-                <h3 className="font-bold text-[#000000]">Operational Improvements</h3>
-                <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "التحسينات التشغيلية" : "Operational Improvements"}
+                </h3>
+                <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Inventory Accuracy:</strong> Improved from 82% to 97% through real-time tracking and automated inventory management.
+                      <strong className="text-black">
+                        {language === 'ar' ? "دقة المخزون:" : "Inventory Accuracy:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "تحسن من 82% إلى 97% من خلال التتبع في الوقت الفعلي وإدارة المخزون الآلية."
+                        : "Improved from 82% to 97% through real-time tracking and automated inventory management."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Order Processing Time:</strong> Reduced by 65% with streamlined workflows and automated approvals.
+                      <strong className="text-black">
+                        {language === 'ar' ? "وقت معالجة الطلبات:" : "Order Processing Time:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "انخفض بنسبة 65% مع سير العمل المبسط والموافقات الآلية."
+                        : "Reduced by 65% with streamlined workflows and automated approvals."
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <CheckCircle2 className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckCircle2 className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Reporting Efficiency:</strong> Financial and operational reporting time decreased from days to minutes with real-time dashboards.
+                      <strong className="text-black">
+                        {language === 'ar' ? "كفاءة التقارير:" : "Reporting Efficiency:"}
+                      </strong>{" "}
+                      {language === 'ar'
+                        ? "انخفض وقت التقارير المالية والتشغيلية من أيام إلى دقائق مع لوحات المعلومات في الوقت الفعلي."
+                        : "Financial and operational reporting time decreased from days to minutes with real-time dashboards."
+                      }
                     </div>
                   </li>
                 </ul>
