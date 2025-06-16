@@ -337,76 +337,136 @@ export default function ImplementationStepsBlogPost() {
                   }
                 </p>
                 
-                <h3 id="preparation" className="scroll-mt-20 font-bold text-[#000000] mt-8">1. Pre-Implementation Preparation</h3>
+                <h3 id="preparation" className={`scroll-mt-20 font-bold text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '1. التحضير قبل التطبيق' : '1. Pre-Implementation Preparation'}
+                </h3>
                 <p>
-                  Before diving into the technical aspects of Odoo implementation, thorough preparation is essential to set your project up for success:
+                  {language === 'ar'
+                    ? "قبل الغوص في الجوانب التقنية لتطبيق أودو، التحضير الشامل ضروري لإعداد مشروعك للنجاح:"
+                    : "Before diving into the technical aspects of Odoo implementation, thorough preparation is essential to set your project up for success:"
+                  }
                 </p>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Business Process Documentation:</strong> Document your current business processes, workflows, and pain points to identify areas that need improvement. This documentation serves as a baseline for configuring Odoo.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'توثيق العمليات التجارية:' : 'Business Process Documentation:'}
+                      </strong> {language === 'ar'
+                        ? 'وثق عمليات أعمالك الحالية وتدفقات العمل ونقاط الألم لتحديد المجالات التي تحتاج تحسين. هذا التوثيق يعمل كخط أساس لتكوين أودو.'
+                        : 'Document your current business processes, workflows, and pain points to identify areas that need improvement. This documentation serves as a baseline for configuring Odoo.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Project Team Formation:</strong> Assemble a cross-functional implementation team with representatives from key departments. Assign clear roles and responsibilities, including project managers, functional leads, and technical resources.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تشكيل فريق المشروع:' : 'Project Team Formation:'}
+                      </strong> {language === 'ar'
+                        ? 'اجمع فريق تطبيق متعدد الوظائف مع ممثلين من الأقسام الرئيسية. عيّن أدواراً ومسؤوليات واضحة، بما في ذلك مديري المشاريع والقادة الوظيفيين والموارد التقنية.'
+                        : 'Assemble a cross-functional implementation team with representatives from key departments. Assign clear roles and responsibilities, including project managers, functional leads, and technical resources.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Project Scope Definition:</strong> Clearly define the scope of your Odoo implementation, including which modules you'll implement, customizations needed, and integration requirements. Set realistic project boundaries to avoid scope creep.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تحديد نطاق المشروع:' : 'Project Scope Definition:'}
+                      </strong> {language === 'ar'
+                        ? 'حدد بوضوح نطاق تطبيق أودو، بما في ذلك الوحدات التي ستطبقها والتخصيصات المطلوبة ومتطلبات التكامل. ضع حدود مشروع واقعية لتجنب زحف النطاق.'
+                        : 'Clearly define the scope of your Odoo implementation, including which modules you\'ll implement, customizations needed, and integration requirements. Set realistic project boundaries to avoid scope creep.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Resource Allocation:</strong> Identify and allocate the necessary resources, including budget, personnel, and time. Ensure that team members have sufficient bandwidth to contribute to the implementation alongside their regular duties.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تخصيص الموارد:' : 'Resource Allocation:'}
+                      </strong> {language === 'ar'
+                        ? 'حدد وخصص الموارد الضرورية، بما في ذلك الميزانية والموظفين والوقت. تأكد من أن أعضاء الفريق لديهم قدرة كافية للمساهمة في التطبيق إلى جانب واجباتهم العادية.'
+                        : 'Identify and allocate the necessary resources, including budget, personnel, and time. Ensure that team members have sufficient bandwidth to contribute to the implementation alongside their regular duties.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Stakeholder Buy-in:</strong> Secure commitment from key stakeholders, including executive sponsors, department heads, and end users. Clear communication about the project's benefits, timeline, and expected changes is critical.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'موافقة أصحاب المصلحة:' : 'Stakeholder Buy-in:'}
+                      </strong> {language === 'ar'
+                        ? 'احصل على التزام من أصحاب المصلحة الرئيسيين، بما في ذلك الرعاة التنفيذيين ورؤساء الأقسام والمستخدمين النهائيين. التواصل الواضح حول فوائد المشروع والجدول الزمني والتغييرات المتوقعة أمر بالغ الأهمية.'
+                        : 'Secure commitment from key stakeholders, including executive sponsors, department heads, and end users. Clear communication about the project\'s benefits, timeline, and expected changes is critical.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 id="gap-analysis" className="scroll-mt-20 font-bold text-[#000000] mt-8">2. GAP Analysis</h3>
+                <h3 id="gap-analysis" className={`scroll-mt-20 font-bold text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '2. تحليل الفجوة' : '2. GAP Analysis'}
+                </h3>
                 <p>
-                  GAP analysis is a critical step that helps identify the differences between your current business processes and Odoo's standard functionality:
+                  {language === 'ar'
+                    ? "تحليل الفجوة خطوة حاسمة تساعد في تحديد الاختلافات بين عمليات أعمالك الحالية ووظائف أودو القياسية:"
+                    : "GAP analysis is a critical step that helps identify the differences between your current business processes and Odoo's standard functionality:"
+                  }
                 </p>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">As-Is Process Analysis:</strong> Document your current "as-is" business processes in detail, identifying strengths and weaknesses. This provides a clear picture of your existing operations.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تحليل العمليات الحالية:' : 'As-Is Process Analysis:'}
+                      </strong> {language === 'ar'
+                        ? 'وثق عمليات أعمالك "الحالية" بالتفصيل، محدداً نقاط القوة والضعف. هذا يوفر صورة واضحة لعملياتك الموجودة.'
+                        : 'Document your current "as-is" business processes in detail, identifying strengths and weaknesses. This provides a clear picture of your existing operations.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">To-Be Process Design:</strong> Define your desired "to-be" processes, focusing on improvements and optimizations that align with Odoo's capabilities. This helps in visualizing the future state of your operations.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تصميم العمليات المرغوبة:' : 'To-Be Process Design:'}
+                      </strong> {language === 'ar'
+                        ? 'حدد عملياتك "المرغوبة" المطلوبة، مركزاً على التحسينات والتحسينات التي تتماشى مع إمكانيات أودو. هذا يساعد في تصور الحالة المستقبلية لعملياتك.'
+                        : 'Define your desired "to-be" processes, focusing on improvements and optimizations that align with Odoo\'s capabilities. This helps in visualizing the future state of your operations.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Gap Identification:</strong> Identify gaps between your current processes and Odoo's standard functionality. Determine which gaps can be addressed through configuration, which require customization, and which may need process adaptation.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تحديد الفجوات:' : 'Gap Identification:'}
+                      </strong> {language === 'ar'
+                        ? 'حدد الفجوات بين عملياتك الحالية ووظائف أودو القياسية. حدد أي الفجوات يمكن معالجتها من خلال التكوين، وأيها تتطلب تخصيص، وأيها قد تحتاج تكيف العمليات.'
+                        : 'Identify gaps between your current processes and Odoo\'s standard functionality. Determine which gaps can be addressed through configuration, which require customization, and which may need process adaptation.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Solution Design:</strong> Develop solutions for each identified gap, considering factors like cost, time, complexity, and impact on future upgrades. Prioritize customizations based on business value.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تصميم الحلول:' : 'Solution Design:'}
+                      </strong> {language === 'ar'
+                        ? 'طور حلول لكل فجوة محددة، مراعياً عوامل مثل التكلفة والوقت والتعقيد والتأثير على الترقيات المستقبلية. رتب أولويات التخصيصات بناءً على القيمة التجارية.'
+                        : 'Develop solutions for each identified gap, considering factors like cost, time, complexity, and impact on future upgrades. Prioritize customizations based on business value.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">GAP Analysis Document:</strong> Create a comprehensive GAP analysis document that serves as a reference throughout the implementation process. This document should be reviewed and approved by key stakeholders.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'وثيقة تحليل الفجوة:' : 'GAP Analysis Document:'}
+                      </strong> {language === 'ar'
+                        ? 'أنشئ وثيقة تحليل فجوة شاملة تعمل كمرجع طوال عملية التطبيق. هذه الوثيقة يجب مراجعتها وإقرارها من قبل أصحاب المصلحة الرئيسيين.'
+                        : 'Create a comprehensive GAP analysis document that serves as a reference throughout the implementation process. This document should be reviewed and approved by key stakeholders.'
+                      }
                     </div>
                   </li>
                 </ul>
@@ -415,254 +475,459 @@ export default function ImplementationStepsBlogPost() {
                 <div className="my-8 bg-gray-100 p-4 rounded-md text-center">
                   <img 
                     src="/gap-analysis-radar-chart.png" 
-                    alt="GAP Analysis Radar Chart" 
+                    alt={language === 'ar' ? 'مخطط تحليل الفجوة الراداري' : 'GAP Analysis Radar Chart'} 
                     className="mx-auto max-w-full h-auto"
                   />
-                  <p className="text-sm text-gray-500 mt-2">GAP Analysis Radar Chart - Current vs. Desired State Comparison</p>
+                  <p className="text-sm text-gray-500 mt-2">
+                    {language === 'ar' 
+                      ? 'مخطط تحليل الفجوة الراداري - مقارنة الحالة الحالية مقابل المرغوبة'
+                      : 'GAP Analysis Radar Chart - Current vs. Desired State Comparison'
+                    }
+                  </p>
                 </div>
                 
-                <h3 id="project-kickoff" className="scroll-mt-20 font-bold text-[#000000] mt-8">3. Project Kick-off</h3>
+                <h3 id="project-kickoff" className={`scroll-mt-20 font-bold text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '3. انطلاق المشروع' : '3. Project Kick-off'}
+                </h3>
                 <p>
-                  The project kick-off marks the official start of your Odoo implementation and sets the tone for the entire project:
+                  {language === 'ar'
+                    ? "انطلاق المشروع يمثل البداية الرسمية لتطبيق أودو ويضع النبرة للمشروع بأكمله:"
+                    : "The project kick-off marks the official start of your Odoo implementation and sets the tone for the entire project:"
+                  }
                 </p>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Implementation Methodology:</strong> Establish the implementation methodology, such as Agile or Waterfall, based on your organization's needs and project complexity. Define sprint cycles or phase deliverables accordingly.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'منهجية التطبيق:' : 'Implementation Methodology:'}
+                      </strong> {language === 'ar'
+                        ? 'وضع منهجية التطبيق، مثل Agile أو Waterfall، بناءً على احتياجات مؤسستك وتعقيد المشروع. حدد دورات السباقات أو مخرجات المراحل وفقاً لذلك.'
+                        : 'Establish the implementation methodology, such as Agile or Waterfall, based on your organization\'s needs and project complexity. Define sprint cycles or phase deliverables accordingly.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Detailed Project Plan:</strong> Develop a comprehensive project plan with clear milestones, deliverables, timelines, and dependencies. Ensure that the plan is realistic and accounts for potential challenges.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'خطة المشروع التفصيلية:' : 'Detailed Project Plan:'}
+                      </strong> {language === 'ar'
+                        ? 'طور خطة مشروع شاملة مع معالم واضحة ومخرجات وجداول زمنية وتبعيات. تأكد من أن الخطة واقعية وتأخذ في الاعتبار التحديات المحتملة.'
+                        : 'Develop a comprehensive project plan with clear milestones, deliverables, timelines, and dependencies. Ensure that the plan is realistic and accounts for potential challenges.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Kickoff Meeting:</strong> Conduct a formal kickoff meeting with all stakeholders to communicate project objectives, scope, timeline, roles, and expectations. Address questions and concerns to build alignment.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'اجتماع الانطلاق:' : 'Kickoff Meeting:'}
+                      </strong> {language === 'ar'
+                        ? 'أجر اجتماع انطلاق رسمي مع جميع أصحاب المصلحة لإيصال أهداف المشروع والنطاق والجدول الزمني والأدوار والتوقعات. تعامل مع الأسئلة والمخاوف لبناء التوافق.'
+                        : 'Conduct a formal kickoff meeting with all stakeholders to communicate project objectives, scope, timeline, roles, and expectations. Address questions and concerns to build alignment.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Communication Plan:</strong> Establish a clear communication plan that outlines how project status will be communicated, how issues will be escalated, and how feedback will be collected throughout the implementation.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'خطة التواصل:' : 'Communication Plan:'}
+                      </strong> {language === 'ar'
+                        ? 'وضع خطة تواصل واضحة تحدد كيف سيتم إيصال حالة المشروع، وكيف سيتم تصعيد القضايا، وكيف سيتم جمع التغذية الراجعة طوال التطبيق.'
+                        : 'Establish a clear communication plan that outlines how project status will be communicated, how issues will be escalated, and how feedback will be collected throughout the implementation.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Risk Management:</strong> Identify potential risks and develop mitigation strategies. Create a risk register to track and manage risks throughout the project lifecycle.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'إدارة المخاطر:' : 'Risk Management:'}
+                      </strong> {language === 'ar'
+                        ? 'حدد المخاطر المحتملة وطور استراتيجيات التخفيف. أنشئ سجل مخاطر لتتبع وإدارة المخاطر طوال دورة حياة المشروع.'
+                        : 'Identify potential risks and develop mitigation strategies. Create a risk register to track and manage risks throughout the project lifecycle.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 id="implementation" className="scroll-mt-20 font-bold text-[#000000] mt-8">4. Implementation</h3>
+                <h3 id="implementation" className={`scroll-mt-20 font-bold text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '4. التطبيق' : '4. Implementation'}
+                </h3>
                 <p>
-                  The implementation phase is where the actual configuration, customization, and deployment of Odoo take place:
+                  {language === 'ar'
+                    ? "مرحلة التطبيق هي حيث يحدث التكوين الفعلي والتخصيص ونشر أودو:"
+                    : "The implementation phase is where the actual configuration, customization, and deployment of Odoo take place:"
+                  }
                 </p>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Installation:</strong> Set up the Odoo environment, either on-premises or in the cloud, based on your organization's requirements. Configure system parameters, including database settings, security protocols, and backup procedures.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'التثبيت:' : 'Installation:'}
+                      </strong> {language === 'ar'
+                        ? 'إعداد بيئة أودو، إما في المقر أو في السحابة، بناءً على متطلبات مؤسستك. تكوين معاملات النظام، بما في ذلك إعدادات قاعدة البيانات وبروتوكولات الأمان وإجراءات النسخ الاحتياطي.'
+                        : 'Set up the Odoo environment, either on-premises or in the cloud, based on your organization\'s requirements. Configure system parameters, including database settings, security protocols, and backup procedures.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Configuration:</strong> Configure Odoo modules according to your business requirements. This includes setting up company information, chart of accounts, product catalog, pricing rules, approval workflows, and other standard settings.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'التكوين:' : 'Configuration:'}
+                      </strong> {language === 'ar'
+                        ? 'تكوين وحدات أودو وفقاً لمتطلبات أعمالك. يشمل ذلك إعداد معلومات الشركة ودليل الحسابات وكتالوج المنتجات وقواعد التسعير وتدفقات الموافقة والإعدادات القياسية الأخرى.'
+                        : 'Configure Odoo modules according to your business requirements. This includes setting up company information, chart of accounts, product catalog, pricing rules, approval workflows, and other standard settings.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Customization:</strong> Develop customizations identified in the GAP analysis, such as custom modules, reports, forms, and workflows. Follow Odoo's development standards to ensure compatibility with future updates.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'التخصيص:' : 'Customization:'}
+                      </strong> {language === 'ar'
+                        ? 'تطوير التخصيصات المحددة في تحليل الفجوة، مثل الوحدات المخصصة والتقارير والنماذج وتدفقات العمل. اتبع معايير تطوير أودو لضمان التوافق مع التحديثات المستقبلية.'
+                        : 'Develop customizations identified in the GAP analysis, such as custom modules, reports, forms, and workflows. Follow Odoo\'s development standards to ensure compatibility with future updates.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Data Migration:</strong> Develop and execute a data migration strategy, including data cleansing, mapping, transformation, and validation. Conduct test migrations before the final migration to identify and resolve issues.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'ترحيل البيانات:' : 'Data Migration:'}
+                      </strong> {language === 'ar'
+                        ? 'تطوير وتنفيذ استراتيجية ترحيل البيانات، بما في ذلك تنظيف البيانات والخرائط والتحويل والتحقق. أجر ترحيلات تجريبية قبل الترحيل النهائي لتحديد المشاكل وحلها.'
+                        : 'Develop and execute a data migration strategy, including data cleansing, mapping, transformation, and validation. Conduct test migrations before the final migration to identify and resolve issues.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Integration:</strong> Implement integrations with other systems, such as e-commerce platforms, payment gateways, shipping carriers, and other third-party applications. Test integrations thoroughly to ensure seamless data exchange.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'التكامل:' : 'Integration:'}
+                      </strong> {language === 'ar'
+                        ? 'تطبيق التكاملات مع الأنظمة الأخرى، مثل منصات التجارة الإلكترونية وبوابات الدفع وشركات الشحن والتطبيقات الأخرى من الطرف الثالث. اختبر التكاملات بدقة لضمان تبادل البيانات السلس.'
+                        : 'Implement integrations with other systems, such as e-commerce platforms, payment gateways, shipping carriers, and other third-party applications. Test integrations thoroughly to ensure seamless data exchange.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Testing:</strong> Conduct comprehensive testing, including unit testing, integration testing, user acceptance testing (UAT), and performance testing. Involve end users in UAT to ensure that the system meets their needs.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الاختبار:' : 'Testing:'}
+                      </strong> {language === 'ar'
+                        ? 'أجر اختبار شامل، بما في ذلك اختبار الوحدة واختبار التكامل واختبار قبول المستخدم (UAT) واختبار الأداء. اشرك المستخدمين النهائيين في UAT لضمان أن النظام يلبي احتياجاتهم.'
+                        : 'Conduct comprehensive testing, including unit testing, integration testing, user acceptance testing (UAT), and performance testing. Involve end users in UAT to ensure that the system meets their needs.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">User Training:</strong> Develop and deliver training programs for different user groups, including administrators, power users, and end users. Provide both theoretical and hands-on training to ensure users are comfortable with the new system.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تدريب المستخدمين:' : 'User Training:'}
+                      </strong> {language === 'ar'
+                        ? 'تطوير وتقديم برامج تدريب لمجموعات مستخدمين مختلفة، بما في ذلك المدراء والمستخدمين المتقدمين والمستخدمين النهائيين. وفر تدريب نظري وعملي لضمان راحة المستخدمين مع النظام الجديد.'
+                        : 'Develop and deliver training programs for different user groups, including administrators, power users, and end users. Provide both theoretical and hands-on training to ensure users are comfortable with the new system.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 id="go-live" className="scroll-mt-20 font-bold text-[#000000] mt-8">5. Go Live</h3>
+                <h3 id="go-live" className={`scroll-mt-20 font-bold text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '5. البدء المباشر' : '5. Go Live'}
+                </h3>
                 <p>
-                  The go-live phase marks the transition from the implementation project to using Odoo in your daily operations:
+                  {language === 'ar'
+                    ? "مرحلة البدء المباشر تمثل الانتقال من مشروع التطبيق إلى استخدام أودو في عملياتك اليومية:"
+                    : "The go-live phase marks the transition from the implementation project to using Odoo in your daily operations:"
+                  }
                 </p>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Pre-Go-Live Checklist:</strong> Develop and complete a comprehensive go-live checklist that covers all critical aspects, including system readiness, data migration completion, user training status, and backup procedures.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'قائمة مراجعة ما قبل البدء المباشر:' : 'Pre-Go-Live Checklist:'}
+                      </strong> {language === 'ar'
+                        ? 'طور وأكمل قائمة مراجعة شاملة للبدء المباشر تغطي جميع الجوانب الحاسمة، بما في ذلك جاهزية النظام واكتمال ترحيل البيانات وحالة تدريب المستخدمين وإجراءات النسخ الاحتياطي.'
+                        : 'Develop and complete a comprehensive go-live checklist that covers all critical aspects, including system readiness, data migration completion, user training status, and backup procedures.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Cutover Planning:</strong> Create a detailed cutover plan that outlines the steps, timing, and responsibilities for transitioning from the old system to Odoo. This includes data freeze periods, final data migration, and verification steps.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تخطيط الانتقال:' : 'Cutover Planning:'}
+                      </strong> {language === 'ar'
+                        ? 'أنشئ خطة انتقال مفصلة تحدد الخطوات والتوقيت والمسؤوليات للانتقال من النظام القديم إلى أودو. يشمل ذلك فترات تجميد البيانات وترحيل البيانات النهائي وخطوات التحقق.'
+                        : 'Create a detailed cutover plan that outlines the steps, timing, and responsibilities for transitioning from the old system to Odoo. This includes data freeze periods, final data migration, and verification steps.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Go-Live Decision:</strong> Conduct a formal go/no-go decision meeting with key stakeholders to review readiness and make the final decision to proceed with the go-live or postpone if necessary.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'قرار البدء المباشر:' : 'Go-Live Decision:'}
+                      </strong> {language === 'ar'
+                        ? 'أجر اجتماع قرار رسمي للمضي قدماً/عدم المضي مع أصحاب المصلحة الرئيسيين لمراجعة الجاهزية واتخاذ القرار النهائي للمضي قدماً في البدء المباشر أو التأجيل إذا لزم الأمر.'
+                        : 'Conduct a formal go/no-go decision meeting with key stakeholders to review readiness and make the final decision to proceed with the go-live or postpone if necessary.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">System Activation:</strong> Execute the cutover plan, including activating the production environment, performing final data migration, and enabling user access. Monitor the process closely to address any issues immediately.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'تفعيل النظام:' : 'System Activation:'}
+                      </strong> {language === 'ar'
+                        ? 'نفذ خطة الانتقال، بما في ذلك تفعيل بيئة الإنتاج وأداء ترحيل البيانات النهائي وتمكين وصول المستخدمين. راقب العملية عن كثب لمعالجة أي مشاكل فوراً.'
+                        : 'Execute the cutover plan, including activating the production environment, performing final data migration, and enabling user access. Monitor the process closely to address any issues immediately.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Hypercare Support:</strong> Provide intensive support during the initial period after go-live, with dedicated resources available to quickly address user questions and technical issues. This helps build user confidence and adoption.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'دعم العناية المكثفة:' : 'Hypercare Support:'}
+                      </strong> {language === 'ar'
+                        ? 'وفر دعم مكثف خلال الفترة الأولى بعد البدء المباشر، مع موارد مخصصة متاحة لمعالجة أسئلة المستخدمين والمشاكل التقنية بسرعة. هذا يساعد في بناء ثقة المستخدمين والتبني.'
+                        : 'Provide intensive support during the initial period after go-live, with dedicated resources available to quickly address user questions and technical issues. This helps build user confidence and adoption.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 id="support" className="scroll-mt-20 font-bold text-[#000000] mt-8">6. Post-Implementation Support</h3>
+                <h3 id="support" className={`scroll-mt-20 font-bold text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '6. دعم ما بعد التطبيق' : '6. Post-Implementation Support'}
+                </h3>
                 <p>
-                  After going live, ongoing support is essential to ensure continued success with Odoo:
+                  {language === 'ar'
+                    ? "بعد البدء المباشر، الدعم المستمر ضروري لضمان النجاح المستمر مع أودو:"
+                    : "After going live, ongoing support is essential to ensure continued success with Odoo:"
+                  }
                 </p>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Transition to Support Mode:</strong> Transition from project mode to ongoing support mode, with clear processes for issue reporting, resolution, and enhancement requests. Define service level agreements (SLAs) for different types of support cases.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الانتقال إلى نمط الدعم:' : 'Transition to Support Mode:'}
+                      </strong> {language === 'ar'
+                        ? 'انتقل من نمط المشروع إلى نمط الدعم المستمر، مع عمليات واضحة للإبلاغ عن المشاكل والحل وطلبات التحسين. حدد اتفاقيات مستوى الخدمة (SLAs) لأنواع مختلفة من حالات الدعم.'
+                        : 'Transition from project mode to ongoing support mode, with clear processes for issue reporting, resolution, and enhancement requests. Define service level agreements (SLAs) for different types of support cases.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Knowledge Transfer:</strong> Ensure thorough knowledge transfer from the implementation team to the support team and internal users. Document system configurations, customizations, and operational procedures for future reference.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'نقل المعرفة:' : 'Knowledge Transfer:'}
+                      </strong> {language === 'ar'
+                        ? 'تأكد من نقل المعرفة الشامل من فريق التطبيق إلى فريق الدعم والمستخدمين الداخليين. وثق تكوينات النظام والتخصيصات والإجراءات التشغيلية للرجوع إليها مستقبلاً.'
+                        : 'Ensure thorough knowledge transfer from the implementation team to the support team and internal users. Document system configurations, customizations, and operational procedures for future reference.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Continuous Improvement:</strong> Establish a process for collecting user feedback and identifying potential improvements. Prioritize enhancements based on business value and implement them in a controlled manner.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'التحسين المستمر:' : 'Continuous Improvement:'}
+                      </strong> {language === 'ar'
+                        ? 'وضع عملية لجمع تغذية راجعة من المستخدمين وتحديد التحسينات المحتملة. رتب أولويات التحسينات بناءً على القيمة التجارية وطبقها بطريقة محكومة.'
+                        : 'Establish a process for collecting user feedback and identifying potential improvements. Prioritize enhancements based on business value and implement them in a controlled manner.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Regular Maintenance:</strong> Conduct regular system maintenance, including performance optimization, security updates, and database maintenance. Schedule maintenance during off-peak hours to minimize disruption.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الصيانة المنتظمة:' : 'Regular Maintenance:'}
+                      </strong> {language === 'ar'
+                        ? 'أجر صيانة نظام منتظمة، بما في ذلك تحسين الأداء وتحديثات الأمان وصيانة قاعدة البيانات. جدول الصيانة خلال ساعات غير الذروة لتقليل الاضطراب.'
+                        : 'Conduct regular system maintenance, including performance optimization, security updates, and database maintenance. Schedule maintenance during off-peak hours to minimize disruption.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Version Upgrades:</strong> Plan for future Odoo version upgrades to benefit from new features and improvements. Evaluate each upgrade's potential benefits and impacts before proceeding.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'ترقيات الإصدار:' : 'Version Upgrades:'}
+                      </strong> {language === 'ar'
+                        ? 'خطط لترقيات إصدار أودو المستقبلية للاستفادة من الميزات والتحسينات الجديدة. قيّم الفوائد والتأثيرات المحتملة لكل ترقية قبل المضي قدماً.'
+                        : 'Plan for future Odoo version upgrades to benefit from new features and improvements. Evaluate each upgrade\'s potential benefits and impacts before proceeding.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="best-practices" className="scroll-mt-20 font-black text-[#000000] mt-8">Best Practices for Successful Odoo ERP Implementation</h2>
+                <h2 id="best-practices" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'أفضل الممارسات لتطبيق أودو ERP الناجح' : 'Best Practices for Successful Odoo ERP Implementation'}
+                </h2>
                 <p>
-                  To maximize the success of your Odoo implementation, consider these proven best practices:
+                  {language === 'ar'
+                    ? "لتحقيق أقصى نجاح لتطبيق أودو، اعتبر هذه الممارسات المُثبتة:"
+                    : "To maximize the success of your Odoo implementation, consider these proven best practices:"
+                  }
                 </p>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Start Simple:</strong> Begin with core modules and standard functionality, then gradually add complexity. This approach reduces risk and allows users to adapt more easily to the new system.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'ابدأ بالبساطة:' : 'Start Simple:'}
+                      </strong> {language === 'ar'
+                        ? 'ابدأ بالوحدات الأساسية والوظائف القياسية، ثم أضف التعقيد تدريجياً. هذا النهج يقلل المخاطر ويسمح للمستخدمين بالتكيف بسهولة أكبر مع النظام الجديد.'
+                        : 'Begin with core modules and standard functionality, then gradually add complexity. This approach reduces risk and allows users to adapt more easily to the new system.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Focus on Change Management:</strong> Invest in comprehensive change management to address resistance, build user buy-in, and ensure adoption. Communicate the benefits of Odoo to users and involve them in the implementation process.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'ركز على إدارة التغيير:' : 'Focus on Change Management:'}
+                      </strong> {language === 'ar'
+                        ? 'استثمر في إدارة تغيير شاملة لمعالجة المقاومة وبناء موافقة المستخدمين وضمان التبني. اوصل فوائد أودو للمستخدمين واشركهم في عملية التطبيق.'
+                        : 'Invest in comprehensive change management to address resistance, build user buy-in, and ensure adoption. Communicate the benefits of Odoo to users and involve them in the implementation process.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Data Quality First:</strong> Prioritize data cleansing and validation before migration. Clean, accurate data is essential for a successful implementation and prevents issues with reporting, operations, and decision-making.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'جودة البيانات أولاً:' : 'Data Quality First:'}
+                      </strong> {language === 'ar'
+                        ? 'أعط أولوية لتنظيف البيانات والتحقق قبل الترحيل. البيانات النظيفة والدقيقة ضرورية للتطبيق الناجح وتمنع المشاكل مع التقارير والعمليات واتخاذ القرارات.'
+                        : 'Prioritize data cleansing and validation before migration. Clean, accurate data is essential for a successful implementation and prevents issues with reporting, operations, and decision-making.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Minimize Customizations:</strong> Adapt business processes to Odoo's standard functionality where possible, rather than customizing the system extensively. This approach reduces implementation time, cost, and complexity of future upgrades.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'قلل التخصيصات:' : 'Minimize Customizations:'}
+                      </strong> {language === 'ar'
+                        ? 'تكيّف مع عمليات الأعمال لوظائف أودو القياسية حيثما أمكن، بدلاً من تخصيص النظام بشكل واسع. هذا النهج يقلل وقت التطبيق والتكلفة وتعقيد الترقيات المستقبلية.'
+                        : 'Adapt business processes to Odoo\'s standard functionality where possible, rather than customizing the system extensively. This approach reduces implementation time, cost, and complexity of future upgrades.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Thorough Testing:</strong> Invest time in comprehensive testing, including edge cases and integration scenarios. Involve actual end users in testing to ensure the system meets their practical needs and workflow requirements.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'اختبار شامل:' : 'Thorough Testing:'}
+                      </strong> {language === 'ar'
+                        ? 'استثمر وقت في اختبار شامل، بما في ذلك الحالات الحدية وسيناريوهات التكامل. اشرك المستخدمين النهائيين الفعليين في الاختبار لضمان أن النظام يلبي احتياجاتهم العملية ومتطلبات تدفق العمل.'
+                        : 'Invest time in comprehensive testing, including edge cases and integration scenarios. Involve actual end users in testing to ensure the system meets their practical needs and workflow requirements.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Partner with Experts:</strong> Work with certified Odoo partners who have industry-specific experience and a proven implementation methodology. Their expertise can significantly reduce risk and accelerate implementation.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'شراكة مع الخبراء:' : 'Partner with Experts:'}
+                      </strong> {language === 'ar'
+                        ? 'اعمل مع شركاء أودو المعتمدين الذين لديهم خبرة خاصة بالصناعة ومنهجية تطبيق مُثبتة. خبرتهم يمكن أن تقلل المخاطر بشكل كبير وتسرع التطبيق.'
+                        : 'Work with certified Odoo partners who have industry-specific experience and a proven implementation methodology. Their expertise can significantly reduce risk and accelerate implementation.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h2 id="why-choose" className="scroll-mt-20 font-black text-[#000000] mt-8">Why Choose Odoo for ERP Implementation?</h2>
+                <h2 id="why-choose" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'لماذا اختيار أودو لتطبيق تخطيط موارد المؤسسات؟' : 'Why Choose Odoo for ERP Implementation?'}
+                </h2>
                 <p>
-                  Odoo offers numerous advantages that make it an excellent choice for businesses of all sizes:
+                  {language === 'ar'
+                    ? "أودو يقدم مزايا عديدة تجعله خياراً ممتازاً للشركات من جميع الأحجام:"
+                    : "Odoo offers numerous advantages that make it an excellent choice for businesses of all sizes:"
+                  }
                 </p>
                 <ul className="space-y-3">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Integrated Approach:</strong> Odoo provides a comprehensive suite of business applications that work seamlessly together, eliminating data silos and providing a unified view of operations.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'النهج المتكامل:' : 'Integrated Approach:'}
+                      </strong> {language === 'ar'
+                        ? 'أودو يوفر مجموعة شاملة من تطبيقات الأعمال التي تعمل بسلاسة معاً، مما يزيل صوامع البيانات ويوفر رؤية موحدة للعمليات.'
+                        : 'Odoo provides a comprehensive suite of business applications that work seamlessly together, eliminating data silos and providing a unified view of operations.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Modular Architecture:</strong> Odoo's modular design allows you to implement only the functionality you need and add more modules as your business grows, providing flexibility and scalability.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'البنية المعيارية:' : 'Modular Architecture:'}
+                      </strong> {language === 'ar'
+                        ? 'التصميم المعياري لأودو يسمح لك بتطبيق الوظائف التي تحتاجها فقط وإضافة وحدات أكثر مع نمو عملك، مما يوفر مرونة وقابلية للتطوير.'
+                        : 'Odoo\'s modular design allows you to implement only the functionality you need and add more modules as your business grows, providing flexibility and scalability.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">User-Friendly Interface:</strong> Odoo's intuitive interface requires minimal training, leading to faster user adoption and higher productivity. The consistent design across modules makes it easy for users to navigate the system.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'واجهة سهلة الاستخدام:' : 'User-Friendly Interface:'}
+                      </strong> {language === 'ar'
+                        ? 'واجهة أودو البديهية تتطلب تدريب أدنى، مما يؤدي إلى تبني أسرع من المستخدمين وإنتاجية أعلى. التصميم المتسق عبر الوحدات يجعل من السهل للمستخدمين التنقل في النظام.'
+                        : 'Odoo\'s intuitive interface requires minimal training, leading to faster user adoption and higher productivity. The consistent design across modules makes it easy for users to navigate the system.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Cost-Effective:</strong> Compared to other enterprise ERP solutions, Odoo offers excellent value with lower implementation and maintenance costs. The community edition provides core functionality for free.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'فعال من حيث التكلفة:' : 'Cost-Effective:'}
+                      </strong> {language === 'ar'
+                        ? 'مقارنة بحلول ERP المؤسسية الأخرى، أودو يقدم قيمة ممتازة مع تكاليف تطبيق وصيانة أقل. إصدار المجتمع يوفر الوظائف الأساسية مجاناً.'
+                        : 'Compared to other enterprise ERP solutions, Odoo offers excellent value with lower implementation and maintenance costs. The community edition provides core functionality for free.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Customization Capabilities:</strong> Odoo offers extensive customization options to meet specific business requirements without compromising system integrity or upgrade paths.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'قدرات التخصيص:' : 'Customization Capabilities:'}
+                      </strong> {language === 'ar'
+                        ? 'أودو يقدم خيارات تخصيص واسعة لتلبية متطلبات الأعمال المحددة دون التنازل عن سلامة النظام أو مسارات الترقية.'
+                        : 'Odoo offers extensive customization options to meet specific business requirements without compromising system integrity or upgrade paths.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Active Community and Ecosystem:</strong> Odoo has a large, active community and partner network, providing ongoing innovation, support, and thousands of third-party apps to extend functionality.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'مجتمع ونظام بيئي نشط:' : 'Active Community and Ecosystem:'}
+                      </strong> {language === 'ar'
+                        ? 'أودو لديه مجتمع كبير ونشط وشبكة شركاء، توفر ابتكار مستمر ودعم وآلاف التطبيقات من الطرف الثالث لتوسيع الوظائف.'
+                        : 'Odoo has a large, active community and partner network, providing ongoing innovation, support, and thousands of third-party apps to extend functionality.'
+                      }
                     </div>
                   </li>
                 </ul>
