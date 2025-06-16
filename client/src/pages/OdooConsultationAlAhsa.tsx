@@ -29,10 +29,16 @@ export default function OdooConsultationAlAhsa() {
   const consultationServices = [
     {
       id: 1,
-      title: "Agricultural Business Solutions",
-      description: "Specialized Odoo implementations for Al Ahsa's agricultural businesses, date farms, and food processing companies.",
+      title: language === 'ar' ? "حلول الأعمال الزراعية" : "Agricultural Business Solutions",
+      description: language === 'ar'
+        ? "تطبيقات أودو المتخصصة للشركات الزراعية في الأحساء ومزارع التمور وشركات تجهيز الأغذية."
+        : "Specialized Odoo implementations for Al Ahsa's agricultural businesses, date farms, and food processing companies.",
       icon: <Leaf className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "تخطيط وإدارة المحاصيل",
+        "تحسين سلسلة التوريد الزراعية",
+        "تتبع الحصاد ومراقبة الجودة"
+      ] : [
         "Crop planning and management",
         "Agricultural supply chain optimization",
         "Harvest tracking and quality control"
@@ -40,10 +46,16 @@ export default function OdooConsultationAlAhsa() {
     },
     {
       id: 2,
-      title: "Traditional Industries Modernization",
-      description: "Digital transformation solutions for Al Ahsa's traditional industries, combining heritage preservation with modern efficiency.",
+      title: language === 'ar' ? "تحديث الصناعات التقليدية" : "Traditional Industries Modernization",
+      description: language === 'ar'
+        ? "حلول التحول الرقمي للصناعات التقليدية في الأحساء، تجمع بين الحفاظ على التراث والكفاءة الحديثة."
+        : "Digital transformation solutions for Al Ahsa's traditional industries, combining heritage preservation with modern efficiency.",
       icon: <Factory className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "إدارة الإنتاج الحرفي",
+        "مراقبة مخزون الحرف التقليدية",
+        "تسويق المنتجات التراثية"
+      ] : [
         "Artisanal production management",
         "Traditional crafts inventory control",
         "Heritage product marketing"
@@ -51,10 +63,16 @@ export default function OdooConsultationAlAhsa() {
     },
     {
       id: 3,
-      title: "Tourism & Hospitality Management",
-      description: "Tailored Odoo solutions for businesses serving Al Ahsa's growing tourism sector and UNESCO World Heritage sites.",
+      title: language === 'ar' ? "إدارة السياحة والضيافة" : "Tourism & Hospitality Management",
+      description: language === 'ar'
+        ? "حلول أودو المخصصة للشركات التي تخدم قطاع السياحة المتنامي في الأحساء ومواقع التراث العالمي لليونسكو."
+        : "Tailored Odoo solutions for businesses serving Al Ahsa's growing tourism sector and UNESCO World Heritage sites.",
       icon: <Briefcase className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "إدارة عمليات السياحة",
+        "تحسين تجربة الزوار",
+        "تنسيق خدمات المواقع التراثية"
+      ] : [
         "Tour operation management",
         "Visitor experience optimization",
         "Heritage site service coordination"
@@ -62,10 +80,16 @@ export default function OdooConsultationAlAhsa() {
     },
     {
       id: 4,
-      title: "Business Process Analysis",
-      description: "Expert assessment of your Al Ahsa business operations to identify bottlenecks and improvement opportunities with Odoo ERP.",
+      title: language === 'ar' ? "تحليل العمليات التجارية" : "Business Process Analysis",
+      description: language === 'ar'
+        ? "تقييم خبير لعمليات أعمالك في الأحساء لتحديد الاختناقات وفرص التحسين مع نظام أودو لتخطيط موارد المؤسسات."
+        : "Expert assessment of your Al Ahsa business operations to identify bottlenecks and improvement opportunities with Odoo ERP.",
       icon: <FileSearch className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "تحليل شامل لسير العمل",
+        "تحديد أوجه القصور التشغيلية",
+        "توصيات تحسين العمليات"
+      ] : [
         "Comprehensive workflow analysis",
         "Identification of operational inefficiencies",
         "Process optimization recommendations"
@@ -73,10 +97,16 @@ export default function OdooConsultationAlAhsa() {
     },
     {
       id: 5,
-      title: "Retail Management Systems",
-      description: "Specialized Odoo POS and inventory solutions for Al Ahsa's retail businesses and shopping centers.",
+      title: language === 'ar' ? "أنظمة إدارة التجزئة" : "Retail Management Systems",
+      description: language === 'ar'
+        ? "حلول أودو المتخصصة لنقاط البيع والمخزون لشركات التجزئة والمراكز التجارية في الأحساء."
+        : "Specialized Odoo POS and inventory solutions for Al Ahsa's retail businesses and shopping centers.",
       icon: <PackageSearch className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "تخصيص نقطة البيع",
+        "تحسين المخزون والمستودعات",
+        "تكامل برنامج ولاء العملاء"
+      ] : [
         "Point of Sale customization",
         "Inventory and warehouse optimization",
         "Customer loyalty program integration"
@@ -84,10 +114,16 @@ export default function OdooConsultationAlAhsa() {
     },
     {
       id: 6,
-      title: "Financial & Accounting Integration",
-      description: "Expert guidance on optimizing financial operations for Al Ahsa businesses with Odoo Accounting.",
+      title: language === 'ar' ? "تكامل المالية والمحاسبة" : "Financial & Accounting Integration",
+      description: language === 'ar'
+        ? "إرشادات خبيرة لتحسين العمليات المالية لشركات الأحساء مع محاسبة أودو."
+        : "Expert guidance on optimizing financial operations for Al Ahsa businesses with Odoo Accounting.",
       icon: <CircleDollarSign className="h-6 w-6 text-primary" />,
-      features: [
+      features: language === 'ar' ? [
+        "الامتثال لمعايير المحاسبة السعودية",
+        "تكوينات تكامل البنوك",
+        "أتمتة التقارير المالية"
+      ] : [
         "Saudi accounting standards compliance",
         "Banking integration configurations",
         "Financial reporting automation"
@@ -98,38 +134,50 @@ export default function OdooConsultationAlAhsa() {
   const consultationProcess = [
     {
       id: 1,
-      title: "Initial Needs Assessment",
-      description: "We begin by understanding your Al Ahsa business operations, challenges, and goals through detailed discussions and evaluations.",
+      title: language === 'ar' ? "تقييم الاحتياجات الأولية" : "Initial Needs Assessment",
+      description: language === 'ar'
+        ? "نبدأ بفهم عمليات أعمالك في الأحساء والتحديات والأهداف من خلال مناقشات وتقييمات مفصلة."
+        : "We begin by understanding your Al Ahsa business operations, challenges, and goals through detailed discussions and evaluations.",
       icon: <ClipboardList className="h-8 w-8 text-primary" />
     },
     {
       id: 2,
-      title: "Solution Mapping",
-      description: "Our consultants map your requirements to Odoo's capabilities, identifying the optimal modules and configurations for your Al Ahsa business.",
+      title: language === 'ar' ? "رسم الحلول" : "Solution Mapping",
+      description: language === 'ar'
+        ? "يقوم مستشارونا بربط متطلباتك بقدرات أودو، وتحديد الوحدات والتكوينات الأمثل لأعمالك في الأحساء."
+        : "Our consultants map your requirements to Odoo's capabilities, identifying the optimal modules and configurations for your Al Ahsa business.",
       icon: <PackageSearch className="h-8 w-8 text-primary" />
     },
     {
       id: 3,
-      title: "Roadmap Development",
-      description: "We create a detailed implementation plan with timelines, milestones, and resource requirements specific to your business needs.",
+      title: language === 'ar' ? "تطوير خارطة الطريق" : "Roadmap Development",
+      description: language === 'ar'
+        ? "نضع خطة تنفيذ مفصلة مع جداول زمنية ومعالم ومتطلبات الموارد المحددة لاحتياجات عملك."
+        : "We create a detailed implementation plan with timelines, milestones, and resource requirements specific to your business needs.",
       icon: <Bot className="h-8 w-8 text-primary" />
     },
     {
       id: 4,
-      title: "ROI Analysis",
-      description: "Our team provides a comprehensive analysis of expected returns and benefits from your Odoo implementation in Al Ahsa.",
+      title: language === 'ar' ? "تحليل العائد على الاستثمار" : "ROI Analysis",
+      description: language === 'ar'
+        ? "يقدم فريقنا تحليلاً شاملاً للعوائد والفوائد المتوقعة من تطبيق أودو في الأحساء."
+        : "Our team provides a comprehensive analysis of expected returns and benefits from your Odoo implementation in Al Ahsa.",
       icon: <CircleDollarSign className="h-8 w-8 text-primary" />
     },
     {
       id: 5,
-      title: "Team Assessment",
-      description: "We evaluate your team's readiness and training needs to ensure a smooth transition to the Odoo system.",
+      title: language === 'ar' ? "تقييم الفريق" : "Team Assessment",
+      description: language === 'ar'
+        ? "نقيم جاهزية فريقك واحتياجات التدريب لضمان انتقال سلس إلى نظام أودو."
+        : "We evaluate your team's readiness and training needs to ensure a smooth transition to the Odoo system.",
       icon: <UserCheck className="h-8 w-8 text-primary" />
     },
     {
       id: 6,
-      title: "Implementation Partner Selection",
-      description: "If needed, we help you select the right implementation partner from our network of certified professionals serving Al Ahsa.",
+      title: language === 'ar' ? "اختيار شريك التنفيذ" : "Implementation Partner Selection",
+      description: language === 'ar'
+        ? "عند الحاجة، نساعدك في اختيار شريك التنفيذ المناسب من شبكتنا من المحترفين المعتمدين الذين يخدمون الأحساء."
+        : "If needed, we help you select the right implementation partner from our network of certified professionals serving Al Ahsa.",
       icon: <UserCog className="h-8 w-8 text-primary" />
     }
   ];
@@ -145,16 +193,28 @@ export default function OdooConsultationAlAhsa() {
   
   const faqs = [
     {
-      question: "What is Odoo Consultation and why do I need it for my business in Al Ahsa?",
-      answer: "Odoo Consultation is a professional service that helps businesses identify the best ways to implement Odoo ERP to meet their specific needs. For Al Ahsa businesses, it's essential as it ensures you get a tailored solution that addresses your unique operational challenges, optimizes your workflows, and maximizes your return on investment in Odoo, especially for agricultural businesses, traditional industries, and tourism sectors prevalent in the region."
+      question: language === 'ar'
+        ? "ما هي استشارات أودو ولماذا أحتاجها لأعمالي في الأحساء؟"
+        : "What is Odoo Consultation and why do I need it for my business in Al Ahsa?",
+      answer: language === 'ar'
+        ? "استشارات أودو هي خدمة مهنية تساعد الشركات على تحديد أفضل الطرق لتطبيق نظام أودو لتخطيط موارد المؤسسات لتلبية احتياجاتها المحددة. بالنسبة لشركات الأحساء، فهي ضرورية لأنها تضمن حصولك على حل مخصص يعالج التحديات التشغيلية الفريدة، ويحسن سير العمل، ويزيد من عائد الاستثمار في أودو، خاصة للشركات الزراعية والصناعات التقليدية وقطاعات السياحة السائدة في المنطقة."
+        : "Odoo Consultation is a professional service that helps businesses identify the best ways to implement Odoo ERP to meet their specific needs. For Al Ahsa businesses, it's essential as it ensures you get a tailored solution that addresses your unique operational challenges, optimizes your workflows, and maximizes your return on investment in Odoo, especially for agricultural businesses, traditional industries, and tourism sectors prevalent in the region."
     },
     {
-      question: "How long does the Odoo consultation process take for a business in Al Ahsa?",
-      answer: "The consultation duration varies depending on your business size and complexity. For most small to medium businesses in Al Ahsa, the initial consultation typically takes 1-2 weeks. Larger enterprises may require 3-4 weeks for a comprehensive assessment. Our goal is to be thorough while respecting your time constraints."
+      question: language === 'ar'
+        ? "كم من الوقت تستغرق عملية استشارات أودو لشركة في الأحساء؟"
+        : "How long does the Odoo consultation process take for a business in Al Ahsa?",
+      answer: language === 'ar'
+        ? "تختلف مدة الاستشارة حسب حجم وتعقيد عملك. بالنسبة لمعظم الشركات الصغيرة والمتوسطة في الأحساء، تستغرق الاستشارة الأولية عادة من أسبوع إلى أسبوعين. قد تتطلب المؤسسات الكبيرة من 3-4 أسابيع للحصول على تقييم شامل. هدفنا هو أن نكون شاملين مع احترام قيود وقتك."
+        : "The consultation duration varies depending on your business size and complexity. For most small to medium businesses in Al Ahsa, the initial consultation typically takes 1-2 weeks. Larger enterprises may require 3-4 weeks for a comprehensive assessment. Our goal is to be thorough while respecting your time constraints."
     },
     {
-      question: "Do you provide Arabic-speaking consultants for Odoo projects in Al Ahsa?",
-      answer: "Yes, we have a team of bilingual consultants fluent in both Arabic and English. This ensures clear communication throughout the consultation process and helps us better understand the unique business terminology and practices in Al Ahsa. Our local expertise combined with bilingual capabilities makes our consultation services particularly effective for businesses in the region."
+      question: language === 'ar'
+        ? "هل تقدمون مستشارين يتحدثون العربية لمشاريع أودو في الأحساء؟"
+        : "Do you provide Arabic-speaking consultants for Odoo projects in Al Ahsa?",
+      answer: language === 'ar'
+        ? "نعم، لدينا فريق من المستشارين ثنائيي اللغة يتقنون العربية والإنجليزية. هذا يضمن التواصل الواضح طوال عملية الاستشارة ويساعدنا على فهم المصطلحات والممارسات التجارية الفريدة في الأحساء بشكل أفضل. خبرتنا المحلية مجتمعة مع القدرات ثنائية اللغة تجعل خدمات الاستشارة لدينا فعالة بشكل خاص للشركات في المنطقة."
+        : "Yes, we have a team of bilingual consultants fluent in both Arabic and English. This ensures clear communication throughout the consultation process and helps us better understand the unique business terminology and practices in Al Ahsa. Our local expertise combined with bilingual capabilities makes our consultation services particularly effective for businesses in the region."
     },
     {
       question: "How much does Odoo consultation cost for Al Ahsa businesses?",
