@@ -329,82 +329,147 @@ export default function InventoryValuationBlogPost() {
                   }
                 </p>
                 
-                <h2 id="valuation-methods" className="scroll-mt-20 font-black text-[#000000] mt-8">Inventory Valuation Methods in Odoo 14</h2>
+                <h2 id="valuation-methods" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'طرق تقييم المخزون في أودو 14' : 'Inventory Valuation Methods in Odoo 14'}
+                </h2>
                 <p>
-                  Odoo 14 supports three primary inventory valuation methods, each with its own advantages and use cases:
+                  {language === 'ar'
+                    ? "يدعم أودو 14 ثلاث طرق أساسية لتقييم المخزون، كل منها له مزاياه وحالات الاستخدام الخاصة به:"
+                    : "Odoo 14 supports three primary inventory valuation methods, each with its own advantages and use cases:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">1. Standard Price (Manual)</h3>
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '1. السعر المعياري (يدوي)' : '1. Standard Price (Manual)'}
+                </h3>
                 <p>
-                  The standard price method, also known as manual valuation, assigns a fixed value to each inventory item. This value is set manually and remains constant until it is manually updated.
+                  {language === 'ar'
+                    ? "طريقة السعر المعياري، المعروفة أيضاً بالتقييم اليدوي، تخصص قيمة ثابتة لكل عنصر مخزون. هذه القيمة تُحدد يدوياً وتبقى ثابتة حتى يتم تحديثها يدوياً."
+                    : "The standard price method, also known as manual valuation, assigns a fixed value to each inventory item. This value is set manually and remains constant until it is manually updated."
+                  }
                 </p>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">How it works:</strong> In this method, you define a fixed cost for each product. Whenever inventory transactions occur, Odoo uses this fixed cost to calculate the total value.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'كيف تعمل:' : 'How it works:'}
+                      </strong> {language === 'ar'
+                        ? 'في هذه الطريقة، تحدد تكلفة ثابتة لكل منتج. عندما تحدث معاملات المخزون، يستخدم أودو هذه التكلفة الثابتة لحساب القيمة الإجمالية.'
+                        : 'In this method, you define a fixed cost for each product. Whenever inventory transactions occur, Odoo uses this fixed cost to calculate the total value.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Best for:</strong> Companies with stable product costs, small businesses with simple inventory needs, or businesses that prefer manual control over product costs.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الأفضل لـ:' : 'Best for:'}
+                      </strong> {language === 'ar'
+                        ? 'الشركات ذات تكاليف المنتجات المستقرة، والشركات الصغيرة ذات احتياجات المخزون البسيطة، أو الشركات التي تفضل التحكم اليدوي في تكاليف المنتجات.'
+                        : 'Companies with stable product costs, small businesses with simple inventory needs, or businesses that prefer manual control over product costs.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Limitations:</strong> Does not reflect actual cost fluctuations and requires manual updates when costs change, which can be time-consuming for businesses with many products or frequent price changes.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'القيود:' : 'Limitations:'}
+                      </strong> {language === 'ar'
+                        ? 'لا تعكس تقلبات التكلفة الفعلية وتتطلب تحديثات يدوية عند تغير التكاليف، مما قد يكون مستهلكاً للوقت للشركات التي لديها منتجات كثيرة أو تغييرات أسعار متكررة.'
+                        : 'Does not reflect actual cost fluctuations and requires manual updates when costs change, which can be time-consuming for businesses with many products or frequent price changes.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">2. FIFO (First In, First Out)</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '2. الوارد أولاً يصرف أولاً (FIFO)' : '2. FIFO (First In, First Out)'}
+                </h3>
                 <p>
-                  The FIFO method assumes that the first items received in inventory are the first ones to be sold or used. This method closely tracks the actual flow of goods and provides a more accurate reflection of current market values.
+                  {language === 'ar'
+                    ? "طريقة الوارد أولاً يصرف أولاً تفترض أن العناصر الأولى المستلمة في المخزون هي الأولى التي يتم بيعها أو استخدامها. هذه الطريقة تتبع عن كثب التدفق الفعلي للبضائع وتوفر انعكاساً أكثر دقة لقيم السوق الحالية."
+                    : "The FIFO method assumes that the first items received in inventory are the first ones to be sold or used. This method closely tracks the actual flow of goods and provides a more accurate reflection of current market values."
+                  }
                 </p>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">How it works:</strong> Odoo maintains detailed records of each inventory receipt with its specific cost. When products are sold or consumed, the system uses the cost of the oldest items in stock first.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'كيف تعمل:' : 'How it works:'}
+                      </strong> {language === 'ar'
+                        ? 'يحتفظ أودو بسجلات مفصلة لكل استلام مخزون مع تكلفته المحددة. عندما يتم بيع أو استهلاك المنتجات، يستخدم النظام تكلفة أقدم العناصر في المخزون أولاً.'
+                        : 'Odoo maintains detailed records of each inventory receipt with its specific cost. When products are sold or consumed, the system uses the cost of the oldest items in stock first.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Best for:</strong> Businesses with products that have fluctuating costs, companies in industries with price volatility, or businesses required to maintain detailed cost records for compliance reasons.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الأفضل لـ:' : 'Best for:'}
+                      </strong> {language === 'ar'
+                        ? 'الشركات التي لديها منتجات ذات تكاليف متقلبة، والشركات في الصناعات ذات تقلبات الأسعار، أو الشركات المطلوبة للاحتفاظ بسجلات تكلفة مفصلة لأسباب الامتثال.'
+                        : 'Businesses with products that have fluctuating costs, companies in industries with price volatility, or businesses required to maintain detailed cost records for compliance reasons.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Advantages:</strong> Provides a more accurate representation of inventory costs, especially in inflationary markets, and aligns well with the physical flow of goods for many businesses.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'المزايا:' : 'Advantages:'}
+                      </strong> {language === 'ar'
+                        ? 'توفر تمثيلاً أكثر دقة لتكاليف المخزون، خاصة في الأسواق التضخمية، وتتماشى جيداً مع التدفق المادي للبضائع للعديد من الشركات.'
+                        : 'Provides a more accurate representation of inventory costs, especially in inflationary markets, and aligns well with the physical flow of goods for many businesses.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">3. Average Cost (AVCO)</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '3. متوسط التكلفة (AVCO)' : '3. Average Cost (AVCO)'}
+                </h3>
                 <p>
-                  The average cost method calculates the value of inventory based on the weighted average of all units available for sale during the period.
+                  {language === 'ar'
+                    ? "طريقة متوسط التكلفة تحسب قيمة المخزون بناءً على المتوسط المرجح لجميع الوحدات المتاحة للبيع خلال الفترة."
+                    : "The average cost method calculates the value of inventory based on the weighted average of all units available for sale during the period."
+                  }
                 </p>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">How it works:</strong> Odoo recalculates the average cost of each product whenever new stock is received. This updated average cost is then used for all subsequent outgoing movements until the next receipt.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'كيف تعمل:' : 'How it works:'}
+                      </strong> {language === 'ar'
+                        ? 'يعيد أودو حساب متوسط تكلفة كل منتج كلما تم استلام مخزون جديد. يُستخدم متوسط التكلفة المحدث هذا لجميع الحركات الصادرة اللاحقة حتى الاستلام التالي.'
+                        : 'Odoo recalculates the average cost of each product whenever new stock is received. This updated average cost is then used for all subsequent outgoing movements until the next receipt.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Best for:</strong> Businesses with homogeneous products, companies wanting to smooth out price fluctuations, or businesses with high-volume transactions where individual tracking is impractical.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الأفضل لـ:' : 'Best for:'}
+                      </strong> {language === 'ar'
+                        ? 'الشركات التي لديها منتجات متجانسة، والشركات التي تريد تهدئة تقلبات الأسعار، أو الشركات ذات المعاملات عالية الحجم حيث التتبع الفردي غير عملي.'
+                        : 'Businesses with homogeneous products, companies wanting to smooth out price fluctuations, or businesses with high-volume transactions where individual tracking is impractical.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Advantages:</strong> Simplifies inventory valuation by using a single cost for each product, reduces the impact of price spikes or dips, and often aligns well with actual business operations.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'المزايا:' : 'Advantages:'}
+                      </strong> {language === 'ar'
+                        ? 'يبسط تقييم المخزون باستخدام تكلفة واحدة لكل منتج، ويقلل تأثير ارتفاعات أو انخفاضات الأسعار، وغالباً ما يتماشى جيداً مع عمليات الأعمال الفعلية.'
+                        : 'Simplifies inventory valuation by using a single cost for each product, reduces the impact of price spikes or dips, and often aligns well with actual business operations.'
+                      }
                     </div>
                   </li>
                 </ul>
@@ -413,139 +478,317 @@ export default function InventoryValuationBlogPost() {
                 <div className="my-8 bg-gray-100 p-4 rounded-md text-center">
                   <img 
                     src="/valuation-methods-comparison.png" 
-                    alt="Comparison of Inventory Valuation Methods" 
+                    alt={language === 'ar' ? 'مقارنة طرق تقييم المخزون' : 'Comparison of Inventory Valuation Methods'}
                     className="mx-auto max-w-full h-auto"
                   />
-                  <p className="text-sm text-gray-500 mt-2">Comparison of Standard Price, FIFO, and Average Cost valuation methods</p>
+                  <p className="text-sm text-gray-500 mt-2">
+                    {language === 'ar' 
+                      ? 'مقارنة طرق السعر المعياري والوارد أولاً يصرف أولاً ومتوسط التكلفة لتقييم المخزون'
+                      : 'Comparison of Standard Price, FIFO, and Average Cost valuation methods'
+                    }
+                  </p>
                 </div>
                 
-                <h2 id="configuration" className="scroll-mt-20 font-black text-[#000000] mt-8">Configuring Inventory Valuation in Odoo</h2>
+                <h2 id="configuration" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تكوين تقييم المخزون في أودو' : 'Configuring Inventory Valuation in Odoo'}
+                </h2>
                 <p>
-                  Setting up inventory valuation in Odoo 14 involves several steps and configurations:
+                  {language === 'ar'
+                    ? "إعداد تقييم المخزون في أودو 14 يتضمن عدة خطوات وتكوينات:"
+                    : "Setting up inventory valuation in Odoo 14 involves several steps and configurations:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">1. Enable Inventory Valuation</h3>
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '1. تفعيل تقييم المخزون' : '1. Enable Inventory Valuation'}
+                </h3>
                 <p>
-                  First, you need to enable inventory valuation and configure the accounting integration:
+                  {language === 'ar'
+                    ? "أولاً، تحتاج إلى تفعيل تقييم المخزون وتكوين التكامل المحاسبي:"
+                    : "First, you need to enable inventory valuation and configure the accounting integration:"
+                  }
                 </p>
-                <ol className="space-y-2 list-decimal pl-5">
-                  <li>Go to <strong>Inventory {'->'} Configuration {'->'} Settings</strong></li>
-                  <li>Under the <strong>Valuation</strong> section, enable <strong>"Inventory Valuation"</strong></li>
-                  <li>Select the desired <strong>"Costing Method"</strong> (Standard Price, FIFO, or Average Cost)</li>
-                  <li>Enable <strong>"Automated Valuation Entries"</strong> to automatically create accounting entries</li>
-                  <li>Configure the appropriate accounts for stock valuation, stock input, and stock output</li>
-                  <li>Save the settings</li>
+                <ol className={`space-y-2 list-decimal ${language === 'ar' ? 'pr-5 text-right' : 'pl-5'}`}>
+                  <li>
+                    {language === 'ar' 
+                      ? <>اذهب إلى <strong>المخزون {'->'} التكوين {'->'} الإعدادات</strong></>
+                      : <>Go to <strong>Inventory {'->'} Configuration {'->'} Settings</strong></>
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? <>تحت قسم <strong>التقييم</strong>، فعّل <strong>"تقييم المخزون"</strong></>
+                      : <>Under the <strong>Valuation</strong> section, enable <strong>"Inventory Valuation"</strong></>
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? <>اختر <strong>"طريقة التكلفة"</strong> المرغوبة (السعر المعياري، الوارد أولاً يصرف أولاً، أو متوسط التكلفة)</>
+                      : <>Select the desired <strong>"Costing Method"</strong> (Standard Price, FIFO, or Average Cost)</>
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? <>فعّل <strong>"إدخالات التقييم التلقائية"</strong> لإنشاء إدخالات محاسبية تلقائياً</>
+                      : <>Enable <strong>"Automated Valuation Entries"</strong> to automatically create accounting entries</>
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? "تكوين الحسابات المناسبة لتقييم المخزون ومدخلات المخزون ومخرجات المخزون"
+                      : "Configure the appropriate accounts for stock valuation, stock input, and stock output"
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar' ? "احفظ الإعدادات" : "Save the settings"}
+                  </li>
                 </ol>
                 
-                <h3 className="font-bold text-[#000000] mt-4">2. Product Category Configuration</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '2. تكوين فئة المنتج' : '2. Product Category Configuration'}
+                </h3>
                 <p>
-                  In Odoo, inventory valuation settings are primarily configured at the product category level:
+                  {language === 'ar'
+                    ? "في أودو، يتم تكوين إعدادات تقييم المخزون بشكل أساسي على مستوى فئة المنتج:"
+                    : "In Odoo, inventory valuation settings are primarily configured at the product category level:"
+                  }
                 </p>
-                <ol className="space-y-2 list-decimal pl-5">
-                  <li>Go to <strong>Inventory {'->'} Configuration {'->'} Product Categories</strong></li>
-                  <li>Select a product category or create a new one</li>
-                  <li>On the <strong>"Inventory Valuation"</strong> tab, configure the following:
-                    <ul className="space-y-1 list-disc pl-5 mt-2">
-                      <li><strong>Costing Method:</strong> Choose between Standard Price, FIFO, or Average</li>
-                      <li><strong>Inventory Valuation:</strong> Select between Automated or Manual</li>
-                      <li>Configure the appropriate stock accounts for this category</li>
+                <ol className={`space-y-2 list-decimal ${language === 'ar' ? 'pr-5 text-right' : 'pl-5'}`}>
+                  <li>
+                    {language === 'ar'
+                      ? <>اذهب إلى <strong>المخزون {'->'} التكوين {'->'} فئات المنتجات</strong></>
+                      : <>Go to <strong>Inventory {'->'} Configuration {'->'} Product Categories</strong></>
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? "اختر فئة منتج أو أنشئ فئة جديدة"
+                      : "Select a product category or create a new one"
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? <>في تبويب <strong>"تقييم المخزون"</strong>، تكوين التالي:</>
+                      : <>On the <strong>"Inventory Valuation"</strong> tab, configure the following:</>
+                    }
+                    <ul className={`space-y-1 list-disc mt-2 ${language === 'ar' ? 'pr-5 text-right' : 'pl-5'}`}>
+                      <li>
+                        {language === 'ar'
+                          ? <><strong>طريقة التكلفة:</strong> اختر بين السعر المعياري أو الوارد أولاً يصرف أولاً أو المتوسط</>
+                          : <><strong>Costing Method:</strong> Choose between Standard Price, FIFO, or Average</>
+                        }
+                      </li>
+                      <li>
+                        {language === 'ar'
+                          ? <><strong>تقييم المخزون:</strong> اختر بين التلقائي أو اليدوي</>
+                          : <><strong>Inventory Valuation:</strong> Select between Automated or Manual</>
+                        }
+                      </li>
+                      <li>
+                        {language === 'ar'
+                          ? "تكوين حسابات المخزون المناسبة لهذه الفئة"
+                          : "Configure the appropriate stock accounts for this category"
+                        }
+                      </li>
                     </ul>
                   </li>
-                  <li>Save the configuration</li>
+                  <li>
+                    {language === 'ar' ? "احفظ التكوين" : "Save the configuration"}
+                  </li>
                 </ol>
                 <p>
-                  It's important to note that these settings are inherited by all products in the category, so organize your product categories strategically based on valuation and accounting needs.
+                  {language === 'ar'
+                    ? "من المهم ملاحظة أن هذه الإعدادات تورث من قبل جميع المنتجات في الفئة، لذا نظم فئات منتجاتك استراتيجياً بناءً على احتياجات التقييم والمحاسبة."
+                    : "It's important to note that these settings are inherited by all products in the category, so organize your product categories strategically based on valuation and accounting needs."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000] mt-4">3. Product Cost Configuration</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '3. تكوين تكلفة المنتج' : '3. Product Cost Configuration'}
+                </h3>
                 <p>
-                  Finally, you need to configure the costs for individual products:
+                  {language === 'ar'
+                    ? "أخيراً، تحتاج إلى تكوين التكاليف للمنتجات الفردية:"
+                    : "Finally, you need to configure the costs for individual products:"
+                  }
                 </p>
-                <ol className="space-y-2 list-decimal pl-5">
-                  <li>Go to <strong>Inventory {'->'} Products {'->'} Products</strong></li>
-                  <li>Select a product or create a new one</li>
-                  <li>In the <strong>"Cost"</strong> field, enter the standard cost of the product</li>
-                  <li>For products using Standard Price valuation, this will be the fixed cost used for all transactions</li>
-                  <li>For products using FIFO or Average valuation, this will be the initial cost, which will be updated automatically as transactions occur</li>
-                  <li>Save the product</li>
+                <ol className={`space-y-2 list-decimal ${language === 'ar' ? 'pr-5 text-right' : 'pl-5'}`}>
+                  <li>
+                    {language === 'ar'
+                      ? <>اذهب إلى <strong>المخزون {'->'} المنتجات {'->'} المنتجات</strong></>
+                      : <>Go to <strong>Inventory {'->'} Products {'->'} Products</strong></>
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? "اختر منتجاً أو أنشئ منتجاً جديداً"
+                      : "Select a product or create a new one"
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? <>في حقل <strong>"التكلفة"</strong>، أدخل التكلفة المعيارية للمنتج</>
+                      : <>In the <strong>"Cost"</strong> field, enter the standard cost of the product</>
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? "للمنتجات التي تستخدم تقييم السعر المعياري، ستكون هذه التكلفة الثابتة المستخدمة لجميع المعاملات"
+                      : "For products using Standard Price valuation, this will be the fixed cost used for all transactions"
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? "للمنتجات التي تستخدم تقييم الوارد أولاً يصرف أولاً أو المتوسط، ستكون هذه التكلفة الأولية، والتي ستُحدث تلقائياً عند حدوث المعاملات"
+                      : "For products using FIFO or Average valuation, this will be the initial cost, which will be updated automatically as transactions occur"
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar' ? "احفظ المنتج" : "Save the product"}
+                  </li>
                 </ol>
                 
-                <h2 id="reporting" className="scroll-mt-20 font-black text-[#000000] mt-8">Inventory Valuation Reports</h2>
+                <h2 id="reporting" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'تقارير تقييم المخزون' : 'Inventory Valuation Reports'}
+                </h2>
                 <p>
-                  Odoo 14 provides several reports to help you monitor and analyze your inventory valuation:
+                  {language === 'ar'
+                    ? "يوفر أودو 14 عدة تقارير لمساعدتك في مراقبة وتحليل تقييم مخزونك:"
+                    : "Odoo 14 provides several reports to help you monitor and analyze your inventory valuation:"
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">1. Inventory Valuation Report</h3>
+                <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '1. تقرير تقييم المخزون' : '1. Inventory Valuation Report'}
+                </h3>
                 <p>
-                  This is the primary report for reviewing your inventory value:
+                  {language === 'ar'
+                    ? "هذا هو التقرير الأساسي لمراجعة قيمة مخزونك:"
+                    : "This is the primary report for reviewing your inventory value:"
+                  }
                 </p>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Access:</strong> Go to <strong>Inventory {'->'} Reporting {'->'} Inventory Valuation</strong>
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الوصول:' : 'Access:'}
+                      </strong> {language === 'ar'
+                        ? <>اذهب إلى <strong>المخزون {'->'} التقارير {'->'} تقييم المخزون</strong></>
+                        : <>Go to <strong>Inventory {'->'} Reporting {'->'} Inventory Valuation</strong></>
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Features:</strong> Shows the current quantity and value of each product in stock, with filtering options by location, product category, and more.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الميزات:' : 'Features:'}
+                      </strong> {language === 'ar'
+                        ? 'يعرض الكمية والقيمة الحالية لكل منتج في المخزون، مع خيارات التصفية حسب الموقع وفئة المنتج والمزيد.'
+                        : 'Shows the current quantity and value of each product in stock, with filtering options by location, product category, and more.'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Usage:</strong> Use this report for period-end valuation, financial reporting, and auditing purposes.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الاستخدام:' : 'Usage:'}
+                      </strong> {language === 'ar'
+                        ? 'استخدم هذا التقرير لتقييم نهاية الفترة والتقارير المالية وأغراض المراجعة.'
+                        : 'Use this report for period-end valuation, financial reporting, and auditing purposes.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">2. Stock Move Valuation Report</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '2. تقرير تقييم حركات المخزون' : '2. Stock Move Valuation Report'}
+                </h3>
                 <p>
-                  This report provides a detailed history of all stock movements with their associated values:
+                  {language === 'ar'
+                    ? "يوفر هذا التقرير تاريخاً مفصلاً لجميع حركات المخزون مع قيمها المرتبطة:"
+                    : "This report provides a detailed history of all stock movements with their associated values:"
+                  }
                 </p>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Access:</strong> Go to <strong>Inventory {'->'} Reporting {'->'} Stock Moves</strong> and enable the valuation columns
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الوصول:' : 'Access:'}
+                      </strong> {language === 'ar'
+                        ? <>اذهب إلى <strong>المخزون {'->'} التقارير {'->'} حركات المخزون</strong> وفعّل أعمدة التقييم</>
+                        : <>Go to <strong>Inventory {'->'} Reporting {'->'} Stock Moves</strong> and enable the valuation columns</>
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Features:</strong> Shows each inventory movement with its date, quantity, unit cost, and total value
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الميزات:' : 'Features:'}
+                      </strong> {language === 'ar'
+                        ? 'يعرض كل حركة مخزون مع تاريخها وكميتها وتكلفة الوحدة والقيمة الإجمالية'
+                        : 'Shows each inventory movement with its date, quantity, unit cost, and total value'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Usage:</strong> Use this report to analyze historical cost changes, investigate valuation discrepancies, and track the value of goods received or shipped.
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الاستخدام:' : 'Usage:'}
+                      </strong> {language === 'ar'
+                        ? 'استخدم هذا التقرير لتحليل تغييرات التكلفة التاريخية والتحقيق في تناقضات التقييم وتتبع قيمة البضائع المستلمة أو المشحونة.'
+                        : 'Use this report to analyze historical cost changes, investigate valuation discrepancies, and track the value of goods received or shipped.'
+                      }
                     </div>
                   </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000] mt-4">3. Accounting Reports</h3>
+                <h3 className={`font-bold text-[#000000] mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '3. التقارير المحاسبية' : '3. Accounting Reports'}
+                </h3>
                 <p>
-                  Several accounting reports also provide inventory valuation insights:
+                  {language === 'ar'
+                    ? "عدة تقارير محاسبية توفر أيضاً رؤى حول تقييم المخزون:"
+                    : "Several accounting reports also provide inventory valuation insights:"
+                  }
                 </p>
                 <ul className="space-y-2">
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Balance Sheet:</strong> Shows the total inventory value as an asset
+                      <strong className="text-black">
+                        {language === 'ar' ? 'الميزانية العمومية:' : 'Balance Sheet:'}
+                      </strong> {language === 'ar'
+                        ? 'تُظهر قيمة المخزون الإجمالية كأصل'
+                        : 'Shows the total inventory value as an asset'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">General Ledger:</strong> Provides details of all transactions affecting inventory accounts
+                      <strong className="text-black">
+                        {language === 'ar' ? 'دفتر الأستاذ العام:' : 'General Ledger:'}
+                      </strong> {language === 'ar'
+                        ? 'يوفر تفاصيل جميع المعاملات التي تؤثر على حسابات المخزون'
+                        : 'Provides details of all transactions affecting inventory accounts'
+                      }
                     </div>
                   </li>
-                  <li className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mt-1 mr-2 flex-shrink-0" />
+                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <div>
-                      <strong className="text-black">Trial Balance:</strong> Shows the balance of inventory accounts at a specific date
+                      <strong className="text-black">
+                        {language === 'ar' ? 'ميزان المراجعة:' : 'Trial Balance:'}
+                      </strong> {language === 'ar'
+                        ? 'يُظهر رصيد حسابات المخزون في تاريخ محدد'
+                        : 'Shows the balance of inventory accounts at a specific date'
+                      }
                     </div>
                   </li>
                 </ul>
