@@ -278,17 +278,23 @@ export default function BenefitsOfOdooBlogPost() {
                         {language === 'ar' ? 'تحسين اتخاذ القرارات' : 'Enhanced Decision-Making'}
                       </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#saudi-compliance" className="hover:text-primary transition-colors">Saudi Arabia Regulatory Compliance</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#saudi-compliance" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'الامتثال التنظيمي للمملكة العربية السعودية' : 'Saudi Arabia Regulatory Compliance'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#scalability" className="hover:text-primary transition-colors">Scalability and Flexibility</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#scalability" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'قابلية التوسع والمرونة' : 'Scalability and Flexibility'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#conclusion" className="hover:text-primary transition-colors">Conclusion</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#conclusion" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'الخاتمة' : 'Conclusion'}
+                      </a>
                     </li>
                   </ul>
                 </CardContent>
@@ -300,14 +306,22 @@ export default function BenefitsOfOdooBlogPost() {
         {/* Blog Content */}
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
+            <div className={`max-w-4xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
               <div className="prose prose-lg prose-teal max-w-none">
-                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">Introduction</h2>
+                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">
+                  {language === 'ar' ? 'المقدمة' : 'Introduction'}
+                </h2>
                 <p>
-                  In the rapidly evolving business environment of Saudi Arabia, companies are increasingly turning to Enterprise Resource Planning (ERP) solutions to streamline operations, improve efficiency, and maintain competitiveness. Odoo, a comprehensive and modular ERP system, has emerged as a preferred choice for businesses across various sectors in the Kingdom.
+                  {language === 'ar'
+                    ? 'في بيئة الأعمال سريعة التطور في المملكة العربية السعودية، تتجه الشركات بشكل متزايد إلى حلول تخطيط موارد المؤسسات (ERP) لتبسيط العمليات وتحسين الكفاءة والحفاظ على القدرة التنافسية. لقد برز نظام أودو، وهو نظام شامل ومعياري لتخطيط موارد المؤسسات، كخيار مفضل للشركات عبر القطاعات المختلفة في المملكة.'
+                    : 'In the rapidly evolving business environment of Saudi Arabia, companies are increasingly turning to Enterprise Resource Planning (ERP) solutions to streamline operations, improve efficiency, and maintain competitiveness. Odoo, a comprehensive and modular ERP system, has emerged as a preferred choice for businesses across various sectors in the Kingdom.'
+                  }
                 </p>
                 <p>
-                  As a certified Odoo Silver Partner in Saudi Arabia, Accurate Management Systems has helped numerous businesses implement Odoo ERP solutions tailored to their specific needs and the unique requirements of the Saudi market. This article explores the key benefits that Saudi businesses can realize through professional Odoo ERP implementation services.
+                  {language === 'ar'
+                    ? 'كشريك فضي معتمد لأودو في المملكة العربية السعودية، ساعدت شركة أكيوريت لأنظمة الإدارة العديد من الشركات في تنفيذ حلول أودو لتخطيط موارد المؤسسات المصممة خصيصاً لتلبية احتياجاتهم المحددة ومتطلبات السوق السعودي الفريدة. يستكشف هذا المقال الفوائد الرئيسية التي يمكن للشركات السعودية تحقيقها من خلال خدمات تطبيق أودو المهنية لتخطيط موارد المؤسسات.'
+                    : 'As a certified Odoo Silver Partner in Saudi Arabia, Accurate Management Systems has helped numerous businesses implement Odoo ERP solutions tailored to their specific needs and the unique requirements of the Saudi market. This article explores the key benefits that Saudi businesses can realize through professional Odoo ERP implementation services.'
+                  }
                 </p>
                 
                 {/* Space for Image 1 */}
@@ -315,35 +329,103 @@ export default function BenefitsOfOdooBlogPost() {
                   [Image placeholder: Overview of Odoo ERP benefits for Saudi businesses]
                 </div>
                 
-                <h2 id="operational-efficiency" className="scroll-mt-20 font-black text-[#000000] mt-8">Improved Operational Efficiency</h2>
+                <h2 id="operational-efficiency" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'تحسين الكفاءة التشغيلية' : 'Improved Operational Efficiency'}
+                </h2>
                 <p>
-                  One of the primary advantages of implementing Odoo ERP in Saudi businesses is the substantial improvement in operational efficiency. By integrating various business functions into a single platform, Odoo eliminates silos and creates a unified workflow that reduces redundancy and manual interventions.
+                  {language === 'ar'
+                    ? 'إحدى المزايا الأساسية لتطبيق نظام أودو لتخطيط موارد المؤسسات في الشركات السعودية هي التحسن الكبير في الكفاءة التشغيلية. من خلال دمج مختلف وظائف الأعمال في منصة واحدة، يزيل أودو العوائق ويخلق سير عمل موحد يقلل من التكرار والتدخلات اليدوية.'
+                    : 'One of the primary advantages of implementing Odoo ERP in Saudi businesses is the substantial improvement in operational efficiency. By integrating various business functions into a single platform, Odoo eliminates silos and creates a unified workflow that reduces redundancy and manual interventions.'
+                  }
                 </p>
-                <h3 className="font-bold text-[#000000]">Process Automation</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'أتمتة العمليات' : 'Process Automation'}
+                </h3>
                 <p>
-                  Odoo provides extensive automation capabilities across various business processes:
+                  {language === 'ar'
+                    ? 'يوفر أودو قدرات أتمتة واسعة عبر عمليات الأعمال المختلفة:'
+                    : 'Odoo provides extensive automation capabilities across various business processes:'
+                  }
                 </p>
                 <ul>
-                  <li><strong>Automated inventory management:</strong> Real-time tracking, automatic reordering, and barcode scanning capabilities.</li>
-                  <li><strong>Streamlined procurement:</strong> Automated purchase orders, vendor management, and approval workflows.</li>
-                  <li><strong>Sales automation:</strong> From lead generation to order processing and customer relationship management.</li>
-                  <li><strong>Accounting workflows:</strong> Automated invoicing, payment reconciliation, and financial reporting.</li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'إدارة المخزون الآلية:' : 'Automated inventory management:'}
+                    </strong>
+                    {language === 'ar' 
+                      ? ' تتبع في الوقت الفعلي، إعادة الطلب التلقائي، وقدرات مسح الباركود.'
+                      : ' Real-time tracking, automatic reordering, and barcode scanning capabilities.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تبسيط المشتريات:' : 'Streamlined procurement:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' أوامر الشراء الآلية، إدارة الموردين، وسير عمل الموافقات.'
+                      : ' Automated purchase orders, vendor management, and approval workflows.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'أتمتة المبيعات:' : 'Sales automation:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' من توليد العملاء المحتملين إلى معالجة الطلبات وإدارة علاقات العملاء.'
+                      : ' From lead generation to order processing and customer relationship management.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'سير عمل المحاسبة:' : 'Accounting workflows:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' الفوترة الآلية، تسوية المدفوعات، والتقارير المالية.'
+                      : ' Automated invoicing, payment reconciliation, and financial reporting.'
+                    }
+                  </li>
                 </ul>
                 <p>
-                  These automation features significantly reduce manual effort, minimize errors, and allow your team to focus on value-added activities rather than routine administrative tasks.
+                  {language === 'ar'
+                    ? 'تقلل ميزات الأتمتة هذه بشكل كبير من الجهد اليدوي، وتقلل من الأخطاء، وتسمح لفريقك بالتركيز على الأنشطة ذات القيمة المضافة بدلاً من المهام الإدارية الروتينية.'
+                    : 'These automation features significantly reduce manual effort, minimize errors, and allow your team to focus on value-added activities rather than routine administrative tasks.'
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Streamlined Workflows</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'سير العمل المبسط' : 'Streamlined Workflows'}
+                </h3>
                 <p>
-                  Odoo's integrated approach ensures that data flows seamlessly between departments. For example:
+                  {language === 'ar'
+                    ? 'يضمن النهج المتكامل لأودو تدفق البيانات بسلاسة بين الإدارات. على سبيل المثال:'
+                    : "Odoo's integrated approach ensures that data flows seamlessly between departments. For example:"
+                  }
                 </p>
                 <ul>
-                  <li>When a sales order is created, it automatically updates inventory, triggers procurement if needed, and generates relevant financial entries.</li>
-                  <li>Customer information entered in the CRM is instantly available to sales, support, and accounting teams.</li>
-                  <li>Production orders automatically update inventory levels and resource allocation.</li>
+                  <li>
+                    {language === 'ar'
+                      ? 'عند إنشاء أمر بيع، يتم تحديث المخزون تلقائياً، وتشغيل المشتريات إذا لزم الأمر، وإنتاج القيود المالية ذات الصلة.'
+                      : 'When a sales order is created, it automatically updates inventory, triggers procurement if needed, and generates relevant financial entries.'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'معلومات العملاء المدخلة في نظام إدارة علاقات العملاء متاحة فوراً لفرق المبيعات والدعم والمحاسبة.'
+                      : 'Customer information entered in the CRM is instantly available to sales, support, and accounting teams.'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'أوامر الإنتاج تحدث تلقائياً مستويات المخزون وتخصيص الموارد.'
+                      : 'Production orders automatically update inventory levels and resource allocation.'
+                    }
+                  </li>
                 </ul>
                 <p>
-                  This integration eliminates data re-entry, reduces processing time, and creates a more responsive and agile organization.
+                  {language === 'ar'
+                    ? 'يزيل هذا التكامل إعادة إدخال البيانات، ويقلل وقت المعالجة، وينشئ منظمة أكثر استجابة ومرونة.'
+                    : 'This integration eliminates data re-entry, reduces processing time, and creates a more responsive and agile organization.'
+                  }
                 </p>
                 
                 {/* Space for Image 2 */}
@@ -351,63 +433,202 @@ export default function BenefitsOfOdooBlogPost() {
                   [Image placeholder: Diagram showing streamlined workflows in Odoo]
                 </div>
                 
-                <h2 id="cost-reduction" className="scroll-mt-20 font-black text-[#000000] mt-8">Cost Reduction and ROI</h2>
+                <h2 id="cost-reduction" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'تقليل التكاليف وعائد الاستثمار' : 'Cost Reduction and ROI'}
+                </h2>
                 <p>
-                  Implementing Odoo ERP can lead to significant cost savings and a strong return on investment for Saudi businesses.
+                  {language === 'ar'
+                    ? 'يمكن أن يؤدي تطبيق نظام أودو لتخطيط موارد المؤسسات إلى وفورات كبيرة في التكاليف وعائد استثمار قوي للشركات السعودية.'
+                    : 'Implementing Odoo ERP can lead to significant cost savings and a strong return on investment for Saudi businesses.'
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Reduced Operational Costs</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'تقليل التكاليف التشغيلية' : 'Reduced Operational Costs'}
+                </h3>
                 <p>
-                  Odoo helps reduce operational costs in several ways:
+                  {language === 'ar'
+                    ? 'يساعد أودو في تقليل التكاليف التشغيلية بعدة طرق:'
+                    : 'Odoo helps reduce operational costs in several ways:'
+                  }
                 </p>
                 <ul>
-                  <li><strong>Lower IT infrastructure costs:</strong> Odoo can be deployed in the cloud, eliminating the need for expensive on-premises hardware and maintenance.</li>
-                  <li><strong>Decreased labor costs:</strong> Automation reduces the need for manual data entry and processing.</li>
-                  <li><strong>Improved inventory management:</strong> Better inventory visibility helps optimize stock levels, reducing carrying costs and minimizing waste.</li>
-                  <li><strong>Enhanced resource utilization:</strong> Better planning and allocation of resources across the organization.</li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تكاليف أقل للبنية التحتية لتقنية المعلومات:' : 'Lower IT infrastructure costs:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' يمكن نشر أودو على السحابة، مما يلغي الحاجة إلى أجهزة وصيانة مكلفة في الموقع.'
+                      : ' Odoo can be deployed in the cloud, eliminating the need for expensive on-premises hardware and maintenance.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'انخفاض تكاليف العمالة:' : 'Decreased labor costs:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' تقلل الأتمتة من الحاجة إلى إدخال البيانات والمعالجة اليدوية.'
+                      : ' Automation reduces the need for manual data entry and processing.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تحسين إدارة المخزون:' : 'Improved inventory management:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' رؤية أفضل للمخزون تساعد في تحسين مستويات المخزون، مما يقلل تكاليف التخزين ويقلل الهدر.'
+                      : ' Better inventory visibility helps optimize stock levels, reducing carrying costs and minimizing waste.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تحسين استخدام الموارد:' : 'Enhanced resource utilization:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' تخطيط وتوزيع أفضل للموارد عبر المنظمة.'
+                      : ' Better planning and allocation of resources across the organization.'
+                    }
+                  </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000]">Affordable Licensing Model</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'نموذج ترخيص ميسور التكلفة' : 'Affordable Licensing Model'}
+                </h3>
                 <p>
-                  Compared to other ERP solutions, Odoo offers a more flexible and cost-effective licensing model:
+                  {language === 'ar'
+                    ? 'مقارنة بحلول تخطيط موارد المؤسسات الأخرى، يقدم أودو نموذج ترخيص أكثر مرونة وفعالية من حيث التكلفة:'
+                    : 'Compared to other ERP solutions, Odoo offers a more flexible and cost-effective licensing model:'
+                  }
                 </p>
                 <ul>
-                  <li>Modular approach allows businesses to implement only the features they need.</li>
-                  <li>Option to combine free Community Edition modules with paid Enterprise features.</li>
-                  <li>Subscription-based pricing provides predictable costs and easier budgeting.</li>
-                  <li>Lower total cost of ownership compared to traditional ERP systems.</li>
+                  <li>
+                    {language === 'ar'
+                      ? 'النهج المعياري يسمح للشركات بتطبيق الميزات التي تحتاجها فقط.'
+                      : 'Modular approach allows businesses to implement only the features they need.'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'خيار دمج وحدات الإصدار المجتمعي المجانية مع ميزات المؤسسة المدفوعة.'
+                      : 'Option to combine free Community Edition modules with paid Enterprise features.'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'التسعير القائم على الاشتراك يوفر تكاليف قابلة للتنبؤ وميزانية أسهل.'
+                      : 'Subscription-based pricing provides predictable costs and easier budgeting.'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'إجمالي تكلفة ملكية أقل مقارنة بأنظمة تخطيط موارد المؤسسات التقليدية.'
+                      : 'Lower total cost of ownership compared to traditional ERP systems.'
+                    }
+                  </li>
                 </ul>
                 
                 <figure className="my-8">
                   <OdooBenefitsChart className="w-full h-auto" />
-                  <figcaption className="text-center text-sm text-gray-500 mt-2">Figure 1: Key Benefits of Odoo ERP Implementation for Saudi Businesses</figcaption>
+                  <figcaption className="text-center text-sm text-gray-500 mt-2">
+                    {language === 'ar'
+                      ? 'الشكل 1: الفوائد الرئيسية لتطبيق أودو لتخطيط موارد المؤسسات للشركات السعودية'
+                      : 'Figure 1: Key Benefits of Odoo ERP Implementation for Saudi Businesses'
+                    }
+                  </figcaption>
                 </figure>
                 
-                <h2 id="data-management" className="scroll-mt-20 font-black text-[#000000] mt-8">Centralized Data Management</h2>
+                <h2 id="data-management" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'إدارة البيانات المركزية' : 'Centralized Data Management'}
+                </h2>
                 <p>
-                  Odoo provides a centralized database that serves as a single source of truth for your entire organization, addressing a common challenge for Saudi businesses that often operate with disconnected systems.
+                  {language === 'ar'
+                    ? 'يوفر أودو قاعدة بيانات مركزية تعمل كمصدر واحد للحقيقة لمنظمتك بأكملها، مما يعالج التحدي الشائع للشركات السعودية التي تعمل غالباً بأنظمة منفصلة.'
+                    : 'Odoo provides a centralized database that serves as a single source of truth for your entire organization, addressing a common challenge for Saudi businesses that often operate with disconnected systems.'
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Unified Data Repository</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'مستودع البيانات الموحد' : 'Unified Data Repository'}
+                </h3>
                 <p>
-                  With Odoo, all business data is stored in a unified database, offering several advantages:
+                  {language === 'ar'
+                    ? 'مع أودو، يتم تخزين جميع بيانات الأعمال في قاعدة بيانات موحدة، مما يوفر عدة مزايا:'
+                    : 'With Odoo, all business data is stored in a unified database, offering several advantages:'
+                  }
                 </p>
                 <ul>
-                  <li><strong>Elimination of data silos:</strong> No more disconnected information spread across different departments.</li>
-                  <li><strong>Reduced data duplication:</strong> Customer, product, and transaction data is stored once and shared across modules.</li>
-                  <li><strong>Improved data consistency:</strong> Updates are immediately available to all parts of the system.</li>
-                  <li><strong>Enhanced data security:</strong> Centralized security policies and access controls.</li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'إزالة صوامع البيانات:' : 'Elimination of data silos:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' لا مزيد من المعلومات المنفصلة المنتشرة عبر الإدارات المختلفة.'
+                      : ' No more disconnected information spread across different departments.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تقليل تكرار البيانات:' : 'Reduced data duplication:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' بيانات العملاء والمنتجات والمعاملات مخزنة مرة واحدة ومشتركة عبر الوحدات.'
+                      : ' Customer, product, and transaction data is stored once and shared across modules.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تحسين اتساق البيانات:' : 'Improved data consistency:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' التحديثات متاحة فوراً لجميع أجزاء النظام.'
+                      : ' Updates are immediately available to all parts of the system.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تحسين أمان البيانات:' : 'Enhanced data security:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' سياسات أمان مركزية وضوابط وصول.'
+                      : ' Centralized security policies and access controls.'
+                    }
+                  </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000]">Real-time Information Access</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'الوصول للمعلومات في الوقت الفعلي' : 'Real-time Information Access'}
+                </h3>
                 <p>
-                  The centralized data management in Odoo enables:
+                  {language === 'ar'
+                    ? 'تمكن إدارة البيانات المركزية في أودو من:'
+                    : 'The centralized data management in Odoo enables:'
+                  }
                 </p>
                 <ul>
-                  <li>Real-time visibility into operations, inventory, sales, and financial performance.</li>
-                  <li>Instant access to current information for employees across departments.</li>
-                  <li>Up-to-date dashboards and reports for management.</li>
-                  <li>Improved coordination between teams based on shared information.</li>
+                  <li>
+                    {language === 'ar'
+                      ? 'رؤية في الوقت الفعلي للعمليات والمخزون والمبيعات والأداء المالي.'
+                      : 'Real-time visibility into operations, inventory, sales, and financial performance.'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'وصول فوري للمعلومات الحالية للموظفين عبر الإدارات.'
+                      : 'Instant access to current information for employees across departments.'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'لوحات معلومات وتقارير محدثة للإدارة.'
+                      : 'Up-to-date dashboards and reports for management.'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'تحسين التنسيق بين الفرق بناءً على المعلومات المشتركة.'
+                      : 'Improved coordination between teams based on shared information.'
+                    }
+                  </li>
                 </ul>
                 
                 {/* Space for Image 3 */}
