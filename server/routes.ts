@@ -85,6 +85,11 @@ export function generatePageMetaTags(urlPath: string): { title: string; descript
       description: "Access comprehensive Odoo training materials, videos and documentation covering all modules. Learn Odoo from basic to advanced levels.",
       keywords: "Odoo training materials, training videos, ERP tutorials, Odoo documentation, learning resources"
     },
+    "/resources/downloads": {
+      title: "Downloads | Odoo PDF Resources & Implementation Guides",
+      description: "Download comprehensive PDF guides, comparisons, and implementation resources for Odoo ERP. Access expert insights and best practices for successful Odoo deployment.",
+      keywords: "Odoo downloads, PDF resources, implementation guides, ERP documentation, Odoo vs SAP, system comparison guides"
+    },
     "/blog": {
       title: "Odoo Blog | ERP Insights & Best Practices",
       description: "Latest insights, tips and best practices for Odoo ERP implementation and business management from our expert consultants.",

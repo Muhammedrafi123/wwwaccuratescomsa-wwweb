@@ -187,6 +187,11 @@ export default function Header() {
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/resources/downloads`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "التحميلات" : "Downloads"}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
                           <Link href={`${language === 'ar' ? '/ar' : ''}/blog`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? "المدونة" : "Blog"}
                           </Link>
@@ -414,6 +419,13 @@ export default function Header() {
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             Training Materials
+                          </Link>
+                          <Link
+                            href="/resources/downloads"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Downloads
                           </Link>
                           <Link
                             href="/blog"

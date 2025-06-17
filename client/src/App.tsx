@@ -35,6 +35,7 @@ import OdooTrainingSupport from "@/pages/OdooTrainingSupport";
 import OdooTraining from "@/pages/OdooTraining";
 import OdooTrainingService from "@/pages/OdooTrainingService";
 import Resources from "@/pages/Resources";
+import Downloads from "@/pages/Downloads";
 
 import OdooIntegration from "@/pages/OdooIntegration";
 import OdooRiyadh from "@/pages/OdooRiyadh";
@@ -98,6 +99,7 @@ function Router() {
           <Route path="/services/odoo-training" component={OdooTrainingService} />
           <Route path="/resources" component={Resources} />
           <Route path="/resources/training-materials" component={OdooTraining} />
+          <Route path="/resources/downloads" component={Downloads} />
           <Route path="/resources/training-videos" component={() => { 
             window.location.replace('/resources/training-materials'); 
             return null; 
@@ -164,6 +166,7 @@ function Router() {
           <Route path="/ar/services/odoo-training" component={OdooTrainingService} />
           <Route path="/ar/resources" component={Resources} />
           <Route path="/ar/resources/training-materials" component={OdooTraining} />
+          <Route path="/ar/resources/downloads" component={Downloads} />
           <Route path="/ar/resources/training-videos" component={() => { 
             window.location.replace('/ar/resources/training-materials'); 
             return null; 
