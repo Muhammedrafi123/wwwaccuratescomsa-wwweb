@@ -35,7 +35,12 @@ export default function ZatcaBlogPost() {
   const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
-  const blogTitle = "ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know";
+  
+  const getPageTitle = () => {
+    return language === 'ar' 
+      ? 'الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو: ما تحتاج الشركات السعودية معرفته'
+      : 'ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know';
+  };
   
   const handleCopyLink = () => {
     navigator.clipboard.writeText(currentUrl).then(() => {
@@ -45,11 +50,14 @@ export default function ZatcaBlogPost() {
   };
   
   const shareViaEmail = () => {
-    window.location.href = `mailto:?subject=${encodeURIComponent(blogTitle)}&body=${encodeURIComponent(`Check out this article: ${currentUrl}`)}`;
+    const subject = encodeURIComponent(getPageTitle());
+    const body = encodeURIComponent(`${language === 'ar' ? 'اطلع على هذا المقال:' : 'Check out this article:'} ${currentUrl}`);
+    window.location.href = `mailto:?subject=${subject}&body=${body}`;
   };
   
   const shareViaTwitter = () => {
-    window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(currentUrl)}&text=${encodeURIComponent(blogTitle)}`, '_blank');
+    const text = encodeURIComponent(getPageTitle());
+    window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(currentUrl)}&text=${text}`, '_blank');
   };
   
   const shareViaLinkedIn = () => {
@@ -57,7 +65,8 @@ export default function ZatcaBlogPost() {
   };
   
   const shareViaWhatsApp = () => {
-    window.open(`https://wa.me/966536263303?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
+    const text = encodeURIComponent(`${getPageTitle()}: ${currentUrl}`);
+    window.open(`https://wa.me/966536263303?text=${text}`, '_blank');
   };
   
   return (
@@ -97,7 +106,7 @@ export default function ZatcaBlogPost() {
         }
         ogType="article"
       />
-      <main className="pb-8">
+      <main className="pb-8" dir={language === 'ar' ? 'rtl' : 'ltr'}>
         {/* Hero Section */}
         {/* Banner */}
         <section className="relative">
@@ -108,8 +117,11 @@ export default function ZatcaBlogPost() {
             <div className="max-w-6xl mx-auto">
               <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
                 <Button variant="secondary" className="mb-4 rounded-full" size="sm">
-                  <ArrowLeft className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
-                  {language === 'ar' ? 'العودة إلى المدونة' : 'Back to Blog'}
+                  {language === 'ar' ? (
+                    <>العودة إلى المدونة <ArrowLeft className="h-4 w-4 ml-2 rotate-180" /></>
+                  ) : (
+                    <><ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog</>
+                  )}
                 </Button>
               </Link>
             </div>
@@ -132,7 +144,7 @@ export default function ZatcaBlogPost() {
                   <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
                   <span>{language === 'ar' ? '٦ دقائق للقراءة' : '6 min read'}</span>
                 </div>
-                <div className="flex items-center ml-auto">
+                <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
                     <PopoverTrigger asChild>
                       <Button variant="outline" className="rounded-full" size="sm">
@@ -310,57 +322,188 @@ export default function ZatcaBlogPost() {
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="prose prose-lg prose-teal max-w-none">
-                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">What is ZATCA E-Invoicing?</h2>
+              <div className={`prose prose-lg prose-teal max-w-none ${language === 'ar' ? 'text-right' : ''}`}>
+                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">
+                  {language === 'ar' ? 'ما هي الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك؟' : 'What is ZATCA E-Invoicing?'}
+                </h2>
                 <p>
-                  ZATCA (Zakat, Tax and Customs Authority) e-invoicing, also known as "Fatoora" in Saudi Arabia, is an electronic system that requires businesses to generate, manage, and store invoices in electronic format according to specific standards and requirements set by the Saudi tax authorities.
+                  {language === 'ar'
+                    ? 'الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك، المعروفة أيضاً باسم "فاتورة" في المملكة العربية السعودية، هي نظام إلكتروني يتطلب من الشركات إنشاء وإدارة وتخزين الفواتير بتنسيق إلكتروني وفقاً لمعايير ومتطلبات محددة وضعتها السلطات الضريبية السعودية.'
+                    : 'ZATCA (Zakat, Tax and Customs Authority) e-invoicing, also known as "Fatoora" in Saudi Arabia, is an electronic system that requires businesses to generate, manage, and store invoices in electronic format according to specific standards and requirements set by the Saudi tax authorities.'
+                  }
                 </p>
                 <p>
-                  Implemented as part of Saudi Arabia's Vision 2030 initiatives to improve business transparency, reduce tax evasion, and streamline business operations, e-invoicing became mandatory for all businesses operating in Saudi Arabia effective December 4, 2021 (Phase 1), with more stringent integration requirements in Phase 2 (integrating with the ZATCA platform) becoming mandatory in January 2023.
+                  {language === 'ar'
+                    ? 'تم تنفيذها كجزء من مبادرات رؤية المملكة العربية السعودية 2030 لتحسين شفافية الأعمال وتقليل التهرب الضريبي وتبسيط العمليات التجارية، أصبحت الفوترة الإلكترونية إلزامية لجميع الشركات العاملة في المملكة العربية السعودية اعتباراً من 4 ديسمبر 2021 (المرحلة الأولى)، مع متطلبات تكامل أكثر صرامة في المرحلة الثانية (التكامل مع منصة هيئة الزكاة والضريبة والجمارك) أصبحت إلزامية في يناير 2023.'
+                    : 'Implemented as part of Saudi Arabia\'s Vision 2030 initiatives to improve business transparency, reduce tax evasion, and streamline business operations, e-invoicing became mandatory for all businesses operating in Saudi Arabia effective December 4, 2021 (Phase 1), with more stringent integration requirements in Phase 2 (integrating with the ZATCA platform) becoming mandatory in January 2023.'
+                  }
                 </p>
                 
-                <h2 id="requirements" className="scroll-mt-20 font-black text-[#000000] mt-8">ZATCA Compliance Requirements</h2>
-                <p>To comply with ZATCA e-invoicing regulations, businesses must meet several key requirements:</p>
+                <h2 id="requirements" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'متطلبات الامتثال لهيئة الزكاة والضريبة والجمارك' : 'ZATCA Compliance Requirements'}
+                </h2>
+                <p>
+                  {language === 'ar'
+                    ? 'للامتثال لأنظمة الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك، يجب على الشركات الوفاء بعدة متطلبات رئيسية:'
+                    : 'To comply with ZATCA e-invoicing regulations, businesses must meet several key requirements:'
+                  }
+                </p>
                 <ul>
-                  <li><strong>Electronic Format:</strong> All invoices must be generated and stored in electronic format.</li>
-                  <li><strong>QR Codes:</strong> Tax invoices must include QR codes containing specific invoice details.</li>
-                  <li><strong>Electronic Signatures:</strong> Invoices must include electronic signatures for authentication.</li>
-                  <li><strong>Real-time Integration:</strong> In Phase 2, invoices must be integrated in real-time with the ZATCA platform.</li>
-                  <li><strong>Specified Data Fields:</strong> Invoices must include specific data fields required by ZATCA.</li>
-                  <li><strong>Arabic Language:</strong> Invoice information must be available in Arabic in addition to any other language.</li>
-                  <li><strong>Record Keeping:</strong> E-invoices must be stored for at least 6 years.</li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'التنسيق الإلكتروني:' : 'Electronic Format:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' يجب إنشاء وتخزين جميع الفواتير بتنسيق إلكتروني.'
+                      : ' All invoices must be generated and stored in electronic format.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'رموز الاستجابة السريعة:' : 'QR Codes:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' يجب أن تتضمن الفواتير الضريبية رموز استجابة سريعة تحتوي على تفاصيل الفاتورة المحددة.'
+                      : ' Tax invoices must include QR codes containing specific invoice details.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'التوقيعات الإلكترونية:' : 'Electronic Signatures:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' يجب أن تتضمن الفواتير توقيعات إلكترونية للمصادقة.'
+                      : ' Invoices must include electronic signatures for authentication.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'التكامل في الوقت الفعلي:' : 'Real-time Integration:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' في المرحلة الثانية، يجب دمج الفواتير في الوقت الفعلي مع منصة هيئة الزكاة والضريبة والجمارك.'
+                      : ' In Phase 2, invoices must be integrated in real-time with the ZATCA platform.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'حقول البيانات المحددة:' : 'Specified Data Fields:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' يجب أن تتضمن الفواتير حقول البيانات المحددة المطلوبة من هيئة الزكاة والضريبة والجمارك.'
+                      : ' Invoices must include specific data fields required by ZATCA.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'اللغة العربية:' : 'Arabic Language:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' يجب أن تكون معلومات الفاتورة متاحة باللغة العربية بالإضافة إلى أي لغة أخرى.'
+                      : ' Invoice information must be available in Arabic in addition to any other language.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'حفظ السجلات:' : 'Record Keeping:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' يجب تخزين الفواتير الإلكترونية لمدة 6 سنوات على الأقل.'
+                      : ' E-invoices must be stored for at least 6 years.'
+                    }
+                  </li>
                 </ul>
                 
-                <h2 id="phases" className="scroll-mt-20 font-black text-[#000000] mt-8">E-Invoicing Implementation Phases</h2>
+                <h2 id="phases" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'مراحل تنفيذ الفوترة الإلكترونية' : 'E-Invoicing Implementation Phases'}
+                </h2>
                 <p>
-                  ZATCA has implemented e-invoicing in two main phases:
+                  {language === 'ar'
+                    ? 'نفذت هيئة الزكاة والضريبة والجمارك الفوترة الإلكترونية في مرحلتين رئيسيتين:'
+                    : 'ZATCA has implemented e-invoicing in two main phases:'
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Phase 1: Generation and Storage</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'المرحلة الأولى: الإنشاء والتخزين' : 'Phase 1: Generation and Storage'}
+                </h3>
                 <p>
-                  Effective from December 4, 2021, businesses were required to:
+                  {language === 'ar'
+                    ? 'اعتباراً من 4 ديسمبر 2021، كان مطلوباً من الشركات:'
+                    : 'Effective from December 4, 2021, businesses were required to:'
+                  }
                 </p>
                 <ul>
-                  <li>Generate and store tax invoices electronically</li>
-                  <li>Include QR codes on tax invoices</li>
-                  <li>Include all required fields on invoices</li>
-                  <li>Ensure anti-tampering features</li>
+                  <li>
+                    {language === 'ar'
+                      ? 'إنشاء وتخزين الفواتير الضريبية إلكترونياً'
+                      : 'Generate and store tax invoices electronically'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'تضمين رموز الاستجابة السريعة على الفواتير الضريبية'
+                      : 'Include QR codes on tax invoices'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'تضمين جميع الحقول المطلوبة في الفواتير'
+                      : 'Include all required fields on invoices'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'ضمان ميزات مكافحة التلاعب'
+                      : 'Ensure anti-tampering features'
+                    }
+                  </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000]">Phase 2: Integration and Clearance</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'المرحلة الثانية: التكامل والتصديق' : 'Phase 2: Integration and Clearance'}
+                </h3>
                 <p>
-                  Effective from January 1, 2023, businesses must additionally:
+                  {language === 'ar'
+                    ? 'اعتباراً من 1 يناير 2023، يجب على الشركات إضافياً:'
+                    : 'Effective from January 1, 2023, businesses must additionally:'
+                  }
                 </p>
                 <ul>
-                  <li>Integrate their e-invoicing systems with the ZATCA platform</li>
-                  <li>Submit B2B tax invoices for clearance before issuing them to customers</li>
-                  <li>Report B2C simplified tax invoices to ZATCA within 24 hours of issuance</li>
-                  <li>Implement cryptographic features (electronic signatures, etc.)</li>
+                  <li>
+                    {language === 'ar'
+                      ? 'دمج أنظمة الفوترة الإلكترونية الخاصة بهم مع منصة هيئة الزكاة والضريبة والجمارك'
+                      : 'Integrate their e-invoicing systems with the ZATCA platform'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'تقديم فواتير ضريبية من الشركات إلى الشركات للتصديق قبل إصدارها للعملاء'
+                      : 'Submit B2B tax invoices for clearance before issuing them to customers'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'الإبلاغ عن الفواتير الضريبية المبسطة من الشركات إلى المستهلكين لهيئة الزكاة والضريبة والجمارك خلال 24 ساعة من الإصدار'
+                      : 'Report B2C simplified tax invoices to ZATCA within 24 hours of issuance'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'تنفيذ الميزات التشفيرية (التوقيعات الإلكترونية، إلخ)'
+                      : 'Implement cryptographic features (electronic signatures, etc.)'
+                    }
+                  </li>
                 </ul>
                 
                 <figure className="my-8">
                   <ZatcaComplianceChart className="w-full h-auto" />
-                  <figcaption className="text-center text-sm text-gray-500 mt-2">Figure 1: ZATCA E-Invoicing Implementation Phases and Process Flow</figcaption>
+                  <figcaption className="text-center text-sm text-gray-500 mt-2">
+                    {language === 'ar'
+                      ? 'الشكل 1: مراحل تنفيذ الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك وتدفق العملية'
+                      : 'Figure 1: ZATCA E-Invoicing Implementation Phases and Process Flow'
+                    }
+                  </figcaption>
                 </figure>
                 
                 <h2 id="odoo-implementation" className="scroll-mt-20 font-black text-[#000000] mt-8">Implementing ZATCA E-Invoicing in Odoo</h2>
