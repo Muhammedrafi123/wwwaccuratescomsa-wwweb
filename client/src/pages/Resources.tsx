@@ -135,28 +135,61 @@ export default function Resources() {
     }
   ];
 
-  // Screenshots from attached assets
-  const sampleScreenshots = [
+  // Industry use cases linking to solution pages
+  const useCases = [
     {
       id: 1,
-      title: language === 'ar' ? 'إدارة الأسطول في أودو' : 'Odoo Fleet Management',
-      description: language === 'ar' ? 'إدارة المركبات الشاملة وتتبع التكاليف' : 'Comprehensive vehicle management and cost tracking',
-      image: '/attached_assets/Odoo Fleet Management - Vehicles Overview.png',
-      module: language === 'ar' ? 'إدارة الأسطول' : 'Fleet Management'
+      title: language === 'ar' ? 'حلول التجارة الإلكترونية' : 'E-commerce Solutions',
+      description: language === 'ar' ? 'منصة متكاملة لإدارة المتاجر الإلكترونية مع تكامل المخزون والمحاسبة' : 'Integrated platform for e-commerce management with inventory and accounting integration',
+      industry: language === 'ar' ? 'التجارة الإلكترونية' : 'E-commerce',
+      benefits: language === 'ar' ? ['إدارة متكاملة للطلبات', 'تتبع المخزون في الوقت الفعلي', 'تقارير مبيعات شاملة'] : ['Integrated order management', 'Real-time inventory tracking', 'Comprehensive sales reporting'],
+      link: language === 'ar' ? '/ar/services/odoo-ecommerce' : '/services/odoo-ecommerce',
+      icon: '🛒'
     },
     {
       id: 2,
-      title: language === 'ar' ? 'عمليات التصنيع' : 'Manufacturing Operations',
-      description: language === 'ar' ? 'تخطيط الإنتاج وإدارة أوامر العمل' : 'Production planning and work order management',
-      image: '/attached_assets/Odoo Manufacturing - Manufacturing Orders Overview.png',
-      module: language === 'ar' ? 'التصنيع' : 'Manufacturing'
+      title: language === 'ar' ? 'حلول التصنيع والإنتاج' : 'Manufacturing & Production',
+      description: language === 'ar' ? 'إدارة شاملة لعمليات التصنيع من التخطيط إلى التسليم' : 'Comprehensive manufacturing operations management from planning to delivery',
+      industry: language === 'ar' ? 'التصنيع' : 'Manufacturing',
+      benefits: language === 'ar' ? ['تخطيط الإنتاج المتقدم', 'إدارة قوائم المواد', 'مراقبة الجودة'] : ['Advanced production planning', 'Bill of materials management', 'Quality control'],
+      link: language === 'ar' ? '/ar/services/odoo-manufacturing' : '/services/odoo-manufacturing',
+      icon: '🏭'
     },
     {
       id: 3,
-      title: language === 'ar' ? 'إدارة الحضور' : 'Attendance Management',
-      description: language === 'ar' ? 'تتبع حضور الموظفين وسير عمل الموافقات' : 'Employee attendance tracking and approval workflows',
-      image: '/attached_assets/Odoo Attendances – Monthly Overview by Employee.png',
-      module: language === 'ar' ? 'الموارد البشرية' : 'HR Management'
+      title: language === 'ar' ? 'حلول إدارة المشاريع' : 'Project Management Solutions',
+      description: language === 'ar' ? 'أدوات متطورة لإدارة المشاريع وتتبع الوقت والموارد' : 'Advanced tools for project management, time tracking, and resource allocation',
+      industry: language === 'ar' ? 'الخدمات المهنية' : 'Professional Services',
+      benefits: language === 'ar' ? ['تتبع الوقت والمهام', 'إدارة الموارد', 'تقارير الربحية'] : ['Time and task tracking', 'Resource management', 'Profitability reporting'],
+      link: language === 'ar' ? '/ar/services/odoo-project-management' : '/services/odoo-project-management',
+      icon: '📊'
+    },
+    {
+      id: 4,
+      title: language === 'ar' ? 'حلول إدارة الموارد البشرية' : 'Human Resources Management',
+      description: language === 'ar' ? 'نظام شامل لإدارة الموظفين والحضور والرواتب' : 'Comprehensive system for employee management, attendance, and payroll',
+      industry: language === 'ar' ? 'الموارد البشرية' : 'Human Resources',
+      benefits: language === 'ar' ? ['إدارة الموظفين', 'تتبع الحضور', 'معالجة الرواتب'] : ['Employee management', 'Attendance tracking', 'Payroll processing'],
+      link: language === 'ar' ? '/ar/services/odoo-hr' : '/services/odoo-hr',
+      icon: '👥'
+    },
+    {
+      id: 5,
+      title: language === 'ar' ? 'حلول المحاسبة والمالية' : 'Accounting & Financial Solutions',
+      description: language === 'ar' ? 'نظام محاسبي متكامل مع امتثال زاتكا للفوترة الإلكترونية' : 'Integrated accounting system with ZATCA compliance for electronic invoicing',
+      industry: language === 'ar' ? 'المحاسبة والمالية' : 'Accounting & Finance',
+      benefits: language === 'ar' ? ['الامتثال لزاتكا', 'التقارير المالية', 'إدارة الضرائب'] : ['ZATCA compliance', 'Financial reporting', 'Tax management'],
+      link: language === 'ar' ? '/ar/services/odoo-accounting' : '/services/odoo-accounting',
+      icon: '💰'
+    },
+    {
+      id: 6,
+      title: language === 'ar' ? 'حلول إدارة المخزون' : 'Inventory Management Solutions',
+      description: language === 'ar' ? 'إدارة متقدمة للمخزون مع تتبع في الوقت الفعلي وتحسين المخزون' : 'Advanced inventory management with real-time tracking and stock optimization',
+      industry: language === 'ar' ? 'إدارة المخزون' : 'Inventory Management',
+      benefits: language === 'ar' ? ['تتبع المخزون الآلي', 'تحسين مستويات المخزون', 'إدارة المستودعات'] : ['Automated stock tracking', 'Inventory optimization', 'Warehouse management'],
+      link: language === 'ar' ? '/ar/services/odoo-inventory' : '/services/odoo-inventory',
+      icon: '📦'
     }
   ];
 
@@ -168,7 +201,7 @@ export default function Resources() {
       tabs: {
         videos: "Training Videos",
         blog: "Blog Articles",
-        samples: "Live Demos"
+        samples: "Use Cases"
       },
       videos: {
         title: "Featured Training Videos",
@@ -181,8 +214,8 @@ export default function Resources() {
         viewAll: "View All Blog Posts"
       },
       samples: {
-        title: "Live Odoo Demonstrations",
-        description: "Interactive screenshots and real-world examples of Odoo implementations"
+        title: "Odoo Use Cases & Solutions",
+        description: "Explore how different industries leverage Odoo ERP for digital transformation"
       },
       cta: {
         title: "Ready to Get Started?",
@@ -197,7 +230,7 @@ export default function Resources() {
       tabs: {
         videos: "فيديوهات التدريب",
         blog: "مقالات المدونة",
-        samples: "عروض مباشرة"
+        samples: "حالات الاستخدام"
       },
       videos: {
         title: "فيديوهات التدريب المميزة",
@@ -210,8 +243,8 @@ export default function Resources() {
         viewAll: "عرض جميع منشورات المدونة"
       },
       samples: {
-        title: "عروض أودو المباشرة",
-        description: "لقطات شاشة تفاعلية وأمثلة من الواقع لتطبيقات أودو"
+        title: "حالات الاستخدام والحلول",
+        description: "اكتشف كيف تستفيد الصناعات المختلفة من نظام أودو للتحول الرقمي"
       },
       cta: {
         title: "مستعد للبدء؟",
@@ -385,36 +418,62 @@ export default function Resources() {
             </div>
           </TabsContent>
 
-          {/* Samples & Demos Tab */}
+          {/* Use Cases Tab */}
           <TabsContent value="samples">
             <div className="mb-12 text-center">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">{t.samples.title}</h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">{t.samples.description}</p>
             </div>
 
-            {/* Screenshots Gallery */}
+            {/* Use Cases Grid */}
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {sampleScreenshots.map((screenshot) => (
-                <Card key={screenshot.id} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg overflow-hidden">
-                  <div className="aspect-video overflow-hidden">
-                    <img 
-                      src={screenshot.image} 
-                      alt={screenshot.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                    />
-                  </div>
-                  <CardContent className="p-6">
-                    <div className="flex items-center justify-between mb-2">
-                      <CardTitle className="text-lg group-hover:text-primary transition-colors">
-                        {screenshot.title}
-                      </CardTitle>
-                      <Badge variant="outline" className="text-primary border-primary/30">
-                        {screenshot.module}
-                      </Badge>
+              {useCases.map((useCase) => (
+                <Card key={useCase.id} className={`group hover:shadow-xl transition-all duration-300 border-0 shadow-lg h-full ${isRTL ? 'text-right' : ''}`}>
+                  <CardContent className="p-6 h-full flex flex-col">
+                    <div className={`flex items-center gap-3 mb-4 ${isRTL ? 'flex-row-reverse' : ''}`}>
+                      <div className="text-3xl">{useCase.icon}</div>
+                      <div>
+                        <Badge variant="outline" className="text-primary border-primary/30 bg-primary/10">
+                          {useCase.industry}
+                        </Badge>
+                      </div>
                     </div>
-                    <CardDescription className="text-gray-600">
-                      {screenshot.description}
+                    
+                    <CardTitle className="text-xl mb-3 group-hover:text-primary transition-colors line-clamp-2">
+                      {useCase.title}
+                    </CardTitle>
+                    
+                    <CardDescription className="text-gray-600 mb-4 flex-grow line-clamp-3">
+                      {useCase.description}
                     </CardDescription>
+                    
+                    {/* Benefits List */}
+                    <div className="mb-6">
+                      <h4 className={`font-semibold text-sm text-gray-800 mb-2 ${isRTL ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'الفوائد الرئيسية:' : 'Key Benefits:'}
+                      </h4>
+                      <ul className={`space-y-1 ${isRTL ? 'text-right' : ''}`}>
+                        {useCase.benefits.map((benefit, index) => (
+                          <li key={index} className={`text-sm text-gray-600 flex items-center gap-2 ${isRTL ? 'flex-row-reverse' : ''}`}>
+                            <div className="w-1.5 h-1.5 bg-primary rounded-full flex-shrink-0"></div>
+                            <span>{benefit}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                    
+                    {/* CTA Button */}
+                    <div className="mt-auto">
+                      <Link href={useCase.link}>
+                        <Button 
+                          variant="outline" 
+                          className={`w-full group/btn border-primary text-primary hover:bg-primary hover:text-white transition-all duration-300 ${isRTL ? 'flex-row-reverse' : ''}`}
+                        >
+                          <span>{language === 'ar' ? 'اكتشف الحل' : 'Explore Solution'}</span>
+                          <ChevronRight className={`w-4 h-4 transition-transform group-hover/btn:translate-x-1 ${isRTL ? 'rotate-180 mr-2' : 'ml-2'}`} />
+                        </Button>
+                      </Link>
+                    </div>
                   </CardContent>
                 </Card>
               ))}
