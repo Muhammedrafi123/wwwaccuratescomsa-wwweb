@@ -213,16 +213,6 @@ export default function Downloads() {
                             <Badge variant="outline" className="text-primary border-primary/30 bg-primary/10">
                               {resource.category}
                             </Badge>
-                            <div className={`flex items-center text-sm text-gray-500 gap-4 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                              <div className={`flex items-center gap-1 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                                <Calendar className="w-4 h-4" />
-                                <span>{new Date(resource.publishDate).toLocaleDateString(language === 'ar' ? 'ar-SA' : 'en-US')}</span>
-                              </div>
-                              <div className={`flex items-center gap-1 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                                <Eye className="w-4 h-4" />
-                                <span>{resource.downloadCount} {t.stats.downloads}</span>
-                              </div>
-                            </div>
                           </div>
                           
                           <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors">
@@ -232,12 +222,7 @@ export default function Downloads() {
                           <p className="text-gray-600 leading-relaxed mb-4">
                             {resource.description}
                           </p>
-                          
-                          {/* Stats */}
-                          <div className={`flex items-center gap-6 mb-6 text-sm text-gray-500 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                            <span>{resource.pages} {t.stats.pages}</span>
-                            <span>{t.stats.fileSize}: {resource.fileSize}</span>
-                          </div>
+
                           
                           {/* Tags */}
                           <div className={`flex flex-wrap gap-2 mb-6 ${isRTL ? 'flex-row-reverse' : ''}`}>
@@ -296,13 +281,7 @@ export default function Downloads() {
                         {resource.description}
                       </CardDescription>
                       
-                      {/* Stats */}
-                      <div className={`flex items-center gap-4 text-sm text-gray-500 mb-4 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                        <div className={`flex items-center gap-1 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                          <Eye className="w-3 h-3" />
-                          <span>{resource.downloadCount}</span>
-                        </div>
-                      </div>
+
                       
                       {/* Tags */}
                       <div className={`flex flex-wrap gap-1 mb-4 ${isRTL ? 'flex-row-reverse' : ''}`}>
