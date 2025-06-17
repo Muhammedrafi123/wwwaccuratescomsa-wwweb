@@ -636,58 +636,204 @@ export default function BenefitsOfOdooBlogPost() {
                   [Image placeholder: Centralized data management visualization]
                 </div>
                 
-                <h2 id="decision-making" className="scroll-mt-20 font-black text-[#000000] mt-8">Enhanced Decision-Making</h2>
+                <h2 id="decision-making" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'تحسين اتخاذ القرارات' : 'Enhanced Decision-Making'}
+                </h2>
                 <p>
-                  Odoo ERP equips Saudi business leaders with the tools and insights needed for more informed and effective decision-making.
+                  {language === 'ar'
+                    ? 'يزود نظام أودو لتخطيط موارد المؤسسات قادة الأعمال السعوديين بالأدوات والرؤى اللازمة لاتخاذ قرارات أكثر استنارة وفعالية.'
+                    : 'Odoo ERP equips Saudi business leaders with the tools and insights needed for more informed and effective decision-making.'
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Advanced Analytics and Reporting</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'التحليلات المتقدمة والتقارير' : 'Advanced Analytics and Reporting'}
+                </h3>
                 <p>
-                  Odoo provides robust reporting and analytics capabilities:
+                  {language === 'ar'
+                    ? 'يوفر أودو قدرات قوية للتقارير والتحليلات:'
+                    : 'Odoo provides robust reporting and analytics capabilities:'
+                  }
                 </p>
                 <ul>
-                  <li><strong>Built-in dashboards:</strong> Visual representation of key performance indicators (KPIs) and business metrics.</li>
-                  <li><strong>Customizable reports:</strong> Ability to create reports tailored to specific business needs.</li>
-                  <li><strong>Data visualization tools:</strong> Charts, graphs, and pivot tables to make data more understandable.</li>
-                  <li><strong>Drill-down capabilities:</strong> Ability to explore data from high-level summaries to transaction details.</li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'لوحات معلومات مدمجة:' : 'Built-in dashboards:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' تمثيل بصري لمؤشرات الأداء الرئيسية ومقاييس الأعمال.'
+                      : ' Visual representation of key performance indicators (KPIs) and business metrics.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تقارير قابلة للتخصيص:' : 'Customizable reports:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' القدرة على إنشاء تقارير مصممة خصيصاً لاحتياجات الأعمال المحددة.'
+                      : ' Ability to create reports tailored to specific business needs.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'أدوات تصور البيانات:' : 'Data visualization tools:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' مخططات ورسوم بيانية وجداول محورية لجعل البيانات أكثر قابلية للفهم.'
+                      : ' Charts, graphs, and pivot tables to make data more understandable.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'قدرات التفصيل العميق:' : 'Drill-down capabilities:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' القدرة على استكشاف البيانات من الملخصات عالية المستوى إلى تفاصيل المعاملات.'
+                      : ' Ability to explore data from high-level summaries to transaction details.'
+                    }
+                  </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000]">Real-time Business Intelligence</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'ذكاء الأعمال في الوقت الفعلي' : 'Real-time Business Intelligence'}
+                </h3>
                 <p>
-                  With Odoo, decision-makers gain access to real-time business intelligence:
+                  {language === 'ar'
+                    ? 'مع أودو، يحصل صناع القرار على وصول لذكاء الأعمال في الوقت الفعلي:'
+                    : 'With Odoo, decision-makers gain access to real-time business intelligence:'
+                  }
                 </p>
                 <ul>
-                  <li>Immediate visibility into current performance across all business areas.</li>
-                  <li>Early identification of trends, opportunities, and potential issues.</li>
-                  <li>Data-driven forecasting and planning capabilities.</li>
-                  <li>Ability to make proactive rather than reactive decisions.</li>
+                  <li>
+                    {language === 'ar'
+                      ? 'رؤية فورية للأداء الحالي عبر جميع مجالات الأعمال.'
+                      : 'Immediate visibility into current performance across all business areas.'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'تحديد مبكر للاتجاهات والفرص والمشاكل المحتملة.'
+                      : 'Early identification of trends, opportunities, and potential issues.'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'قدرات التنبؤ والتخطيط المبنية على البيانات.'
+                      : 'Data-driven forecasting and planning capabilities.'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'القدرة على اتخاذ قرارات استباقية بدلاً من رد الفعل.'
+                      : 'Ability to make proactive rather than reactive decisions.'
+                    }
+                  </li>
                 </ul>
                 
-                <h2 id="saudi-compliance" className="scroll-mt-20 font-black text-[#000000] mt-8">Saudi Arabia Regulatory Compliance</h2>
+                <h2 id="saudi-compliance" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'الامتثال التنظيمي للمملكة العربية السعودية' : 'Saudi Arabia Regulatory Compliance'}
+                </h2>
                 <p>
-                  For businesses operating in Saudi Arabia, compliance with local regulations is crucial. Odoo ERP can be configured to meet Saudi-specific requirements, reducing compliance risks and simplifying regulatory reporting.
+                  {language === 'ar'
+                    ? 'بالنسبة للشركات العاملة في المملكة العربية السعودية، الامتثال للوائح المحلية أمر بالغ الأهمية. يمكن تكوين نظام أودو لتخطيط موارد المؤسسات لتلبية المتطلبات الخاصة بالمملكة، مما يقلل مخاطر عدم الامتثال ويبسط التقارير التنظيمية.'
+                    : 'For businesses operating in Saudi Arabia, compliance with local regulations is crucial. Odoo ERP can be configured to meet Saudi-specific requirements, reducing compliance risks and simplifying regulatory reporting.'
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">ZATCA (General Authority of Zakat and Tax) Compliance</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'امتثال هيئة الزكاة والضريبة والجمارك' : 'ZATCA (General Authority of Zakat and Tax) Compliance'}
+                </h3>
                 <p>
-                  Odoo can be configured to support Saudi tax requirements:
+                  {language === 'ar'
+                    ? 'يمكن تكوين أودو لدعم المتطلبات الضريبية السعودية:'
+                    : 'Odoo can be configured to support Saudi tax requirements:'
+                  }
                 </p>
                 <ul>
-                  <li><strong>VAT compliance:</strong> Proper tax calculation, documentation, and reporting in accordance with VAT regulations.</li>
-                  <li><strong>E-invoicing:</strong> Support for ZATCA e-invoicing requirements, including QR codes and specific invoice formats.</li>
-                  <li><strong>Zakat calculation:</strong> Assistance with Zakat assessment based on financial data.</li>
-                  <li><strong>Tax reporting:</strong> Generation of required reports for tax filing purposes.</li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'امتثال ضريبة القيمة المضافة:' : 'VAT compliance:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' حساب ضريبي صحيح وتوثيق وتقارير وفقاً للوائح ضريبة القيمة المضافة.'
+                      : ' Proper tax calculation, documentation, and reporting in accordance with VAT regulations.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'الفوترة الإلكترونية:' : 'E-invoicing:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' دعم متطلبات الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك، بما في ذلك رموز الاستجابة السريعة وتنسيقات الفواتير المحددة.'
+                      : ' Support for ZATCA e-invoicing requirements, including QR codes and specific invoice formats.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'حساب الزكاة:' : 'Zakat calculation:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' المساعدة في تقييم الزكاة بناءً على البيانات المالية.'
+                      : ' Assistance with Zakat assessment based on financial data.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'التقارير الضريبية:' : 'Tax reporting:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' إنتاج التقارير المطلوبة لأغراض تسجيل الضرائب.'
+                      : ' Generation of required reports for tax filing purposes.'
+                    }
+                  </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000]">Localization Features</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'ميزات التوطين' : 'Localization Features'}
+                </h3>
                 <p>
-                  Odoo can be localized for the Saudi market with features such as:
+                  {language === 'ar'
+                    ? 'يمكن توطين أودو للسوق السعودي بميزات مثل:'
+                    : 'Odoo can be localized for the Saudi market with features such as:'
+                  }
                 </p>
                 <ul>
-                  <li><strong>Arabic language support:</strong> Full right-to-left (RTL) interface and Arabic language capabilities.</li>
-                  <li><strong>Saudi calendar integration:</strong> Support for Hijri calendar alongside the Gregorian calendar.</li>
-                  <li><strong>Local payment methods:</strong> Integration with Saudi payment gateways and banking systems.</li>
-                  <li><strong>HR compliance:</strong> Support for Saudi labor law requirements and Nitaqat program.</li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'دعم اللغة العربية:' : 'Arabic language support:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' واجهة كاملة من اليمين إلى اليسار وقدرات اللغة العربية.'
+                      : ' Full right-to-left (RTL) interface and Arabic language capabilities.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تكامل التقويم السعودي:' : 'Saudi calendar integration:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' دعم التقويم الهجري جنباً إلى جنب مع التقويم الميلادي.'
+                      : ' Support for Hijri calendar alongside the Gregorian calendar.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'طرق الدفع المحلية:' : 'Local payment methods:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' التكامل مع بوابات الدفع والأنظمة المصرفية السعودية.'
+                      : ' Integration with Saudi payment gateways and banking systems.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'امتثال الموارد البشرية:' : 'HR compliance:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' دعم متطلبات قانون العمل السعودي وبرنامج نطاقات.'
+                      : ' Support for Saudi labor law requirements and Nitaqat program.'
+                    }
+                  </li>
                 </ul>
                 
                 {/* Space for Image 4 */}
@@ -695,58 +841,153 @@ export default function BenefitsOfOdooBlogPost() {
                   [Image placeholder: Saudi regulatory compliance features in Odoo]
                 </div>
                 
-                <h2 id="scalability" className="scroll-mt-20 font-black text-[#000000] mt-8">Scalability and Flexibility</h2>
+                <h2 id="scalability" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'قابلية التوسع والمرونة' : 'Scalability and Flexibility'}
+                </h2>
                 <p>
-                  As Saudi businesses evolve and grow, their ERP system needs to adapt accordingly. Odoo offers exceptional scalability and flexibility to support business growth and changing requirements.
+                  {language === 'ar'
+                    ? 'مع تطور ونمو الشركات السعودية، يحتاج نظام تخطيط موارد المؤسسات إلى التكيف وفقاً لذلك. يقدم أودو قابلية توسع ومرونة استثنائية لدعم نمو الأعمال والمتطلبات المتغيرة.'
+                    : 'As Saudi businesses evolve and grow, their ERP system needs to adapt accordingly. Odoo offers exceptional scalability and flexibility to support business growth and changing requirements.'
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Modular Architecture</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'البنية المعيارية' : 'Modular Architecture'}
+                </h3>
                 <p>
-                  Odoo's modular approach provides significant advantages:
+                  {language === 'ar'
+                    ? 'يوفر النهج المعياري لأودو مزايا كبيرة:'
+                    : "Odoo's modular approach provides significant advantages:"
+                  }
                 </p>
                 <ul>
-                  <li><strong>Start small, grow gradually:</strong> Implement only essential modules initially, then add more as needed.</li>
-                  <li><strong>Pay for what you use:</strong> No need to invest in functionality that isn't immediately required.</li>
-                  <li><strong>Seamless integration:</strong> New modules integrate smoothly with existing ones.</li>
-                  <li><strong>Phased implementation:</strong> Ability to roll out the system gradually to minimize disruption.</li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'ابدأ صغيراً، انمُ تدريجياً:' : 'Start small, grow gradually:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' طبق فقط الوحدات الأساسية في البداية، ثم أضف المزيد حسب الحاجة.'
+                      : ' Implement only essential modules initially, then add more as needed.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'ادفع مقابل ما تستخدم:' : 'Pay for what you use:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' لا حاجة للاستثمار في وظائف غير مطلوبة فورياً.'
+                      : " No need to invest in functionality that isn't immediately required."
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'التكامل السلس:' : 'Seamless integration:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' الوحدات الجديدة تتكامل بسلاسة مع الموجودة.'
+                      : ' New modules integrate smoothly with existing ones.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'التطبيق على مراحل:' : 'Phased implementation:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' القدرة على طرح النظام تدريجياً لتقليل الاضطراب.'
+                      : ' Ability to roll out the system gradually to minimize disruption.'
+                    }
+                  </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000]">Customization Capabilities</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? 'قدرات التخصيص' : 'Customization Capabilities'}
+                </h3>
                 <p>
-                  Odoo can be tailored to meet specific business requirements:
+                  {language === 'ar'
+                    ? 'يمكن تخصيص أودو لتلبية متطلبات الأعمال المحددة:'
+                    : 'Odoo can be tailored to meet specific business requirements:'
+                  }
                 </p>
                 <ul>
-                  <li><strong>Configuration options:</strong> Extensive settings to adapt the system without coding.</li>
-                  <li><strong>Custom development:</strong> Ability to modify existing features or create new ones.</li>
-                  <li><strong>Industry-specific solutions:</strong> Adaptations for various sectors including retail, manufacturing, services, etc.</li>
-                  <li><strong>Integration with third-party systems:</strong> APIs and connectors to work with other business software.</li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'خيارات التكوين:' : 'Configuration options:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' إعدادات واسعة لتكييف النظام بدون برمجة.'
+                      : ' Extensive settings to adapt the system without coding.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'التطوير المخصص:' : 'Custom development:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' القدرة على تعديل الميزات الموجودة أو إنشاء جديدة.'
+                      : ' Ability to modify existing features or create new ones.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'حلول خاصة بالصناعة:' : 'Industry-specific solutions:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' تكييفات لقطاعات مختلفة بما في ذلك التجزئة والتصنيع والخدمات وغيرها.'
+                      : ' Adaptations for various sectors including retail, manufacturing, services, etc.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'التكامل مع أنظمة الطرف الثالث:' : 'Integration with third-party systems:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' واجهات برمجة التطبيقات والموصلات للعمل مع برامج الأعمال الأخرى.'
+                      : ' APIs and connectors to work with other business software.'
+                    }
+                  </li>
                 </ul>
                 
-                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">Conclusion</h2>
+                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'الخاتمة' : 'Conclusion'}
+                </h2>
                 <p>
-                  Implementing Odoo ERP through a certified partner like Accurate Management Systems offers Saudi businesses a powerful tool to enhance operational efficiency, reduce costs, improve decision-making, ensure regulatory compliance, and support business growth.
+                  {language === 'ar'
+                    ? 'إن تطبيق نظام أودو لتخطيط موارد المؤسسات من خلال شريك معتمد مثل شركة أكيوريت لأنظمة الإدارة يوفر للشركات السعودية أداة قوية لتعزيز الكفاءة التشغيلية وتقليل التكاليف وتحسين اتخاذ القرارات وضمان الامتثال التنظيمي ودعم نمو الأعمال.'
+                    : 'Implementing Odoo ERP through a certified partner like Accurate Management Systems offers Saudi businesses a powerful tool to enhance operational efficiency, reduce costs, improve decision-making, ensure regulatory compliance, and support business growth.'
+                  }
                 </p>
                 <p>
-                  The benefits of Odoo implementation extend across all departments and functions, creating a more integrated, efficient, and agile organization that is well-positioned to thrive in Saudi Arabia's dynamic business environment.
+                  {language === 'ar'
+                    ? 'تمتد فوائد تطبيق أودو عبر جميع الإدارات والوظائف، مما ينشئ منظمة أكثر تكاملاً وكفاءة ومرونة تتمتع بموقع جيد للازدهار في بيئة الأعمال الديناميكية في المملكة العربية السعودية.'
+                    : "The benefits of Odoo implementation extend across all departments and functions, creating a more integrated, efficient, and agile organization that is well-positioned to thrive in Saudi Arabia's dynamic business environment."
+                  }
                 </p>
                 <p>
-                  With proper planning, professional implementation, and ongoing support, Saudi businesses can maximize the return on their Odoo ERP investment and gain a sustainable competitive advantage in their respective industries.
+                  {language === 'ar'
+                    ? 'مع التخطيط السليم والتطبيق المهني والدعم المستمر، يمكن للشركات السعودية تعظيم العائد على استثمارها في نظام أودو لتخطيط موارد المؤسسات والحصول على ميزة تنافسية مستدامة في صناعاتها المعنية.'
+                    : 'With proper planning, professional implementation, and ongoing support, Saudi businesses can maximize the return on their Odoo ERP investment and gain a sustainable competitive advantage in their respective industries.'
+                  }
                 </p>
                 
                 <div className="bg-gray-50 p-6 rounded-lg mt-10">
-                  <h3 className="font-black text-lg text-[#000000] mb-4">Ready to Transform Your Business with Odoo ERP?</h3>
+                  <h3 className="font-black text-lg text-[#000000] mb-4">
+                    {language === 'ar' ? 'هل أنت مستعد لتحويل أعمالك مع نظام أودو لتخطيط موارد المؤسسات؟' : 'Ready to Transform Your Business with Odoo ERP?'}
+                  </h3>
                   <p className="mb-4">
-                    As certified Odoo Silver Partners in Saudi Arabia, we specialize in implementing customized Odoo solutions that address your unique business needs. Contact us today for a consultation.
+                    {language === 'ar'
+                      ? 'كشركاء فضيين معتمدين لأودو في المملكة العربية السعودية، نحن متخصصون في تطبيق حلول أودو المخصصة التي تلبي احتياجات أعمالك الفريدة. اتصل بنا اليوم للحصول على استشارة.'
+                      : 'As certified Odoo Silver Partners in Saudi Arabia, we specialize in implementing customized Odoo solutions that address your unique business needs. Contact us today for a consultation.'
+                    }
                   </p>
-                  <div className="flex flex-wrap gap-3">
-                    <Link href="/contact">
+                  <div className={`flex flex-wrap gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
                       <Button className="rounded-full">
-                        Contact Us
+                        {language === 'ar' ? 'اتصل بنا' : 'Contact Us'}
                       </Button>
                     </Link>
-                    <Link href="/services/odoo-implementation">
+                    <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-implementation`}>
                       <Button variant="outline" className="rounded-full">
-                        Learn About Our Odoo Services
+                        {language === 'ar' ? 'تعرف على خدمات أودو لدينا' : 'Learn About Our Odoo Services'}
                       </Button>
                     </Link>
                   </div>
