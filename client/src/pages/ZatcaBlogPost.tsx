@@ -506,131 +506,415 @@ export default function ZatcaBlogPost() {
                   </figcaption>
                 </figure>
                 
-                <h2 id="odoo-implementation" className="scroll-mt-20 font-black text-[#000000] mt-8">Implementing ZATCA E-Invoicing in Odoo</h2>
+                <h2 id="odoo-implementation" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'تنفيذ الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو' : 'Implementing ZATCA E-Invoicing in Odoo'}
+                </h2>
                 <p>
-                  Odoo, as a comprehensive ERP system, offers solutions to implement ZATCA e-invoicing compliance for Saudi businesses. Here's how to implement ZATCA e-invoicing in Odoo:
+                  {language === 'ar'
+                    ? 'أودو، كنظام تخطيط موارد المؤسسات شامل، يقدم حلولاً لتنفيذ الامتثال للفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك للشركات السعودية. إليك كيفية تنفيذ الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو:'
+                    : 'Odoo, as a comprehensive ERP system, offers solutions to implement ZATCA e-invoicing compliance for Saudi businesses. Here\'s how to implement ZATCA e-invoicing in Odoo:'
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">1. Install the ZATCA E-Invoicing Module</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? '1. تثبيت وحدة الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك' : '1. Install the ZATCA E-Invoicing Module'}
+                </h3>
                 <p>
-                  Odoo provides a specialized module for ZATCA e-invoicing compliance. This module can be installed from the Odoo Apps marketplace or through a custom implementation by certified Odoo partners like Accurate Management Systems.
+                  {language === 'ar'
+                    ? 'يوفر أودو وحدة متخصصة للامتثال للفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك. يمكن تثبيت هذه الوحدة من سوق تطبيقات أودو أو من خلال تنفيذ مخصص بواسطة شركاء أودو المعتمدين مثل أنظمة إدارة أكيوريت.'
+                    : 'Odoo provides a specialized module for ZATCA e-invoicing compliance. This module can be installed from the Odoo Apps marketplace or through a custom implementation by certified Odoo partners like Accurate Management Systems.'
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">2. Configure Company Information</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? '2. تكوين معلومات الشركة' : '2. Configure Company Information'}
+                </h3>
                 <p>
-                  Ensure your company information in Odoo is complete and accurate, including:
+                  {language === 'ar'
+                    ? 'تأكد من أن معلومات شركتك في أودو مكتملة ودقيقة، بما في ذلك:'
+                    : 'Ensure your company information in Odoo is complete and accurate, including:'
+                  }
                 </p>
                 <ul>
-                  <li>Company name in both English and Arabic</li>
-                  <li>VAT registration number</li>
-                  <li>Complete address details</li>
-                  <li>Contact information</li>
+                  <li>
+                    {language === 'ar'
+                      ? 'اسم الشركة باللغتين العربية والإنجليزية'
+                      : 'Company name in both English and Arabic'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'رقم تسجيل ضريبة القيمة المضافة'
+                      : 'VAT registration number'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'تفاصيل العنوان الكاملة'
+                      : 'Complete address details'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'معلومات الاتصال'
+                      : 'Contact information'
+                    }
+                  </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000]">3. Set Up Digital Certificates</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? '3. إعداد الشهادات الرقمية' : '3. Set Up Digital Certificates'}
+                </h3>
                 <p>
-                  For Phase 2 compliance, you'll need to obtain digital certificates from ZATCA and configure them in Odoo:
+                  {language === 'ar'
+                    ? 'للامتثال للمرحلة الثانية، ستحتاج إلى الحصول على الشهادات الرقمية من هيئة الزكاة والضريبة والجمارك وتكوينها في أودو:'
+                    : 'For Phase 2 compliance, you\'ll need to obtain digital certificates from ZATCA and configure them in Odoo:'
+                  }
                 </p>
                 <ul>
-                  <li>Compliance certificate (CSID)</li>
-                  <li>Production certificate</li>
-                  <li>Private key</li>
+                  <li>
+                    {language === 'ar'
+                      ? 'شهادة الامتثال (CSID)'
+                      : 'Compliance certificate (CSID)'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'شهادة الإنتاج'
+                      : 'Production certificate'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'المفتاح الخاص'
+                      : 'Private key'
+                    }
+                  </li>
                 </ul>
                 
                 <div className="bg-blue-50 border-l-4 border-blue-500 p-4 my-6">
-                  <h4 className="font-bold text-blue-700">Important Note</h4>
+                  <h4 className="font-bold text-blue-700">
+                    {language === 'ar' ? 'ملاحظة مهمة' : 'Important Note'}
+                  </h4>
                   <p className="text-blue-700">
-                    The digital certificates need to be renewed periodically. Make sure to track expiration dates and renew them before they expire to maintain continuous compliance.
+                    {language === 'ar'
+                      ? 'تحتاج الشهادات الرقمية إلى التجديد بشكل دوري. تأكد من تتبع تواريخ انتهاء الصلاحية وتجديدها قبل انتهاء صلاحيتها للحفاظ على الامتثال المستمر.'
+                      : 'The digital certificates need to be renewed periodically. Make sure to track expiration dates and renew them before they expire to maintain continuous compliance.'
+                    }
                   </p>
                 </div>
                 
-                <h3 className="font-bold text-[#000000]">4. Configure Invoice Templates</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? '4. تكوين قوالب الفواتير' : '4. Configure Invoice Templates'}
+                </h3>
                 <p>
-                  Modify your invoice templates in Odoo to include all required ZATCA elements:
+                  {language === 'ar'
+                    ? 'قم بتعديل قوالب الفواتير في أودو لتتضمن جميع العناصر المطلوبة من هيئة الزكاة والضريبة والجمارك:'
+                    : 'Modify your invoice templates in Odoo to include all required ZATCA elements:'
+                  }
                 </p>
                 <ul>
-                  <li>QR code generation</li>
-                  <li>Arabic translation of invoice fields</li>
-                  <li>All mandatory fields required by ZATCA</li>
-                  <li>Proper formatting according to ZATCA guidelines</li>
+                  <li>
+                    {language === 'ar'
+                      ? 'إنشاء رمز الاستجابة السريعة'
+                      : 'QR code generation'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'ترجمة حقول الفاتورة إلى العربية'
+                      : 'Arabic translation of invoice fields'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'جميع الحقول الإلزامية المطلوبة من هيئة الزكاة والضريبة والجمارك'
+                      : 'All mandatory fields required by ZATCA'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'التنسيق المناسب وفقاً لإرشادات هيئة الزكاة والضريبة والجمارك'
+                      : 'Proper formatting according to ZATCA guidelines'
+                    }
+                  </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000]">5. Set Up ZATCA API Integration</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? '5. إعداد تكامل واجهة برمجة التطبيقات لهيئة الزكاة والضريبة والجمارك' : '5. Set Up ZATCA API Integration'}
+                </h3>
                 <p>
-                  For Phase 2 compliance, configure the connection between Odoo and ZATCA's API:
+                  {language === 'ar'
+                    ? 'للامتثال للمرحلة الثانية، قم بتكوين الاتصال بين أودو وواجهة برمجة التطبيقات لهيئة الزكاة والضريبة والجمارك:'
+                    : 'For Phase 2 compliance, configure the connection between Odoo and ZATCA\'s API:'
+                  }
                 </p>
                 <ul>
-                  <li>API endpoint configuration</li>
-                  <li>Clearance and reporting mechanisms</li>
-                  <li>Error handling and responses</li>
+                  <li>
+                    {language === 'ar'
+                      ? 'تكوين نقطة نهاية واجهة برمجة التطبيقات'
+                      : 'API endpoint configuration'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'آليات التصديق والإبلاغ'
+                      : 'Clearance and reporting mechanisms'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'معالجة الأخطاء والاستجابات'
+                      : 'Error handling and responses'
+                    }
+                  </li>
                 </ul>
                 
-                <h3 className="font-bold text-[#000000]">6. Testing and Validation</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? '6. الاختبار والتحقق' : '6. Testing and Validation'}
+                </h3>
                 <p>
-                  Before going live, thoroughly test your e-invoicing implementation:
+                  {language === 'ar'
+                    ? 'قبل البدء، اختبر تنفيذ الفوترة الإلكترونية بدقة:'
+                    : 'Before going live, thoroughly test your e-invoicing implementation:'
+                  }
                 </p>
                 <ul>
-                  <li>Generate test invoices and verify compliance</li>
-                  <li>Test API connections with ZATCA's sandbox environment</li>
-                  <li>Validate QR codes and electronic signatures</li>
-                  <li>Verify storage and retrieval mechanisms</li>
+                  <li>
+                    {language === 'ar'
+                      ? 'إنشاء فواتير تجريبية والتحقق من الامتثال'
+                      : 'Generate test invoices and verify compliance'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'اختبار اتصالات واجهة برمجة التطبيقات مع بيئة الاختبار لهيئة الزكاة والضريبة والجمارك'
+                      : 'Test API connections with ZATCA\'s sandbox environment'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'التحقق من رموز الاستجابة السريعة والتوقيعات الإلكترونية'
+                      : 'Validate QR codes and electronic signatures'
+                    }
+                  </li>
+                  <li>
+                    {language === 'ar'
+                      ? 'التحقق من آليات التخزين والاسترجاع'
+                      : 'Verify storage and retrieval mechanisms'
+                    }
+                  </li>
                 </ul>
                 
-                <h2 id="challenges" className="scroll-mt-20 font-black text-[#000000] mt-8">Common Challenges and Solutions</h2>
+                <h2 id="challenges" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'التحديات الشائعة والحلول' : 'Common Challenges and Solutions'}
+                </h2>
                 <p>
-                  Implementing ZATCA e-invoicing in Odoo can present several challenges. Here are common issues and their solutions:
+                  {language === 'ar'
+                    ? 'قد يواجه تنفيذ الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو عدة تحديات. إليك المشاكل الشائعة وحلولها:'
+                    : 'Implementing ZATCA e-invoicing in Odoo can present several challenges. Here are common issues and their solutions:'
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">1. Arabic Language Support</h3>
-                <p><strong>Challenge:</strong> Proper rendering of Arabic text in invoices.</p>
-                <p><strong>Solution:</strong> Use Odoo's built-in RTL support and ensure proper font configuration. Test thoroughly with Arabic content to verify correct display.</p>
-                
-                <h3 className="font-bold text-[#000000]">2. QR Code Generation</h3>
-                <p><strong>Challenge:</strong> Generating QR codes that meet ZATCA specifications.</p>
-                <p><strong>Solution:</strong> The ZATCA module for Odoo handles this automatically, but verify that the QR codes contain all required information and are scannable.</p>
-                
-                <h3 className="font-bold text-[#000000]">3. API Connection Issues</h3>
-                <p><strong>Challenge:</strong> Maintaining stable connections with ZATCA's API.</p>
-                <p><strong>Solution:</strong> Implement proper error handling, retry mechanisms, and monitoring to ensure reliable connectivity.</p>
-                
-                <h3 className="font-bold text-[#000000]">4. Certificate Management</h3>
-                <p><strong>Challenge:</strong> Managing and renewing digital certificates.</p>
-                <p><strong>Solution:</strong> Set up reminders for certificate expiration dates and maintain secure storage of certificate information.</p>
-                
-                <h2 id="benefits" className="scroll-mt-20 font-black text-[#000000] mt-8">Benefits of ZATCA E-Invoicing Compliance</h2>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? '1. دعم اللغة العربية' : '1. Arabic Language Support'}
+                </h3>
                 <p>
-                  While compliance requires initial investment, ZATCA e-invoicing offers numerous benefits for Saudi businesses:
+                  <strong>
+                    {language === 'ar' ? 'التحدي:' : 'Challenge:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' العرض الصحيح للنص العربي في الفواتير.'
+                    : ' Proper rendering of Arabic text in invoices.'
+                  }
+                </p>
+                <p>
+                  <strong>
+                    {language === 'ar' ? 'الحل:' : 'Solution:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' استخدم دعم الكتابة من اليمين إلى اليسار المدمج في أودو وتأكد من تكوين الخط المناسب. اختبر بدقة مع المحتوى العربي للتحقق من العرض الصحيح.'
+                    : ' Use Odoo\'s built-in RTL support and ensure proper font configuration. Test thoroughly with Arabic content to verify correct display.'
+                  }
+                </p>
+                
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? '2. إنشاء رمز الاستجابة السريعة' : '2. QR Code Generation'}
+                </h3>
+                <p>
+                  <strong>
+                    {language === 'ar' ? 'التحدي:' : 'Challenge:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' إنشاء رموز استجابة سريعة تلبي مواصفات هيئة الزكاة والضريبة والجمارك.'
+                    : ' Generating QR codes that meet ZATCA specifications.'
+                  }
+                </p>
+                <p>
+                  <strong>
+                    {language === 'ar' ? 'الحل:' : 'Solution:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' تتعامل وحدة هيئة الزكاة والضريبة والجمارك لأودو مع هذا تلقائياً، لكن تحقق من أن رموز الاستجابة السريعة تحتوي على جميع المعلومات المطلوبة وقابلة للمسح.'
+                    : ' The ZATCA module for Odoo handles this automatically, but verify that the QR codes contain all required information and are scannable.'
+                  }
+                </p>
+                
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? '3. مشاكل اتصال واجهة برمجة التطبيقات' : '3. API Connection Issues'}
+                </h3>
+                <p>
+                  <strong>
+                    {language === 'ar' ? 'التحدي:' : 'Challenge:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' الحفاظ على اتصالات مستقرة مع واجهة برمجة التطبيقات لهيئة الزكاة والضريبة والجمارك.'
+                    : ' Maintaining stable connections with ZATCA\'s API.'
+                  }
+                </p>
+                <p>
+                  <strong>
+                    {language === 'ar' ? 'الحل:' : 'Solution:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' تنفيذ معالجة الأخطاء المناسبة وآليات إعادة المحاولة والمراقبة لضمان الاتصال الموثوق.'
+                    : ' Implement proper error handling, retry mechanisms, and monitoring to ensure reliable connectivity.'
+                  }
+                </p>
+                
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? '4. إدارة الشهادات' : '4. Certificate Management'}
+                </h3>
+                <p>
+                  <strong>
+                    {language === 'ar' ? 'التحدي:' : 'Challenge:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' إدارة وتجديد الشهادات الرقمية.'
+                    : ' Managing and renewing digital certificates.'
+                  }
+                </p>
+                <p>
+                  <strong>
+                    {language === 'ar' ? 'الحل:' : 'Solution:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' إعداد تذكيرات لتواريخ انتهاء صلاحية الشهادات والحفاظ على التخزين الآمن لمعلومات الشهادة.'
+                    : ' Set up reminders for certificate expiration dates and maintain secure storage of certificate information.'
+                  }
+                </p>
+                
+                <h2 id="benefits" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'فوائد الامتثال للفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك' : 'Benefits of ZATCA E-Invoicing Compliance'}
+                </h2>
+                <p>
+                  {language === 'ar'
+                    ? 'بينما يتطلب الامتثال استثماراً أولياً، تقدم الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك فوائد عديدة للشركات السعودية:'
+                    : 'While compliance requires initial investment, ZATCA e-invoicing offers numerous benefits for Saudi businesses:'
+                  }
                 </p>
                 <ul>
-                  <li><strong>Reduced Tax Evasion:</strong> Helps combat tax evasion, creating a more level playing field for legitimate businesses.</li>
-                  <li><strong>Streamlined Processes:</strong> Digitalization of invoicing processes reduces manual effort and paperwork.</li>
-                  <li><strong>Improved Record Keeping:</strong> Electronic storage facilitates better record keeping and retrieval.</li>
-                  <li><strong>Faster Processing:</strong> Electronic invoices can be processed more quickly than paper invoices.</li>
-                  <li><strong>Reduced Disputes:</strong> Clearer, standardized invoices help reduce billing disputes.</li>
-                  <li><strong>Environmental Benefits:</strong> Reduces paper usage and associated environmental impacts.</li>
-                  <li><strong>Better Financial Visibility:</strong> Improved tracking of invoices enhances financial visibility and reporting.</li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تقليل التهرب الضريبي:' : 'Reduced Tax Evasion:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' يساعد في مكافحة التهرب الضريبي، مما يخلق ساحة لعب أكثر عدالة للشركات الشرعية.'
+                      : ' Helps combat tax evasion, creating a more level playing field for legitimate businesses.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تبسيط العمليات:' : 'Streamlined Processes:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' رقمنة عمليات الفوترة تقلل من الجهد اليدوي والأعمال الورقية.'
+                      : ' Digitalization of invoicing processes reduces manual effort and paperwork.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تحسين حفظ السجلات:' : 'Improved Record Keeping:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' التخزين الإلكتروني يسهل حفظ السجلات واسترجاعها بشكل أفضل.'
+                      : ' Electronic storage facilitates better record keeping and retrieval.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'معالجة أسرع:' : 'Faster Processing:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' يمكن معالجة الفواتير الإلكترونية بسرعة أكبر من الفواتير الورقية.'
+                      : ' Electronic invoices can be processed more quickly than paper invoices.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'تقليل النزاعات:' : 'Reduced Disputes:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' الفواتير الأوضح والمعيارية تساعد في تقليل نزاعات الفوترة.'
+                      : ' Clearer, standardized invoices help reduce billing disputes.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'الفوائد البيئية:' : 'Environmental Benefits:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' تقلل من استخدام الورق والتأثيرات البيئية المرتبطة بها.'
+                      : ' Reduces paper usage and associated environmental impacts.'
+                    }
+                  </li>
+                  <li>
+                    <strong>
+                      {language === 'ar' ? 'رؤية مالية أفضل:' : 'Better Financial Visibility:'}
+                    </strong>
+                    {language === 'ar'
+                      ? ' تحسين تتبع الفواتير يعزز الرؤية المالية والإبلاغ.'
+                      : ' Improved tracking of invoices enhances financial visibility and reporting.'
+                    }
+                  </li>
                 </ul>
                 
-                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">Conclusion</h2>
+                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? 'الخلاصة' : 'Conclusion'}
+                </h2>
                 <p>
-                  ZATCA e-invoicing compliance is mandatory for all businesses operating in Saudi Arabia. By implementing e-invoicing in Odoo with the help of certified partners like Accurate Management Systems, businesses can ensure compliance while also benefiting from improved efficiency and accuracy in their invoicing processes.
+                  {language === 'ar'
+                    ? 'الامتثال للفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك إلزامي لجميع الشركات العاملة في المملكة العربية السعودية. من خلال تنفيذ الفوترة الإلكترونية في أودو بمساعدة الشركاء المعتمدين مثل أنظمة إدارة أكيوريت، يمكن للشركات ضمان الامتثال بينما تستفيد أيضاً من تحسين الكفاءة والدقة في عمليات الفوترة الخاصة بها.'
+                    : 'ZATCA e-invoicing compliance is mandatory for all businesses operating in Saudi Arabia. By implementing e-invoicing in Odoo with the help of certified partners like Accurate Management Systems, businesses can ensure compliance while also benefiting from improved efficiency and accuracy in their invoicing processes.'
+                  }
                 </p>
                 <p>
-                  The key to successful implementation is thorough preparation, proper configuration, and ongoing monitoring to ensure continued compliance as requirements evolve. With the right approach and expert assistance, ZATCA e-invoicing can be not just a regulatory requirement but an opportunity to improve your business operations.
+                  {language === 'ar'
+                    ? 'مفتاح التنفيذ الناجح هو التحضير الشامل والتكوين المناسب والمراقبة المستمرة لضمان الامتثال المستمر مع تطور المتطلبات. مع النهج الصحيح والمساعدة المتخصصة، يمكن أن تكون الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك ليس فقط متطلباً تنظيمياً ولكن فرصة لتحسين عمليات عملك.'
+                    : 'The key to successful implementation is thorough preparation, proper configuration, and ongoing monitoring to ensure continued compliance as requirements evolve. With the right approach and expert assistance, ZATCA e-invoicing can be not just a regulatory requirement but an opportunity to improve your business operations.'
+                  }
                 </p>
                 <p>
-                  At Accurate Management Systems, as certified Odoo Silver Partners, we provide comprehensive solutions for ZATCA e-invoicing implementation in Odoo. Contact us for a customized solution tailored to your specific business requirements.
+                  {language === 'ar'
+                    ? 'في أنظمة إدارة أكيوريت، كشركاء أودو الفضيين المعتمدين، نقدم حلولاً شاملة لتنفيذ الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو. اتصل بنا للحصول على حل مخصص مصمم لمتطلبات عملك المحددة.'
+                    : 'At Accurate Management Systems, as certified Odoo Silver Partners, we provide comprehensive solutions for ZATCA e-invoicing implementation in Odoo. Contact us for a customized solution tailored to your specific business requirements.'
+                  }
                 </p>
                 
                 <div className="bg-gray-50 p-6 rounded-lg mt-10">
-                  <h3 className="font-black text-lg text-[#000000] mb-4">Need Help With ZATCA E-Invoicing in Odoo?</h3>
+                  <h3 className="font-black text-lg text-[#000000] mb-4">
+                    {language === 'ar' ? 'تحتاج مساعدة في الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو؟' : 'Need Help With ZATCA E-Invoicing in Odoo?'}
+                  </h3>
                   <p className="mb-4">
-                    Our team of Odoo experts specializes in ZATCA compliance for Saudi businesses. Contact us today for a consultation.
+                    {language === 'ar'
+                      ? 'فريقنا من خبراء أودو متخصص في الامتثال لهيئة الزكاة والضريبة والجمارك للشركات السعودية. اتصل بنا اليوم للاستشارة.'
+                      : 'Our team of Odoo experts specializes in ZATCA compliance for Saudi businesses. Contact us today for a consultation.'
+                    }
                   </p>
                   <div className="flex flex-wrap gap-3">
-                    <Link href="/contact">
+                    <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
                       <Button className="rounded-full">
-                        Contact Us
+                        {language === 'ar' ? 'اتصل بنا' : 'Contact Us'}
                       </Button>
                     </Link>
                     <Link href="/services/odoo-implementation">
