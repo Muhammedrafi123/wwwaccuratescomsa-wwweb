@@ -251,67 +251,7 @@ export default function Downloads() {
             </div>
           )}
 
-          {/* All Resources */}
-          {regularResources.length > 0 && (
-            <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                {t.allResources}
-              </h2>
-              
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {regularResources.map((resource) => (
-                  <Card key={resource.id} className={`group hover:shadow-xl transition-all duration-300 border-0 shadow-lg h-full ${isRTL ? 'text-right' : ''}`}>
-                    <CardHeader className="pb-4">
-                      <div className={`flex items-center gap-3 mb-3 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                        <div className="w-12 h-15 bg-gradient-to-br from-red-500 to-red-600 rounded-lg flex items-center justify-center">
-                          <FileText className="w-6 h-6 text-white" />
-                        </div>
-                        <Badge variant="outline" className="text-secondary border-secondary/30">
-                          {resource.category}
-                        </Badge>
-                      </div>
-                      
-                      <CardTitle className="text-lg group-hover:text-primary transition-colors line-clamp-2">
-                        {resource.title}
-                      </CardTitle>
-                    </CardHeader>
-                    
-                    <CardContent className="pt-0 flex flex-col flex-grow">
-                      <CardDescription className="text-gray-600 mb-4 flex-grow line-clamp-3">
-                        {resource.description}
-                      </CardDescription>
-                      
 
-                      
-                      {/* Tags */}
-                      <div className={`flex flex-wrap gap-1 mb-4 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                        {resource.tags.slice(0, 3).map((tag, index) => (
-                          <Badge key={index} variant="secondary" className="text-xs">
-                            {tag}
-                          </Badge>
-                        ))}
-                        {resource.tags.length > 3 && (
-                          <Badge variant="outline" className="text-xs">
-                            +{resource.tags.length - 3}
-                          </Badge>
-                        )}
-                      </div>
-                      
-                      {/* Download Button */}
-                      <Button 
-                        variant="outline" 
-                        className={`w-full group/btn border-primary text-primary hover:bg-primary hover:text-white transition-all duration-300 ${isRTL ? 'flex-row-reverse' : ''}`}
-                        onClick={() => handleDownload(resource)}
-                      >
-                        <Download className={`w-4 h-4 ${isRTL ? 'ml-2' : 'mr-2'}`} />
-                        <span>{t.downloadBtn}</span>
-                      </Button>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
-            </div>
-          )}
           
           {filteredResources.length === 0 && (
             <div className="text-center py-16">
