@@ -193,42 +193,6 @@ const BLOG_POSTS: BlogPost[] = [
     category: "Odoo Customization",
     categoryAr: "تخصيص أودو",
     thumbnail: <CustomizationBlogThumbnail />
-  },
-  {
-    id: "odoo-modules-guide",
-    title: "Essential Odoo Modules for Saudi Businesses: A Comprehensive Guide",
-    titleAr: "وحدات أودو الأساسية للشركات السعودية: دليل شامل",
-    excerpt: "Selecting the right Odoo modules is critical for business success. This article outlines the essential modules Saudi businesses should consider for their Odoo implementation.",
-    excerptAr: "اختيار وحدات أودو المناسبة أمر بالغ الأهمية لنجاح الأعمال. يحدد هذا المقال الوحدات الأساسية التي يجب على الشركات السعودية النظر فيها لتطبيق أودو الخاص بها.",
-    date: "2025-04-12",
-    readTime: "5 min read",
-    readTimeAr: "5 دقائق قراءة",
-    category: "Odoo Modules",
-    categoryAr: "وحدات أودو"
-  },
-  {
-    id: "odoo-rental-management",
-    title: "Optimizing Equipment Rental Operations with Odoo in Saudi Arabia",
-    titleAr: "تحسين عمليات تأجير المعدات مع أودو في المملكة العربية السعودية",
-    excerpt: "Discover how our Odoo-based rental management solutions can streamline your equipment rental business and improve operational efficiency with Arabic support.",
-    excerptAr: "اكتشف كيف يمكن لحلول إدارة التأجير القائمة على أودو تبسيط أعمال تأجير المعدات الخاصة بك وتحسين الكفاءة التشغيلية مع الدعم العربي.",
-    date: "2025-04-10",
-    readTime: "9 min read",
-    readTimeAr: "9 دقائق قراءة",
-    category: "Industry Solutions",
-    categoryAr: "حلول الصناعة"
-  },
-  {
-    id: "odoo-arabic-support",
-    title: "Arabic Support in Odoo: Features and Best Practices for Saudi Businesses",
-    titleAr: "الدعم العربي في أودو: الميزات وأفضل الممارسات للشركات السعودية",
-    excerpt: "Explore how businesses in Saudi Arabia can fully leverage Odoo's Arabic language support, right-to-left interface, and localized features for maximum efficiency.",
-    excerptAr: "استكشف كيف يمكن للشركات في المملكة العربية السعودية الاستفادة الكاملة من دعم اللغة العربية في أودو وواجهة من اليمين إلى اليسار والميزات المحلية لتحقيق أقصى كفاءة.",
-    date: "2025-04-05",
-    readTime: "10 min read",
-    readTimeAr: "10 دقائق قراءة",
-    category: "Arabic Support",
-    categoryAr: "الدعم العربي"
   }
 ];
 
@@ -242,10 +206,7 @@ const CATEGORIES = [
   { en: "Inventory Management", ar: "إدارة المخزون" },
   { en: "Odoo Partner Selection", ar: "اختيار شريك أودو" },
   { en: "ZATCA Compliance", ar: "امتثال هيئة الزكاة والضريبة والجمارك" },
-  { en: "Odoo Customization", ar: "تخصيص أودو" },
-  { en: "Odoo Modules", ar: "وحدات أودو" },
-  { en: "Industry Solutions", ar: "حلول الصناعة" },
-  { en: "Arabic Support", ar: "الدعم العربي" }
+  { en: "Odoo Customization", ar: "تخصيص أودو" }
 ];
 
 export default function Blog() {

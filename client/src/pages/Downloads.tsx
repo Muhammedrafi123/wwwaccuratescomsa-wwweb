@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Search, Download, FileText, Calendar, Eye, ArrowRight } from "lucide-react";
 import { SEO } from "@/components/shared/SEO";
+import { Link } from "wouter";
 
 export default function Downloads() {
   const { language } = useLanguage();
@@ -278,10 +279,12 @@ export default function Downloads() {
                 : 'Contact our Odoo experts for a free consultation on implementing Odoo for your business'
               }
             </p>
-            <Button size="lg" variant="secondary" className="text-lg px-8 py-4">
-              {language === 'ar' ? 'احجز استشارة مجانية' : 'Book Free Consultation'}
-              <ArrowRight className={`w-5 h-5 ${isRTL ? 'rotate-180 mr-2' : 'ml-2'}`} />
-            </Button>
+            <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
+              <Button size="lg" variant="secondary" className="text-lg px-8 py-4">
+                {language === 'ar' ? 'احجز استشارة مجانية' : 'Book Free Consultation'}
+                <ArrowRight className={`w-5 h-5 ${isRTL ? 'rotate-180 mr-2' : 'ml-2'}`} />
+              </Button>
+            </Link>
           </div>
         </div>
       </div>
