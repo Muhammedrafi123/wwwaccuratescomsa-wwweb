@@ -97,7 +97,11 @@ function Router() {
           <Route path="/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/services/odoo-training" component={OdooTrainingService} />
           <Route path="/resources" component={Resources} />
-          <Route path="/resources/training-videos" component={OdooTraining} />
+          <Route path="/resources/training-materials" component={OdooTraining} />
+          <Route path="/resources/training-videos" component={() => { 
+            window.location.replace('/resources/training-materials'); 
+            return null; 
+          }} />
 
 
           <Route path="/services/odoo-integration" component={OdooIntegration} />
@@ -159,7 +163,8 @@ function Router() {
           <Route path="/ar/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/ar/services/odoo-training" component={OdooTrainingService} />
           <Route path="/ar/resources" component={Resources} />
-          <Route path="/ar/resources/training-videos" component={OdooTraining} />
+          <Route path="/ar/resources/training-materials" component={OdooTraining} />
+          <Route path="/ar/resources/training-videos" component={() => { window.location.href = '/ar/resources/training-materials'; return null; }} />
 
 
           <Route path="/ar/services/odoo-integration" component={OdooIntegration} />

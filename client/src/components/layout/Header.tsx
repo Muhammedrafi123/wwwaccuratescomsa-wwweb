@@ -409,11 +409,11 @@ export default function Header() {
                         </Link>
                         <div className="pl-4 space-y-3 border-l-2 border-gray-200">
                           <Link
-                            href="/resources/training-videos"
+                            href="/resources/training-materials"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            Training Videos
+                            Training Materials
                           </Link>
                           <Link
                             href="/blog"

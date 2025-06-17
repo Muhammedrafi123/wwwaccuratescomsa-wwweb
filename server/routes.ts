@@ -80,10 +80,10 @@ export function generatePageMetaTags(urlPath: string): { title: string; descript
       description: "Comprehensive Odoo resources including professional training videos, expert blog articles, live demos, and implementation samples from certified Silver Partner.",
       keywords: "Odoo resources, training videos, blog articles, demos, implementation samples, ERP resources Saudi Arabia"
     },
-    "/resources/training-videos": {
-      title: "Odoo Training Videos | Comprehensive Learning Resources",
-      description: "Access comprehensive Odoo training videos and documentation covering all modules. Learn Odoo from basic to advanced levels.",
-      keywords: "Odoo training videos, ERP tutorials, Odoo documentation, learning resources"
+    "/resources/training-materials": {
+      title: "Odoo Training Materials | Comprehensive Learning Resources",
+      description: "Access comprehensive Odoo training materials, videos and documentation covering all modules. Learn Odoo from basic to advanced levels.",
+      keywords: "Odoo training materials, training videos, ERP tutorials, Odoo documentation, learning resources"
     },
     "/blog": {
       title: "Odoo Blog | ERP Insights & Best Practices",
@@ -237,6 +237,15 @@ export function registerSeoMiddleware(app: Express): void {
 }
 
 export async function registerRoutes(app: Express): Promise<Server> {
+
+  // Redirect old training-videos URLs to new training-materials URLs
+  app.get('/resources/training-videos', (req, res) => {
+    res.redirect(301, '/resources/training-materials');
+  });
+  
+  app.get('/ar/resources/training-videos', (req, res) => {
+    res.redirect(301, '/ar/resources/training-materials');
+  });
 
   // Contact form submission
   app.post("/api/contact", async (req, res) => {
