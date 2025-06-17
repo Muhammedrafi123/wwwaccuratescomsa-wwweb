@@ -164,7 +164,10 @@ function Router() {
           <Route path="/ar/services/odoo-training" component={OdooTrainingService} />
           <Route path="/ar/resources" component={Resources} />
           <Route path="/ar/resources/training-materials" component={OdooTraining} />
-          <Route path="/ar/resources/training-videos" component={() => { window.location.href = '/ar/resources/training-materials'; return null; }} />
+          <Route path="/ar/resources/training-videos" component={() => { 
+            window.location.replace('/ar/resources/training-materials'); 
+            return null; 
+          }} />
 
 
           <Route path="/ar/services/odoo-integration" component={OdooIntegration} />

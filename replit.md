@@ -104,6 +104,7 @@ This is a full-stack web application for Accurate Management System, a certified
 
 ## Changelog
 
+- June 17, 2025. RENAMED training videos URL from `/resources/training-videos` to `/resources/training-materials` with proper redirects. Updated all navigation links, SEO metadata, and routing configuration for both English and Arabic versions. Added server-side 301 redirects and client-side fallback redirects to maintain SEO value and prevent broken links.
 - June 16, 2025. IMPLEMENTED comprehensive SEO meta tag injection system with social media crawler detection. Fixed critical issue where all page URLs showed homepage metadata when shared on WhatsApp, Facebook, Twitter, etc. System now detects social media crawlers and serves page-specific metadata for all 47+ English pages, 12+ Arabic pages, and dynamic location pages. Includes proper Open Graph and Twitter Card tags for optimal social sharing appearance.
 - June 16, 2025. RENAMED "Training Services" to "Odoo Training" in navigation menu for clearer branding consistency with other Odoo services. Updated both desktop and mobile navigation with Arabic translation "تدريب أودو" for better service identification.
 - June 16, 2025. MOVED training videos from Services dropdown to Resources dropdown, organizing educational content under Resources section. Updated both desktop and mobile navigation to include Training Videos and Blog under Resources menu for better content categorization.

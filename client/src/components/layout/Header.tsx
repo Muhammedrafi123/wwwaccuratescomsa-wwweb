@@ -182,8 +182,8 @@ export default function Header() {
                       </DropdownMenuTrigger>
                       <DropdownMenuContent className={language === 'ar' ? 'text-right' : ''}>
                         <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/resources/training-videos`} className="w-full cursor-pointer font-bold">
-                            {language === 'ar' ? "فيديوهات التدريب" : "Training Videos"}
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/resources/training-materials`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? "مواد التدريب" : "Training Materials"}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
