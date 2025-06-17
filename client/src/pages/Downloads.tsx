@@ -62,8 +62,8 @@ export default function Downloads() {
       searchPlaceholder: "Search downloads...",
       featured: "Featured Resources",
       allResources: "All Resources",
-      downloadBtn: "Download PDF",
-      openBtn: "Open in New Tab",
+      downloadBtn: "Download",
+      openBtn: "Download",
       stats: {
         pages: "pages",
         downloads: "downloads",
@@ -76,8 +76,8 @@ export default function Downloads() {
       searchPlaceholder: "البحث في التحميلات...",
       featured: "الموارد المميزة",
       allResources: "جميع الموارد",
-      downloadBtn: "تحميل PDF",
-      openBtn: "فتح في تبويب جديد",
+      downloadBtn: "تحميل",
+      openBtn: "تحميل",
       stats: {
         pages: "صفحة",
         downloads: "تحميل",
@@ -298,8 +298,6 @@ export default function Downloads() {
                       
                       {/* Stats */}
                       <div className={`flex items-center gap-4 text-sm text-gray-500 mb-4 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                        <span>{resource.pages} {t.stats.pages}</span>
-                        <span>{resource.fileSize}</span>
                         <div className={`flex items-center gap-1 ${isRTL ? 'flex-row-reverse' : ''}`}>
                           <Eye className="w-3 h-3" />
                           <span>{resource.downloadCount}</span>
