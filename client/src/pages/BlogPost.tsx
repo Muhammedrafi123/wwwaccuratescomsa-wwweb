@@ -35,7 +35,12 @@ export default function BlogPost() {
   const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
-  const blogTitle = "Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia";
+  
+  const getPageTitle = () => {
+    return language === 'ar' 
+      ? 'دليل شامل لتطبيق نظام أودو لتخطيط موارد المؤسسات بنجاح في المملكة العربية السعودية'
+      : 'Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia';
+  };
   
   const handleCopyLink = () => {
     navigator.clipboard.writeText(currentUrl).then(() => {
@@ -45,11 +50,14 @@ export default function BlogPost() {
   };
   
   const shareViaEmail = () => {
-    window.location.href = `mailto:?subject=${encodeURIComponent(blogTitle)}&body=${encodeURIComponent(`Check out this article: ${currentUrl}`)}`;
+    const subject = encodeURIComponent(getPageTitle());
+    const body = encodeURIComponent(`${language === 'ar' ? 'اطلع على هذا المقال:' : 'Check out this article:'} ${currentUrl}`);
+    window.location.href = `mailto:?subject=${subject}&body=${body}`;
   };
   
   const shareViaTwitter = () => {
-    window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(currentUrl)}&text=${encodeURIComponent(blogTitle)}`, '_blank');
+    const text = encodeURIComponent(getPageTitle());
+    window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(currentUrl)}&text=${text}`, '_blank');
   };
   
   const shareViaLinkedIn = () => {
@@ -57,7 +65,8 @@ export default function BlogPost() {
   };
   
   const shareViaWhatsApp = () => {
-    window.open(`https://wa.me/966536263303?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
+    const text = encodeURIComponent(`${getPageTitle()}: ${currentUrl}`);
+    window.open(`https://wa.me/966536263303?text=${text}`, '_blank');
   };
   
   return (
@@ -177,7 +186,13 @@ export default function BlogPost() {
                             readOnly
                           />
                           <Button onClick={handleCopyLink} variant="ghost" size="icon" className="h-6 w-6">
-                            {copied ? <span className="text-xs text-green-600">Copied!</span> : <Copy className="h-3 w-3" />}
+                            {copied ? (
+                              <span className="text-xs text-green-600">
+                                {language === 'ar' ? 'تم النسخ!' : 'Copied!'}
+                              </span>
+                            ) : (
+                              <Copy className="h-3 w-3" />
+                            )}
                           </Button>
                         </div>
                       </div>
@@ -447,55 +462,243 @@ export default function BlogPost() {
                 </figcaption>
               </figure>
               
-              <h2 id="implementation" className="font-black text-[#000000]">Implementation Process</h2>
+              <h2 id="implementation" className="font-black text-[#000000]">
+                {language === 'ar' ? 'عملية التطبيق: دليل شامل من 11 خطوة' : 'Implementation Process: Comprehensive 11-Step Guide'}
+              </h2>
               <p>
-                A successful Odoo implementation typically follows these key steps:
+                {language === 'ar'
+                  ? 'تطبيق أودو بنجاح يتطلب نهجاً منهجياً يضمن تقليل الاضطراب في العمليات إلى الحد الأدنى. إليك دليلنا الشامل خطوة بخطوة:'
+                  : 'Successfully implementing Odoo requires a systematic approach that ensures minimal disruption to operations. Here\'s our comprehensive step-by-step guide:'
+                }
               </p>
-              <ol>
-                <li>
-                  <strong>Gap Analysis:</strong> Identify discrepancies between Odoo's standard functionality and your specific business requirements, particularly those related to Saudi business practices.
-                </li>
-                <li>
-                  <strong>System Configuration:</strong> Set up Odoo according to your business needs, including company information, chart of accounts, and Saudi-specific settings.
-                </li>
-                <li>
-                  <strong>Data Migration:</strong> Transfer existing data from legacy systems to Odoo, ensuring data integrity and validation throughout the process.
-                </li>
-                <li>
-                  <strong>Customization:</strong> Develop custom features and functionalities to address specific business requirements not covered by standard Odoo modules.
-                </li>
-                <li>
-                  <strong>Arabic Localization:</strong> Implement Arabic language support, right-to-left interface, and Saudi-specific business rules.
-                </li>
-                <li>
-                  <strong>ZATCA Compliance:</strong> Configure the system to ensure compliance with Saudi Arabia's e-invoicing requirements.
-                </li>
-                <li>
-                  <strong>Integration:</strong> Connect Odoo with other business systems and third-party applications as needed.
-                </li>
-                <li>
-                  <strong>Testing:</strong> Conduct thorough testing to ensure all components function correctly and meet business requirements.
-                </li>
-                <li>
-                  <strong>Training:</strong> Provide comprehensive training to end-users to ensure effective adoption.
-                </li>
-                <li>
-                  <strong>Go-Live:</strong> Deploy the Odoo system in the production environment and transition from legacy systems.
-                </li>
-                <li>
-                  <strong>Post-Implementation Support:</strong> Provide ongoing support and maintenance to address issues and implement enhancements.
-                </li>
-              </ol>
               
-              <h2 id="benefits" className="font-black text-[#000000]">Key Benefits of Odoo ERP Implementation</h2>
+              <div className="space-y-6 my-8">
+                <div className="bg-gradient-to-r from-blue-50 to-blue-100 p-6 rounded-lg border-l-4 border-blue-500">
+                  <h3 className="font-black text-lg mb-3 text-blue-900">
+                    {language === 'ar' ? '1. تقييم الاحتياجات والتحليل الشامل' : '1. Comprehensive Needs Assessment'}
+                  </h3>
+                  <p className="text-blue-800">
+                    {language === 'ar'
+                      ? 'تحليل شامل لعملياتك الحالية وتحديد الثغرات والفرص التي يمكن لأودو معالجتها.'
+                      : 'Thorough analysis of your current operations and identification of gaps and opportunities that Odoo can address.'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-r from-purple-50 to-purple-100 p-6 rounded-lg border-l-4 border-purple-500">
+                  <h3 className="font-black text-lg mb-3 text-purple-900">
+                    {language === 'ar' ? '2. تحليل الفجوة وتحديد المتطلبات' : '2. Gap Analysis and Requirements Definition'}
+                  </h3>
+                  <p className="text-purple-800">
+                    {language === 'ar'
+                      ? 'تحديد دقيق للفجوات بين الوضع الحالي والحالة المرغوبة، وتوثيق جميع المتطلبات الوظيفية والتقنية.'
+                      : 'Precise identification of gaps between current state and desired state, documenting all functional and technical requirements.'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-r from-green-50 to-green-100 p-6 rounded-lg border-l-4 border-green-500">
+                  <h3 className="font-black text-lg mb-3 text-green-900">
+                    {language === 'ar' ? '3. تصميم الحل والهندسة المعمارية' : '3. Solution Design and Architecture'}
+                  </h3>
+                  <p className="text-green-800">
+                    {language === 'ar'
+                      ? 'تطوير تصميم شامل للحل يشمل هيكل النظام والتكاملات والتخصيصات المطلوبة.'
+                      : 'Develop a comprehensive solution design including system architecture, integrations, and required customizations.'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-r from-orange-50 to-orange-100 p-6 rounded-lg border-l-4 border-orange-500">
+                  <h3 className="font-black text-lg mb-3 text-orange-900">
+                    {language === 'ar' ? '4. إعداد البيئة وتكوين النظام' : '4. Environment Setup and System Configuration'}
+                  </h3>
+                  <p className="text-orange-800">
+                    {language === 'ar'
+                      ? 'إنشاء بيئات التطوير والاختبار والإنتاج، وتكوين النظام الأساسي وفقاً للمتطلبات.'
+                      : 'Create development, testing, and production environments, configure the base system according to requirements.'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-r from-red-50 to-red-100 p-6 rounded-lg border-l-4 border-red-500">
+                  <h3 className="font-black text-lg mb-3 text-red-900">
+                    {language === 'ar' ? '5. تطوير التخصيصات والتكاملات' : '5. Customization and Integration Development'}
+                  </h3>
+                  <p className="text-red-800">
+                    {language === 'ar'
+                      ? 'تطوير التخصيصات المطلوبة وإنشاء التكاملات مع الأنظمة الخارجية.'
+                      : 'Develop required customizations and create integrations with external systems.'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-r from-indigo-50 to-indigo-100 p-6 rounded-lg border-l-4 border-indigo-500">
+                  <h3 className="font-black text-lg mb-3 text-indigo-900">
+                    {language === 'ar' ? '6. تطوير استراتيجية ترحيل البيانات' : '6. Data Migration Strategy Development'}
+                  </h3>
+                  <p className="text-indigo-800">
+                    {language === 'ar'
+                      ? 'تطوير خطة شاملة لترحيل البيانات مع ضمان سلامة ودقة البيانات.'
+                      : 'Develop comprehensive data migration plan ensuring data integrity and accuracy.'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-r from-teal-50 to-teal-100 p-6 rounded-lg border-l-4 border-teal-500">
+                  <h3 className="font-black text-lg mb-3 text-teal-900">
+                    {language === 'ar' ? '7. تنفيذ ترحيل البيانات' : '7. Data Migration Execution'}
+                  </h3>
+                  <p className="text-teal-800">
+                    {language === 'ar'
+                      ? 'تنفيذ ترحيل البيانات الفعلي مع التحقق من سلامة البيانات والتحقق من الدقة.'
+                      : 'Execute actual data migration with validation checks for data integrity and accuracy verification.'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-r from-pink-50 to-pink-100 p-6 rounded-lg border-l-4 border-pink-500">
+                  <h3 className="font-black text-lg mb-3 text-pink-900">
+                    {language === 'ar' ? '8. اختبار النظام والتحقق من الجودة' : '8. System Testing and Quality Assurance'}
+                  </h3>
+                  <p className="text-pink-800">
+                    {language === 'ar'
+                      ? 'إجراء اختبارات شاملة تشمل اختبارات الوحدة والتكامل وقبول المستخدم.'
+                      : 'Conduct comprehensive testing including unit, integration, and user acceptance testing.'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-r from-yellow-50 to-yellow-100 p-6 rounded-lg border-l-4 border-yellow-500">
+                  <h3 className="font-black text-lg mb-3 text-yellow-900">
+                    {language === 'ar' ? '9. التدريب الشامل للمستخدمين' : '9. Comprehensive User Training'}
+                  </h3>
+                  <p className="text-yellow-800">
+                    {language === 'ar'
+                      ? 'تدريب شامل لجميع المستخدمين على وحدات أودو ذات الصلة وأفضل الممارسات.'
+                      : 'Comprehensive training for all users on relevant Odoo modules and best practices.'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-r from-cyan-50 to-cyan-100 p-6 rounded-lg border-l-4 border-cyan-500">
+                  <h3 className="font-black text-lg mb-3 text-cyan-900">
+                    {language === 'ar' ? '10. التشغيل التجريبي والتحسين' : '10. Pilot Run and Optimization'}
+                  </h3>
+                  <p className="text-cyan-800">
+                    {language === 'ar'
+                      ? 'إجراء تشغيل تجريبي محدود لتحديد المشاكل وتحسين الأداء قبل الإطلاق الكامل.'
+                      : 'Conduct limited pilot run to identify issues and optimize performance before full launch.'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-r from-gray-50 to-gray-100 p-6 rounded-lg border-l-4 border-gray-500">
+                  <h3 className="font-black text-lg mb-3 text-gray-900">
+                    {language === 'ar' ? '11. الإطلاق الكامل والدعم المستمر' : '11. Full Go-Live and Ongoing Support'}
+                  </h3>
+                  <p className="text-gray-800">
+                    {language === 'ar'
+                      ? 'إطلاق النظام بالكامل مع تقديم الدعم المستمر والصيانة وخدمات التحسين.'
+                      : 'Launch the full system with ongoing support, maintenance, and optimization services.'
+                    }
+                  </p>
+                </div>
+              </div>
+              
+              <h2 id="benefits" className="font-black text-[#000000]">
+                {language === 'ar' ? 'الفوائد الرئيسية لتطبيق نظام أودو لتخطيط موارد المؤسسات' : 'Key Benefits of Odoo ERP Implementation'}
+              </h2>
               <p>
-                Implementing Odoo ERP offers numerous benefits for Saudi businesses:
+                {language === 'ar'
+                  ? 'يوفر تطبيق نظام أودو لتخطيط موارد المؤسسات فوائد عديدة للشركات السعودية:'
+                  : 'Implementing Odoo ERP offers numerous benefits for Saudi businesses:'
+                }
               </p>
               
               <figure className="my-8">
                 <OdooBenefitsChart className="w-full h-auto" />
-                <figcaption className="text-center text-sm text-gray-500 mt-2">Figure 2: Key Benefits of Odoo ERP Implementation for Saudi Businesses</figcaption>
+                <figcaption className={`text-center text-sm text-gray-500 mt-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'الشكل 2: الفوائد الرئيسية لتطبيق نظام أودو لتخطيط موارد المؤسسات للشركات السعودية'
+                    : 'Figure 2: Key Benefits of Odoo ERP Implementation for Saudi Businesses'
+                  }
+                </figcaption>
               </figure>
+              
+              <div className="grid md:grid-cols-2 gap-6 my-8">
+                <div className="bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-lg">
+                  <h3 className={`font-black text-lg mb-3 text-blue-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? '🔄 تبسيط العمليات' : '🔄 Streamlined Operations'}
+                  </h3>
+                  <p className={`text-blue-800 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'دمج جميع العمليات التجارية في منصة واحدة، مما يقلل التعقيد ويحسن الكفاءة'
+                      : 'Integrate all business operations into a single platform, reducing complexity and improving efficiency'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-lg">
+                  <h3 className={`font-black text-lg mb-3 text-green-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? '💰 توفير التكاليف' : '💰 Cost Savings'}
+                  </h3>
+                  <p className={`text-green-800 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'تقليل تكاليف التشغيل من خلال الأتمتة وإلغاء الحاجة لأنظمة متعددة'
+                      : 'Reduce operational costs through automation and eliminating the need for multiple systems'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-lg">
+                  <h3 className={`font-black text-lg mb-3 text-purple-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? '📊 تحسين عملية اتخاذ القرارات' : '📊 Improved Decision Making'}
+                  </h3>
+                  <p className={`text-purple-800 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'الوصول إلى بيانات في الوقت الفعلي ولوحات معلومات شاملة لاتخاذ قرارات مدروسة'
+                      : 'Access real-time data and comprehensive dashboards for informed decision-making'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-br from-orange-50 to-orange-100 p-6 rounded-lg">
+                  <h3 className={`font-black text-lg mb-3 text-orange-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? '⚖️ امتثال ZATCA' : '⚖️ ZATCA Compliance'}
+                  </h3>
+                  <p className={`text-orange-800 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'ضمان الامتثال الكامل لمتطلبات الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك'
+                      : 'Ensure full compliance with ZATCA e-invoicing requirements and regulations'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-br from-teal-50 to-teal-100 p-6 rounded-lg">
+                  <h3 className={`font-black text-lg mb-3 text-teal-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? '📈 قابلية التوسع' : '📈 Scalability'}
+                  </h3>
+                  <p className={`text-teal-800 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'نمو مع عملك من خلال البنية المعيارية التي تسمح بإضافة وحدات جديدة حسب الحاجة'
+                      : 'Grow with your business through modular architecture that allows adding new modules as needed'
+                    }
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-br from-red-50 to-red-100 p-6 rounded-lg">
+                  <h3 className={`font-black text-lg mb-3 text-red-900 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? '🌐 دعم متعدد اللغات' : '🌐 Multi-language Support'}
+                  </h3>
+                  <p className={`text-red-800 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'دعم كامل للغة العربية مع واجهة من اليمين إلى اليسار والامتثال للممارسات التجارية السعودية'
+                      : 'Full Arabic language support with right-to-left interface and compliance with Saudi business practices'
+                    }
+                  </p>
+                </div>
+              </div>
               
               <h2 id="challenges" className="font-black text-[#000000]">
                 {language === 'ar' ? 'التحديات الشائعة والحلول' : 'Common Challenges and Solutions'}
