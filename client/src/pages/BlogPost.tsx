@@ -97,7 +97,7 @@ export default function BlogPost() {
         }
         ogType="article"
       />
-      <main className="pb-8">
+      <main className="pb-8" dir={language === 'ar' ? 'rtl' : 'ltr'}>
         {/* Hero Section */}
         {/* Banner */}
         <section className="relative">
@@ -106,9 +106,13 @@ export default function BlogPost() {
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
-              <Link href="/blog">
+              <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
                 <Button variant="secondary" className="mb-4 rounded-full" size="sm">
-                  <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
+                  {language === 'ar' ? (
+                    <>العودة إلى المدونة <ArrowLeft className="h-4 w-4 ml-2 rotate-180" /></>
+                  ) : (
+                    <><ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog</>
+                  )}
                 </Button>
               </Link>
             </div>
@@ -119,29 +123,32 @@ export default function BlogPost() {
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-5xl mx-auto">
-              <div className="flex flex-wrap items-center gap-3 mb-3">
+              <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
-                  Odoo Implementation
+                  {language === 'ar' ? 'تطبيق أودو' : 'Odoo Implementation'}
                 </span>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Calendar className="h-4 w-4 mr-1" />
-                  <span>May 15, 2023</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? '15 مايو 2023' : 'May 15, 2023'}</span>
                 </div>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Clock className="h-4 w-4 mr-1" />
-                  <span>8 min read</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? '8 دقائق قراءة' : '8 min read'}</span>
                 </div>
-                <div className="flex items-center ml-auto">
+                <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
                     <PopoverTrigger asChild>
                       <Button variant="outline" className="rounded-full" size="sm">
-                        <Share2 className="h-4 w-4 mr-2" /> Share
+                        <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                        {language === 'ar' ? 'مشاركة' : 'Share'}
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-2" side="bottom" align="end">
                       <div className="grid gap-2">
                         <div className="flex items-center justify-between p-2">
-                          <h4 className="font-semibold text-sm">Share this article</h4>
+                          <h4 className="font-semibold text-sm">
+                            {language === 'ar' ? 'شارك هذا المقال' : 'Share this article'}
+                          </h4>
                           <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
                             <X className="h-4 w-4" />
                           </Button>
@@ -179,22 +186,35 @@ export default function BlogPost() {
                 </div>
               </div>
               
-              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
-                Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia
+              <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'دليل شامل لتطبيق نظام أودو لتخطيط موارد المؤسسات بنجاح في المملكة العربية السعودية'
+                  : 'Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia'
+                }
               </h1>
               
-              <p className="text-xl text-gray-700 mb-6">
-                Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners.
+              <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'يمكن لتطبيق نظام أودو لتخطيط موارد المؤسسات أن يحول عمليات أعمالك. تعرف على الخطوات الرئيسية لضمان عملية تطبيق سلسة وناجحة من شركاء أودو الفضيين المعتمدين.'
+                  : 'Implementing Odoo ERP can transform your business operations. Learn the key steps to ensure a smooth and successful implementation process from certified Odoo Silver Partners.'
+                }
               </p>
               
               {/* Author Info */}
-              <div className="flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg">
+              <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                 <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
                 <div>
-                  <h3 className="font-black text-lg">Mohammed Roshan</h3>
-                  <p className="text-gray-600 text-sm mb-1">Odoo Functional Consultant | Accurate Management Systems</p>
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? 'محمد روشن' : 'Mohammed Roshan'}
+                  </h3>
+                  <p className="text-gray-600 text-sm mb-1">
+                    {language === 'ar'
+                      ? 'مستشار أودو الوظيفي | أنظمة الإدارة الدقيقة'
+                      : 'Odoo Functional Consultant | Accurate Management Systems'
+                    }
+                  </p>
                   <div className="flex items-center gap-3">
                     <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <Linkedin className="w-4 h-4" />
@@ -212,50 +232,72 @@ export default function BlogPost() {
                 </div>
               </div>
               
-              <div className="flex justify-start mb-4">
+              <div className={`flex mb-4 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-black">Certified</span>
+                  <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                    {language === 'ar' ? 'معتمد' : 'Certified'}
+                  </span>
                   <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-black">Silver Partner</span>
+                  <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
+                    {language === 'ar' ? 'شريك فضي' : 'Silver Partner'}
+                  </span>
                 </div>
               </div>
               
               {/* Table of Contents */}
               <Card className="mb-8">
-                <CardContent className="p-6">
-                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
+                <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-black text-lg mb-4">
+                    {language === 'ar' ? 'جدول المحتويات' : 'Table of Contents'}
+                  </h3>
                   <ul className="space-y-2 text-gray-700">
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#introduction" className="hover:text-primary transition-colors">Introduction to Odoo ERP Implementation</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#introduction" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'مقدمة لتطبيق نظام أودو لتخطيط موارد المؤسسات' : 'Introduction to Odoo ERP Implementation'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#planning" className="hover:text-primary transition-colors">Pre-Implementation Planning</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#planning" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'التخطيط قبل التطبيق' : 'Pre-Implementation Planning'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#modules" className="hover:text-primary transition-colors">Selecting the Right Odoo Modules</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#modules" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'اختيار وحدات أودو المناسبة' : 'Selecting the Right Odoo Modules'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#implementation" className="hover:text-primary transition-colors">Implementation Process</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#implementation" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'عملية التطبيق' : 'Implementation Process'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#benefits" className="hover:text-primary transition-colors">Key Benefits of Odoo ERP Implementation</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#benefits" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'الفوائد الرئيسية لتطبيق نظام أودو لتخطيط موارد المؤسسات' : 'Key Benefits of Odoo ERP Implementation'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#challenges" className="hover:text-primary transition-colors">Common Challenges and Solutions</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#challenges" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'التحديات الشائعة والحلول' : 'Common Challenges and Solutions'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#best-practices" className="hover:text-primary transition-colors">Best Practices for Odoo Implementation</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#best-practices" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'أفضل الممارسات لتطبيق أودو' : 'Best Practices for Odoo Implementation'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#conclusion" className="hover:text-primary transition-colors">Conclusion</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#conclusion" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'الخاتمة' : 'Conclusion'}
+                      </a>
                     </li>
                   </ul>
                 </CardContent>
@@ -267,41 +309,142 @@ export default function BlogPost() {
         {/* Blog Content */}
         <section className="py-8">
           <div className="container mx-auto px-4">
-            <div className="max-w-5xl mx-auto prose prose-lg prose-h2:mt-8 prose-h2:mb-4">
-              <h2 id="introduction" className="font-black text-[#000000]">Introduction to Odoo ERP Implementation</h2>
+            <div className={`max-w-5xl mx-auto prose prose-lg prose-h2:mt-8 prose-h2:mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+              <h2 id="introduction" className="font-black text-[#000000]">
+                {language === 'ar' ? 'مقدمة لتطبيق نظام أودو لتخطيط موارد المؤسسات' : 'Introduction to Odoo ERP Implementation'}
+              </h2>
               <p>
-                For businesses in Saudi Arabia looking to streamline operations, improve efficiency, and ensure compliance with local regulations like ZATCA e-invoicing, implementing an Odoo ERP system offers a comprehensive solution. As certified Odoo Silver Partners with extensive experience serving businesses across Dammam, Riyadh, and Jeddah, we've developed this guide to help you navigate the implementation process successfully.
+                {language === 'ar'
+                  ? 'بالنسبة للشركات في المملكة العربية السعودية التي تسعى لتبسيط العمليات وتحسين الكفاءة وضمان الامتثال للوائح المحلية مثل الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك، فإن تطبيق نظام أودو لتخطيط موارد المؤسسات يقدم حلاً شاملاً. كشركاء أودو الفضيين المعتمدين مع خبرة واسعة في خدمة الشركات عبر الدمام والرياض وجدة، طورنا هذا الدليل لمساعدتك في التنقل بنجاح خلال عملية التطبيق.'
+                  : 'For businesses in Saudi Arabia looking to streamline operations, improve efficiency, and ensure compliance with local regulations like ZATCA e-invoicing, implementing an Odoo ERP system offers a comprehensive solution. As certified Odoo Silver Partners with extensive experience serving businesses across Dammam, Riyadh, and Jeddah, we\'ve developed this guide to help you navigate the implementation process successfully.'
+                }
               </p>
               
-              <h2 id="planning" className="font-black text-[#000000]">Pre-Implementation Planning</h2>
+              <h2 id="planning" className="font-black text-[#000000]">
+                {language === 'ar' ? 'التخطيط قبل التطبيق' : 'Pre-Implementation Planning'}
+              </h2>
               <p>
-                Before beginning your Odoo implementation journey, it's crucial to establish clear objectives and expectations. This includes:
+                {language === 'ar'
+                  ? 'قبل بداية رحلة تطبيق أودو، من المهم تحديد أهداف وتوقعات واضحة. يشمل ذلك:'
+                  : 'Before beginning your Odoo implementation journey, it\'s crucial to establish clear objectives and expectations. This includes:'
+                }
               </p>
               <ul>
-                <li>Defining specific business goals and desired outcomes</li>
-                <li>Identifying key stakeholders and forming an implementation team</li>
-                <li>Conducting a thorough analysis of current business processes</li>
-                <li>Establishing realistic timelines and budgets</li>
-                <li>Creating a risk management plan to address potential challenges</li>
+                <li>
+                  {language === 'ar'
+                    ? 'تحديد أهداف الأعمال المحددة والنتائج المرغوبة'
+                    : 'Defining specific business goals and desired outcomes'
+                  }
+                </li>
+                <li>
+                  {language === 'ar'
+                    ? 'تحديد أصحاب المصلحة الرئيسيين وتشكيل فريق التطبيق'
+                    : 'Identifying key stakeholders and forming an implementation team'
+                  }
+                </li>
+                <li>
+                  {language === 'ar'
+                    ? 'إجراء تحليل شامل لعمليات الأعمال الحالية'
+                    : 'Conducting a thorough analysis of current business processes'
+                  }
+                </li>
+                <li>
+                  {language === 'ar'
+                    ? 'وضع جداول زمنية وميزانيات واقعية'
+                    : 'Establishing realistic timelines and budgets'
+                  }
+                </li>
+                <li>
+                  {language === 'ar'
+                    ? 'إنشاء خطة إدارة المخاطر لمعالجة التحديات المحتملة'
+                    : 'Creating a risk management plan to address potential challenges'
+                  }
+                </li>
               </ul>
               
-              <h2 id="modules" className="font-black text-[#000000]">Selecting the Right Odoo Modules for Saudi Businesses</h2>
+              <h2 id="modules" className="font-black text-[#000000]">
+                {language === 'ar' ? 'اختيار وحدات أودو المناسبة للشركات السعودية' : 'Selecting the Right Odoo Modules for Saudi Businesses'}
+              </h2>
               <p>
-                Odoo's modular architecture allows for customization based on your business needs. Key modules for Saudi businesses typically include:
+                {language === 'ar'
+                  ? 'تسمح البنية المعيارية لأودو بالتخصيص بناءً على احتياجات عملك. الوحدات الرئيسية للشركات السعودية تشمل عادة:'
+                  : 'Odoo\'s modular architecture allows for customization based on your business needs. Key modules for Saudi businesses typically include:'
+                }
               </p>
               <ul>
-                <li><strong>Sales & CRM:</strong> Manage the entire sales process, from lead generation to after-sales service</li>
-                <li><strong>Inventory Management:</strong> Track stock levels, manage warehouses, and optimize supply chain operations</li>
-                <li><strong>Accounting & Finance:</strong> Handle financial transactions, generate reports, and ensure compliance with Saudi financial regulations</li>
-                <li><strong>ZATCA E-Invoicing:</strong> Ensure compliance with Saudi Arabia's electronic invoicing requirements</li>
-                <li><strong>HR & Payroll:</strong> Manage employee information, attendance, and payroll with support for Saudi labor laws</li>
-                <li><strong>Manufacturing:</strong> Plan production, manage resources, and track manufacturing processes</li>
-                <li><strong>Project Management:</strong> Plan, track, and analyze project performance</li>
+                <li>
+                  <strong>
+                    {language === 'ar' ? 'المبيعات وإدارة علاقات العملاء:' : 'Sales & CRM:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' إدارة عملية المبيعات بأكملها، من توليد العملاء المحتملين إلى خدمة ما بعد البيع'
+                    : ' Manage the entire sales process, from lead generation to after-sales service'
+                  }
+                </li>
+                <li>
+                  <strong>
+                    {language === 'ar' ? 'إدارة المخزون:' : 'Inventory Management:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' تتبع مستويات المخزون وإدارة المستودعات وتحسين عمليات سلسلة التوريد'
+                    : ' Track stock levels, manage warehouses, and optimize supply chain operations'
+                  }
+                </li>
+                <li>
+                  <strong>
+                    {language === 'ar' ? 'المحاسبة والمالية:' : 'Accounting & Finance:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' التعامل مع المعاملات المالية وإنتاج التقارير وضمان الامتثال للوائح المالية السعودية'
+                    : ' Handle financial transactions, generate reports, and ensure compliance with Saudi financial regulations'
+                  }
+                </li>
+                <li>
+                  <strong>
+                    {language === 'ar' ? 'الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك:' : 'ZATCA E-Invoicing:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' ضمان الامتثال لمتطلبات الفوترة الإلكترونية في المملكة العربية السعودية'
+                    : ' Ensure compliance with Saudi Arabia\'s electronic invoicing requirements'
+                  }
+                </li>
+                <li>
+                  <strong>
+                    {language === 'ar' ? 'الموارد البشرية والرواتب:' : 'HR & Payroll:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' إدارة معلومات الموظفين والحضور والرواتب مع دعم قوانين العمل السعودية'
+                    : ' Manage employee information, attendance, and payroll with support for Saudi labor laws'
+                  }
+                </li>
+                <li>
+                  <strong>
+                    {language === 'ar' ? 'التصنيع:' : 'Manufacturing:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' تخطيط الإنتاج وإدارة الموارد وتتبع عمليات التصنيع'
+                    : ' Plan production, manage resources, and track manufacturing processes'
+                  }
+                </li>
+                <li>
+                  <strong>
+                    {language === 'ar' ? 'إدارة المشاريع:' : 'Project Management:'}
+                  </strong>
+                  {language === 'ar'
+                    ? ' تخطيط وتتبع وتحليل أداء المشاريع'
+                    : ' Plan, track, and analyze project performance'
+                  }
+                </li>
               </ul>
               
               <figure className="my-8">
                 <OdooFeaturesDiagram className="w-full h-auto" />
-                <figcaption className="text-center text-sm text-gray-500 mt-2">Figure 1: Odoo ERP Core Modules and Integration Points for Saudi Businesses</figcaption>
+                <figcaption className="text-center text-sm text-gray-500 mt-2">
+                  {language === 'ar'
+                    ? 'الشكل 1: وحدات أودو الأساسية ونقاط التكامل للشركات السعودية'
+                    : 'Figure 1: Odoo ERP Core Modules and Integration Points for Saudi Businesses'
+                  }
+                </figcaption>
               </figure>
               
               <h2 id="implementation" className="font-black text-[#000000]">Implementation Process</h2>
