@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Input } from "@/components/ui/input";
-import { Play, BookOpen, FileText, Search, Calendar, Clock, Users, Award, ChevronRight, ExternalLink, Star, TrendingUp, Eye, ArrowRight } from "lucide-react";
+import { Play, BookOpen, FileText, Search, Calendar, Clock, Users, Award, ChevronRight, ExternalLink, Star, TrendingUp, Eye, ArrowRight, Download } from "lucide-react";
 import { Link } from "wouter";
 
 export default function Resources() {
@@ -201,7 +201,7 @@ export default function Resources() {
       tabs: {
         videos: "Training Videos",
         blog: "Blog Articles",
-        samples: "Use Cases"
+        downloads: "Downloads"
       },
       videos: {
         title: "Featured Training Videos",
@@ -213,9 +213,10 @@ export default function Resources() {
         description: "Expert insights and comprehensive guides from our Odoo specialists",
         viewAll: "View All Blog Posts"
       },
-      samples: {
-        title: "Odoo Use Cases & Solutions",
-        description: "Explore how different industries leverage Odoo ERP for digital transformation"
+      downloads: {
+        title: "PDF Resources & Guides",
+        description: "Download comprehensive guides, comparisons, and implementation resources for Odoo ERP",
+        viewAll: "View All Downloads"
       },
       cta: {
         title: "Ready to Get Started?",
@@ -230,7 +231,7 @@ export default function Resources() {
       tabs: {
         videos: "فيديوهات التدريب",
         blog: "مقالات المدونة",
-        samples: "حالات الاستخدام"
+        downloads: "التحميلات"
       },
       videos: {
         title: "فيديوهات التدريب المميزة",
@@ -242,9 +243,10 @@ export default function Resources() {
         description: "رؤى الخبراء والأدلة الشاملة من متخصصي أودو لدينا",
         viewAll: "عرض جميع منشورات المدونة"
       },
-      samples: {
-        title: "حالات الاستخدام والحلول",
-        description: "اكتشف كيف تستفيد الصناعات المختلفة من نظام أودو للتحول الرقمي"
+      downloads: {
+        title: "موارد PDF والأدلة",
+        description: "تحميل الأدلة الشاملة والمقارنات وموارد التنفيذ لنظام أودو",
+        viewAll: "عرض جميع التحميلات"
       },
       cta: {
         title: "مستعد للبدء؟",
@@ -308,9 +310,9 @@ export default function Resources() {
               <BookOpen className="w-5 h-5 mr-2" />
               {t.tabs.blog}
             </TabsTrigger>
-            <TabsTrigger value="samples" className="text-base font-medium py-3 px-6 rounded-lg">
-              <FileText className="w-5 h-5 mr-2" />
-              {t.tabs.samples}
+            <TabsTrigger value="downloads" className="text-base font-medium py-3 px-6 rounded-lg">
+              <Download className="w-5 h-5 mr-2" />
+              {t.tabs.downloads}
             </TabsTrigger>
           </TabsList>
 
@@ -414,65 +416,63 @@ export default function Resources() {
             </div>
           </TabsContent>
 
-          {/* Use Cases Tab */}
-          <TabsContent value="samples">
+          {/* Downloads Tab */}
+          <TabsContent value="downloads">
             <div className="mb-12 text-center">
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">{t.samples.title}</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">{t.samples.description}</p>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">{t.downloads.title}</h2>
+              <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-8">{t.downloads.description}</p>
+              <Link href={`${language === 'ar' ? '/ar' : ''}/resources/downloads`}>
+                <Button variant="outline" size="lg" className="mb-8">
+                  {t.downloads.viewAll}
+                  <ChevronRight className="w-4 h-4 ml-2" />
+                </Button>
+              </Link>
             </div>
 
-            {/* Use Cases Grid */}
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {useCases.map((useCase) => (
-                <Card key={useCase.id} className={`group hover:shadow-xl transition-all duration-300 border-0 shadow-lg h-full ${isRTL ? 'text-right' : ''}`}>
-                  <CardContent className="p-6 h-full flex flex-col">
-                    <div className={`flex items-center gap-3 mb-4 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                      <div className="text-3xl">{useCase.icon}</div>
-                      <div>
-                        <Badge variant="outline" className="text-primary border-primary/30 bg-primary/10">
-                          {useCase.industry}
-                        </Badge>
+            {/* Featured Download */}
+            <div className="max-w-4xl mx-auto">
+              <Card className={`group hover:shadow-xl transition-all duration-300 border-0 shadow-lg ${isRTL ? 'text-right' : ''}`}>
+                <CardContent className="p-8">
+                  <div className={`flex items-start gap-6 ${isRTL ? 'flex-row-reverse' : ''}`}>
+                    {/* Icon */}
+                    <div className="flex-shrink-0">
+                      <div className="w-16 h-20 bg-gradient-to-br from-red-500 to-red-600 rounded-lg flex items-center justify-center">
+                        <FileText className="w-8 h-8 text-white" />
                       </div>
                     </div>
                     
-                    <CardTitle className="text-xl mb-3 group-hover:text-primary transition-colors line-clamp-2">
-                      {useCase.title}
-                    </CardTitle>
-                    
-                    <CardDescription className="text-gray-600 mb-4 flex-grow line-clamp-3">
-                      {useCase.description}
-                    </CardDescription>
-                    
-                    {/* Benefits List */}
-                    <div className="mb-6">
-                      <h4 className={`font-semibold text-sm text-gray-800 mb-2 ${isRTL ? 'text-right' : ''}`}>
-                        {language === 'ar' ? 'الفوائد الرئيسية:' : 'Key Benefits:'}
-                      </h4>
-                      <ul className={`space-y-1 ${isRTL ? 'text-right' : ''}`}>
-                        {useCase.benefits.map((benefit, index) => (
-                          <li key={index} className={`text-sm text-gray-600 flex items-center gap-2 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                            <div className="w-1.5 h-1.5 bg-primary rounded-full flex-shrink-0"></div>
-                            <span>{benefit}</span>
-                          </li>
-                        ))}
-                      </ul>
+                    {/* Content */}
+                    <div className="flex-1 min-w-0">
+                      <div className={`flex items-center gap-4 mb-4 ${isRTL ? 'flex-row-reverse' : ''}`}>
+                        <Badge variant="outline" className="text-primary border-primary/30 bg-primary/10">
+                          {language === 'ar' ? 'مقارنة الأنظمة' : 'System Comparison'}
+                        </Badge>
+                      </div>
+                      
+                      <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors">
+                        {language === 'ar' ? 'دليل مقارنة أودو مقابل SAP' : 'Odoo vs SAP Comparison Guide'}
+                      </h3>
+                      
+                      <p className="text-gray-600 leading-relaxed mb-6">
+                        {language === 'ar' 
+                          ? 'مقارنة شاملة بين نظامي أودو و SAP تساعدك في اتخاذ القرار الصحيح لعملك. يتضمن الدليل تحليل التكاليف والميزات والتنفيذ.'
+                          : 'Comprehensive comparison between Odoo and SAP systems to help you make the right decision for your business. Includes cost analysis, features, and implementation details.'
+                        }
+                      </p>
+                      
+                      {/* Action Button */}
+                      <Button 
+                        onClick={() => window.open('/attached_assets/Accurates_Odoo-vs-SAP_1750153321501.pdf', '_blank')}
+                        className={`group/btn bg-primary hover:bg-primary/90 text-white transition-all duration-300 ${isRTL ? 'flex-row-reverse' : ''}`}
+                      >
+                        <Download className={`w-4 h-4 ${isRTL ? 'ml-2' : 'mr-2'}`} />
+                        <span>{language === 'ar' ? 'تحميل' : 'Download'}</span>
+                        <ArrowRight className={`w-4 h-4 transition-transform group-hover/btn:translate-x-1 ${isRTL ? 'rotate-180 mr-2' : 'ml-2'}`} />
+                      </Button>
                     </div>
-                    
-                    {/* CTA Button */}
-                    <div className="mt-auto">
-                      <Link href={useCase.link}>
-                        <Button 
-                          variant="outline" 
-                          className={`w-full group/btn border-primary text-primary hover:bg-primary hover:text-white transition-all duration-300 ${isRTL ? 'flex-row-reverse' : ''}`}
-                        >
-                          <span>{language === 'ar' ? 'اكتشف الحل' : 'Explore Solution'}</span>
-                          <ChevronRight className={`w-4 h-4 transition-transform group-hover/btn:translate-x-1 ${isRTL ? 'rotate-180 mr-2' : 'ml-2'}`} />
-                        </Button>
-                      </Link>
-                    </div>
-                  </CardContent>
-                </Card>
-              ))}
+                  </div>
+                </CardContent>
+              </Card>
             </div>
           </TabsContent>
         </Tabs>
