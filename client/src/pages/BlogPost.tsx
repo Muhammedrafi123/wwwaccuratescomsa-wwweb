@@ -497,69 +497,176 @@ export default function BlogPost() {
                 <figcaption className="text-center text-sm text-gray-500 mt-2">Figure 2: Key Benefits of Odoo ERP Implementation for Saudi Businesses</figcaption>
               </figure>
               
-              <h2 id="challenges" className="font-black text-[#000000]">Common Challenges and Solutions</h2>
+              <h2 id="challenges" className="font-black text-[#000000]">
+                {language === 'ar' ? 'التحديات الشائعة والحلول' : 'Common Challenges and Solutions'}
+              </h2>
               <p>
-                While implementing Odoo ERP, businesses may encounter several challenges:
+                {language === 'ar'
+                  ? 'أثناء تطبيق نظام أودو لتخطيط موارد المؤسسات، قد تواجه الشركات عدة تحديات:'
+                  : 'While implementing Odoo ERP, businesses may encounter several challenges:'
+                }
               </p>
               
-              <table>
+              <table className={`${language === 'ar' ? 'text-right' : ''}`}>
                 <thead>
                   <tr>
-                    <th>Challenge</th>
-                    <th>Solution</th>
+                    <th>{language === 'ar' ? 'التحدي' : 'Challenge'}</th>
+                    <th>{language === 'ar' ? 'الحل' : 'Solution'}</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td>Resistance to change from employees</td>
-                    <td>Involve stakeholders early, provide comprehensive training, and communicate benefits clearly</td>
+                    <td>
+                      {language === 'ar'
+                        ? 'مقاومة التغيير من الموظفين'
+                        : 'Resistance to change from employees'
+                      }
+                    </td>
+                    <td>
+                      {language === 'ar'
+                        ? 'إشراك أصحاب المصلحة مبكراً وتقديم تدريب شامل وتوضيح الفوائد بوضوح'
+                        : 'Involve stakeholders early, provide comprehensive training, and communicate benefits clearly'
+                      }
+                    </td>
                   </tr>
                   <tr>
-                    <td>Complex data migration from legacy systems</td>
-                    <td>Develop a detailed migration plan, conduct thorough testing, and validate data accuracy</td>
+                    <td>
+                      {language === 'ar'
+                        ? 'نقل البيانات المعقد من الأنظمة القديمة'
+                        : 'Complex data migration from legacy systems'
+                      }
+                    </td>
+                    <td>
+                      {language === 'ar'
+                        ? 'تطوير خطة نقل مفصلة وإجراء اختبار شامل والتحقق من دقة البيانات'
+                        : 'Develop a detailed migration plan, conduct thorough testing, and validate data accuracy'
+                      }
+                    </td>
                   </tr>
                   <tr>
-                    <td>Arabic language and RTL interface implementation</td>
-                    <td>Work with experienced Odoo partners with expertise in Arabic localization</td>
+                    <td>
+                      {language === 'ar'
+                        ? 'تطبيق اللغة العربية وواجهة اليمين إلى اليسار'
+                        : 'Arabic language and RTL interface implementation'
+                      }
+                    </td>
+                    <td>
+                      {language === 'ar'
+                        ? 'العمل مع شركاء أودو ذوي الخبرة في التوطين العربي'
+                        : 'Work with experienced Odoo partners with expertise in Arabic localization'
+                      }
+                    </td>
                   </tr>
                   <tr>
-                    <td>ZATCA e-invoicing compliance</td>
-                    <td>Implement specialized Odoo modules designed for Saudi e-invoicing requirements</td>
+                    <td>
+                      {language === 'ar'
+                        ? 'الامتثال للفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك'
+                        : 'ZATCA e-invoicing compliance'
+                      }
+                    </td>
+                    <td>
+                      {language === 'ar'
+                        ? 'تطبيق وحدات أودو المتخصصة المصممة لمتطلبات الفوترة الإلكترونية السعودية'
+                        : 'Implement specialized Odoo modules designed for Saudi e-invoicing requirements'
+                      }
+                    </td>
                   </tr>
                   <tr>
-                    <td>Integration with existing systems</td>
-                    <td>Develop custom APIs and connectors to ensure seamless data flow</td>
+                    <td>
+                      {language === 'ar'
+                        ? 'التكامل مع الأنظمة الموجودة'
+                        : 'Integration with existing systems'
+                      }
+                    </td>
+                    <td>
+                      {language === 'ar'
+                        ? 'تطوير واجهات برمجة تطبيقات مخصصة وروابط لضمان تدفق البيانات السلس'
+                        : 'Develop custom APIs and connectors to ensure seamless data flow'
+                      }
+                    </td>
                   </tr>
                 </tbody>
               </table>
               
-              <h2 id="best-practices" className="font-black text-[#000000]">Best Practices for Odoo Implementation in Saudi Arabia</h2>
+              <h2 id="best-practices" className="font-black text-[#000000]">
+                {language === 'ar' ? 'أفضل الممارسات لتطبيق أودو في المملكة العربية السعودية' : 'Best Practices for Odoo Implementation in Saudi Arabia'}
+              </h2>
               <p>
-                Based on our experience implementing Odoo for Saudi businesses, we recommend the following best practices:
+                {language === 'ar'
+                  ? 'بناءً على خبرتنا في تطبيق أودو للشركات السعودية، نوصي بأفضل الممارسات التالية:'
+                  : 'Based on our experience implementing Odoo for Saudi businesses, we recommend the following best practices:'
+                }
               </p>
               <ul>
-                <li>Partner with certified Odoo experts who understand Saudi business requirements</li>
-                <li>Invest time in proper planning and business process analysis</li>
-                <li>Prioritize ZATCA compliance and Arabic localization from the start</li>
-                <li>Implement in phases rather than attempting a complete overhaul at once</li>
-                <li>Provide comprehensive training to ensure high user adoption rates</li>
-                <li>Establish clear communication channels between your team and implementation partners</li>
-                <li>Regularly review and refine your Odoo implementation to adapt to changing business needs</li>
+                <li>
+                  {language === 'ar'
+                    ? 'الشراكة مع خبراء أودو المعتمدين الذين يفهمون متطلبات الأعمال السعودية'
+                    : 'Partner with certified Odoo experts who understand Saudi business requirements'
+                  }
+                </li>
+                <li>
+                  {language === 'ar'
+                    ? 'استثمار الوقت في التخطيط السليم وتحليل عمليات الأعمال'
+                    : 'Invest time in proper planning and business process analysis'
+                  }
+                </li>
+                <li>
+                  {language === 'ar'
+                    ? 'إعطاء الأولوية لامتثال هيئة الزكاة والضريبة والجمارك والتوطين العربي من البداية'
+                    : 'Prioritize ZATCA compliance and Arabic localization from the start'
+                  }
+                </li>
+                <li>
+                  {language === 'ar'
+                    ? 'التطبيق على مراحل بدلاً من محاولة إجراء إصلاح شامل دفعة واحدة'
+                    : 'Implement in phases rather than attempting a complete overhaul at once'
+                  }
+                </li>
+                <li>
+                  {language === 'ar'
+                    ? 'تقديم تدريب شامل لضمان معدلات اعتماد عالية من المستخدمين'
+                    : 'Provide comprehensive training to ensure high user adoption rates'
+                  }
+                </li>
+                <li>
+                  {language === 'ar'
+                    ? 'إنشاء قنوات اتصال واضحة بين فريقك وشركاء التطبيق'
+                    : 'Establish clear communication channels between your team and implementation partners'
+                  }
+                </li>
+                <li>
+                  {language === 'ar'
+                    ? 'مراجعة وتحسين تطبيق أودو بانتظام للتكيف مع احتياجات الأعمال المتغيرة'
+                    : 'Regularly review and refine your Odoo implementation to adapt to changing business needs'
+                  }
+                </li>
               </ul>
               
-              <h2 id="conclusion" className="font-black text-[#000000]">Conclusion</h2>
+              <h2 id="conclusion" className="font-black text-[#000000]">
+                {language === 'ar' ? 'الخاتمة' : 'Conclusion'}
+              </h2>
               <p>
-                Implementing Odoo ERP can significantly transform business operations for Saudi companies, providing integrated solutions for managing everything from sales and inventory to accounting and manufacturing. By following the steps outlined in this guide and partnering with experienced Odoo specialists, businesses can ensure a smooth implementation process and maximize the benefits of their ERP system.
+                {language === 'ar'
+                  ? 'يمكن لتطبيق نظام أودو لتخطيط موارد المؤسسات أن يحول عمليات الأعمال بشكل كبير للشركات السعودية، مما يوفر حلولاً متكاملة لإدارة كل شيء من المبيعات والمخزون إلى المحاسبة والتصنيع. من خلال اتباع الخطوات المذكورة في هذا الدليل والشراكة مع متخصصي أودو ذوي الخبرة، يمكن للشركات ضمان عملية تطبيق سلسة وتعظيم فوائد نظام تخطيط موارد المؤسسات.'
+                  : 'Implementing Odoo ERP can significantly transform business operations for Saudi companies, providing integrated solutions for managing everything from sales and inventory to accounting and manufacturing. By following the steps outlined in this guide and partnering with experienced Odoo specialists, businesses can ensure a smooth implementation process and maximize the benefits of their ERP system.'
+                }
               </p>
               <p>
-                As certified Odoo Silver Partners with extensive experience serving businesses in Dammam, Riyadh, and Jeddah, we provide comprehensive implementation services tailored to the unique requirements of Saudi businesses. Contact us today to discuss how we can help streamline your operations with Odoo ERP.
+                {language === 'ar'
+                  ? 'كشركاء أودو الفضيين المعتمدين مع خبرة واسعة في خدمة الشركات في الدمام والرياض وجدة، نقدم خدمات تطبيق شاملة مصممة خصيصاً للمتطلبات الفريدة للشركات السعودية. اتصل بنا اليوم لمناقشة كيف يمكننا مساعدتك في تبسيط عملياتك باستخدام نظام أودو لتخطيط موارد المؤسسات.'
+                  : 'As certified Odoo Silver Partners with extensive experience serving businesses in Dammam, Riyadh, and Jeddah, we provide comprehensive implementation services tailored to the unique requirements of Saudi businesses. Contact us today to discuss how we can help streamline your operations with Odoo ERP.'
+                }
               </p>
               
               <div className="flex justify-center my-8">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-6 py-3 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-black">Certified</span>
+                  <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                    {language === 'ar' ? 'معتمد' : 'Certified'}
+                  </span>
                   <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-black">Silver Partner</span>
+                  <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
+                    {language === 'ar' ? 'شريك فضي' : 'Silver Partner'}
+                  </span>
                 </div>
               </div>
             </div>
@@ -570,34 +677,72 @@ export default function BlogPost() {
         <section className="py-10 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-5xl mx-auto">
-              <h2 className="text-3xl font-black text-[#000000] mb-6 text-center">Related Articles</h2>
+              <h2 className="text-3xl font-black text-[#000000] mb-6 text-center">
+                {language === 'ar' ? 'مقالات ذات صلة' : 'Related Articles'}
+              </h2>
               
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                <div className={`bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow ${language === 'ar' ? 'text-right' : ''}`}>
                   <span className="inline-block bg-primary/10 text-primary text-xs px-2 py-1 rounded-full mb-3">
-                    ZATCA Compliance
+                    {language === 'ar' ? 'امتثال هيئة الزكاة والضريبة والجمارك' : 'ZATCA Compliance'}
                   </span>
-                  <h3 className="text-xl font-black text-[#000000] mb-2">ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know</h3>
-                  <p className="text-gray-600 mb-4">Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia.</p>
-                  <Button variant="link" className="p-0 text-primary">Read More →</Button>
+                  <h3 className="text-xl font-black text-[#000000] mb-2">
+                    {language === 'ar'
+                      ? 'الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو: ما تحتاج الشركات السعودية معرفته'
+                      : 'ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know'
+                    }
+                  </h3>
+                  <p className="text-gray-600 mb-4">
+                    {language === 'ar'
+                      ? 'فهم متطلبات الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك أمر ضروري للشركات في المملكة العربية السعودية.'
+                      : 'Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia.'
+                    }
+                  </p>
+                  <Button variant="link" className="p-0 text-primary">
+                    {language === 'ar' ? 'اقرأ المزيد ←' : 'Read More →'}
+                  </Button>
                 </div>
                 
-                <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                <div className={`bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow ${language === 'ar' ? 'text-right' : ''}`}>
                   <span className="inline-block bg-primary/10 text-primary text-xs px-2 py-1 rounded-full mb-3">
-                    Odoo Customization
+                    {language === 'ar' ? 'تخصيص أودو' : 'Odoo Customization'}
                   </span>
-                  <h3 className="text-xl font-black text-[#000000] mb-2">Customizing Odoo for Saudi Arabian Business Requirements</h3>
-                  <p className="text-gray-600 mb-4">Learn how to tailor Odoo to meet specific business needs in Saudi Arabia.</p>
-                  <Button variant="link" className="p-0 text-primary">Read More →</Button>
+                  <h3 className="text-xl font-black text-[#000000] mb-2">
+                    {language === 'ar'
+                      ? 'تخصيص أودو لمتطلبات الأعمال السعودية'
+                      : 'Customizing Odoo for Saudi Arabian Business Requirements'
+                    }
+                  </h3>
+                  <p className="text-gray-600 mb-4">
+                    {language === 'ar'
+                      ? 'تعلم كيفية تخصيص أودو لتلبية احتياجات الأعمال المحددة في المملكة العربية السعودية.'
+                      : 'Learn how to tailor Odoo to meet specific business needs in Saudi Arabia.'
+                    }
+                  </p>
+                  <Button variant="link" className="p-0 text-primary">
+                    {language === 'ar' ? 'اقرأ المزيد ←' : 'Read More →'}
+                  </Button>
                 </div>
                 
-                <div className="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                <div className={`bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow ${language === 'ar' ? 'text-right' : ''}`}>
                   <span className="inline-block bg-primary/10 text-primary text-xs px-2 py-1 rounded-full mb-3">
-                    Odoo Modules
+                    {language === 'ar' ? 'وحدات أودو' : 'Odoo Modules'}
                   </span>
-                  <h3 className="text-xl font-black text-[#000000] mb-2">Essential Odoo Modules for Saudi Businesses</h3>
-                  <p className="text-gray-600 mb-4">Selecting the right modules is critical for business success in Saudi Arabia.</p>
-                  <Button variant="link" className="p-0 text-primary">Read More →</Button>
+                  <h3 className="text-xl font-black text-[#000000] mb-2">
+                    {language === 'ar'
+                      ? 'الوحدات الأساسية لأودو للشركات السعودية'
+                      : 'Essential Odoo Modules for Saudi Businesses'
+                    }
+                  </h3>
+                  <p className="text-gray-600 mb-4">
+                    {language === 'ar'
+                      ? 'اختيار الوحدات المناسبة أمر بالغ الأهمية لنجاح الأعمال في المملكة العربية السعودية.'
+                      : 'Selecting the right modules is critical for business success in Saudi Arabia.'
+                    }
+                  </p>
+                  <Button variant="link" className="p-0 text-primary">
+                    {language === 'ar' ? 'اقرأ المزيد ←' : 'Read More →'}
+                  </Button>
                 </div>
               </div>
             </div>
@@ -607,16 +752,21 @@ export default function BlogPost() {
         {/* CTA Section */}
         <section className="py-12 bg-primary text-white">
           <div className="container mx-auto px-4">
-            <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+            <div className={`max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 ${language === 'ar' ? 'md:flex-row-reverse text-right' : ''}`}>
               <div className="md:w-2/3">
-                <h2 className="text-3xl font-black mb-4">Ready to Implement Odoo for Your Business?</h2>
+                <h2 className="text-3xl font-black mb-4">
+                  {language === 'ar' ? 'هل أنت مستعد لتطبيق أودو لأعمالك؟' : 'Ready to Implement Odoo for Your Business?'}
+                </h2>
                 <p className="text-xl">
-                  Contact our team of certified Odoo experts in Saudi Arabia to discuss your specific requirements and how we can help streamline your operations with tailored ERP solutions.
+                  {language === 'ar'
+                    ? 'اتصل بفريقنا من خبراء أودو المعتمدين في المملكة العربية السعودية لمناقشة متطلباتك المحددة وكيف يمكننا مساعدتك في تبسيط عملياتك بحلول تخطيط موارد المؤسسات المصممة خصيصاً.'
+                    : 'Contact our team of certified Odoo experts in Saudi Arabia to discuss your specific requirements and how we can help streamline your operations with tailored ERP solutions.'
+                  }
                 </p>
               </div>
-              <div className="md:w-1/3 flex justify-center md:justify-end">
+              <div className={`md:w-1/3 flex justify-center ${language === 'ar' ? 'md:justify-start' : 'md:justify-end'}`}>
                 <Button variant="secondary" size="lg" className="rounded-full font-black px-8 py-6 text-lg hover:bg-white hover:text-primary transition-colors">
-                  Schedule a Consultation
+                  {language === 'ar' ? 'احجز استشارة' : 'Schedule a Consultation'}
                 </Button>
               </div>
             </div>
