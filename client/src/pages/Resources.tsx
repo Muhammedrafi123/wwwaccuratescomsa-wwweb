@@ -383,10 +383,6 @@ export default function Resources() {
                           </Badge>
                           <div className={`flex items-center text-sm text-gray-500 gap-4 ${isRTL ? 'flex-row-reverse' : ''}`}>
                             <div className={`flex items-center gap-1 ${isRTL ? 'flex-row-reverse' : ''}`}>
-                              <Calendar className="w-4 h-4" />
-                              <span>{new Date(blog.publishDate).toLocaleDateString(language === 'ar' ? 'ar-SA' : 'en-US')}</span>
-                            </div>
-                            <div className={`flex items-center gap-1 ${isRTL ? 'flex-row-reverse' : ''}`}>
                               <Clock className="w-4 h-4" />
                               <span>{blog.readTime}</span>
                             </div>
