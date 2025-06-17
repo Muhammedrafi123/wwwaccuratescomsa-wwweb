@@ -35,7 +35,9 @@ export default function BenefitsOfOdooBlogPost() {
   const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
-  const blogTitle = "Benefits of Odoo ERP Implementation Services in Saudi Arabia";
+  const blogTitle = language === 'ar' 
+    ? "فوائد خدمات تطبيق نظام أودو لتخطيط موارد المؤسسات في المملكة العربية السعودية"
+    : "Benefits of Odoo ERP Implementation Services in Saudi Arabia";
   
   const handleCopyLink = () => {
     navigator.clipboard.writeText(currentUrl).then(() => {
@@ -97,7 +99,7 @@ export default function BenefitsOfOdooBlogPost() {
         }
         ogType="article"
       />
-      <main className="pb-8">
+      <main className={`pb-8 ${language === 'ar' ? 'rtl' : 'ltr'}`}>
         {/* Hero Section */}
         {/* Banner */}
         <section className="relative">
@@ -106,9 +108,10 @@ export default function BenefitsOfOdooBlogPost() {
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
-              <Link href="/blog">
-                <Button variant="secondary" className="mb-4 rounded-full" size="sm">
-                  <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
+              <Link href={`${language === 'ar' ? '/ar' : ''}/blog`}>
+                <Button variant="secondary" className={`mb-4 rounded-full ${language === 'ar' ? 'flex-row-reverse' : ''}`} size="sm">
+                  <ArrowLeft className={`h-4 w-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} /> 
+                  {language === 'ar' ? 'العودة إلى المدونة' : 'Back to Blog'}
                 </Button>
               </Link>
             </div>
@@ -118,30 +121,33 @@ export default function BenefitsOfOdooBlogPost() {
         {/* Blog Header */}
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
-            <div className="max-w-5xl mx-auto">
-              <div className="flex flex-wrap items-center gap-3 mb-3">
+            <div className={`max-w-5xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
+              <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
-                  Odoo Implementation
+                  {language === 'ar' ? 'تطبيق أودو' : 'Odoo Implementation'}
                 </span>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Calendar className="h-4 w-4 mr-1" />
-                  <span>November 15, 2023</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? '15 نوفمبر 2023' : 'November 15, 2023'}</span>
                 </div>
-                <div className="flex items-center text-gray-500 text-sm">
-                  <Clock className="h-4 w-4 mr-1" />
-                  <span>7 min read</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? '7 دقائق قراءة' : '7 min read'}</span>
                 </div>
-                <div className="flex items-center ml-auto">
+                <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
                     <PopoverTrigger asChild>
-                      <Button variant="outline" className="rounded-full" size="sm">
-                        <Share2 className="h-4 w-4 mr-2" /> Share
+                      <Button variant="outline" className={`rounded-full ${language === 'ar' ? 'flex-row-reverse' : ''}`} size="sm">
+                        <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                        {language === 'ar' ? 'مشاركة' : 'Share'}
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-2" side="bottom" align="end">
                       <div className="grid gap-2">
                         <div className="flex items-center justify-between p-2">
-                          <h4 className="font-semibold text-sm">Share this article</h4>
+                          <h4 className="font-semibold text-sm">
+                            {language === 'ar' ? 'مشاركة هذا المقال' : 'Share this article'}
+                          </h4>
                           <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
                             <X className="h-4 w-4" />
                           </Button>
@@ -180,22 +186,33 @@ export default function BenefitsOfOdooBlogPost() {
               </div>
               
               <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
-                Benefits of Odoo ERP Implementation Services in Saudi Arabia
+                {language === 'ar' 
+                  ? 'فوائد خدمات تطبيق نظام أودو لتخطيط موارد المؤسسات في المملكة العربية السعودية'
+                  : 'Benefits of Odoo ERP Implementation Services in Saudi Arabia'
+                }
               </h1>
               
               <p className="text-xl text-gray-700 mb-6">
-                Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia with localized solutions and expert support.
+                {language === 'ar'
+                  ? 'اكتشف كيف يمكن لتطبيق نظام أودو لتخطيط موارد المؤسسات تحسين الكفاءة، وتبسيط العمليات، ودفع النمو للشركات في المملكة العربية السعودية مع حلول محلية ودعم خبير.'
+                  : 'Discover how Odoo ERP implementation can improve efficiency, streamline operations, and drive growth for businesses in Saudi Arabia with localized solutions and expert support.'
+                }
               </p>
               
               {/* Author Info */}
-              <div className="flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg">
+              <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
-                <div>
-                  <h3 className="font-black text-lg">Mohammed Roshan</h3>
-                  <p className="text-gray-600 text-sm mb-1">Odoo Functional Consultant | Accurate Management Systems</p>
-                  <div className="flex items-center gap-3">
+                <div className={`${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-black text-lg">{language === 'ar' ? 'محمد روشان' : 'Mohammed Roshan'}</h3>
+                  <p className="text-gray-600 text-sm mb-1">
+                    {language === 'ar' 
+                      ? 'استشاري أودو الوظيفي | شركة أكيوريت لأنظمة الإدارة'
+                      : 'Odoo Functional Consultant | Accurate Management Systems'
+                    }
+                  </p>
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <Linkedin className="w-4 h-4" />
                     </a>
@@ -212,38 +229,54 @@ export default function BenefitsOfOdooBlogPost() {
                 </div>
               </div>
               
-              <div className="flex justify-start mb-4">
-                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-black">Certified</span>
+              <div className={`flex mb-4 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
+                <div className={`bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                    {language === 'ar' ? 'معتمد' : 'Certified'}
+                  </span>
                   <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-black">Silver Partner</span>
+                  <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
+                    {language === 'ar' ? 'شريك فضي' : 'Silver Partner'}
+                  </span>
                 </div>
               </div>
               
               {/* Table of Contents */}
               <Card className="mb-8">
-                <CardContent className="p-6">
-                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
+                <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-black text-lg mb-4">
+                    {language === 'ar' ? 'جدول المحتويات' : 'Table of Contents'}
+                  </h3>
                   <ul className="space-y-2 text-gray-700">
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#introduction" className="hover:text-primary transition-colors">Introduction</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#introduction" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'المقدمة' : 'Introduction'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#operational-efficiency" className="hover:text-primary transition-colors">Improved Operational Efficiency</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#operational-efficiency" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'تحسين الكفاءة التشغيلية' : 'Improved Operational Efficiency'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#cost-reduction" className="hover:text-primary transition-colors">Cost Reduction and ROI</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#cost-reduction" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'تقليل التكاليف وعائد الاستثمار' : 'Cost Reduction and ROI'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#data-management" className="hover:text-primary transition-colors">Centralized Data Management</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#data-management" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'إدارة البيانات المركزية' : 'Centralized Data Management'}
+                      </a>
                     </li>
-                    <li className="flex items-center">
-                      <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#decision-making" className="hover:text-primary transition-colors">Enhanced Decision-Making</a>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#decision-making" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'تحسين اتخاذ القرارات' : 'Enhanced Decision-Making'}
+                      </a>
                     </li>
                     <li className="flex items-center">
                       <ChevronRight className="w-4 h-4 mr-2 text-primary" />
