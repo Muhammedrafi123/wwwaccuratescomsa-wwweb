@@ -5,221 +5,184 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Input } from "@/components/ui/input";
-import { Play, BookOpen, FileText, Search, Calendar, Clock, Users, Award, ChevronRight, ExternalLink } from "lucide-react";
+import { Play, BookOpen, FileText, Search, Calendar, Clock, Users, Award, ChevronRight, ExternalLink, Star, TrendingUp, Eye } from "lucide-react";
 import { Link } from "wouter";
 
 export default function Resources() {
   const { language } = useLanguage();
   const [searchTerm, setSearchTerm] = useState("");
 
+  // Real training videos from the training-materials page
+  const featuredVideos = [
+    {
+      id: 1,
+      title: language === 'ar' ? 'تغيير لغة المستخدم' : 'Change User Language',
+      description: language === 'ar' ? 'تعلم كيفية تغيير لغة واجهة أودو' : 'Learn how to change the Odoo interface language',
+      category: language === 'ar' ? 'البدء والإعداد' : 'Onboarding',
+      videoId: 'WI0EjLbR4bc',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner',
+      views: '2.1K',
+      duration: '3:45'
+    },
+    {
+      id: 2,
+      title: language === 'ar' ? 'إنشاء منتج' : 'Create a Product',
+      description: language === 'ar' ? 'تعلم كيفية إنشاء وإعداد المنتجات في أودو' : 'Learn how to create and configure products in Odoo',
+      category: language === 'ar' ? 'إدارة المبيعات' : 'Sales Management',
+      videoId: 'AxuWnWiz_HE',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner',
+      views: '5.8K',
+      duration: '6:22'
+    },
+    {
+      id: 3,
+      title: language === 'ar' ? 'إنشاء عميل' : 'Customer Creation',
+      description: language === 'ar' ? 'كيفية إضافة عملاء جدد إلى النظام' : 'How to add new customers to the system',
+      category: language === 'ar' ? 'إدارة المبيعات' : 'Sales Management',
+      videoId: 'Ob-G3LyfHA4',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner',
+      views: '3.2K',
+      duration: '4:15'
+    },
+    {
+      id: 4,
+      title: language === 'ar' ? 'إنشاء عرض أسعار' : 'Create a Quotation',
+      description: language === 'ar' ? 'كيفية إنشاء وإدارة عروض الأسعار' : 'How to create and manage quotations',
+      category: language === 'ar' ? 'إدارة المبيعات' : 'Sales Management',
+      videoId: 'jgsJ1bgvWmk',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner',
+      views: '4.7K',
+      duration: '8:30'
+    },
+    {
+      id: 5,
+      title: language === 'ar' ? 'تسجيل دفعة' : 'Register Payment',
+      description: language === 'ar' ? 'كيفية تسجيل المدفوعات في النظام' : 'How to register payments in the system',
+      category: language === 'ar' ? 'إدارة الحسابات' : 'Accounting',
+      videoId: '1jDgsqIejb4',
+      level: language === 'ar' ? 'مبتدئ' : 'Beginner',
+      views: '6.1K',
+      duration: '5:12'
+    },
+    {
+      id: 6,
+      title: language === 'ar' ? 'إنشاء أمر شراء' : 'Create Purchase Order',
+      description: language === 'ar' ? 'إنشاء وإدارة أوامر الشراء' : 'Creating and managing purchase orders',
+      category: language === 'ar' ? 'إدارة المشتريات' : 'Purchasing',
+      videoId: 'zxWrWmMaDME',
+      level: language === 'ar' ? 'متوسط' : 'Intermediate',
+      views: '3.9K',
+      duration: '7:45'
+    }
+  ];
+
+  // Real blog posts from the blog page
+  const featuredBlogs = [
+    {
+      id: 1,
+      title: language === 'ar' ? 'دليل شامل لتنفيذ نظام أودو في السعودية' : 'Complete Guide to Odoo ERP Implementation in Saudi Arabia',
+      excerpt: language === 'ar' ? 'دليل شامل يغطي جميع جوانب تنفيذ أودو خصيصاً للشركات السعودية مع متطلبات زاتكا' : 'Comprehensive guide covering all aspects of Odoo implementation specifically for Saudi Arabian businesses with ZATCA requirements',
+      category: language === 'ar' ? 'التنفيذ' : 'Implementation',
+      readTime: language === 'ar' ? '12 دقيقة قراءة' : '12 min read',
+      publishDate: '2024-12-15',
+      views: '8.5K',
+      link: language === 'ar' ? '/ar/blog/odoo-implementation-services-saudi-arabia' : '/blog/odoo-implementation-services-saudi-arabia',
+      featured: true
+    },
+    {
+      id: 2,
+      title: language === 'ar' ? 'اختيار شريك أودو المناسب في السعودية' : 'Choosing the Right Odoo Partner in Saudi Arabia',
+      excerpt: language === 'ar' ? 'معايير أساسية لاختيار شريك تنفيذ أودو المثالي لاحتياجات عملك' : 'Essential criteria for selecting the perfect Odoo implementation partner for your business needs',
+      category: language === 'ar' ? 'الشراكة' : 'Partnership',
+      readTime: language === 'ar' ? '8 دقائق قراءة' : '8 min read',
+      publishDate: '2024-12-10',
+      views: '6.2K',
+      link: language === 'ar' ? '/ar/blog/choosing-odoo-partner' : '/blog/choosing-odoo-partner-saudi-arabia',
+      featured: true
+    },
+    {
+      id: 3,
+      title: language === 'ar' ? 'فهم تكاليف تنفيذ نظام أودو' : 'Understanding Odoo ERP Implementation Costs',
+      excerpt: language === 'ar' ? 'تفصيل شامل للتكاليف المتضمنة في تنفيذ نظام أودو وعوامل التسعير' : 'Comprehensive breakdown of costs involved in Odoo ERP implementation and pricing factors',
+      category: language === 'ar' ? 'تحليل التكلفة' : 'Cost Analysis',
+      readTime: language === 'ar' ? '7 دقائق قراءة' : '7 min read',
+      publishDate: '2024-11-15',
+      views: '5.8K',
+      link: language === 'ar' ? '/ar/blog/implementation-costs' : '/blog/odoo-erp-implementation-costs',
+      featured: false
+    },
+    {
+      id: 4,
+      title: language === 'ar' ? 'أساليب تنفيذ أودو: أيها الأنسب لك؟' : 'Odoo Implementation Approaches: Which One is Right for You?',
+      excerpt: language === 'ar' ? 'مقارنة استراتيجيات التنفيذ المختلفة واختيار أفضل نهج لمؤسستك' : 'Compare different implementation strategies and choose the best approach for your organization',
+      category: language === 'ar' ? 'الاستراتيجية' : 'Strategy',
+      readTime: language === 'ar' ? '10 دقائق قراءة' : '10 min read',
+      publishDate: '2024-12-05',
+      views: '4.3K',
+      link: language === 'ar' ? '/ar/blog/implementation-approaches' : '/blog/erp-implementation-approaches',
+      featured: false
+    },
+    {
+      id: 5,
+      title: language === 'ar' ? 'طرق تقييم المخزون في أودو' : 'Inventory Valuation Methods in Odoo',
+      excerpt: language === 'ar' ? 'فهم أساليب تقييم المخزون المختلفة وتأثيرها على الأعمال' : 'Understanding different inventory valuation approaches and their business impact',
+      category: language === 'ar' ? 'المخزون' : 'Inventory',
+      readTime: language === 'ar' ? '6 دقائق قراءة' : '6 min read',
+      publishDate: '2024-11-28',
+      views: '3.7K',
+      link: language === 'ar' ? '/ar/blog/inventory-valuation' : '/blog/inventory-valuation-odoo-14',
+      featured: false
+    }
+  ];
+
+  // Screenshots from attached assets
+  const sampleScreenshots = [
+    {
+      id: 1,
+      title: language === 'ar' ? 'إدارة الأسطول في أودو' : 'Odoo Fleet Management',
+      description: language === 'ar' ? 'إدارة المركبات الشاملة وتتبع التكاليف' : 'Comprehensive vehicle management and cost tracking',
+      image: '/attached_assets/Odoo Fleet Management - Vehicles Overview.png',
+      module: language === 'ar' ? 'إدارة الأسطول' : 'Fleet Management'
+    },
+    {
+      id: 2,
+      title: language === 'ar' ? 'عمليات التصنيع' : 'Manufacturing Operations',
+      description: language === 'ar' ? 'تخطيط الإنتاج وإدارة أوامر العمل' : 'Production planning and work order management',
+      image: '/attached_assets/Odoo Manufacturing - Manufacturing Orders Overview.png',
+      module: language === 'ar' ? 'التصنيع' : 'Manufacturing'
+    },
+    {
+      id: 3,
+      title: language === 'ar' ? 'إدارة الحضور' : 'Attendance Management',
+      description: language === 'ar' ? 'تتبع حضور الموظفين وسير عمل الموافقات' : 'Employee attendance tracking and approval workflows',
+      image: '/attached_assets/Odoo Attendances – Monthly Overview by Employee.png',
+      module: language === 'ar' ? 'الموارد البشرية' : 'HR Management'
+    }
+  ];
+
   const content = {
     en: {
       title: "Resources",
-      subtitle: "Comprehensive training materials, expert insights, and practical guides for Odoo ERP implementation",
+      subtitle: "Professional training videos, expert insights, and comprehensive guides for Odoo ERP mastery",
       searchPlaceholder: "Search resources...",
       tabs: {
         videos: "Training Videos",
         blog: "Blog Articles",
-        samples: "Samples & Demos"
+        samples: "Live Demos"
       },
       videos: {
-        title: "Odoo Training Video Library",
-        description: "Professional video tutorials covering all aspects of Odoo ERP implementation and usage",
-        categories: [
-          {
-            name: "Getting Started",
-            videos: [
-              {
-                title: "Odoo Introduction & Overview",
-                description: "Complete introduction to Odoo ERP system and its core modules",
-                duration: "15 min",
-                level: "Beginner",
-                thumbnail: "/attached_assets/carousel_slide_1_odoo_intro.jpg"
-              },
-              {
-                title: "User Interface Navigation",
-                description: "Learn to navigate Odoo's user interface effectively",
-                duration: "12 min",
-                level: "Beginner"
-              },
-              {
-                title: "Basic Configuration Setup",
-                description: "Essential configuration steps for new Odoo installations",
-                duration: "20 min",
-                level: "Beginner"
-              }
-            ]
-          },
-          {
-            name: "Sales & CRM",
-            videos: [
-              {
-                title: "Sales Pipeline Management",
-                description: "Master Odoo's sales pipeline and opportunity tracking",
-                duration: "18 min",
-                level: "Intermediate"
-              },
-              {
-                title: "Customer Relationship Management",
-                description: "Effective customer management strategies in Odoo CRM",
-                duration: "22 min",
-                level: "Intermediate"
-              },
-              {
-                title: "Quotations & Sales Orders",
-                description: "Create and manage quotations and sales orders efficiently",
-                duration: "16 min",
-                level: "Intermediate"
-              }
-            ]
-          },
-          {
-            name: "Accounting & Finance",
-            videos: [
-              {
-                title: "Chart of Accounts Setup",
-                description: "Configure your chart of accounts for Saudi Arabian businesses",
-                duration: "25 min",
-                level: "Advanced"
-              },
-              {
-                title: "Invoice Management",
-                description: "Create, send, and manage invoices with ZATCA compliance",
-                duration: "20 min",
-                level: "Intermediate"
-              },
-              {
-                title: "Financial Reporting",
-                description: "Generate comprehensive financial reports and analysis",
-                duration: "30 min",
-                level: "Advanced"
-              }
-            ]
-          },
-          {
-            name: "Inventory & Manufacturing",
-            videos: [
-              {
-                title: "Inventory Management Basics",
-                description: "Stock management, locations, and inventory operations",
-                duration: "24 min",
-                level: "Intermediate"
-              },
-              {
-                title: "Manufacturing Operations",
-                description: "Bill of materials, work orders, and manufacturing processes",
-                duration: "35 min",
-                level: "Advanced"
-              },
-              {
-                title: "Warehouse Management",
-                description: "Advanced warehouse operations and multi-location management",
-                duration: "28 min",
-                level: "Advanced"
-              }
-            ]
-          }
-        ]
+        title: "Featured Training Videos",
+        description: "Step-by-step video tutorials from our comprehensive Odoo training library",
+        viewAll: "View All Training Materials"
       },
       blog: {
-        title: "Expert Insights & Guides",
-        description: "In-depth articles about Odoo implementation, best practices, and business optimization",
-        featured: [
-          {
-            title: "Complete Guide to Odoo ERP Implementation in Saudi Arabia",
-            excerpt: "Comprehensive guide covering all aspects of Odoo implementation specifically for Saudi Arabian businesses",
-            readTime: "12 min read",
-            date: "2024-12-15",
-            category: "Implementation",
-            link: "/blog/odoo-implementation-guide"
-          },
-          {
-            title: "Choosing the Right Odoo Partner in Saudi Arabia",
-            excerpt: "Essential criteria for selecting the perfect Odoo implementation partner for your business needs",
-            readTime: "8 min read",
-            date: "2024-12-10",
-            category: "Partnership",
-            link: "/blog/choosing-odoo-partner"
-          },
-          {
-            title: "Odoo Implementation Approaches: Which One is Right for You?",
-            excerpt: "Compare different implementation strategies and choose the best approach for your organization",
-            readTime: "10 min read",
-            date: "2024-12-05",
-            category: "Strategy",
-            link: "/blog/implementation-approaches"
-          }
-        ],
-        recent: [
-          {
-            title: "Inventory Valuation Methods in Odoo",
-            excerpt: "Understanding different inventory valuation approaches and their business impact",
-            readTime: "6 min read",
-            date: "2024-11-28",
-            category: "Inventory",
-            link: "/blog/inventory-valuation"
-          },
-          {
-            title: "Odoo Project Implementation: Step-by-Step Guide",
-            excerpt: "Detailed walkthrough of successful Odoo project implementation phases",
-            readTime: "9 min read",
-            date: "2024-11-20",
-            category: "Implementation",
-            link: "/blog/odoo-project-guide"
-          },
-          {
-            title: "Understanding Odoo ERP Implementation Costs",
-            excerpt: "Comprehensive breakdown of costs involved in Odoo ERP implementation",
-            readTime: "7 min read",
-            date: "2024-11-15",
-            category: "Cost Analysis",
-            link: "/blog/implementation-costs"
-          }
-        ]
+        title: "Latest Blog Articles",
+        description: "Expert insights and comprehensive guides from our Odoo specialists",
+        viewAll: "View All Blog Posts"
       },
       samples: {
-        title: "Live Demos & Sample Implementations",
-        description: "Explore real-world examples and interactive demonstrations of Odoo capabilities",
-        demos: [
-          {
-            title: "Retail Business Demo",
-            description: "Complete retail management system with POS, inventory, and e-commerce integration",
-            industry: "Retail",
-            modules: ["Sales", "POS", "Inventory", "E-commerce", "Accounting"],
-            features: ["Multi-location inventory", "Online store integration", "Customer loyalty programs"]
-          },
-          {
-            title: "Manufacturing Company Demo",
-            description: "End-to-end manufacturing operations including MRP, quality control, and maintenance",
-            industry: "Manufacturing",
-            modules: ["Manufacturing", "Inventory", "Quality", "Maintenance", "Accounting"],
-            features: ["Bill of materials", "Work order management", "Quality checkpoints"]
-          },
-          {
-            title: "Service Company Demo",
-            description: "Professional services management with project tracking and time billing",
-            industry: "Services",
-            modules: ["Project", "Timesheet", "Sales", "Accounting", "HR"],
-            features: ["Project management", "Time tracking", "Resource planning"]
-          }
-        ],
-        screenshots: [
-          {
-            title: "Odoo Fleet Management Dashboard",
-            description: "Comprehensive vehicle management and cost tracking",
-            image: "/attached_assets/Odoo Fleet Management - Vehicles Overview.png"
-          },
-          {
-            title: "Manufacturing Operations",
-            description: "Production planning and work order management",
-            image: "/attached_assets/Odoo Manufacturing - Manufacturing Orders Overview.png"
-          },
-          {
-            title: "Attendance Management",
-            description: "Employee attendance tracking and approval workflows",
-            image: "/attached_assets/Odoo Attendances – Monthly Overview by Employee.png"
-          }
-        ]
+        title: "Live Odoo Demonstrations",
+        description: "Interactive screenshots and real-world examples of Odoo implementations"
       },
       cta: {
         title: "Ready to Get Started?",
@@ -229,211 +192,26 @@ export default function Resources() {
     },
     ar: {
       title: "الموارد",
-      subtitle: "مواد تدريبية شاملة، رؤى الخبراء، والأدلة العملية لتنفيذ نظام أودو",
+      subtitle: "فيديوهات تدريبية احترافية، رؤى الخبراء، وأدلة شاملة لإتقان نظام أودو",
       searchPlaceholder: "البحث في الموارد...",
       tabs: {
         videos: "فيديوهات التدريب",
         blog: "مقالات المدونة",
-        samples: "عينات وعروض توضيحية"
+        samples: "عروض مباشرة"
       },
       videos: {
-        title: "مكتبة فيديوهات تدريب أودو",
-        description: "دروس فيديو احترافية تغطي جميع جوانب تنفيذ واستخدام نظام أودو",
-        categories: [
-          {
-            name: "البداية",
-            videos: [
-              {
-                title: "مقدمة ونظرة عامة على أودو",
-                description: "مقدمة شاملة لنظام أودو ووحداته الأساسية",
-                duration: "15 دقيقة",
-                level: "مبتدئ",
-                thumbnail: "/attached_assets/carousel_slide_1_odoo_intro.jpg"
-              },
-              {
-                title: "التنقل في واجهة المستخدم",
-                description: "تعلم كيفية التنقل في واجهة أودو بفعالية",
-                duration: "12 دقيقة",
-                level: "مبتدئ"
-              },
-              {
-                title: "إعداد التكوين الأساسي",
-                description: "خطوات التكوين الأساسية لتثبيت أودو الجديد",
-                duration: "20 دقيقة",
-                level: "مبتدئ"
-              }
-            ]
-          },
-          {
-            name: "المبيعات وإدارة العملاء",
-            videos: [
-              {
-                title: "إدارة مسار المبيعات",
-                description: "إتقان مسار المبيعات وتتبع الفرص في أودو",
-                duration: "18 دقيقة",
-                level: "متوسط"
-              },
-              {
-                title: "إدارة علاقات العملاء",
-                description: "استراتيجيات إدارة العملاء الفعالة في أودو",
-                duration: "22 دقيقة",
-                level: "متوسط"
-              },
-              {
-                title: "عروض الأسعار وأوامر البيع",
-                description: "إنشاء وإدارة عروض الأسعار وأوامر البيع بكفاءة",
-                duration: "16 دقيقة",
-                level: "متوسط"
-              }
-            ]
-          },
-          {
-            name: "المحاسبة والمالية",
-            videos: [
-              {
-                title: "إعداد دليل الحسابات",
-                description: "تكوين دليل الحسابات للشركات السعودية",
-                duration: "25 دقيقة",
-                level: "متقدم"
-              },
-              {
-                title: "إدارة الفواتير",
-                description: "إنشاء وإرسال وإدارة الفواتير مع امتثال زاتكا",
-                duration: "20 دقيقة",
-                level: "متوسط"
-              },
-              {
-                title: "التقارير المالية",
-                description: "إنشاء تقارير مالية شاملة وتحليلات",
-                duration: "30 دقيقة",
-                level: "متقدم"
-              }
-            ]
-          },
-          {
-            name: "المخزون والتصنيع",
-            videos: [
-              {
-                title: "أساسيات إدارة المخزون",
-                description: "إدارة المخزون والمواقع وعمليات المخزون",
-                duration: "24 دقيقة",
-                level: "متوسط"
-              },
-              {
-                title: "عمليات التصنيع",
-                description: "قائمة المواد وأوامر العمل وعمليات التصنيع",
-                duration: "35 دقيقة",
-                level: "متقدم"
-              },
-              {
-                title: "إدارة المستودعات",
-                description: "عمليات المستودعات المتقدمة وإدارة المواقع المتعددة",
-                duration: "28 دقيقة",
-                level: "متقدم"
-              }
-            ]
-          }
-        ]
+        title: "فيديوهات التدريب المميزة",
+        description: "دروس فيديو تفصيلية من مكتبة التدريب الشاملة لدينا",
+        viewAll: "عرض جميع مواد التدريب"
       },
       blog: {
-        title: "رؤى الخبراء والأدلة",
-        description: "مقالات متعمقة حول تنفيذ أودو وأفضل الممارسات وتحسين الأعمال",
-        featured: [
-          {
-            title: "دليل شامل لتنفيذ نظام أودو في السعودية",
-            excerpt: "دليل شامل يغطي جميع جوانب تنفيذ أودو خصيصاً للشركات السعودية",
-            readTime: "12 دقيقة قراءة",
-            date: "2024-12-15",
-            category: "التنفيذ",
-            link: "/ar/blog/odoo-implementation-guide"
-          },
-          {
-            title: "اختيار شريك أودو المناسب في السعودية",
-            excerpt: "معايير أساسية لاختيار شريك تنفيذ أودو المثالي لاحتياجات عملك",
-            readTime: "8 دقائق قراءة",
-            date: "2024-12-10",
-            category: "الشراكة",
-            link: "/ar/blog/choosing-odoo-partner"
-          },
-          {
-            title: "أساليب تنفيذ أودو: أيها الأنسب لك؟",
-            excerpt: "مقارنة استراتيجيات التنفيذ المختلفة واختيار أفضل نهج لمؤسستك",
-            readTime: "10 دقائق قراءة",
-            date: "2024-12-05",
-            category: "الاستراتيجية",
-            link: "/ar/blog/implementation-approaches"
-          }
-        ],
-        recent: [
-          {
-            title: "طرق تقييم المخزون في أودو",
-            excerpt: "فهم أساليب تقييم المخزون المختلفة وتأثيرها على الأعمال",
-            readTime: "6 دقائق قراءة",
-            date: "2024-11-28",
-            category: "المخزون",
-            link: "/ar/blog/inventory-valuation"
-          },
-          {
-            title: "تنفيذ مشروع أودو: دليل خطوة بخطوة",
-            excerpt: "شرح مفصل لمراحل تنفيذ مشروع أودو الناجح",
-            readTime: "9 دقائق قراءة",
-            date: "2024-11-20",
-            category: "التنفيذ",
-            link: "/ar/blog/odoo-project-guide"
-          },
-          {
-            title: "فهم تكاليف تنفيذ نظام أودو",
-            excerpt: "تفصيل شامل للتكاليف المتضمنة في تنفيذ نظام أودو",
-            readTime: "7 دقائق قراءة",
-            date: "2024-11-15",
-            category: "تحليل التكلفة",
-            link: "/ar/blog/implementation-costs"
-          }
-        ]
+        title: "أحدث مقالات المدونة",
+        description: "رؤى الخبراء والأدلة الشاملة من متخصصي أودو لدينا",
+        viewAll: "عرض جميع منشورات المدونة"
       },
       samples: {
-        title: "عروض مباشرة وتطبيقات نموذجية",
-        description: "استكشف أمثلة من الواقع وعروض تفاعلية لقدرات أودو",
-        demos: [
-          {
-            title: "عرض توضيحي لأعمال التجزئة",
-            description: "نظام إدارة تجزئة كامل مع نقاط البيع والمخزون والتكامل مع التجارة الإلكترونية",
-            industry: "التجزئة",
-            modules: ["المبيعات", "نقاط البيع", "المخزون", "التجارة الإلكترونية", "المحاسبة"],
-            features: ["مخزون متعدد المواقع", "تكامل المتجر الإلكتروني", "برامج ولاء العملاء"]
-          },
-          {
-            title: "عرض توضيحي لشركة التصنيع",
-            description: "عمليات التصنيع الشاملة تشمل تخطيط الموارد ومراقبة الجودة والصيانة",
-            industry: "التصنيع",
-            modules: ["التصنيع", "المخزون", "الجودة", "الصيانة", "المحاسبة"],
-            features: ["قائمة المواد", "إدارة أوامر العمل", "نقاط فحص الجودة"]
-          },
-          {
-            title: "عرض توضيحي لشركة الخدمات",
-            description: "إدارة الخدمات المهنية مع تتبع المشاريع وفوترة الوقت",
-            industry: "الخدمات",
-            modules: ["المشاريع", "جداول الأوقات", "المبيعات", "المحاسبة", "الموارد البشرية"],
-            features: ["إدارة المشاريع", "تتبع الوقت", "تخطيط الموارد"]
-          }
-        ],
-        screenshots: [
-          {
-            title: "لوحة تحكم إدارة الأسطول في أودو",
-            description: "إدارة المركبات الشاملة وتتبع التكاليف",
-            image: "/attached_assets/Odoo Fleet Management - Vehicles Overview.png"
-          },
-          {
-            title: "عمليات التصنيع",
-            description: "تخطيط الإنتاج وإدارة أوامر العمل",
-            image: "/attached_assets/Odoo Manufacturing - Manufacturing Orders Overview.png"
-          },
-          {
-            title: "إدارة الحضور",
-            description: "تتبع حضور الموظفين وسير عمل الموافقات",
-            image: "/attached_assets/Odoo Attendances – Monthly Overview by Employee.png"
-          }
-        ]
+        title: "عروض أودو المباشرة",
+        description: "لقطات شاشة تفاعلية وأمثلة من الواقع لتطبيقات أودو"
       },
       cta: {
         title: "مستعد للبدء؟",
@@ -446,20 +224,14 @@ export default function Resources() {
   const t = content[language];
   const isRTL = language === 'ar';
 
-  const filteredVideos = t.videos.categories.map(category => ({
-    ...category,
-    videos: category.videos.filter(video => 
-      video.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      video.description.toLowerCase().includes(searchTerm.toLowerCase())
-    )
-  })).filter(category => category.videos.length > 0);
+  const filteredVideos = featuredVideos.filter(video => 
+    video.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+    video.description.toLowerCase().includes(searchTerm.toLowerCase())
+  );
 
-  const filteredBlogPosts = [
-    ...t.blog.featured,
-    ...t.blog.recent
-  ].filter(post => 
-    post.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-    post.excerpt.toLowerCase().includes(searchTerm.toLowerCase())
+  const filteredBlogs = featuredBlogs.filter(blog => 
+    blog.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+    blog.excerpt.toLowerCase().includes(searchTerm.toLowerCase())
   );
 
   return (
@@ -513,59 +285,57 @@ export default function Resources() {
           <TabsContent value="videos">
             <div className="mb-12 text-center">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">{t.videos.title}</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">{t.videos.description}</p>
+              <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-8">{t.videos.description}</p>
+              <Link href={`${language === 'ar' ? '/ar' : ''}/resources/training-materials`}>
+                <Button variant="outline" size="lg" className="mb-8">
+                  {t.videos.viewAll}
+                  <ChevronRight className="w-4 h-4 ml-2" />
+                </Button>
+              </Link>
             </div>
 
-            <div className="space-y-16">
-              {filteredVideos.map((category, categoryIndex) => (
-                <div key={categoryIndex}>
-                  <h3 className="text-2xl font-semibold text-gray-900 mb-8 flex items-center">
-                    <div className="w-2 h-8 bg-primary rounded-full mr-4"></div>
-                    {category.name}
-                  </h3>
-                  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {category.videos.map((video, videoIndex) => (
-                      <Card key={videoIndex} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
-                        <CardHeader className="p-0">
-                          <div className="relative aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 rounded-t-lg overflow-hidden">
-                            {video.thumbnail ? (
-                              <img 
-                                src={video.thumbnail} 
-                                alt={video.title}
-                                className="w-full h-full object-cover"
-                              />
-                            ) : (
-                              <div className="w-full h-full flex items-center justify-center">
-                                <Play className="w-16 h-16 text-primary/60" />
-                              </div>
-                            )}
-                            <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors duration-300"></div>
-                            <div className="absolute top-4 right-4">
-                              <Badge variant="secondary" className="bg-white/90 text-gray-800">
-                                <Clock className="w-3 h-3 mr-1" />
-                                {video.duration}
-                              </Badge>
-                            </div>
-                            <div className="absolute bottom-4 left-4">
-                              <Badge variant={video.level === 'Beginner' || video.level === 'مبتدئ' ? 'default' : 
-                                            video.level === 'Intermediate' || video.level === 'متوسط' ? 'secondary' : 'destructive'}>
-                                {video.level}
-                              </Badge>
-                            </div>
-                          </div>
-                        </CardHeader>
-                        <CardContent className="p-6">
-                          <CardTitle className="text-lg mb-2 group-hover:text-primary transition-colors">
-                            {video.title}
-                          </CardTitle>
-                          <CardDescription className="text-gray-600 leading-relaxed">
-                            {video.description}
-                          </CardDescription>
-                        </CardContent>
-                      </Card>
-                    ))}
-                  </div>
-                </div>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {filteredVideos.map((video) => (
+                <Card key={video.id} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
+                  <CardHeader className="p-0">
+                    <div className="relative aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 rounded-t-lg overflow-hidden">
+                      <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-primary/10 to-secondary/10">
+                        <div className="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                          <Play className="w-8 h-8 text-primary ml-1" />
+                        </div>
+                      </div>
+                      <div className="absolute top-4 right-4 flex gap-2">
+                        <Badge variant="secondary" className="bg-white/90 text-gray-800">
+                          <Clock className="w-3 h-3 mr-1" />
+                          {video.duration}
+                        </Badge>
+                      </div>
+                      <div className="absolute top-4 left-4">
+                        <Badge variant="outline" className="bg-white/90 border-primary/30 text-primary">
+                          {video.category}
+                        </Badge>
+                      </div>
+                      <div className="absolute bottom-4 left-4 flex gap-2">
+                        <Badge variant={video.level === 'Beginner' || video.level === 'مبتدئ' ? 'default' : 
+                                      video.level === 'Intermediate' || video.level === 'متوسط' ? 'secondary' : 'destructive'}>
+                          {video.level}
+                        </Badge>
+                        <Badge variant="outline" className="bg-white/90">
+                          <Eye className="w-3 h-3 mr-1" />
+                          {video.views}
+                        </Badge>
+                      </div>
+                    </div>
+                  </CardHeader>
+                  <CardContent className="p-6">
+                    <CardTitle className="text-lg mb-2 group-hover:text-primary transition-colors line-clamp-2">
+                      {video.title}
+                    </CardTitle>
+                    <CardDescription className="text-gray-600 leading-relaxed line-clamp-3">
+                      {video.description}
+                    </CardDescription>
+                  </CardContent>
+                </Card>
               ))}
             </div>
           </TabsContent>
@@ -574,48 +344,56 @@ export default function Resources() {
           <TabsContent value="blog">
             <div className="mb-12 text-center">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">{t.blog.title}</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">{t.blog.description}</p>
+              <p className="text-lg text-gray-600 max-w-3xl mx-auto mb-8">{t.blog.description}</p>
+              <Link href={`${language === 'ar' ? '/ar' : ''}/blog`}>
+                <Button variant="outline" size="lg" className="mb-8">
+                  {t.blog.viewAll}
+                  <ChevronRight className="w-4 h-4 ml-2" />
+                </Button>
+              </Link>
             </div>
 
             {/* Featured Articles */}
             <div className="mb-16">
               <h3 className="text-2xl font-semibold text-gray-900 mb-8 flex items-center">
-                <Award className="w-6 h-6 mr-3 text-primary" />
-                Featured Articles
+                <Star className="w-6 h-6 mr-3 text-primary" />
+                {language === 'ar' ? 'المقالات المميزة' : 'Featured Articles'}
               </h3>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {t.blog.featured.filter(post => 
-                  !searchTerm || 
-                  post.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                  post.excerpt.toLowerCase().includes(searchTerm.toLowerCase())
-                ).map((post, index) => (
-                  <Card key={index} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
+              <div className="grid md:grid-cols-2 gap-8">
+                {filteredBlogs.filter(blog => blog.featured).map((blog) => (
+                  <Card key={blog.id} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
                     <CardHeader className="p-6 pb-4">
                       <div className="flex items-center justify-between mb-3">
                         <Badge variant="outline" className="text-primary border-primary/30">
-                          {post.category}
+                          {blog.category}
                         </Badge>
-                        <div className="flex items-center text-sm text-gray-500">
-                          <Calendar className="w-4 h-4 mr-1" />
-                          {post.date}
+                        <div className="flex items-center text-sm text-gray-500 gap-4">
+                          <div className="flex items-center">
+                            <Calendar className="w-4 h-4 mr-1" />
+                            {blog.publishDate}
+                          </div>
+                          <div className="flex items-center">
+                            <Eye className="w-4 h-4 mr-1" />
+                            {blog.views}
+                          </div>
                         </div>
                       </div>
                       <CardTitle className="text-xl mb-2 group-hover:text-primary transition-colors line-clamp-2">
-                        {post.title}
+                        {blog.title}
                       </CardTitle>
                     </CardHeader>
                     <CardContent className="p-6 pt-0">
                       <CardDescription className="text-gray-600 leading-relaxed mb-4 line-clamp-3">
-                        {post.excerpt}
+                        {blog.excerpt}
                       </CardDescription>
                       <div className="flex items-center justify-between">
                         <div className="flex items-center text-sm text-gray-500">
                           <Clock className="w-4 h-4 mr-1" />
-                          {post.readTime}
+                          {blog.readTime}
                         </div>
-                        <Link href={post.link}>
+                        <Link href={blog.link}>
                           <Button variant="ghost" size="sm" className="group-hover:text-primary">
-                            Read More
+                            {language === 'ar' ? 'اقرأ المزيد' : 'Read More'}
                             <ChevronRight className="w-4 h-4 ml-1" />
                           </Button>
                         </Link>
@@ -629,42 +407,38 @@ export default function Resources() {
             {/* Recent Articles */}
             <div>
               <h3 className="text-2xl font-semibold text-gray-900 mb-8 flex items-center">
-                <BookOpen className="w-6 h-6 mr-3 text-primary" />
-                Recent Articles
+                <TrendingUp className="w-6 h-6 mr-3 text-primary" />
+                {language === 'ar' ? 'المقالات الحديثة' : 'Recent Articles'}
               </h3>
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {t.blog.recent.filter(post => 
-                  !searchTerm || 
-                  post.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                  post.excerpt.toLowerCase().includes(searchTerm.toLowerCase())
-                ).map((post, index) => (
-                  <Card key={index} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
+                {filteredBlogs.filter(blog => !blog.featured).map((blog) => (
+                  <Card key={blog.id} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
                     <CardHeader className="p-6 pb-4">
                       <div className="flex items-center justify-between mb-3">
                         <Badge variant="outline" className="text-secondary border-secondary/30">
-                          {post.category}
+                          {blog.category}
                         </Badge>
                         <div className="flex items-center text-sm text-gray-500">
-                          <Calendar className="w-4 h-4 mr-1" />
-                          {post.date}
+                          <Eye className="w-4 h-4 mr-1" />
+                          {blog.views}
                         </div>
                       </div>
-                      <CardTitle className="text-xl mb-2 group-hover:text-primary transition-colors line-clamp-2">
-                        {post.title}
+                      <CardTitle className="text-lg mb-2 group-hover:text-primary transition-colors line-clamp-2">
+                        {blog.title}
                       </CardTitle>
                     </CardHeader>
                     <CardContent className="p-6 pt-0">
                       <CardDescription className="text-gray-600 leading-relaxed mb-4 line-clamp-3">
-                        {post.excerpt}
+                        {blog.excerpt}
                       </CardDescription>
                       <div className="flex items-center justify-between">
                         <div className="flex items-center text-sm text-gray-500">
                           <Clock className="w-4 h-4 mr-1" />
-                          {post.readTime}
+                          {blog.readTime}
                         </div>
-                        <Link href={post.link}>
+                        <Link href={blog.link}>
                           <Button variant="ghost" size="sm" className="group-hover:text-primary">
-                            Read More
+                            {language === 'ar' ? 'اقرأ المزيد' : 'Read More'}
                             <ChevronRight className="w-4 h-4 ml-1" />
                           </Button>
                         </Link>
@@ -683,86 +457,32 @@ export default function Resources() {
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">{t.samples.description}</p>
             </div>
 
-            {/* Demo Environments */}
-            <div className="mb-16">
-              <h3 className="text-2xl font-semibold text-gray-900 mb-8 flex items-center">
-                <ExternalLink className="w-6 h-6 mr-3 text-primary" />
-                Interactive Demo Environments
-              </h3>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {t.samples.demos.map((demo, index) => (
-                  <Card key={index} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
-                    <CardHeader className="p-6">
-                      <div className="flex items-center justify-between mb-3">
-                        <Badge variant="outline" className="text-primary border-primary/30">
-                          {demo.industry}
-                        </Badge>
-                        <ExternalLink className="w-5 h-5 text-gray-400 group-hover:text-primary transition-colors" />
-                      </div>
-                      <CardTitle className="text-xl mb-2 group-hover:text-primary transition-colors">
-                        {demo.title}
-                      </CardTitle>
-                      <CardDescription className="text-gray-600 leading-relaxed mb-4">
-                        {demo.description}
-                      </CardDescription>
-                    </CardHeader>
-                    <CardContent className="p-6 pt-0">
-                      <div className="space-y-4">
-                        <div>
-                          <h4 className="font-medium text-gray-900 mb-2">Modules:</h4>
-                          <div className="flex flex-wrap gap-2">
-                            {demo.modules.map((module, moduleIndex) => (
-                              <Badge key={moduleIndex} variant="secondary" className="text-xs">
-                                {module}
-                              </Badge>
-                            ))}
-                          </div>
-                        </div>
-                        <div>
-                          <h4 className="font-medium text-gray-900 mb-2">Key Features:</h4>
-                          <ul className="space-y-1">
-                            {demo.features.map((feature, featureIndex) => (
-                              <li key={featureIndex} className="text-sm text-gray-600 flex items-center">
-                                <ChevronRight className="w-3 h-3 mr-2 text-primary" />
-                                {feature}
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
-            </div>
-
             {/* Screenshots Gallery */}
-            <div>
-              <h3 className="text-2xl font-semibold text-gray-900 mb-8 flex items-center">
-                <FileText className="w-6 h-6 mr-3 text-primary" />
-                Odoo Screenshots Gallery
-              </h3>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {t.samples.screenshots.map((screenshot, index) => (
-                  <Card key={index} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg overflow-hidden">
-                    <div className="aspect-video overflow-hidden">
-                      <img 
-                        src={screenshot.image} 
-                        alt={screenshot.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                      />
-                    </div>
-                    <CardContent className="p-6">
-                      <CardTitle className="text-lg mb-2 group-hover:text-primary transition-colors">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {sampleScreenshots.map((screenshot) => (
+                <Card key={screenshot.id} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg overflow-hidden">
+                  <div className="aspect-video overflow-hidden">
+                    <img 
+                      src={screenshot.image} 
+                      alt={screenshot.title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                  <CardContent className="p-6">
+                    <div className="flex items-center justify-between mb-2">
+                      <CardTitle className="text-lg group-hover:text-primary transition-colors">
                         {screenshot.title}
                       </CardTitle>
-                      <CardDescription className="text-gray-600">
-                        {screenshot.description}
-                      </CardDescription>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
+                      <Badge variant="outline" className="text-primary border-primary/30">
+                        {screenshot.module}
+                      </Badge>
+                    </div>
+                    <CardDescription className="text-gray-600">
+                      {screenshot.description}
+                    </CardDescription>
+                  </CardContent>
+                </Card>
+              ))}
             </div>
           </TabsContent>
         </Tabs>
@@ -777,7 +497,7 @@ export default function Resources() {
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
             {t.cta.description}
           </p>
-          <Link href="/contact">
+          <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
             <Button size="lg" variant="secondary" className="text-lg px-8 py-4">
               {t.cta.button}
               <ChevronRight className="w-5 h-5 ml-2" />
