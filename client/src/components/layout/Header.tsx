@@ -188,7 +188,7 @@ export default function Header() {
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
                           <Link href={`${language === 'ar' ? '/ar' : ''}/blog`} className="w-full cursor-pointer font-bold">
-                            {language === 'ar' ? "المدونة" : "Blog"}
+                            {language === 'ar' ? "المدونة" : "Blogs"}
                           </Link>
                         </DropdownMenuItem>
                       </DropdownMenuContent>
@@ -420,7 +420,7 @@ export default function Header() {
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            Blog
+                            Blogs
                           </Link>
                         </div>
                       </div>
