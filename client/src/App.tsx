@@ -18,6 +18,7 @@ import Contact from "@/pages/Contact";
 import Blog from "@/pages/Blog";
 import BlogPost from "@/pages/BlogPost";
 import BenefitsOfOdooBlogPost from "@/pages/BenefitsOfOdooBlogPost";
+import ZatcaBlogPost from "@/pages/ZatcaBlogPost";
 import OdooImplementationServicesBlogPost from "@/pages/OdooImplementationServicesBlogPost";
 import OdooPartnerBlogPost from "@/pages/OdooPartnerBlogPost";
 import ImplementationStepsBlogPost from "@/pages/ImplementationStepsBlogPost";
@@ -214,7 +215,7 @@ function Router() {
           <Route path="/ar/blog/odoo-implementation-services-saudi-arabia" component={OdooImplementationServicesBlogPost} />
           <Route path="/ar/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
           <Route path="/ar/blog/odoo-implementation-guide" component={BlogPost} />
-          <Route path="/ar/blog/zatca-compliance-odoo" component={BlogPost} />
+          <Route path="/ar/blog/zatca-compliance-odoo" component={ZatcaBlogPost} />
           <Route component={NotFound} />
         </Switch>
       </div>
