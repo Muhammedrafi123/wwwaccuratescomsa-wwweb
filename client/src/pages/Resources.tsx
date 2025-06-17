@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Input } from "@/components/ui/input";
-import { Play, BookOpen, FileText, Search, Calendar, Clock, Users, Award, ChevronRight, ExternalLink, Star, TrendingUp, Eye } from "lucide-react";
+import { Play, BookOpen, FileText, Search, Calendar, Clock, Users, Award, ChevronRight, ExternalLink, Star, TrendingUp, Eye, ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 
 export default function Resources() {
@@ -296,46 +296,26 @@ export default function Resources() {
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {filteredVideos.map((video) => (
-                <Card key={video.id} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
-                  <CardHeader className="p-0">
-                    <div className="relative aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 rounded-t-lg overflow-hidden">
-                      <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-primary/10 to-secondary/10">
-                        <div className="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
-                          <Play className="w-8 h-8 text-primary ml-1" />
-                        </div>
-                      </div>
-                      <div className="absolute top-4 right-4 flex gap-2">
-                        <Badge variant="secondary" className="bg-white/90 text-gray-800">
-                          <Clock className="w-3 h-3 mr-1" />
-                          {video.duration}
-                        </Badge>
-                      </div>
-                      <div className="absolute top-4 left-4">
-                        <Badge variant="outline" className="bg-white/90 border-primary/30 text-primary">
-                          {video.category}
-                        </Badge>
-                      </div>
-                      <div className="absolute bottom-4 left-4 flex gap-2">
-                        <Badge variant={video.level === 'Beginner' || video.level === 'مبتدئ' ? 'default' : 
-                                      video.level === 'Intermediate' || video.level === 'متوسط' ? 'secondary' : 'destructive'}>
-                          {video.level}
-                        </Badge>
-                        <Badge variant="outline" className="bg-white/90">
-                          <Eye className="w-3 h-3 mr-1" />
-                          {video.views}
-                        </Badge>
-                      </div>
-                    </div>
-                  </CardHeader>
-                  <CardContent className="p-6">
-                    <CardTitle className="text-lg mb-2 group-hover:text-primary transition-colors line-clamp-2">
+                <div key={video.id} className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                  <div className="relative">
+                    <iframe
+                      className="w-full h-48"
+                      src={`https://www.youtube.com/embed/${video.videoId}`}
+                      title={video.title}
+                      frameBorder="0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowFullScreen
+                    ></iframe>
+                  </div>
+                  <div className={`p-4 ${isRTL ? 'text-right' : ''}`}>
+                    <h3 className={`font-bold text-lg mb-2 line-clamp-2 text-black ${isRTL ? 'text-right' : ''}`}>
                       {video.title}
-                    </CardTitle>
-                    <CardDescription className="text-gray-600 leading-relaxed line-clamp-3">
+                    </h3>
+                    <p className={`text-gray-600 text-sm ${isRTL ? 'text-right' : ''}`}>
                       {video.description}
-                    </CardDescription>
-                  </CardContent>
-                </Card>
+                    </p>
+                  </div>
+                </div>
               ))}
             </div>
           </TabsContent>
@@ -353,100 +333,55 @@ export default function Resources() {
               </Link>
             </div>
 
-            {/* Featured Articles */}
-            <div className="mb-16">
-              <h3 className="text-2xl font-semibold text-gray-900 mb-8 flex items-center">
-                <Star className="w-6 h-6 mr-3 text-primary" />
-                {language === 'ar' ? 'المقالات المميزة' : 'Featured Articles'}
-              </h3>
-              <div className="grid md:grid-cols-2 gap-8">
-                {filteredBlogs.filter(blog => blog.featured).map((blog) => (
-                  <Card key={blog.id} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
-                    <CardHeader className="p-6 pb-4">
-                      <div className="flex items-center justify-between mb-3">
-                        <Badge variant="outline" className="text-primary border-primary/30">
-                          {blog.category}
-                        </Badge>
-                        <div className="flex items-center text-sm text-gray-500 gap-4">
-                          <div className="flex items-center">
-                            <Calendar className="w-4 h-4 mr-1" />
-                            {blog.publishDate}
-                          </div>
-                          <div className="flex items-center">
-                            <Eye className="w-4 h-4 mr-1" />
-                            {blog.views}
+            <div className="grid gap-8 md:gap-12">
+              {filteredBlogs.map((blog) => (
+                <Card key={blog.id} className={`group relative overflow-hidden transition-all duration-300 hover:shadow-xl border-0 shadow-lg bg-white rounded-2xl ${isRTL ? 'text-right' : ''}`}>
+                  <div className="absolute inset-0 bg-gradient-to-br from-[#1ea18c]/5 to-[#714B67]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <CardContent className="relative p-8">
+                    <div className={`flex items-start gap-6 ${isRTL ? 'flex-row-reverse' : ''}`}>
+                      {/* Content */}
+                      <div className="flex-1 min-w-0">
+                        <div className={`flex items-center gap-4 mb-4 ${isRTL ? 'flex-row-reverse' : ''}`}>
+                          <Badge 
+                            variant="outline" 
+                            className="text-[#1ea18c] border-[#1ea18c]/30 bg-[#1ea18c]/10 hover:bg-[#1ea18c]/20 transition-colors"
+                          >
+                            {blog.category}
+                          </Badge>
+                          <div className={`flex items-center text-sm text-gray-500 gap-4 ${isRTL ? 'flex-row-reverse' : ''}`}>
+                            <div className={`flex items-center gap-1 ${isRTL ? 'flex-row-reverse' : ''}`}>
+                              <Calendar className="w-4 h-4" />
+                              <span>{new Date(blog.publishDate).toLocaleDateString(language === 'ar' ? 'ar-SA' : 'en-US')}</span>
+                            </div>
+                            <div className={`flex items-center gap-1 ${isRTL ? 'flex-row-reverse' : ''}`}>
+                              <Clock className="w-4 h-4" />
+                              <span>{blog.readTime}</span>
+                            </div>
                           </div>
                         </div>
-                      </div>
-                      <CardTitle className="text-xl mb-2 group-hover:text-primary transition-colors line-clamp-2">
-                        {blog.title}
-                      </CardTitle>
-                    </CardHeader>
-                    <CardContent className="p-6 pt-0">
-                      <CardDescription className="text-gray-600 leading-relaxed mb-4 line-clamp-3">
-                        {blog.excerpt}
-                      </CardDescription>
-                      <div className="flex items-center justify-between">
-                        <div className="flex items-center text-sm text-gray-500">
-                          <Clock className="w-4 h-4 mr-1" />
-                          {blog.readTime}
-                        </div>
+                        
+                        <h3 className="text-xl md:text-2xl font-bold text-gray-900 mb-3 group-hover:text-[#1ea18c] transition-colors line-clamp-2">
+                          {blog.title}
+                        </h3>
+                        
+                        <p className="text-gray-600 leading-relaxed mb-6 line-clamp-3">
+                          {blog.excerpt}
+                        </p>
+                        
                         <Link href={blog.link}>
-                          <Button variant="ghost" size="sm" className="group-hover:text-primary">
-                            {language === 'ar' ? 'اقرأ المزيد' : 'Read More'}
-                            <ChevronRight className="w-4 h-4 ml-1" />
+                          <Button 
+                            variant="ghost" 
+                            className={`group/btn text-[#1ea18c] hover:text-white hover:bg-[#1ea18c] transition-all duration-300 p-0 h-auto font-semibold ${isRTL ? 'flex-row-reverse' : ''}`}
+                          >
+                            <span>{language === 'ar' ? 'اقرأ المزيد' : 'Read More'}</span>
+                            <ArrowRight className={`w-4 h-4 transition-transform group-hover/btn:translate-x-1 ${isRTL ? 'rotate-180 mr-2' : 'ml-2'}`} />
                           </Button>
                         </Link>
                       </div>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
-            </div>
-
-            {/* Recent Articles */}
-            <div>
-              <h3 className="text-2xl font-semibold text-gray-900 mb-8 flex items-center">
-                <TrendingUp className="w-6 h-6 mr-3 text-primary" />
-                {language === 'ar' ? 'المقالات الحديثة' : 'Recent Articles'}
-              </h3>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {filteredBlogs.filter(blog => !blog.featured).map((blog) => (
-                  <Card key={blog.id} className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg">
-                    <CardHeader className="p-6 pb-4">
-                      <div className="flex items-center justify-between mb-3">
-                        <Badge variant="outline" className="text-secondary border-secondary/30">
-                          {blog.category}
-                        </Badge>
-                        <div className="flex items-center text-sm text-gray-500">
-                          <Eye className="w-4 h-4 mr-1" />
-                          {blog.views}
-                        </div>
-                      </div>
-                      <CardTitle className="text-lg mb-2 group-hover:text-primary transition-colors line-clamp-2">
-                        {blog.title}
-                      </CardTitle>
-                    </CardHeader>
-                    <CardContent className="p-6 pt-0">
-                      <CardDescription className="text-gray-600 leading-relaxed mb-4 line-clamp-3">
-                        {blog.excerpt}
-                      </CardDescription>
-                      <div className="flex items-center justify-between">
-                        <div className="flex items-center text-sm text-gray-500">
-                          <Clock className="w-4 h-4 mr-1" />
-                          {blog.readTime}
-                        </div>
-                        <Link href={blog.link}>
-                          <Button variant="ghost" size="sm" className="group-hover:text-primary">
-                            {language === 'ar' ? 'اقرأ المزيد' : 'Read More'}
-                            <ChevronRight className="w-4 h-4 ml-1" />
-                          </Button>
-                        </Link>
-                      </div>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              ))}
             </div>
           </TabsContent>
 
