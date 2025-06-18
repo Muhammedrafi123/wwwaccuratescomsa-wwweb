@@ -302,17 +302,17 @@ export default function Resources() {
       <div className="container mx-auto px-4 py-16">
         <Tabs defaultValue="videos" className="w-full">
           <TabsList className="grid w-full grid-cols-3 mb-12 bg-gray-100 p-1 rounded-xl">
-            <TabsTrigger value="videos" className="text-xs sm:text-sm md:text-base font-medium py-2 sm:py-3 px-2 sm:px-4 md:px-6 rounded-lg flex items-center justify-center">
-              <Play className="w-3 h-3 sm:w-4 sm:h-4 md:w-5 md:h-5 mr-1 sm:mr-2 flex-shrink-0" />
-              <span className="truncate">{t.tabs.videos}</span>
+            <TabsTrigger value="videos" className="text-xs sm:text-sm md:text-base font-medium py-2 sm:py-3 px-1 sm:px-3 md:px-6 rounded-lg flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 min-w-0">
+              <Play className="w-3 h-3 sm:w-4 sm:h-4 md:w-5 md:h-5 flex-shrink-0" />
+              <span className="text-center leading-tight">{t.tabs.videos}</span>
             </TabsTrigger>
-            <TabsTrigger value="blog" className="text-xs sm:text-sm md:text-base font-medium py-2 sm:py-3 px-2 sm:px-4 md:px-6 rounded-lg flex items-center justify-center">
-              <BookOpen className="w-3 h-3 sm:w-4 sm:h-4 md:w-5 md:h-5 mr-1 sm:mr-2 flex-shrink-0" />
-              <span className="truncate">{t.tabs.blog}</span>
+            <TabsTrigger value="blog" className="text-xs sm:text-sm md:text-base font-medium py-2 sm:py-3 px-1 sm:px-3 md:px-6 rounded-lg flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 min-w-0">
+              <BookOpen className="w-3 h-3 sm:w-4 sm:h-4 md:w-5 md:h-5 flex-shrink-0" />
+              <span className="text-center leading-tight">{t.tabs.blog}</span>
             </TabsTrigger>
-            <TabsTrigger value="downloads" className="text-xs sm:text-sm md:text-base font-medium py-2 sm:py-3 px-2 sm:px-4 md:px-6 rounded-lg flex items-center justify-center">
-              <Download className="w-3 h-3 sm:w-4 sm:h-4 md:w-5 md:h-5 mr-1 sm:mr-2 flex-shrink-0" />
-              <span className="truncate">{t.tabs.downloads}</span>
+            <TabsTrigger value="downloads" className="text-xs sm:text-sm md:text-base font-medium py-2 sm:py-3 px-1 sm:px-3 md:px-6 rounded-lg flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 min-w-0">
+              <Download className="w-3 h-3 sm:w-4 sm:h-4 md:w-5 md:h-5 flex-shrink-0" />
+              <span className="text-center leading-tight">{t.tabs.downloads}</span>
             </TabsTrigger>
           </TabsList>
 
