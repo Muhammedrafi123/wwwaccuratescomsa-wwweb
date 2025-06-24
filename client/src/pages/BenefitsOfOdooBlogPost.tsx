@@ -26,7 +26,7 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import PatternBackground from "@/assets/svg/PatternBackground";
-import OdooBenefitsChart from "@/assets/svg/OdooBenefitsChart";
+import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 import OdooBenefitsBanner from "@/assets/svg/OdooBenefitsBanner";
 
 export default function BenefitsOfOdooBlogPost() {
@@ -528,7 +528,11 @@ export default function BenefitsOfOdooBlogPost() {
                 </ul>
                 
                 <figure className="my-8">
-                  <OdooBenefitsChart className="w-full h-auto" />
+                  <img 
+                    src={benefitsImagePath} 
+                    alt={language === 'ar' ? 'فوائد تطبيق أودو 17' : 'Benefits of Odoo 17 Implementation'}
+                    className="w-full h-auto rounded-lg shadow-md"
+                  />
                   <figcaption className="text-center text-sm text-gray-500 mt-2">
                     {language === 'ar'
                       ? 'الشكل 1: الفوائد الرئيسية لتطبيق أودو لتخطيط موارد المؤسسات للشركات السعودية'

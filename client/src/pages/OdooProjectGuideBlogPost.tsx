@@ -33,7 +33,7 @@ import {
 } from "@/components/ui/popover";
 import OdooProjectGuideBlogBanner from "@/assets/svg/OdooProjectGuideBlogBanner";
 import OdooProjectManagementChart from "@/assets/svg/OdooProjectManagementChart";
-import OdooBenefitsFlowchart from "@/assets/svg/OdooBenefitsFlowchart";
+import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 
 export default function OdooProjectGuideBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -1316,7 +1316,11 @@ export default function OdooProjectGuideBlogPost() {
                 
                 {/* Benefits Flowchart */}
                 <div className="my-8 text-center">
-                  <OdooBenefitsFlowchart className="mx-auto max-w-full h-auto" />
+                  <img 
+                    src={benefitsImagePath} 
+                    alt={language === 'ar' ? 'فوائد تطبيق أودو 17' : 'Benefits of Odoo 17 Implementation'}
+                    className="mx-auto max-w-full h-auto rounded-lg shadow-md"
+                  />
                   <p className="text-sm text-gray-500 mt-2">
                     {language === 'ar' ? "الفوائد المحققة مع تنفيذ أودو 17" : "Benefits Achieved with Odoo 17 Implementation"}
                   </p>
