@@ -1,7 +1,5 @@
 import { SVGProps } from "react";
 
-import { SVGProps } from "react";
-
 export default function OdooBenefitsFlowchart(props: SVGProps<SVGSVGElement>) {
   return (
     <svg
@@ -98,47 +96,10 @@ export default function OdooBenefitsFlowchart(props: SVGProps<SVGSVGElement>) {
           <path d="M 0,25 L 0,45" stroke="#d1d5db" strokeWidth="1" strokeDasharray="3,3" />
         </g>
       </g>
-          
-          <rect x="-100" y="15" width="200" height="70" rx="10" fill="rgba(30, 161, 140, 0.4)" />
-          <text x="0" y="40" fontFamily="sans-serif" fontSize="14" fill="white" textAnchor="middle" fontWeight="bold">
-            Cost Reduction
-          </text>
-          <text x="0" y="60" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
-            Lower operational costs
-          </text>
-          
-          {/* Connecting Lines */}
-          <line x1="100" y1="-65" x2="150" y2="0" stroke="white" strokeWidth="2" />
-          <line x1="100" y1="45" x2="150" y2="0" stroke="white" strokeWidth="2" />
-        </g>
-        
-        {/* Right Side Benefits */}
-        <g transform="translate(250, 0)">
-          <rect x="-100" y="-100" width="200" height="70" rx="10" fill="rgba(30, 161, 140, 0.4)" />
-          <text x="0" y="-75" fontFamily="sans-serif" fontSize="14" fill="white" textAnchor="middle" fontWeight="bold">
-            Better Decision Making
-          </text>
-          <text x="0" y="-55" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
-            Real-time analytics
-          </text>
-          
-          <rect x="-100" y="15" width="200" height="70" rx="10" fill="rgba(30, 161, 140, 0.4)" />
-          <text x="0" y="40" fontFamily="sans-serif" fontSize="14" fill="white" textAnchor="middle" fontWeight="bold">
-            Enhanced Collaboration
-          </text>
-          <text x="0" y="60" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
-            Centralized data access
-          </text>
-          
-          {/* Connecting Lines */}
-          <line x1="-100" y1="-65" x2="-150" y2="0" stroke="white" strokeWidth="2" />
-          <line x1="-100" y1="45" x2="-150" y2="0" stroke="white" strokeWidth="2" />
-        </g>
-      </g>
       
       {/* Accurate Brand */}
       <g transform="translate(400, 20)">
-        <text x="0" y="0" fontFamily="sans-serif" fontSize="12" fill="white" textAnchor="middle">
+        <text x="0" y="0" fontFamily="sans-serif" fontSize="12" fill="#374151" textAnchor="middle">
           ACCURATES
         </text>
       </g>
