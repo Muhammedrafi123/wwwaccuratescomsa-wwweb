@@ -2,7 +2,7 @@ import odooHomeImagePath from "@assets/odoo home_1750831810745.png";
 
 export default function OdooLoadingAnimation() {
   return (
-    <div className="relative w-full h-full flex items-center justify-center overflow-hidden">
+    <div className="relative w-full h-full flex items-center justify-center overflow-hidden bg-white">
       <div className="text-center relative">
         {/* Odoo Home Image */}
         <div className="flex items-center justify-center mb-10 relative">
