@@ -11,7 +11,7 @@ export default function SchemaValidation() {
     "@graph": [
       {
         "@type": "Organization",
-        "name": "Accurate Management System",
+        "name": "Accurate Management Systems",
         "alternateName": "Accurate",
         "description": "Certified Odoo Silver Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.",
         "url": "https://accurates.com.sa",
@@ -69,7 +69,7 @@ export default function SchemaValidation() {
       },
       {
         "@type": "WebSite",
-        "name": "Accurate Management System",
+        "name": "Accurate Management Systems",
         "url": "https://accurates.com.sa",
         "potentialAction": {
           "@type": "SearchAction",
@@ -132,7 +132,7 @@ export default function SchemaValidation() {
         "@type": "Service",
         "provider": {
           "@type": "Organization",
-          "name": "Accurate Management System",
+          "name": "Accurate Management Systems",
           "url": "https://accurates.com.sa"
         },
         "serviceType": "ERP Implementation and Consulting",

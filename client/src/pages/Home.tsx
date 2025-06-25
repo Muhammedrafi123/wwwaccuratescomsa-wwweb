@@ -9,11 +9,11 @@ import CallToAction from "@/components/home/CallToAction";
 import { SEO } from "@/components/shared/SEO";
 
 export default function Home() {
-  // Comprehensive schema markup for Accurate Management System
+  // Comprehensive schema markup for Accurate Management Systems
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "Accurate Management System",
+    "name": "Accurate Management Systems",
     "alternateName": "Accurate",
     "description": "Certified Odoo Silver Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.",
     "url": "https://accurates.com.sa",

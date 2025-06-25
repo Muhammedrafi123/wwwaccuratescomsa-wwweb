@@ -11,7 +11,7 @@ export function generatePageMetaTags(urlPath: string): { title: string; descript
   // Comprehensive meta data for all pages
   const pageMetaData: { [key: string]: { title: string; description: string; keywords: string } } = {
     "/": {
-      title: "Accurate Management System | Certified Odoo Silver Partner in Saudi Arabia",
+      title: "Accurate Management Systems | Certified Odoo Silver Partner in Saudi Arabia",
       description: "Leading Odoo Silver Partner in Saudi Arabia offering ERP implementation, customization & support. Transform your business with our certified Odoo solutions.",
       keywords: "Odoo Saudi Arabia, ERP implementation, Odoo partner, business management, Accurate Management Systems"
     },
