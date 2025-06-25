@@ -35,7 +35,7 @@ import InventoryValuationBlogThumbnail from "@/assets/svg/InventoryValuationBlog
 import ImplementationCostsBlogThumbnail from "@/assets/svg/ImplementationCostsBlogThumbnail";
 import ImplementationApproachesBlogThumbnail from "@/assets/svg/ImplementationApproachesBlogThumbnail";
 import OdooVsErpnextBlogThumbnail from "@/assets/svg/OdooVsErpnextBlogThumbnail";
-import OdooProjectGuideBlogThumbnail from "@/assets/svg/OdooProjectGuideBlogThumbnail";
+import projectGuideThumbnailPath from "@assets/Odoo Project Example  A Step-by-Step Guide with Odoo 17_1750833424106.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
@@ -49,7 +49,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "8 دقائق قراءة",
     category: "Odoo Implementation",
     categoryAr: "تطبيق أودو",
-    thumbnail: <OdooProjectGuideBlogThumbnail />
+    thumbnail: <img src={projectGuideThumbnailPath} alt="Odoo Project Guide" className="w-full h-full object-cover" />
   },
   {
     id: "odoo-vs-erpnext-comparison",
