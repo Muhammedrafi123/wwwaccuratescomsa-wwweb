@@ -31,7 +31,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import OdooProjectGuideBlogBanner from "@/assets/svg/OdooProjectGuideBlogBanner";
+import projectGuideBannerPath from "@assets/Odoo Project Example  A Step-by-Step Guide with Odoo 17_1750833424106.png";
 import OdooProjectManagementChart from "@/assets/svg/OdooProjectManagementChart";
 import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 
@@ -110,7 +110,11 @@ export default function OdooProjectGuideBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <OdooProjectGuideBlogBanner className="w-full" />
+            <img 
+              src={projectGuideBannerPath} 
+              alt={language === 'ar' ? 'مثال على مشروع أودو: دليل خطوة بخطوة مع أودو 17' : 'Odoo Project Example: A Step-by-Step Guide with Odoo 17'}
+              className="w-full h-auto"
+            />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
