@@ -109,11 +109,11 @@ export default function OdooProjectGuideBlogPost() {
         {/* Hero Section */}
         {/* Banner */}
         <section className="relative">
-          <div className="w-full h-48 md:h-64 lg:h-80 overflow-hidden">
+          <div className="w-full h-64 md:h-72 lg:h-80 overflow-hidden">
             <img 
               src={projectGuideBannerPath} 
               alt={language === 'ar' ? 'مثال على مشروع أودو: دليل خطوة بخطوة مع أودو 17' : 'Odoo Project Example: A Step-by-Step Guide with Odoo 17'}
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-contain object-center bg-white"
             />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
