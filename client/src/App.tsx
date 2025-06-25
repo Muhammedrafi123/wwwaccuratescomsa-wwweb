@@ -146,6 +146,7 @@ function Router() {
           <Route path="/blog/erp-implementation-approaches" component={ImplementationApproachesBlogPost} />
           <Route path="/blog/odoo-vs-erpnext-comparison" component={OdooVsErpnextBlogPost} />
           <Route path="/blog/odoo-project-example-guide" component={OdooProjectGuideBlogPost} />
+          <Route path="/blog/odoo-project-guide" component={OdooProjectGuideBlogPost} />
           <Route path="/blog/choosing-odoo-partner-saudi-arabia" component={OdooPartnerBlogPost} />
           <Route path="/blog/odoo-implementation-services-saudi-arabia" component={OdooImplementationServicesBlogPost} />
           <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
@@ -211,6 +212,7 @@ function Router() {
           <Route path="/ar/blog/erp-implementation-approaches" component={ImplementationApproachesBlogPost} />
           <Route path="/ar/blog/odoo-vs-erpnext-comparison" component={OdooVsErpnextBlogPost} />
           <Route path="/ar/blog/odoo-project-example-guide" component={OdooProjectGuideBlogPost} />
+          <Route path="/ar/blog/odoo-project-guide" component={OdooProjectGuideBlogPost} />
           <Route path="/ar/blog/choosing-odoo-partner-saudi-arabia" component={OdooPartnerBlogPost} />
           <Route path="/ar/blog/odoo-implementation-services-saudi-arabia" component={OdooImplementationServicesBlogPost} />
           <Route path="/ar/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
