@@ -114,6 +114,8 @@ export default function OdooProjectGuideBlogPost() {
               src={projectGuideBannerPath} 
               alt={language === 'ar' ? 'مثال على مشروع أودو: دليل خطوة بخطوة مع أودو 17' : 'Odoo Project Example: A Step-by-Step Guide with Odoo 17'}
               className="w-full h-auto"
+              style={{ imageRendering: 'crisp-edges', maxWidth: '100%', height: 'auto' }}
+              loading="eager"
             />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
@@ -1324,6 +1326,8 @@ export default function OdooProjectGuideBlogPost() {
                     src={benefitsImagePath} 
                     alt={language === 'ar' ? 'فوائد تطبيق أودو 17' : 'Benefits of Odoo 17 Implementation'}
                     className="mx-auto max-w-full h-auto rounded-lg shadow-md"
+                    style={{ imageRendering: 'crisp-edges', maxWidth: '100%', height: 'auto' }}
+                    loading="lazy"
                   />
                   <p className="text-sm text-gray-500 mt-2">
                     {language === 'ar' ? "الفوائد المحققة مع تنفيذ أودو 17" : "Benefits Achieved with Odoo 17 Implementation"}

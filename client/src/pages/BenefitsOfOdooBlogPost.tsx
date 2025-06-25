@@ -532,6 +532,8 @@ export default function BenefitsOfOdooBlogPost() {
                     src={benefitsImagePath} 
                     alt={language === 'ar' ? 'فوائد تطبيق أودو 17' : 'Benefits of Odoo 17 Implementation'}
                     className="w-full h-auto rounded-lg shadow-md"
+                    style={{ imageRendering: 'crisp-edges', maxWidth: '100%', height: 'auto' }}
+                    loading="lazy"
                   />
                   <figcaption className="text-center text-sm text-gray-500 mt-2">
                     {language === 'ar'
