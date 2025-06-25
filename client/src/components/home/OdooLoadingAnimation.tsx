@@ -2,14 +2,14 @@ import odooHomeImagePath from "@assets/odoo home_1750831810745.png";
 
 export default function OdooLoadingAnimation() {
   return (
-    <div className="relative w-full h-full flex items-center justify-center overflow-hidden bg-white">
-      <div className="text-center relative">
+    <div className="relative w-full h-full flex items-center justify-center overflow-hidden bg-white p-8">
+      <div className="text-center relative w-full max-w-6xl">
         {/* Odoo Home Image */}
-        <div className="flex items-center justify-center mb-10 relative">
+        <div className="flex items-center justify-center mb-10 relative w-full">
           <img 
             src={odooHomeImagePath} 
             alt="Odoo ERP System Overview"
-            className="w-full max-w-4xl h-auto animate-fade-in"
+            className="w-full h-auto object-contain rounded-2xl shadow-2xl animate-fade-in"
           />
         </div>
 
