@@ -31,7 +31,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import projectGuideBannerPath from "@assets/Odoo Project Example  A Step-by-Step Guide with Odoo 17_1750833424106.png";
+import projectGuideBannerPath from "@assets/Odoo Project Example A Step-by-Step Guide with Odoo 17_1750844592972.png";
 import OdooProjectManagementChart from "@/assets/svg/OdooProjectManagementChart";
 import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 
