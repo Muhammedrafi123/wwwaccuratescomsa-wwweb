@@ -13,7 +13,7 @@ export default function Home() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "Accurate Management Systems",
+    "name": "Accurate Management System",
     "alternateName": "Accurate",
     "description": "Certified Odoo Silver Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.",
     "url": "https://accurates.com.sa",
