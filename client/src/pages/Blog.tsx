@@ -49,7 +49,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "8 دقائق قراءة",
     category: "Odoo Implementation",
     categoryAr: "تطبيق أودو",
-    thumbnail: <img src={projectGuideThumbnailPath} alt="Odoo Project Guide" className="w-full h-full object-cover" style={{ imageRendering: 'crisp-edges' }} loading="lazy" />
+    thumbnail: <img src={projectGuideThumbnailPath} alt="Odoo Project Guide" className="w-full h-full object-cover" />
   },
   {
     id: "odoo-vs-erpnext-comparison",
