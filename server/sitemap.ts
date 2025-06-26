@@ -36,8 +36,8 @@ export async function generateSitemap(): Promise<string> {
         priority = '0.7';
         changefreq = 'monthly';
       } else if (page.slug.includes('/blog/')) {
-        priority = '0.6';
-        changefreq = 'monthly';
+        priority = '0.7';
+        changefreq = 'weekly';
       }
 
       return {
