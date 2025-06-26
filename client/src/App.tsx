@@ -4,75 +4,94 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { AuthProvider } from "@/hooks/useAuth";
-import NotFound from "@/pages/not-found";
-import { useEffect } from "react";
+import { useEffect, lazy, Suspense } from "react";
 import { initGA } from "./lib/analytics";
 import { useAnalytics } from "./hooks/use-analytics";
 import { useSEO } from "./hooks/useSEO";
-import Home from "@/pages/Home";
-import About from "@/pages/About";
-import Services from "@/pages/Services";
-import Solutions from "@/pages/Solutions";
-import Manufacturing from "@/pages/Manufacturing";
-import Contact from "@/pages/Contact";
-import Blog from "@/pages/Blog";
-import BlogPost from "@/pages/BlogPost";
-import BenefitsOfOdooBlogPost from "@/pages/BenefitsOfOdooBlogPost";
-import ZatcaBlogPost from "@/pages/ZatcaBlogPost";
-import OdooImplementationServicesBlogPost from "@/pages/OdooImplementationServicesBlogPost";
-import OdooPartnerBlogPost from "@/pages/OdooPartnerBlogPost";
-import ImplementationStepsBlogPost from "@/pages/ImplementationStepsBlogPost";
-import InventoryValuationBlogPost from "@/pages/InventoryValuationBlogPost";
-import ImplementationCostsBlogPost from "@/pages/ImplementationCostsBlogPost";
-import ImplementationApproachesBlogPost from "@/pages/ImplementationApproachesBlogPost";
-import OdooVsErpnextBlogPost from "@/pages/OdooVsErpnextBlogPost";
-import OdooProjectGuideBlogPost from "@/pages/OdooProjectGuideBlogPost";
-import OdooConsultation from "@/pages/OdooConsultation";
-import OdooGapAnalysis from "@/pages/OdooGapAnalysis";
-import OdooCustomization from "@/pages/OdooCustomization";
-import OdooImplementation from "@/pages/OdooImplementation";
-import OdooMigration from "@/pages/OdooMigration";
-import OdooTrainingSupport from "@/pages/OdooTrainingSupport";
-import OdooTraining from "@/pages/OdooTraining";
-import OdooTrainingService from "@/pages/OdooTrainingService";
-import Resources from "@/pages/Resources";
-import Downloads from "@/pages/Downloads";
 
-import OdooIntegration from "@/pages/OdooIntegration";
-import OdooRiyadh from "@/pages/OdooRiyadh";
-import OdooNairyah from "@/pages/OdooNairyah";
-import OdooKhobar from "@/pages/OdooKhobar";
-import OdooDammam from "@/pages/OdooDammam";
-import OdooJubail from "@/pages/OdooJubail";
-import OdooJeddah from "@/pages/OdooJeddah";
-import OdooRasTanura from "@/pages/OdooRasTanura";
-import OdooHafuf from "@/pages/OdooHafuf";
-import OdooConsultationAlAhsa from "@/pages/OdooConsultationAlAhsa";
-import OdooConsultationDhahran from "@/pages/OdooConsultationDhahran";
-import OdooConsultationQatif from "@/pages/OdooConsultationQatif";
-import OdooImplementationNairyah from "@/pages/OdooImplementationNairyah";
-import OdooImplementationAlAhsa from "@/pages/OdooImplementationAlAhsa";
-import OdooImplementationJubail from "@/pages/OdooImplementationJubail";
-import OdooImplementationDharan from "@/pages/OdooImplementationDharan";
-import OdooImplementationDammam from "@/pages/OdooImplementationDammam";
-import Implementations from "@/pages/Implementations";
-import AramcoAribaIntegration from "@/pages/AramcoAribaIntegration";
-import ZatcaInvoicing from "@/pages/ZatcaInvoicing";
-import FinanceManagement from "@/pages/FinanceManagement";
-import HrmsManagement from "@/pages/HrmsManagement";
-import FleetManagement from "@/pages/FleetManagement";
-import PlmManagement from "@/pages/PlmManagement";
-import EquipmentRental from "@/pages/EquipmentRental";
-import Clients from "@/pages/Clients";
-import Locations from "@/pages/Locations";
-import Admin from "@/pages/Admin";
-import DatabaseManager from "@/pages/DatabaseManager";
-import SchemaValidation from "@/pages/SchemaValidation";
+// Core pages loaded immediately
+import Home from "@/pages/Home";
+import NotFound from "@/pages/not-found";
+
+// Lazy load most pages to improve initial loading
+const About = lazy(() => import("@/pages/About"));
+const Services = lazy(() => import("@/pages/Services"));
+const Solutions = lazy(() => import("@/pages/Solutions"));
+const Manufacturing = lazy(() => import("@/pages/Manufacturing"));
+const Contact = lazy(() => import("@/pages/Contact"));
+const Blog = lazy(() => import("@/pages/Blog"));
+const BlogPost = lazy(() => import("@/pages/BlogPost"));
+const BenefitsOfOdooBlogPost = lazy(() => import("@/pages/BenefitsOfOdooBlogPost"));
+const ZatcaBlogPost = lazy(() => import("@/pages/ZatcaBlogPost"));
+const OdooImplementationServicesBlogPost = lazy(() => import("@/pages/OdooImplementationServicesBlogPost"));
+const OdooPartnerBlogPost = lazy(() => import("@/pages/OdooPartnerBlogPost"));
+const ImplementationStepsBlogPost = lazy(() => import("@/pages/ImplementationStepsBlogPost"));
+const InventoryValuationBlogPost = lazy(() => import("@/pages/InventoryValuationBlogPost"));
+const ImplementationCostsBlogPost = lazy(() => import("@/pages/ImplementationCostsBlogPost"));
+const ImplementationApproachesBlogPost = lazy(() => import("@/pages/ImplementationApproachesBlogPost"));
+const OdooVsErpnextBlogPost = lazy(() => import("@/pages/OdooVsErpnextBlogPost"));
+const OdooProjectGuideBlogPost = lazy(() => import("@/pages/OdooProjectGuideBlogPost"));
+const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
+const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
+const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
+const OdooImplementation = lazy(() => import("@/pages/OdooImplementation"));
+const OdooMigration = lazy(() => import("@/pages/OdooMigration"));
+const OdooTrainingSupport = lazy(() => import("@/pages/OdooTrainingSupport"));
+const OdooTraining = lazy(() => import("@/pages/OdooTraining"));
+const OdooTrainingService = lazy(() => import("@/pages/OdooTrainingService"));
+const Resources = lazy(() => import("@/pages/Resources"));
+const Downloads = lazy(() => import("@/pages/Downloads"));
+
+// Location-specific pages - lazy loaded
+const OdooIntegration = lazy(() => import("@/pages/OdooIntegration"));
+const OdooRiyadh = lazy(() => import("@/pages/OdooRiyadh"));
+const OdooNairyah = lazy(() => import("@/pages/OdooNairyah"));
+const OdooKhobar = lazy(() => import("@/pages/OdooKhobar"));
+const OdooDammam = lazy(() => import("@/pages/OdooDammam"));
+const OdooJubail = lazy(() => import("@/pages/OdooJubail"));
+const OdooJeddah = lazy(() => import("@/pages/OdooJeddah"));
+const OdooRasTanura = lazy(() => import("@/pages/OdooRasTanura"));
+const OdooHafuf = lazy(() => import("@/pages/OdooHafuf"));
+const OdooConsultationAlAhsa = lazy(() => import("@/pages/OdooConsultationAlAhsa"));
+const OdooConsultationDhahran = lazy(() => import("@/pages/OdooConsultationDhahran"));
+const OdooConsultationQatif = lazy(() => import("@/pages/OdooConsultationQatif"));
+const OdooImplementationNairyah = lazy(() => import("@/pages/OdooImplementationNairyah"));
+const OdooImplementationAlAhsa = lazy(() => import("@/pages/OdooImplementationAlAhsa"));
+const OdooImplementationJubail = lazy(() => import("@/pages/OdooImplementationJubail"));
+const OdooImplementationDharan = lazy(() => import("@/pages/OdooImplementationDharan"));
+const OdooImplementationDammam = lazy(() => import("@/pages/OdooImplementationDammam"));
+const Implementations = lazy(() => import("@/pages/Implementations"));
+
+// Service pages - lazy loaded
+const AramcoAribaIntegration = lazy(() => import("@/pages/AramcoAribaIntegration"));
+const ZatcaInvoicing = lazy(() => import("@/pages/ZatcaInvoicing"));
+const FinanceManagement = lazy(() => import("@/pages/FinanceManagement"));
+const HrmsManagement = lazy(() => import("@/pages/HrmsManagement"));
+const FleetManagement = lazy(() => import("@/pages/FleetManagement"));
+const PlmManagement = lazy(() => import("@/pages/PlmManagement"));
+const EquipmentRental = lazy(() => import("@/pages/EquipmentRental"));
+const Clients = lazy(() => import("@/pages/Clients"));
+const Locations = lazy(() => import("@/pages/Locations"));
+
+// Admin pages - lazy loaded
+const Admin = lazy(() => import("@/pages/Admin"));
+const DatabaseManager = lazy(() => import("@/pages/DatabaseManager"));
+const SchemaValidation = lazy(() => import("@/pages/SchemaValidation"));
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import ScrollToTop from "@/components/ScrollToTop";
+
+// Loading fallback component
+const PageLoader = () => (
+  <div className="flex items-center justify-center min-h-[400px]">
+    <div className="flex flex-col items-center space-y-4">
+      <div className="w-8 h-8 border-4 border-primary border-t-transparent rounded-full animate-spin"></div>
+      <p className="text-sm text-gray-600">Loading...</p>
+    </div>
+  </div>
+);
 
 function Router() {
   // Track page views when routes change
@@ -86,7 +105,8 @@ function Router() {
       <ScrollToTop />
       <Header />
       <div className="flex-grow">
-        <Switch>
+        <Suspense fallback={<PageLoader />}>
+          <Switch>
           {/* English Routes */}
           <Route path="/" component={Home} />
           <Route path="/about" component={About} />
@@ -220,6 +240,7 @@ function Router() {
           <Route path="/ar/blog/zatca-compliance-odoo" component={ZatcaBlogPost} />
           <Route component={NotFound} />
         </Switch>
+        </Suspense>
       </div>
       <Footer />
       <WhatsAppFloat />
