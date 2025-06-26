@@ -50,7 +50,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "8 دقائق قراءة",
     category: "Odoo Implementation",
     categoryAr: "تطبيق أودو",
-    thumbnail: <img src={projectGuideThumbnailPath} alt="Odoo Project Guide" className="w-full h-full object-contain" />
+    thumbnail: <img src={projectGuideThumbnailPath} alt="Odoo Project Guide" className="w-full h-full object-cover" />
   },
   {
     id: "odoo-vs-erpnext-comparison",
@@ -63,7 +63,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "7 دقائق قراءة",
     category: "ERP Comparison",
     categoryAr: "مقارنة تخطيط موارد المؤسسات",
-    thumbnail: <img src={erpnextComparisonImagePath} alt="Odoo vs ERPNext Comparison" className="w-full h-full object-contain" />
+    thumbnail: <img src={erpnextComparisonImagePath} alt="Odoo vs ERPNext Comparison" className="w-full h-full object-cover" />
   },
   {
     id: "erp-implementation-approaches",
