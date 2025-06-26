@@ -36,6 +36,7 @@ import ImplementationCostsBlogThumbnail from "@/assets/svg/ImplementationCostsBl
 import ImplementationApproachesBlogThumbnail from "@/assets/svg/ImplementationApproachesBlogThumbnail";
 import OdooVsErpnextBlogThumbnail from "@/assets/svg/OdooVsErpnextBlogThumbnail";
 import projectGuideThumbnailPath from "@assets/Odoo Project Example  A Step-by-Step Guide with Odoo 17_1750833424106.png";
+import erpnextComparisonImagePath from "@assets/Odoo vs ERPNext Which ERP Solution is Right for Your Business blog_1750936315423.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
@@ -62,7 +63,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "7 دقائق قراءة",
     category: "ERP Comparison",
     categoryAr: "مقارنة تخطيط موارد المؤسسات",
-    thumbnail: <OdooVsErpnextBlogThumbnail />
+    thumbnail: <img src={erpnextComparisonImagePath} alt="Odoo vs ERPNext Comparison" className="w-full h-full object-contain" />
   },
   {
     id: "erp-implementation-approaches",
