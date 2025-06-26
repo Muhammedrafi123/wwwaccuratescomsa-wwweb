@@ -8,6 +8,9 @@ import { useEffect, lazy, Suspense } from "react";
 import { initGA } from "./lib/analytics";
 import { useAnalytics } from "./hooks/use-analytics";
 import { useSEO } from "./hooks/useSEO";
+import { initPerformanceOptimizations } from "./utils/preload";
+import { usePerformance, useResourceOptimization } from "./hooks/usePerformance";
+import { logBundleSize, monitorLargestChunks } from "./utils/bundleAnalyzer";
 
 // Core pages loaded immediately
 import Home from "@/pages/Home";
@@ -99,6 +102,10 @@ function Router() {
   
   // Update SEO meta tags for current page
   useSEO();
+  
+  // Track performance metrics
+  usePerformance();
+  useResourceOptimization();
   
   return (
     <div className="flex flex-col min-h-screen">
@@ -249,13 +256,24 @@ function Router() {
 }
 
 function App() {
-  // Initialize Google Analytics when app loads
+  // Initialize Google Analytics and performance optimizations when app loads
   useEffect(() => {
+    // Initialize performance optimizations first
+    initPerformanceOptimizations();
+    
     // Verify required environment variable is present
     if (!import.meta.env.VITE_GA_MEASUREMENT_ID) {
       console.warn('Missing required Google Analytics key: VITE_GA_MEASUREMENT_ID');
     } else {
       initGA();
+    }
+
+    // Monitor bundle size in development
+    if (import.meta.env.DEV) {
+      setTimeout(() => {
+        logBundleSize();
+        monitorLargestChunks();
+      }, 2000);
     }
   }, []);
 
