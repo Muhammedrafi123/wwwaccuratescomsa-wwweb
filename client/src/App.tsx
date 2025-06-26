@@ -11,6 +11,7 @@ import { useSEO } from "./hooks/useSEO";
 import { initPerformanceOptimizations } from "./utils/preload";
 import { usePerformance, useResourceOptimization } from "./hooks/usePerformance";
 import { logBundleSize, monitorLargestChunks } from "./utils/bundleAnalyzer";
+import { initAllPerformanceOptimizations } from "./utils/performanceOptimizations";
 
 // Core pages loaded immediately
 import Home from "@/pages/Home";
@@ -85,6 +86,7 @@ import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import ScrollToTop from "@/components/ScrollToTop";
+import { CriticalCSS } from "@/components/shared/CriticalCSS";
 
 // Loading fallback component
 const PageLoader = () => (
@@ -282,6 +284,7 @@ function App() {
       <AuthProvider>
         <LanguageProvider>
           <TooltipProvider>
+            <CriticalCSS />
             <Toaster />
             <Router />
           </TooltipProvider>

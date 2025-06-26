@@ -38,8 +38,10 @@ export default function Hero() {
             </div>
           </div>
           <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'md:order-1' : ''}`}>
-            <div className="w-full max-w-xl h-96 rounded-xl shadow-lg bg-gradient-to-br from-gray-50 to-gray-100">
-              <OdooLoadingAnimation />
+            <div className="w-full max-w-xl h-96 rounded-xl shadow-lg bg-gradient-to-br from-gray-50 to-gray-100" style={{ minHeight: '384px' }}>
+              <div className="w-full h-full flex items-center justify-center">
+                <div className="text-6xl font-bold text-primary/20">Odoo</div>
+              </div>
             </div>
           </div>
         </div>
