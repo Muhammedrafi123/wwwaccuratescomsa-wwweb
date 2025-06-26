@@ -12,6 +12,7 @@ import { initPerformanceOptimizations } from "./utils/preload";
 import { usePerformance, useResourceOptimization } from "./hooks/usePerformance";
 import { logBundleSize, monitorLargestChunks } from "./utils/bundleAnalyzer";
 import { initAllPerformanceOptimizations } from "./utils/performanceOptimizations";
+import { initImageOptimizations } from "./utils/imageOptimization";
 
 // Core pages loaded immediately
 import Home from "@/pages/Home";
@@ -260,8 +261,10 @@ function Router() {
 function App() {
   // Initialize Google Analytics and performance optimizations when app loads
   useEffect(() => {
-    // Initialize performance optimizations first
+    // Initialize comprehensive performance optimizations
     initPerformanceOptimizations();
+    initAllPerformanceOptimizations();
+    initImageOptimizations();
     
     // Verify required environment variable is present
     if (!import.meta.env.VITE_GA_MEASUREMENT_ID) {
