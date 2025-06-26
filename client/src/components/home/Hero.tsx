@@ -42,13 +42,11 @@ export default function Hero() {
               <img 
                 src="/attached_assets/odoo home_1750966147491.png"
                 alt="Odoo ERP System Overview - Comprehensive business management platform with integrated modules"
-                className="w-full h-full object-contain p-8"
+                className="w-full h-full object-cover"
                 loading="eager"
                 decoding="async"
                 style={{ 
-                  aspectRatio: '16/9',
-                  maxHeight: '100%',
-                  width: 'auto'
+                  objectPosition: 'center'
                 }}
               />
             </div>

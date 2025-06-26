@@ -1,0 +1,240 @@
+import React, { useState, useEffect, useRef } from 'react';
+
+// --- Helper Components ---
+
+// Message Box Component for notifications
+const MessageBox = ({ message, onClose }) => {
+    if (!message) return null;
+
+    return (
+        <div className="fixed bottom-5 left-1/2 -translate-x-1/2 bg-indigo-900 text-white py-3 px-6 rounded-lg shadow-2xl flex items-center animate-fade-in-out z-50">
+            <span className="text-lg" dangerouslySetInnerHTML={{ __html: message }}></span>
+            <button onClick={onClose} className="ml-4 text-2xl font-light hover:text-indigo-200 transition-colors">&times;</button>
+        </div>
+    );
+};
+
+
+// Checkbox component with a corrected, more intuitive layout
+const Checkbox = ({ id, label, checked, onChange, price, icon }) => (
+  <label htmlFor={id} className="flex items-center p-4 bg-white border border-gray-200 rounded-lg shadow-sm hover:border-indigo-500 cursor-pointer transition-all duration-200 ease-in-out">
+    {/* The checkbox input is now at the beginning for a more standard layout */}
+    <input
+      type="checkbox"
+      id={id}
+      checked={checked}
+      onChange={onChange}
+      className="h-5 w-5 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"
+    />
+    {/* Icon for the module */}
+    {icon && <div className="ml-4 text-indigo-600">{icon}</div>}
+    
+    <span className="ml-3 text-lg font-medium text-gray-800">{label}</span>
+    
+    {/* Price (if provided) is now pushed to the far right */}
+    {price && <span className="ml-auto text-lg font-semibold text-gray-600">{price}</span>}
+  </label>
+);
+
+// Radio button component for HR tiers
+const RadioButton = ({ id, name, label, value, checked, onChange, price }) => (
+  <label htmlFor={id} className={`flex items-center p-4 border rounded-lg shadow-sm cursor-pointer transition-all duration-200 ease-in-out ${checked ? 'bg-indigo-50 border-indigo-500 ring-2 ring-indigo-500' : 'bg-white border-gray-200 hover:border-indigo-400'}`}>
+    <input type="radio" id={id} name={name} value={value} checked={checked} onChange={onChange} className="h-5 w-5 text-indigo-600 border-gray-300 focus:ring-indigo-500" />
+    <div className="ml-4">
+        <span className="text-lg font-medium text-gray-800">{label}</span>
+        <span className="block text-sm text-gray-500">{price}</span>
+    </div>
+  </label>
+);
+
+// Section component for consistent styling
+const Section = ({ title, description, children }) => (
+  <div className="bg-gray-50/50 rounded-xl shadow-md p-6 md:p-8 mb-8">
+    <h2 className="text-2xl md:text-3xl font-bold text-gray-900 tracking-tight">{title}</h2>
+    {description && <p className="mt-2 text-md text-gray-600">{description}</p>}
+    <div className="mt-6">
+      {children}
+    </div>
+  </div>
+);
+
+
+// Main App Component
+export default function App() {
+  // --- State Management ---
+  const [coreModules, setCoreModules] = useState({ sales: false, purchase: false, inventory: false, accounting: false });
+  const [hrModuleSelected, setHrModuleSelected] = useState(false);
+  const [employeeTier, setEmployeeTier] = useState('');
+  const [coreModulesCost, setCoreModulesCost] = useState(0);
+  const [hrModuleCost, setHrModuleCost] = useState(0);
+  const [totalCost, setTotalCost] = useState(0);
+  const [message, setMessage] = useState('');
+  const messageTimeoutRef = useRef(null);
+
+  // --- Data and Constants ---
+  const coreModulePrices = [7000, 6000, 5000, 4000]; // Pricing logic: 7k+6k+5k+4k
+  const coreModuleDetails = [
+    { id: 'sales', label: 'Sales', icon: <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" /></svg> },
+    { id: 'purchase', label: 'Purchase', icon: <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A2 2 0 013 12V7a4 4 0 014-4z" /></svg> },
+    { id: 'inventory', label: 'Inventory', icon: <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" /></svg> },
+    { id: 'accounting', label: 'Accounting', icon: <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg> },
+  ];
+  const hrTiers = [
+      { id: 'tier1', label: 'Up to 30 Employees', value: '15000', price: 15000 },
+      { id: 'tier2', label: '31 - 50 Employees', value: '18000', price: 18000 },
+      { id: 'tier3', label: 'More than 50 Employees', value: '20000', price: 20000 },
+  ];
+  
+  const prevSelectedCount = useRef(0);
+
+  // --- Helper function for formatting currency ---
+  const formatCurrency = (amount) => new Intl.NumberFormat('en-SA', { style: 'currency', currency: 'SAR', minimumFractionDigits: 0, maximumFractionDigits: 0 }).format(amount);
+
+  // --- Logic and Calculations using Hooks ---
+  useEffect(() => {
+    const selectedModules = Object.values(coreModules).filter(Boolean);
+    const selectedCount = selectedModules.length;
+    
+    const cost = coreModulePrices.slice(0, selectedCount).reduce((acc, price) => acc + price, 0);
+    setCoreModulesCost(cost);
+
+    // --- Discount Message Logic ---
+    if (selectedCount > prevSelectedCount.current) {
+        let messageText = '';
+        const nextPrice = coreModulePrices[selectedCount]; // Price for the *next* module
+        const originalPrice = coreModulePrices[0]; // The starting price
+        
+        if (selectedCount === 1) {
+            messageText = `Great start! Add the next module for just <strong>${formatCurrency(nextPrice)}</strong>.`;
+        } else if (selectedCount < 4) {
+             const discount = originalPrice - nextPrice;
+             messageText = `Nice! Add another for <strong>${formatCurrency(nextPrice)}</strong> (a ${formatCurrency(discount)} discount!).`;
+        } else if (selectedCount === 4) {
+            const totalSavings = (originalPrice * 4) - cost;
+            messageText = `🎉 Package complete! You've saved a total of <strong>${formatCurrency(totalSavings)}</strong>!`;
+        }
+        
+        setMessage(messageText);
+
+        if (messageTimeoutRef.current) clearTimeout(messageTimeoutRef.current);
+        messageTimeoutRef.current = setTimeout(() => setMessage(''), 4000); // Hide after 4 seconds
+    }
+    
+    prevSelectedCount.current = selectedCount;
+
+  }, [coreModules]);
+
+  useEffect(() => {
+    if (hrModuleSelected && employeeTier) {
+      setHrModuleCost(parseInt(employeeTier, 10));
+    } else {
+      setHrModuleCost(0);
+      if(!hrModuleSelected) setEmployeeTier('');
+    }
+  }, [hrModuleSelected, employeeTier]);
+
+  useEffect(() => {
+    setTotalCost(coreModulesCost + hrModuleCost);
+  }, [coreModulesCost, hrModuleCost]);
+
+  // --- Event Handlers ---
+  const handleCoreModuleChange = (event) => {
+    const { id, checked } = event.target;
+    setCoreModules(prev => ({ ...prev, [id]: checked }));
+  };
+  
+  const handleEmployeeTierChange = (event) => setEmployeeTier(event.target.value);
+
+  const closeMessage = () => {
+    if (messageTimeoutRef.current) clearTimeout(messageTimeoutRef.current);
+    setMessage('');
+  };
+
+  return (
+    <div className="bg-gray-100 min-h-screen font-sans">
+      <style>{`
+        @keyframes fade-in-out {
+          0% { opacity: 0; transform: translate(-50%, 20px); }
+          10% { opacity: 1; transform: translate(-50%, 0); }
+          90% { opacity: 1; transform: translate(-50%, 0); }
+          100% { opacity: 0; transform: translate(-50%, 20px); }
+        }
+        .animate-fade-in-out {
+          animation: fade-in-out 4s ease-in-out forwards;
+        }
+      `}</style>
+
+      <div className="container mx-auto p-4 sm:p-6 lg:p-8">
+        <MessageBox message={message} onClose={closeMessage} />
+        
+        <header className="text-center mb-10">
+          <h1 className="text-4xl md:text-5xl font-extrabold text-indigo-900 tracking-tight">Odoo Implementation Pricing</h1>
+          <p className="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Get an instant estimate for your business needs. The final price may vary based on specific customization requirements.</p>
+        </header>
+
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+          <div className="lg:col-span-2 space-y-8">
+            <Section 
+              title="1. Core Business Modules"
+              description="Build your perfect package. The first module is SAR 7,000, with each additional module offered at a decreasing rate for a total of SAR 22,000 for all four."
+            >
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {coreModuleDetails.map(module => (
+                  <Checkbox key={module.id} id={module.id} label={module.label} checked={coreModules[module.id]} onChange={handleCoreModuleChange} icon={module.icon} />
+                ))}
+              </div>
+            </Section>
+
+            <Section 
+                title="2. Human Resources (HR) Module"
+                description="Our HR module is priced based on the number of employees in your organization."
+            >
+                {/* Corrected Checkbox component for HR module with icon */}
+                <Checkbox 
+                    id="hr-module" 
+                    label="Add HR Module" 
+                    checked={hrModuleSelected} 
+                    onChange={(e) => setHrModuleSelected(e.target.checked)}
+                    icon={<svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.653-.122-1.28-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.653.122-1.28.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>}
+                />
+                {hrModuleSelected && (
+                    <div className="mt-6 pl-6 border-l-2 border-indigo-200">
+                        <h3 className="text-lg font-semibold text-gray-700 mb-4">Please select your company size:</h3>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                            {hrTiers.map(tier => (
+                                <RadioButton key={tier.id} id={tier.id} name="employeeTier" label={tier.label} value={tier.value} checked={employeeTier === tier.value} onChange={handleEmployeeTierChange} price={formatCurrency(tier.price)} />
+                            ))}
+                        </div>
+                    </div>
+                )}
+            </Section>
+            
+             <Section 
+                title="Complimentary Modules"
+                description="These essential modules are included with every implementation at no additional cost."
+             >
+                <div className="flex flex-wrap gap-4">
+                    <div className="flex items-center p-3 bg-green-100 text-green-800 rounded-lg"><svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" /></svg><span className="font-medium">Discuss</span></div>
+                    <div className="flex items-center p-3 bg-blue-100 text-blue-800 rounded-lg"><svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg><span className="font-medium">Documents</span></div>
+                </div>
+            </Section>
+          </div>
+
+          <div className="lg:sticky lg:top-8">
+            <div className="bg-white rounded-xl shadow-lg p-6 md:p-8">
+              <h3 className="text-2xl font-bold text-gray-900 border-b pb-4">Your Estimated Price</h3>
+              <div className="space-y-4 my-6">
+                <div className="flex justify-between items-center"><span className="text-gray-600">Core Business Modules</span><span className="font-semibold text-lg text-gray-900">{formatCurrency(coreModulesCost)}</span></div>
+                <div className="flex justify-between items-center"><span className="text-gray-600">HR Module</span><span className="font-semibold text-lg text-gray-900">{formatCurrency(hrModuleCost)}</span></div>
+              </div>
+              <div className="border-t pt-4 mt-4">
+                <div className="flex justify-between items-center"><span className="text-xl font-bold text-gray-900">Total Estimate</span><span className="text-2xl font-extrabold text-indigo-600">{formatCurrency(totalCost)}</span></div>
+              </div>
+              <button className="w-full mt-8 bg-indigo-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-indigo-700 transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 shadow-md">Contact Us for a Detailed Quote</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
