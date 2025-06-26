@@ -44,6 +44,7 @@ const OdooMigration = lazy(() => import("@/pages/OdooMigration"));
 const OdooTrainingSupport = lazy(() => import("@/pages/OdooTrainingSupport"));
 const OdooTraining = lazy(() => import("@/pages/OdooTraining"));
 const OdooTrainingService = lazy(() => import("@/pages/OdooTrainingService"));
+const OdooImplementationPricing = lazy(() => import("@/pages/OdooImplementationPricing"));
 const Resources = lazy(() => import("@/pages/Resources"));
 const Downloads = lazy(() => import("@/pages/Downloads"));
 
@@ -128,6 +129,7 @@ function Router() {
           <Route path="/services/odoo-migration" component={OdooMigration} />
           <Route path="/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/services/odoo-training" component={OdooTrainingService} />
+          <Route path="/services/odoo-implementation-pricing" component={OdooImplementationPricing} />
           <Route path="/resources" component={Resources} />
           <Route path="/resources/training-materials" component={OdooTraining} />
           <Route path="/resources/downloads" component={Downloads} />
@@ -196,6 +198,7 @@ function Router() {
           <Route path="/ar/services/odoo-migration" component={OdooMigration} />
           <Route path="/ar/services/odoo-training-support" component={OdooTrainingSupport} />
           <Route path="/ar/services/odoo-training" component={OdooTrainingService} />
+          <Route path="/ar/services/odoo-implementation-pricing" component={OdooImplementationPricing} />
           <Route path="/ar/resources" component={Resources} />
           <Route path="/ar/resources/training-materials" component={OdooTraining} />
           <Route path="/ar/resources/downloads" component={Downloads} />
