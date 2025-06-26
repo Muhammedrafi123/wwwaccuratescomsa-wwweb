@@ -9,6 +9,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import { LazyImage } from "@/components/shared/LazyImage";
 import accurateLogo from "@/assets/images/accurate-logo.png";
 import LanguageSwitcher from "@/components/shared/LanguageSwitcher";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -45,7 +46,11 @@ export default function Header() {
         <div className="flex justify-between items-center gap-4">
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
-              <img src={accurateLogo} alt="Accurate Logo" className="h-24 w-auto -my-3" />
+              <LazyImage 
+                src={accurateLogo} 
+                alt="Accurate Management System - Certified Odoo Silver Partner" 
+                className="h-24 w-auto -my-3"
+              />
             </Link>
             <div className="hidden lg:flex ml-6 bg-gradient-to-r from-[#714B67] to-[#714B67]/90 text-white text-xs font-bold px-4 py-2 rounded-full items-center shadow-md">
               <span className="mr-1">Certified Odoo Silver Partner in Saudi Arabia</span>

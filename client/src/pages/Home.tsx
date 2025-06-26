@@ -1,12 +1,22 @@
+import { lazy, Suspense } from "react";
 import Hero from "@/components/home/Hero";
-import Services from "@/components/home/Services";
-import WhyChooseUs from "@/components/home/WhyChooseUs";
-import Solutions from "@/components/home/Solutions";
-import ClientsSlider from "@/components/home/ClientsSlider";
-import Stats from "@/components/home/Stats";
-import Testimonials from "@/components/home/Testimonials";
-import CallToAction from "@/components/home/CallToAction";
 import { SEO } from "@/components/shared/SEO";
+
+// Lazy load components that are below the fold
+const Services = lazy(() => import("@/components/home/Services"));
+const WhyChooseUs = lazy(() => import("@/components/home/WhyChooseUs"));
+const Solutions = lazy(() => import("@/components/home/Solutions"));
+const ClientsSlider = lazy(() => import("@/components/home/ClientsSlider"));
+const Stats = lazy(() => import("@/components/home/Stats"));
+const Testimonials = lazy(() => import("@/components/home/Testimonials"));
+const CallToAction = lazy(() => import("@/components/home/CallToAction"));
+
+// Loading skeleton component
+const SectionSkeleton = ({ height = "h-64" }: { height?: string }) => (
+  <div className={`animate-pulse bg-gray-100 rounded-lg ${height} w-full flex items-center justify-center`}>
+    <div className="w-8 h-8 border-4 border-primary border-t-transparent rounded-full animate-spin"></div>
+  </div>
+);
 
 export default function Home() {
   // Comprehensive schema markup for Accurate Management Systems
@@ -133,13 +143,27 @@ export default function Home() {
       />
       <main>
         <Hero />
-        <Services />
-        <WhyChooseUs />
-        <Solutions />
-        <ClientsSlider />
-        <Stats />
-        <Testimonials />
-        <CallToAction />
+        <Suspense fallback={<SectionSkeleton height="h-80" />}>
+          <Services />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton height="h-96" />}>
+          <WhyChooseUs />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton height="h-80" />}>
+          <Solutions />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton height="h-64" />}>
+          <ClientsSlider />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton height="h-72" />}>
+          <Stats />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton height="h-96" />}>
+          <Testimonials />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton height="h-64" />}>
+          <CallToAction />
+        </Suspense>
       </main>
     </>
   );
