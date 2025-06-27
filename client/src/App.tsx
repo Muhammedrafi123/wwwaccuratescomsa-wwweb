@@ -13,6 +13,7 @@ import { usePerformance, useResourceOptimization } from "./hooks/usePerformance"
 import { logBundleSize, monitorLargestChunks } from "./utils/bundleAnalyzer";
 import { initAllPerformanceOptimizations } from "./utils/performanceOptimizations";
 import { initImageOptimizations } from "./utils/imageOptimization";
+import { initImageCompression } from "./utils/imageCompression";
 
 // Core pages loaded immediately
 import Home from "@/pages/Home";
@@ -268,6 +269,7 @@ function App() {
     initPerformanceOptimizations();
     initAllPerformanceOptimizations();
     initImageOptimizations();
+    initImageCompression();
     
     // Verify required environment variable is present
     if (!import.meta.env.VITE_GA_MEASUREMENT_ID) {
