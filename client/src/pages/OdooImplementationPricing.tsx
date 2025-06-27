@@ -293,7 +293,7 @@ export default function OdooImplementationPricing() {
       </section>
 
       {/* Main Content Section */}
-      <section className="bg-gray-50 py-16">
+      <section className="bg-gray-50 py-16 min-h-screen">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Section Title */}
           <div className="text-center mb-16">
@@ -374,7 +374,7 @@ export default function OdooImplementationPricing() {
             </div>
 
             {/* Price Summary Sidebar */}
-            <div className="lg:sticky lg:top-8">
+            <div className="lg:sticky lg:top-24 lg:self-start">
               <div className="bg-white rounded-xl shadow-lg p-6 md:p-8">
                 <h3 className="text-2xl font-bold text-gray-900 border-b pb-4">
                   {language === 'ar' ? 'التقدير المبدئي' : 'Your Estimated Price'}
