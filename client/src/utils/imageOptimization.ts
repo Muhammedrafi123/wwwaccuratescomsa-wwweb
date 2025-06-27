@@ -124,20 +124,117 @@ export function getOptimalImageSize(baseWidth: number, baseHeight: number): { wi
   };
 }
 
+// Convert large images to base64 data URLs with compression
+export function compressImage(file: File, maxWidth: number = 800, quality: number = 0.8): Promise<string> {
+  return new Promise((resolve) => {
+    const canvas = document.createElement('canvas');
+    const ctx = canvas.getContext('2d')!;
+    const img = new Image();
+    
+    img.onload = () => {
+      // Calculate new dimensions
+      const { width, height } = img;
+      const ratio = Math.min(maxWidth / width, maxWidth / height);
+      const newWidth = width * ratio;
+      const newHeight = height * ratio;
+      
+      canvas.width = newWidth;
+      canvas.height = newHeight;
+      
+      // Draw compressed image
+      ctx.drawImage(img, 0, 0, newWidth, newHeight);
+      
+      // Convert to compressed format
+      const compressedDataUrl = canvas.toDataURL('image/webp', quality);
+      resolve(compressedDataUrl);
+    };
+    
+    img.src = URL.createObjectURL(file);
+  });
+}
+
+// Smart image loading with format detection
+export function createOptimizedImageElement(src: string, alt: string, className?: string): HTMLPictureElement {
+  const picture = document.createElement('picture');
+  
+  // Try WebP first
+  const webpSource = document.createElement('source');
+  webpSource.type = 'image/webp';
+  webpSource.srcset = src.replace(/\.(jpg|jpeg|png)$/i, '.webp');
+  
+  // Fallback to original
+  const img = document.createElement('img');
+  img.src = src;
+  img.alt = alt;
+  img.loading = 'lazy';
+  img.decoding = 'async';
+  if (className) img.className = className;
+  
+  picture.appendChild(webpSource);
+  picture.appendChild(img);
+  
+  return picture;
+}
+
+// Reduce file size of large images on the client side
+export function optimizeLargeImages(): void {
+  const images = document.querySelectorAll('img[src*="accurate-logo"], img[src*="odoo%20home"], img[src*="1750966"]');
+  
+  images.forEach(async (imgElement) => {
+    const img = imgElement as HTMLImageElement;
+    const originalSrc = img.src;
+    
+    try {
+      // Create a canvas to compress the image
+      const canvas = document.createElement('canvas');
+      const ctx = canvas.getContext('2d')!;
+      
+      const tempImg = new Image();
+      tempImg.crossOrigin = 'anonymous';
+      
+      tempImg.onload = () => {
+        // Reduce size for large images
+        const maxWidth = 400;
+        const { width, height } = tempImg;
+        const ratio = Math.min(maxWidth / width, maxWidth / height);
+        
+        canvas.width = width * ratio;
+        canvas.height = height * ratio;
+        
+        ctx.drawImage(tempImg, 0, 0, canvas.width, canvas.height);
+        
+        // Convert to WebP with compression
+        const compressedDataUrl = canvas.toDataURL('image/webp', 0.7);
+        
+        // Replace the original image
+        img.src = compressedDataUrl;
+        img.style.transition = 'opacity 0.3s ease';
+        img.style.opacity = '1';
+      };
+      
+      tempImg.src = originalSrc;
+    } catch (error) {
+      console.log('Image optimization skipped for:', originalSrc);
+    }
+  });
+}
+
 // Initialize all image optimizations
 export function initImageOptimizations(): void {
-  // Preload critical images (logo, hero images)
-  const criticalImages = [
-    '/assets/accurate-logo.png'
-  ];
+  // Don't preload heavy images, let them load on demand
+  const criticalImages: string[] = [];
   
   preloadCriticalImages(criticalImages);
   
   // Optimize existing images on page load
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', optimizeClientLogos);
+    document.addEventListener('DOMContentLoaded', () => {
+      optimizeClientLogos();
+      optimizeLargeImages();
+    });
   } else {
     optimizeClientLogos();
+    optimizeLargeImages();
   }
   
   // Set up image optimization for dynamically loaded content
@@ -148,7 +245,10 @@ export function initImageOptimizations(): void {
           const element = node as Element;
           const images = element.querySelectorAll('img');
           if (images.length > 0) {
-            setTimeout(optimizeClientLogos, 100);
+            setTimeout(() => {
+              optimizeClientLogos();
+              optimizeLargeImages();
+            }, 100);
           }
         }
       });
