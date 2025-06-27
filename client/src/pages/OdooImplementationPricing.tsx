@@ -266,6 +266,16 @@ export default function OdooImplementationPricing() {
         .animate-fade-in-out {
           animation: fade-in-out 4s ease-in-out forwards;
         }
+        .pricing-sidebar {
+          max-height: calc(100vh - 8rem);
+          overflow-y: auto;
+        }
+        @media (min-width: 1024px) {
+          .pricing-sidebar {
+            position: sticky;
+            top: 6rem;
+          }
+        }
       `}</style>
 
       <MessageBox message={message} onClose={closeMessage} />
@@ -309,7 +319,7 @@ export default function OdooImplementationPricing() {
           </div>
 
           {/* Pricing Calculator */}
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start pb-16">
             <div className="lg:col-span-2 space-y-8">
               <Section 
                 title={language === 'ar' ? '1. وحدات الأعمال الأساسية' : '1. Core Business Modules'}
@@ -374,7 +384,7 @@ export default function OdooImplementationPricing() {
             </div>
 
             {/* Price Summary Sidebar */}
-            <div className="lg:sticky lg:top-24 lg:self-start">
+            <div className="pricing-sidebar">
               <div className="bg-white rounded-xl shadow-lg p-6 md:p-8">
                 <h3 className="text-2xl font-bold text-gray-900 border-b pb-4">
                   {language === 'ar' ? 'التقدير المبدئي' : 'Your Estimated Price'}
