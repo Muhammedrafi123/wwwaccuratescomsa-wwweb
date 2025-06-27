@@ -295,7 +295,7 @@ export default function OdooImplementationPricing() {
             <p className="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed">
               {language === 'ar' 
                 ? 'حلول أودو مخصصة مصممة خصيصاً لاحتياجات عملك، مما يبسط العمليات ويزيد من الكفاءة.'
-                : 'Tailored Odoo solutions designed specifically for your business needs, streamlining operations and maximizing efficiency.'
+                : 'Odoo solutions designed specifically for your business needs, streamlining operations and maximizing efficiency.'
               }
             </p>
           </div>
@@ -433,17 +433,10 @@ export default function OdooImplementationPricing() {
           <div className="text-center max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
               {language === 'ar' 
-                ? 'تبحث عن تبسيط عمليات عملك بنظام ERP قوي؟'
-                : 'Looking to streamline your business operations with a robust ERP system?'
+                ? 'تريد معرفة المزيد عن التخصيص؟'
+                : 'Want to know more about customization?'
               }
             </h2>
-            
-            <p className="text-xl text-white/90 mb-8 leading-relaxed max-w-3xl mx-auto">
-              {language === 'ar'
-                ? 'اتصل بنا اليوم لمناقشة كيف يمكن لخدمات تنفيذ أودو لدينا أن تحول عملك. فريق الخبراء لدينا جاهز لإرشادك خلال العملية ومساعدتك في تحقيق أهداف عملك.'
-                : 'Contact us today to discuss how our Odoo implementation services can transform your business. Our team of experts is ready to guide you through the process and help you achieve your business goals.'
-              }
-            </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
               <Button 
@@ -451,7 +444,7 @@ export default function OdooImplementationPricing() {
                 className="bg-white text-primary hover:bg-white/90 font-semibold px-8 py-3 text-lg"
               >
                 <Link href="/contact">
-                  {language === 'ar' ? 'ابدأ الآن' : 'Get Started'}
+                  {language === 'ar' ? 'اتصل بنا' : 'Contact Us'}
                 </Link>
               </Button>
               
