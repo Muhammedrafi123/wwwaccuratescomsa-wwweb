@@ -3,6 +3,12 @@ import { Link } from "wouter";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 
+// Import Odoo icons
+import salesIcon from "@assets/image_1751019027929.png";
+import inventoryIcon from "@assets/image_1751019050902.png";
+import accountingIcon from "@assets/image_1751019060682.png";
+import purchaseIcon from "@assets/image_1751019076332.png";
+
 // Helper Components
 const MessageBox = ({ message, onClose }: { message: string; onClose: () => void }) => {
   if (!message) return null;
@@ -120,38 +126,22 @@ export default function OdooImplementationPricing() {
     { 
       id: 'sales', 
       label: language === 'ar' ? 'المبيعات' : 'Sales', 
-      icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
-        </svg>
-      )
+      icon: <img src={salesIcon} alt="Sales" className="h-8 w-8" />
     },
     { 
       id: 'purchase', 
       label: language === 'ar' ? 'المشتريات' : 'Purchase', 
-      icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A2 2 0 013 12V7a4 4 0 014-4z" />
-        </svg>
-      )
+      icon: <img src={purchaseIcon} alt="Purchase" className="h-8 w-8" />
     },
     { 
       id: 'inventory', 
       label: language === 'ar' ? 'المخزون' : 'Inventory', 
-      icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
-        </svg>
-      )
+      icon: <img src={inventoryIcon} alt="Inventory" className="h-8 w-8" />
     },
     { 
       id: 'accounting', 
       label: language === 'ar' ? 'المحاسبة' : 'Accounting', 
-      icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
-        </svg>
-      )
+      icon: <img src={accountingIcon} alt="Accounting" className="h-8 w-8" />
     },
   ];
 
@@ -272,45 +262,21 @@ export default function OdooImplementationPricing() {
       {/* Hero Section with Teal Gradient */}
       <section className="relative bg-gradient-to-br from-primary to-primary/80 text-white py-16 md:py-24">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <div className="inline-block bg-white/20 text-white text-sm font-medium px-4 py-2 rounded-full mb-6">
-                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
-              </div>
-              
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-                {language === 'ar' ? 'أسعار تنفيذ أودو' : 'Odoo Implementation Pricing'}
-              </h1>
-              
-              <p className="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed">
-                {language === 'ar' 
-                  ? 'حلول أودو مخصصة مصممة خصيصاً لاحتياجات عملك، مما يبسط العمليات ويزيد من الكفاءة.'
-                  : 'Tailored Odoo solutions designed specifically for your business needs, streamlining operations and maximizing efficiency.'
-                }
-              </p>
+          <div className="text-center max-w-4xl mx-auto">
+            <div className="inline-block bg-white/20 text-white text-sm font-medium px-4 py-2 rounded-full mb-6">
+              {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
             </div>
             
-            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
-              <h3 className="text-2xl font-bold mb-6 text-white">
-                {language === 'ar' ? 'تخصيص ERP حسب احتياجات عملك' : 'Tailoring ERP to Your Business Needs'}
-              </h3>
-              
-              <p className="text-white/90 mb-8 leading-relaxed">
-                {language === 'ar' 
-                  ? 'يتضمن تخصيص أودو تعديل وتوسيع الميزات القياسية لنظام أودو ERP لتلبية متطلبات عملك الفريدة. فريق الخبراء لدينا ينشئ سير عمل وعمليات ووحدات مخصصة تلبي الاحتياجات المحددة لمجال صناعتك.'
-                  : 'Odoo Customization involves modifying and extending the standard features of the Odoo ERP system to meet your business unique requirements. Our expert team creates custom workflows, processes, and modules that satisfy the specific needs of your industry domain.'
-                }
-              </p>
-              
-              <Button 
-                asChild 
-                className="bg-white text-primary hover:bg-white/90 font-semibold px-8 py-3 rounded-full"
-              >
-                <Link href="/contact">
-                  {language === 'ar' ? 'طلب عرض سعر' : 'Request a Quote'}
-                </Link>
-              </Button>
-            </div>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+              {language === 'ar' ? 'أسعار تنفيذ أودو' : 'Odoo Implementation Pricing'}
+            </h1>
+            
+            <p className="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed">
+              {language === 'ar' 
+                ? 'حلول أودو مخصصة مصممة خصيصاً لاحتياجات عملك، مما يبسط العمليات ويزيد من الكفاءة.'
+                : 'Tailored Odoo solutions designed specifically for your business needs, streamlining operations and maximizing efficiency.'
+              }
+            </p>
           </div>
         </div>
       </section>
@@ -430,6 +396,78 @@ export default function OdooImplementationPricing() {
                     {language === 'ar' ? 'اتصل بنا للحصول على عرض سعر مفصل' : 'Contact Us for a Detailed Quote'}
                   </Link>
                 </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="bg-gradient-to-br from-primary to-primary/80 text-white py-16">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-4xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">
+              {language === 'ar' 
+                ? 'تبحث عن تبسيط عمليات عملك بنظام ERP قوي؟'
+                : 'Looking to streamline your business operations with a robust ERP system?'
+              }
+            </h2>
+            
+            <p className="text-xl text-white/90 mb-8 leading-relaxed max-w-3xl mx-auto">
+              {language === 'ar'
+                ? 'اتصل بنا اليوم لمناقشة كيف يمكن لخدمات تنفيذ أودو لدينا أن تحول عملك. فريق الخبراء لدينا جاهز لإرشادك خلال العملية ومساعدتك في تحقيق أهداف عملك.'
+                : 'Contact us today to discuss how our Odoo implementation services can transform your business. Our team of experts is ready to guide you through the process and help you achieve your business goals.'
+              }
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+              <Button 
+                asChild 
+                className="bg-white text-primary hover:bg-white/90 font-semibold px-8 py-3 text-lg"
+              >
+                <Link href="/contact">
+                  {language === 'ar' ? 'ابدأ الآن' : 'Get Started'}
+                </Link>
+              </Button>
+              
+              <Button 
+                asChild 
+                variant="outline" 
+                className="border-white/80 bg-white/10 text-white hover:bg-white hover:text-primary font-semibold px-8 py-3 text-lg backdrop-blur-sm"
+              >
+                <Link href="/services">
+                  {language === 'ar' ? 'استكشف الخدمات الأخرى' : 'Explore Other Services'}
+                </Link>
+              </Button>
+            </div>
+            
+            {/* Trust Indicators */}
+            <div className="flex flex-col md:flex-row items-center justify-center gap-8 text-white/90">
+              <div className="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span className="font-medium">
+                  {language === 'ar' ? 'شريك أودو معتمد' : 'Certified Odoo Partner'}
+                </span>
+              </div>
+              
+              <div className="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span className="font-medium">
+                  {language === 'ar' ? '100+ عميل راضٍ' : '100+ Happy Clients'}
+                </span>
+              </div>
+              
+              <div className="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span className="font-medium">
+                  {language === 'ar' ? 'دعم محلي في السعودية' : 'Local Saudi Arabia Support'}
+                </span>
               </div>
             </div>
           </div>
