@@ -8,6 +8,7 @@ import salesIcon from "@assets/image_1751019027929.png";
 import inventoryIcon from "@assets/image_1751019050902.png";
 import accountingIcon from "@assets/image_1751019060682.png";
 import purchaseIcon from "@assets/image_1751019076332.png";
+import hrIcon from "@assets/image_1751019303572.png";
 
 // Helper Components
 const MessageBox = ({ message, onClose }: { message: string; onClose: () => void }) => {
@@ -131,7 +132,7 @@ export default function OdooImplementationPricing() {
     { 
       id: 'purchase', 
       label: language === 'ar' ? 'المشتريات' : 'Purchase', 
-      icon: <img src={purchaseIcon} alt="Purchase" className="h-8 w-8" />
+      icon: <img src={accountingIcon} alt="Purchase" className="h-8 w-8" />
     },
     { 
       id: 'inventory', 
@@ -141,7 +142,7 @@ export default function OdooImplementationPricing() {
     { 
       id: 'accounting', 
       label: language === 'ar' ? 'المحاسبة' : 'Accounting', 
-      icon: <img src={accountingIcon} alt="Accounting" className="h-8 w-8" />
+      icon: <img src={purchaseIcon} alt="Accounting" className="h-8 w-8" />
     },
   ];
 
@@ -330,14 +331,10 @@ export default function OdooImplementationPricing() {
               >
                 <Checkbox 
                   id="hr-module" 
-                  label={language === 'ar' ? 'إضافة وحدة الموارد البشرية' : 'Add HR Module'} 
+                  label={language === 'ar' ? 'وحدة الموارد البشرية' : 'HR Module'} 
                   checked={hrModuleSelected} 
                   onChange={(e) => setHrModuleSelected(e.target.checked)}
-                  icon={
-                    <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.653-.122-1.28-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.653.122-1.28.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                    </svg>
-                  }
+                  icon={<img src={hrIcon} alt="HR Module" className="h-8 w-8" />}
                 />
                 {hrModuleSelected && (
                   <div className={`mt-6 ${language === 'ar' ? 'pr-6 border-r-2' : 'pl-6 border-l-2'} border-primary/20`}>
