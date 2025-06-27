@@ -364,6 +364,13 @@ export default function Header() {
                             Odoo Implementation
                           </Link>
                           <Link
+                            href="/pricing"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Odoo Implementation Pricing
+                          </Link>
+                          <Link
                             href="/services/odoo-migration"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
