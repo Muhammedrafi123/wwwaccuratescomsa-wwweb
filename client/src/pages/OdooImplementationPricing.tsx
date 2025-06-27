@@ -155,15 +155,21 @@ export default function OdooImplementationPricing() {
     },
     { 
       id: 'tier2', 
-      label: language === 'ar' ? '31 - 50 موظف' : '31 - 50 Employees', 
+      label: language === 'ar' ? '31 - 100 موظف' : '31 - 100 Employees', 
       value: '18000', 
       price: 18000 
     },
     { 
       id: 'tier3', 
-      label: language === 'ar' ? 'أكثر من 50 موظف' : 'More than 50 Employees', 
+      label: language === 'ar' ? '100 - 200 موظف' : '100 - 200 Employees', 
       value: '20000', 
       price: 20000 
+    },
+    { 
+      id: 'tier4', 
+      label: language === 'ar' ? 'أكثر من 200 موظف' : 'More than 200 Employees', 
+      value: 'contact', 
+      price: 0 
     },
   ];
   
@@ -219,7 +225,11 @@ export default function OdooImplementationPricing() {
 
   useEffect(() => {
     if (hrModuleSelected && employeeTier) {
-      setHrModuleCost(parseInt(employeeTier, 10));
+      if (employeeTier === 'contact') {
+        setHrModuleCost(0); // Contact us option doesn't have a fixed price
+      } else {
+        setHrModuleCost(parseInt(employeeTier, 10));
+      }
     } else {
       setHrModuleCost(0);
       if (!hrModuleSelected) setEmployeeTier('');
@@ -351,7 +361,10 @@ export default function OdooImplementationPricing() {
                           value={tier.value} 
                           checked={employeeTier === tier.value} 
                           onChange={handleEmployeeTierChange} 
-                          price={formatCurrency(tier.price)} 
+                          price={tier.value === 'contact' 
+                            ? (language === 'ar' ? 'اتصل بنا' : 'Contact Us')
+                            : formatCurrency(tier.price)
+                          } 
                         />
                       ))}
                     </div>
@@ -377,7 +390,12 @@ export default function OdooImplementationPricing() {
                     <span className="text-gray-600">
                       {language === 'ar' ? 'وحدة الموارد البشرية' : 'HR Module'}
                     </span>
-                    <span className="font-semibold text-lg text-gray-900">{formatCurrency(hrModuleCost)}</span>
+                    <span className="font-semibold text-lg text-gray-900">
+                      {employeeTier === 'contact' && hrModuleSelected
+                        ? (language === 'ar' ? 'اتصل بنا' : 'Contact Us')
+                        : formatCurrency(hrModuleCost)
+                      }
+                    </span>
                   </div>
                 </div>
                 <div className="border-t pt-4 mt-4">
