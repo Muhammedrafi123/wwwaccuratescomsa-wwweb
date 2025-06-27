@@ -55,6 +55,11 @@ export function generatePageMetaTags(urlPath: string): { title: string; descript
       description: "Complete ZATCA e-invoicing compliance solutions for Odoo ERP. Ensure your business meets Saudi Arabia's electronic invoicing requirements.",
       keywords: "ZATCA e-invoicing, electronic invoicing Saudi Arabia, Odoo ZATCA, tax compliance"
     },
+    "/services/odoo-implementation-pricing": {
+      title: "Odoo Implementation Pricing | Transparent ERP Costs in Saudi Arabia",
+      description: "Get transparent Odoo implementation pricing with our interactive calculator. Core modules from SAR 7,000 with progressive discounts. Professional ERP solutions tailored for your business.",
+      keywords: "Odoo implementation pricing, ERP costs Saudi Arabia, Odoo pricing calculator, implementation costs, Odoo modules pricing"
+    },
     "/solutions": {
       title: "Odoo ERP Solutions | Industry-Specific Business Solutions",
       description: "Discover comprehensive Odoo ERP solutions tailored for various industries including manufacturing, finance, healthcare, and retail.",
@@ -104,6 +109,86 @@ export function generatePageMetaTags(urlPath: string): { title: string; descript
       title: "Our Clients | Successful Odoo ERP Implementations",
       description: "Discover successful Odoo ERP implementations across various industries in Saudi Arabia. Read client success stories and case studies.",
       keywords: "Odoo clients, success stories, case studies, ERP implementations"
+    },
+    "/services/odoo-gap-analysis": {
+      title: "Odoo GAP Analysis | Business Process Assessment Services",
+      description: "Comprehensive GAP analysis services to identify business process improvements and Odoo customization requirements for optimal ERP implementation.",
+      keywords: "Odoo GAP analysis, business process assessment, ERP analysis, process improvement"
+    },
+    "/services/aramco-ariba-integration": {
+      title: "Aramco Ariba Integration | SAP Ariba Odoo Integration Services",
+      description: "Professional Aramco Ariba integration with Odoo ERP. Streamline procurement processes and vendor management for Saudi Aramco suppliers.",
+      keywords: "Aramco Ariba integration, SAP Ariba Odoo, procurement integration, vendor management"
+    },
+    "/solutions/fleet-management": {
+      title: "Odoo Fleet Management | Vehicle & Equipment Management Solutions",
+      description: "Comprehensive fleet management solutions with Odoo including vehicle tracking, maintenance scheduling, fuel management, and driver management.",
+      keywords: "Odoo fleet management, vehicle management, equipment tracking, maintenance scheduling"
+    },
+    "/solutions/plm-management": {
+      title: "Odoo PLM | Product Lifecycle Management Solutions",
+      description: "Complete Product Lifecycle Management solutions with Odoo PLM including product design, development tracking, and change management.",
+      keywords: "Odoo PLM, product lifecycle management, product design, development tracking"
+    },
+    "/solutions/equipment-rental": {
+      title: "Odoo Equipment Rental | Rental Business Management Solutions",
+      description: "Specialized equipment rental management solutions with Odoo including inventory tracking, rental scheduling, and maintenance management.",
+      keywords: "Odoo equipment rental, rental management, inventory tracking, rental scheduling"
+    },
+    "/blog/comprehensive-breakdown-of-odoo-erp-implementation-costs": {
+      title: "Comprehensive Breakdown of Odoo ERP Implementation Costs",
+      description: "Detailed analysis of Odoo ERP implementation costs including licensing, customization, training, and ongoing maintenance expenses in Saudi Arabia.",
+      keywords: "Odoo implementation costs, ERP pricing, implementation expenses, Odoo licensing costs"
+    },
+    "/blog/benefits-of-odoo-erp-implementation-services-in-saudi-arabia": {
+      title: "Benefits of Odoo ERP Implementation Services in Saudi Arabia",
+      description: "Discover the key benefits of implementing Odoo ERP in Saudi Arabia including operational efficiency, cost reduction, and business growth.",
+      keywords: "Odoo benefits Saudi Arabia, ERP implementation benefits, business efficiency, operational improvement"
+    },
+    "/blog/complete-guide-to-successful-odoo-erp-implementation-in-saudi-arabia": {
+      title: "Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia",
+      description: "Step-by-step guide to successful Odoo ERP implementation in Saudi Arabia covering planning, execution, and best practices for business success.",
+      keywords: "Odoo implementation guide, ERP implementation Saudi Arabia, Odoo best practices, implementation steps"
+    },
+    "/blog/zatca-e-invoicing-in-odoo": {
+      title: "ZATCA E-Invoicing in Odoo | Complete Implementation Guide",
+      description: "Complete guide to implementing ZATCA e-invoicing compliance in Odoo ERP including configuration, integration, and compliance requirements.",
+      keywords: "ZATCA e-invoicing Odoo, electronic invoicing compliance, ZATCA implementation, tax compliance Saudi Arabia"
+    },
+    "/blog/choosing-the-right-odoo-partner-in-saudi-arabia": {
+      title: "Choosing the Right Odoo Partner in Saudi Arabia",
+      description: "Essential guide to selecting the best Odoo implementation partner in Saudi Arabia including evaluation criteria and selection tips.",
+      keywords: "Odoo partner selection, ERP implementation partner, Odoo consultant Saudi Arabia, partner evaluation"
+    },
+    "/blog/odoo-implementation-services-in-saudi-arabia": {
+      title: "Odoo Implementation Services in Saudi Arabia",
+      description: "Professional Odoo implementation services in Saudi Arabia covering full project lifecycle from planning to go-live support.",
+      keywords: "Odoo implementation services, ERP implementation Saudi Arabia, Odoo project management, implementation support"
+    },
+    "/blog/6-step-odoo-implementation-process": {
+      title: "6-Step Odoo Implementation Process | Professional ERP Deployment",
+      description: "Comprehensive 6-step Odoo implementation methodology ensuring successful ERP deployment with minimal business disruption.",
+      keywords: "Odoo implementation process, ERP implementation steps, implementation methodology, project management"
+    },
+    "/blog/odoo-inventory-valuation-methods": {
+      title: "Odoo Inventory Valuation Methods | Complete Configuration Guide",
+      description: "Complete guide to Odoo inventory valuation methods including FIFO, LIFO, and average cost with configuration and reporting insights.",
+      keywords: "Odoo inventory valuation, inventory costing methods, FIFO LIFO configuration, inventory management"
+    },
+    "/blog/erp-implementation-approaches": {
+      title: "ERP Implementation Approaches | Choosing the Best Strategy",
+      description: "Comprehensive comparison of ERP implementation approaches including Big Bang, Phased, and Parallel implementations with pros and cons.",
+      keywords: "ERP implementation approaches, implementation strategies, Big Bang vs Phased, implementation planning"
+    },
+    "/blog/odoo-vs-erpnext": {
+      title: "Odoo vs ERPNext | Complete ERP Comparison Guide",
+      description: "Detailed comparison between Odoo and ERPNext ERP systems covering features, pricing, customization, and implementation considerations.",
+      keywords: "Odoo vs ERPNext, ERP comparison, business software comparison, ERP selection guide"
+    },
+    "/blog/odoo-project-example": {
+      title: "Odoo Project Example | Step-by-Step Implementation Guide",
+      description: "Real-world Odoo project implementation example with detailed steps, timeline, and best practices for successful ERP deployment.",
+      keywords: "Odoo project example, implementation case study, ERP project management, implementation timeline"
     }
   };
 
@@ -133,6 +218,11 @@ export function generatePageMetaTags(urlPath: string): { title: string; descript
       title: "اتصل بنا | احصل على استشارة أودو اليوم",
       description: "تواصل مع خبراء أودو لدينا في السعودية. اتصل بنا للحصول على استشارة وتنفيذ وخدمات دعم أنظمة تخطيط موارد المؤسسات.",
       keywords: "تواصل مع شريك أودو, استشارة ERP, اتصال السعودية"
+    },
+    "/ar/services/odoo-implementation-pricing": {
+      title: "أسعار تنفيذ أودو | تكاليف ERP الشفافة في السعودية",
+      description: "احصل على أسعار تنفيذ أودو الشفافة مع حاسبة التكلفة التفاعلية. وحدات أساسية من 7,000 ريال مع خصومات متدرجة. حلول ERP احترافية مصممة لعملك.",
+      keywords: "أسعار تنفيذ أودو, تكاليف ERP السعودية, حاسبة أسعار أودو, تكاليف التنفيذ, أسعار وحدات أودو"
     }
   };
 
