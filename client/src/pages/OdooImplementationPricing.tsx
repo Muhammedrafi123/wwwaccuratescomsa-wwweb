@@ -123,6 +123,37 @@ export default function OdooImplementationPricing() {
   const [message, setMessage] = useState('');
   const messageTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
+  // Helper functions
+  const getEmployeeTierLabel = (tier: string) => {
+    const tierLabels = {
+      'up-to-30': language === 'ar' ? 'حتى 30 موظف' : 'Up to 30 employees',
+      '31-100': language === 'ar' ? '31-100 موظف' : '31-100 employees', 
+      '101-200': language === 'ar' ? '101-200 موظف' : '101-200 employees',
+      '200+': language === 'ar' ? 'أكثر من 200 موظف' : '200+ employees'
+    };
+    return tierLabels[tier as keyof typeof tierLabels] || tier;
+  };
+
+  // Get selected modules for the quote request modal
+  const getSelectedModules = () => {
+    const selected = [];
+    
+    // Add selected core modules
+    if (coreModules.sales) selected.push(language === 'ar' ? 'المبيعات' : 'Sales');
+    if (coreModules.purchase) selected.push(language === 'ar' ? 'المشتريات' : 'Purchase');
+    if (coreModules.inventory) selected.push(language === 'ar' ? 'المخزون' : 'Inventory');
+    if (coreModules.accounting) selected.push(language === 'ar' ? 'المحاسبة' : 'Accounting');
+    
+    // Add HR module if selected
+    if (hrModuleSelected) {
+      const hrLabel = language === 'ar' ? 'الموارد البشرية' : 'Human Resources';
+      const tierLabel = employeeTier ? ` (${getEmployeeTierLabel(employeeTier)})` : '';
+      selected.push(hrLabel + tierLabel);
+    }
+    
+    return selected;
+  };
+
   // Data and Constants
   const coreModulePrices = [7000, 6000, 5000, 4000];
   const coreModuleDetails = [
