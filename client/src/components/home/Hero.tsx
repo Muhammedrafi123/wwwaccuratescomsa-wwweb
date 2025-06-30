@@ -8,7 +8,7 @@ import { X } from "lucide-react";
 
 export default function Hero() {
   const { t, language } = useLanguage();
-  const [isVideoOpen, setIsVideoOpen] = useState(false);
+  const [isVideoPlaying, setIsVideoPlaying] = useState(false);
   
   return (
     <section className="relative overflow-hidden bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
@@ -41,57 +41,58 @@ export default function Hero() {
             </div>
           </div>
           <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'md:order-1' : ''}`}>
-            <div 
-              className="relative w-full max-w-xl h-96 rounded-xl shadow-lg bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden group cursor-pointer" 
-              style={{ minHeight: '384px' }}
-              onClick={() => setIsVideoOpen(true)}
-            >
-              {/* YouTube Thumbnail */}
-              <img 
-                src="https://img.youtube.com/vi/nbso3NVz3p8/maxresdefault.jpg"
-                alt="Odoo ERP System Overview - Comprehensive business management platform"
-                className="w-full h-full object-cover rounded-xl transition-transform duration-300 group-hover:scale-105"
-                loading="eager"
-                decoding="async"
-              />
-              
-              {/* Custom Play Button Overlay */}
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="bg-primary/90 text-white p-4 rounded-full shadow-lg transition-all duration-300 group-hover:scale-110 group-hover:bg-primary">
-                  <svg className="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M8 5v14l11-7z"/>
-                  </svg>
+            <div className="relative w-full max-w-xl h-96 rounded-xl shadow-lg bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden" style={{ minHeight: '384px' }}>
+              {!isVideoPlaying ? (
+                // Thumbnail with play button
+                <div 
+                  className="relative w-full h-full group cursor-pointer"
+                  onClick={() => setIsVideoPlaying(true)}
+                >
+                  <img 
+                    src="https://img.youtube.com/vi/nbso3NVz3p8/maxresdefault.jpg"
+                    alt="Odoo ERP System Overview - Comprehensive business management platform"
+                    className="w-full h-full object-cover rounded-xl transition-transform duration-300 group-hover:scale-105"
+                    loading="eager"
+                    decoding="async"
+                  />
+                  
+                  {/* Custom Play Button Overlay */}
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="bg-primary/90 text-white p-4 rounded-full shadow-lg transition-all duration-300 group-hover:scale-110 group-hover:bg-primary">
+                      <svg className="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M8 5v14l11-7z"/>
+                      </svg>
+                    </div>
+                  </div>
                 </div>
-              </div>
+              ) : (
+                // Video player
+                <div className="relative w-full h-full">
+                  <iframe
+                    width="100%"
+                    height="100%"
+                    src="https://www.youtube.com/embed/nbso3NVz3p8?si=rTI0SWcOvmdWFrko&autoplay=1"
+                    title="Odoo ERP System Overview - Comprehensive business management platform"
+                    frameBorder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    allowFullScreen
+                    className="rounded-xl w-full h-full"
+                  />
+                  
+                  {/* Close button to return to thumbnail */}
+                  <button
+                    onClick={() => setIsVideoPlaying(false)}
+                    className="absolute top-4 right-4 bg-black/50 hover:bg-black/70 text-white p-2 rounded-full transition-colors z-10"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
+                </div>
+              )}
             </div>
           </div>
         </div>
       </div>
-
-      {/* Video Modal */}
-      {isVideoOpen && (
-        <div className="fixed inset-0 bg-black/80 flex items-center justify-center z-50 p-4">
-          <div className="relative w-full max-w-4xl aspect-video bg-black rounded-lg overflow-hidden">
-            <button
-              onClick={() => setIsVideoOpen(false)}
-              className="absolute top-4 right-4 z-10 bg-black/50 hover:bg-black/70 text-white p-2 rounded-full transition-colors"
-            >
-              <X className="w-6 h-6" />
-            </button>
-            <iframe
-              width="100%"
-              height="100%"
-              src="https://www.youtube.com/embed/nbso3NVz3p8?si=rTI0SWcOvmdWFrko&autoplay=1"
-              title="Odoo ERP System Overview - Comprehensive business management platform"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen
-              className="w-full h-full"
-            />
-          </div>
-        </div>
-      )}
     </section>
   );
 }
