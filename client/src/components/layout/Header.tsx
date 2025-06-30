@@ -144,11 +144,7 @@ export default function Header() {
                             {language === 'ar' ? "تنفيذ نظام أودو" : "Odoo Implementation"}
                           </Link>
                         </DropdownMenuItem>
-                        <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-implementation-pricing`} className="w-full cursor-pointer font-bold">
-                            {language === 'ar' ? "أسعار تنفيذ أودو" : "Odoo Implementation Pricing"}
-                          </Link>
-                        </DropdownMenuItem>
+
                         <DropdownMenuItem asChild>
                           <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-migration`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? "ترحيل أودو" : "Odoo Migration"}
