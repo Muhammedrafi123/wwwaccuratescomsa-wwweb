@@ -49,7 +49,7 @@ export default function Hero() {
                   onClick={() => setIsVideoPlaying(true)}
                 >
                   <img 
-                    src="https://img.youtube.com/vi/nbso3NVz3p8/maxresdefault.jpg"
+                    src="https://img.youtube.com/vi/qkbVGUyIExk/maxresdefault.jpg"
                     alt="Odoo ERP System Overview - Comprehensive business management platform"
                     className="w-full h-full object-cover rounded-xl transition-transform duration-300 group-hover:scale-105"
                     loading="eager"
@@ -71,8 +71,8 @@ export default function Hero() {
                   <iframe
                     width="100%"
                     height="100%"
-                    src="https://www.youtube.com/embed/nbso3NVz3p8?si=rTI0SWcOvmdWFrko&autoplay=1"
-                    title="Odoo ERP System Overview - Comprehensive business management platform"
+                    src="https://www.youtube.com/embed/qkbVGUyIExk?si=ma2FOK8EDEuKWvD9&autoplay=1&mute=1"
+                    title="YouTube video player"
                     frameBorder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerPolicy="strict-origin-when-cross-origin"
