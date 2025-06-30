@@ -3,9 +3,12 @@ import { Button } from "@/components/ui/button";
 import BlobShape from "@/assets/svg/BlobShape";
 import OdooLoadingAnimation from "./OdooLoadingAnimation";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useState } from "react";
+import { X } from "lucide-react";
 
 export default function Hero() {
   const { t, language } = useLanguage();
+  const [isVideoOpen, setIsVideoOpen] = useState(false);
   
   return (
     <section className="relative overflow-hidden bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
@@ -38,7 +41,11 @@ export default function Hero() {
             </div>
           </div>
           <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'md:order-1' : ''}`}>
-            <div className="relative w-full max-w-xl h-96 rounded-xl shadow-lg bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden group cursor-pointer" style={{ minHeight: '384px' }}>
+            <div 
+              className="relative w-full max-w-xl h-96 rounded-xl shadow-lg bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden group cursor-pointer" 
+              style={{ minHeight: '384px' }}
+              onClick={() => setIsVideoOpen(true)}
+            >
               {/* YouTube Thumbnail */}
               <img 
                 src="https://img.youtube.com/vi/nbso3NVz3p8/maxresdefault.jpg"
@@ -48,30 +55,43 @@ export default function Hero() {
                 decoding="async"
               />
               
-              {/* Custom Play Button Overlay (Optional) */}
-              <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                <div className="bg-primary/90 text-white p-4 rounded-full shadow-lg">
+              {/* Custom Play Button Overlay */}
+              <div className="absolute inset-0 flex items-center justify-center">
+                <div className="bg-primary/90 text-white p-4 rounded-full shadow-lg transition-all duration-300 group-hover:scale-110 group-hover:bg-primary">
                   <svg className="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M8 5v14l11-7z"/>
                   </svg>
                 </div>
               </div>
-              
-              {/* Hidden iframe for functionality */}
-              <iframe 
-                className="absolute inset-0 w-full h-full opacity-0 pointer-events-none"
-                width="100%" 
-                height="100%" 
-                src="https://www.youtube.com/embed/nbso3NVz3p8?si=rTI0SWcOvmdWFrko&controls=0&showinfo=0&rel=0&modestbranding=1&fs=0&disablekb=1&autoplay=1" 
-                title="Odoo ERP System Overview"
-                frameBorder="0" 
-                referrerPolicy="strict-origin-when-cross-origin" 
-                loading="lazy"
-              />
             </div>
           </div>
         </div>
       </div>
+
+      {/* Video Modal */}
+      {isVideoOpen && (
+        <div className="fixed inset-0 bg-black/80 flex items-center justify-center z-50 p-4">
+          <div className="relative w-full max-w-4xl aspect-video bg-black rounded-lg overflow-hidden">
+            <button
+              onClick={() => setIsVideoOpen(false)}
+              className="absolute top-4 right-4 z-10 bg-black/50 hover:bg-black/70 text-white p-2 rounded-full transition-colors"
+            >
+              <X className="w-6 h-6" />
+            </button>
+            <iframe
+              width="100%"
+              height="100%"
+              src="https://www.youtube.com/embed/nbso3NVz3p8?si=rTI0SWcOvmdWFrko&autoplay=1"
+              title="Odoo ERP System Overview - Comprehensive business management platform"
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+              className="w-full h-full"
+            />
+          </div>
+        </div>
+      )}
     </section>
   );
 }
