@@ -701,12 +701,10 @@ export default function OdooImplementationPricing() {
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
               <Button 
-                asChild 
+                onClick={() => setShowQuoteModal(true)}
                 className="bg-white text-primary hover:bg-white/90 font-semibold px-8 py-3 text-lg"
               >
-                <Link href="/contact">
-                  {language === 'ar' ? 'احصل على استشارة مجانية' : 'Get Free Consultation'}
-                </Link>
+                {language === 'ar' ? 'احصل على استشارة مجانية' : 'Get Free Consultation'}
               </Button>
               
               <Button 
