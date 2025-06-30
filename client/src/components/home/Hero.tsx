@@ -39,15 +39,17 @@ export default function Hero() {
           </div>
           <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'md:order-1' : ''}`}>
             <div className="w-full max-w-xl h-96 rounded-xl shadow-lg bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden" style={{ minHeight: '384px' }}>
-              <img 
-                src="/attached_assets/odoo home_1750966147491.png"
-                alt="Odoo ERP System Overview - Comprehensive business management platform with integrated modules"
-                className="w-full h-full object-cover"
-                loading="eager"
-                decoding="async"
-                style={{ 
-                  objectPosition: 'center'
-                }}
+              <iframe 
+                width="100%" 
+                height="100%" 
+                src="https://www.youtube.com/embed/nbso3NVz3p8?si=rTI0SWcOvmdWFrko" 
+                title="Odoo ERP System Overview - Comprehensive business management platform"
+                frameBorder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerPolicy="strict-origin-when-cross-origin" 
+                allowFullScreen
+                className="rounded-xl"
+                loading="lazy"
               />
             </div>
           </div>
