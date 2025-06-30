@@ -381,6 +381,45 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Create new contact submission
+  app.post("/api/contact-submissions", async (req, res) => {
+    try {
+      const { name, email, phone, company, service, message } = req.body;
+      
+      if (!name || !email || !message) {
+        return res.status(400).json({ error: "Missing required fields" });
+      }
+
+      // Save to database
+      const submission = await storage.createContactSubmission({
+        name,
+        email,
+        phone: phone || null,
+        company: company || null,
+        service: service || "General Inquiry",
+        message
+      });
+
+      // Send email notification
+      await sendContactFormEmail({
+        name,
+        email,
+        phone: phone || "Not provided",
+        company: company || "Not provided", 
+        service: service || "General Inquiry",
+        message
+      });
+
+      // Send auto-reply
+      await sendAutoReply(email, name);
+
+      res.json({ success: true, id: submission.id });
+    } catch (error) {
+      console.error("Contact submission error:", error);
+      res.status(500).json({ error: "Failed to create submission" });
+    }
+  });
+
   // Get all contact submissions (admin)
   app.get("/api/contact-submissions", async (req, res) => {
     try {
