@@ -121,22 +121,48 @@ export default function PricingPromo() {
                     {/* Sample modules */}
                     <div className="space-y-3">
                       <div className="flex items-center justify-between p-3 bg-primary/5 rounded-lg">
-                        <span className="font-medium text-gray-700">
-                          {language === 'ar' ? 'المبيعات والمشتريات' : 'Sales & Purchases'}
-                        </span>
-                        <span className="text-primary font-bold">13,000 SAR</span>
+                        <div className="flex items-center gap-2">
+                          <span className="font-medium text-gray-700">
+                            {language === 'ar' ? 'المبيعات' : 'Sales'}
+                          </span>
+                          <span className="text-xs bg-green-100 text-green-700 px-2 py-1 rounded">
+                            {language === 'ar' ? 'الأول' : '1st'}
+                          </span>
+                        </div>
+                        <span className="text-primary font-bold">7,000 SAR</span>
                       </div>
                       <div className="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
-                        <span className="font-medium text-gray-600">
-                          {language === 'ar' ? 'المخزون والمحاسبة' : 'Inventory & Accounting'}
-                        </span>
-                        <span className="text-gray-700 font-bold">9,000 SAR</span>
+                        <div className="flex items-center gap-2">
+                          <span className="font-medium text-gray-600">
+                            {language === 'ar' ? 'المشتريات' : 'Purchase'}
+                          </span>
+                          <span className="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded">
+                            {language === 'ar' ? '1000- ريال' : '-1,000 SAR'}
+                          </span>
+                        </div>
+                        <span className="text-gray-700 font-bold">6,000 SAR</span>
                       </div>
                       <div className="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
-                        <span className="font-medium text-gray-600">
-                          {language === 'ar' ? 'الموارد البشرية' : 'Human Resources'}
-                        </span>
-                        <span className="text-gray-700 font-bold">3,000 SAR</span>
+                        <div className="flex items-center gap-2">
+                          <span className="font-medium text-gray-600">
+                            {language === 'ar' ? 'المخزون' : 'Inventory'}
+                          </span>
+                          <span className="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded">
+                            {language === 'ar' ? '2000- ريال' : '-2,000 SAR'}
+                          </span>
+                        </div>
+                        <span className="text-gray-700 font-bold">5,000 SAR</span>
+                      </div>
+                      <div className="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                        <div className="flex items-center gap-2">
+                          <span className="font-medium text-gray-600">
+                            {language === 'ar' ? 'المحاسبة' : 'Accounting'}
+                          </span>
+                          <span className="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded">
+                            {language === 'ar' ? '3000- ريال' : '-3,000 SAR'}
+                          </span>
+                        </div>
+                        <span className="text-gray-700 font-bold">4,000 SAR</span>
                       </div>
                     </div>
 
@@ -144,19 +170,19 @@ export default function PricingPromo() {
                     <div className="border-t pt-4 space-y-2">
                       <div className="flex items-center justify-between">
                         <span className="text-gray-600">
-                          {language === 'ar' ? 'المجموع' : 'Subtotal'}
+                          {language === 'ar' ? 'المجموع (بدون خصم)' : 'Individual Total'}
                         </span>
-                        <span className="text-gray-600 line-through">32,000 SAR</span>
+                        <span className="text-gray-600 line-through">29,000 SAR</span>
                       </div>
                       <div className="flex items-center justify-between">
                         <span className="text-primary font-medium">
-                          {language === 'ar' ? 'خصم الحزمة' : 'Bundle Discount'}
+                          {language === 'ar' ? 'خصم الحزمة المتكاملة' : 'Complete Bundle Discount'}
                         </span>
                         <span className="text-primary font-bold">-7,000 SAR</span>
                       </div>
                       <div className="flex items-center justify-between text-xl font-bold text-gray-900 pt-2 border-t">
-                        <span>{language === 'ar' ? 'الإجمالي' : 'Total'}</span>
-                        <span className="text-primary">25,000 SAR</span>
+                        <span>{language === 'ar' ? 'الإجمالي' : 'Total Package'}</span>
+                        <span className="text-primary">22,000 SAR</span>
                       </div>
                     </div>
                   </div>
