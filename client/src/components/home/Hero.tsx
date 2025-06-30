@@ -42,12 +42,10 @@ export default function Hero() {
               <iframe 
                 width="100%" 
                 height="100%" 
-                src="https://www.youtube.com/embed/nbso3NVz3p8?si=rTI0SWcOvmdWFrko" 
+                src="https://www.youtube.com/embed/nbso3NVz3p8?si=rTI0SWcOvmdWFrko&controls=0&showinfo=0&rel=0&modestbranding=1&fs=0&disablekb=1" 
                 title="Odoo ERP System Overview - Comprehensive business management platform"
                 frameBorder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
                 referrerPolicy="strict-origin-when-cross-origin" 
-                allowFullScreen
                 className="rounded-xl"
                 loading="lazy"
               />
