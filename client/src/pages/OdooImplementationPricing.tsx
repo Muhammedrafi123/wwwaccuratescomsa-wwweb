@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { Link } from "wouter";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
+import QuoteRequestModal from "@/components/forms/QuoteRequestModal";
 
 // Import Odoo icons
 import salesIcon from "@assets/image_1751019027929.png";
@@ -117,6 +118,7 @@ export default function OdooImplementationPricing() {
   const [employeeTier, setEmployeeTier] = useState('');
   const [coreModulesCost, setCoreModulesCost] = useState(0);
   const [hrModuleCost, setHrModuleCost] = useState(0);
+  const [showQuoteModal, setShowQuoteModal] = useState(false);
   const [totalCost, setTotalCost] = useState(0);
   const [message, setMessage] = useState('');
   const messageTimeoutRef = useRef<NodeJS.Timeout | null>(null);
@@ -416,10 +418,11 @@ export default function OdooImplementationPricing() {
                     <span className="text-2xl font-extrabold text-primary">{formatCurrency(totalCost)}</span>
                   </div>
                 </div>
-                <Button asChild className="w-full mt-8">
-                  <Link href="/contact">
-                    {language === 'ar' ? 'اتصل بنا للحصول على عرض سعر مفصل' : 'Contact Us for a Detailed Quote'}
-                  </Link>
+                <Button 
+                  onClick={() => setShowQuoteModal(true)}
+                  className="w-full mt-8"
+                >
+                  {language === 'ar' ? 'اتصل بنا للحصول على عرض سعر مفصل' : 'Contact Us for a Detailed Quote'}
                 </Button>
               </div>
             </div>
@@ -718,6 +721,14 @@ export default function OdooImplementationPricing() {
           </div>
         </div>
       </section>
+
+      {/* Quote Request Modal */}
+      <QuoteRequestModal
+        isOpen={showQuoteModal}
+        onClose={() => setShowQuoteModal(false)}
+        selectedModules={getSelectedModules()}
+        estimatedPrice={totalCost}
+      />
     </div>
   );
 }

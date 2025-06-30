@@ -345,7 +345,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
   // Contact form submission
   app.post("/api/contact", async (req, res) => {
     try {
-      const { name, email, phone, company, subject, message } = req.body;
+      const { name, email, phone, company, service, message } = req.body;
       
       if (!name || !email || !message) {
         return res.status(400).json({ error: "Missing required fields" });
@@ -357,7 +357,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
         email,
         phone: phone || null,
         company: company || null,
-        subject: subject || "General Inquiry",
+        service: service || "General Inquiry",
         message
       });
 
@@ -367,7 +367,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
         email,
         phone: phone || "Not provided",
         company: company || "Not provided", 
-        subject: subject || "General Inquiry",
+        service: service || "General Inquiry",
         message
       });
 
