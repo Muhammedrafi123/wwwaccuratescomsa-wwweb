@@ -41,7 +41,6 @@ html {
 img[src*="accurate-logo"] {
   image-rendering: -webkit-optimize-contrast;
   image-rendering: crisp-edges;
-  image-rendering: pixelated;
   -ms-interpolation-mode: nearest-neighbor;
   transform: translateZ(0);
   backface-visibility: hidden;
@@ -50,16 +49,10 @@ img[src*="accurate-logo"] {
   object-position: center;
   filter: none !important;
   -webkit-filter: none !important;
-}
-
-/* Prevent logo compression on all screen sizes */
-@media (max-width: 1024px) {
-  img[src*="accurate-logo"] {
-    width: auto !important;
-    height: auto !important;
-    max-width: 100%;
-    image-rendering: -webkit-optimize-contrast;
-  }
+  /* Preserve original Tailwind classes: h-24 w-auto */
+  height: 6rem !important; /* h-24 = 96px = 6rem */
+  width: auto !important;
+  max-width: none !important;
 }
 
 @layer base {

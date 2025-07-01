@@ -118,10 +118,10 @@ export function optimizeAccurateLogo(): void {
     img.style.backfaceVisibility = 'hidden';
     img.style.perspective = '1000px';
     
-    // Ensure proper dimensions for crisp display
+    // Preserve original Tailwind dimensions: h-24 w-auto
+    img.style.height = '6rem'; // h-24 = 96px = 6rem
     img.style.width = 'auto';
-    img.style.height = 'auto';
-    img.style.maxWidth = '100%';
+    img.style.maxWidth = 'none';
     
     // High quality scaling
     img.style.objectFit = 'contain';
