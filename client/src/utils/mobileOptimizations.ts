@@ -159,8 +159,8 @@ export function optimizeMobileViewport(): void {
     document.head.appendChild(viewport);
   }
   
-  // Optimized viewport for mobile performance
-  viewport.content = 'width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no';
+  // Optimized viewport for mobile performance (keeping zoom enabled)
+  viewport.content = 'width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes, maximum-scale=5.0, minimum-scale=1.0';
   
   // Add mobile-specific meta tags
   const mobileOptimized = document.createElement('meta');
