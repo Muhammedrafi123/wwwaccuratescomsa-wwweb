@@ -241,28 +241,16 @@ export function preventFOUC(): void {
   }
 }
 
-// Main mobile optimization function
+// Main mobile optimization function (simplified and safe)
 export function initMobileOptimizations(): void {
-  // Run immediately for critical optimizations
-  enableMobileTextCompression();
+  // Only run essential, safe optimizations
   optimizeMobileViewport();
   enableMobileResourceHints();
-  preventFOUC();
   
-  // Run when DOM is ready (skip render-blocking elimination to prevent FOUC)
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => {
-      // eliminateMobileRenderBlocking(); // Disabled to prevent FOUC
-      optimizeMobileLCP();
-      reduceMobileUnusedCSS();
-      reduceMobileUnusedJS();
-    });
-  } else {
-    // eliminateMobileRenderBlocking(); // Disabled to prevent FOUC
-    optimizeMobileLCP();
-    reduceMobileUnusedCSS();
-    reduceMobileUnusedJS();
-  }
+  // Skip aggressive optimizations that cause issues:
+  // - No CSS/JS manipulation
+  // - No animation disabling
+  // - No render blocking changes
   
   console.log('📱 Mobile optimizations initialized');
 }
