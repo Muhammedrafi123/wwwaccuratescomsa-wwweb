@@ -102,21 +102,17 @@ export default function Solutions() {
                 </p>
               </div>
 
-              <div className="grid grid-cols-2 gap-3 mb-6">
+              <div className="space-y-3 mb-6">
                 <div className={`flex items-center text-base ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
                   <span>{language === 'en' ? "Auto PO Processing" : "معالجة الطلبات"}</span>
                 </div>
                 <div className={`flex items-center text-base ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
                   <span>{language === 'en' ? "Real-time Updates" : "تحديثات فورية"}</span>
                 </div>
                 <div className={`flex items-center text-base ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "ZATCA Compliant" : "متوافق مع الزكاة"}</span>
-                </div>
-                <div className={`flex items-center text-base ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
                   <span>{language === 'en' ? "Data Sync" : "مزامنة البيانات"}</span>
                 </div>
               </div>
