@@ -23,11 +23,12 @@ export function enableMobileTextCompression(): void {
 }
 
 export function eliminateMobileRenderBlocking(): void {
-  // Defer non-critical CSS
+  // Defer only non-critical CSS (keep main app styles)
   const styleSheets = document.querySelectorAll('link[rel="stylesheet"]');
-  styleSheets.forEach((link, index) => {
-    // Keep only the first critical stylesheet
-    if (index > 0) {
+  styleSheets.forEach((link) => {
+    const href = (link as HTMLLinkElement).href;
+    // Only defer external font CSS and non-critical styles
+    if (href.includes('fonts.googleapis.com') || href.includes('external') || href.includes('analytics')) {
       const asyncLink = link.cloneNode(true) as HTMLLinkElement;
       asyncLink.rel = 'preload';
       asyncLink.as = 'style';
@@ -44,7 +45,7 @@ export function eliminateMobileRenderBlocking(): void {
   scripts.forEach(script => {
     const src = (script as HTMLScriptElement).src;
     // Skip critical scripts
-    if (!src.includes('react') && !src.includes('vite') && !src.includes('main')) {
+    if (!src.includes('react') && !src.includes('vite') && !src.includes('main') && !src.includes('index')) {
       (script as HTMLScriptElement).defer = true;
     }
   });
@@ -205,23 +206,44 @@ export function enableMobileResourceHints(): void {
   });
 }
 
+// Prevent FOUC by managing content visibility
+export function preventFOUC(): void {
+  // Show content once React has mounted and styles are applied
+  const showContent = () => {
+    const pageContent = document.querySelectorAll('.page-content, main, #root > div');
+    pageContent.forEach(element => {
+      (element as HTMLElement).classList.add('loaded');
+    });
+  };
+  
+  // Wait for React to mount and initial render
+  if (document.readyState === 'complete') {
+    setTimeout(showContent, 100);
+  } else {
+    window.addEventListener('load', () => {
+      setTimeout(showContent, 100);
+    });
+  }
+}
+
 // Main mobile optimization function
 export function initMobileOptimizations(): void {
   // Run immediately for critical optimizations
   enableMobileTextCompression();
   optimizeMobileViewport();
   enableMobileResourceHints();
+  preventFOUC();
   
-  // Run when DOM is ready
+  // Run when DOM is ready (skip render-blocking elimination to prevent FOUC)
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {
-      eliminateMobileRenderBlocking();
+      // eliminateMobileRenderBlocking(); // Disabled to prevent FOUC
       optimizeMobileLCP();
       reduceMobileUnusedCSS();
       reduceMobileUnusedJS();
     });
   } else {
-    eliminateMobileRenderBlocking();
+    // eliminateMobileRenderBlocking(); // Disabled to prevent FOUC
     optimizeMobileLCP();
     reduceMobileUnusedCSS();
     reduceMobileUnusedJS();

@@ -16,6 +16,30 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Critical CSS to prevent FOUC -->
+    <style>
+      /* Minimal critical styles to prevent flash */
+      #root {
+        min-height: 100vh;
+        background-color: #ffffff;
+        font-family: Inter, system-ui, -apple-system, sans-serif;
+      }
+      
+      /* Logo critical styling */
+      img[src*="accurate-logo"] {
+        height: 6rem; /* h-24 equivalent */
+        width: auto;
+        object-fit: contain;
+      }
+      
+      /* Basic responsive logo */
+      @media (max-width: 768px) {
+        img[src*="accurate-logo"] {
+          height: 4rem;
+        }
+      }
+    </style>
   </head>
   <body>
     <div id="root"></div>
