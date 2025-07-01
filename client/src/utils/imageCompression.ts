@@ -72,13 +72,24 @@ export function optimizeHeavyImages(): void {
         // Show loading state
         img.style.opacity = '0.5';
         
+        // More aggressive compression for mobile performance
+        const isMobile = window.innerWidth <= 640;
+        const maxWidth = isMobile ? 200 : 400;
+        const quality = isMobile ? 0.6 : 0.75;
+        
         // Compress the image
-        const compressedSrc = await compressImageOnCanvas(originalSrc, 400, 0.75);
+        const compressedSrc = await compressImageOnCanvas(originalSrc, maxWidth, quality);
         
         // Apply the optimized version
         img.src = compressedSrc;
         img.style.opacity = originalOpacity || '1';
         img.style.transition = 'opacity 0.3s ease';
+        
+        // Add mobile-specific optimizations
+        if (isMobile) {
+          img.style.willChange = 'auto'; // Prevent unnecessary layer creation
+          img.style.backfaceVisibility = 'hidden'; // Improve rendering
+        }
         
         console.log(`Optimized image: ${originalSrc} -> compressed data URL`);
       } catch (error) {
