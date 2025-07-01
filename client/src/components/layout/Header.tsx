@@ -23,6 +23,10 @@ export default function Header() {
   const [location] = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [expandedMobileSection, setExpandedMobileSection] = useState<string | null>(null);
+
+  const toggleMobileSection = (section: string) => {
+    setExpandedMobileSection(expandedMobileSection === section ? null : section);
+  };
   const { t, language } = useLanguage();
   
   const navItems: NavItem[] = [
@@ -442,18 +446,33 @@ export default function Header() {
                   } else if (item.href.includes('/resources')) {
                     return (
                       <div key={item.href} className="space-y-3">
-                        <Link
-                          href={item.href}
-                          className={`text-lg font-black transition-colors ${
-                            isActive(item.href)
-                              ? "text-primary"
-                              : "text-neutral-800 hover:text-primary"
-                          }`}
-                          onClick={() => setMobileMenuOpen(false)}
-                        >
-                          {item.label}
-                        </Link>
-                        <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                        <div className="flex items-center justify-between">
+                          <Link
+                            href={item.href}
+                            className={`text-lg font-black transition-colors ${
+                              isActive(item.href)
+                                ? "text-primary"
+                                : "text-neutral-800 hover:text-primary"
+                            }`}
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {item.label}
+                          </Link>
+                          <button
+                            onClick={() => setExpandedMobileSection(
+                              expandedMobileSection === 'resources' ? null : 'resources'
+                            )}
+                            className="p-2 text-neutral-600 hover:text-primary transition-colors"
+                          >
+                            <ChevronDown 
+                              className={`w-4 h-4 transition-transform ${
+                                expandedMobileSection === 'resources' ? 'rotate-180' : ''
+                              }`} 
+                            />
+                          </button>
+                        </div>
+                        {expandedMobileSection === 'resources' && (
+                          <div className="pl-4 space-y-3 border-l-2 border-gray-200">
                           <Link
                             href="/resources/training-materials"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
@@ -475,7 +494,8 @@ export default function Header() {
                           >
                             Blog
                           </Link>
-                        </div>
+                          </div>
+                        )}
                       </div>
                     );
                   } else {
