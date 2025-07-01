@@ -22,6 +22,7 @@ type NavItem = {
 export default function Header() {
   const [location] = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [expandedMobileSection, setExpandedMobileSection] = useState<string | null>(null);
   const { t, language } = useLanguage();
   
   const navItems: NavItem[] = [
@@ -260,19 +261,34 @@ export default function Header() {
                   if (item.href === "/solutions") {
                     return (
                       <div key={item.href} className="space-y-3">
-                        <Link
-                          href={item.href}
-                          className={`text-lg font-black transition-colors ${
-                            isActive(item.href)
-                              ? "text-primary"
-                              : "text-neutral-800 hover:text-primary"
-                          }`}
-                          onClick={() => setMobileMenuOpen(false)}
-                        >
-                          {item.label}
-                        </Link>
-                        <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                        <div className="flex items-center justify-between">
                           <Link
+                            href={item.href}
+                            className={`text-lg font-black transition-colors ${
+                              isActive(item.href)
+                                ? "text-primary"
+                                : "text-neutral-800 hover:text-primary"
+                            }`}
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {item.label}
+                          </Link>
+                          <button
+                            onClick={() => setExpandedMobileSection(
+                              expandedMobileSection === 'solutions' ? null : 'solutions'
+                            )}
+                            className="p-2 text-neutral-600 hover:text-primary transition-colors"
+                          >
+                            <ChevronDown 
+                              className={`w-4 h-4 transition-transform ${
+                                expandedMobileSection === 'solutions' ? 'rotate-180' : ''
+                              }`} 
+                            />
+                          </button>
+                        </div>
+                        {expandedMobileSection === 'solutions' && (
+                          <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                            <Link
                             href="/solutions/manufacturing"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
@@ -314,24 +330,40 @@ export default function Header() {
                           >
                             Equipment Rental
                           </Link>
-                        </div>
+                          </div>
+                        )}
                       </div>
                     );
                   } else if (item.href === "/services") {
                     return (
                       <div key={item.href} className="space-y-3">
-                        <Link
-                          href={item.href}
-                          className={`text-lg font-black transition-colors ${
-                            isActive(item.href)
-                              ? "text-primary"
-                              : "text-neutral-800 hover:text-primary"
-                          }`}
-                          onClick={() => setMobileMenuOpen(false)}
-                        >
-                          {item.label}
-                        </Link>
-                        <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                        <div className="flex items-center justify-between">
+                          <Link
+                            href={item.href}
+                            className={`text-lg font-black transition-colors ${
+                              isActive(item.href)
+                                ? "text-primary"
+                                : "text-neutral-800 hover:text-primary"
+                            }`}
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {item.label}
+                          </Link>
+                          <button
+                            onClick={() => setExpandedMobileSection(
+                              expandedMobileSection === 'services' ? null : 'services'
+                            )}
+                            className="p-2 text-neutral-600 hover:text-primary transition-colors"
+                          >
+                            <ChevronDown 
+                              className={`w-4 h-4 transition-transform ${
+                                expandedMobileSection === 'services' ? 'rotate-180' : ''
+                              }`} 
+                            />
+                          </button>
+                        </div>
+                        {expandedMobileSection === 'services' && (
+                          <div className="pl-4 space-y-3 border-l-2 border-gray-200">
                           <Link
                             href="/services/odoo-consultation"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
@@ -403,7 +435,8 @@ export default function Header() {
                           >
                             ZATCA E-Invoicing
                           </Link>
-                        </div>
+                          </div>
+                        )}
                       </div>
                     );
                   } else if (item.href.includes('/resources')) {
