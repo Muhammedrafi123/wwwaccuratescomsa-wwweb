@@ -18,7 +18,7 @@ const quoteRequestSchema = z.object({
   email: z.string().email('Please enter a valid email address'),
   phone: z.string().min(10, 'Please enter a valid phone number'),
   company: z.string().optional(),
-  message: z.string().min(10, 'Please provide more details about your requirements'),
+  message: z.string().optional(),
 });
 
 type QuoteRequestData = z.infer<typeof quoteRequestSchema>;
@@ -210,21 +210,17 @@ export default function QuoteRequestModal({
           {/* Message Field */}
           <div className="space-y-2">
             <Label htmlFor="message">
-              {language === 'ar' ? 'تفاصيل المشروع' : 'Project Details'} *
+              {language === 'ar' ? 'تفاصيل المشروع (اختياري)' : 'Project Details (Optional)'}
             </Label>
             <Textarea
               id="message"
               {...register('message')}
               rows={4}
               placeholder={language === 'ar' 
-                ? 'أخبرنا عن متطلباتك، عدد المستخدمين، والوحدات المطلوبة...'
-                : 'Tell us about your requirements, number of users, required modules...'
+                ? 'أخبرنا عن متطلباتك، عدد المستخدمين، والوحدات المطلوبة... (اختياري)'
+                : 'Tell us about your requirements, number of users, required modules... (optional)'
               }
-              className={errors.message ? 'border-red-500' : ''}
             />
-            {errors.message && (
-              <p className="text-sm text-red-500">{errors.message.message}</p>
-            )}
           </div>
 
           {/* Selected Modules Display */}
