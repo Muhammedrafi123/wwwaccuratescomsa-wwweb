@@ -37,6 +37,31 @@ html {
   }
 }
 
+/* Ensure Accurate logo renders crisply on all devices */
+img[src*="accurate-logo"] {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+  -ms-interpolation-mode: nearest-neighbor;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+  object-fit: contain;
+  object-position: center;
+  filter: none !important;
+  -webkit-filter: none !important;
+}
+
+/* Prevent logo compression on all screen sizes */
+@media (max-width: 1024px) {
+  img[src*="accurate-logo"] {
+    width: auto !important;
+    height: auto !important;
+    max-width: 100%;
+    image-rendering: -webkit-optimize-contrast;
+  }
+}
+
 @layer base {
   :root {
     --background: 0 0% 100%;

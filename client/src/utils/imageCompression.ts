@@ -49,9 +49,8 @@ export function compressImageOnCanvas(
 
 // Optimize specific problematic images identified in performance report
 export function optimizeHeavyImages(): void {
-  // Target the specific images causing performance issues
+  // Target the specific images causing performance issues (excluding accurate-logo for quality)
   const heavyImageSelectors = [
-    'img[src*="accurate-logo"]',
     'img[src*="odoo%20home"]', 
     'img[src*="1750966"]',
     'img[src*="carousel_slide"]'
@@ -101,17 +100,59 @@ export function optimizeHeavyImages(): void {
   });
 }
 
+// Optimize Accurate logo specifically for crisp rendering
+export function optimizeAccurateLogo(): void {
+  const logoImages = document.querySelectorAll('img[src*="accurate-logo"]');
+  
+  logoImages.forEach((imgElement) => {
+    const img = imgElement as HTMLImageElement;
+    
+    // Ensure crisp rendering for the logo
+    img.style.imageRendering = 'crisp-edges';
+    img.style.imageRendering = '-webkit-optimize-contrast';
+    img.style.imageRendering = 'pixelated';
+    img.style.setProperty('-ms-interpolation-mode', 'nearest-neighbor');
+    
+    // Prevent compression artifacts
+    img.style.transform = 'translateZ(0)'; // Force hardware acceleration
+    img.style.backfaceVisibility = 'hidden';
+    img.style.perspective = '1000px';
+    
+    // Ensure proper dimensions for crisp display
+    img.style.width = 'auto';
+    img.style.height = 'auto';
+    img.style.maxWidth = '100%';
+    
+    // High quality scaling
+    img.style.objectFit = 'contain';
+    img.style.objectPosition = 'center';
+    
+    // Remove any blur filters that might be applied
+    img.style.filter = 'none';
+    img.style.webkitFilter = 'none';
+    
+    console.log('Optimized Accurate logo for crisp rendering');
+  });
+}
+
 // Initialize optimization when DOM is ready
 export function initImageCompression(): void {
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', optimizeHeavyImages);
+    document.addEventListener('DOMContentLoaded', () => {
+      optimizeHeavyImages();
+      optimizeAccurateLogo();
+    });
   } else {
     optimizeHeavyImages();
+    optimizeAccurateLogo();
   }
   
   // Watch for new images
   const observer = new MutationObserver(() => {
-    setTimeout(optimizeHeavyImages, 500);
+    setTimeout(() => {
+      optimizeHeavyImages();
+      optimizeAccurateLogo();
+    }, 500);
   });
   
   observer.observe(document.body, {

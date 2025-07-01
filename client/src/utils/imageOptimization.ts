@@ -178,7 +178,7 @@ export function createOptimizedImageElement(src: string, alt: string, className?
 
 // Reduce file size of large images on the client side
 export function optimizeLargeImages(): void {
-  const images = document.querySelectorAll('img[src*="accurate-logo"], img[src*="odoo%20home"], img[src*="1750966"]');
+  const images = document.querySelectorAll('img[src*="odoo%20home"], img[src*="1750966"]');
   
   images.forEach(async (imgElement) => {
     const img = imgElement as HTMLImageElement;

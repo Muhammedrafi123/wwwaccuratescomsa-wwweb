@@ -51,11 +51,10 @@ export function eliminateMobileRenderBlocking(): void {
 }
 
 export function optimizeMobileLCP(): void {
-  // Preload critical above-the-fold images
+  // Preload critical above-the-fold images (excluding accurate-logo to preserve quality)
   const criticalImages = [
     'img[src*="hero"]',
     'img[src*="banner"]', 
-    'img[src*="accurate-logo"]',
     '.hero img',
     '[data-testid="hero-image"]'
   ];
