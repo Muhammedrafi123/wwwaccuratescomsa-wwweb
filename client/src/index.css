@@ -2,6 +2,41 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Critical mobile optimizations */
+html {
+  text-rendering: optimizeSpeed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-display: swap;
+}
+
+/* Reduce unused CSS by being more specific */
+@media (max-width: 640px) {
+  /* Mobile-first optimized styles */
+  .animate-scroll-horizontal {
+    animation-duration: 15s; /* Faster on mobile */
+  }
+  
+  /* Simplified animations for mobile performance */
+  .animate-glow,
+  .animate-pulse-ring,
+  .animate-float-1,
+  .animate-float-2,
+  .animate-float-3,
+  .animate-float-4,
+  .animate-bg-float,
+  .animate-bg-float-delayed,
+  .animate-bg-float-mid {
+    animation: none; /* Disable heavy animations on mobile */
+  }
+  
+  /* Optimize mobile fonts */
+  body {
+    font-synthesis: none;
+    text-size-adjust: 100%;
+  }
+}
+
 @layer base {
   :root {
     --background: 0 0% 100%;

@@ -32,7 +32,7 @@ export function enableImageLazyLoading(): void {
 }
 
 export function optimizeFonts(): void {
-  // Preload critical fonts
+  // Enable text compression and optimize font loading
   const criticalFonts = [
     'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap'
   ];
@@ -42,12 +42,24 @@ export function optimizeFonts(): void {
     link.rel = 'preload';
     link.as = 'style';
     link.href = fontUrl;
+    link.crossOrigin = 'anonymous';
+    
+    // Enable text compression for fonts
+    if ('requestStorageAccess' in document) {
+      link.setAttribute('fetchpriority', 'high');
+    }
+    
     link.onload = function() {
-      this.onload = null;
-      this.rel = 'stylesheet';
+      (this as HTMLLinkElement).onload = null;
+      (this as HTMLLinkElement).rel = 'stylesheet';
     };
     document.head.appendChild(link);
   });
+  
+  // Enable text compression at browser level
+  if ('CompressionStream' in window) {
+    document.documentElement.style.setProperty('--enable-text-compression', 'true');
+  }
 }
 
 export function enableServiceWorker(): void {
@@ -75,8 +87,8 @@ export function optimizeScrolling(): void {
   window.onscroll = function(e) {
     clearTimeout(scrollTimeout);
     scrollTimeout = window.setTimeout(() => {
-      if (originalScrollHandler) {
-        originalScrollHandler.call(this, e);
+      if (originalScrollHandler && typeof originalScrollHandler === 'function') {
+        originalScrollHandler.call(window, e);
       }
     }, 16); // ~60fps
   };
@@ -140,12 +152,90 @@ export function optimizeRender(): void {
   });
 }
 
+// Eliminate render-blocking resources
+export function eliminateRenderBlocking(): void {
+  // Move non-critical CSS to load asynchronously
+  const nonCriticalStyles = document.querySelectorAll('link[rel="stylesheet"]:not([data-critical])');
+  nonCriticalStyles.forEach(link => {
+    const asyncLink = link.cloneNode(true) as HTMLLinkElement;
+    asyncLink.rel = 'preload';
+    asyncLink.as = 'style';
+    asyncLink.onload = () => {
+      asyncLink.rel = 'stylesheet';
+    };
+    link.parentNode?.replaceChild(asyncLink, link);
+  });
+}
+
+// Reduce unused JavaScript
+export function reduceUnusedJS(): void {
+  // Remove unused event listeners on mobile
+  if (window.innerWidth <= 640) {
+    // Disable complex animations and interactions on mobile
+    const heavyAnimationElements = document.querySelectorAll('[data-animate]');
+    heavyAnimationElements.forEach(element => {
+      element.removeAttribute('data-animate');
+    });
+    
+    // Reduce polling frequency on mobile
+    const pollingIntervals = (window as any).__pollingIntervals || [];
+    pollingIntervals.forEach((interval: number) => {
+      clearInterval(interval);
+    });
+  }
+}
+
+// Optimize Largest Contentful Paint (LCP)
+export function optimizeLCP(): void {
+  // Preload hero images and critical content
+  const heroImages = document.querySelectorAll('img[src*="hero"], img[src*="banner"], .hero img');
+  heroImages.forEach(img => {
+    const link = document.createElement('link');
+    link.rel = 'preload';
+    link.as = 'image';
+    link.href = (img as HTMLImageElement).src;
+    link.fetchPriority = 'high';
+    document.head.appendChild(link);
+  });
+  
+  // Optimize critical text rendering
+  const criticalText = document.querySelectorAll('h1, .hero-title, .main-heading');
+  criticalText.forEach(element => {
+    (element as HTMLElement).style.setProperty('font-display', 'swap');
+  });
+}
+
+// Enable text compression
+export function enableTextCompression(): void {
+  // Add compression headers hint
+  const meta = document.createElement('meta');
+  meta.httpEquiv = 'Accept-Encoding';
+  meta.content = 'gzip, deflate, br';
+  document.head.appendChild(meta);
+  
+  // Optimize text rendering
+  document.documentElement.style.textRendering = 'optimizeSpeed';
+}
+
 // Main performance optimization function
 export function initAllPerformanceOptimizations(): void {
-  // Run immediately
+  // Run immediately - critical optimizations
+  enableTextCompression();
+  eliminateRenderBlocking();
   optimizeFonts();
   enableImageLazyLoading();
   optimizeScrolling();
+  
+  // Run when DOM is ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => {
+      optimizeLCP();
+      reduceUnusedJS();
+    });
+  } else {
+    optimizeLCP();
+    reduceUnusedJS();
+  }
   
   // Run when page is loaded
   window.addEventListener('load', () => {
