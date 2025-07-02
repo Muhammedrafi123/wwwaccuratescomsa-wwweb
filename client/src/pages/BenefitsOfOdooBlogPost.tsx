@@ -104,7 +104,7 @@ export default function BenefitsOfOdooBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <img src="/attached_assets/Benefits of Odoo ERP Implementation Services in Saudi Arabia Thumb_1751453426533.png" alt="Benefits of Odoo ERP Implementation Services in Saudi Arabia" className="w-full h-auto" />
+            <OdooBenefitsBanner className="w-full h-auto" />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
