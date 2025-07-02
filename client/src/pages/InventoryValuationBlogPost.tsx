@@ -26,7 +26,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import InventoryValuationBlogBanner from "@/assets/svg/InventoryValuationBlogBanner";
+import inventoryValuationBannerPath from "@assets/Inventory Valuation in Odoo 14 Understanding Your Stock Value_1751451722740.png";
 
 export default function InventoryValuationBlogPost() {
   const { language } = useLanguage();
@@ -101,7 +101,11 @@ export default function InventoryValuationBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <InventoryValuationBlogBanner className="w-full" />
+            <img 
+              src={inventoryValuationBannerPath} 
+              alt={language === 'ar' ? 'تقييم المخزون في أودو 14: فهم قيمة مخزونك' : 'Inventory Valuation in Odoo 14: Understanding Your Stock Value'}
+              className="w-full h-auto object-contain"
+            />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
