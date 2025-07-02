@@ -152,19 +152,12 @@ export function optimizeRender(): void {
   });
 }
 
-// Eliminate render-blocking resources
+// Eliminate render-blocking resources (DISABLED - causes FOUC)
 export function eliminateRenderBlocking(): void {
-  // Move non-critical CSS to load asynchronously
-  const nonCriticalStyles = document.querySelectorAll('link[rel="stylesheet"]:not([data-critical])');
-  nonCriticalStyles.forEach(link => {
-    const asyncLink = link.cloneNode(true) as HTMLLinkElement;
-    asyncLink.rel = 'preload';
-    asyncLink.as = 'style';
-    asyncLink.onload = () => {
-      asyncLink.rel = 'stylesheet';
-    };
-    link.parentNode?.replaceChild(asyncLink, link);
-  });
+  // DISABLED: This function was causing CSS loading issues and FOUC
+  // The aggressive CSS manipulation was causing stylesheets to load improperly
+  // on the live site, creating a poor user experience
+  console.log('Render blocking elimination disabled to prevent CSS loading issues');
 }
 
 // Reduce unused JavaScript
@@ -217,11 +210,11 @@ export function enableTextCompression(): void {
   document.documentElement.style.textRendering = 'optimizeSpeed';
 }
 
-// Main performance optimization function
+// Main performance optimization function (simplified to prevent CSS loading issues)
 export function initAllPerformanceOptimizations(): void {
-  // Run immediately - critical optimizations
+  // Run only safe, essential optimizations
   enableTextCompression();
-  eliminateRenderBlocking();
+  // eliminateRenderBlocking(); // DISABLED - was causing FOUC and CSS loading issues
   optimizeFonts();
   enableImageLazyLoading();
   optimizeScrolling();
@@ -230,20 +223,20 @@ export function initAllPerformanceOptimizations(): void {
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {
       optimizeLCP();
-      reduceUnusedJS();
+      // reduceUnusedJS(); // Keep minimal to prevent issues
     });
   } else {
     optimizeLCP();
-    reduceUnusedJS();
+    // reduceUnusedJS(); // Keep minimal to prevent issues
   }
   
   // Run when page is loaded
   window.addEventListener('load', () => {
     optimizeImages();
     prefetchCriticalPages();
-    reduceMainThreadWork();
-    optimizeRender();
-    enableServiceWorker();
+    // reduceMainThreadWork(); // Keep minimal to prevent issues
+    // optimizeRender(); // Keep minimal to prevent issues
+    // enableServiceWorker(); // Keep minimal to prevent issues
   });
   
   // Run when page is idle

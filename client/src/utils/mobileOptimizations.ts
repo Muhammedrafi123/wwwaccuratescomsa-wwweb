@@ -88,57 +88,10 @@ export function optimizeMobileLCP(): void {
 }
 
 export function reduceMobileUnusedCSS(): void {
-  // Remove unused animations on mobile for performance (preserve essential animations)
-  if (window.innerWidth <= 640) {
-    const heavyAnimations = [
-      '.animate-glow',
-      '.animate-pulse-ring', 
-      '.animate-float-1',
-      '.animate-float-2',
-      '.animate-float-3',
-      '.animate-float-4',
-      '.animate-bg-float',
-      '.animate-bg-float-delayed',
-      '.animate-bg-float-mid'
-    ];
-    
-    heavyAnimations.forEach(className => {
-      const elements = document.querySelectorAll(className);
-      elements.forEach(element => {
-        // Skip if this element or its parent has scroll animation
-        if (!element.closest('.animate-scroll-horizontal')) {
-          element.classList.remove(className.replace('.', ''));
-          (element as HTMLElement).style.animation = 'none';
-          (element as HTMLElement).style.transform = 'none';
-        }
-      });
-    });
-    
-    // Disable CSS transitions on mobile for better performance (except essential animations)
-    const style = document.createElement('style');
-    style.textContent = `
-      @media (max-width: 640px) {
-        *, *::before, *::after {
-          animation-duration: 0.01ms !important;
-          animation-iteration-count: 1 !important;
-          transition-duration: 0.01ms !important;
-        }
-        
-        /* Keep essential animations working on mobile */
-        .animate-scroll-horizontal {
-          animation: scroll-horizontal 15s linear infinite !important;
-          animation-duration: 15s !important;
-          animation-iteration-count: infinite !important;
-        }
-        
-        /* Ensure child elements inherit the animation properly */
-        .animate-scroll-horizontal > * {
-          transition-duration: 0.3s !important;
-        }
-      }
-    `;
-    document.head.appendChild(style);
-  }
+  // DISABLED: This function was causing CSS loading issues and visual problems
+  // The aggressive CSS/animation manipulation was breaking the website's styling
+  // and causing layout issues on mobile devices
+  console.log('Mobile CSS reduction disabled to prevent styling issues');
 }
 
 export function reduceMobileUnusedJS(): void {
