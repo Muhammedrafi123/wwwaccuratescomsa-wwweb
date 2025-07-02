@@ -71,7 +71,98 @@ app.use((req, res, next) => {
         const { generatePageMetaTags } = await import("./routes");
         const metaTags = generatePageMetaTags(req.path);
         
-        // Send custom HTML for crawlers with proper meta tags
+        // Comprehensive organization schema markup for crawlers
+        const organizationSchema = {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "name": "Accurate Management System",
+              "alternateName": "Accurate",
+              "description": "Certified Odoo Silver Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.",
+              "url": "https://accurates.com.sa",
+              "logo": "https://accurates.com.sa/accurate-logo.png",
+              "image": "https://accurates.com.sa/accurate-logo.png",
+              "foundingDate": "2014",
+              "numberOfEmployees": "50-100",
+              "slogan": "Your Trusted ERP Implementation Partner",
+              "knowsAbout": [
+                "Odoo ERP Implementation",
+                "Business Process Optimization",
+                "Digital Transformation",
+                "ZATCA E-Invoicing Compliance",
+                "Manufacturing Management",
+                "Inventory Management",
+                "Financial Management",
+                "CRM Solutions",
+                "Arabic Localization"
+              ],
+              "areaServed": {
+                "@type": "Country",
+                "name": "Saudi Arabia"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "3rd Floor, Bldg No 2869, King Faisal St, At Tubayshi",
+                "addressLocality": "Ad Dammam",
+                "addressRegion": "Eastern Province",
+                "addressCountry": "SA"
+              },
+              "contactPoint": [
+                {
+                  "@type": "ContactPoint",
+                  "telephone": "+966 53 632 6303",
+                  "contactType": "customer service",
+                  "areaServed": "SA",
+                  "availableLanguage": ["English", "Arabic"]
+                },
+                {
+                  "@type": "ContactPoint",
+                  "email": "info@accurates.com.sa",
+                  "contactType": "customer service",
+                  "areaServed": "SA"
+                }
+              ],
+              "hasCredential": {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certification",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "Odoo S.A.",
+                  "url": "https://www.odoo.com"
+                },
+                "name": "Odoo Silver Partner Certification"
+              }
+            },
+            {
+              "@type": "WebSite",
+              "name": "Accurate Management System",
+              "url": "https://accurates.com.sa",
+              "potentialAction": {
+                "@type": "SearchAction",
+                "target": "https://accurates.com.sa/search?q={search_term_string}",
+                "query-input": "required name=search_term_string"
+              },
+              "publisher": {
+                "@type": "Organization",
+                "name": "Accurate Management System"
+              }
+            },
+            {
+              "@type": "ProfessionalService",
+              "name": "Accurate Management System",
+              "description": "Certified Odoo Silver Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia",
+              "url": "https://accurates.com.sa",
+              "serviceType": "ERP Implementation and Consulting",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Saudi Arabia"
+              }
+            }
+          ]
+        };
+
+        // Send custom HTML for crawlers with proper meta tags and schema markup
         const crawlerHtml = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -90,6 +181,9 @@ app.use((req, res, next) => {
     <meta name="twitter:description" content="${metaTags.description}" />
     <meta name="twitter:image" content="https://accurates.com.sa/accurate-logo.png" />
     <link rel="canonical" href="https://accurates.com.sa${req.path}" />
+    <script type="application/ld+json">
+      ${JSON.stringify(organizationSchema, null, 2)}
+    </script>
 </head>
 <body>
     <h1>${metaTags.title}</h1>
