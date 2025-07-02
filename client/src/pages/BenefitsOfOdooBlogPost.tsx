@@ -27,7 +27,7 @@ import {
 } from "@/components/ui/popover";
 import PatternBackground from "@/assets/svg/PatternBackground";
 import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
-import OdooBenefitsBanner from "@/assets/svg/OdooBenefitsBanner";
+import benefitsBannerPath from "@assets/Benefits of Odoo ERP Implementation Services in Saudi Arabia_1751453774553.png";
 
 export default function BenefitsOfOdooBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -104,7 +104,11 @@ export default function BenefitsOfOdooBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <OdooBenefitsBanner className="w-full h-auto" />
+            <img 
+              src={benefitsBannerPath} 
+              alt={language === 'ar' ? 'فوائد خدمات تطبيق نظام أودو لتخطيط موارد المؤسسات في المملكة العربية السعودية' : 'Benefits of Odoo ERP Implementation Services in Saudi Arabia'}
+              className="w-full h-auto object-contain"
+            />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
