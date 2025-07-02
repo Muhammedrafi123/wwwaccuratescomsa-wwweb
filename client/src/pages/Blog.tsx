@@ -158,7 +158,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "7 دقائق قراءة",
     category: "Odoo Implementation",
     categoryAr: "تطبيق أودو",
-    thumbnail: <BenefitsBlogThumbnail />
+    thumbnail: <img src="/attached_assets/Benefits of Odoo ERP Implementation Services in Saudi Arabia Thumb_1751453426533.png" alt="Benefits of Odoo ERP Implementation Services in Saudi Arabia" className="w-full h-full object-cover" />
   },
   {
     id: "odoo-implementation-guide",
