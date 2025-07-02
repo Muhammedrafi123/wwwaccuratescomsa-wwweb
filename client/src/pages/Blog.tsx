@@ -171,7 +171,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "8 دقائق قراءة",
     category: "Odoo Implementation",
     categoryAr: "تطبيق أودو",
-    thumbnail: <BlogThumbnail />
+    thumbnail: <img src={implementationGuideThumb} alt="Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia" className="w-full h-full object-cover" />
   },
   {
     id: "zatca-compliance-odoo",
