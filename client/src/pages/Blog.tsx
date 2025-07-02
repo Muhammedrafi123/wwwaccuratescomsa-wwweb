@@ -32,7 +32,7 @@ import CustomizationBlogThumbnail from "@/assets/svg/CustomizationBlogThumbnail"
 import PartnerBlogThumbnail from "@/assets/svg/PartnerBlogThumbnail";
 import ImplementationStepsBlogThumbnail from "@/assets/svg/ImplementationStepsBlogThumbnail";
 import InventoryValuationBlogThumbnail from "@/assets/svg/InventoryValuationBlogThumbnail";
-import ImplementationCostsBlogThumbnail from "@/assets/svg/ImplementationCostsBlogThumbnail";
+import implementationCostsThumbnailImg from "@assets/Comprehensive Breakdown of Odoo ERP Implementation Costs_1751450938529.png";
 import ImplementationApproachesBlogThumbnail from "@/assets/svg/ImplementationApproachesBlogThumbnail";
 import OdooVsErpnextBlogThumbnail from "@/assets/svg/OdooVsErpnextBlogThumbnail";
 import projectGuideThumbnailPath from "@assets/Odoo Project Example  A Step-by-Step Guide with Odoo 17_1750936730429.png";
@@ -90,7 +90,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "8 دقائق قراءة",
     category: "ERP Implementation",
     categoryAr: "تطبيق تخطيط موارد المؤسسات",
-    thumbnail: <ImplementationCostsBlogThumbnail />
+    thumbnail: <img src={implementationCostsThumbnailImg} alt="Comprehensive Breakdown of Odoo ERP Implementation Costs" className="w-full h-full object-cover" />
   },
   {
     id: "inventory-valuation-odoo-14",
