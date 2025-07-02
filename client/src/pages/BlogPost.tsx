@@ -27,7 +27,7 @@ import {
 import PatternBackground from "@/assets/svg/PatternBackground";
 import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 import OdooFeaturesDiagram from "@/assets/svg/OdooFeaturesDiagram";
-import OdooBlogBanner from "@/assets/svg/OdooBlogBanner";
+import completeGuidebannerPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia_1751454359494.png";
 
 export default function BlogPost() {
   const [copied, setCopied] = useState(false);
@@ -111,7 +111,14 @@ export default function BlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <OdooBlogBanner className="w-full" />
+            <img 
+              src={completeGuidebannerPath} 
+              alt={language === 'ar' 
+                ? 'دليل شامل لتطبيق نظام أودو لتخطيط موارد المؤسسات بنجاح في المملكة العربية السعودية'
+                : 'Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia'
+              }
+              className="w-full h-auto object-contain"
+            />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
