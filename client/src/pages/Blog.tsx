@@ -32,6 +32,7 @@ import CustomizationBlogThumbnail from "@/assets/svg/CustomizationBlogThumbnail"
 import PartnerBlogThumbnail from "@/assets/svg/PartnerBlogThumbnail";
 import ImplementationStepsBlogThumbnail from "@/assets/svg/ImplementationStepsBlogThumbnail";
 import inventoryValuationThumbnailPath from "@assets/Inventory Valuation in Odoo 14 Understanding Your Stock Value Thumb_1751451857930.png";
+import implementationGuideThumb from "@assets/Streamlined Odoo ERP Implementation Your Complete Guide Thumb_1751452039850.png";
 import implementationCostsThumbnailImg from "@assets/Comprehensive Breakdown of Odoo ERP Implementation Costs_1751450938529.png";
 import ImplementationApproachesBlogThumbnail from "@/assets/svg/ImplementationApproachesBlogThumbnail";
 import OdooVsErpnextBlogThumbnail from "@/assets/svg/OdooVsErpnextBlogThumbnail";
@@ -116,7 +117,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "9 دقائق قراءة",
     category: "Odoo Implementation",
     categoryAr: "تطبيق أودو",
-    thumbnail: <ImplementationStepsBlogThumbnail />
+    thumbnail: <img src={implementationGuideThumb} alt="Streamlined Odoo ERP Implementation: Your Complete Guide" className="w-full h-full object-cover" />
   },
   {
     id: "choosing-odoo-partner-saudi-arabia",
