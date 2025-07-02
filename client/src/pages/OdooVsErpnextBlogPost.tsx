@@ -39,7 +39,7 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import OdooVsErpnextBlogBanner from "@/assets/svg/OdooVsErpnextBlogBanner";
-import erpnextBannerImagePath from "@assets/Odoo vs ERPNext Which ERP Solution is Right for Your Business_1750936494561.png";
+import erpnextBannerImagePath from "@assets/Odoo Project Example A Step-by-Step Guide with Odoo 17 (1)_1751451430983.png";
 
 export default function OdooVsErpnextBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -115,11 +115,11 @@ export default function OdooVsErpnextBlogPost() {
         {/* Hero Section */}
         {/* Banner */}
         <section className="relative">
-          <div className="w-full h-[320px] overflow-hidden bg-gray-50">
+          <div className="w-full h-auto">
             <img 
               src={erpnextBannerImagePath} 
               alt="Odoo vs ERPNext: Which ERP Solution is Right for Your Business?" 
-              className="w-full h-full object-contain"
+              className="w-full h-auto object-contain"
             />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
