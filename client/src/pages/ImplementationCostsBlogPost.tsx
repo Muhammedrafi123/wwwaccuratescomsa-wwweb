@@ -36,7 +36,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import ImplementationCostsBlogBanner from "@/assets/svg/ImplementationCostsBlogBanner";
+import implementationCostsBannerImg from "@assets/Comprehensive Breakdown of Odoo ERP Implementation Costs (1)_1751450850894.png";
 
 export default function ImplementationCostsBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -115,7 +115,11 @@ export default function ImplementationCostsBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <ImplementationCostsBlogBanner className="w-full" />
+            <img 
+              src={implementationCostsBannerImg} 
+              alt="Comprehensive Breakdown of Odoo ERP Implementation Costs"
+              className="w-full h-auto object-contain"
+            />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
