@@ -62,9 +62,9 @@ app.use((req, res, next) => {
       return next();
     }
 
-    // Detect social media crawlers
+    // Detect social media crawlers and Google bot
     const userAgent = req.get('User-Agent') || '';
-    const isCrawler = /facebookexternalhit|twitterbot|whatsapp|linkedinbot|slackbot|telegrambot/i.test(userAgent);
+    const isCrawler = /facebookexternalhit|twitterbot|whatsapp|linkedinbot|slackbot|telegrambot|googlebot|bingbot/i.test(userAgent);
     
     if (isCrawler) {
       try {

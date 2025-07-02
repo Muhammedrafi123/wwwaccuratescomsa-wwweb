@@ -1,21 +1,22 @@
 User-agent: *
 Allow: /
 
-# Allow all bots to access all content
-Disallow: 
-
 # Sitemap location
-Sitemap: https://www.accurate.com.sa/sitemap.xml
+Sitemap: https://accurates.com.sa/sitemap.xml
 
-# Crawl delay for heavy bots
-User-agent: AhrefsBot
-Crawl-delay: 10
+# Disallow admin and internal paths
+Disallow: /admin/
+Disallow: /api/
+Disallow: /attached_assets/
 
-User-agent: SemrushBot
-Crawl-delay: 10
+# Allow specific important pages
+Allow: /
+Allow: /about
+Allow: /services
+Allow: /solutions
+Allow: /blog
+Allow: /contact
+Allow: /resources
 
-User-agent: MJ12bot
-Crawl-delay: 10
-
-User-agent: Baiduspider
-Crawl-delay: 10
+# Crawl delay (optional)
+Crawl-delay: 1
