@@ -31,7 +31,7 @@ import ZatcaBlogThumbnail from "@/assets/svg/ZatcaBlogThumbnail";
 import CustomizationBlogThumbnail from "@/assets/svg/CustomizationBlogThumbnail";
 import PartnerBlogThumbnail from "@/assets/svg/PartnerBlogThumbnail";
 import ImplementationStepsBlogThumbnail from "@/assets/svg/ImplementationStepsBlogThumbnail";
-import InventoryValuationBlogThumbnail from "@/assets/svg/InventoryValuationBlogThumbnail";
+import inventoryValuationThumbnailPath from "@assets/Inventory Valuation in Odoo 14 Understanding Your Stock Value Thumb_1751451857930.png";
 import implementationCostsThumbnailImg from "@assets/Comprehensive Breakdown of Odoo ERP Implementation Costs_1751450938529.png";
 import ImplementationApproachesBlogThumbnail from "@/assets/svg/ImplementationApproachesBlogThumbnail";
 import OdooVsErpnextBlogThumbnail from "@/assets/svg/OdooVsErpnextBlogThumbnail";
@@ -103,7 +103,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "7 دقائق قراءة",
     category: "Inventory Management",
     categoryAr: "إدارة المخزون",
-    thumbnail: <InventoryValuationBlogThumbnail />
+    thumbnail: <img src={inventoryValuationThumbnailPath} alt="Inventory Valuation in Odoo 14: Understanding Your Stock Value" className="w-full h-full object-cover" />
   },
   {
     id: "odoo-implementation-steps-guide",
