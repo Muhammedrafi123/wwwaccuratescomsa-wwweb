@@ -39,7 +39,7 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import ImplementationApproachesBlogBanner from "@/assets/svg/ImplementationApproachesBlogBanner";
-import erpImplementationBannerImagePath from "@assets/ERP Implementation Approaches Choosing the Best Strategy for Your Business_1750937080931.png";
+import erpImplementationBannerImagePath from "@assets/ERP Implementation Approaches Choosing the Best Strategy for Your Business (1)_1751451561126.png";
 import ImplementationApproachesComparisonChart from "@/assets/svg/ImplementationApproachesComparisonChart";
 
 export default function ImplementationApproachesBlogPost() {
@@ -116,11 +116,11 @@ export default function ImplementationApproachesBlogPost() {
         {/* Hero Section */}
         {/* Banner */}
         <section className="relative">
-          <div className="w-full h-[320px] overflow-hidden bg-gray-50">
+          <div className="w-full h-auto">
             <img 
               src={erpImplementationBannerImagePath} 
               alt="ERP Implementation Approaches: Choosing the Best Strategy for Your Business" 
-              className="w-full h-full object-contain"
+              className="w-full h-auto object-contain"
             />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
