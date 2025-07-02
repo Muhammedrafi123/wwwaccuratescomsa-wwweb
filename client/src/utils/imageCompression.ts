@@ -100,58 +100,43 @@ export function optimizeHeavyImages(): void {
   });
 }
 
-// Optimize Accurate logo specifically for crisp rendering
+// Optimize Accurate logo specifically for smooth loading (simplified to prevent glitches)
 export function optimizeAccurateLogo(): void {
+  // SIMPLIFIED: The previous aggressive optimizations were causing logo glitches
+  // Now we only ensure smooth loading without visual artifacts
   const logoImages = document.querySelectorAll('img[src*="accurate-logo"]');
   
   logoImages.forEach((imgElement) => {
     const img = imgElement as HTMLImageElement;
     
-    // Ensure crisp rendering for the logo
-    img.style.imageRendering = 'crisp-edges';
-    img.style.imageRendering = '-webkit-optimize-contrast';
-    img.style.imageRendering = 'pixelated';
-    img.style.setProperty('-ms-interpolation-mode', 'nearest-neighbor');
-    
-    // Prevent compression artifacts
-    img.style.transform = 'translateZ(0)'; // Force hardware acceleration
-    img.style.backfaceVisibility = 'hidden';
-    img.style.perspective = '1000px';
-    
-    // Preserve original Tailwind dimensions: h-24 w-auto
-    img.style.height = '6rem'; // h-24 = 96px = 6rem
-    img.style.width = 'auto';
-    img.style.maxWidth = 'none';
-    
-    // High quality scaling
+    // Only apply essential optimizations to prevent glitches
     img.style.objectFit = 'contain';
     img.style.objectPosition = 'center';
     
-    // Remove any blur filters that might be applied
-    img.style.filter = 'none';
-    img.style.webkitFilter = 'none';
+    // Ensure smooth loading without flicker
+    img.style.transition = 'opacity 0.2s ease-in-out';
     
-    console.log('Optimized Accurate logo for crisp rendering');
+    console.log('Optimized Accurate logo for smooth loading');
   });
 }
 
-// Initialize optimization when DOM is ready
+// Initialize optimization when DOM is ready (logo optimization disabled to prevent glitches)
 export function initImageCompression(): void {
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {
       optimizeHeavyImages();
-      optimizeAccurateLogo();
+      // optimizeAccurateLogo(); // DISABLED - logo now loads directly without optimization
     });
   } else {
     optimizeHeavyImages();
-    optimizeAccurateLogo();
+    // optimizeAccurateLogo(); // DISABLED - logo now loads directly without optimization
   }
   
-  // Watch for new images
+  // Watch for new images (excluding logo)
   const observer = new MutationObserver(() => {
     setTimeout(() => {
       optimizeHeavyImages();
-      optimizeAccurateLogo();
+      // Skip logo optimization to prevent glitches
     }, 500);
   });
   
