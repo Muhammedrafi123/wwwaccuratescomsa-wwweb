@@ -40,6 +40,7 @@ import OdooVsErpnextBlogThumbnail from "@/assets/svg/OdooVsErpnextBlogThumbnail"
 import projectGuideThumbnailPath from "@assets/Odoo Project Example  A Step-by-Step Guide with Odoo 17_1750936730429.png";
 import erpnextComparisonImagePath from "@assets/Odoo vs ERPNext Which ERP Solution is Right for Your Business blog_1750936315423.png";
 import erpImplementationThumbnailPath from "@assets/ERP Implementation Approaches Choosing the Best Strategy for Your Business blog_1750937205311.png";
+import odooImplementationServicesThumbnailPath from "@assets/Odoo ERP Implementation Services in Saudi Arabia Streamlining Your Business_1751452756066.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
@@ -144,7 +145,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "5 دقائق قراءة",
     category: "Odoo Implementation",
     categoryAr: "تطبيق أودو",
-    thumbnail: <ImplementationServicesBlogThumbnail />
+    thumbnail: <img src={odooImplementationServicesThumbnailPath} alt="Odoo ERP Implementation Services in Saudi Arabia" className="w-full h-full object-cover" />
   },
   {
     id: "benefits-odoo-implementation-saudi-arabia",
