@@ -3,6 +3,7 @@ import { Link } from "wouter";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 import QuoteRequestModal from "@/components/forms/QuoteRequestModal";
+import GeolocationGuard from "@/components/shared/GeolocationGuard";
 
 // Import Odoo icons
 import salesIcon from "@assets/image_1751019027929.png";
@@ -288,8 +289,9 @@ export default function OdooImplementationPricing() {
   };
 
   return (
-    <div className="min-h-screen font-sans" dir={language === 'ar' ? 'rtl' : 'ltr'}>
-      <style>{`
+    <GeolocationGuard allowedCountries={['SA']}>
+      <div className="min-h-screen font-sans" dir={language === 'ar' ? 'rtl' : 'ltr'}>
+        <style>{`
         @keyframes fade-in-out {
           0% { opacity: 0; transform: translate(-50%, 20px); }
           10% { opacity: 1; transform: translate(-50%, 0); }
@@ -758,6 +760,7 @@ export default function OdooImplementationPricing() {
         selectedModules={getSelectedModules()}
         estimatedPrice={totalCost}
       />
-    </div>
+      </div>
+    </GeolocationGuard>
   );
 }
