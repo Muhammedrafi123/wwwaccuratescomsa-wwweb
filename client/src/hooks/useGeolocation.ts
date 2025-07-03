@@ -18,22 +18,27 @@ export function useGeolocation(): GeolocationData {
   });
 
   useEffect(() => {
-    // Temporarily simulate Saudi Arabian location for demo
-    setGeolocation({
-      country: 'Saudi Arabia',
-      countryCode: 'SA',
-      isLoading: false,
-      error: null,
-      isSaudiArabia: true,
-    });
-    
-    // Store in localStorage for consistency
-    localStorage.setItem('userGeolocation', JSON.stringify({
-      country: 'Saudi Arabia',
-      countryCode: 'SA',
-      timestamp: Date.now()
-    }));
-    return;
+    // For preview environments (Replit), always show Saudi Arabian version
+    if (window.location.hostname.includes('replit') || 
+        window.location.hostname.includes('repl.co') ||
+        window.location.hostname.includes('localhost') ||
+        import.meta.env.DEV) {
+      setGeolocation({
+        country: 'Saudi Arabia',
+        countryCode: 'SA',
+        isLoading: false,
+        error: null,
+        isSaudiArabia: true,
+      });
+      
+      // Store in localStorage for consistency
+      localStorage.setItem('userGeolocation', JSON.stringify({
+        country: 'Saudi Arabia',
+        countryCode: 'SA',
+        timestamp: Date.now()
+      }));
+      return;
+    }
 
     // Check localStorage first for cached result
     const cachedGeoData = localStorage.getItem('userGeolocation');
