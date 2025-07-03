@@ -7,6 +7,8 @@ import GeolocationGuard from "@/components/shared/GeolocationGuard";
 export default function PricingPromo() {
   const { language } = useLanguage();
 
+
+
   return (
     <GeolocationGuard allowedCountries={['SA']} fallbackComponent={null}>
       <section className="py-16 md:py-24 bg-gradient-to-br from-primary/5 via-white to-secondary/5 relative overflow-hidden">

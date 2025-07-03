@@ -63,9 +63,11 @@ export default function GeolocationGuard({
   // Check if user's country is allowed
   const isAllowed = allowedCountries.includes(countryCode);
 
+
+
   if (!isAllowed) {
     // Show custom fallback component if provided
-    if (fallbackComponent) {
+    if (fallbackComponent !== undefined) {
       return <>{fallbackComponent}</>;
     }
 
