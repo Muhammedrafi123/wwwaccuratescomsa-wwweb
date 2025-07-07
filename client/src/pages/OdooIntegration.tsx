@@ -242,50 +242,6 @@ export default function OdooIntegration() {
                 <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
                   <div className="bg-primary/10 p-4 rounded-full mb-4">
                     <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M21 19V5C21 3.89543 20.1046 3 19 3H5C3.89543 3 3 3.89543 3 5V19C3 20.1046 3.89543 21 5 21H19C20.1046 21 21 20.1046 21 19Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                      <path d="M8.5 10.5C9.60457 10.5 10.5 9.60457 10.5 8.5C10.5 7.39543 9.60457 6.5 8.5 6.5C7.39543 6.5 6.5 7.39543 6.5 8.5C6.5 9.60457 7.39543 10.5 8.5 10.5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                      <path d="M21 15L16 10L5 21" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>
-                  </div>
-                  <h3 className="text-xl font-black mb-3 text-gray-900">
-                    {language === 'ar' ? "تكامل التجارة الإلكترونية" : "E-Commerce Integration"}
-                  </h3>
-                  <p className="text-gray-700">
-                    {language === 'ar'
-                      ? "ربط نظام أودو لتخطيط موارد المؤسسات الخاص بك مع منصات التجارة الإلكترونية الشهيرة مثل Shopify وWooCommerce وMagento أو المتاجر الإلكترونية المخصصة. مزامنة المخزون والطلبات وبيانات العملاء ومعلومات المنتج بسلاسة."
-                      : "Connect your Odoo ERP with popular e-commerce platforms like Shopify, WooCommerce, Magento, or custom online stores. Seamlessly synchronize inventory, orders, customer data, and product information."
-                    }
-                  </p>
-                  <ul className={`mt-4 space-y-2 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700">
-                        {language === 'ar' ? "مزامنة المخزون في الوقت الفعلي" : "Real-time inventory synchronization"}
-                      </span>
-                    </li>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700">
-                        {language === 'ar' ? "معالجة الطلبات الآلية" : "Automated order processing"}
-                      </span>
-                    </li>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700">
-                        {language === 'ar' ? "مزامنة بيانات العملاء" : "Customer data synchronization"}
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            
-            {/* Service 2 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
-              <div className="p-8">
-                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
-                  <div className="bg-primary/10 p-4 rounded-full mb-4">
-                    <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M8 9H16M8 13H14M8 17H10M19 5V19C19 20.1046 18.1046 21 17 21H7C5.89543 21 5 20.1046 5 19V5C5 3.89543 5.89543 3 7 3H17C18.1046 3 19 3.89543 19 5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                     </svg>
                   </div>
@@ -322,7 +278,7 @@ export default function OdooIntegration() {
               </div>
             </div>
             
-            {/* Service 3 */}
+            {/* Service 2 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-8">
                 <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
@@ -365,49 +321,7 @@ export default function OdooIntegration() {
               </div>
             </div>
             
-            {/* Service 4 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
-              <div className="p-8">
-                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
-                  <div className="bg-primary/10 p-4 rounded-full mb-4">
-                    <svg className="w-10 h-10 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M19.5 8.25L12 15.75L4.5 8.25" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>
-                  </div>
-                  <h3 className="text-xl font-black mb-3 text-gray-900">
-                    {language === 'ar' ? "تكامل الخدمات اللوجستية والشحن" : "Logistics & Shipping Integration"}
-                  </h3>
-                  <p className="text-gray-700">
-                    {language === 'ar'
-                      ? "دمج أودو مع شركات الشحن مثل DHL وFedEx وأرامكس وSMSA أو مزودي الخدمات اللوجستية السعوديين المحليين لعمليات الشحن الآلية والتتبع."
-                      : "Integrate Odoo with shipping carriers like DHL, FedEx, Aramex, SMSA, or local Saudi logistics providers for automated shipping processes and tracking."
-                    }
-                  </p>
-                  <ul className={`mt-4 space-y-2 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700">
-                        {language === 'ar' ? "إنشاء تلقائي لملصقات الشحن" : "Automated shipping label generation"}
-                      </span>
-                    </li>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700">
-                        {language === 'ar' ? "تتبع الشحنات في الوقت الفعلي" : "Real-time shipment tracking"}
-                      </span>
-                    </li>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-5 w-5 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700">
-                        {language === 'ar' ? "حساب تكلفة الشحن" : "Shipping cost calculation"}
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            
-            {/* Service 5 */}
+            {/* Service 3 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-8">
                 <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
@@ -449,7 +363,7 @@ export default function OdooIntegration() {
               </div>
             </div>
             
-            {/* Service 6 */}
+            {/* Service 3 */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
               <div className="p-8">
                 <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
