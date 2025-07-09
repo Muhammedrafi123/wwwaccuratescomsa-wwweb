@@ -27,8 +27,7 @@ interface BlogPost {
 import BlogThumbnail from "@/assets/svg/BlogThumbnail";
 import ImplementationServicesBlogThumbnail from "@/assets/svg/ImplementationServicesBlogThumbnail";
 import BenefitsBlogThumbnail from "@/assets/svg/BenefitsBlogThumbnail";
-import ZatcaBlogThumbnail from "@/assets/svg/ZatcaBlogThumbnail";
-import CustomizationBlogThumbnail from "@/assets/svg/CustomizationBlogThumbnail";
+
 import PartnerBlogThumbnail from "@/assets/svg/PartnerBlogThumbnail";
 import ImplementationStepsBlogThumbnail from "@/assets/svg/ImplementationStepsBlogThumbnail";
 import inventoryValuationThumbnailPath from "@assets/Inventory Valuation in Odoo 14 Understanding Your Stock Value Thumb_1751451857930.png";
@@ -173,32 +172,8 @@ const BLOG_POSTS: BlogPost[] = [
     categoryAr: "تطبيق أودو",
     thumbnail: <img src={implementationGuideThumb} alt="Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia" className="w-full h-full object-cover" />
   },
-  {
-    id: "zatca-compliance-odoo",
-    title: "ZATCA E-Invoicing in Odoo: What Saudi Businesses Need to Know",
-    titleAr: "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك في أودو: ما تحتاج الشركات السعودية معرفته",
-    excerpt: "Understanding ZATCA e-invoicing requirements is essential for businesses in Saudi Arabia. This guide covers everything you need to know about achieving compliance with Odoo.",
-    excerptAr: "فهم متطلبات الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك أمر ضروري للشركات في المملكة العربية السعودية. يغطي هذا الدليل كل ما تحتاج لمعرفته حول تحقيق الامتثال مع أودو.",
-    date: "2025-04-18",
-    readTime: "6 min read",
-    readTimeAr: "6 دقائق قراءة",
-    category: "ZATCA Compliance",
-    categoryAr: "امتثال هيئة الزكاة والضريبة والجمارك",
-    thumbnail: <ZatcaBlogThumbnail />
-  },
-  {
-    id: "odoo-customization",
-    title: "Customizing Odoo for Saudi Arabian Business Requirements",
-    titleAr: "تخصيص أودو لمتطلبات الأعمال السعودية",
-    excerpt: "Learn how to tailor Odoo to meet specific business needs in Saudi Arabia, with insights into Arabic localization and compliance considerations from Odoo Silver Partners.",
-    excerptAr: "تعلم كيفية تخصيص أودو لتلبية احتياجات الأعمال المحددة في المملكة العربية السعودية، مع رؤى حول التوطين العربي واعتبارات الامتثال من شركاء أودو الفضيين.",
-    date: "2025-04-15",
-    readTime: "7 min read",
-    readTimeAr: "7 دقائق قراءة",
-    category: "Odoo Customization",
-    categoryAr: "تخصيص أودو",
-    thumbnail: <CustomizationBlogThumbnail />
-  }
+
+
 ];
 
 // Blog categories for filtering
@@ -209,9 +184,7 @@ const CATEGORIES = [
   { en: "ERP Strategy", ar: "استراتيجية تخطيط موارد المؤسسات" },
   { en: "ERP Implementation", ar: "تطبيق تخطيط موارد المؤسسات" },
   { en: "Inventory Management", ar: "إدارة المخزون" },
-  { en: "Odoo Partner Selection", ar: "اختيار شريك أودو" },
-  { en: "ZATCA Compliance", ar: "امتثال هيئة الزكاة والضريبة والجمارك" },
-  { en: "Odoo Customization", ar: "تخصيص أودو" }
+  { en: "Odoo Partner Selection", ar: "اختيار شريك أودو" }
 ];
 
 export default function Blog() {
@@ -231,31 +204,31 @@ export default function Blog() {
           : "Odoo Blog - ERP Insights from Certified Partners"
         }
         description={language === 'ar'
-          ? "ابق على اطلاع بأحدث الرؤى حول تطبيق تخطيط موارد المؤسسات أودو، والامتثال لهيئة الزكاة والضريبة والجمارك، وتخصيص أودو من شركاء أودو الفضيين المعتمدين في المملكة العربية السعودية."
-          : "Stay updated with the latest insights on Odoo ERP implementation, ZATCA compliance, and Odoo customization from certified Odoo Silver Partners in Saudi Arabia."
+          ? "ابق على اطلاع بأحدث الرؤى حول تطبيق تخطيط موارد المؤسسات أودو، وأفضل الممارسات، واستراتيجيات التطبيق من شركاء أودو الفضيين المعتمدين في المملكة العربية السعودية."
+          : "Stay updated with the latest insights on Odoo ERP implementation, best practices, and implementation strategies from certified Odoo Silver Partners in Saudi Arabia."
         }
         keywords={language === 'ar'
           ? [
               "مدونة أودو",
               "تخطيط موارد المؤسسات أودو المملكة العربية السعودية",
-              "امتثال هيئة الزكاة والضريبة والجمارك أودو",
               "نصائح تطبيق أودو",
               "مدونة شريك أودو الفضي",
-              "تخصيص أودو",
-              "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك أودو",
               "دعم أودو العربي",
-              "أفضل ممارسات أودو السعودية"
+              "أفضل ممارسات أودو السعودية",
+              "استراتيجيات تطبيق أودو",
+              "إدارة المخزون أودو",
+              "مقارنة أنظمة تخطيط موارد المؤسسات"
             ]
           : [
               "Odoo blog", 
               "Odoo ERP Saudi Arabia", 
-              "ZATCA compliance Odoo", 
               "Odoo implementation tips", 
               "Odoo Silver Partner blog", 
-              "Odoo customization", 
-              "Odoo ZATCA e-invoicing", 
               "Odoo Arabic support", 
-              "Odoo Saudi best practices"
+              "Odoo Saudi best practices",
+              "Odoo implementation strategies",
+              "Odoo inventory management",
+              "ERP system comparison"
             ]
         }
         ogType="website"
