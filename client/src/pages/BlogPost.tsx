@@ -28,6 +28,7 @@ import PatternBackground from "@/assets/svg/PatternBackground";
 import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 import OdooFeaturesDiagram from "@/assets/svg/OdooFeaturesDiagram";
 import completeGuidebannerPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia_1751454359494.png";
+import implementationApproachesPath from "@assets/ERP Implementation Approaches Choosing the Best Strategy for Your Business (1)_1751451561126.png";
 
 export default function BlogPost() {
   const [copied, setCopied] = useState(false);
@@ -801,6 +802,18 @@ export default function BlogPost() {
                   </tr>
                 </tbody>
               </table>
+              
+              {/* ERP Implementation Approaches Image */}
+              <div className="my-8 text-center">
+                <img 
+                  src={implementationApproachesPath} 
+                  alt={language === 'ar' ? "أفضل الممارسات لتطبيق أودو - اختيار أفضل استراتيجية للأعمال" : "Best Practices for Odoo Implementation - Choosing the Best Strategy for Business"}
+                  className="mx-auto max-w-full h-auto rounded-lg shadow-md"
+                />
+                <p className="text-sm text-gray-500 mt-2">
+                  {language === 'ar' ? "أفضل الممارسات لتطبيق أودو - اختيار أفضل استراتيجية للأعمال" : "Best Practices for Odoo Implementation - Choosing the Best Strategy for Business"}
+                </p>
+              </div>
               
               <h2 id="best-practices" className="font-black text-[#000000]">
                 {language === 'ar' ? 'أفضل الممارسات لتطبيق أودو في المملكة العربية السعودية' : 'Best Practices for Odoo Implementation in Saudi Arabia'}
