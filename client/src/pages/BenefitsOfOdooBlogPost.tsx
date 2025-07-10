@@ -29,6 +29,7 @@ import PatternBackground from "@/assets/svg/PatternBackground";
 import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 import benefitsBannerPath from "@assets/Benefits of Odoo ERP Implementation Services in Saudi Arabia_1751453774553.png";
 import benefitsOverviewPath from "@assets/odoo-erp-benefits-overview.png";
+import integratedOverviewPath from "@assets/odoo-integrated-overview.png";
 
 export default function BenefitsOfOdooBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -446,10 +447,23 @@ export default function BenefitsOfOdooBlogPost() {
                   }
                 </p>
                 
-                {/* Space for Image 2 */}
-                <div className="my-8 bg-gray-100 p-4 rounded-md text-center text-gray-500">
-                  [Image placeholder: Diagram showing streamlined workflows in Odoo]
-                </div>
+                {/* Odoo's Integrated System Overview */}
+                <figure className="my-8">
+                  <img 
+                    src={integratedOverviewPath} 
+                    alt={language === 'ar' 
+                      ? 'نظرة عامة على النظام المتكامل لأودو - معالجة أوامر المبيعات، إدارة أوامر الإنتاج، تكامل إدارة علاقات العملاء'
+                      : "Odoo's Integrated System Overview - Sales Order Processing, Production Order Management, CRM Integration"
+                    }
+                    className="w-full h-auto rounded-lg shadow-md"
+                  />
+                  <figcaption className="text-center text-sm text-gray-500 mt-2">
+                    {language === 'ar'
+                      ? 'الشكل 2: نظرة عامة على النظام المتكامل لأودو - يوضح كيفية تدفق البيانات بسلاسة بين معالجة أوامر المبيعات وإدارة أوامر الإنتاج وتكامل إدارة علاقات العملاء مع قاعدة بيانات مركزية'
+                      : "Figure 2: Odoo's Integrated System Overview - Shows how data flows seamlessly between Sales Order Processing, Production Order Management, and CRM Integration with a centralized database"
+                    }
+                  </figcaption>
+                </figure>
                 
                 <h2 id="cost-reduction" className="scroll-mt-20 font-black text-[#000000] mt-8">
                   {language === 'ar' ? 'تقليل التكاليف وعائد الاستثمار' : 'Cost Reduction and ROI'}
