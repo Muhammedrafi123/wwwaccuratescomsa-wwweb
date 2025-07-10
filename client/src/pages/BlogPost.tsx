@@ -26,7 +26,7 @@ import {
 } from "@/components/ui/popover";
 import PatternBackground from "@/assets/svg/PatternBackground";
 import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
-import OdooFeaturesDiagram from "@/assets/svg/OdooFeaturesDiagram";
+import odooModulesSaudiPath from "@assets/odoo-modules-saudi-businesses.png";
 import completeGuidebannerPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia_1751454359494.png";
 import implementationChallengesPath from "@assets/odoo-implementation-challenges-new.png";
 
@@ -461,11 +461,18 @@ export default function BlogPost() {
               </ul>
               
               <figure className="my-8">
-                <OdooFeaturesDiagram className="w-full h-auto" />
+                <img 
+                  src={odooModulesSaudiPath} 
+                  alt={language === 'ar' 
+                    ? 'وحدات أودو للشركات السعودية - النواة الأساسية لتخطيط موارد المؤسسات'
+                    : 'Odoo Modules for Saudi Businesses - Core ERP Components'
+                  }
+                  className="w-full h-auto rounded-lg shadow-md"
+                />
                 <figcaption className="text-center text-sm text-gray-500 mt-2">
                   {language === 'ar'
-                    ? 'الشكل 1: وحدات أودو الأساسية ونقاط التكامل للشركات السعودية'
-                    : 'Figure 1: Odoo ERP Core Modules and Integration Points for Saudi Businesses'
+                    ? 'الشكل 1: وحدات أودو الأساسية للشركات السعودية - إدارة المشاريع، المبيعات وإدارة علاقات العملاء، إدارة المخزون، المحاسبة والتمويل، الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك، الموارد البشرية والرواتب، والتصنيع'
+                    : 'Figure 1: Core Odoo Modules for Saudi Businesses - Project Management, Sales & CRM, Inventory Management, Accounting & Finance, ZATCA E-Invoicing, HR & Payroll, and Manufacturing'
                   }
                 </figcaption>
               </figure>
