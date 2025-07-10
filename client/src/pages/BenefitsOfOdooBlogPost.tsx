@@ -28,6 +28,7 @@ import {
 import PatternBackground from "@/assets/svg/PatternBackground";
 import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 import benefitsBannerPath from "@assets/Benefits of Odoo ERP Implementation Services in Saudi Arabia_1751453774553.png";
+import benefitsOverviewPath from "@assets/odoo-erp-benefits-overview.png";
 
 export default function BenefitsOfOdooBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -328,10 +329,23 @@ export default function BenefitsOfOdooBlogPost() {
                   }
                 </p>
                 
-                {/* Space for Image 1 */}
-                <div className="my-8 bg-gray-100 p-4 rounded-md text-center text-gray-500">
-                  [Image placeholder: Overview of Odoo ERP benefits for Saudi businesses]
-                </div>
+                {/* Overview of Odoo ERP Benefits Image */}
+                <figure className="my-8">
+                  <img 
+                    src={benefitsOverviewPath} 
+                    alt={language === 'ar' 
+                      ? 'نظرة عامة على فوائد نظام أودو لتخطيط موارد المؤسسات للشركات السعودية'
+                      : 'Overview of Odoo ERP benefits for Saudi businesses'
+                    }
+                    className="w-full h-auto rounded-lg shadow-md"
+                  />
+                  <figcaption className="text-center text-sm text-gray-500 mt-2">
+                    {language === 'ar'
+                      ? 'الشكل 1: نظرة عامة على فوائد نظام أودو لتخطيط موارد المؤسسات للشركات السعودية - تحسين الكفاءة التشغيلية، أتمتة العمليات، سير العمل المبسط، تقليل التكاليف وعائد الاستثمار، إدارة البيانات المركزية، وتحسين اتخاذ القرارات'
+                      : 'Figure 1: Overview of Odoo ERP benefits for Saudi businesses - Improved Operational Efficiency, Process Automation, Streamlined Workflows, Cost Reduction & ROI, Centralized Data Management, and Enhanced Decision-Making'
+                    }
+                  </figcaption>
+                </figure>
                 
                 <h2 id="operational-efficiency" className="scroll-mt-20 font-black text-[#000000] mt-8">
                   {language === 'ar' ? 'تحسين الكفاءة التشغيلية' : 'Improved Operational Efficiency'}
