@@ -32,7 +32,7 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import projectGuideBannerPath from "@assets/Odoo Project Example A Step-by-Step Guide with Odoo 17_1751451260468.png";
-import OdooProjectManagementChart from "@/assets/svg/OdooProjectManagementChart";
+import projectManagementWorkflowPath from "@assets/Odoo 17 Project Management Workflow_1752170570124.png";
 import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 
 export default function OdooProjectGuideBlogPost() {
@@ -1124,7 +1124,11 @@ export default function OdooProjectGuideBlogPost() {
                 
                 {/* Project Management Chart */}
                 <div className="my-8 text-center">
-                  <OdooProjectManagementChart className="mx-auto max-w-full h-auto" />
+                  <img 
+                    src={projectManagementWorkflowPath} 
+                    alt={language === 'ar' ? "سير عمل إدارة مشاريع أودو 17" : "Odoo 17 Project Management Workflow"}
+                    className="mx-auto max-w-full h-auto rounded-lg shadow-md"
+                  />
                   <p className="text-sm text-gray-500 mt-2">
                     {language === 'ar' ? "سير عمل إدارة مشاريع أودو 17" : "Odoo 17 Project Management Workflow"}
                   </p>
