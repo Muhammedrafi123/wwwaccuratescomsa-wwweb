@@ -30,6 +30,7 @@ import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 import benefitsBannerPath from "@assets/Benefits of Odoo ERP Implementation Services in Saudi Arabia_1751453774553.png";
 import benefitsOverviewPath from "@assets/odoo-erp-benefits-overview.png";
 import integratedOverviewPath from "@assets/odoo-integrated-overview.png";
+import centralizedDataPath from "@assets/centralized-data-management.png";
 
 export default function BenefitsOfOdooBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -667,10 +668,23 @@ export default function BenefitsOfOdooBlogPost() {
                   </li>
                 </ul>
                 
-                {/* Space for Image 3 */}
-                <div className="my-8 bg-gray-100 p-4 rounded-md text-center text-gray-500">
-                  [Image placeholder: Centralized data management visualization]
-                </div>
+                {/* Centralized Data Management Visualization */}
+                <figure className="my-8">
+                  <img 
+                    src={centralizedDataPath} 
+                    alt={language === 'ar' 
+                      ? 'رسم بياني لإدارة البيانات المركزية - إزالة صوامع البيانات، تقليل التكرار، تحسين الاتساق، تعزيز الأمان، تحسين التنسيق، والوصول في الوقت الفعلي'
+                      : 'Centralized Data Management Visualization - Eliminate Data Silos, Reduce Data Duplication, Improve Data Consistency, Enhance Data Security, Improve Coordination, and Enable Real-time Access'
+                    }
+                    className="w-full h-auto rounded-lg shadow-md"
+                  />
+                  <figcaption className="text-center text-sm text-gray-500 mt-2">
+                    {language === 'ar'
+                      ? 'الشكل 3: إدارة البيانات المركزية في أودو - يوضح كيفية تحسين إدارة البيانات من خلال إزالة صوامع البيانات، تقليل التكرار، تحسين الاتساق، تعزيز الأمان، تحسين التنسيق، وتمكين الوصول في الوقت الفعلي'
+                      : 'Figure 3: Centralized Data Management in Odoo - Shows how data management is improved through eliminating data silos, reducing duplication, improving consistency, enhancing security, improving coordination, and enabling real-time access'
+                    }
+                  </figcaption>
+                </figure>
                 
                 <h2 id="decision-making" className="scroll-mt-20 font-black text-[#000000] mt-8">
                   {language === 'ar' ? 'تحسين اتخاذ القرارات' : 'Enhanced Decision-Making'}
