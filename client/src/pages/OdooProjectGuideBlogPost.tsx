@@ -33,6 +33,7 @@ import {
 } from "@/components/ui/popover";
 import projectGuideBannerPath from "@assets/Odoo Project Example A Step-by-Step Guide with Odoo 17_1751451260468.png";
 import projectManagementWorkflowPath from "@assets/Odoo 17 Project Management Workflow_1752170570124.png";
+import challengesSolutionsPath from "@assets/Odoo ERP implementation common  challenges and solutions_1752171467370.png";
 import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 
 export default function OdooProjectGuideBlogPost() {
@@ -1311,6 +1312,18 @@ export default function OdooProjectGuideBlogPost() {
                     </div>
                   </li>
                 </ul>
+                
+                {/* Common Challenges and Solutions Image */}
+                <div className="my-8 text-center">
+                  <img 
+                    src={challengesSolutionsPath} 
+                    alt={language === 'ar' ? "التحديات الشائعة والحلول في تنفيذ أودو ERP" : "Odoo ERP Implementation Common Challenges and Solutions"}
+                    className="mx-auto max-w-full h-auto rounded-lg shadow-md"
+                  />
+                  <p className="text-sm text-gray-500 mt-2">
+                    {language === 'ar' ? "التحديات الشائعة والحلول في تنفيذ أودو ERP" : "Odoo ERP Implementation Common Challenges and Solutions"}
+                  </p>
+                </div>
                 
                 <h2 id="benefits" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? "الفوائد المحققة مع أودو 17" : "Benefits Achieved with Odoo 17"}
