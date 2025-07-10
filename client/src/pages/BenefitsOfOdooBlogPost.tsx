@@ -31,6 +31,7 @@ import benefitsBannerPath from "@assets/Benefits of Odoo ERP Implementation Serv
 import benefitsOverviewPath from "@assets/odoo-erp-benefits-overview.png";
 import integratedOverviewPath from "@assets/odoo-integrated-overview.png";
 import centralizedDataPath from "@assets/centralized-data-management.png";
+import complianceSpectrumPath from "@assets/saudi-compliance-spectrum.png";
 
 export default function BenefitsOfOdooBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -886,10 +887,23 @@ export default function BenefitsOfOdooBlogPost() {
                   </li>
                 </ul>
                 
-                {/* Space for Image 4 */}
-                <div className="my-8 bg-gray-100 p-4 rounded-md text-center text-gray-500">
-                  [Image placeholder: Saudi regulatory compliance features in Odoo]
-                </div>
+                {/* Saudi Arabia Regulatory Compliance Spectrum */}
+                <figure className="my-8">
+                  <img 
+                    src={complianceSpectrumPath} 
+                    alt={language === 'ar' 
+                      ? 'طيف الامتثال التنظيمي للمملكة العربية السعودية من الأساسي إلى المتقدم - الفوترة الإلكترونية، امتثال ضريبة القيمة المضافة، التقارير الضريبية، حساب الزكاة، التقويم السعودي، الدعم العربي، المدفوعات المحلية، امتثال الموارد البشرية'
+                      : 'Saudi Arabia Regulatory Compliance Spectrum from Basic to Advanced - E-invoicing, VAT Compliance, Tax Reporting, Zakat Calculation, Saudi Calendar, Arabic Support, Local Payments, HR Compliance'
+                    }
+                    className="w-full h-auto rounded-lg shadow-md"
+                  />
+                  <figcaption className="text-center text-sm text-gray-500 mt-2">
+                    {language === 'ar'
+                      ? 'الشكل 4: طيف الامتثال التنظيمي السعودي في أودو - يوضح مستويات الامتثال من الأساسي إلى المتقدم بما في ذلك الفوترة الإلكترونية، امتثال ضريبة القيمة المضافة، التقارير الضريبية، حساب الزكاة، التقويم السعودي، الدعم العربي، المدفوعات المحلية، وامتثال الموارد البشرية'
+                      : 'Figure 4: Saudi Arabia Regulatory Compliance Spectrum in Odoo - Shows compliance levels from basic to advanced including e-invoicing, VAT compliance, tax reporting, Zakat calculation, Saudi calendar, Arabic support, local payments, and HR compliance'
+                    }
+                  </figcaption>
+                </figure>
                 
                 <h2 id="scalability" className="scroll-mt-20 font-black text-[#000000] mt-8">
                   {language === 'ar' ? 'قابلية التوسع والمرونة' : 'Scalability and Flexibility'}
