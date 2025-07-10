@@ -33,7 +33,7 @@ import {
 } from "@/components/ui/popover";
 import projectGuideBannerPath from "@assets/Odoo Project Example A Step-by-Step Guide with Odoo 17_1751451260468.png";
 import projectManagementWorkflowPath from "@assets/Odoo 17 Project Management Workflow_1752170570124.png";
-import challengesSolutionsPath from "@assets/Odoo ERP implementation common  challenges and solutions_1752171467370.png";
+import challengesSolutionsPath from "@assets/odoo-challenges-solutions.png";
 import benefitsImagePath from "@assets/Benefits of Odoo 17_1750759386738.jpg";
 
 export default function OdooProjectGuideBlogPost() {
