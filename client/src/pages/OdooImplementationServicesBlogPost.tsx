@@ -392,7 +392,7 @@ export default function OdooImplementationServicesBlogPost() {
                 </ul>
                 
                 {/* Business benefits of Odoo image */}
-                <div className="my-8 bg-gray-100 p-4 rounded-md text-center">
+                <div className="my-8 text-center">
                   <img 
                     src="/attached_assets/Business benefits of odoo_1752230810088.png" 
                     alt={language === 'ar' ? 'فوائد أودو للأعمال - الرؤية في الوقت الفعلي والوصول الفوري واللوحات المحدثة والتنسيق المحسن' : 'Business benefits of Odoo - Real-time visibility, Instant access, Up-to-date dashboards, Improved coordination'}
