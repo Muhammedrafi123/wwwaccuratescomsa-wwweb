@@ -8,6 +8,22 @@ const app = express();
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 
+// WWW redirect middleware - redirect www.accurates.com.sa to https://accurates.com.sa/
+app.use((req, res, next) => {
+  const host = req.get('host');
+  
+  // Check if the request is coming from www subdomain
+  if (host && host.startsWith('www.')) {
+    const newHost = host.slice(4); // Remove 'www.' prefix
+    const redirectUrl = `https://${newHost}${req.originalUrl}`;
+    
+    // 301 permanent redirect to non-www version
+    return res.redirect(301, redirectUrl);
+  }
+  
+  next();
+});
+
 // Serve attached assets statically
 app.use('/attached_assets', express.static(path.join(process.cwd(), 'attached_assets')));
 
