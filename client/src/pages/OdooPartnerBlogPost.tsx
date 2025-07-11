@@ -362,15 +362,15 @@ export default function OdooPartnerBlogPost() {
                   }
                 </p>
                 
-                {/* Partner Evaluation Checklist image */}
-                <div className="my-8 bg-gray-100 p-4 rounded-md text-center">
+                {/* Odoo Partner Evaluation image */}
+                <div className="my-8 text-center">
                   <img 
-                    src="/odoo-partner-evaluation-checklist.png" 
-                    alt={language === 'ar' ? 'قائمة تحقق تقييم شريك أودو' : 'Odoo Partner Evaluation Checklist'}
-                    className="mx-auto max-w-full h-auto"
+                    src="/attached_assets/Odoo Partner Evaluation_1752231174001.png" 
+                    alt={language === 'ar' ? 'تقييم شريك أودو - الخصائص والأوصاف للاختيار المناسب' : 'Odoo Partner Evaluation - Characteristics and Descriptions for Right Selection'}
+                    className="mx-auto max-w-full h-auto rounded-lg shadow-sm"
                   />
                   <p className="text-sm text-gray-500 mt-2">
-                    {language === 'ar' ? 'قائمة تحقق تقييم شريك أودو' : 'Odoo Partner Evaluation Checklist'}
+                    {language === 'ar' ? 'معايير تقييم شريك أودو - دليل شامل لاختيار الشريك المناسب' : 'Odoo Partner Evaluation Criteria - Comprehensive Guide for Choosing the Right Partner'}
                   </p>
                 </div>
                 
