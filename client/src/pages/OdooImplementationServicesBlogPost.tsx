@@ -453,15 +453,15 @@ export default function OdooImplementationServicesBlogPost() {
                   </li>
                 </ul>
                 
-                {/* Features of Odoo ERP System image */}
-                <div className="my-8 bg-gray-100 p-4 rounded-md text-center">
+                {/* Odoo ERP Features image */}
+                <div className="my-8 text-center">
                   <img 
-                    src="/features-of-odoo-erp-system.png" 
-                    alt={language === 'ar' ? 'ميزات نظام أودو لتخطيط موارد المؤسسات' : 'Features of Odoo ERP System'}
-                    className="mx-auto max-w-full h-auto"
+                    src="/attached_assets/Odoo features_1752250429179.png" 
+                    alt={language === 'ar' ? 'ميزات أودو لتخطيط موارد المؤسسات - المحاسبة والمالية، إدارة المخزون، إدارة علاقات العملاء، الموارد البشرية' : 'Odoo ERP Features - Accounting and Finance, Inventory Management, CRM, Human Resources'}
+                    className="mx-auto max-w-full h-auto rounded-lg shadow-sm"
                   />
                   <p className="text-sm text-gray-500 mt-2">
-                    {language === 'ar' ? 'الميزات الرئيسية لنظام أودو لتخطيط موارد المؤسسات' : 'Key Features of Odoo ERP System'}
+                    {language === 'ar' ? 'الميزات الأساسية لنظام أودو: المحاسبة والمالية، إدارة المخزون، إدارة علاقات العملاء، والموارد البشرية' : 'Core Odoo ERP features: Accounting & Finance, Inventory Management, CRM, and Human Resources'}
                   </p>
                 </div>
                 
