@@ -89,7 +89,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
 import { LanguageProvider } from "@/contexts/LanguageContext";
-import ScrollToTop from "@/components/ScrollToTop";
+import { ScrollToTop } from "@/components/ScrollToTop";
 import { CriticalCSS } from "@/components/shared/CriticalCSS";
 
 // Loading fallback component
@@ -115,7 +115,6 @@ function Router() {
   
   return (
     <div className="flex flex-col min-h-screen">
-      <ScrollToTop />
       <Header />
       <div className="flex-grow">
         <Suspense fallback={<PageLoader />}>
@@ -297,6 +296,7 @@ function App() {
         <LanguageProvider>
           <TooltipProvider>
             <CriticalCSS />
+            <ScrollToTop />
             <Toaster />
             <Router />
           </TooltipProvider>

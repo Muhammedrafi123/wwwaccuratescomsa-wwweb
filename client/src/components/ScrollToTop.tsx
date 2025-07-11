@@ -1,18 +1,43 @@
-import { useEffect } from 'react';
-import { useLocation } from 'wouter';
+import { useState, useEffect } from 'react';
+import { ChevronUp } from 'lucide-react';
 
-/**
- * Component that scrolls the window to the top when the route changes
- * This is a side-effect component that doesn't render anything
- */
-export default function ScrollToTop() {
-  const [location] = useLocation();
-  
+export function ScrollToTop() {
+  const [isVisible, setIsVisible] = useState(false);
+
+  // Show button when page is scrolled down
   useEffect(() => {
-    // Always scroll instantly to top when page changes
-    window.scrollTo(0, 0);
-  }, [location]);
-  
-  // This component doesn't render anything
-  return null;
+    const toggleVisibility = () => {
+      if (window.pageYOffset > 300) {
+        setIsVisible(true);
+      } else {
+        setIsVisible(false);
+      }
+    };
+
+    window.addEventListener('scroll', toggleVisibility);
+
+    return () => window.removeEventListener('scroll', toggleVisibility);
+  }, []);
+
+  // Scroll to top smoothly
+  const scrollToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+
+  if (!isVisible) {
+    return null;
+  }
+
+  return (
+    <button
+      onClick={scrollToTop}
+      className="fixed bottom-8 right-8 z-50 bg-primary hover:bg-primary/90 text-white p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
+      aria-label="Scroll to top"
+    >
+      <ChevronUp className="h-6 w-6" />
+    </button>
+  );
 }
