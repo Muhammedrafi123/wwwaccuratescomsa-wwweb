@@ -889,12 +889,17 @@ export default function ImplementationApproachesBlogPost() {
                   }
                 </p>
                 
+                {/* Implementation Approaches Comparison image */}
                 <div className="my-8 text-center">
-                  <ImplementationApproachesComparisonChart className="mx-auto max-w-full" />
+                  <img 
+                    src="/attached_assets/Comparison chart of implementation approaches based on resource intensity and implementation speed_1752249963628.png" 
+                    alt={language === 'ar' ? 'مقارنة مناهج التطبيق - سرعة التطبيق مقابل مستوى المخاطر في استراتيجيات نشر المشاريع' : 'Implementation Approaches Comparison - Implementation Speed versus Risk Level in Project Deployment Strategies'}
+                    className="mx-auto max-w-full h-auto rounded-lg shadow-sm"
+                  />
                   <p className="text-sm text-gray-500 mt-2">
                     {language === 'ar'
-                      ? "رسم بياني مقارن لمناهج التطبيق بناءً على كثافة الموارد وسرعة التطبيق"
-                      : "Comparison chart of implementation approaches based on resource intensity and implementation speed"
+                      ? "مقارنة شاملة لمناهج التطبيق: البيج بانج، الهجين، المتوازي، والمرحلي بناءً على السرعة ومستوى المخاطر"
+                      : "Comprehensive comparison of implementation approaches: Big Bang, Hybrid, Parallel, and Phased Rollout based on speed and risk level"
                     }
                   </p>
                 </div>
