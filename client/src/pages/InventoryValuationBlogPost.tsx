@@ -478,17 +478,17 @@ export default function InventoryValuationBlogPost() {
                   </li>
                 </ul>
                 
-                {/* Comparison Image */}
-                <div className="my-8 bg-gray-100 p-4 rounded-md text-center">
+                {/* Inventory Valuation Methods Comparison image */}
+                <div className="my-8 text-center">
                   <img 
-                    src="/valuation-methods-comparison.png" 
-                    alt={language === 'ar' ? 'مقارنة طرق تقييم المخزون' : 'Comparison of Inventory Valuation Methods'}
-                    className="mx-auto max-w-full h-auto"
+                    src="/attached_assets/Inventory Valuation Methods Comparisons_1752231248889.png" 
+                    alt={language === 'ar' ? 'مقارنة طرق تقييم المخزون - السعر المعياري، الوارد أولاً يصرف أولاً، ومتوسط التكلفة' : 'Inventory Valuation Methods Comparison - Standard Price, FIFO, and Average Cost'}
+                    className="mx-auto max-w-full h-auto rounded-lg shadow-sm"
                   />
                   <p className="text-sm text-gray-500 mt-2">
                     {language === 'ar' 
-                      ? 'مقارنة طرق السعر المعياري والوارد أولاً يصرف أولاً ومتوسط التكلفة لتقييم المخزون'
-                      : 'Comparison of Standard Price, FIFO, and Average Cost valuation methods'
+                      ? 'مقارنة شاملة لطرق تقييم المخزون الثلاث: السعر المعياري، الوارد أولاً يصرف أولاً، ومتوسط التكلفة'
+                      : 'Comprehensive comparison of three inventory valuation methods: Standard Price, FIFO, and Average Cost'
                     }
                   </p>
                 </div>
