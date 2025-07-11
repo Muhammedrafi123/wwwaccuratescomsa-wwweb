@@ -39,14 +39,14 @@ export function ScrollToTop() {
   return (
     <button
       onClick={scrollToTop}
-      className="fixed bottom-20 right-6 z-[9999] bg-[#1EA18C] hover:bg-[#1EA18C]/90 text-white p-3 rounded-full shadow-xl border-2 border-white transition-all duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-[#1EA18C] focus:ring-offset-2"
+      className="fixed bottom-[5.5rem] right-6 z-[9999] bg-[#1EA18C] hover:bg-[#1EA18C]/90 text-white p-4 rounded-full shadow-lg transition-all duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-[#1EA18C] focus:ring-offset-2 animate-in slide-in-from-bottom-2 fade-in duration-300"
       aria-label="Scroll to top"
       style={{ 
-        minWidth: '48px',
-        minHeight: '48px'
+        minWidth: '56px',
+        minHeight: '56px'
       }}
     >
-      <ChevronUp className="h-5 w-5" />
+      <ChevronUp className="h-6 w-6" />
     </button>
   );
 }
