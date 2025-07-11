@@ -476,16 +476,16 @@ export default function ImplementationStepsBlogPost() {
                 </ul>
                 
                 {/* GAP Analysis Radar Chart Image */}
-                <div className="my-8 bg-gray-100 p-4 rounded-md text-center">
+                <div className="my-8 text-center">
                   <img 
-                    src="/gap-analysis-radar-chart.png" 
-                    alt={language === 'ar' ? 'مخطط تحليل الفجوة الراداري' : 'GAP Analysis Radar Chart'} 
-                    className="mx-auto max-w-full h-auto"
+                    src="/attached_assets/GAP Analysis Radar Chart_1752231093520.png" 
+                    alt={language === 'ar' ? 'مخطط تحليل الفجوة الراداري - تحليل الأداء الحالي مقابل المرغوب' : 'GAP Analysis Radar Chart - Current vs. Desired Performance Analysis'} 
+                    className="mx-auto max-w-full h-auto rounded-lg shadow-sm"
                   />
                   <p className="text-sm text-gray-500 mt-2">
                     {language === 'ar' 
-                      ? 'مخطط تحليل الفجوة الراداري - مقارنة الحالة الحالية مقابل المرغوبة'
-                      : 'GAP Analysis Radar Chart - Current vs. Desired State Comparison'
+                      ? 'مخطط تحليل الفجوة الراداري - تحليل الأداء العالي والمنحرف، تحقيق الأهداف الاستراتيجية، منخفض الأداء ومنحرف، متماشي لكن منخفض الأداء'
+                      : 'GAP Analysis Radar Chart - High-performing but misaligned, Achieving strategic goals, Low-performing and misaligned, Aligned but underperforming'
                     }
                   </p>
                 </div>
