@@ -454,7 +454,7 @@ export default function OdooImplementationServicesBlogPost() {
                 </ul>
                 
                 {/* Odoo ERP Features image */}
-                <div className="my-8 text-center">
+                <div className="my-6 text-center">
                   <img 
                     src="/attached_assets/Odoo features_1752250429179.png" 
                     alt={language === 'ar' ? 'ميزات أودو لتخطيط موارد المؤسسات - المحاسبة والمالية، إدارة المخزون، إدارة علاقات العملاء، الموارد البشرية' : 'Odoo ERP Features - Accounting and Finance, Inventory Management, CRM, Human Resources'}
