@@ -67,6 +67,32 @@ app.use((req, res, next) => {
   // Update sitemap dates on server startup
   await updateSitemapDates();
   
+  // Database redirects middleware - handle redirects from database
+  app.use(async (req, res, next) => {
+    // Skip API routes, static files, and special routes
+    if (req.path.startsWith("/api/") || 
+        req.path.startsWith("/attached_assets/") || 
+        req.path.includes(".") ||
+        req.path === "/sitemap.xml" ||
+        req.path === "/robots.txt") {
+      return next();
+    }
+
+    try {
+      // Check if there's a redirect for this path
+      const redirects = await import("./storage");
+      const redirect = await redirects.storage.getRedirectByPath(req.path);
+      
+      if (redirect && redirect.isActive) {
+        return res.redirect(redirect.statusCode, redirect.toPath);
+      }
+    } catch (error) {
+      console.error("Error checking redirects:", error);
+    }
+    
+    next();
+  });
+
   // SEO meta tag injection for social media crawlers
   app.use(async (req, res, next) => {
     // Skip API routes, static files, and special routes

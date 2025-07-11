@@ -18,6 +18,7 @@ export interface IStorage {
   // Redirect operations
   getAllRedirects(): Promise<Redirect[]>;
   getRedirectByFromPath(fromPath: string): Promise<Redirect | undefined>;
+  getRedirectByPath(path: string): Promise<Redirect | undefined>;
   createRedirect(redirect: InsertRedirect): Promise<Redirect>;
   updateRedirect(id: number, redirect: Partial<InsertRedirect>): Promise<Redirect>;
   deleteRedirect(id: number): Promise<void>;
@@ -91,6 +92,11 @@ export class DatabaseStorage implements IStorage {
 
   async getRedirectByFromPath(fromPath: string): Promise<Redirect | undefined> {
     const [redirect] = await db.select().from(redirects).where(eq(redirects.fromPath, fromPath));
+    return redirect || undefined;
+  }
+
+  async getRedirectByPath(path: string): Promise<Redirect | undefined> {
+    const [redirect] = await db.select().from(redirects).where(eq(redirects.fromPath, path));
     return redirect || undefined;
   }
 
