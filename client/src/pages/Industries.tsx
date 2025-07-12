@@ -120,7 +120,7 @@ export default function Industries() {
     },
     {
       icon: <Truck className="h-12 w-12 text-primary" />,
-      title: 'Transportation & Logistics',
+      title: 'Transportation',
       description: 'Drive efficiency with route optimization, fleet management, and end-to-end visibility.',
       challenges: ['Manual route planning', 'No warehouse visibility', 'Reactive maintenance'],
       solutions: ['Route optimization', 'Fleet management', 'Real-time tracking'],
@@ -245,7 +245,7 @@ export default function Industries() {
                   {/* Challenges */}
                   <div>
                     <div className={`flex items-center mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <div className="p-1 bg-red-100 rounded-full mr-2">
+                      <div className={`p-1 bg-red-100 rounded-full ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <div className="w-2 h-2 bg-red-500 rounded-full"></div>
                       </div>
                       <h4 className="font-semibold text-gray-900">
@@ -265,7 +265,7 @@ export default function Industries() {
                   {/* Solutions */}
                   <div>
                     <div className={`flex items-center mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <div className="p-1 bg-primary/20 rounded-full mr-2">
+                      <div className={`p-1 bg-primary/20 rounded-full ${language === 'ar' ? 'ml-2' : 'mr-2'}`}>
                         <CheckCircle className="w-3 h-3 text-primary" />
                       </div>
                       <h4 className="font-semibold text-gray-900">
