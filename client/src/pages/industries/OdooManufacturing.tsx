@@ -1,7 +1,7 @@
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Helmet } from "react-helmet";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2, Factory, Cog, BarChart3, Shield, Wrench, Package } from "lucide-react";
+import { CheckCircle2, Factory, Cog, BarChart3, Shield, Wrench, Package, Clock, TrendingUp, Star, ArrowRight, Settings, FileText, AlertTriangle, PlayCircle } from "lucide-react";
 import { Link } from "wouter";
 
 export default function OdooManufacturing() {

@@ -1,7 +1,7 @@
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Helmet } from "react-helmet";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2, Truck, Route, Wrench, BarChart3, MapPin, Phone } from "lucide-react";
+import { CheckCircle2, Truck, Route, Wrench, BarChart3, MapPin, Phone, Shield, Zap, TrendingUp, Star, ArrowRight, Settings, AlertTriangle, PlayCircle, Clock } from "lucide-react";
 import { Link } from "wouter";
 
 export default function OdooTransportation() {

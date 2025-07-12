@@ -1,7 +1,7 @@
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Helmet } from "react-helmet";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2, FileText, Clock, Calculator, Users, Phone, Receipt } from "lucide-react";
+import { CheckCircle2, FileText, Clock, Calculator, Users, Phone, Receipt, Shield, Zap, TrendingUp, Star, ArrowRight, Settings, AlertTriangle, PlayCircle } from "lucide-react";
 import { Link } from "wouter";
 
 export default function OdooContracting() {
