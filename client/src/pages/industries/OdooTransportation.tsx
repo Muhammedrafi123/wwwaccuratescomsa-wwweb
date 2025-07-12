@@ -114,13 +114,13 @@ export default function OdooTransportation() {
         <div className="relative bg-gradient-to-r from-cyan-50 to-cyan-100 py-20">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className={`text-4xl lg:text-6xl font-bold text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+              <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 text-center">
                 {language === 'ar' 
                   ? 'قد الكفاءة مع أودو للنقل'
                   : 'Drive Efficiency with Odoo Transportation'
                 }
               </h1>
-              <p className={`text-xl text-gray-600 mb-8 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+              <p className="text-xl text-gray-600 mb-8 text-center">
                 {language === 'ar'
                   ? 'من المستودع إلى التسليم، احصل على الرؤية والتحكم الشاملين.'
                   : 'From warehouse to delivery, gain end-to-end visibility and control.'
@@ -128,7 +128,7 @@ export default function OdooTransportation() {
               </p>
               <Link href="/contact">
                 <Button size="lg" className="bg-primary hover:bg-primary/90 text-white">
-                  <Truck className="mr-2 h-5 w-5" />
+                  <Truck className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                   {language === 'ar' ? 'تحدث عن اللوجستيات' : 'Talk Logistics'}
                 </Button>
               </Link>
@@ -180,7 +180,7 @@ export default function OdooTransportation() {
             </h2>
             <div className="grid md:grid-cols-3 gap-8">
               {features.map((feature, index) => (
-                <div key={index} className={`text-center ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                <div key={index} className="text-center">
                   <div className="flex justify-center mb-4">
                     {feature.icon}
                   </div>
@@ -193,13 +193,13 @@ export default function OdooTransportation() {
 
           {/* Testimonial */}
           <div className="bg-gray-50 rounded-lg p-8 mb-16">
-            <blockquote className={`text-lg italic text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+            <blockquote className="text-lg italic text-gray-700 mb-4 text-center">
               "{language === 'ar' 
                 ? 'أوقات التسليم انخفضت إلى النصف وتكاليف اللوجستيات انخفضت بنسبة 10%'
                 : 'Delivery times halved and logistics costs down 10%'
               }"
             </blockquote>
-            <cite className={`text-primary font-semibold ${language === 'ar' ? 'text-right' : 'text-left'} block`}>
+            <cite className="text-primary font-semibold text-center block">
               {language === 'ar' ? '— شركة لوجستيات إقليمية' : '— Regional Logistics Firm'}
             </cite>
           </div>
@@ -229,7 +229,7 @@ export default function OdooTransportation() {
             </h3>
             <Link href="/contact">
               <Button size="lg" variant="secondary">
-                <Phone className="mr-2 h-5 w-5" />
+                <Phone className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                 {language === 'ar' ? 'احصل على استشارة' : 'Get a Consultation'}
               </Button>
             </Link>
