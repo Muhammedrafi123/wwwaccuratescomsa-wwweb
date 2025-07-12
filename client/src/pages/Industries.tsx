@@ -173,21 +173,21 @@ export default function Industries() {
 
               {/* Stats */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto mb-16">
-                <div className="text-center">
-                  <div className="text-4xl font-bold text-primary mb-2">200+</div>
-                  <div className="text-gray-600">
+                <div className="text-center p-6 bg-white/10 backdrop-blur-sm rounded-xl border border-white/20 hover:bg-white/20 transition-all duration-300">
+                  <div className="text-4xl font-bold text-primary mb-3">200+</div>
+                  <div className={`text-gray-600 leading-relaxed ${language === 'ar' ? 'text-right' : 'text-left'} text-center`}>
                     {language === 'ar' ? 'عميل راضٍ' : 'Satisfied Clients'}
                   </div>
                 </div>
-                <div className="text-center">
-                  <div className="text-4xl font-bold text-primary mb-2">15+</div>
-                  <div className="text-gray-600">
+                <div className="text-center p-6 bg-white/10 backdrop-blur-sm rounded-xl border border-white/20 hover:bg-white/20 transition-all duration-300">
+                  <div className="text-4xl font-bold text-primary mb-3">15+</div>
+                  <div className={`text-gray-600 leading-relaxed ${language === 'ar' ? 'text-right' : 'text-left'} text-center`}>
                     {language === 'ar' ? 'صناعة مختلفة' : 'Different Industries'}
                   </div>
                 </div>
-                <div className="text-center">
-                  <div className="text-4xl font-bold text-primary mb-2">98%</div>
-                  <div className="text-gray-600">
+                <div className="text-center p-6 bg-white/10 backdrop-blur-sm rounded-xl border border-white/20 hover:bg-white/20 transition-all duration-300">
+                  <div className="text-4xl font-bold text-primary mb-3">98%</div>
+                  <div className={`text-gray-600 leading-relaxed ${language === 'ar' ? 'text-right' : 'text-left'} text-center`}>
                     {language === 'ar' ? 'معدل نجاح التنفيذ' : 'Implementation Success Rate'}
                   </div>
                 </div>
