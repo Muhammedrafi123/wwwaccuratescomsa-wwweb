@@ -252,11 +252,11 @@ export default function Industries() {
                         {language === 'ar' ? 'التحديات' : 'Challenges'}
                       </h4>
                     </div>
-                    <ul className="space-y-2">
+                    <ul className={`space-y-2 ${language === 'ar' ? 'mr-4' : 'ml-4'}`}>
                       {industry.challenges.slice(0, 2).map((challenge, idx) => (
                         <li key={idx} className={`flex items-start text-sm text-gray-600 ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                          <div className={`w-1 h-1 bg-red-400 rounded-full mt-2 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}></div>
-                          <span>{challenge}</span>
+                          <div className={`w-1 h-1 bg-red-400 rounded-full mt-2 flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}></div>
+                          <span className="leading-relaxed">{challenge}</span>
                         </li>
                       ))}
                     </ul>
@@ -272,11 +272,11 @@ export default function Industries() {
                         {language === 'ar' ? 'الحلول' : 'Solutions'}
                       </h4>
                     </div>
-                    <ul className="space-y-2">
+                    <ul className={`space-y-2 ${language === 'ar' ? 'mr-4' : 'ml-4'}`}>
                       {industry.solutions.slice(0, 2).map((solution, idx) => (
                         <li key={idx} className={`flex items-start text-sm text-gray-600 ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                          <div className={`w-1 h-1 bg-primary rounded-full mt-2 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`}></div>
-                          <span>{solution}</span>
+                          <div className={`w-1 h-1 bg-primary rounded-full mt-2 flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}></div>
+                          <span className="leading-relaxed">{solution}</span>
                         </li>
                       ))}
                     </ul>
