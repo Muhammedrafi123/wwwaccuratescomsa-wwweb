@@ -166,7 +166,7 @@ export default function PricingPromo() {
                               {language === 'ar' ? '3000- ريال' : '-3,000 SAR'}
                             </span>
                           </div>
-                          <span className="text-gray-700 font-bold">4,000 SAR</span>
+                          <span className="text-gray-700 font-bold">5,000 SAR</span>
                         </div>
                       </div>
 
@@ -176,7 +176,7 @@ export default function PricingPromo() {
                           <span className="text-gray-600">
                             {language === 'ar' ? 'المجموع (بدون خصم)' : 'Individual Total'}
                           </span>
-                          <span className="text-gray-600 line-through">29,000 SAR</span>
+                          <span className="text-gray-600 line-through">30,000 SAR</span>
                         </div>
                         <div className="flex items-center justify-between">
                           <span className="text-primary font-medium">
@@ -186,7 +186,7 @@ export default function PricingPromo() {
                         </div>
                         <div className="flex items-center justify-between text-xl font-bold text-gray-900 pt-2 border-t">
                           <span>{language === 'ar' ? 'الإجمالي' : 'Total Package'}</span>
-                          <span className="text-primary">22,000 SAR</span>
+                          <span className="text-primary">23,000 SAR</span>
                         </div>
                       </div>
                     </div>

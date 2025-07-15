@@ -156,7 +156,7 @@ export default function OdooImplementationPricing() {
   };
 
   // Data and Constants
-  const coreModulePrices = [7000, 6000, 5000, 4000];
+  const coreModulePrices = [7000, 6000, 5000, 5000];
   const coreModuleDetails = [
     { 
       id: 'sales', 
@@ -359,8 +359,8 @@ export default function OdooImplementationPricing() {
               <Section 
                 title={language === 'ar' ? '1. وحدات الأعمال الأساسية' : '1. Core Business Modules'}
                 description={language === 'ar' 
-                  ? 'اختر الحزمة المثالية لك. الوحدة الأولى بـ 7,000 ريال، مع خصومات متدرجة للوحدات الإضافية بإجمالي 22,000 ريال للأربع وحدات.'
-                  : 'Build your perfect package. The first module is SAR 7,000, with each additional module offered at a decreasing rate for a total of SAR 22,000 for all four.'
+                  ? 'اختر الحزمة المثالية لك. الوحدة الأولى بـ 7,000 ريال، مع خصومات متدرجة للوحدات الإضافية بإجمالي 23,000 ريال للأربع وحدات.'
+                  : 'Build your perfect package. The first module is SAR 7,000, with each additional module offered at a decreasing rate for a total of SAR 23,000 for all four.'
                 }
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
