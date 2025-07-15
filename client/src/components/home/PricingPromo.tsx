@@ -163,7 +163,7 @@ export default function PricingPromo() {
                               {language === 'ar' ? 'المحاسبة' : 'Accounting'}
                             </span>
                             <span className="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded">
-                              {language === 'ar' ? '3000- ريال' : '-3,000 SAR'}
+                              {language === 'ar' ? '2000- ريال' : '-2,000 SAR'}
                             </span>
                           </div>
                           <span className="text-gray-700 font-bold">5,000 SAR</span>
