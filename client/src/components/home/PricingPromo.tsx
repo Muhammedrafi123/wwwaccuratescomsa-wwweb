@@ -38,13 +38,13 @@ export default function PricingPromo() {
                   <h2 className="text-3xl md:text-5xl font-bold text-gray-900 leading-tight">
                     {language === 'ar' ? (
                       <>
-                        وفر حتى <span className="text-primary">7,000 ريال</span>
+                        وفر حتى <span className="text-primary">5,000 ريال</span>
                         <br />
                         على تطبيق أودو
                       </>
                     ) : (
                       <>
-                        Save up to <span className="text-primary">7,000 SAR</span>
+                        Save up to <span className="text-primary">5,000 SAR</span>
                         <br />
                         on Odoo Implementation
                       </>
@@ -176,13 +176,13 @@ export default function PricingPromo() {
                           <span className="text-gray-600">
                             {language === 'ar' ? 'المجموع (بدون خصم)' : 'Individual Total'}
                           </span>
-                          <span className="text-gray-600 line-through">30,000 SAR</span>
+                          <span className="text-gray-600 line-through">28,000 SAR</span>
                         </div>
                         <div className="flex items-center justify-between">
                           <span className="text-primary font-medium">
                             {language === 'ar' ? 'خصم الحزمة المتكاملة' : 'Complete Bundle Discount'}
                           </span>
-                          <span className="text-primary font-bold">-7,000 SAR</span>
+                          <span className="text-primary font-bold">-5,000 SAR</span>
                         </div>
                         <div className="flex items-center justify-between text-xl font-bold text-gray-900 pt-2 border-t">
                           <span>{language === 'ar' ? 'الإجمالي' : 'Total Package'}</span>
@@ -197,7 +197,7 @@ export default function PricingPromo() {
                     <Calculator className="h-6 w-6" />
                   </div>
                   <div className="absolute -bottom-4 -left-4 bg-green-500 text-white px-4 py-2 rounded-full shadow-lg text-sm font-bold">
-                    {language === 'ar' ? 'وفر 7000 ريال' : 'Save 7,000 SAR'}
+                    {language === 'ar' ? 'وفر 5000 ريال' : 'Save 5,000 SAR'}
                   </div>
                 </div>
               </div>
