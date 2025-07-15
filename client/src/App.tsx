@@ -148,14 +148,14 @@ function Router() {
             return null; 
           }} />
 
-          {/* Industry Pages */}
-          <Route path="/industries" component={Industries} />
+          {/* Industry Pages - TEMPORARILY HIDDEN */}
+          {/* <Route path="/industries" component={Industries} />
           <Route path="/industries/retail" component={OdooRetail} />
           <Route path="/industries/construction" component={OdooConstruction} />
           <Route path="/industries/manufacturing" component={OdooManufacturing} />
           <Route path="/industries/contracting" component={OdooContracting} />
           <Route path="/industries/rental" component={OdooRental} />
-          <Route path="/industries/transportation" component={OdooTransportation} />
+          <Route path="/industries/transportation" component={OdooTransportation} /> */}
 
           <Route path="/services/odoo-integration" component={OdooIntegration} />
           <Route path="/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
@@ -225,14 +225,14 @@ function Router() {
             return null; 
           }} />
 
-          {/* Arabic Industry Pages */}
-          <Route path="/ar/industries" component={Industries} />
+          {/* Arabic Industry Pages - TEMPORARILY HIDDEN */}
+          {/* <Route path="/ar/industries" component={Industries} />
           <Route path="/ar/industries/retail" component={OdooRetail} />
           <Route path="/ar/industries/construction" component={OdooConstruction} />
           <Route path="/ar/industries/manufacturing" component={OdooManufacturing} />
           <Route path="/ar/industries/contracting" component={OdooContracting} />
           <Route path="/ar/industries/rental" component={OdooRental} />
-          <Route path="/ar/industries/transportation" component={OdooTransportation} />
+          <Route path="/ar/industries/transportation" component={OdooTransportation} /> */}
 
           <Route path="/ar/services/odoo-integration" component={OdooIntegration} />
           <Route path="/ar/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
