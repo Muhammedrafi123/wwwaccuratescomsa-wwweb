@@ -152,7 +152,7 @@ export default function OdooRetail() {
                   <Link href="/contact">
                     <Button size="lg" className="bg-white text-primary hover:bg-gray-100 font-semibold shadow-xl">
                       <PlayCircle className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                      {language === 'ar' ? 'احصل على عرض مجاني / استشارة' : 'Get Free Demo / Consultation'}
+                      {language === 'ar' ? 'احصل على عرض مجاني' : 'Get Free Demo'}
                     </Button>
                   </Link>
                 </div>
@@ -636,7 +636,7 @@ export default function OdooRetail() {
             <Link href="/contact">
               <Button size="lg" className="bg-white text-primary hover:bg-gray-100 shadow-xl text-lg px-8 py-4">
                 <PlayCircle className={`h-6 w-6 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                {language === 'ar' ? 'احصل على عرض مجاني / استشارة' : 'Get Free Demo / Consultation'}
+                {language === 'ar' ? 'احصل على عرض مجاني' : 'Get Free Demo'}
               </Button>
             </Link>
           </div>
