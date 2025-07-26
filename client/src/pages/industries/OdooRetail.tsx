@@ -420,68 +420,71 @@ export default function OdooRetail() {
             </div>
           </div>
 
-          {/* Customer Success Story */}
+          {/* Our Retail Clients */}
           <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
-              <div className={language === 'ar' ? 'text-right' : 'text-left'}>
-                <div className="flex items-center mb-6">
-                  <div className="flex text-yellow-400 mb-2">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="h-5 w-5 fill-current" />
-                    ))}
-                  </div>
-                  <span className={`text-gray-600 ${language === 'ar' ? 'mr-3' : 'ml-3'}`}>
-                    {language === 'ar' ? 'تقييم العميل' : 'Client Success'}
-                  </span>
+            <div className="text-center mb-12">
+              <h3 className="text-3xl font-bold text-gray-900 mb-4">
+                {language === 'ar' ? 'عملاؤنا في قطاع التجزئة' : 'Our Retail Clients'}
+              </h3>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                {language === 'ar'
+                  ? 'نفخر بخدمة الشركات الرائدة في قطاع التجارة والتجزئة في المملكة العربية السعودية'
+                  : 'Proudly serving leading retail and trading companies across Saudi Arabia'
+                }
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {/* Al Faraj Arts & Glass */}
+              <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                <div className="bg-white rounded-lg p-4 mb-4 mx-auto w-16 h-16 flex items-center justify-center shadow-sm">
+                  <ShoppingCart className="h-8 w-8 text-primary" />
                 </div>
-                
-                <blockquote className="text-2xl italic text-gray-700 mb-6 leading-relaxed">
-                  "{language === 'ar' 
-                    ? 'نظام أودو نقطة البيع حسن من تجربة العملاء وساعدنا في إدارة المخزون بشكل أكثر فعالية. النظام سهل الاستخدام ومتوافق مع متطلبات الزكاة والضريبة والجمارك.'
-                    : 'Odoo POS improved our customer experience and helped us manage inventory more effectively. The system is user-friendly and ZATCA compliant.'
-                  }"
-                </blockquote>
-                
-                <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <div className={`bg-primary/10 rounded-full p-3 ${language === 'ar' ? 'ml-4' : 'mr-4'}`}>
-                    <ShoppingCart className="h-6 w-6 text-primary" />
-                  </div>
-                  <div className={language === 'ar' ? 'text-right' : 'text-left'}>
-                    <cite className="text-primary font-bold text-lg block">
-                      {language === 'ar' ? 'مشاتل الدمام' : 'Dammam Nurseries'}
-                    </cite>
-                    <span className="text-gray-600">
-                      {language === 'ar' ? 'تجارة التجزئة - الدمام' : 'Retail Business - Dammam'}
-                    </span>
-                  </div>
-                </div>
+                <h4 className="font-bold text-gray-900 mb-2">
+                  {language === 'ar' ? 'الفرج للفنون والزجاج' : 'Al Faraj Arts & Glass'}
+                </h4>
+                <p className="text-gray-600 text-sm">
+                  {language === 'ar' ? 'الدمام' : 'Dammam'}
+                </p>
               </div>
-              
-              <div className="grid grid-cols-2 gap-6">
-                <div className="bg-primary/5 rounded-xl p-6 text-center">
-                  <div className="text-3xl font-bold text-primary mb-2">35%</div>
-                  <div className="text-gray-600 font-medium">
-                    {language === 'ar' ? 'تحسين سرعة الخدمة' : 'Faster Service'}
-                  </div>
+
+              {/* Technical Trade Company */}
+              <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                <div className="bg-white rounded-lg p-4 mb-4 mx-auto w-16 h-16 flex items-center justify-center shadow-sm">
+                  <ShoppingCart className="h-8 w-8 text-primary" />
                 </div>
-                <div className="bg-green-50 rounded-xl p-6 text-center">
-                  <div className="text-3xl font-bold text-green-600 mb-2">60%</div>
-                  <div className="text-gray-600 font-medium">
-                    {language === 'ar' ? 'تقليل أخطاء المخزون' : 'Reduced Stock Errors'}
-                  </div>
+                <h4 className="font-bold text-gray-900 mb-2">
+                  {language === 'ar' ? 'شركة التجارة التقنية' : 'Technical Trade Company'}
+                </h4>
+                <p className="text-gray-600 text-sm">
+                  {language === 'ar' ? 'الرياض' : 'Riyadh'}
+                </p>
+              </div>
+
+              {/* Dammam Nurseries */}
+              <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                <div className="bg-white rounded-lg p-4 mb-4 mx-auto w-16 h-16 flex items-center justify-center shadow-sm">
+                  <ShoppingCart className="h-8 w-8 text-primary" />
                 </div>
-                <div className="bg-blue-50 rounded-xl p-6 text-center">
-                  <div className="text-3xl font-bold text-blue-600 mb-2">100%</div>
-                  <div className="text-gray-600 font-medium">
-                    {language === 'ar' ? 'متوافق مع الزكاة والضريبة والجمارك' : 'ZATCA Compliant'}
-                  </div>
+                <h4 className="font-bold text-gray-900 mb-2">
+                  {language === 'ar' ? 'مشاتل الدمام' : 'Dammam Nurseries'}
+                </h4>
+                <p className="text-gray-600 text-sm">
+                  {language === 'ar' ? 'الدمام' : 'Dammam'}
+                </p>
+              </div>
+
+              {/* Dareen International */}
+              <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                <div className="bg-white rounded-lg p-4 mb-4 mx-auto w-16 h-16 flex items-center justify-center shadow-sm">
+                  <ShoppingCart className="h-8 w-8 text-primary" />
                 </div>
-                <div className="bg-purple-50 rounded-xl p-6 text-center">
-                  <div className="text-3xl font-bold text-purple-600 mb-2">24/7</div>
-                  <div className="text-gray-600 font-medium">
-                    {language === 'ar' ? 'مزامنة المخزون' : 'Inventory Sync'}
-                  </div>
-                </div>
+                <h4 className="font-bold text-gray-900 mb-2">
+                  {language === 'ar' ? 'دارين الدولية للأمن والسلامة' : 'Dareen International Security'}
+                </h4>
+                <p className="text-gray-600 text-sm">
+                  {language === 'ar' ? 'جدة' : 'Jeddah'}
+                </p>
               </div>
             </div>
           </div>
