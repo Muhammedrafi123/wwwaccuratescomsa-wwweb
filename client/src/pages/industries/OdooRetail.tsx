@@ -2,6 +2,12 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { Helmet } from "react-helmet";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, ShoppingCart, Smartphone, BarChart3, Users, CreditCard, Package, Clock, Shield, Zap, TrendingUp, Star, ArrowRight, Settings, FileText, AlertTriangle, PlayCircle, Factory } from "lucide-react";
+
+// Import retail client logos
+import alFarajArtsLogo from "@assets/Al Faraj Arts.png";
+import technicalTradeLogo from "@assets/TECHNICAL TRADE COMPANY FOR TRADING.png";
+import dammamNurseriesLogo from "@assets/Dammam Nurseries.png";
+import dareenInternationalLogo from "@assets/Dareen International Security and Safety Co..png";
 import { Link } from "wouter";
 
 export default function OdooRetail() {
@@ -372,6 +378,113 @@ export default function OdooRetail() {
             </div>
           </div>
 
+          {/* Key Benefits */}
+          <div className="bg-gradient-to-r from-primary/5 to-primary/10 rounded-2xl p-12 mb-20">
+            <div className="text-center mb-12">
+              <h3 className="text-3xl font-bold text-gray-900 mb-4">
+                {language === 'ar' ? 'الفوائد الرئيسية لحلول أودو للتجزئة' : 'Key Benefits of Odoo Retail Solutions'}
+              </h3>
+              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+                {language === 'ar'
+                  ? 'اكتشف كيف تحسن حلول أودو من عمليات التجزئة وتزيد من الكفاءة التشغيلية'
+                  : 'Discover how Odoo solutions enhance retail operations and improve operational efficiency'
+                }
+              </p>
+            </div>
+            
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div className="bg-primary/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
+                  <Clock className="h-6 w-6 text-primary" />
+                </div>
+                <h4 className="text-xl font-bold text-gray-900 mb-3">
+                  {language === 'ar' ? 'تسريع عمليات البيع' : 'Faster Checkout Process'}
+                </h4>
+                <p className="text-gray-600">
+                  {language === 'ar'
+                    ? 'نظام نقطة البيع المتطور يقلل من أوقات الانتظار ويحسن تجربة العملاء'
+                    : 'Advanced POS system reduces waiting times and improves customer experience'
+                  }
+                </p>
+              </div>
+
+              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div className="bg-green-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
+                  <Package className="h-6 w-6 text-green-600" />
+                </div>
+                <h4 className="text-xl font-bold text-gray-900 mb-3">
+                  {language === 'ar' ? 'إدارة أفضل للمخزون' : 'Better Inventory Management'}
+                </h4>
+                <p className="text-gray-600">
+                  {language === 'ar'
+                    ? 'تتبع المخزون في الوقت الفعلي وتقليل نفاد المخزون والفائض'
+                    : 'Real-time inventory tracking reduces stockouts and overstock situations'
+                  }
+                </p>
+              </div>
+
+              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div className="bg-blue-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
+                  <Shield className="h-6 w-6 text-blue-600" />
+                </div>
+                <h4 className="text-xl font-bold text-gray-900 mb-3">
+                  {language === 'ar' ? 'الامتثال للزكاة والضريبة والجمارك' : 'ZATCA Compliance'}
+                </h4>
+                <p className="text-gray-600">
+                  {language === 'ar'
+                    ? 'نظام الفوترة الإلكترونية متوافق بالكامل مع متطلبات الزكاة والضريبة والجمارك'
+                    : 'E-invoicing system fully compliant with ZATCA requirements'
+                  }
+                </p>
+              </div>
+
+              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div className="bg-purple-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
+                  <BarChart3 className="h-6 w-6 text-purple-600" />
+                </div>
+                <h4 className="text-xl font-bold text-gray-900 mb-3">
+                  {language === 'ar' ? 'تقارير وإحصائيات شاملة' : 'Comprehensive Analytics'}
+                </h4>
+                <p className="text-gray-600">
+                  {language === 'ar'
+                    ? 'تقارير مفصلة عن المبيعات والأرباح وسلوك العملاء لاتخاذ قرارات مبنية على البيانات'
+                    : 'Detailed reports on sales, profits, and customer behavior for data-driven decisions'
+                  }
+                </p>
+              </div>
+
+              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div className="bg-yellow-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
+                  <Users className="h-6 w-6 text-yellow-600" />
+                </div>
+                <h4 className="text-xl font-bold text-gray-900 mb-3">
+                  {language === 'ar' ? 'إدارة علاقات العملاء' : 'Customer Relationship Management'}
+                </h4>
+                <p className="text-gray-600">
+                  {language === 'ar'
+                    ? 'نظام إدارة علاقات العملاء المدمج لتتبع المبيعات وبناء علاقات طويلة الأمد'
+                    : 'Integrated CRM system to track sales and build long-term customer relationships'
+                  }
+                </p>
+              </div>
+
+              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div className="bg-red-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
+                  <TrendingUp className="h-6 w-6 text-red-600" />
+                </div>
+                <h4 className="text-xl font-bold text-gray-900 mb-3">
+                  {language === 'ar' ? 'زيادة الكفاءة التشغيلية' : 'Improved Operational Efficiency'}
+                </h4>
+                <p className="text-gray-600">
+                  {language === 'ar'
+                    ? 'أتمتة العمليات التجارية وتقليل الأخطاء البشرية وتوفير الوقت والجهد'
+                    : 'Automate business processes, reduce human errors, and save time and effort'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+
           {/* Our Retail Clients */}
           <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
             <div className="text-center mb-12">
@@ -389,8 +502,12 @@ export default function OdooRetail() {
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
               {/* Al Faraj Arts & Glass */}
               <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
-                <div className="bg-white rounded-lg p-4 mb-4 mx-auto w-16 h-16 flex items-center justify-center shadow-sm">
-                  <ShoppingCart className="h-8 w-8 text-primary" />
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={alFarajArtsLogo} 
+                    alt="Al Faraj Arts & Glass logo" 
+                    className="h-20 object-contain"
+                  />
                 </div>
                 <h4 className="font-bold text-gray-900 mb-2">
                   {language === 'ar' ? 'الفرج للفنون والزجاج' : 'Al Faraj Arts & Glass'}
@@ -402,8 +519,12 @@ export default function OdooRetail() {
 
               {/* Technical Trade Company */}
               <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
-                <div className="bg-white rounded-lg p-4 mb-4 mx-auto w-16 h-16 flex items-center justify-center shadow-sm">
-                  <ShoppingCart className="h-8 w-8 text-primary" />
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={technicalTradeLogo} 
+                    alt="Technical Trade Company logo" 
+                    className="h-20 object-contain"
+                  />
                 </div>
                 <h4 className="font-bold text-gray-900 mb-2">
                   {language === 'ar' ? 'شركة التجارة التقنية' : 'Technical Trade Company'}
@@ -415,8 +536,12 @@ export default function OdooRetail() {
 
               {/* Dammam Nurseries */}
               <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
-                <div className="bg-white rounded-lg p-4 mb-4 mx-auto w-16 h-16 flex items-center justify-center shadow-sm">
-                  <ShoppingCart className="h-8 w-8 text-primary" />
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={dammamNurseriesLogo} 
+                    alt="Dammam Nurseries logo" 
+                    className="h-20 object-contain"
+                  />
                 </div>
                 <h4 className="font-bold text-gray-900 mb-2">
                   {language === 'ar' ? 'مشاتل الدمام' : 'Dammam Nurseries'}
@@ -428,8 +553,12 @@ export default function OdooRetail() {
 
               {/* Dareen International */}
               <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
-                <div className="bg-white rounded-lg p-4 mb-4 mx-auto w-16 h-16 flex items-center justify-center shadow-sm">
-                  <ShoppingCart className="h-8 w-8 text-primary" />
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={dareenInternationalLogo} 
+                    alt="Dareen International Security and Safety Co. logo" 
+                    className="h-20 object-contain"
+                  />
                 </div>
                 <h4 className="font-bold text-gray-900 mb-2">
                   {language === 'ar' ? 'دارين الدولية للأمن والسلامة' : 'Dareen International Security'}
