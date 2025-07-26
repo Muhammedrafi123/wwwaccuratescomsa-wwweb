@@ -152,37 +152,9 @@ export default function OdooRetail() {
                   <Link href="/contact">
                     <Button size="lg" className="bg-white text-primary hover:bg-gray-100 font-semibold shadow-xl">
                       <PlayCircle className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                      {language === 'ar' ? 'شاهد العرض التوضيحي' : 'Watch Demo'}
+                      {language === 'ar' ? 'احصل على عرض مجاني / استشارة' : 'Get Free Demo / Consultation'}
                     </Button>
                   </Link>
-                  <Link href="/contact">
-                    <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-primary">
-                      {language === 'ar' ? 'احجز استشارة مجانية' : 'Free Consultation'}
-                      <ArrowRight className={`h-5 w-5 ${language === 'ar' ? 'mr-2 rotate-180' : 'ml-2'}`} />
-                    </Button>
-                  </Link>
-                </div>
-                
-                {/* Quick Stats */}
-                <div className="grid grid-cols-3 gap-6">
-                  <div className="text-center">
-                    <div className="text-2xl font-bold text-white">30%</div>
-                    <div className="text-white/80 text-sm">
-                      {language === 'ar' ? 'تحسين في السرعة' : 'Faster Checkout'}
-                    </div>
-                  </div>
-                  <div className="text-center">
-                    <div className="text-2xl font-bold text-white">60%</div>
-                    <div className="text-white/80 text-sm">
-                      {language === 'ar' ? 'تقليل نفاد المخزون' : 'Fewer Stockouts'}
-                    </div>
-                  </div>
-                  <div className="text-center">
-                    <div className="text-2xl font-bold text-white">100%</div>
-                    <div className="text-white/80 text-sm">
-                      {language === 'ar' ? 'متوافق مع الزكاة والضريبة والجمارك' : 'ZATCA Compliant'}
-                    </div>
-                  </div>
                 </div>
               </div>
               
@@ -664,7 +636,7 @@ export default function OdooRetail() {
             <Link href="/contact">
               <Button size="lg" className="bg-white text-primary hover:bg-gray-100 shadow-xl text-lg px-8 py-4">
                 <PlayCircle className={`h-6 w-6 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                {language === 'ar' ? 'احجز عرضاً توضيحياً مجانياً' : 'Get Your Free Demo'}
+                {language === 'ar' ? 'احصل على عرض مجاني / استشارة' : 'Get Free Demo / Consultation'}
               </Button>
             </Link>
           </div>
