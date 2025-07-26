@@ -571,48 +571,25 @@ export default function OdooRetail() {
           </div>
 
           {/* CTA Section */}
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-gradient-to-br from-gray-900 to-gray-800 text-white rounded-2xl p-8 text-center hover:shadow-2xl transition-shadow duration-300">
-              <div className="bg-white/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center">
-                <FileText className="h-8 w-8 text-white" />
-              </div>
-              <h3 className="text-2xl font-bold mb-4">
-                {language === 'ar' ? 'دراسة حالة مفصلة' : 'Detailed Case Study'}
-              </h3>
-              <p className="text-white/80 mb-6">
-                {language === 'ar'
-                  ? 'اكتشف كيف ساعدنا تاجر متعدد المنافذ على تقليل نفاد المخزون بنسبة 60%'
-                  : 'Learn how we helped a multi-outlet retailer reduce stockouts by 60%'
-                }
-              </p>
-              <Link href="/clients">
-                <Button size="lg" className="bg-white text-gray-900 hover:bg-gray-100">
-                  {language === 'ar' ? 'اقرأ دراسة الحالة' : 'Read Case Study'}
-                  <ArrowRight className={`h-5 w-5 ${language === 'ar' ? 'mr-2 rotate-180' : 'ml-2'}`} />
-                </Button>
-              </Link>
+          <div className="bg-gradient-to-br from-primary to-primary/80 text-white rounded-2xl p-12 text-center hover:shadow-2xl transition-shadow duration-300">
+            <div className="bg-white/20 rounded-full p-4 w-20 h-20 mx-auto mb-8 flex items-center justify-center">
+              <ShoppingCart className="h-10 w-10 text-white" />
             </div>
-
-            <div className="bg-gradient-to-br from-primary to-primary/80 text-white rounded-2xl p-8 text-center hover:shadow-2xl transition-shadow duration-300">
-              <div className="bg-white/20 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center">
-                <ShoppingCart className="h-8 w-8 text-white" />
-              </div>
-              <h3 className="text-2xl font-bold mb-4">
-                {language === 'ar' ? 'مستعد لتحديث متجرك؟' : 'Ready to Modernize Your Store?'}
-              </h3>
-              <p className="text-white/90 mb-6">
-                {language === 'ar'
-                  ? 'احجز عرضاً توضيحياً مجانياً واكتشف كيف يمكن لأودو تحسين عمليات متجرك'
-                  : 'Book a free demo and discover how Odoo can optimize your retail operations'
-                }
-              </p>
-              <Link href="/contact">
-                <Button size="lg" className="bg-white text-primary hover:bg-gray-100 shadow-xl">
-                  <PlayCircle className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  {language === 'ar' ? 'احجز عرضاً توضيحياً' : 'Book a Demo'}
-                </Button>
-              </Link>
-            </div>
+            <h3 className="text-4xl font-bold mb-6">
+              {language === 'ar' ? 'مستعد لتحديث متجرك؟' : 'Ready to Modernize Your Retail Business?'}
+            </h3>
+            <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
+              {language === 'ar'
+                ? 'احجز عرضاً توضيحياً مجانياً واكتشف كيف يمكن لحلول أودو للتجزئة تحسين عمليات متجرك وزيادة أرباحك'
+                : 'Book a free demo and discover how Odoo retail solutions can transform your store operations and boost your profits'
+              }
+            </p>
+            <Link href="/contact">
+              <Button size="lg" className="bg-white text-primary hover:bg-gray-100 shadow-xl text-lg px-8 py-4">
+                <PlayCircle className={`h-6 w-6 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                {language === 'ar' ? 'احجز عرضاً توضيحياً مجانياً' : 'Get Your Free Demo'}
+              </Button>
+            </Link>
           </div>
         </div>
       </div>
