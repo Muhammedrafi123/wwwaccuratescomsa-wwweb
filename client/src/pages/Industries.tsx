@@ -219,9 +219,10 @@ export default function Industries() {
           {/* Industries Grid */}
           <div className="grid lg:grid-cols-2 xl:grid-cols-3 gap-8">
             {industries.map((industry, index) => (
-              <div 
+              <Link 
                 key={index} 
-                className={`group relative bg-white border border-gray-200 rounded-2xl p-8 hover:shadow-2xl hover:scale-105 transition-all duration-300 overflow-hidden cursor-pointer ${hoveredCard === index ? 'shadow-2xl scale-105' : ''}`}
+                href={industry.link}
+                className={`group relative bg-white border border-gray-200 rounded-2xl p-8 hover:shadow-2xl hover:scale-105 transition-all duration-300 overflow-hidden cursor-pointer block ${hoveredCard === index ? 'shadow-2xl scale-105' : ''}`}
                 onMouseEnter={() => setHoveredCard(index)}
                 onMouseLeave={() => setHoveredCard(null)}
               >
@@ -290,16 +291,16 @@ export default function Industries() {
                 </div>
 
                 {/* CTA Button */}
-                <Link href={industry.link}>
+                <div className="mt-auto">
                   <Button className="w-full bg-primary hover:bg-primary/90 text-white group-hover:shadow-lg transition-all duration-300">
                     <span>{industry.cta}</span>
                     <ArrowRight className={`h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 ${language === 'ar' ? 'mr-2 rotate-180 group-hover:-translate-x-1' : 'ml-2'}`} />
                   </Button>
-                </Link>
+                </div>
 
                 {/* Hover Effect Border */}
                 <div className="absolute inset-0 border-2 border-primary/0 group-hover:border-primary/20 rounded-2xl transition-colors duration-300"></div>
-              </div>
+              </Link>
             ))}
           </div>
 
