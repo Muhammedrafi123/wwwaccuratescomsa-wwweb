@@ -91,48 +91,33 @@ export default function OdooRetail() {
 
       <div className={`min-h-screen bg-gray-50 ${language === 'ar' ? 'rtl' : 'ltr'}`}>
         {/* Hero Section */}
-        <div className="relative overflow-hidden bg-gradient-to-br from-primary via-primary/90 to-primary/80">
-          {/* Background Pattern */}
-          <div className="absolute inset-0 opacity-10">
-            <div className="absolute inset-0 bg-white/5 bg-[length:60px_60px] bg-[radial-gradient(circle_at_1px_1px,rgba(255,255,255,0.3)_1px,transparent_0)]"></div>
-          </div>
-          
-          <div className="relative container mx-auto px-4 py-20">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
-              {/* Left Content */}
-              <div className={`${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                <div className="inline-flex items-center bg-white/20 backdrop-blur-sm rounded-full px-4 py-2 mb-6">
-                  <ShoppingCart className="h-5 w-5 text-white mr-2" />
-                  <span className="text-white font-medium">
-                    {language === 'ar' ? 'حلول التجارة الإلكترونية المتقدمة' : 'Advanced Retail Solutions'}
-                  </span>
-                </div>
-                
-                <h1 className="text-4xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-                  {language === 'ar' 
-                    ? 'توحيد المبيعات والمخزون مع أودو للتجارة الإلكترونية'
-                    : 'Unify Sales & Inventory with Odoo Retail'
-                  }
-                </h1>
-                
-                <p className="text-xl text-white/90 mb-8 leading-relaxed">
-                  {language === 'ar'
-                    ? 'منصة واحدة متكاملة لنقاط البيع والمتجر الإلكتروني والولاء والمحاسبة - مصممة خصيصاً للتجار السعوديين.'
-                    : 'One integrated platform for POS, online store, loyalty, and accounting—designed specifically for Saudi merchants.'
-                  }
-                </p>
-                
-                <div className="flex flex-col sm:flex-row gap-4 mb-8">
-                  <Link href="/contact">
-                    <Button size="lg" className="bg-white text-primary hover:bg-gray-100 font-semibold shadow-xl">
-                      <PlayCircle className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                      {language === 'ar' ? 'احصل على عرض مجاني' : 'Get Free Demo'}
-                    </Button>
-                  </Link>
-                </div>
+        <div className="relative bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white overflow-hidden">
+          <div className="absolute inset-0 bg-black/20"></div>
+          <div className="container mx-auto px-4 py-20 relative z-10">
+            <div className="max-w-4xl mx-auto text-center">
+              <div className="bg-white/20 rounded-full p-4 w-20 h-20 mx-auto mb-8 flex items-center justify-center backdrop-blur-sm">
+                <ShoppingCart className="h-10 w-10 text-white" />
               </div>
-              
-              
+              <h1 className="text-5xl font-bold mb-6 leading-tight">
+                {language === 'ar' 
+                  ? 'حلول أودو الشاملة لقطاع التجزئة والتجارة الإلكترونية' 
+                  : 'Complete Odoo Solutions for Retail & eCommerce'
+                }
+              </h1>
+              <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed">
+                {language === 'ar'
+                  ? 'نظام ERP متكامل لإدارة المبيعات والمخزون ونقاط البيع والتجارة الإلكترونية مع الامتثال الكامل لمتطلبات الزكاة والضريبة والجمارك'
+                  : 'Integrated ERP system for sales, inventory, POS and eCommerce management with full ZATCA compliance for Saudi businesses'
+                }
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                <Link href="/contact">
+                  <Button size="lg" className="bg-white text-primary hover:bg-gray-100 font-semibold shadow-xl">
+                    <PlayCircle className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    {language === 'ar' ? 'احصل على عرض مجاني' : 'Get Free Demo'}
+                  </Button>
+                </Link>
+              </div>
             </div>
           </div>
         </div>
