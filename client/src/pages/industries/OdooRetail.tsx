@@ -371,54 +371,6 @@ export default function OdooRetail() {
               ))}
             </div>
           </div>
-          
-          {/* ROI Statistics */}
-          <div className="bg-gradient-to-r from-primary/5 to-primary/10 rounded-2xl p-12 mb-20">
-            <div className="text-center mb-12">
-              <h3 className="text-3xl font-bold text-gray-900 mb-4">
-                {language === 'ar' ? 'النتائج المثبتة' : 'Proven Results'}
-              </h3>
-              <p className="text-lg text-gray-600">
-                {language === 'ar'
-                  ? 'شاهد التأثير الحقيقي لحلول أودو للتجارة الإلكترونية'
-                  : 'See the real impact of Odoo Retail solutions'
-                }
-              </p>
-            </div>
-            
-            <div className="grid md:grid-cols-4 gap-8">
-              {[
-                {
-                  icon: <Clock className="h-8 w-8 text-primary" />,
-                  value: "30%",
-                  label: language === 'ar' ? 'تحسين سرعة الدفع' : 'Faster Checkout'
-                },
-                {
-                  icon: <Package className="h-8 w-8 text-primary" />,
-                  value: "60%",
-                  label: language === 'ar' ? 'تقليل نفاد المخزون' : 'Fewer Stockouts'
-                },
-                {
-                  icon: <TrendingUp className="h-8 w-8 text-primary" />,
-                  value: "45%",
-                  label: language === 'ar' ? 'زيادة المبيعات' : 'Sales Growth'
-                },
-                {
-                  icon: <Users className="h-8 w-8 text-primary" />,
-                  value: "98%",
-                  label: language === 'ar' ? 'رضا العملاء' : 'Customer Satisfaction'
-                }
-              ].map((stat, index) => (
-                <div key={index} className="text-center bg-white rounded-xl p-6 shadow-lg">
-                  <div className="flex justify-center mb-4">
-                    {stat.icon}
-                  </div>
-                  <div className="text-3xl font-bold text-primary mb-2">{stat.value}</div>
-                  <div className="text-gray-600 font-medium">{stat.label}</div>
-                </div>
-              ))}
-            </div>
-          </div>
 
           {/* Our Retail Clients */}
           <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
