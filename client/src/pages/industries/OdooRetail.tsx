@@ -492,7 +492,7 @@ export default function OdooRetail() {
                 </div>
               </Link>
 
-              <Link href="/solutions/inventory-manufacturing">
+              <Link href="/solutions/manufacturing">
                 <div className="group bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
                   <div className="bg-green-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-green-500/20 transition-colors duration-300">
                     <Package className="h-8 w-8 text-green-600" />
