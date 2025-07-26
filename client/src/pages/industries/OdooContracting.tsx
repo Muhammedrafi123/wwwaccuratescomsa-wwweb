@@ -1,7 +1,7 @@
 import { useLanguage } from "@/contexts/LanguageContext";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2, FileText, CreditCard, Package, Users, PlayCircle } from "lucide-react";
+import { CheckCircle2, FileText, CreditCard, Package, Users, PlayCircle, Truck, Calendar } from "lucide-react";
 import { Link } from "wouter";
 
 // Import authentic client logos
@@ -164,8 +164,6 @@ export default function OdooContracting() {
                   : 'Discover more Odoo solutions that complement contracting industry needs'
                 }
               </p>
-            </div>
-
             <div className="grid md:grid-cols-3 gap-8">
               <Link href="/solutions/finance-management">
                 <div className="group bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
@@ -173,7 +171,7 @@ export default function OdooContracting() {
                     <CreditCard className="h-8 w-8 text-blue-600" />
                   </div>
                   <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors duration-300">
-                    💳 {language === 'ar' ? 'إدارة الأموال' : 'Finance Management'}
+                    💰 {language === 'ar' ? 'إدارة الأموال' : 'Finance Management'}
                   </h4>
                   <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
                     {language === 'ar'
@@ -187,38 +185,38 @@ export default function OdooContracting() {
                 </div>
               </Link>
 
-              <Link href="/solutions/manufacturing">
-                <div className="group bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
-                  <div className="bg-green-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-green-500/20 transition-colors duration-300">
-                    <Package className="h-8 w-8 text-green-600" />
+              <Link href="/solutions/fleet-management">
+                <div className="group bg-gradient-to-br from-indigo-50 to-indigo-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-indigo-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-indigo-500/20 transition-colors duration-300">
+                    <Truck className="h-8 w-8 text-indigo-600" />
                   </div>
-                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-green-600 transition-colors duration-300">
-                    🛠 {language === 'ar' ? 'المخزون والتصنيع' : 'Inventory & Manufacturing'}
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-indigo-600 transition-colors duration-300">
+                    🚚 {language === 'ar' ? 'إدارة الأسطول' : 'Fleet Management'}
                   </h4>
                   <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
                     {language === 'ar'
-                      ? 'إدارة شاملة للمخزون مع تتبع في الوقت الفعلي وإدارة سلسلة التوريد'
-                      : 'Comprehensive inventory management with real-time tracking and supply chain management'
+                      ? 'إدارة شاملة للمركبات والمعدات الثقيلة مع صيانة وقائية وتتبع GPS'
+                      : 'Complete vehicle and heavy equipment management with preventive maintenance and GPS tracking'
                     }
                   </p>
-                  <div className="mt-4 text-green-600 font-semibold group-hover:text-green-700 transition-colors duration-300">
+                  <div className="mt-4 text-indigo-600 font-semibold group-hover:text-indigo-700 transition-colors duration-300">
                     {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
                   </div>
                 </div>
               </Link>
 
-              <Link href="/solutions/hrms">
+              <Link href="/solutions/rental">
                 <div className="group bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
                   <div className="bg-purple-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-purple-500/20 transition-colors duration-300">
-                    <Users className="h-8 w-8 text-purple-600" />
+                    <Calendar className="h-8 w-8 text-purple-600" />
                   </div>
                   <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors duration-300">
-                    👥 {language === 'ar' ? 'إدارة الموارد البشرية' : 'HRMS'}
+                    🔧 {language === 'ar' ? 'تأجير المعدات' : 'Equipment Rental'}
                   </h4>
                   <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
                     {language === 'ar'
-                      ? 'نظام شامل لإدارة الموظفين والرواتب والحضور والغياب'
-                      : 'Complete HR management system for employee records, payroll, and attendance tracking'
+                      ? 'نظام شامل لإدارة تأجير المعدات والأدوات مع الحجوزات والصيانة'
+                      : 'Complete equipment and tools rental management system with bookings and maintenance'
                     }
                   </p>
                   <div className="mt-4 text-purple-600 font-semibold group-hover:text-purple-700 transition-colors duration-300">

@@ -166,14 +166,54 @@ export default function OdooManufacturing() {
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8">
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+              <Link href="/solutions/manufacturing">
+                <div className="group bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-green-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-green-500/20 transition-colors duration-300">
+                    <Factory className="h-8 w-8 text-green-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-green-600 transition-colors duration-300">
+                    🏭 {language === 'ar' ? 'مجموعة التصنيع' : 'Manufacturing Suite'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'حلول تصنيع متكاملة مع تخطيط الإنتاج وإدارة الجودة والصيانة'
+                      : 'Integrated manufacturing solutions with production planning, quality management, and maintenance'
+                    }
+                  </p>
+                  <div className="mt-4 text-green-600 font-semibold group-hover:text-green-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+
+              <Link href="/solutions/manufacturing">
+                <div className="group bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-orange-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-orange-500/20 transition-colors duration-300">
+                    <Package className="h-8 w-8 text-orange-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-orange-600 transition-colors duration-300">
+                    📄 {language === 'ar' ? 'إدارة دورة حياة المنتج' : 'PLM'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'إدارة شاملة لدورة حياة المنتج من التصميم حتى الإنتاج والصيانة'
+                      : 'Complete product lifecycle management from design to production and maintenance'
+                    }
+                  </p>
+                  <div className="mt-4 text-orange-600 font-semibold group-hover:text-orange-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+
               <Link href="/solutions/finance-management">
                 <div className="group bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
                   <div className="bg-blue-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-blue-500/20 transition-colors duration-300">
                     <CreditCard className="h-8 w-8 text-blue-600" />
                   </div>
                   <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors duration-300">
-                    💳 {language === 'ar' ? 'إدارة الأموال' : 'Finance Management'}
+                    💰 {language === 'ar' ? 'إدارة الأموال' : 'Finance Management'}
                   </h4>
                   <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
                     {language === 'ar'
@@ -182,26 +222,6 @@ export default function OdooManufacturing() {
                     }
                   </p>
                   <div className="mt-4 text-blue-600 font-semibold group-hover:text-blue-700 transition-colors duration-300">
-                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
-                  </div>
-                </div>
-              </Link>
-
-              <Link href="/solutions/manufacturing">
-                <div className="group bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
-                  <div className="bg-green-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-green-500/20 transition-colors duration-300">
-                    <Package className="h-8 w-8 text-green-600" />
-                  </div>
-                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-green-600 transition-colors duration-300">
-                    🛠 {language === 'ar' ? 'المخزون والتصنيع' : 'Inventory & Manufacturing'}
-                  </h4>
-                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
-                    {language === 'ar'
-                      ? 'إدارة شاملة للمخزون مع تتبع في الوقت الفعلي وإدارة سلسلة التوريد'
-                      : 'Comprehensive inventory management with real-time tracking and supply chain management'
-                    }
-                  </p>
-                  <div className="mt-4 text-green-600 font-semibold group-hover:text-green-700 transition-colors duration-300">
                     {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
                   </div>
                 </div>

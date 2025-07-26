@@ -166,6 +166,26 @@ export default function OdooTransportation() {
             </div>
 
             <div className="grid md:grid-cols-3 gap-8">
+              <Link href="/solutions/fleet-management">
+                <div className="group bg-gradient-to-br from-indigo-50 to-indigo-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-indigo-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-indigo-500/20 transition-colors duration-300">
+                    <Truck className="h-8 w-8 text-indigo-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-indigo-600 transition-colors duration-300">
+                    🚚 {language === 'ar' ? 'إدارة الأسطول' : 'Fleet Management'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'إدارة شاملة للأسطول مع صيانة وقائية وتتبع GPS وتحسين المسارات'
+                      : 'Complete fleet management with preventive maintenance, GPS tracking, and route optimization'
+                    }
+                  </p>
+                  <div className="mt-4 text-indigo-600 font-semibold group-hover:text-indigo-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+
               <Link href="/solutions/finance-management">
                 <div className="group bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
                   <div className="bg-blue-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-blue-500/20 transition-colors duration-300">
@@ -181,26 +201,6 @@ export default function OdooTransportation() {
                     }
                   </p>
                   <div className="mt-4 text-blue-600 font-semibold group-hover:text-blue-700 transition-colors duration-300">
-                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
-                  </div>
-                </div>
-              </Link>
-
-              <Link href="/solutions/manufacturing">
-                <div className="group bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
-                  <div className="bg-green-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-green-500/20 transition-colors duration-300">
-                    <Package className="h-8 w-8 text-green-600" />
-                  </div>
-                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-green-600 transition-colors duration-300">
-                    🛠 {language === 'ar' ? 'المخزون والتصنيع' : 'Inventory & Manufacturing'}
-                  </h4>
-                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
-                    {language === 'ar'
-                      ? 'إدارة شاملة للمخزون مع تتبع في الوقت الفعلي وإدارة سلسلة التوريد'
-                      : 'Comprehensive inventory management with real-time tracking and supply chain management'
-                    }
-                  </p>
-                  <div className="mt-4 text-green-600 font-semibold group-hover:text-green-700 transition-colors duration-300">
                     {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
                   </div>
                 </div>

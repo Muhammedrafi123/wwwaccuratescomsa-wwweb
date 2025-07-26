@@ -1,7 +1,7 @@
 import { useLanguage } from "@/contexts/LanguageContext";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2, Building, CreditCard, Package, Users, PlayCircle } from "lucide-react";
+import { CheckCircle2, Building, CreditCard, Package, Users, PlayCircle, Truck } from "lucide-react";
 import { Link } from "wouter";
 
 // Import authentic client logos
@@ -166,38 +166,18 @@ export default function OdooConstruction() {
             </div>
 
             <div className="grid md:grid-cols-3 gap-8">
-              <Link href="/solutions/finance-management">
-                <div className="group bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
-                  <div className="bg-blue-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-blue-500/20 transition-colors duration-300">
-                    <CreditCard className="h-8 w-8 text-blue-600" />
-                  </div>
-                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors duration-300">
-                    💳 {language === 'ar' ? 'إدارة الأموال' : 'Finance Management'}
-                  </h4>
-                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
-                    {language === 'ar'
-                      ? 'نظام محاسبي متكامل مع الفوترة الإلكترونية المتوافقة مع الزكاة والضريبة والجمارك'
-                      : 'Integrated accounting system with ZATCA-compliant e-invoicing for construction businesses'
-                    }
-                  </p>
-                  <div className="mt-4 text-blue-600 font-semibold group-hover:text-blue-700 transition-colors duration-300">
-                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
-                  </div>
-                </div>
-              </Link>
-
               <Link href="/solutions/manufacturing">
                 <div className="group bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
                   <div className="bg-green-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-green-500/20 transition-colors duration-300">
                     <Package className="h-8 w-8 text-green-600" />
                   </div>
                   <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-green-600 transition-colors duration-300">
-                    🛠 {language === 'ar' ? 'المخزون والتصنيع' : 'Inventory & Manufacturing'}
+                    📦 {language === 'ar' ? 'إدارة دورة حياة المنتج والمشاريع' : 'PLM & Project'}
                   </h4>
                   <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
                     {language === 'ar'
-                      ? 'إدارة شاملة للمخزون مع تتبع في الوقت الفعلي وإدارة سلسلة التوريد'
-                      : 'Comprehensive inventory management with real-time tracking and supply chain management'
+                      ? 'إدارة شاملة لدورة حياة المنتجات والمشاريع الإنشائية من التصميم حتى التنفيذ'
+                      : 'Comprehensive product lifecycle and construction project management from design to execution'
                     }
                   </p>
                   <div className="mt-4 text-green-600 font-semibold group-hover:text-green-700 transition-colors duration-300">
@@ -206,21 +186,41 @@ export default function OdooConstruction() {
                 </div>
               </Link>
 
-              <Link href="/solutions/hrms">
-                <div className="group bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
-                  <div className="bg-purple-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-purple-500/20 transition-colors duration-300">
-                    <Users className="h-8 w-8 text-purple-600" />
+              <Link href="/solutions/fleet-management">
+                <div className="group bg-gradient-to-br from-indigo-50 to-indigo-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-indigo-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-indigo-500/20 transition-colors duration-300">
+                    <Truck className="h-8 w-8 text-indigo-600" />
                   </div>
-                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors duration-300">
-                    👥 {language === 'ar' ? 'إدارة الموارد البشرية' : 'HRMS'}
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-indigo-600 transition-colors duration-300">
+                    🚚 {language === 'ar' ? 'إدارة الأسطول' : 'Fleet Management'}
                   </h4>
                   <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
                     {language === 'ar'
-                      ? 'نظام شامل لإدارة الموظفين والرواتب والحضور والغياب'
-                      : 'Complete HR management system for employee records, payroll, and attendance tracking'
+                      ? 'إدارة شاملة للمركبات والمعدات الثقيلة مع صيانة وقائية وتتبع GPS'
+                      : 'Complete vehicle and heavy equipment management with preventive maintenance and GPS tracking'
                     }
                   </p>
-                  <div className="mt-4 text-purple-600 font-semibold group-hover:text-purple-700 transition-colors duration-300">
+                  <div className="mt-4 text-indigo-600 font-semibold group-hover:text-indigo-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+
+              <Link href="/solutions/finance-management">
+                <div className="group bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-blue-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-blue-500/20 transition-colors duration-300">
+                    <CreditCard className="h-8 w-8 text-blue-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors duration-300">
+                    💰 {language === 'ar' ? 'إدارة الأموال' : 'Finance Management'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'نظام محاسبي متكامل مع الفوترة الإلكترونية المتوافقة مع الزكاة والضريبة والجمارك'
+                      : 'Integrated accounting system with ZATCA-compliant e-invoicing for construction businesses'
+                    }
+                  </p>
+                  <div className="mt-4 text-blue-600 font-semibold group-hover:text-blue-700 transition-colors duration-300">
                     {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
                   </div>
                 </div>
