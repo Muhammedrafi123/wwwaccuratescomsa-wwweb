@@ -123,8 +123,92 @@ export default function OdooRetail() {
         </div>
 
         <div className="container mx-auto px-4 py-16">
+          {/* Problems We Solve */}
+          <section id="problems" className="py-16 bg-white mb-20">
+            <div className="max-w-7xl mx-auto">
+              <h2 id="problems-headline" className="text-3xl font-extrabold text-center mb-10">
+                {language === 'ar' 
+                  ? 'مشاكل التجزئة التي ربما تواجهها الآن...' 
+                  : 'Retail headaches you\'re probably fighting right now…'
+                }
+              </h2>
+              
+              <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-6">
+                {/* Stock-outs & overstock */}
+                <div className="rounded-xl p-6 shadow-sm bg-red-50 hover:bg-red-100 transition">
+                  <div className="w-12 h-12 flex items-center justify-center rounded-full bg-primary/20 mb-4">
+                    <AlertTriangle className="h-6 w-6 text-primary" aria-label={language === 'ar' ? 'نفاد المخزون والمخزون الزائد' : 'Stock-outs & overstock'} />
+                  </div>
+                  <h3 className="font-semibold text-lg mb-2">
+                    {language === 'ar' ? 'نفاد المخزون والمخزون الزائد' : 'Stock-outs & overstock'}
+                  </h3>
+                  <p className="text-sm text-gray-600 line-clamp-2">
+                    {language === 'ar' 
+                      ? 'خسارة تصل إلى 9% من الإيرادات السنوية في المخزون الراكد' 
+                      : 'Lose up to 9% of annual revenue in dead stock'
+                    }
+                  </p>
+                </div>
+
+                {/* Manual ZATCA invoicing */}
+                <div className="rounded-xl p-6 shadow-sm bg-red-50 hover:bg-red-100 transition">
+                  <div className="w-12 h-12 flex items-center justify-center rounded-full bg-primary/20 mb-4">
+                    <FileText className="h-6 w-6 text-primary" aria-label={language === 'ar' ? 'الفوترة اليدوية للزكاة والضريبة والجمارك' : 'Manual ZATCA invoicing'} />
+                  </div>
+                  <h3 className="font-semibold text-lg mb-2">
+                    {language === 'ar' ? 'الفوترة اليدوية للزكاة والضريبة والجمارك' : 'Manual ZATCA invoicing'}
+                  </h3>
+                  <p className="text-sm text-gray-600 line-clamp-2">
+                    {language === 'ar' 
+                      ? 'الغرامات تبدأ من 5000 ريال سعودي لكل خطأ' 
+                      : 'Fines start at 5,000 SAR per error'
+                    }
+                  </p>
+                </div>
+
+                {/* Disjointed POS & e-comm */}
+                <div className="rounded-xl p-6 shadow-sm bg-red-50 hover:bg-red-100 transition">
+                  <div className="w-12 h-12 flex items-center justify-center rounded-full bg-primary/20 mb-4">
+                    <CreditCard className="h-6 w-6 text-primary" aria-label={language === 'ar' ? 'نقاط البيع والتجارة الإلكترونية المنفصلة' : 'Disjointed POS & e-comm'} />
+                  </div>
+                  <h3 className="font-semibold text-lg mb-2">
+                    {language === 'ar' ? 'نقاط البيع والتجارة الإلكترونية المنفصلة' : 'Disjointed POS & e-comm'}
+                  </h3>
+                  <p className="text-sm text-gray-600 line-clamp-2">
+                    {language === 'ar' 
+                      ? 'إعادة إدخال البيانات تضيع ~18 ساعة/شهر' 
+                      : 'Re-entering data wastes ~18 hrs/month'
+                    }
+                  </p>
+                </div>
+
+                {/* No single customer view */}
+                <div className="rounded-xl p-6 shadow-sm bg-red-50 hover:bg-red-100 transition">
+                  <div className="w-12 h-12 flex items-center justify-center rounded-full bg-primary/20 mb-4">
+                    <Users className="h-6 w-6 text-primary" aria-label={language === 'ar' ? 'لا توجد رؤية موحدة للعملاء' : 'No single customer view'} />
+                  </div>
+                  <h3 className="font-semibold text-lg mb-2">
+                    {language === 'ar' ? 'لا توجد رؤية موحدة للعملاء' : 'No single customer view'}
+                  </h3>
+                  <p className="text-sm text-gray-600 line-clamp-2">
+                    {language === 'ar' 
+                      ? 'حملات الولاء تفوت 60% من المشترين المتكررين' 
+                      : 'Loyalty campaigns miss 60% of repeat buyers'
+                    }
+                  </p>
+                </div>
+              </div>
+
+              <div className="text-center">
+                <a href="#benefits" className="mt-10 inline-flex items-center justify-center text-primary font-medium hover:underline">
+                  {language === 'ar' ? 'أرني الحل ↓' : 'Show me the fix ↓'}
+                </a>
+              </div>
+            </div>
+          </section>
+
           {/* Key Benefits */}
-          <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
+          <section id="benefits" className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold text-gray-900 mb-4">
                 {language === 'ar' ? 'الفوائد الرئيسية' : 'Key Benefits'}
@@ -152,7 +236,7 @@ export default function OdooRetail() {
                 </div>
               ))}
             </div>
-          </div>
+          </section>
 
 
 

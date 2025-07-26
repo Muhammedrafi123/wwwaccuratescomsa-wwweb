@@ -1,0 +1,87 @@
+🔧  REPLIT PROMPT  ──────────────────────────────────────────────
+Goal: Insert a new “Problems We Solve” section just ABOVE the existing
+<section id="benefits"> on the PAGE_NAME industry page.
+
+Tech stack: HTML + TailwindCSS (already loaded).  
+Component must inherit the site’s container width max-w-7xl and use
+teal brand shade HEX_COLOR for icons.  Icons = HeroIcons solid 24 px.
+
+──────────────────────────────────────────────────────────────────
+1.  Create a <section id="problems" class="py-16 bg-white"> inside the
+    main content flow (before #benefits).
+
+2.  Inside the section add:
+    •   <h2 class="text-3xl font-extrabold text-center mb-10">Retail
+        headaches you’re probably fighting right now…</h2>
+        (Replace “Retail” dynamically with PAGE_NAME.)
+
+    •   Responsive  grid  (lg:grid-cols-4 md:grid-cols-2 gap-6) that
+        loops over the following JSON and renders one tile per item:
+
+        ```json
+        [
+          {
+            "icon": "exclamation-circle",
+            "title": "Stock-outs & overstock",
+            "impact": "Lose up to 9 % of annual revenue in dead stock"
+          },
+          {
+            "icon": "document-text",
+            "title": "Manual ZATCA invoicing",
+            "impact": "Fines start at 5 000 SAR per error"
+          },
+          {
+            "icon": "credit-card",
+            "title": "Disjointed POS & e-comm",
+            "impact": "Re-entering data wastes ~18 hrs/month"
+          },
+          {
+            "icon": "user-circle",
+            "title": "No single customer view",
+            "impact": "Loyalty campaigns miss 60 % of repeat buyers"
+          }
+        ]
+        ```
+
+        -  Tile markup example:
+        ```
+        <div class="rounded-xl p-6 shadow-sm bg-red-50 hover:bg-red-100
+                    transition">
+           <div class="w-12 h-12 flex items-center justify-center
+                       rounded-full bg-red-200 mb-4">
+             <!-- heroicon: exclamation-circle -->
+           </div>
+           <h3 class="font-semibold text-lg mb-2">Stock-outs & overstock</h3>
+           <p class="text-sm text-gray-600">
+             Lose up to 9 % of annual revenue in dead stock
+           </p>
+        </div>
+        ```
+
+        -  Icon circle background uses `bg-[HEX_COLOR]/20`, main icon
+           uses `text-[HEX_COLOR]`.
+
+3.  Add a centred arrow link beneath the grid:
+
+    ```
+    <a href="#benefits" class="mt-10 flex items-center justify-center
+       text-[HEX_COLOR] font-medium hover:underline">
+       Show me the fix&nbsp;↓
+    </a>
+    ```
+
+4.  Accessibility:
+    • aria-label each icon with the problem title.
+    • h2 uses id="problems-headline" for skip-link navigation.
+
+5.  Keep total section height ≤ 450 px on 1440 px desktop
+    (truncate long impacts to two lines via `line-clamp-2`).
+
+6.  Export / commit the updated HTML file.
+──────────────────────────────────────────────────────────────────
+
+Parameters to CHANGE per page:
+    PAGE_NAME  → “Retail”, “Manufacturing”, “Construction”…  
+    HEX_COLOR  → Your brand teal #009688 (or alternate tint if needed).  
+    JSON array → Replace titles/impacts/icons with industry-specific pains.
+──────────────────────────────────────────────────────────────────
