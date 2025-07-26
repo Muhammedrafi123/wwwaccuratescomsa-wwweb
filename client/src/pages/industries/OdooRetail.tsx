@@ -1,5 +1,5 @@
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Helmet } from "react-helmet";
+import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, ShoppingCart, Smartphone, BarChart3, Users, CreditCard, Package, Clock, Shield, Zap, TrendingUp, Star, ArrowRight, Settings, FileText, AlertTriangle, PlayCircle, Factory } from "lucide-react";
 
@@ -21,99 +21,73 @@ export default function OdooRetail() {
     ? 'تبسيط عمليات التجارة الإلكترونية باستخدام أنظمة نقاط البيع والتجارة الإلكترونية والمخزون وإدارة علاقات العملاء من أودو - جميعها متوافقة مع متطلبات الزكاة والضريبة والجمارك ومحلية للسوق السعودي.'
     : 'Streamline your retail operations with Odoo\'s POS, eCommerce, inventory, and CRM—all ZATCA-compliant and Saudi-localized.';
 
-  const challenges = language === 'ar' ? [
-    'قنوات المبيعات المنفصلة في المتجر وعبر الإنترنت',
-    'عمليات جرد المخزون اليدوية التي تؤدي إلى البيع الزائد',
-    'إعداد تقارير ضريبة القيمة المضافة والتسوية التي تستغرق وقتاً طويلاً'
-  ] : [
-    'Disconnected in-store and online sales channels',
-    'Manual stock counts leading to overselling',
-    'Time-consuming VAT reporting and reconciliation'
-  ];
 
-  const solutions = language === 'ar' ? [
+
+  const keyBenefits = language === 'ar' ? [
     {
-      title: 'نقطة البيع',
+      title: 'نقطة البيع المتطورة',
       description: 'عمليات دفع متوافقة مع الأجهزة اللوحية وتعمل بدون اتصال'
     },
     {
-      title: 'التجارة الإلكترونية',
-      description: 'مزامنة المخزون في الوقت الفعلي عبر جميع القنوات'
+      title: 'التجارة الإلكترونية المتكاملة',
+      description: 'مزامنة المخزون في الوقت الفعلي عبر جميع قنوات البيع'
     },
     {
-      title: 'إدارة علاقات العملاء والولاء',
+      title: 'إدارة علاقات العملاء',
       description: 'كوبونات مدمجة، تسويق بالبريد الإلكتروني، ونقاط الولاء'
     },
     {
-      title: 'المحاسبة',
+      title: 'المحاسبة المتوافقة مع الزكاة',
       description: 'فواتير متوافقة مع الزكاة والضريبة والجمارك بالريال السعودي'
-    }
-  ] : [
-    {
-      title: 'Point of Sale',
-      description: 'Tablet-friendly, offline-capable checkouts'
     },
     {
-      title: 'eCommerce',
-      description: 'Real-time inventory sync across channels'
-    },
-    {
-      title: 'CRM & Loyalty',
-      description: 'Built-in coupons, email marketing, loyalty points'
-    },
-    {
-      title: 'Accounting',
-      description: 'ZATCA-compliant invoicing in SAR'
-    }
-  ];
-
-  const features = language === 'ar' ? [
-    {
-      icon: <Users className="h-6 w-6 text-primary" />,
       title: 'رؤية شاملة للعملاء',
-      description: 'تتبع تاريخ المشتريات والتفضيلات'
+      description: 'تتبع تاريخ المشتريات والتفضيلات وسلوك العملاء'
     },
     {
-      icon: <Package className="h-6 w-6 text-primary" />,
       title: 'إعادة الطلب التلقائي',
-      description: 'الحفاظ على المخزون باستخدام قواعد إعادة الطلب'
-    },
-    {
-      icon: <BarChart3 className="h-6 w-6 text-primary" />,
-      title: 'التقارير الموحدة',
-      description: 'لوحة تحكم واحدة للمبيعات والمخزون والمالية'
+      description: 'الحفاظ على المخزون باستخدام قواعد إعادة الطلب الذكية'
     }
   ] : [
     {
-      icon: <Users className="h-6 w-6 text-primary" />,
+      title: 'Advanced Point of Sale',
+      description: 'Tablet-friendly, offline-capable checkout systems'
+    },
+    {
+      title: 'Integrated eCommerce',
+      description: 'Real-time inventory sync across all sales channels'
+    },
+    {
+      title: 'Customer Relationship Management',
+      description: 'Built-in coupons, email marketing, and loyalty points system'
+    },
+    {
+      title: 'ZATCA-Compliant Accounting',
+      description: 'ZATCA-compliant invoicing and accounting in Saudi Riyal'
+    },
+    {
       title: '360° Customer View',
-      description: 'Track purchase history and preferences'
+      description: 'Track purchase history, preferences, and customer behavior'
     },
     {
-      icon: <Package className="h-6 w-6 text-primary" />,
       title: 'Automated Reordering',
-      description: 'Stay stocked with reorder rules'
-    },
-    {
-      icon: <BarChart3 className="h-6 w-6 text-primary" />,
-      title: 'Unified Reporting',
-      description: 'One dashboard for sales, stock, and finance'
+      description: 'Stay stocked with smart reordering rules and automation'
     }
   ];
 
   return (
     <>
-      <Helmet>
-        <title>{pageTitle}</title>
-        <meta name="description" content={pageDescription} />
-        <meta property="og:title" content={pageTitle} />
-        <meta property="og:description" content={pageDescription} />
-        <meta property="og:type" content="website" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={pageTitle} />
-        <meta name="twitter:description" content={pageDescription} />
-        <link rel="canonical" href={`https://accurates.com.sa${language === 'ar' ? '/ar' : ''}/industries/retail`} />
-      </Helmet>
+      <SEO
+        title={pageTitle}
+        description={pageDescription}
+        keywords={[
+          language === 'ar' ? 'أودو التجزئة' : 'Odoo Retail',
+          language === 'ar' ? 'ERP التجزئة' : 'Retail ERP',
+          language === 'ar' ? 'نقطة البيع' : 'Point of Sale',
+          language === 'ar' ? 'التجارة الإلكترونية السعودية' : 'Saudi eCommerce'
+        ]}
+        ogType="website"
+      />
 
       <div className={`min-h-screen bg-gray-50 ${language === 'ar' ? 'rtl' : 'ltr'}`}>
         {/* Hero Section */}
@@ -228,234 +202,41 @@ export default function OdooRetail() {
           </div>
         </div>
 
-        <div className="container mx-auto px-4 py-20">
-          {/* Challenges vs Solutions */}
-          <div className="grid lg:grid-cols-2 gap-16 mb-20">
-            {/* Challenges */}
-            <div className="relative">
-              <div className="bg-white rounded-2xl p-8 shadow-xl border border-red-100">
-                <div className="flex items-center mb-6">
-                  <div className="bg-red-100 p-3 rounded-full mr-4">
-                    <AlertTriangle className="h-6 w-6 text-red-600" />
-                  </div>
-                  <h2 className={`text-3xl font-bold text-gray-900 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                    {language === 'ar' ? 'تحديات التجارة الإلكترونية' : 'Retail Challenges'}
-                  </h2>
-                </div>
-                
-                <div className="space-y-4">
-                  {challenges.map((challenge, index) => (
-                    <div key={index} className={`bg-red-50 rounded-lg p-4 border-l-4 border-red-400 ${language === 'ar' ? 'border-r-4 border-l-0 text-right' : ''}`}>
-                      <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                        <div className={`w-2 h-2 bg-red-500 rounded-full flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}></div>
-                        <span className="text-gray-700 font-medium">{challenge}</span>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-                
-                <div className="mt-6 p-4 bg-gray-50 rounded-lg">
-                  <p className={`text-sm text-gray-600 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                    {language === 'ar'
-                      ? 'هذه التحديات تؤدي إلى فقدان المبيعات وعدم رضا العملاء'
-                      : 'These challenges lead to lost sales and customer dissatisfaction'
-                    }
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* Solutions */}
-            <div className="relative">
-              <div className="bg-white rounded-2xl p-8 shadow-xl border border-primary/20">
-                <div className="flex items-center mb-6">
-                  <div className="bg-primary/10 p-3 rounded-full mr-4">
-                    <CheckCircle2 className="h-6 w-6 text-primary" />
-                  </div>
-                  <h2 className={`text-3xl font-bold text-gray-900 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                    {language === 'ar' ? 'حلول أودو للتجارة الإلكترونية' : 'Odoo Retail Solutions'}
-                  </h2>
-                </div>
-                
-                <div className="space-y-4">
-                  {solutions.map((solution, index) => (
-                    <div key={index} className={`bg-primary/5 rounded-lg p-4 border border-primary/20 hover:bg-primary/10 transition-colors duration-300`}>
-                      <div className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                        <div className={`bg-primary/20 p-2 rounded-full flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
-                          <CheckCircle2 className="h-4 w-4 text-primary" />
-                        </div>
-                        <div className={language === 'ar' ? 'text-right' : 'text-left'}>
-                          <h3 className="font-semibold text-gray-900 mb-2">{solution.title}</h3>
-                          <p className="text-gray-600 text-sm leading-relaxed">{solution.description}</p>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-                
-                <div className="mt-6 p-4 bg-primary/5 rounded-lg border border-primary/20">
-                  <p className={`text-sm text-primary font-medium ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                    {language === 'ar'
-                      ? 'حلول متكاملة لزيادة المبيعات والكفاءة'
-                      : 'Integrated solutions for increased sales and efficiency'
-                    }
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Key Features Section */}
-          <div className="mb-20">
-            <div className="text-center mb-16">
+        <div className="container mx-auto px-4 py-16">
+          {/* Key Benefits */}
+          <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
+            <div className="text-center mb-12">
               <h2 className="text-4xl font-bold text-gray-900 mb-4">
-                {language === 'ar' ? 'الميزات الرئيسية والفوائد' : 'Key Features & Benefits'}
+                {language === 'ar' ? 'الفوائد الرئيسية' : 'Key Benefits'}
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 {language === 'ar'
-                  ? 'اكتشف كيف يمكن لحلول أودو للتجارة الإلكترونية أن تحول عمليات متجرك'
-                  : 'Discover how Odoo Retail solutions can transform your store operations'
+                  ? 'كيف تحسن حلول أودو من كفاءة عمليات التجزئة والتجارة الإلكترونية'
+                  : 'How Odoo solutions improve retail and eCommerce operations efficiency'
                 }
               </p>
             </div>
-            
-            <div className="grid md:grid-cols-3 gap-8">
-              {features.map((feature, index) => (
-                <div key={index} className="group relative">
-                  <div className="bg-white rounded-2xl p-8 shadow-lg border border-gray-100 hover:shadow-2xl hover:scale-105 transition-all duration-300 h-full">
-                    <div className="relative mb-6">
-                      <div className="absolute inset-0 bg-primary/10 rounded-full blur-lg group-hover:blur-xl transition-all duration-300"></div>
-                      <div className="relative bg-primary/5 p-4 rounded-full w-16 h-16 flex items-center justify-center group-hover:bg-primary/10 transition-colors duration-300">
-                        {feature.icon}
-                      </div>
-                    </div>
-                    
-                    <div className={language === 'ar' ? 'text-right' : 'text-left'}>
-                      <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors duration-300">
-                        {feature.title}
-                      </h3>
-                      <p className="text-gray-600 leading-relaxed">
-                        {feature.description}
-                      </p>
-                    </div>
-                    
-                    <div className="absolute inset-0 border-2 border-primary/0 group-hover:border-primary/20 rounded-2xl transition-colors duration-300"></div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {keyBenefits.map((benefit, index) => (
+                <div key={index} className="bg-gradient-to-br from-primary/10 to-primary/20 rounded-xl p-8 hover:shadow-lg transition-shadow duration-300">
+                  <div className="bg-primary/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-6">
+                    <CheckCircle2 className="h-6 w-6 text-primary" />
                   </div>
-                  
-                  <div className="absolute -top-3 -right-3 bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    {index + 1}
-                  </div>
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">
+                    {benefit.title}
+                  </h3>
+                  <p className="text-gray-600 leading-relaxed">
+                    {benefit.description}
+                  </p>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* Key Benefits */}
-          <div className="bg-gradient-to-r from-primary/5 to-primary/10 rounded-2xl p-12 mb-20">
-            <div className="text-center mb-12">
-              <h3 className="text-3xl font-bold text-gray-900 mb-4">
-                {language === 'ar' ? 'الفوائد الرئيسية لحلول أودو للتجزئة' : 'Key Benefits of Odoo Retail Solutions'}
-              </h3>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                {language === 'ar'
-                  ? 'اكتشف كيف تحسن حلول أودو من عمليات التجزئة وتزيد من الكفاءة التشغيلية'
-                  : 'Discover how Odoo solutions enhance retail operations and improve operational efficiency'
-                }
-              </p>
-            </div>
-            
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <div className="bg-primary/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
-                  <Clock className="h-6 w-6 text-primary" />
-                </div>
-                <h4 className="text-xl font-bold text-gray-900 mb-3">
-                  {language === 'ar' ? 'تسريع عمليات البيع' : 'Faster Checkout Process'}
-                </h4>
-                <p className="text-gray-600">
-                  {language === 'ar'
-                    ? 'نظام نقطة البيع المتطور يقلل من أوقات الانتظار ويحسن تجربة العملاء'
-                    : 'Advanced POS system reduces waiting times and improves customer experience'
-                  }
-                </p>
-              </div>
 
-              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <div className="bg-green-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
-                  <Package className="h-6 w-6 text-green-600" />
-                </div>
-                <h4 className="text-xl font-bold text-gray-900 mb-3">
-                  {language === 'ar' ? 'إدارة أفضل للمخزون' : 'Better Inventory Management'}
-                </h4>
-                <p className="text-gray-600">
-                  {language === 'ar'
-                    ? 'تتبع المخزون في الوقت الفعلي وتقليل نفاد المخزون والفائض'
-                    : 'Real-time inventory tracking reduces stockouts and overstock situations'
-                  }
-                </p>
-              </div>
 
-              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <div className="bg-blue-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
-                  <Shield className="h-6 w-6 text-blue-600" />
-                </div>
-                <h4 className="text-xl font-bold text-gray-900 mb-3">
-                  {language === 'ar' ? 'الامتثال للزكاة والضريبة والجمارك' : 'ZATCA Compliance'}
-                </h4>
-                <p className="text-gray-600">
-                  {language === 'ar'
-                    ? 'نظام الفوترة الإلكترونية متوافق بالكامل مع متطلبات الزكاة والضريبة والجمارك'
-                    : 'E-invoicing system fully compliant with ZATCA requirements'
-                  }
-                </p>
-              </div>
 
-              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <div className="bg-purple-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
-                  <BarChart3 className="h-6 w-6 text-purple-600" />
-                </div>
-                <h4 className="text-xl font-bold text-gray-900 mb-3">
-                  {language === 'ar' ? 'تقارير وإحصائيات شاملة' : 'Comprehensive Analytics'}
-                </h4>
-                <p className="text-gray-600">
-                  {language === 'ar'
-                    ? 'تقارير مفصلة عن المبيعات والأرباح وسلوك العملاء لاتخاذ قرارات مبنية على البيانات'
-                    : 'Detailed reports on sales, profits, and customer behavior for data-driven decisions'
-                  }
-                </p>
-              </div>
-
-              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <div className="bg-yellow-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
-                  <Users className="h-6 w-6 text-yellow-600" />
-                </div>
-                <h4 className="text-xl font-bold text-gray-900 mb-3">
-                  {language === 'ar' ? 'إدارة علاقات العملاء' : 'Customer Relationship Management'}
-                </h4>
-                <p className="text-gray-600">
-                  {language === 'ar'
-                    ? 'نظام إدارة علاقات العملاء المدمج لتتبع المبيعات وبناء علاقات طويلة الأمد'
-                    : 'Integrated CRM system to track sales and build long-term customer relationships'
-                  }
-                </p>
-              </div>
-
-              <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <div className="bg-red-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-4">
-                  <TrendingUp className="h-6 w-6 text-red-600" />
-                </div>
-                <h4 className="text-xl font-bold text-gray-900 mb-3">
-                  {language === 'ar' ? 'زيادة الكفاءة التشغيلية' : 'Improved Operational Efficiency'}
-                </h4>
-                <p className="text-gray-600">
-                  {language === 'ar'
-                    ? 'أتمتة العمليات التجارية وتقليل الأخطاء البشرية وتوفير الوقت والجهد'
-                    : 'Automate business processes, reduce human errors, and save time and effort'
-                  }
-                </p>
-              </div>
-            </div>
-          </div>
 
           {/* Related Solutions */}
           <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
@@ -492,18 +273,18 @@ export default function OdooRetail() {
                 </div>
               </Link>
 
-              <Link href="/solutions/manufacturing">
+              <Link href="/solutions/equipment-rental">
                 <div className="group bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
                   <div className="bg-green-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-green-500/20 transition-colors duration-300">
                     <Package className="h-8 w-8 text-green-600" />
                   </div>
                   <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-green-600 transition-colors duration-300">
-                    🛠 {language === 'ar' ? 'المخزون والتصنيع' : 'Inventory & Manufacturing'}
+                    🏪 {language === 'ar' ? 'تأجير المعدات' : 'Equipment Rental'}
                   </h4>
                   <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
                     {language === 'ar'
-                      ? 'إدارة شاملة للمخزون مع تتبع في الوقت الفعلي وإدارة سلسلة التوريد'
-                      : 'Comprehensive inventory management with real-time tracking and supply chain management'
+                      ? 'نظام شامل لإدارة تأجير المعدات والأدوات مع تتبع المخزون والحجوزات'
+                      : 'Comprehensive equipment rental management system with inventory tracking and reservations'
                     }
                   </p>
                   <div className="mt-4 text-green-600 font-semibold group-hover:text-green-700 transition-colors duration-300">
