@@ -437,21 +437,21 @@ export default function OdooRetail() {
                 
                 <blockquote className="text-2xl italic text-gray-700 mb-6 leading-relaxed">
                   "{language === 'ar' 
-                    ? 'ساعدنا أودو في تحسين إدارة المخزون وتبسيط عمليات الفوترة. لقد زاد من كفاءة عملياتنا بشكل كبير.'
-                    : 'Odoo helped us improve inventory management and streamline our invoicing processes. It significantly increased our operational efficiency.'
+                    ? 'نظام أودو نقطة البيع حسن من تجربة العملاء وساعدنا في إدارة المخزون بشكل أكثر فعالية. النظام سهل الاستخدام ومتوافق مع متطلبات الزكاة والضريبة والجمارك.'
+                    : 'Odoo POS improved our customer experience and helped us manage inventory more effectively. The system is user-friendly and ZATCA compliant.'
                   }"
                 </blockquote>
                 
                 <div className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <div className={`bg-primary/10 rounded-full p-3 ${language === 'ar' ? 'ml-4' : 'mr-4'}`}>
-                    <Factory className="h-6 w-6 text-primary" />
+                    <ShoppingCart className="h-6 w-6 text-primary" />
                   </div>
                   <div className={language === 'ar' ? 'text-right' : 'text-left'}>
                     <cite className="text-primary font-bold text-lg block">
-                      {language === 'ar' ? 'شركة داماك للشبك المطلي والأسلاك' : 'Dammam Wire Mesh Coating Company'}
+                      {language === 'ar' ? 'مشاتل الدمام' : 'Dammam Nurseries'}
                     </cite>
                     <span className="text-gray-600">
-                      {language === 'ar' ? 'شركة تصنيع - الدمام' : 'Manufacturing Company - Dammam'}
+                      {language === 'ar' ? 'تجارة التجزئة - الدمام' : 'Retail Business - Dammam'}
                     </span>
                   </div>
                 </div>
@@ -459,15 +459,15 @@ export default function OdooRetail() {
               
               <div className="grid grid-cols-2 gap-6">
                 <div className="bg-primary/5 rounded-xl p-6 text-center">
-                  <div className="text-3xl font-bold text-primary mb-2">40%</div>
+                  <div className="text-3xl font-bold text-primary mb-2">35%</div>
                   <div className="text-gray-600 font-medium">
-                    {language === 'ar' ? 'تحسين كفاءة العمليات' : 'Improved Efficiency'}
+                    {language === 'ar' ? 'تحسين سرعة الخدمة' : 'Faster Service'}
                   </div>
                 </div>
                 <div className="bg-green-50 rounded-xl p-6 text-center">
-                  <div className="text-3xl font-bold text-green-600 mb-2">50%</div>
+                  <div className="text-3xl font-bold text-green-600 mb-2">60%</div>
                   <div className="text-gray-600 font-medium">
-                    {language === 'ar' ? 'تقليل أخطاء المخزون' : 'Reduced Inventory Errors'}
+                    {language === 'ar' ? 'تقليل أخطاء المخزون' : 'Reduced Stock Errors'}
                   </div>
                 </div>
                 <div className="bg-blue-50 rounded-xl p-6 text-center">
@@ -477,9 +477,9 @@ export default function OdooRetail() {
                   </div>
                 </div>
                 <div className="bg-purple-50 rounded-xl p-6 text-center">
-                  <div className="text-3xl font-bold text-purple-600 mb-2">30%</div>
+                  <div className="text-3xl font-bold text-purple-600 mb-2">24/7</div>
                   <div className="text-gray-600 font-medium">
-                    {language === 'ar' ? 'توفير في التكاليف' : 'Cost Savings'}
+                    {language === 'ar' ? 'مزامنة المخزون' : 'Inventory Sync'}
                   </div>
                 </div>
               </div>
