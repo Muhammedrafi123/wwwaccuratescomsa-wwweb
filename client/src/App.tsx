@@ -8,6 +8,7 @@ import { useEffect, lazy, Suspense } from "react";
 import { initGA } from "./lib/analytics";
 import { useAnalytics } from "./hooks/use-analytics";
 import { useSEO } from "./hooks/useSEO";
+import { useScrollToTop } from "./hooks/use-scroll-to-top";
 import { initPerformanceOptimizations } from "./utils/preload";
 import { usePerformance, useResourceOptimization } from "./hooks/usePerformance";
 import { logBundleSize, monitorLargestChunks } from "./utils/bundleAnalyzer";
@@ -117,6 +118,9 @@ function Router() {
   
   // Update SEO meta tags for current page
   useSEO();
+  
+  // Scroll to top when navigating between pages
+  useScrollToTop();
   
   // Track performance metrics
   usePerformance();
