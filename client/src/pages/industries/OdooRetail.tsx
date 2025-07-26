@@ -485,6 +485,83 @@ export default function OdooRetail() {
             </div>
           </div>
 
+          {/* Related Solutions */}
+          <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
+            <div className="text-center mb-12">
+              <h3 className="text-3xl font-bold text-gray-900 mb-4">
+                {language === 'ar' ? 'حلول أودو المتكاملة للتجزئة' : 'Integrated Odoo Solutions for Retail'}
+              </h3>
+              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+                {language === 'ar'
+                  ? 'اكتشف كيف تتكامل حلول أودو المختلفة لتوفير نظام شامل لإدارة أعمال التجزئة'
+                  : 'Discover how different Odoo solutions integrate to provide a comprehensive retail business management system'
+                }
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-8">
+              <Link href="/solutions/finance-management">
+                <div className="group bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-blue-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-blue-500/20 transition-colors duration-300">
+                    <CreditCard className="h-8 w-8 text-blue-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors duration-300">
+                    💳 {language === 'ar' ? 'إدارة الأموال' : 'Finance Management'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'نظام محاسبي متكامل مع الفوترة الإلكترونية المتوافقة مع الزكاة والضريبة والجمارك'
+                      : 'Integrated accounting system with ZATCA-compliant e-invoicing for retail businesses'
+                    }
+                  </p>
+                  <div className="mt-4 text-blue-600 font-semibold group-hover:text-blue-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+
+              <Link href="/solutions/inventory-manufacturing">
+                <div className="group bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-green-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-green-500/20 transition-colors duration-300">
+                    <Package className="h-8 w-8 text-green-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-green-600 transition-colors duration-300">
+                    🛠 {language === 'ar' ? 'المخزون والتصنيع' : 'Inventory & Manufacturing'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'إدارة شاملة للمخزون مع تتبع في الوقت الفعلي وإدارة سلسلة التوريد'
+                      : 'Comprehensive inventory management with real-time tracking and supply chain management'
+                    }
+                  </p>
+                  <div className="mt-4 text-green-600 font-semibold group-hover:text-green-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+
+              <Link href="/solutions/hrms">
+                <div className="group bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-purple-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-purple-500/20 transition-colors duration-300">
+                    <Users className="h-8 w-8 text-purple-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors duration-300">
+                    👥 {language === 'ar' ? 'إدارة الموارد البشرية' : 'HRMS'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'نظام شامل لإدارة الموظفين والرواتب والحضور والغياب'
+                      : 'Complete HR management system for employee records, payroll, and attendance tracking'
+                    }
+                  </p>
+                  <div className="mt-4 text-purple-600 font-semibold group-hover:text-purple-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+            </div>
+          </div>
+
           {/* Our Retail Clients */}
           <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
             <div className="text-center mb-12">
