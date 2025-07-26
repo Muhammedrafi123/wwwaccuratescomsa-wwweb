@@ -89,7 +89,7 @@ export default function OdooManufacturing() {
 
       <div className={`min-h-screen bg-gray-50 ${language === 'ar' ? 'rtl' : ''}`}>
         {/* Hero Section */}
-        <div className="relative bg-gradient-to-br from-green-900 via-green-800 to-green-700 text-white overflow-hidden">
+        <div className="relative bg-gradient-to-br from-primary via-primary/90 to-primary/80 text-white overflow-hidden">
           <div className="absolute inset-0 bg-black/20"></div>
           <div className="container mx-auto px-4 py-20 relative z-10">
             <div className="max-w-4xl mx-auto text-center">
@@ -102,7 +102,7 @@ export default function OdooManufacturing() {
                   : 'Complete Odoo Solutions for Manufacturing Industry'
                 }
               </h1>
-              <p className="text-xl text-green-100 mb-8 max-w-3xl mx-auto leading-relaxed">
+              <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed">
                 {language === 'ar'
                   ? 'نظام ERP متكامل لإدارة العمليات الصناعية مع تخطيط الإنتاج وإدارة الجودة والصيانة الذكية'
                   : 'Integrated ERP system for industrial operations management with production planning, quality management, and smart maintenance'
@@ -137,9 +137,9 @@ export default function OdooManufacturing() {
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {keyBenefits.map((benefit, index) => (
-                <div key={index} className="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 hover:shadow-lg transition-shadow duration-300">
-                  <div className="bg-green-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-6">
-                    <CheckCircle2 className="h-6 w-6 text-green-600" />
+                <div key={index} className="bg-gradient-to-br from-primary/10 to-primary/20 rounded-xl p-8 hover:shadow-lg transition-shadow duration-300">
+                  <div className="bg-primary/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-6">
+                    <CheckCircle2 className="h-6 w-6 text-primary" />
                   </div>
                   <h3 className="text-xl font-bold text-gray-900 mb-3">
                     {benefit.title}
