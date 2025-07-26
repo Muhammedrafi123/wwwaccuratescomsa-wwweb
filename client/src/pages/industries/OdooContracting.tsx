@@ -164,6 +164,8 @@ export default function OdooContracting() {
                   : 'Discover more Odoo solutions that complement contracting industry needs'
                 }
               </p>
+            </div>
+            
             <div className="grid md:grid-cols-3 gap-8">
               <Link href="/solutions/finance-management">
                 <div className="group bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
