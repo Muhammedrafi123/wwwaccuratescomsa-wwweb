@@ -1,8 +1,13 @@
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Helmet } from "react-helmet";
+import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2, Truck, Route, Wrench, BarChart3, MapPin, Phone, Shield, Zap, TrendingUp, Star, ArrowRight, Settings, AlertTriangle, PlayCircle, Clock } from "lucide-react";
+import { CheckCircle2, Truck, CreditCard, Package, Users, PlayCircle } from "lucide-react";
 import { Link } from "wouter";
+
+// Import authentic client logos
+import advancedLinesTransportationLogo from "@assets/Advanced Lines Transportation.png";
+import gulfMarineLogo from "@assets/Gulf Marine.png";
+import delmasApparelsLogo from "@assets/Delmas Apparels (Pvt.) Ltd.​.jpg";
 
 export default function OdooTransportation() {
   const { language } = useLanguage();
@@ -12,225 +17,303 @@ export default function OdooTransportation() {
     : 'Odoo Transportation ERP • Accurates Saudi Arabia';
     
   const pageDescription = language === 'ar'
-    ? 'حسن المسارات وأدر مخزون متعدد المستودعات وتتبع صيانة الأسطول باستخدام تطبيقات نظام إدارة النقل والمخزون والأسطول من أودو.'
-    : 'Optimize routes, manage multi-warehouse stock, and track fleet maintenance with Odoo\'s TMS, Inventory, and Fleet apps.';
+    ? 'حلول ERP متكاملة لقطاع النقل في السعودية مع إدارة الأسطول وتخطيط المسارات واللوجستيات'
+    : 'Integrated ERP solutions for Saudi transportation sector with fleet management, route planning, and logistics';
 
-  const challenges = language === 'ar' ? [
-    'تخطيط المسارات اليدوي وأخطاء الإرسال',
-    'عدم الرؤية في الوقت الفعلي للمستودعات',
-    'صيانة المركبات التفاعلية التي تسبب وقت التوقف'
-  ] : [
-    'Manual route planning and dispatch errors',
-    'Lack of real-time warehouse visibility',
-    'Reactive vehicle maintenance causing downtime'
-  ];
-
-  const solutions = language === 'ar' ? [
+  const keyBenefits = language === 'ar' ? [
     {
-      title: 'نظام إدارة النقل',
-      description: 'تحسين المسارات باستخدام الخرائط وبيانات المرور'
+      title: 'إدارة الأسطول الذكية',
+      description: 'تتبع شامل لجميع المركبات مع صيانة وقائية وإدارة الوقود والسائقين'
     },
     {
-      title: 'مخزون متعدد المستودعات',
-      description: 'مسح الباركود ومستويات المخزون المباشرة'
+      title: 'تخطيط المسارات المتقدم',
+      description: 'تحسين المسارات باستخدام الذكاء الاصطناعي لتوفير الوقت والوقود'
     },
     {
-      title: 'إدارة الأسطول',
-      description: 'سجلات المركبات وجداول الصيانة وبيانات السائق'
+      title: 'إدارة الشحنات واللوجستيات',
+      description: 'تتبع الشحنات من الاستلام حتى التسليم مع إشعارات العملاء'
     },
     {
-      title: 'تكامل إدارة علاقات العملاء',
-      description: 'عروض أسعار الشحن وبوابات العملاء'
+      title: 'مراقبة الأداء والكفاءة',
+      description: 'مؤشرات الأداء الرئيسية لاستهلاك الوقود وأوقات التسليم'
+    },
+    {
+      title: 'إدارة التكاليف والربحية',
+      description: 'حساب تكلفة النقل لكل شحنة مع تحليل الربحية المفصل'
+    },
+    {
+      title: 'الامتثال واللوائح',
+      description: 'ضمان الامتثال لقوانين النقل السعودية وإدارة التراخيص'
     }
   ] : [
     {
-      title: 'TMS',
-      description: 'Route optimization with maps and traffic data'
+      title: 'Smart Fleet Management',
+      description: 'Comprehensive tracking of all vehicles with preventive maintenance, fuel, and driver management'
     },
     {
-      title: 'Multi-Warehouse Inventory',
-      description: 'Barcode scanning and live stock levels'
+      title: 'Advanced Route Planning',
+      description: 'AI-powered route optimization to save time and fuel costs'
     },
     {
-      title: 'Fleet Management',
-      description: 'Vehicle records, maintenance schedules, driver tracking'
+      title: 'Shipment & Logistics Management',
+      description: 'Track shipments from pickup to delivery with customer notifications'
     },
     {
-      title: 'CRM Integration',
-      description: 'Freight quotes and customer portals'
-    }
-  ];
-
-  const features = language === 'ar' ? [
-    {
-      icon: <Route className="h-6 w-6 text-primary" />,
-      title: 'تسليمات أسرع',
-      description: 'تخطيط المسارات التلقائي'
+      title: 'Performance & Efficiency Monitoring',
+      description: 'Key performance indicators for fuel consumption and delivery times'
     },
     {
-      icon: <BarChart3 className="h-6 w-6 text-primary" />,
-      title: 'تقليل الأخطاء',
-      description: 'تدفقات العمل للانتقاء والتعبئة القائمة على المسح'
+      title: 'Cost & Profitability Management',
+      description: 'Calculate transport costs per shipment with detailed profitability analysis'
     },
     {
-      icon: <Wrench className="h-6 w-6 text-primary" />,
-      title: 'تكاليف أقل',
-      description: 'تنبيهات الصيانة الاستباقية'
-    }
-  ] : [
-    {
-      icon: <Route className="h-6 w-6 text-primary" />,
-      title: 'Faster Deliveries',
-      description: 'Automated route planning'
-    },
-    {
-      icon: <BarChart3 className="h-6 w-6 text-primary" />,
-      title: 'Reduced Errors',
-      description: 'Scan-based pick-and-pack workflows'
-    },
-    {
-      icon: <Wrench className="h-6 w-6 text-primary" />,
-      title: 'Lower Costs',
-      description: 'Proactive maintenance alerts'
+      title: 'Compliance & Regulations',
+      description: 'Ensure compliance with Saudi transport laws and license management'
     }
   ];
 
   return (
     <>
-      <Helmet>
-        <title>{pageTitle}</title>
-        <meta name="description" content={pageDescription} />
-        <meta property="og:title" content={pageTitle} />
-        <meta property="og:description" content={pageDescription} />
-        <meta property="og:type" content="website" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={pageTitle} />
-        <meta name="twitter:description" content={pageDescription} />
-        <link rel="canonical" href={`https://accurates.com.sa${language === 'ar' ? '/ar' : ''}/industries/transportation`} />
-      </Helmet>
+      <SEO
+        title={pageTitle}
+        description={pageDescription}
+        keywords={[
+          language === 'ar' ? 'أودو النقل' : 'Odoo Transportation',
+          language === 'ar' ? 'ERP النقل' : 'Transportation ERP',
+          language === 'ar' ? 'إدارة الأسطول' : 'Fleet Management',
+          language === 'ar' ? 'النقل السعودية' : 'Saudi Transportation'
+        ]}
+        ogType="website"
+      />
 
-      <div className={`min-h-screen bg-white ${language === 'ar' ? 'rtl' : 'ltr'}`}>
+      <div className={`min-h-screen bg-gray-50 ${language === 'ar' ? 'rtl' : ''}`}>
         {/* Hero Section */}
-        <div className="relative bg-gradient-to-r from-cyan-50 to-cyan-100 py-20">
-          <div className="container mx-auto px-4">
+        <div className="relative bg-gradient-to-br from-indigo-900 via-indigo-800 to-indigo-700 text-white overflow-hidden">
+          <div className="absolute inset-0 bg-black/20"></div>
+          <div className="container mx-auto px-4 py-20 relative z-10">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 text-center">
+              <div className="bg-white/20 rounded-full p-4 w-20 h-20 mx-auto mb-8 flex items-center justify-center backdrop-blur-sm">
+                <Truck className="h-10 w-10 text-white" />
+              </div>
+              <h1 className="text-5xl font-bold mb-6 leading-tight">
                 {language === 'ar' 
-                  ? 'قد الكفاءة مع أودو للنقل'
-                  : 'Drive Efficiency with Odoo Transportation'
+                  ? 'حلول أودو الشاملة لقطاع النقل واللوجستيات' 
+                  : 'Complete Odoo Solutions for Transportation & Logistics'
                 }
               </h1>
-              <p className="text-xl text-gray-600 mb-8 text-center">
+              <p className="text-xl text-indigo-100 mb-8 max-w-3xl mx-auto leading-relaxed">
                 {language === 'ar'
-                  ? 'من المستودع إلى التسليم، احصل على الرؤية والتحكم الشاملين.'
-                  : 'From warehouse to delivery, gain end-to-end visibility and control.'
+                  ? 'نظام ERP متكامل لإدارة عمليات النقل واللوجستيات مع إدارة الأسطول وتخطيط المسارات الذكي'
+                  : 'Integrated ERP system for transportation and logistics operations with fleet management and smart route planning'
                 }
               </p>
-              <Link href="/contact">
-                <Button size="lg" className="bg-primary hover:bg-primary/90 text-white">
-                  <Truck className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  {language === 'ar' ? 'تحدث عن اللوجستيات' : 'Talk Logistics'}
-                </Button>
-              </Link>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                <Link href="/contact">
+                  <Button size="lg" className="bg-white text-primary hover:bg-gray-100 font-semibold shadow-xl">
+                    <PlayCircle className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    {language === 'ar' ? 'احصل على عرض مجاني' : 'Get Free Demo'}
+                  </Button>
+                </Link>
+              </div>
             </div>
           </div>
         </div>
 
         <div className="container mx-auto px-4 py-16">
-          {/* Challenges vs Solutions */}
-          <div className="grid lg:grid-cols-2 gap-12 mb-16">
-            {/* Challenges */}
-            <div>
-              <h2 className={`text-3xl font-bold text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                {language === 'ar' ? 'تحديات النقل' : 'Transportation Challenges'}
+          {/* Key Benefits */}
+          <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-gray-900 mb-4">
+                {language === 'ar' ? 'الفوائد الرئيسية' : 'Key Benefits'}
               </h2>
-              <ul className="space-y-4">
-                {challenges.map((challenge, index) => (
-                  <li key={index} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                    <div className={`w-2 h-2 bg-red-500 rounded-full mt-2 flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}></div>
-                    <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : 'text-left'}`}>{challenge}</span>
-                  </li>
-                ))}
-              </ul>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                {language === 'ar'
+                  ? 'كيف تحسن حلول أودو من كفاءة عمليات النقل واللوجستيات'
+                  : 'How Odoo solutions improve transportation and logistics operations efficiency'
+                }
+              </p>
             </div>
 
-            {/* Solutions */}
-            <div>
-              <h2 className={`text-3xl font-bold text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                {language === 'ar' ? 'حلول أودو للنقل' : 'Odoo Logistics Solutions'}
-              </h2>
-              <div className="space-y-6">
-                {solutions.map((solution, index) => (
-                  <div key={index} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                    <CheckCircle2 className={`h-6 w-6 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                    <div className={language === 'ar' ? 'text-right' : 'text-left'}>
-                      <h3 className="font-semibold text-gray-900 mb-1">{solution.title}</h3>
-                      <p className="text-gray-600">{solution.description}</p>
-                    </div>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {keyBenefits.map((benefit, index) => (
+                <div key={index} className="bg-gradient-to-br from-indigo-50 to-indigo-100 rounded-xl p-8 hover:shadow-lg transition-shadow duration-300">
+                  <div className="bg-indigo-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-6">
+                    <CheckCircle2 className="h-6 w-6 text-indigo-600" />
                   </div>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          {/* Features & Benefits */}
-          <div className="mb-16">
-            <h2 className={`text-3xl font-bold text-gray-900 mb-8 text-center`}>
-              {language === 'ar' ? 'الميزات والفوائد' : 'Features & Benefits'}
-            </h2>
-            <div className="grid md:grid-cols-3 gap-8">
-              {features.map((feature, index) => (
-                <div key={index} className="text-center">
-                  <div className="flex justify-center mb-4">
-                    {feature.icon}
-                  </div>
-                  <h3 className="font-semibold text-gray-900 mb-2">{feature.title}</h3>
-                  <p className="text-gray-600">{feature.description}</p>
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">
+                    {benefit.title}
+                  </h3>
+                  <p className="text-gray-600 leading-relaxed">
+                    {benefit.description}
+                  </p>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* Testimonial */}
-          <div className="bg-gray-50 rounded-lg p-8 mb-16">
-            <blockquote className="text-lg italic text-gray-700 mb-4 text-center">
-              "{language === 'ar' 
-                ? 'أوقات التسليم انخفضت إلى النصف وتكاليف اللوجستيات انخفضت بنسبة 10%'
-                : 'Delivery times halved and logistics costs down 10%'
-              }"
-            </blockquote>
-            <cite className="text-primary font-semibold text-center block">
-              {language === 'ar' ? '— شركة لوجستيات إقليمية' : '— Regional Logistics Firm'}
-            </cite>
+          {/* Related Solutions */}
+          <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
+            <div className="text-center mb-12">
+              <h3 className="text-3xl font-bold text-gray-900 mb-4">
+                {language === 'ar' ? 'الحلول ذات الصلة' : 'Related Solutions'}
+              </h3>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                {language === 'ar'
+                  ? 'اكتشف المزيد من حلول أودو التي تكمل احتياجات قطاع النقل'
+                  : 'Discover more Odoo solutions that complement transportation industry needs'
+                }
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-8">
+              <Link href="/solutions/finance-management">
+                <div className="group bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-blue-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-blue-500/20 transition-colors duration-300">
+                    <CreditCard className="h-8 w-8 text-blue-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors duration-300">
+                    💳 {language === 'ar' ? 'إدارة الأموال' : 'Finance Management'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'نظام محاسبي متكامل مع الفوترة الإلكترونية المتوافقة مع الزكاة والضريبة والجمارك'
+                      : 'Integrated accounting system with ZATCA-compliant e-invoicing for transportation businesses'
+                    }
+                  </p>
+                  <div className="mt-4 text-blue-600 font-semibold group-hover:text-blue-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+
+              <Link href="/solutions/manufacturing">
+                <div className="group bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-green-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-green-500/20 transition-colors duration-300">
+                    <Package className="h-8 w-8 text-green-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-green-600 transition-colors duration-300">
+                    🛠 {language === 'ar' ? 'المخزون والتصنيع' : 'Inventory & Manufacturing'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'إدارة شاملة للمخزون مع تتبع في الوقت الفعلي وإدارة سلسلة التوريد'
+                      : 'Comprehensive inventory management with real-time tracking and supply chain management'
+                    }
+                  </p>
+                  <div className="mt-4 text-green-600 font-semibold group-hover:text-green-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+
+              <Link href="/solutions/hrms">
+                <div className="group bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-purple-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-purple-500/20 transition-colors duration-300">
+                    <Users className="h-8 w-8 text-purple-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors duration-300">
+                    👥 {language === 'ar' ? 'إدارة الموارد البشرية' : 'HRMS'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'نظام شامل لإدارة الموظفين والرواتب والحضور والغياب'
+                      : 'Complete HR management system for employee records, payroll, and attendance tracking'
+                    }
+                  </p>
+                  <div className="mt-4 text-purple-600 font-semibold group-hover:text-purple-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+            </div>
           </div>
 
-          {/* Case Study Teaser */}
-          <div className="text-center mb-16">
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              {language === 'ar' ? 'دراسة حالة' : 'Case Study'}
+          {/* Our Transportation Clients */}
+          <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
+            <div className="text-center mb-12">
+              <h3 className="text-3xl font-bold text-gray-900 mb-4">
+                {language === 'ar' ? 'عملاؤنا في قطاع النقل' : 'Our Transportation Clients'}
+              </h3>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                {language === 'ar'
+                  ? 'نفخر بخدمة الشركات الرائدة في قطاع النقل واللوجستيات في المملكة العربية السعودية'
+                  : 'Proudly serving leading transportation and logistics companies across Saudi Arabia'
+                }
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {/* Advanced Lines Transportation */}
+              <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={advancedLinesTransportationLogo} 
+                    alt="Advanced Lines Transportation logo" 
+                    className="h-20 object-contain"
+                  />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">
+                  {language === 'ar' ? 'الخطوط المتقدمة للنقل' : 'Advanced Lines Transportation'}
+                </h4>
+                <p className="text-gray-600 text-sm">
+                  {language === 'ar' ? 'الخبر' : 'Al Khobar'}
+                </p>
+              </div>
+
+              {/* Gulf Marine */}
+              <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={gulfMarineLogo} 
+                    alt="Gulf Marine logo" 
+                    className="h-20 object-contain"
+                  />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">
+                  {language === 'ar' ? 'الخليج البحري' : 'Gulf Marine'}
+                </h4>
+                <p className="text-gray-600 text-sm">
+                  {language === 'ar' ? 'الدمام' : 'Dammam'}
+                </p>
+              </div>
+
+              {/* Delmas Apparels */}
+              <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={delmasApparelsLogo} 
+                    alt="Delmas Apparels (Pvt.) Ltd. logo" 
+                    className="h-20 object-contain"
+                  />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">
+                  {language === 'ar' ? 'ديلماس للألبسة المحدودة' : 'Delmas Apparels (Pvt.) Ltd.'}
+                </h4>
+                <p className="text-gray-600 text-sm">
+                  {language === 'ar' ? 'الرياض' : 'Riyadh'}
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* CTA Section */}
+          <div className="bg-gradient-to-br from-primary to-primary/80 text-white rounded-2xl p-12 text-center hover:shadow-2xl transition-shadow duration-300">
+            <div className="bg-white/20 rounded-full p-4 w-20 h-20 mx-auto mb-8 flex items-center justify-center">
+              <Truck className="h-10 w-10 text-white" />
+            </div>
+            <h3 className="text-4xl font-bold mb-6">
+              {language === 'ar' ? 'مستعد لتطوير عمليات النقل؟' : 'Ready to Modernize Your Transportation Operations?'}
             </h3>
-            <p className="text-gray-600 mb-6">
+            <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
               {language === 'ar'
-                ? 'كيف حصل ناقل واحد على الشفافية التشغيلية الكاملة'
-                : 'How one carrier gained full operational transparency'
+                ? 'احجز عرضاً توضيحياً مجانياً واكتشف كيف يمكن لحلول أودو للنقل تحسين كفاءة أسطولك وزيادة أرباحك'
+                : 'Book a free demo and discover how Odoo transportation solutions can transform your fleet efficiency and boost your profits'
               }
             </p>
-            <Link href="/clients">
-              <Button variant="outline">
-                {language === 'ar' ? 'اقرأ دراسة الحالة' : 'Read Case Study'}
-              </Button>
-            </Link>
-          </div>
-
-          {/* CTA */}
-          <div className="bg-primary text-white rounded-lg p-8 text-center">
-            <h3 className="text-2xl font-bold mb-4">
-              {language === 'ar' ? 'دعنا نبسط سلسلة التوريد الخاصة بك' : 'Let\'s streamline your supply chain'}
-            </h3>
             <Link href="/contact">
-              <Button size="lg" variant="secondary">
-                <Phone className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                {language === 'ar' ? 'احصل على استشارة' : 'Get a Consultation'}
+              <Button size="lg" className="bg-white text-primary hover:bg-gray-100 shadow-xl text-lg px-8 py-4">
+                <PlayCircle className={`h-6 w-6 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                {language === 'ar' ? 'احصل على عرض مجاني' : 'Get Free Demo'}
               </Button>
             </Link>
           </div>

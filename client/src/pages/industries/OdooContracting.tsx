@@ -1,8 +1,14 @@
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Helmet } from "react-helmet";
+import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2, FileText, Clock, Calculator, Users, Phone, Receipt, Shield, Zap, TrendingUp, Star, ArrowRight, Settings, AlertTriangle, PlayCircle } from "lucide-react";
+import { CheckCircle2, FileText, CreditCard, Package, Users, PlayCircle } from "lucide-react";
 import { Link } from "wouter";
+
+// Import authentic client logos
+import petrogistixLogo from "@assets/Petrogistix.png";
+import nawafAlMelihiLogo from "@assets/Nawaf Al- Melihi Contracting Est..png";
+import tanajibHoldingLogo from "@assets/Tanajib holding.png";
+import alKharoubiLogo from "@assets/Al Kharoubi Est..png";
 
 export default function OdooContracting() {
   const { language } = useLanguage();
@@ -12,225 +18,320 @@ export default function OdooContracting() {
     : 'Odoo Contracting ERP • Accurates Saudi Arabia';
     
   const pageDescription = language === 'ar'
-    ? 'أتمت حساب تكلفة الوظائف وإدارة المقاولين من الباطن وفواتير الخدمات المتكررة باستخدام تطبيقات المشاريع والاشتراكات من أودو.'
-    : 'Automate job costing, subcontractor management, and recurring service billing with Odoo\'s Projects and Subscription apps.';
+    ? 'حلول ERP متكاملة لقطاع المقاولات في السعودية مع إدارة المشاريع والمحاسبة والموارد البشرية'
+    : 'Integrated ERP solutions for Saudi contracting sector with project management, accounting, and HR';
 
-  const challenges = language === 'ar' ? [
-    'جداول زمنية يدوية وأخطاء في الفوترة',
-    'عدم وجود رؤية مركزية لعقود الخدمة',
-    'صعوبة في تتبع تكاليف المقاولين من الباطن'
-  ] : [
-    'Manual timesheets and billing errors',
-    'No centralized view of service contracts',
-    'Difficulty tracking subcontractor costs'
-  ];
-
-  const solutions = language === 'ar' ? [
+  const keyBenefits = language === 'ar' ? [
     {
-      title: 'المشاريع والجداول الزمنية',
-      description: 'تسجيل الساعات والمواد لكل وظيفة'
+      title: 'إدارة العقود والمشاريع',
+      description: 'تتبع شامل لجميع العقود والمشاريع من التوقيع حتى التسليم النهائي'
     },
     {
-      title: 'الاشتراكات',
-      description: 'أتمت فواتير الخدمات المتكررة'
+      title: 'تحكم في التكاليف والربحية',
+      description: 'مراقبة دقيقة لتكاليف المشاريع والربحية مع تحليل مالي مفصل'
     },
     {
-      title: 'تكامل المشتريات',
-      description: 'إدارة أوامر الشراء للمقاولين من الباطن حسب المهمة'
+      title: 'إدارة المقاولين الفرعيين',
+      description: 'نظام شامل لإدارة المقاولين الفرعيين وأوامر الشراء والمدفوعات'
     },
     {
-      title: 'إدارة علاقات العملاء',
-      description: 'تتبع العملاء المحتملين وتجديد العقود'
+      title: 'جدولة الموارد والعمالة',
+      description: 'تخصيص الموارد والعمالة للمشاريع المختلفة مع تتبع الإنتاجية'
+    },
+    {
+      title: 'الفوترة والمحاسبة ZATCA',
+      description: 'نظام فوترة متقدم متوافق مع معايير الزكاة والضريبة والجمارك'
+    },
+    {
+      title: 'تقارير الأداء والتحليل',
+      description: 'تقارير مفصلة عن أداء المشاريع والفرق والربحية'
     }
   ] : [
     {
-      title: 'Projects & Timesheets',
-      description: 'Log hours and materials per job'
+      title: 'Contract & Project Management',
+      description: 'Comprehensive tracking of all contracts and projects from signing to final delivery'
     },
     {
-      title: 'Subscriptions',
-      description: 'Automate recurring service invoices'
+      title: 'Cost Control & Profitability',
+      description: 'Precise monitoring of project costs and profitability with detailed financial analysis'
     },
     {
-      title: 'Purchase Integration',
-      description: 'Manage subcontractor POs by task'
+      title: 'Subcontractor Management',
+      description: 'Complete system for managing subcontractors, purchase orders, and payments'
     },
     {
-      title: 'CRM',
-      description: 'Track leads and contract renewals'
-    }
-  ];
-
-  const features = language === 'ar' ? [
-    {
-      icon: <Calculator className="h-6 w-6 text-primary" />,
-      title: 'ربحية الوظائف الدقيقة',
-      description: 'المحاسبة التحليلية لكل عقد'
+      title: 'Resource & Workforce Scheduling',
+      description: 'Allocate resources and workforce to different projects with productivity tracking'
     },
     {
-      icon: <Clock className="h-6 w-6 text-primary" />,
-      title: 'فوترة أسرع',
-      description: 'إنشاء الفواتير مباشرة من الجداول الزمنية'
+      title: 'ZATCA-Compliant Invoicing',
+      description: 'Advanced invoicing system compliant with Saudi tax and customs standards'
     },
     {
-      icon: <Receipt className="h-6 w-6 text-primary" />,
-      title: 'الاحتفاظ والامتثال',
-      description: 'فواتير إلكترونية جاهزة للزكاة والضريبة والجمارك'
-    }
-  ] : [
-    {
-      icon: <Calculator className="h-6 w-6 text-primary" />,
-      title: 'Accurate Job Profitability',
-      description: 'Analytic accounting per contract'
-    },
-    {
-      icon: <Clock className="h-6 w-6 text-primary" />,
-      title: 'Faster Invoicing',
-      description: 'Generate invoices directly from timesheets'
-    },
-    {
-      icon: <Receipt className="h-6 w-6 text-primary" />,
-      title: 'Retention & Compliance',
-      description: 'ZATCA-ready e-invoices'
+      title: 'Performance Reporting & Analytics',
+      description: 'Detailed reports on project performance, team efficiency, and profitability'
     }
   ];
 
   return (
     <>
-      <Helmet>
-        <title>{pageTitle}</title>
-        <meta name="description" content={pageDescription} />
-        <meta property="og:title" content={pageTitle} />
-        <meta property="og:description" content={pageDescription} />
-        <meta property="og:type" content="website" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={pageTitle} />
-        <meta name="twitter:description" content={pageDescription} />
-        <link rel="canonical" href={`https://accurates.com.sa${language === 'ar' ? '/ar' : ''}/industries/contracting`} />
-      </Helmet>
+      <SEO
+        title={pageTitle}
+        description={pageDescription}
+        keywords={[
+          language === 'ar' ? 'أودو المقاولات' : 'Odoo Contracting',
+          language === 'ar' ? 'ERP المقاولات' : 'Contracting ERP',
+          language === 'ar' ? 'إدارة المشاريع' : 'Project Management',
+          language === 'ar' ? 'المقاولات السعودية' : 'Saudi Contracting'
+        ]}
+        ogType="website"
+      />
 
-      <div className={`min-h-screen bg-white ${language === 'ar' ? 'rtl' : 'ltr'}`}>
+      <div className={`min-h-screen bg-gray-50 ${language === 'ar' ? 'rtl' : ''}`}>
         {/* Hero Section */}
-        <div className="relative bg-gradient-to-r from-green-50 to-green-100 py-20">
-          <div className="container mx-auto px-4">
+        <div className="relative bg-gradient-to-br from-orange-900 via-orange-800 to-orange-700 text-white overflow-hidden">
+          <div className="absolute inset-0 bg-black/20"></div>
+          <div className="container mx-auto px-4 py-20 relative z-10">
             <div className="max-w-4xl mx-auto text-center">
-              <h1 className={`text-4xl lg:text-6xl font-bold text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+              <div className="bg-white/20 rounded-full p-4 w-20 h-20 mx-auto mb-8 flex items-center justify-center backdrop-blur-sm">
+                <FileText className="h-10 w-10 text-white" />
+              </div>
+              <h1 className="text-5xl font-bold mb-6 leading-tight">
                 {language === 'ar' 
-                  ? 'بسط العقود مع أودو للمقاولات'
-                  : 'Streamline Contracts with Odoo Contracting'
+                  ? 'حلول أودو الشاملة لقطاع المقاولات' 
+                  : 'Complete Odoo Solutions for Contracting Industry'
                 }
               </h1>
-              <p className={`text-xl text-gray-600 mb-8 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+              <p className="text-xl text-orange-100 mb-8 max-w-3xl mx-auto leading-relaxed">
                 {language === 'ar'
-                  ? 'من العطاءات إلى الفوترة، أدر كل اشتراك خدمة في منصة واحدة.'
-                  : 'From bids to billing, manage every service engagement in one platform.'
+                  ? 'نظام ERP متكامل لإدارة المقاولات والمشاريع مع التحكم في التكاليف وإدارة المقاولين الفرعيين'
+                  : 'Integrated ERP system for contracting and project management with cost control and subcontractor management'
                 }
               </p>
-              <Link href="/contact">
-                <Button size="lg" className="bg-primary hover:bg-primary/90 text-white">
-                  <FileText className="mr-2 h-5 w-5" />
-                  {language === 'ar' ? 'طلب عرض أسعار' : 'Request a Quote'}
-                </Button>
-              </Link>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                <Link href="/contact">
+                  <Button size="lg" className="bg-white text-primary hover:bg-gray-100 font-semibold shadow-xl">
+                    <PlayCircle className={`h-5 w-5 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    {language === 'ar' ? 'احصل على عرض مجاني' : 'Get Free Demo'}
+                  </Button>
+                </Link>
+              </div>
             </div>
           </div>
         </div>
 
         <div className="container mx-auto px-4 py-16">
-          {/* Challenges vs Solutions */}
-          <div className="grid lg:grid-cols-2 gap-12 mb-16">
-            {/* Challenges */}
-            <div>
-              <h2 className={`text-3xl font-bold text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                {language === 'ar' ? 'تحديات المقاولات' : 'Contracting Challenges'}
+          {/* Key Benefits */}
+          <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-gray-900 mb-4">
+                {language === 'ar' ? 'الفوائد الرئيسية' : 'Key Benefits'}
               </h2>
-              <ul className="space-y-4">
-                {challenges.map((challenge, index) => (
-                  <li key={index} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                    <div className={`w-2 h-2 bg-red-500 rounded-full mt-2 flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}></div>
-                    <span className={`text-gray-700 ${language === 'ar' ? 'text-right' : 'text-left'}`}>{challenge}</span>
-                  </li>
-                ))}
-              </ul>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                {language === 'ar'
+                  ? 'كيف تحسن حلول أودو من كفاءة عمليات المقاولات والمشاريع'
+                  : 'How Odoo solutions improve contracting and project operations efficiency'
+                }
+              </p>
             </div>
 
-            {/* Solutions */}
-            <div>
-              <h2 className={`text-3xl font-bold text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                {language === 'ar' ? 'حلول أودو للمقاولات' : 'Odoo Contracting Solutions'}
-              </h2>
-              <div className="space-y-6">
-                {solutions.map((solution, index) => (
-                  <div key={index} className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                    <CheckCircle2 className={`h-6 w-6 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                    <div className={language === 'ar' ? 'text-right' : 'text-left'}>
-                      <h3 className="font-semibold text-gray-900 mb-1">{solution.title}</h3>
-                      <p className="text-gray-600">{solution.description}</p>
-                    </div>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {keyBenefits.map((benefit, index) => (
+                <div key={index} className="bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-8 hover:shadow-lg transition-shadow duration-300">
+                  <div className="bg-orange-500/10 rounded-full p-3 w-12 h-12 flex items-center justify-center mb-6">
+                    <CheckCircle2 className="h-6 w-6 text-orange-600" />
                   </div>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          {/* Features & Benefits */}
-          <div className="mb-16">
-            <h2 className={`text-3xl font-bold text-gray-900 mb-8 text-center`}>
-              {language === 'ar' ? 'الميزات والفوائد' : 'Features & Benefits'}
-            </h2>
-            <div className="grid md:grid-cols-3 gap-8">
-              {features.map((feature, index) => (
-                <div key={index} className={`text-center ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                  <div className="flex justify-center mb-4">
-                    {feature.icon}
-                  </div>
-                  <h3 className="font-semibold text-gray-900 mb-2">{feature.title}</h3>
-                  <p className="text-gray-600">{feature.description}</p>
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">
+                    {benefit.title}
+                  </h3>
+                  <p className="text-gray-600 leading-relaxed">
+                    {benefit.description}
+                  </p>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* Testimonial */}
-          <div className="bg-gray-50 rounded-lg p-8 mb-16">
-            <blockquote className={`text-lg italic text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-              "{language === 'ar' 
-                ? 'قللنا من دورة الفوترة بنسبة 15% وألغينا نزاعات الفوترة'
-                : 'We shaved 15% off our invoice cycle and eliminated billing disputes'
-              }"
-            </blockquote>
-            <cite className={`text-primary font-semibold ${language === 'ar' ? 'text-right' : 'text-left'} block`}>
-              {language === 'ar' ? '— شركة خدمات المرافق' : '— Facility Services Firm'}
-            </cite>
+          {/* Related Solutions */}
+          <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
+            <div className="text-center mb-12">
+              <h3 className="text-3xl font-bold text-gray-900 mb-4">
+                {language === 'ar' ? 'الحلول ذات الصلة' : 'Related Solutions'}
+              </h3>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                {language === 'ar'
+                  ? 'اكتشف المزيد من حلول أودو التي تكمل احتياجات قطاع المقاولات'
+                  : 'Discover more Odoo solutions that complement contracting industry needs'
+                }
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-8">
+              <Link href="/solutions/finance-management">
+                <div className="group bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-blue-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-blue-500/20 transition-colors duration-300">
+                    <CreditCard className="h-8 w-8 text-blue-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors duration-300">
+                    💳 {language === 'ar' ? 'إدارة الأموال' : 'Finance Management'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'نظام محاسبي متكامل مع الفوترة الإلكترونية المتوافقة مع الزكاة والضريبة والجمارك'
+                      : 'Integrated accounting system with ZATCA-compliant e-invoicing for contracting businesses'
+                    }
+                  </p>
+                  <div className="mt-4 text-blue-600 font-semibold group-hover:text-blue-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+
+              <Link href="/solutions/manufacturing">
+                <div className="group bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-green-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-green-500/20 transition-colors duration-300">
+                    <Package className="h-8 w-8 text-green-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-green-600 transition-colors duration-300">
+                    🛠 {language === 'ar' ? 'المخزون والتصنيع' : 'Inventory & Manufacturing'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'إدارة شاملة للمخزون مع تتبع في الوقت الفعلي وإدارة سلسلة التوريد'
+                      : 'Comprehensive inventory management with real-time tracking and supply chain management'
+                    }
+                  </p>
+                  <div className="mt-4 text-green-600 font-semibold group-hover:text-green-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+
+              <Link href="/solutions/hrms">
+                <div className="group bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:scale-105 cursor-pointer">
+                  <div className="bg-purple-500/10 rounded-full p-4 w-16 h-16 mx-auto mb-6 flex items-center justify-center group-hover:bg-purple-500/20 transition-colors duration-300">
+                    <Users className="h-8 w-8 text-purple-600" />
+                  </div>
+                  <h4 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors duration-300">
+                    👥 {language === 'ar' ? 'إدارة الموارد البشرية' : 'HRMS'}
+                  </h4>
+                  <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300">
+                    {language === 'ar'
+                      ? 'نظام شامل لإدارة الموظفين والرواتب والحضور والغياب'
+                      : 'Complete HR management system for employee records, payroll, and attendance tracking'
+                    }
+                  </p>
+                  <div className="mt-4 text-purple-600 font-semibold group-hover:text-purple-700 transition-colors duration-300">
+                    {language === 'ar' ? 'اعرف المزيد ←' : 'Learn More →'}
+                  </div>
+                </div>
+              </Link>
+            </div>
           </div>
 
-          {/* Case Study Teaser */}
-          <div className="text-center mb-16">
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              {language === 'ar' ? 'دراسة حالة' : 'Case Study'}
+          {/* Our Contracting Clients */}
+          <div className="bg-white rounded-2xl p-12 shadow-xl border border-gray-100 mb-20">
+            <div className="text-center mb-12">
+              <h3 className="text-3xl font-bold text-gray-900 mb-4">
+                {language === 'ar' ? 'عملاؤنا في قطاع المقاولات' : 'Our Contracting Clients'}
+              </h3>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                {language === 'ar'
+                  ? 'نفخر بخدمة الشركات الرائدة في قطاع المقاولات في المملكة العربية السعودية'
+                  : 'Proudly serving leading contracting companies across Saudi Arabia'
+                }
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {/* Petrogistix */}
+              <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={petrogistixLogo} 
+                    alt="Petrogistix LLC logo" 
+                    className="h-20 object-contain"
+                  />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">
+                  {language === 'ar' ? 'بتروجيستكس المحدودة' : 'Petrogistix LLC'}
+                </h4>
+                <p className="text-gray-600 text-sm">
+                  {language === 'ar' ? 'جدة' : 'Jeddah'}
+                </p>
+              </div>
+
+              {/* Nawaf Al-Melihi */}
+              <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={nawafAlMelihiLogo} 
+                    alt="Nawaf Al-Melihi Contracting Est. logo" 
+                    className="h-20 object-contain"
+                  />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">
+                  {language === 'ar' ? 'مؤسسة نواف المليحي للمقاولات' : 'Nawaf Al-Melihi Contracting Est.'}
+                </h4>
+                <p className="text-gray-600 text-sm">
+                  {language === 'ar' ? 'الخبر' : 'Al Khobar'}
+                </p>
+              </div>
+
+              {/* Tanajib Holding */}
+              <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={tanajibHoldingLogo} 
+                    alt="Tanajib Holding logo" 
+                    className="h-20 object-contain"
+                  />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">
+                  {language === 'ar' ? 'مجموعة تناجيب القابضة' : 'Tanajib Holding'}
+                </h4>
+                <p className="text-gray-600 text-sm">
+                  {language === 'ar' ? 'الخبر' : 'Al Khobar'}
+                </p>
+              </div>
+
+              {/* Al Kharoubi */}
+              <div className="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+                <div className="h-24 w-full flex items-center justify-center mb-4">
+                  <img 
+                    src={alKharoubiLogo} 
+                    alt="Al Kharoubi Est. logo" 
+                    className="h-20 object-contain"
+                  />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">
+                  {language === 'ar' ? 'مؤسسة الخاروبي' : 'Al Kharoubi Est.'}
+                </h4>
+                <p className="text-gray-600 text-sm">
+                  {language === 'ar' ? 'الدمام' : 'Dammam'}
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* CTA Section */}
+          <div className="bg-gradient-to-br from-primary to-primary/80 text-white rounded-2xl p-12 text-center hover:shadow-2xl transition-shadow duration-300">
+            <div className="bg-white/20 rounded-full p-4 w-20 h-20 mx-auto mb-8 flex items-center justify-center">
+              <FileText className="h-10 w-10 text-white" />
+            </div>
+            <h3 className="text-4xl font-bold mb-6">
+              {language === 'ar' ? 'مستعد لتطوير أعمال المقاولات؟' : 'Ready to Modernize Your Contracting Business?'}
             </h3>
-            <p className="text-gray-600 mb-6">
+            <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
               {language === 'ar'
-                ? 'كيف حسن مقاول واحد التدفق النقدي بنسبة 25%'
-                : 'How one contractor improved cash flow by 25%'
+                ? 'احجز عرضاً توضيحياً مجانياً واكتشف كيف يمكن لحلول أودو للمقاولات تحسين إدارة مشاريعك وزيادة أرباحك'
+                : 'Book a free demo and discover how Odoo contracting solutions can transform your project management and boost your profits'
               }
             </p>
-            <Link href="/clients">
-              <Button variant="outline">
-                {language === 'ar' ? 'اقرأ دراسة الحالة' : 'Read Case Study'}
-              </Button>
-            </Link>
-          </div>
-
-          {/* CTA */}
-          <div className="bg-primary text-white rounded-lg p-8 text-center">
-            <h3 className="text-2xl font-bold mb-4">
-              {language === 'ar' ? 'حول تسليم خدمتك' : 'Transform your service delivery'}
-            </h3>
             <Link href="/contact">
-              <Button size="lg" variant="secondary">
-                <Users className="mr-2 h-5 w-5" />
-                {language === 'ar' ? 'ابدأ' : 'Get Started'}
+              <Button size="lg" className="bg-white text-primary hover:bg-gray-100 shadow-xl text-lg px-8 py-4">
+                <PlayCircle className={`h-6 w-6 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                {language === 'ar' ? 'احصل على عرض مجاني' : 'Get Free Demo'}
               </Button>
             </Link>
           </div>
