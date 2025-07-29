@@ -180,6 +180,7 @@ function Router() {
           <Route path="/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
           <Route path="/blog/inventory-valuation-odoo-14" component={InventoryValuationBlogPost} />
           <Route path="/blog/odoo-erp-implementation-costs" component={ImplementationCostsBlogPost} />
+          <Route path="/blog/odoo-implementation-costs" component={ImplementationCostsBlogPost} />
           <Route path="/blog/erp-implementation-approaches" component={ImplementationApproachesBlogPost} />
           <Route path="/blog/odoo-vs-erpnext-comparison" component={OdooVsErpnextBlogPost} />
           <Route path="/blog/odoo-project-example-guide" component={OdooProjectGuideBlogPost} />
@@ -247,6 +248,7 @@ function Router() {
           <Route path="/ar/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
           <Route path="/ar/blog/inventory-valuation-odoo-14" component={InventoryValuationBlogPost} />
           <Route path="/ar/blog/odoo-erp-implementation-costs" component={ImplementationCostsBlogPost} />
+          <Route path="/ar/blog/odoo-implementation-costs" component={ImplementationCostsBlogPost} />
           <Route path="/ar/blog/erp-implementation-approaches" component={ImplementationApproachesBlogPost} />
           <Route path="/ar/blog/odoo-vs-erpnext-comparison" component={OdooVsErpnextBlogPost} />
           <Route path="/ar/blog/odoo-project-example-guide" component={OdooProjectGuideBlogPost} />
