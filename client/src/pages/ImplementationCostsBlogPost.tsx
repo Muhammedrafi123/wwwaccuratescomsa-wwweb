@@ -563,73 +563,73 @@ export default function ImplementationCostsBlogPost() {
                         <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
                           {language === 'ar' ? "الترخيص (سنوي)" : "Licensing (Annual)"}
                         </TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$5,000 - $15,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$15,000 - $50,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$50,000 - $150,000+</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 15,000 - 45,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 45,000 - 150,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 150,000 - 450,000+</TableCell>
                       </TableRow>
                       <TableRow>
                         <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
                           {language === 'ar' ? "خدمات التطبيق" : "Implementation Services"}
                         </TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$10,000 - $30,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$30,000 - $100,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$100,000 - $300,000+</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 30,000 - 90,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 90,000 - 300,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 300,000 - 900,000+</TableCell>
                       </TableRow>
                       <TableRow>
                         <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
                           {language === 'ar' ? "التخصيص" : "Customization"}
                         </TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$5,000 - $20,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$20,000 - $80,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$80,000 - $250,000+</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 15,000 - 60,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 60,000 - 225,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 225,000 - 750,000+</TableCell>
                       </TableRow>
                       <TableRow>
                         <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
                           {language === 'ar' ? "ترحيل البيانات" : "Data Migration"}
                         </TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$2,000 - $8,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$8,000 - $25,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$25,000 - $100,000+</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 6,000 - 24,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 24,000 - 75,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 75,000 - 300,000+</TableCell>
                       </TableRow>
                       <TableRow>
                         <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
                           {language === 'ar' ? "التدريب" : "Training"}
                         </TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$2,000 - $5,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$5,000 - $15,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$15,000 - $50,000+</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 6,000 - 15,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 15,000 - 45,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 45,000 - 150,000+</TableCell>
                       </TableRow>
                       <TableRow>
                         <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
                           {language === 'ar' ? "التكاملات" : "Integrations"}
                         </TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$3,000 - $10,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$10,000 - $40,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$40,000 - $150,000+</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 9,000 - 30,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 30,000 - 120,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 120,000 - 450,000+</TableCell>
                       </TableRow>
                       <TableRow>
                         <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
                           {language === 'ar' ? "البنية التحتية\n(محلي فقط)" : "Infrastructure\n(On-premises only)"}
                         </TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$5,000 - $15,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$15,000 - $50,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$50,000 - $200,000+</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 15,000 - 45,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 45,000 - 150,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 150,000 - 600,000+</TableCell>
                       </TableRow>
                       <TableRow className="bg-gray-50">
                         <TableCell className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>
                           {language === 'ar' ? "المجموع السنة الأولى" : "Total First Year"}
                         </TableCell>
-                        <TableCell className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>$27,000 - $103,000</TableCell>
-                        <TableCell className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>$103,000 - $360,000</TableCell>
-                        <TableCell className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>$360,000 - $1,200,000+</TableCell>
+                        <TableCell className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>SAR 81,000 - 309,000</TableCell>
+                        <TableCell className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>SAR 309,000 - 1,080,000</TableCell>
+                        <TableCell className={`font-bold ${language === 'ar' ? 'text-right' : ''}`}>SAR 1,080,000 - 3,600,000+</TableCell>
                       </TableRow>
                       <TableRow>
                         <TableCell className={`font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
                           {language === 'ar' ? "التكرار السنوي\n(التراخيص + الدعم)" : "Annual Recurring\n(Licenses + Support)"}
                         </TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$7,000 - $20,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$20,000 - $70,000</TableCell>
-                        <TableCell className={language === 'ar' ? 'text-right' : ''}>$70,000 - $200,000+</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 21,000 - 60,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 60,000 - 210,000</TableCell>
+                        <TableCell className={language === 'ar' ? 'text-right' : ''}>SAR 210,000 - 600,000+</TableCell>
                       </TableRow>
                     </TableBody>
                   </Table>
@@ -637,8 +637,8 @@ export default function ImplementationCostsBlogPost() {
                 
                 <p className={`text-sm text-gray-500 italic ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
-                    ? "ملاحظة: هذه الأرقام نطاقات تقريبية ويمكن أن تختلف بناءً على متطلبات الأعمال المحددة والعوامل الإقليمية وشريك التطبيق المختار. التكاليف بالدولار الأمريكي وتمثل النطاقات النموذجية للشركات في المملكة العربية السعودية والشرق الأوسط."
-                    : "Note: These figures are approximate ranges and can vary based on specific business requirements, regional factors, and the chosen implementation partner. The costs are in USD and represent typical ranges for businesses in Saudi Arabia and the Middle East."
+                    ? "ملاحظة: هذه الأرقام نطاقات تقريبية ويمكن أن تختلف بناءً على متطلبات الأعمال المحددة والعوامل الإقليمية وشريك التطبيق المختار. التكاليف بالريال السعودي وتمثل النطاقات التنافسية للشركات في المملكة العربية السعودية بأسعار أقل من متوسط السوق."
+                    : "Note: These figures are approximate ranges and can vary based on specific business requirements, regional factors, and the chosen implementation partner. The costs are in SAR and represent competitive ranges for businesses in Saudi Arabia at below-market rates."
                   }
                 </p>
                 
@@ -656,8 +656,8 @@ export default function ImplementationCostsBlogPost() {
                       <strong>
                         {language === 'ar' ? 'التسعير القائم على المستخدم:' : 'User-based pricing:'}
                       </strong> {language === 'ar'
-                        ? 'تراخيص أودو المؤسسي تكلف عادة 24-36 دولار لكل مستخدم شهرياً (تُفوتر سنوياً)، اعتماداً على عدد المستخدمين والتطبيقات.'
-                        : 'Odoo Enterprise licenses typically cost $24-36 per user per month (billed annually), depending on the number of users and apps.'
+                        ? 'تراخيص أودو المؤسسي تكلف عادة 70-110 ريال سعودي لكل مستخدم شهرياً (تُفوتر سنوياً)، اعتماداً على عدد المستخدمين والتطبيقات.'
+                        : 'Odoo Enterprise licenses typically cost SAR 70-110 per user per month (billed annually), depending on the number of users and apps.'
                       }
                     </div>
                   </li>
@@ -695,8 +695,8 @@ export default function ImplementationCostsBlogPost() {
                       <strong>
                         {language === 'ar' ? 'الاكتشاف والتخطيط:' : 'Discovery and planning:'}
                       </strong> {language === 'ar'
-                        ? 'تحليل الأعمال وجمع المتطلبات وتصميم الحلول (5,000-30,000+ دولار).'
-                        : 'Business analysis, requirement gathering, and solution design ($5,000-$30,000+).'
+                        ? 'تحليل الأعمال وجمع المتطلبات وتصميم الحلول (15,000-90,000+ ريال سعودي).'
+                        : 'Business analysis, requirement gathering, and solution design (SAR 15,000-90,000+).'
                       }
                     </div>
                   </li>
@@ -706,8 +706,8 @@ export default function ImplementationCostsBlogPost() {
                       <strong>
                         {language === 'ar' ? 'التهيئة:' : 'Configuration:'}
                       </strong> {language === 'ar'
-                        ? 'إعداد أودو لمطابقة العمليات التجارية (5,000-50,000+ دولار).'
-                        : 'Setting up Odoo to match business processes ($5,000-$50,000+).'
+                        ? 'إعداد أودو لمطابقة العمليات التجارية (15,000-150,000+ ريال سعودي).'
+                        : 'Setting up Odoo to match business processes (SAR 15,000-150,000+).'
                       }
                     </div>
                   </li>
@@ -728,8 +728,8 @@ export default function ImplementationCostsBlogPost() {
                       <strong>
                         {language === 'ar' ? 'الاختبار وضمان الجودة:' : 'Testing and quality assurance:'}
                       </strong> {language === 'ar'
-                        ? 'ضمان أن النظام يلبي المتطلبات (3,000-40,000+ دولار).'
-                        : 'Ensuring the system meets requirements ($3,000-$40,000+).'
+                        ? 'ضمان أن النظام يلبي المتطلبات (9,000-120,000+ ريال سعودي).'
+                        : 'Ensuring the system meets requirements (SAR 9,000-120,000+).'
                       }
                     </div>
                   </li>
@@ -745,8 +745,8 @@ export default function ImplementationCostsBlogPost() {
                       <strong>
                         {language === 'ar' ? 'تطوير الوحدات المخصصة:' : 'Custom module development:'}
                       </strong> {language === 'ar'
-                        ? 'عادة 80-150 دولار في الساعة، مع الوحدات المخصصة تتراوح من 5,000 إلى 50,000+ دولار اعتماداً على التعقيد.'
-                        : 'Typically $80-150 per hour, with custom modules ranging from $5,000 to $50,000+ depending on complexity.'
+                        ? 'عادة 240-450 ريال سعودي في الساعة، مع الوحدات المخصصة تتراوح من 15,000 إلى 150,000+ ريال سعودي اعتماداً على التعقيد.'
+                        : 'Typically SAR 240-450 per hour, with custom modules ranging from SAR 15,000 to 150,000+ depending on complexity.'
                       }
                     </div>
                   </li>
