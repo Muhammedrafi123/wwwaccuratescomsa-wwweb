@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -51,55 +51,106 @@ import costComparisonImg from "@assets/Odoo Implementation Cost Comparison_17538
 
 // Interactive Cost Calculator Component
 const InteractiveCostCalculator = ({ language }: { language: string }) => {
-  const [users, setUsers] = useState([25]);
-  const [businessSize, setBusinessSize] = useState("small");
-  const [customizationLevel, setCustomizationLevel] = useState("medium");
-  const [modules, setModules] = useState([6]);
+  const [coreModules, setCoreModules] = useState({ 
+    sales: false, 
+    purchase: false, 
+    inventory: false, 
+    accounting: false 
+  });
+  const [hrModuleSelected, setHrModuleSelected] = useState(false);
+  const [employeeTier, setEmployeeTier] = useState('');
+  const [coreModulesCost, setCoreModulesCost] = useState(0);
+  const [hrModuleCost, setHrModuleCost] = useState(0);
 
-  const calculateCost = () => {
-    const userCount = users[0];
-    const moduleCount = modules[0];
-    
-    let baseCost = 0;
-    let implementationCost = 0;
-    let customizationCost = 0;
-    
-    // Base licensing cost (SAR per user per month * 12)
-    const licenseCostPerUser = businessSize === "small" ? 50 : businessSize === "medium" ? 60 : 70;
-    baseCost = userCount * licenseCostPerUser * 12;
-    
-    // Implementation services
-    if (businessSize === "small") {
-      implementationCost = 15000 + (userCount * 300);
-    } else if (businessSize === "medium") {
-      implementationCost = 35000 + (userCount * 250);
+  // Data and Constants - Using the exact pricing structure from the pricing page
+  const coreModulePrices = [7000, 6000, 5000, 5000];
+  const coreModuleDetails = [
+    { 
+      id: 'sales', 
+      label: language === 'ar' ? 'المبيعات' : 'Sales'
+    },
+    { 
+      id: 'purchase', 
+      label: language === 'ar' ? 'المشتريات' : 'Purchase'
+    },
+    { 
+      id: 'inventory', 
+      label: language === 'ar' ? 'المخزون' : 'Inventory'
+    },
+    { 
+      id: 'accounting', 
+      label: language === 'ar' ? 'المحاسبة' : 'Accounting'
+    },
+  ];
+
+  const hrTiers = [
+    { 
+      id: 'tier1', 
+      label: language === 'ar' ? 'حتى 30 موظف' : 'Up to 30 Employees', 
+      value: '15000', 
+      price: 15000 
+    },
+    { 
+      id: 'tier2', 
+      label: language === 'ar' ? '31 - 100 موظف' : '31 - 100 Employees', 
+      value: '18000', 
+      price: 18000 
+    },
+    { 
+      id: 'tier3', 
+      label: language === 'ar' ? '100 - 200 موظف' : '100 - 200 Employees', 
+      value: '20000', 
+      price: 20000 
+    },
+    { 
+      id: 'tier4', 
+      label: language === 'ar' ? 'أكثر من 200 موظف' : 'More than 200 Employees', 
+      value: 'contact', 
+      price: 0 
+    },
+  ];
+
+  // Helper function for formatting currency
+  const formatCurrency = (amount: number) => 
+    new Intl.NumberFormat('en-SA', { 
+      style: 'currency', 
+      currency: 'SAR', 
+      minimumFractionDigits: 0, 
+      maximumFractionDigits: 0 
+    }).format(amount);
+
+  // Calculate costs using the exact logic from pricing page
+  useEffect(() => {
+    const selectedModules = Object.values(coreModules).filter(Boolean);
+    const selectedCount = selectedModules.length;
+    const cost = coreModulePrices.slice(0, selectedCount).reduce((acc, price) => acc + price, 0);
+    setCoreModulesCost(cost);
+  }, [coreModules]);
+
+  useEffect(() => {
+    if (hrModuleSelected && employeeTier) {
+      if (employeeTier === 'contact') {
+        setHrModuleCost(0);
+      } else {
+        setHrModuleCost(parseInt(employeeTier, 10));
+      }
     } else {
-      implementationCost = 80000 + (userCount * 200);
+      setHrModuleCost(0);
+      if (!hrModuleSelected) setEmployeeTier('');
     }
-    
-    // Customization based on level
-    const customizationMultiplier = customizationLevel === "low" ? 0.5 : customizationLevel === "medium" ? 1 : 1.8;
-    if (businessSize === "small") {
-      customizationCost = (8000 + moduleCount * 1500) * customizationMultiplier;
-    } else if (businessSize === "medium") {
-      customizationCost = (20000 + moduleCount * 2500) * customizationMultiplier;
-    } else {
-      customizationCost = (50000 + moduleCount * 4000) * customizationMultiplier;
-    }
-    
-    const totalFirstYear = baseCost + implementationCost + customizationCost;
-    const annualRecurring = baseCost + (baseCost * 0.2); // 20% for support
-    
-    return {
-      licensing: baseCost,
-      implementation: implementationCost,
-      customization: Math.round(customizationCost),
-      total: Math.round(totalFirstYear),
-      recurring: Math.round(annualRecurring)
-    };
+  }, [hrModuleSelected, employeeTier]);
+
+  const totalCost = coreModulesCost + hrModuleCost;
+  const selectedModulesCount = Object.values(coreModules).filter(Boolean).length;
+
+  // Event Handlers
+  const handleCoreModuleChange = (moduleId: string) => {
+    setCoreModules(prev => ({ ...prev, [moduleId]: !prev[moduleId as keyof typeof prev] }));
   };
 
-  const costs = calculateCost();
+  const handleEmployeeTierChange = (value: string) => {
+    setEmployeeTier(value);
+  };
 
   return (
     <div className="bg-gradient-to-br from-blue-50 to-indigo-100 p-6 rounded-xl border border-blue-200 shadow-lg">
@@ -112,84 +163,82 @@ const InteractiveCostCalculator = ({ language }: { language: string }) => {
       
       <div className="grid md:grid-cols-2 gap-8">
         <div className="space-y-6">
+          {/* Core Business Modules */}
           <div>
-            <label className={`block text-sm font-bold text-gray-700 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-              {language === 'ar' ? `عدد المستخدمين: ${users[0]}` : `Number of Users: ${users[0]}`}
+            <label className={`block text-lg font-bold text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' ? 'وحدات الأعمال الأساسية' : 'Core Business Modules'}
             </label>
-            <Slider
-              value={users}
-              onValueChange={setUsers}
-              max={500}
-              min={5}
-              step={5}
-              className="w-full"
-            />
-            <div className={`flex justify-between text-xs text-gray-500 mt-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-              <span>5</span>
-              <span>500+</span>
+            <div className="space-y-3">
+              {coreModuleDetails.map((module, index) => {
+                const price = coreModulePrices[selectedModulesCount] || coreModulePrices[coreModulePrices.length - 1];
+                const isSelected = coreModules[module.id as keyof typeof coreModules];
+                return (
+                  <label key={module.id} className={`flex items-center p-3 border rounded-lg cursor-pointer transition-colors ${
+                    isSelected ? 'bg-primary/10 border-primary' : 'bg-white border-gray-200 hover:border-primary/50'
+                  } ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <input
+                      type="checkbox"
+                      checked={isSelected}
+                      onChange={() => handleCoreModuleChange(module.id)}
+                      className={`h-4 w-4 text-primary border-gray-300 rounded focus:ring-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`}
+                    />
+                    <div className={`flex-1 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <span className="text-sm font-medium text-gray-800">{module.label}</span>
+                      <span className={`block text-xs text-gray-500 ${language === 'ar' ? 'text-right' : ''}`}>
+                        {!isSelected && selectedModulesCount < 4 ? formatCurrency(price) : ''}
+                      </span>
+                    </div>
+                  </label>
+                );
+              })}
             </div>
+            {selectedModulesCount > 0 && (
+              <p className={`text-xs text-green-600 mt-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? `تم اختيار ${selectedModulesCount} وحدة - إجمالي: ${formatCurrency(coreModulesCost)}`
+                  : `${selectedModulesCount} modules selected - Total: ${formatCurrency(coreModulesCost)}`
+                }
+              </p>
+            )}
           </div>
 
+          {/* HR Module */}
           <div>
-            <label className={`block text-sm font-bold text-gray-700 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-              {language === 'ar' ? 'حجم الأعمال' : 'Business Size'}
+            <label className={`flex items-center p-3 border rounded-lg cursor-pointer transition-colors ${
+              hrModuleSelected ? 'bg-primary/10 border-primary' : 'bg-white border-gray-200 hover:border-primary/50'
+            } ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <input
+                type="checkbox"
+                checked={hrModuleSelected}
+                onChange={(e) => setHrModuleSelected(e.target.checked)}
+                className={`h-4 w-4 text-primary border-gray-300 rounded focus:ring-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`}
+              />
+              <div className={`flex-1 ${language === 'ar' ? 'text-right' : ''}`}>
+                <span className="text-lg font-bold text-gray-700">
+                  {language === 'ar' ? 'وحدة الموارد البشرية' : 'Human Resources Module'}
+                </span>
+              </div>
             </label>
-            <Select value={businessSize} onValueChange={setBusinessSize}>
-              <SelectTrigger>
-                <SelectValue />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="small">
-                  {language === 'ar' ? 'صغير (5-50 موظف)' : 'Small (5-50 employees)'}
-                </SelectItem>
-                <SelectItem value="medium">
-                  {language === 'ar' ? 'متوسط (51-200 موظف)' : 'Medium (51-200 employees)'}
-                </SelectItem>
-                <SelectItem value="large">
-                  {language === 'ar' ? 'كبير (201+ موظف)' : 'Large (201+ employees)'}
-                </SelectItem>
-              </SelectContent>
-            </Select>
-          </div>
-
-          <div>
-            <label className={`block text-sm font-bold text-gray-700 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-              {language === 'ar' ? `عدد الوحدات: ${modules[0]}` : `Number of Modules: ${modules[0]}`}
-            </label>
-            <Slider
-              value={modules}
-              onValueChange={setModules}
-              max={25}
-              min={3}
-              step={1}
-              className="w-full"
-            />
-            <div className={`flex justify-between text-xs text-gray-500 mt-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-              <span>3</span>
-              <span>25+</span>
-            </div>
-          </div>
-
-          <div>
-            <label className={`block text-sm font-bold text-gray-700 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-              {language === 'ar' ? 'مستوى التخصيص' : 'Customization Level'}
-            </label>
-            <Select value={customizationLevel} onValueChange={setCustomizationLevel}>
-              <SelectTrigger>
-                <SelectValue />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="low">
-                  {language === 'ar' ? 'منخفض (استخدام معياري)' : 'Low (Standard usage)'}
-                </SelectItem>
-                <SelectItem value="medium">
-                  {language === 'ar' ? 'متوسط (تخصيص معتدل)' : 'Medium (Moderate customization)'}
-                </SelectItem>
-                <SelectItem value="high">
-                  {language === 'ar' ? 'عالي (تخصيص مكثف)' : 'High (Extensive customization)'}
-                </SelectItem>
-              </SelectContent>
-            </Select>
+            
+            {hrModuleSelected && (
+              <div className="mt-3">
+                <label className={`block text-sm font-bold text-gray-700 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'عدد الموظفين' : 'Number of Employees'}
+                </label>
+                <Select value={employeeTier} onValueChange={handleEmployeeTierChange}>
+                  <SelectTrigger>
+                    <SelectValue placeholder={language === 'ar' ? 'اختر عدد الموظفين' : 'Select employee count'} />
+                  </SelectTrigger>
+                  <SelectContent>
+                    {hrTiers.map((tier) => (
+                      <SelectItem key={tier.id} value={tier.value}>
+                        {tier.label} {tier.value !== 'contact' ? `- ${formatCurrency(tier.price)}` : ''}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+              </div>
+            )}
           </div>
         </div>
 
@@ -200,42 +249,39 @@ const InteractiveCostCalculator = ({ language }: { language: string }) => {
           <div className="space-y-3">
             <div className={`flex justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
               <span className="text-gray-600">
-                {language === 'ar' ? 'ترخيص سنوي:' : 'Annual Licensing:'}
+                {language === 'ar' ? 'وحدات الأعمال الأساسية:' : 'Core Business Modules:'}
               </span>
-              <span className="font-bold">SAR {costs.licensing.toLocaleString()}</span>
+              <span className="font-bold">{formatCurrency(coreModulesCost)}</span>
             </div>
-            <div className={`flex justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-              <span className="text-gray-600">
-                {language === 'ar' ? 'خدمات التطبيق:' : 'Implementation:'}
-              </span>
-              <span className="font-bold">SAR {costs.implementation.toLocaleString()}</span>
-            </div>
-            <div className={`flex justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-              <span className="text-gray-600">
-                {language === 'ar' ? 'التخصيص:' : 'Customization:'}
-              </span>
-              <span className="font-bold">SAR {costs.customization.toLocaleString()}</span>
-            </div>
+            {hrModuleSelected && hrModuleCost > 0 && (
+              <div className={`flex justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <span className="text-gray-600">
+                  {language === 'ar' ? 'وحدة الموارد البشرية:' : 'HR Module:'}
+                </span>
+                <span className="font-bold">{formatCurrency(hrModuleCost)}</span>
+              </div>
+            )}
             <hr className="border-gray-300" />
             <div className={`flex justify-between text-lg ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
               <span className="font-black text-blue-900">
-                {language === 'ar' ? 'إجمالي السنة الأولى:' : 'Total First Year:'}
+                {language === 'ar' ? 'إجمالي التكلفة:' : 'Total Implementation:'}
               </span>
-              <span className="font-black text-blue-900">SAR {costs.total.toLocaleString()}</span>
-            </div>
-            <div className={`flex justify-between text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-              <span className="text-gray-600">
-                {language === 'ar' ? 'التكرار السنوي:' : 'Annual Recurring:'}
+              <span className="font-black text-blue-900">
+                {totalCost > 0 ? formatCurrency(totalCost) : formatCurrency(0)}
               </span>
-              <span className="font-semibold text-gray-700">SAR {costs.recurring.toLocaleString()}</span>
             </div>
+            {employeeTier === 'contact' && hrModuleSelected && (
+              <div className={`text-sm text-primary font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '+ اتصل بنا للحصول على سعر الموارد البشرية' : '+ Contact us for HR pricing'}
+              </div>
+            )}
           </div>
           
           <div className="mt-6 p-4 bg-blue-50 rounded-lg">
             <p className={`text-xs text-blue-700 ${language === 'ar' ? 'text-right' : ''}`}>
               {language === 'ar' 
-                ? '* التقديرات تقريبية وقد تختلف بناءً على المتطلبات المحددة. اتصل بنا للحصول على عرض أسعار مفصل.'
-                : '* Estimates are approximate and may vary based on specific requirements. Contact us for a detailed quote.'
+                ? '* هذه أسعار التطبيق فقط. التراخيص السنوية والدعم منفصلان. اتصل بنا للحصول على عرض أسعار شامل.'
+                : '* These are implementation prices only. Annual licensing and support are separate. Contact us for a comprehensive quote.'
               }
             </p>
           </div>
