@@ -278,7 +278,7 @@ export default function ImplementationCostsBlogPost() {
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
                       <a href="#cost-breakdown" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'تفصيل تكاليف تطبيق أودو' : 'Odoo-ERP-Implementation-Costs Breakdown'}
+                        {language === 'ar' ? 'تفصيل تكاليف تطبيق أودو' : 'Odoo Implementation Cost Breakdown'}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
