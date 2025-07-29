@@ -37,8 +37,8 @@ export default function ImplementationStepsBlogPost() {
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = language === 'ar' 
-    ? "خطوات تطبيق أودو المبسطة: دليلك الشامل" 
-    : "Streamlined Odoo ERP Implementation: Your Complete Guide";
+    ? "خطوات تطبيق أودو: دليلك الشامل (النسخة السعودية)" 
+    : "Odoo Implementation Steps: Your Complete Guide (Saudi Edition)";
   
   const handleCopyLink = () => {
     navigator.clipboard.writeText(currentUrl).then(() => {
@@ -67,8 +67,8 @@ export default function ImplementationStepsBlogPost() {
     <>
       <SEO
         title={language === 'ar' 
-          ? "خطوات تطبيق أودو المبسطة: دليلك الشامل"
-          : "Streamlined Odoo ERP Implementation: Your Complete Guide"
+          ? "خطوات تطبيق أودو: دليلك الشامل (النسخة السعودية)"
+          : "Odoo Implementation Steps: Your Complete Guide (Saudi Edition)"
         }
         description={language === 'ar'
           ? "تعرف على الخطوات الرئيسية وأفضل الممارسات لتطبيق ناجح لنظام تخطيط موارد المؤسسات أودو من خلال دليلنا الشامل. من مرحلة التحضير إلى دعم ما بعد التطبيق."
@@ -107,7 +107,7 @@ export default function ImplementationStepsBlogPost() {
           <div className="w-full h-auto">
             <img 
               src={implementationStepsBannerPath} 
-              alt={language === 'ar' ? 'خطوات تطبيق أودو المبسطة: دليلك الشامل' : 'Streamlined Odoo ERP Implementation: Your Complete Guide'}
+              alt={language === 'ar' ? 'خطوات تطبيق أودو: دليلك الشامل (النسخة السعودية)' : 'Odoo Implementation Steps: Your Complete Guide (Saudi Edition)'}
               className="w-full h-auto object-contain"
             />
           </div>
@@ -192,8 +192,8 @@ export default function ImplementationStepsBlogPost() {
               
               <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar' 
-                  ? 'خطوات تطبيق أودو المبسطة: دليلك الشامل'
-                  : 'Streamlined Odoo ERP Implementation: Your Complete Guide'
+                  ? 'خطوات تطبيق أودو: دليلك الشامل (النسخة السعودية)'
+                  : 'Odoo Implementation Steps: Your Complete Guide (Saudi Edition)'
                 }
               </h1>
               
@@ -480,7 +480,7 @@ export default function ImplementationStepsBlogPost() {
                 <div className="my-8 text-center">
                   <img 
                     src="/attached_assets/GAP Analysis Radar Chart_1752231093520.png" 
-                    alt={language === 'ar' ? 'مخطط تحليل الفجوة الراداري - تحليل الأداء الحالي مقابل المرغوب' : 'GAP Analysis Radar Chart - Current vs. Desired Performance Analysis'} 
+                    alt={language === 'ar' ? 'تحليل الفجوة - نتائج العمليات الحالية مقابل عمليات أودو المحسّنة' : 'GAP analysis outcomes – current vs optimized Odoo processes'} 
                     className="mx-auto max-w-full h-auto rounded-lg shadow-sm"
                   />
                   <p className="text-sm text-gray-500 mt-2">
