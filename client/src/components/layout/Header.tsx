@@ -34,7 +34,6 @@ export default function Header() {
     { label: t('nav.about'), href: `${language === 'ar' ? '/ar' : ''}/about` },
     { label: t('nav.services'), href: `${language === 'ar' ? '/ar' : ''}/services` },
     { label: t('nav.solutions'), href: `${language === 'ar' ? '/ar' : ''}/solutions` },
-    { label: language === 'ar' ? 'التسعير' : 'Pricing', href: `${language === 'ar' ? '/ar' : ''}/services/odoo-implementation-pricing` },
     { label: t('nav.clients'), href: `${language === 'ar' ? '/ar' : ''}/clients` },
     { label: language === 'ar' ? 'الموارد' : 'Resources', href: `${language === 'ar' ? '/ar' : ''}/resources` },
     { label: t('nav.contact'), href: `${language === 'ar' ? '/ar' : ''}/contact` }

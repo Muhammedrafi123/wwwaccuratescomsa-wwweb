@@ -4,7 +4,6 @@ import { SEO } from "@/components/shared/SEO";
 
 // Lazy load components that are below the fold
 const Services = lazy(() => import("@/components/home/Services"));
-const PricingPromo = lazy(() => import("@/components/home/PricingPromo"));
 const WhyChooseUs = lazy(() => import("@/components/home/WhyChooseUs"));
 const Solutions = lazy(() => import("@/components/home/Solutions"));
 const ClientsSlider = lazy(() => import("@/components/home/ClientsSlider"));
@@ -146,9 +145,6 @@ export default function Home() {
         <Hero />
         <Suspense fallback={<SectionSkeleton height="h-80" />}>
           <Services />
-        </Suspense>
-        <Suspense fallback={<SectionSkeleton height="h-96" />}>
-          <PricingPromo />
         </Suspense>
         <Suspense fallback={<SectionSkeleton height="h-96" />}>
           <WhyChooseUs />
