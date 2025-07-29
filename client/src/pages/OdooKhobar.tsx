@@ -461,35 +461,7 @@ export default function OdooKhobar() {
           </div>
         </section>
         
-        {/* Other Cities Section */}
-        <section className="py-16 bg-white">
-          <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
-            <div className={`text-center mb-12 ${language === 'ar' ? 'text-center' : ''}`}>
-              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-center' : ''}`}>
-                {language === 'ar'
-                  ? "خدمات أودو لدينا في جميع أنحاء المملكة العربية السعودية"
-                  : "Our Odoo Services Throughout Saudi Arabia"
-                }
-              </h2>
-              <p className={`text-lg text-gray-700 max-w-3xl mx-auto ${language === 'ar' ? 'text-center' : ''}`}>
-                {language === 'ar'
-                  ? "إلى جانب الخبر، نقدم خدمات استشارات أودو المتخصصة في جميع أنحاء المملكة العربية السعودية"
-                  : "Beyond Al Khobar, we provide expert Odoo consultation services across Saudi Arabia"
-                }
-              </p>
-            </div>
-            
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-4xl mx-auto">
-              {cities.map((city, index) => (
-                <Button key={index} variant="outline" asChild className="border-primary/20 hover:bg-primary/5">
-                  <Link href={city.href}>
-                    {language === 'ar' ? `خدمات أودو في ${city.name}` : `Odoo Services in ${city.name}`}
-                  </Link>
-                </Button>
-              ))}
-            </div>
-          </div>
-        </section>
+        
 
         {/* FAQ Section */}
         <section className="py-20 bg-gray-50">
