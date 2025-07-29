@@ -20,7 +20,8 @@ import {
   X,
   ArrowRight,
   Check,
-  DollarSign
+  DollarSign,
+  Calculator
 } from "lucide-react";
 import {
   Popover,
@@ -36,7 +37,213 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
+import { Slider } from "@/components/ui/slider";
+import { 
+  Select, 
+  SelectContent, 
+  SelectItem, 
+  SelectTrigger, 
+  SelectValue 
+} from "@/components/ui/select";
 import implementationCostsBannerImg from "@assets/Comprehensive Breakdown of Odoo ERP Implementation Costs (1)_1751450850894.png";
+import costFactorsImg from "@assets/Odoo Implementation Cost Factors_1753818084329.png";
+import costComparisonImg from "@assets/Odoo Implementation Cost Comparison_1753818689762.png";
+
+// Interactive Cost Calculator Component
+const InteractiveCostCalculator = ({ language }: { language: string }) => {
+  const [users, setUsers] = useState([25]);
+  const [businessSize, setBusinessSize] = useState("small");
+  const [customizationLevel, setCustomizationLevel] = useState("medium");
+  const [modules, setModules] = useState([6]);
+
+  const calculateCost = () => {
+    const userCount = users[0];
+    const moduleCount = modules[0];
+    
+    let baseCost = 0;
+    let implementationCost = 0;
+    let customizationCost = 0;
+    
+    // Base licensing cost (SAR per user per month * 12)
+    const licenseCostPerUser = businessSize === "small" ? 50 : businessSize === "medium" ? 60 : 70;
+    baseCost = userCount * licenseCostPerUser * 12;
+    
+    // Implementation services
+    if (businessSize === "small") {
+      implementationCost = 15000 + (userCount * 300);
+    } else if (businessSize === "medium") {
+      implementationCost = 35000 + (userCount * 250);
+    } else {
+      implementationCost = 80000 + (userCount * 200);
+    }
+    
+    // Customization based on level
+    const customizationMultiplier = customizationLevel === "low" ? 0.5 : customizationLevel === "medium" ? 1 : 1.8;
+    if (businessSize === "small") {
+      customizationCost = (8000 + moduleCount * 1500) * customizationMultiplier;
+    } else if (businessSize === "medium") {
+      customizationCost = (20000 + moduleCount * 2500) * customizationMultiplier;
+    } else {
+      customizationCost = (50000 + moduleCount * 4000) * customizationMultiplier;
+    }
+    
+    const totalFirstYear = baseCost + implementationCost + customizationCost;
+    const annualRecurring = baseCost + (baseCost * 0.2); // 20% for support
+    
+    return {
+      licensing: baseCost,
+      implementation: implementationCost,
+      customization: Math.round(customizationCost),
+      total: Math.round(totalFirstYear),
+      recurring: Math.round(annualRecurring)
+    };
+  };
+
+  const costs = calculateCost();
+
+  return (
+    <div className="bg-gradient-to-br from-blue-50 to-indigo-100 p-6 rounded-xl border border-blue-200 shadow-lg">
+      <div className={`flex items-center mb-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+        <Calculator className={`h-6 w-6 text-blue-600 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+        <h3 className={`text-xl font-black text-blue-900 ${language === 'ar' ? 'text-right' : ''}`}>
+          {language === 'ar' ? 'حاسبة تكلفة أودو المخصصة' : 'Custom Odoo Cost Calculator'}
+        </h3>
+      </div>
+      
+      <div className="grid md:grid-cols-2 gap-8">
+        <div className="space-y-6">
+          <div>
+            <label className={`block text-sm font-bold text-gray-700 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' ? `عدد المستخدمين: ${users[0]}` : `Number of Users: ${users[0]}`}
+            </label>
+            <Slider
+              value={users}
+              onValueChange={setUsers}
+              max={500}
+              min={5}
+              step={5}
+              className="w-full"
+            />
+            <div className={`flex justify-between text-xs text-gray-500 mt-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <span>5</span>
+              <span>500+</span>
+            </div>
+          </div>
+
+          <div>
+            <label className={`block text-sm font-bold text-gray-700 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' ? 'حجم الأعمال' : 'Business Size'}
+            </label>
+            <Select value={businessSize} onValueChange={setBusinessSize}>
+              <SelectTrigger>
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="small">
+                  {language === 'ar' ? 'صغير (5-50 موظف)' : 'Small (5-50 employees)'}
+                </SelectItem>
+                <SelectItem value="medium">
+                  {language === 'ar' ? 'متوسط (51-200 موظف)' : 'Medium (51-200 employees)'}
+                </SelectItem>
+                <SelectItem value="large">
+                  {language === 'ar' ? 'كبير (201+ موظف)' : 'Large (201+ employees)'}
+                </SelectItem>
+              </SelectContent>
+            </Select>
+          </div>
+
+          <div>
+            <label className={`block text-sm font-bold text-gray-700 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' ? `عدد الوحدات: ${modules[0]}` : `Number of Modules: ${modules[0]}`}
+            </label>
+            <Slider
+              value={modules}
+              onValueChange={setModules}
+              max={25}
+              min={3}
+              step={1}
+              className="w-full"
+            />
+            <div className={`flex justify-between text-xs text-gray-500 mt-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <span>3</span>
+              <span>25+</span>
+            </div>
+          </div>
+
+          <div>
+            <label className={`block text-sm font-bold text-gray-700 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' ? 'مستوى التخصيص' : 'Customization Level'}
+            </label>
+            <Select value={customizationLevel} onValueChange={setCustomizationLevel}>
+              <SelectTrigger>
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="low">
+                  {language === 'ar' ? 'منخفض (استخدام معياري)' : 'Low (Standard usage)'}
+                </SelectItem>
+                <SelectItem value="medium">
+                  {language === 'ar' ? 'متوسط (تخصيص معتدل)' : 'Medium (Moderate customization)'}
+                </SelectItem>
+                <SelectItem value="high">
+                  {language === 'ar' ? 'عالي (تخصيص مكثف)' : 'High (Extensive customization)'}
+                </SelectItem>
+              </SelectContent>
+            </Select>
+          </div>
+        </div>
+
+        <div className="bg-white p-6 rounded-lg shadow-md">
+          <h4 className={`text-lg font-black text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+            {language === 'ar' ? 'تقدير التكلفة' : 'Cost Estimate'}
+          </h4>
+          <div className="space-y-3">
+            <div className={`flex justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <span className="text-gray-600">
+                {language === 'ar' ? 'ترخيص سنوي:' : 'Annual Licensing:'}
+              </span>
+              <span className="font-bold">SAR {costs.licensing.toLocaleString()}</span>
+            </div>
+            <div className={`flex justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <span className="text-gray-600">
+                {language === 'ar' ? 'خدمات التطبيق:' : 'Implementation:'}
+              </span>
+              <span className="font-bold">SAR {costs.implementation.toLocaleString()}</span>
+            </div>
+            <div className={`flex justify-between ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <span className="text-gray-600">
+                {language === 'ar' ? 'التخصيص:' : 'Customization:'}
+              </span>
+              <span className="font-bold">SAR {costs.customization.toLocaleString()}</span>
+            </div>
+            <hr className="border-gray-300" />
+            <div className={`flex justify-between text-lg ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <span className="font-black text-blue-900">
+                {language === 'ar' ? 'إجمالي السنة الأولى:' : 'Total First Year:'}
+              </span>
+              <span className="font-black text-blue-900">SAR {costs.total.toLocaleString()}</span>
+            </div>
+            <div className={`flex justify-between text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <span className="text-gray-600">
+                {language === 'ar' ? 'التكرار السنوي:' : 'Annual Recurring:'}
+              </span>
+              <span className="font-semibold text-gray-700">SAR {costs.recurring.toLocaleString()}</span>
+            </div>
+          </div>
+          
+          <div className="mt-6 p-4 bg-blue-50 rounded-lg">
+            <p className={`text-xs text-blue-700 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' 
+                ? '* التقديرات تقريبية وقد تختلف بناءً على المتطلبات المحددة. اتصل بنا للحصول على عرض أسعار مفصل.'
+                : '* Estimates are approximate and may vary based on specific requirements. Contact us for a detailed quote.'
+              }
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
 
 export default function ImplementationCostsBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -418,6 +625,18 @@ export default function ImplementationCostsBlogPost() {
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#cost-saving-tips" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? '7 طرق مثبتة لتقليل ميزانية أودو الخاصة بك' : '7 Proven Ways to Cut Your Odoo Budget'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#cost-calculator" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'حاسبة تكلفة أودو التفاعلية' : 'Interactive Odoo Cost Calculator'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
                       <a href="#how-accurate-helps" className="hover:text-primary transition-colors">
                         {language === 'ar' ? 'كيف تساعد خدمات أنظمة الإدارة الدقيقة' : "How Accurate's Services Help"}
                       </a>
@@ -778,6 +997,14 @@ export default function ImplementationCostsBlogPost() {
                     : "Note: These figures are approximate ranges and can vary based on specific business requirements, regional factors, and the chosen implementation partner. The costs are in SAR and represent competitive ranges for businesses in Saudi Arabia at below-market rates."
                   }
                 </p>
+                
+                <div className="my-8 flex justify-center">
+                  <img 
+                    src="/attached_assets/Odoo Implementation Cost Comparison_1753818689762.png" 
+                    alt={language === 'ar' ? "مقارنة تكاليف تطبيق أودو حسب حجم الشركة" : "Odoo Implementation Cost Comparison by Company Size"}
+                    className="w-full max-w-4xl h-auto object-contain rounded-lg shadow-lg"
+                  />
+                </div>
                 
                 <h3 className={`font-bold text-[#000000] mt-6 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? 'شرح مفصل لمكونات التكلفة' : 'Detailed Explanation of Cost Components'}
@@ -1162,6 +1389,207 @@ export default function ImplementationCostsBlogPost() {
                     </div>
                   </li>
                 </ul>
+                
+                <h2 id="cost-saving-tips" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '7 طرق مثبتة لتقليل ميزانية أودو الخاصة بك' : '7 Proven Ways to Cut Your Odoo Budget'}
+                </h2>
+                <p>
+                  {language === 'ar'
+                    ? "تطبيق استراتيجيات التوفير الذكية يمكن أن يقلل بشكل كبير من تكاليف تطبيق أودو دون التضحية بالوظائف:"
+                    : "Implementing smart cost-saving strategies can significantly reduce your Odoo implementation costs without sacrificing functionality:"
+                  }
+                </p>
+                
+                <div className="grid md:grid-cols-2 gap-6 mt-6">
+                  <div>
+                    <h3 className={`font-bold text-[#000000] flex items-center mb-3 ${language === 'ar' ? 'text-right flex-row-reverse' : ''}`}>
+                      <span className="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-black mr-3">1</span>
+                      {language === 'ar' ? 'استخدم وحدات جاهزة' : 'Use Out-of-the-Box Modules'}
+                    </h3>
+                    <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? "الاستفادة من وظائف أودو المعيارية يمكن أن توفر 30-50% من تكاليف التخصيص. تجنب التخصيص المفرط عن طريق تكييف العمليات مع الوظائف المدمجة."
+                        : "Leveraging Odoo's standard functionality can save 30-50% on customization costs. Avoid over-customization by adapting processes to built-in features."
+                      }
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h3 className={`font-bold text-[#000000] flex items-center mb-3 ${language === 'ar' ? 'text-right flex-row-reverse' : ''}`}>
+                      <span className="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-black mr-3">2</span>
+                      {language === 'ar' ? 'تطبيق مرحلي' : 'Phased Rollouts'}
+                    </h3>
+                    <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? "ابدأ بالوحدات الأساسية (المحاسبة، إدارة علاقات العملاء) وأضف الوظائف تدريجياً. هذا يوزع التكاليف ويقلل المخاطر بنسبة 25-40%."
+                        : "Start with core modules (Accounting, CRM) and add functionality gradually. This spreads costs and reduces risk by 25-40%."
+                      }
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h3 className={`font-bold text-[#000000] flex items-center mb-3 ${language === 'ar' ? 'text-right flex-row-reverse' : ''}`}>
+                      <span className="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-black mr-3">3</span>
+                      {language === 'ar' ? 'اختر التسعير المناسب' : 'Choose Right Pricing Model'}
+                    </h3>
+                    <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? "فكر في إصدار المجتمع للشركات الصغيرة أو خطط تطوير مخصصة بدلاً من الترخيص الكامل للمؤسسات. وفر حتى 60% في تكاليف الترخيص."
+                        : "Consider Community Edition for small businesses or custom development plans instead of full Enterprise licensing. Save up to 60% on licensing costs."
+                      }
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h3 className={`font-bold text-[#000000] flex items-center mb-3 ${language === 'ar' ? 'text-right flex-row-reverse' : ''}`}>
+                      <span className="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-black mr-3">4</span>
+                      {language === 'ar' ? 'استفد من منح تقنية المعلومات السعودية' : 'Leverage KSA Tech Grants'}
+                    </h3>
+                    <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? "استخدم منح التحول الرقمي الحكومية السعودية ومبادرات دعم تقنية المعلومات التي يمكن أن تغطي 20-30% من تكاليف التطبيق."
+                        : "Utilize Saudi government digital transformation grants and IT support initiatives that can cover 20-30% of implementation costs."
+                      }
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h3 className={`font-bold text-[#000000] flex items-center mb-3 ${language === 'ar' ? 'text-right flex-row-reverse' : ''}`}>
+                      <span className="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-black mr-3">5</span>
+                      {language === 'ar' ? 'تفاوض على الحزم' : 'Negotiate Package Deals'}
+                    </h3>
+                    <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? "احصل على حزم شاملة تشمل التطبيق والتدريب والدعم. شركاء أودو غالباً ما يقدمون خصومات 15-25% للحزم المجمعة."
+                        : "Secure comprehensive packages including implementation, training, and support. Odoo partners often offer 15-25% discounts for bundled packages."
+                      }
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h3 className={`font-bold text-[#000000] flex items-center mb-3 ${language === 'ar' ? 'text-right flex-row-reverse' : ''}`}>
+                      <span className="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-black mr-3">6</span>
+                      {language === 'ar' ? 'استثمر في التدريب المناسب' : 'Invest in Proper Training'}
+                    </h3>
+                    <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? "التدريب الشامل الأولي يقلل حاجة الدعم طويل المدى والإعادة العمل، مما يوفر 20-35% من التكاليف المستمرة."
+                        : "Comprehensive upfront training reduces long-term support needs and rework, saving 20-35% on ongoing costs."
+                      }
+                    </p>
+                  </div>
+                  
+                  <div>
+                    <h3 className={`font-bold text-[#000000] flex items-center mb-3 ${language === 'ar' ? 'text-right flex-row-reverse' : ''}`}>
+                      <span className="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-black mr-3">7</span>
+                      {language === 'ar' ? 'اختر شريك محلي' : 'Choose Local Partner'}
+                    </h3>
+                    <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? "الشركاء المحليون مثل أنظمة الإدارة الدقيقة يقدمون أسعار تنافسية وفهم أفضل للمتطلبات المحلية، مما يقلل التكاليف الإجمالية."
+                        : "Local partners like Accurate Management Systems offer competitive rates and better understanding of local requirements, reducing overall costs."
+                      }
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="bg-blue-50 border-l-4 border-blue-400 p-6 mt-8">
+                  <div className="flex">
+                    <div className="flex-shrink-0">
+                      <svg className="h-5 w-5 text-blue-400" viewBox="0 0 20 20" fill="currentColor">
+                        <path fillRule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clipRule="evenodd" />
+                      </svg>
+                    </div>
+                    <div className="ml-3">
+                      <h4 className={`text-lg font-black text-blue-800 ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'نصيحة للتوفير' : 'Pro Savings Tip'}
+                      </h4>
+                      <p className={`text-blue-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar'
+                          ? "الجمع بين هذه الاستراتيجيات يمكن أن يقلل تكاليف تطبيق أودو الإجمالية بنسبة 40-60% مع الحفاظ على جميع الوظائف الأساسية والجودة."
+                          : "Combining these strategies can reduce total Odoo implementation costs by 40-60% while maintaining all essential functionality and quality."
+                        }
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                
+                {/* Saudi Localization Sidebar */}
+                <div className="bg-gradient-to-r from-green-50 to-green-100 border-l-4 border-green-500 p-6 mt-8">
+                  <div className="flex items-start">
+                    <div className="flex-shrink-0">
+                      <svg className="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                      </svg>
+                    </div>
+                    <div className="ml-4">
+                      <h4 className={`text-lg font-black text-green-800 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                        <span className="inline-flex items-center">
+                          <span className="bg-green-600 text-white px-2 py-1 rounded text-xs font-bold mr-2">KSA</span>
+                          {language === 'ar' ? 'التوطين الخاص بالمملكة العربية السعودية' : 'Saudi Arabia Localization'}
+                        </span>
+                      </h4>
+                      <div className="space-y-3">
+                        <div>
+                          <p className={`text-green-800 font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                            {language === 'ar' ? 'التكاليف الإضافية المحلية:' : 'Additional Local Costs:'}
+                          </p>
+                          <ul className={`text-green-700 text-sm mt-1 space-y-1 ${language === 'ar' ? 'text-right' : ''}`}>
+                            <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                              <span className="w-2 h-2 bg-green-500 rounded-full mr-2 flex-shrink-0"></span>
+                              {language === 'ar' 
+                                ? 'فوترة زاتكا الإلكترونية: +5-8% من إجمالي المشروع'
+                                : 'ZATCA E-Invoicing: +5-8% of total project cost'
+                              }
+                            </li>
+                            <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                              <span className="w-2 h-2 bg-green-500 rounded-full mr-2 flex-shrink-0"></span>
+                              {language === 'ar' 
+                                ? 'كشوف المرتبات باللغة العربية وتصدير GOSI: +3-5%'
+                                : 'Arabic Payroll & GOSI Export: +3-5%'
+                              }
+                            </li>
+                            <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                              <span className="w-2 h-2 bg-green-500 rounded-full mr-2 flex-shrink-0"></span>
+                              {language === 'ar' 
+                                ? 'إعداد ضريبة القيمة المضافة السعودية: +2-3%'
+                                : 'Saudi VAT Configuration: +2-3%'
+                              }
+                            </li>
+                            <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                              <span className="w-2 h-2 bg-green-500 rounded-full mr-2 flex-shrink-0"></span>
+                              {language === 'ar' 
+                                ? 'ترجمة النظام للعربية: +2-4%'
+                                : 'Arabic System Translation: +2-4%'
+                              }
+                            </li>
+                          </ul>
+                        </div>
+                        <div className="bg-green-200 p-3 rounded">
+                          <p className={`text-green-800 font-bold text-sm ${language === 'ar' ? 'text-right' : ''}`}>
+                            {language === 'ar' 
+                              ? '💡 المجموع: الإضافات الخاصة بالمملكة تضيف عادة 12-20% لميزانية أودو'
+                              : '💡 Total: KSA-specific add-ons typically add 12-20% to your Odoo budget'
+                            }
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <h2 id="cost-calculator" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'حاسبة تكلفة أودو التفاعلية' : 'Interactive Odoo Cost Calculator'}
+                </h2>
+                <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? "احصل على تقدير فوري مخصص لتكاليف تطبيق أودو بناءً على متطلبات شركتك المحددة:"
+                    : "Get an instant, customized estimate for your Odoo implementation costs based on your specific business requirements:"
+                  }
+                </p>
+                
+                <InteractiveCostCalculator language={language} />
                 
                 <h2 id="how-accurate-helps" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? 'كيف تساعد خدمات أنظمة الإدارة الدقيقة' : "How Accurate's Services Help"}
