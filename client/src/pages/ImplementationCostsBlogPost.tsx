@@ -46,7 +46,7 @@ export default function ImplementationCostsBlogPost() {
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = language === 'ar' 
     ? "تفصيل شامل لتكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات"
-    : "Comprehensive Breakdown of Odoo-ERP-Implementation-Costs";
+    : "Comprehensive Breakdown of Odoo ERP Implementation Costs";
   
   const handleCopyLink = () => {
     navigator.clipboard.writeText(currentUrl).then(() => {
@@ -76,11 +76,11 @@ export default function ImplementationCostsBlogPost() {
       <SEO
         title={language === 'ar' 
           ? "تفصيل شامل لتكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات"
-          : "Comprehensive Breakdown of Odoo-ERP-Implementation-Costs"
+          : "Comprehensive Breakdown of Odoo ERP Implementation Costs"
         }
         description={language === 'ar'
           ? "فهم العوامل الرئيسية المؤثرة في تكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات، وتفصيل مفصل لتكاليف الترخيص والتخصيص والتدريب ونفقات الدعم المستمر للشركات في المملكة العربية السعودية."
-          : "Understand the key factors influencing Odoo-ERP-implementation-costs, detailed breakdown of licensing, customization, training, and ongoing support expenses for businesses in Saudi Arabia."
+          : "Understand the key factors influencing Odoo ERP implementation costs, detailed breakdown of licensing, customization, training, and ongoing support expenses for businesses in Saudi Arabia."
         }
         keywords={language === 'ar'
           ? [
@@ -96,7 +96,7 @@ export default function ImplementationCostsBlogPost() {
               "تطبيق أودو المملكة العربية السعودية"
             ]
           : [
-              "Odoo-ERP-implementation-costs", 
+              "Odoo ERP implementation costs", 
               "ERP cost breakdown", 
               "Odoo licensing costs", 
               "Odoo customization pricing", 
@@ -117,7 +117,7 @@ export default function ImplementationCostsBlogPost() {
           <div className="w-full h-auto">
             <img 
               src={implementationCostsBannerImg} 
-              alt="Comprehensive Breakdown of Odoo-ERP-Implementation-Costs"
+              alt="Comprehensive Breakdown of Odoo ERP Implementation Costs"
               className="w-full h-auto object-contain"
             />
           </div>
@@ -203,14 +203,14 @@ export default function ImplementationCostsBlogPost() {
               <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar' 
                   ? "تفصيل شامل لتكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات"
-                  : "Comprehensive Breakdown of Odoo-ERP-Implementation-Costs"
+                  : "Comprehensive Breakdown of Odoo ERP Implementation Costs"
                 }
               </h1>
               
               <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? "فهم العوامل التي تؤثر على تكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات وكيفية وضع الميزانية بفعالية لمشروع التحول الرقمي الخاص بك."
-                  : "Understanding the factors that influence Odoo-ERP-implementation-costs and how to budget effectively for your digital transformation project."
+                  : "Understanding the factors that influence Odoo ERP implementation costs and how to budget effectively for your digital transformation project."
                 }
               </p>
               
@@ -272,7 +272,7 @@ export default function ImplementationCostsBlogPost() {
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
                       <a href="#key-factors" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'العوامل الرئيسية المؤثرة على تكاليف تطبيق أودو' : 'Key Factors Influencing Odoo-ERP-Implementation-Costs'}
+                        {language === 'ar' ? 'العوامل الرئيسية المؤثرة على تكاليف تطبيق أودو' : 'Key Factors Influencing Odoo ERP Implementation Costs'}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
@@ -329,12 +329,12 @@ export default function ImplementationCostsBlogPost() {
                 <p>
                   {language === 'ar'
                     ? "يفصل هذا الدليل الشامل التكاليف المرتبطة بتطبيق أودو تخطيط موارد المؤسسات، مما يساعد صناع القرار على وضع توقعات ميزانية واقعية والتخطيط لرحلة تحول رقمي ناجحة."
-                    : "This comprehensive guide breaks down the costs associated with Odoo-ERP-implementation-costs, helping decision-makers develop realistic budget expectations and plan for a successful digital transformation journey."
+                    : "This comprehensive guide breaks down the costs associated with Odoo ERP implementation costs, helping decision-makers develop realistic budget expectations and plan for a successful digital transformation journey."
                   }
                 </p>
                 
                 <h2 id="key-factors" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? 'العوامل الرئيسية المؤثرة على تكاليف تطبيق أودو' : 'Key Factors Influencing Odoo-ERP-Implementation-Costs'}
+                  {language === 'ar' ? 'العوامل الرئيسية المؤثرة على تكاليف تطبيق أودو' : 'Key Factors Influencing Odoo ERP Implementation Costs'}
                 </h2>
                 <p>
                   {language === 'ar'
@@ -432,7 +432,7 @@ export default function ImplementationCostsBlogPost() {
                         {language === 'ar' ? 'الوحدات المخصصة:' : 'Custom Modules:'}
                       </strong> {language === 'ar'
                         ? 'الحاجة لتطوير وحدات مخصصة لمعالجة متطلبات الأعمال المحددة تؤثر بشكل كبير على تكاليف التطبيق.'
-                        : 'The need for custom module development to address specific business requirements significantly impacts Odoo-ERP-implementation-costs.'
+                        : 'The need for custom module development to address specific business requirements significantly impacts Odoo ERP implementation costs.'
                       }
                     </div>
                   </li>
@@ -499,7 +499,7 @@ export default function ImplementationCostsBlogPost() {
                         {language === 'ar' ? 'تدريب المستخدمين:' : 'User Training:'}
                       </strong> {language === 'ar'
                         ? 'برامج التدريب الشاملة تضمن الاعتماد الناجح لكن تضيف لتكاليف التطبيق.'
-                        : 'Comprehensive training programs ensure successful adoption but add to the Odoo-ERP-implementation-costs.'
+                        : 'Comprehensive training programs ensure successful adoption but add to the Odoo ERP implementation costs.'
                       }
                     </div>
                   </li>
@@ -1024,7 +1024,7 @@ export default function ImplementationCostsBlogPost() {
                 <p>
                   {language === 'ar'
                     ? "كشريك أودو فضي معتمد في المملكة العربية السعودية، تقدم أنظمة الإدارة الدقيقة عدة مزايا يمكنها المساعدة في تحسين تكاليف تطبيق أودو الخاص بك بينما تحقق أقصى قيمة:"
-                    : "As a certified Odoo Silver Partner in Saudi Arabia, Accurate Management Systems offers several advantages that can help optimize your Odoo-ERP-implementation-costs while maximizing value:"
+                    : "As a certified Odoo Silver Partner in Saudi Arabia, Accurate Management Systems offers several advantages that can help optimize your Odoo ERP implementation costs while maximizing value:"
                   }
                 </p>
                 
@@ -1064,7 +1064,7 @@ export default function ImplementationCostsBlogPost() {
                 <p>
                   {language === 'ar'
                     ? "نساعدك في الاستفادة من وظائف أودو المعيارية حيثما أمكن، مع تقليل التخصيصات غير الضرورية بينما نضمن تلبية متطلبات أعمالك الحاسمة. هذا النهج يقلل كلاً من تكاليف التطبيق الأولية ونفقات الصيانة طويلة المدى."
-                    : "We help you leverage Odoo's standard functionality wherever possible, minimizing unnecessary customizations while ensuring your critical business requirements are met. This approach reduces both initial Odoo-ERP-implementation-costs and long-term maintenance expenses."
+                    : "We help you leverage Odoo's standard functionality wherever possible, minimizing unnecessary customizations while ensuring your critical business requirements are met. This approach reduces both initial Odoo ERP implementation costs and long-term maintenance expenses."
                   }
                 </p>
                 
