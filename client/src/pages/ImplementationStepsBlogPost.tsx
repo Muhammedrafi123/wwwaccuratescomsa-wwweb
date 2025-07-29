@@ -28,6 +28,7 @@ import {
 } from "@/components/ui/popover";
 import PatternBackground from "@/assets/svg/PatternBackground";
 import implementationStepsBannerPath from "@assets/Streamlined Odoo ERP Implementation Your Complete Guide_1751452127560.png";
+import odooAdvantagesImagePath from "@assets/Advantages of Odoo ERP_1753814706233.png";
 
 export default function ImplementationStepsBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -867,6 +868,16 @@ export default function ImplementationStepsBlogPost() {
                     : "Odoo offers numerous advantages that make it an excellent choice for businesses of all sizes:"
                   }
                 </p>
+                
+                {/* Advantages of Odoo ERP Image */}
+                <div className="flex justify-center my-8">
+                  <img 
+                    src={odooAdvantagesImagePath} 
+                    alt={language === 'ar' ? 'مزايا أودو ERP' : 'Advantages of Odoo ERP'}
+                    className="max-w-full h-auto rounded-lg shadow-lg"
+                  />
+                </div>
+                
                 <ul className="space-y-3">
                   <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
                     <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
