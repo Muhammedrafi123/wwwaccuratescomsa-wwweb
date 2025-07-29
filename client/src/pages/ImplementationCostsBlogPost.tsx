@@ -343,6 +343,14 @@ export default function ImplementationCostsBlogPost() {
                   }
                 </p>
                 
+                <div className="my-8 flex justify-center">
+                  <img 
+                    src="/attached_assets/Odoo Implementation Cost Factors_1753818084329.png" 
+                    alt={language === 'ar' ? "العوامل المؤثرة على تكاليف تطبيق أودو" : "Factors Influencing Odoo ERP Implementation Costs"}
+                    className="w-full max-w-4xl h-auto object-contain rounded-lg shadow-lg"
+                  />
+                </div>
+                
                 <h3 className={`font-bold text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? 'حجم الأعمال وتعقيدها' : 'Business Size and Complexity'}
                 </h3>
