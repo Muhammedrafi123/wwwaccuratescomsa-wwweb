@@ -899,6 +899,14 @@ export default function ImplementationCostsBlogPost() {
                   </li>
                 </ul>
                 
+                <div className="my-8 flex justify-center">
+                  <img 
+                    src="/attached_assets/Odoo Implementation Cost Comparison_1753818689762.png" 
+                    alt={language === 'ar' ? "مقارنة مكونات تكاليف تطبيق أودو" : "Odoo Implementation Cost Components Comparison"}
+                    className="w-full max-w-4xl h-auto object-contain rounded-lg shadow-lg"
+                  />
+                </div>
+                
                 <h2 id="roi" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? 'عائد الاستثمار المميز لتطبيق أودو تخطيط موارد المؤسسات' : 'ROI Highlights of Odoo ERP Implementation'}
                 </h2>
