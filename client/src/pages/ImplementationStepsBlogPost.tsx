@@ -482,7 +482,7 @@ export default function ImplementationStepsBlogPost() {
                     ? "تحليل الفجوة خطوة حاسمة تساعد في تحديد الاختلافات بين عمليات أعمالك الحالية ووظائف أودو القياسية:"
                     : (
                       <>
-                        <Link href="/odoo-gap-analysis" className="text-primary hover:underline">GAP analysis</Link> is a critical step that helps identify the differences between your current business processes and Odoo's standard functionality:
+                        <Link href="/services/odoo-gap-analysis" className="text-primary hover:underline">GAP analysis</Link> is a critical step that helps identify the differences between your current business processes and Odoo's standard functionality:
                       </>
                     )
                   }
