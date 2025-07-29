@@ -45,8 +45,8 @@ export default function ImplementationCostsBlogPost() {
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = language === 'ar' 
-    ? "تفصيل شامل لتكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات"
-    : "Comprehensive Breakdown of Odoo ERP Implementation Costs";
+    ? "تكلفة تطبيق أودو 2025 - تفصيل مفصل وحاسبة (المملكة العربية السعودية)"
+    : "Odoo Implementation Cost 2025 – Detailed Breakdown & Calculator (Saudi Arabia)";
   
   const handleCopyLink = () => {
     navigator.clipboard.writeText(currentUrl).then(() => {
@@ -74,21 +74,18 @@ export default function ImplementationCostsBlogPost() {
   return (
     <>
       <SEO
-        title={language === 'ar' 
-          ? "تفصيل شامل لتكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات"
-          : "Comprehensive Breakdown of Odoo ERP Implementation Costs"
-        }
+        title={blogTitle}
         description={language === 'ar'
-          ? "فهم العوامل الرئيسية المؤثرة في تكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات، وتفصيل مفصل لتكاليف الترخيص والتخصيص والتدريب ونفقات الدعم المستمر للشركات في المملكة العربية السعودية."
-          : "Understand the key factors influencing Odoo ERP implementation costs, detailed breakdown of licensing, customization, training, and ongoing support expenses for businesses in Saudi Arabia."
+          ? "تكلفة تطبيق أودو 2025 تتراوح من 42,000-123,000 ريال للشركات الصغيرة. دليل شامل لتكاليف الترخيص والتخصيص والتدريب ونفقات الدعم المستمر للشركات في المملكة العربية السعودية مع حاسبة التكلفة."
+          : "Odoo implementation costs 2025 range from SAR 42,000-123,000 for small businesses. Complete guide to licensing, customization, training, and ongoing support expenses for businesses in Saudi Arabia with cost calculator."
         }
         keywords={language === 'ar'
           ? [
-              "تكاليف تطبيق أودو",
-              "تفصيل تكاليف تخطيط موارد المؤسسات",
+              "تكلفة تطبيق أودو",
+              "تكلفة أودو لكل مستخدم",
+              "تسعير تخطيط موارد المؤسسات",
               "تكاليف ترخيص أودو",
-              "تسعير تخصيص أودو",
-              "تخطيط ميزانية تخطيط موارد المؤسسات أودو",
+              "خطة تطبيق أودو",
               "نفقات تطبيق أودو",
               "عائد الاستثمار لتطبيق أودو",
               "عوامل تكلفة أودو",
@@ -96,11 +93,11 @@ export default function ImplementationCostsBlogPost() {
               "تطبيق أودو المملكة العربية السعودية"
             ]
           : [
-              "Odoo ERP implementation costs", 
-              "ERP cost breakdown", 
+              "Odoo implementation cost", 
+              "Odoo cost per user", 
+              "ERP pricing", 
               "Odoo licensing costs", 
-              "Odoo customization pricing", 
-              "Odoo ERP budget planning", 
+              "Odoo implementation plan", 
               "Odoo implementation expenses", 
               "Odoo implementation ROI", 
               "Odoo cost factors", 
@@ -110,6 +107,138 @@ export default function ImplementationCostsBlogPost() {
         }
         ogType="article"
       />
+      
+      {/* Enhanced Schema Markup */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{
+        __html: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": language === 'ar' ? "تفصيل تكلفة تطبيق أودو (دليل 2025)" : "Odoo Implementation Cost Breakdown (2025 Guide)",
+          "description": language === 'ar' 
+            ? "دليل شامل لتكاليف تطبيق أودو في المملكة العربية السعودية مع تفصيل مفصل لجميع عوامل التكلفة"
+            : "Complete guide to Odoo implementation costs in Saudi Arabia with detailed breakdown of all cost factors",
+          "author": {
+            "@type": "Person",
+            "name": "محمد روشان",
+            "jobTitle": language === 'ar' ? "مستشار أودو الوظيفي" : "Odoo Functional Consultant",
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Accurate Management System",
+              "url": "https://accurates.com.sa"
+            }
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Accurate Management System",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://accurates.com.sa/logo.png"
+            }
+          },
+          "datePublished": "2025-01-29",
+          "dateModified": "2025-01-29",
+          "image": {
+            "@type": "ImageObject", 
+            "url": "https://accurates.com.sa/attached_assets/Comprehensive Breakdown of Odoo ERP Implementation Costs (1)_1751450850894.png"
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": currentUrl
+          }
+        })
+      }} />
+      
+      {/* FAQ Schema */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{
+        __html: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": language === 'ar' ? "كم تكلف أودو لكل مستخدم؟" : "How much does Odoo cost per user?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": language === 'ar' 
+                  ? "تراخيص أودو المؤسسي تكلف عادة 45-75 ريال سعودي لكل مستخدم شهرياً (تُفوتر سنوياً)، اعتماداً على عدد المستخدمين والتطبيقات المطلوبة."
+                  : "Odoo Enterprise licenses typically cost SAR 45-75 per user per month (billed annually), depending on the number of users and required applications."
+              }
+            },
+            {
+              "@type": "Question", 
+              "name": language === 'ar' ? "ما الذي يؤثر على تسعير تخطيط موارد المؤسسات؟" : "What drives ERP pricing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": language === 'ar'
+                  ? "تسعير تخطيط موارد المؤسسات يتأثر بحجم الأعمال وتعقيدها، وخيارات النشر، ومتطلبات التخصيص، ونهج التطبيق، واحتياجات التدريب، والدعم المستمر."
+                  : "ERP pricing is driven by business size and complexity, deployment options, customization requirements, implementation approach, training needs, and ongoing support."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": language === 'ar' ? "كم تكلفة تطبيق أودو للشركات الصغيرة؟" : "What is the cost of Odoo implementation for small businesses?",
+              "acceptedAnswer": {
+                "@type": "Answer", 
+                "text": language === 'ar'
+                  ? "تكلفة تطبيق أودو للشركات الصغيرة (5-50 موظف) تتراوح من 42,000 إلى 123,000 ريال سعودي في السنة الأولى، شاملة الترخيص والتطبيق والتدريب."
+                  : "Odoo implementation costs for small businesses (5-50 employees) range from SAR 42,000 to 123,000 in the first year, including licensing, implementation, and training."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": language === 'ar' ? "ما هو عائد الاستثمار لتطبيق أودو؟" : "What is the ROI of Odoo implementation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": language === 'ar'
+                  ? "الشركات تحقق عادة تحسن 15-30% في الكفاءة التشغيلية، وتقليل 20-35% في تكاليف تقنية المعلومات، وتحسين 10-25% في إدارة المخزون بعد تطبيق أودو."
+                  : "Businesses typically achieve 15-30% improvement in operational efficiency, 20-35% reduction in IT costs, and 10-25% better inventory management after Odoo implementation."
+              }
+            }
+          ]
+        })
+      }} />
+      
+      {/* HowTo Schema */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{
+        __html: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          "name": language === 'ar' ? "كيفية تخطيط ميزانية تطبيق أودو" : "How to Budget for Odoo Implementation",
+          "description": language === 'ar' 
+            ? "دليل خطوة بخطوة لتخطيط ميزانية تطبيق أودو بفعالية"
+            : "Step-by-step guide to effectively budget for Odoo implementation",
+          "step": [
+            {
+              "@type": "HowToStep",
+              "name": language === 'ar' ? "تحديد متطلبات الأعمال" : "Identify Business Requirements",
+              "text": language === 'ar' 
+                ? "حدد احتياجات شركتك من الوحدات والمستخدمين والتخصيصات"
+                : "Determine your business needs for modules, users, and customizations"
+            },
+            {
+              "@type": "HowToStep", 
+              "name": language === 'ar' ? "تقدير تكاليف الترخيص" : "Calculate Licensing Costs",
+              "text": language === 'ar'
+                ? "احسب تكاليف الترخيص بناءً على عدد المستخدمين والتطبيقات المطلوبة"
+                : "Calculate licensing costs based on number of users and required applications"
+            },
+            {
+              "@type": "HowToStep",
+              "name": language === 'ar' ? "تخطيط تكاليف التطبيق" : "Plan Implementation Costs", 
+              "text": language === 'ar'
+                ? "ضع ميزانية لخدمات التطبيق والتخصيص وترحيل البيانات والتدريب"
+                : "Budget for implementation services, customization, data migration, and training"
+            },
+            {
+              "@type": "HowToStep",
+              "name": language === 'ar' ? "النظر في التكاليف المستمرة" : "Consider Ongoing Costs",
+              "text": language === 'ar' 
+                ? "خطط للدعم السنوي والصيانة والتحديثات"
+                : "Plan for annual support, maintenance, and updates"
+            }
+          ]
+        })
+      }} />
       <main className="pb-8">
         {/* Hero Section */}
         {/* Banner */}
@@ -202,15 +331,15 @@ export default function ImplementationCostsBlogPost() {
               
               <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar' 
-                  ? "تفصيل شامل لتكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات"
-                  : "Comprehensive Breakdown of Odoo ERP Implementation Costs"
+                  ? "تفصيل تكلفة تطبيق أودو (دليل 2025)"
+                  : "Odoo Implementation Cost Breakdown (2025 Guide)"
                 }
               </h1>
               
               <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
-                  ? "فهم العوامل التي تؤثر على تكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات وكيفية وضع الميزانية بفعالية لمشروع التحول الرقمي الخاص بك."
-                  : "Understanding the factors that influence Odoo ERP implementation costs and how to budget effectively for your digital transformation project."
+                  ? "تكلفة تطبيق أودو تخطيط موارد المؤسسات تتراوح من 42,000-123,000 ريال سعودي للشركات الصغيرة و 123,000-387,000 ريال للمتوسطة. فهم العوامل التي تؤثر على تكاليف تطبيق نظام أودو لتخطيط موارد المؤسسات وكيفية وضع الميزانية بفعالية لمشروع التحول الرقمي الخاص بك."
+                  : "Odoo implementation costs range from SAR 42,000-123,000 for small businesses and SAR 123,000-387,000 for mid-market projects. Understanding the factors that influence Odoo ERP implementation costs and how to budget effectively for your digital transformation project."
                 }
               </p>
               
@@ -316,20 +445,20 @@ export default function ImplementationCostsBlogPost() {
                 </h2>
                 <p>
                   {language === 'ar'
-                    ? "في بيئة الأعمال التنافسية اليوم، أصبح التحول الرقمي من خلال تطبيق تخطيط موارد المؤسسات ضرورياً للشركات التي تهدف إلى تحسين العمليات وتعزيز الإنتاجية ودفع النمو. أودو، بمجموعة تطبيقات الأعمال الشاملة الخاصة به، يبرز كحل مرن وقابل للتوسع للمؤسسات من جميع الأحجام عبر الصناعات المختلفة."
-                    : "In today's competitive business landscape, digital transformation through ERP (Enterprise Resource Planning) implementation has become essential for businesses aiming to optimize operations, enhance productivity, and drive growth. Odoo, with its comprehensive suite of business applications, stands out as a flexible and scalable solution for organizations of all sizes across various industries."
+                    ? "تكلفة تطبيق أودو تتراوح من 42,000-123,000 ريال سعودي للشركات الصغيرة و 123,000-387,000 ريال للمتوسطة. في بيئة الأعمال التنافسية اليوم، أصبح فهم تكلفة أودو لكل مستخدم وتسعير تخطيط موارد المؤسسات ضرورياً للشركات التي تهدف إلى تحسين العمليات وتعزيز الإنتاجية ودفع النمو. أودو، بمجموعة تطبيقات الأعمال الشاملة الخاصة به، يبرز كحل مرن وقابل للتوسع للمؤسسات من جميع الأحجام عبر الصناعات المختلفة."
+                    : "Odoo implementation cost ranges from SAR 42,000-123,000 for small businesses and SAR 123,000-387,000 for mid-market projects. In today's competitive business landscape, understanding Odoo cost per user and ERP pricing has become essential for businesses aiming to optimize operations, enhance productivity, and drive growth. Odoo, with its comprehensive suite of business applications, stands out as a flexible and scalable solution for organizations of all sizes across various industries."
                   }
                 </p>
                 <p>
                   {language === 'ar'
                     ? "ومع ذلك، فإن فهم هيكل تكلفة مشروع تطبيق أودو تخطيط موارد المؤسسات أمر بالغ الأهمية للشركات للتخطيط بفعالية وضمان النشر الناجح. على عكس بعض حلول تخطيط موارد المؤسسات ذات نماذج التسعير الغامضة، يقدم أودو الشفافية في تكاليف الترخيص، لكن نفقات التطبيق الإجمالية تعتمد على عوامل مختلفة خاصة باحتياجات وظروف كل مؤسسة."
-                    : "However, understanding the cost structure of an Odoo ERP implementation project is critical for businesses to plan effectively and ensure a successful deployment. Unlike some ERP solutions with opaque pricing models, Odoo offers transparency in its licensing costs, but the total implementation expenses depend on various factors specific to each organization's needs and circumstances."
+                    : "However, understanding the cost structure of an Odoo implementation plan is critical for businesses to plan effectively and ensure a successful deployment. Unlike some ERP solutions with opaque pricing models, Odoo offers transparency in its licensing costs, but the total implementation expenses depend on various factors specific to each organization's needs and circumstances."
                   }
                 </p>
                 <p>
                   {language === 'ar'
-                    ? "يفصل هذا الدليل الشامل التكاليف المرتبطة بتطبيق أودو تخطيط موارد المؤسسات، مما يساعد صناع القرار على وضع توقعات ميزانية واقعية والتخطيط لرحلة تحول رقمي ناجحة."
-                    : "This comprehensive guide breaks down the costs associated with Odoo ERP implementation costs, helping decision-makers develop realistic budget expectations and plan for a successful digital transformation journey."
+                    ? "يفصل هذا الدليل الشامل التكاليف المرتبطة بتكلفة تطبيق أودو، مما يساعد صناع القرار على وضع توقعات ميزانية واقعية والتخطيط لرحلة تحول رقمي ناجحة."
+                    : "This comprehensive guide breaks down the costs associated with Odoo implementation cost, helping decision-makers develop realistic budget expectations and plan for a successful digital transformation journey."
                   }
                 </p>
                 
