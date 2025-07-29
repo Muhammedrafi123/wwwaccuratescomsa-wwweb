@@ -1044,13 +1044,7 @@ export default function ImplementationCostsBlogPost() {
                   }
                 </p>
                 
-                <div className="my-8 flex justify-center">
-                  <img 
-                    src="/attached_assets/Odoo Implementation Cost Comparison_1753818689762.png" 
-                    alt={language === 'ar' ? "مقارنة تكاليف تطبيق أودو حسب حجم الشركة" : "Odoo Implementation Cost Comparison by Company Size"}
-                    className="w-full max-w-4xl h-auto object-contain rounded-lg shadow-lg"
-                  />
-                </div>
+                
                 
                 <h3 className={`font-bold text-[#000000] mt-6 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? 'شرح مفصل لمكونات التكلفة' : 'Detailed Explanation of Cost Components'}
