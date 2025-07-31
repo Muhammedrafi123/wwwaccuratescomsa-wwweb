@@ -265,7 +265,7 @@ function Router() {
       </div>
       <Footer />
       <WhatsAppFloat />
-      <ActivityPopup />
+      {/* <ActivityPopup /> */}
     </div>
   );
 }
