@@ -120,7 +120,24 @@ export default function OdooProjectGuideBlogPost() {
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
               <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
-                <Button variant="secondary" className="mb-4 rounded-full" size="sm">
+                <Button variant="secondary" className="mb-4 rounded-full shadow-lg bg-white/90 hover:bg-white/95 backdrop-blur-sm hidden sm:inline-flex" size="sm">
+                  {language === 'ar' ? (
+                    <>العودة إلى المدونة <ArrowRight className="h-4 w-4 ml-2" /></>
+                  ) : (
+                    <><ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog</>
+                  )}
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </section>
+        
+        {/* Mobile Back Button */}
+        <section className="py-4 bg-white sm:hidden">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
+                <Button variant="secondary" className="rounded-full" size="sm">
                   {language === 'ar' ? (
                     <>العودة إلى المدونة <ArrowRight className="h-4 w-4 ml-2" /></>
                   ) : (
