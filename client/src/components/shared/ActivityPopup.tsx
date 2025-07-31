@@ -123,9 +123,9 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
     // Track maximum scroll depth
     scrollDepth.current = Math.max(scrollDepth.current, scrollPercent);
     
-    // Show popup if user scrolled 60% or spent 45 seconds on page
+    // Show popup if user scrolled 60% or spent 20 seconds on page
     const timeOnPage = Date.now() - startTime.current;
-    if ((scrollDepth.current >= 60 || timeOnPage >= 45000) && !exitIntentDetected.current) {
+    if ((scrollDepth.current >= 60 || timeOnPage >= 20000) && !exitIntentDetected.current) {
       exitIntentDetected.current = true;
       showPopupIfAllowed();
     }
@@ -157,7 +157,7 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
           exitIntentDetected.current = true;
           showPopupIfAllowed();
         }
-      }, 60000); // 60 seconds fallback for mobile
+      }, 30000); // 30 seconds fallback for mobile
       
     } else {
       // Desktop: Use exit intent detection
