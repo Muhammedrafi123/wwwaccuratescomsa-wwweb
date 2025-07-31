@@ -18,20 +18,18 @@ const phoneRequestSchema = z.object({
 
 type PhoneRequestData = z.infer<typeof phoneRequestSchema>;
 
-interface ActivityPopupProps {
-  activityThreshold?: number; // seconds before showing popup (default: 20)
+interface ExitIntentPopupProps {
+  // Exit intent popup - no props needed
 }
 
-export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPopupProps) {
+export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
   const { language } = useLanguage();
   const { toast } = useToast();
   const [isOpen, setIsOpen] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [hasShown, setHasShown] = useState(false);
   
-  const activityTimer = useRef<NodeJS.Timeout | null>(null);
-  const lastActivity = useRef<number>(Date.now());
-  const isFirstSession = useRef<boolean>(true);
+  const exitIntentDetected = useRef<boolean>(false);
 
   const {
     register,
@@ -101,25 +99,20 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
     localStorage.setItem('odoo-activity-popup-seen', 'true');
   };
 
-  const resetActivityTimer = () => {
-    lastActivity.current = Date.now();
-    
-    if (activityTimer.current) {
-      clearTimeout(activityTimer.current);
-    }
-
-    // Don't show popup if user has already interacted with it or it's been shown
-    if (hasShown || localStorage.getItem('odoo-activity-popup-interacted') || localStorage.getItem('odoo-activity-popup-seen')) {
-      return;
-    }
-
-    activityTimer.current = setTimeout(() => {
-      // Show popup if it hasn't been shown yet and user is still somewhat active
-      if (!hasShown && Date.now() - lastActivity.current < 10000) {
-        setIsOpen(true);
-        setHasShown(true);
+  const handleExitIntent = (e: MouseEvent) => {
+    // Detect when mouse moves to top of screen rapidly (exit intent)
+    // Check if mouse is moving upward and near the top of the viewport
+    if (e.clientY <= 10 && e.movementY < 0 && !exitIntentDetected.current) {
+      exitIntentDetected.current = true;
+      
+      // Don't show popup if user has already interacted with it or it's been shown
+      if (hasShown || localStorage.getItem('odoo-activity-popup-interacted') || localStorage.getItem('odoo-activity-popup-seen')) {
+        return;
       }
-    }, activityThreshold);
+
+      setIsOpen(true);
+      setHasShown(true);
+    }
   };
 
   useEffect(() => {
@@ -128,33 +121,13 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
       return;
     }
 
-    const events = ['mousedown', 'mousemove', 'keypress', 'scroll', 'touchstart', 'click'];
-    
-    const handleActivity = () => {
-      if (isFirstSession.current) {
-        isFirstSession.current = false;
-        resetActivityTimer();
-      } else {
-        resetActivityTimer();
-      }
-    };
-
-    events.forEach(event => {
-      document.addEventListener(event, handleActivity, true);
-    });
-
-    // Start timer on first load
-    resetActivityTimer();
+    // Add exit intent detection
+    document.addEventListener('mousemove', handleExitIntent);
 
     return () => {
-      events.forEach(event => {
-        document.removeEventListener(event, handleActivity, true);
-      });
-      if (activityTimer.current) {
-        clearTimeout(activityTimer.current);
-      }
+      document.removeEventListener('mousemove', handleExitIntent);
     };
-  }, [activityThreshold, hasShown]);
+  }, [hasShown]);
 
   if (isSubmitted) {
     return (
