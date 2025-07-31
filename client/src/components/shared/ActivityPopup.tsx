@@ -14,7 +14,6 @@ import { X, CheckCircle, Phone, Gift } from 'lucide-react';
 const phoneRequestSchema = z.object({
   name: z.string().min(2, 'Name must be at least 2 characters'),
   phone: z.string().min(10, 'Please enter a valid phone number'),
-  email: z.string().email('Please enter a valid email address').optional().or(z.literal('')),
 });
 
 type PhoneRequestData = z.infer<typeof phoneRequestSchema>;
@@ -44,7 +43,6 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
     defaultValues: {
       name: '',
       phone: '',
-      email: '',
     },
   });
 
@@ -105,7 +103,6 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
 
   const resetActivityTimer = () => {
     lastActivity.current = Date.now();
-    console.log('Resetting activity timer');
     
     if (activityTimer.current) {
       clearTimeout(activityTimer.current);
@@ -113,51 +110,29 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
 
     // Don't show popup if user has already interacted with it or it's been shown
     if (hasShown || localStorage.getItem('odoo-activity-popup-interacted') || localStorage.getItem('odoo-activity-popup-seen')) {
-      console.log('Popup already shown or interacted with, not setting timer');
       return;
     }
 
-    console.log(`Setting timer for ${activityThreshold}ms`);
     activityTimer.current = setTimeout(() => {
-      console.log('Timer fired, checking if user is still active');
-      console.log('Time since last activity:', Date.now() - lastActivity.current);
-      console.log('Has shown popup:', hasShown);
-      
-      // Show popup if it hasn't been shown yet (removed strict activity check for testing)
-      if (!hasShown) {
-        console.log('Showing popup now');
+      // Show popup if it hasn't been shown yet and user is still somewhat active
+      if (!hasShown && Date.now() - lastActivity.current < 10000) {
         setIsOpen(true);
         setHasShown(true);
-      } else {
-        console.log('Popup already shown', { hasShown });
       }
     }, activityThreshold);
   };
 
   useEffect(() => {
-    // Debug logging
-    console.log('ActivityPopup initialized');
-    console.log('Has interacted:', localStorage.getItem('odoo-activity-popup-interacted'));
-    console.log('Has seen:', localStorage.getItem('odoo-activity-popup-seen'));
-    
-    // Clear localStorage for testing - remove this in production
-    localStorage.removeItem('odoo-activity-popup-interacted');
-    localStorage.removeItem('odoo-activity-popup-seen');
-    console.log('Cleared popup localStorage for testing');
-    
     // Skip if user has already interacted with popup
     if (localStorage.getItem('odoo-activity-popup-interacted') || localStorage.getItem('odoo-activity-popup-seen')) {
-      console.log('Popup already shown, skipping');
       return;
     }
 
     const events = ['mousedown', 'mousemove', 'keypress', 'scroll', 'touchstart', 'click'];
     
     const handleActivity = () => {
-      console.log('Activity detected');
       if (isFirstSession.current) {
         isFirstSession.current = false;
-        console.log('First session, starting timer');
         resetActivityTimer();
       } else {
         resetActivityTimer();
@@ -169,7 +144,6 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
     });
 
     // Start timer on first load
-    console.log('Starting initial timer');
     resetActivityTimer();
 
     return () => {
@@ -218,15 +192,29 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
         <DialogHeader>
           <DialogTitle className="text-xl font-bold text-center flex items-center justify-center gap-2">
             <Gift className="h-6 w-6 text-primary" />
-            {language === 'ar' ? 'احصل على عرض سعر مجاني!' : 'Get Your Free Quote!'}
+            {language === 'ar' ? 'وفر حتى ٥٠٠٠ ريال!' : 'Save up to 5000 SAR!'}
           </DialogTitle>
         </DialogHeader>
         
         <div className="text-center mb-4">
+          <div className="bg-gradient-to-r from-green-50 to-primary/5 p-4 rounded-lg mb-4">
+            <p className="text-lg font-semibold text-green-700 mb-2">
+              {language === 'ar' 
+                ? '🎉 عرض خاص: وفر حتى ٥٠٠٠ ريال سعودي'
+                : '🎉 Special Offer: Save up to 5000 SAR'
+              }
+            </p>
+            <p className="text-sm text-gray-600">
+              {language === 'ar' 
+                ? 'على تطبيق وتخصيص أودو لشركتك'
+                : 'on Odoo implementation and customization'
+              }
+            </p>
+          </div>
           <p className="text-gray-600">
             {language === 'ar' 
-              ? 'نلاحظ اهتمامك بخدماتنا! احصل على استشارة مجانية وعرض سعر مخصص لاحتياجاتك.'
-              : "We notice you're interested in our services! Get a free consultation and customized quote for your needs."
+              ? 'احصل على استشارة مجانية وعرض سعر مخصص الآن!'
+              : 'Get a free consultation and customized quote now!'
             }
           </p>
         </div>
@@ -235,12 +223,12 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
           {/* Name Field */}
           <div className="space-y-2">
             <Label htmlFor="popup-name">
-              {language === 'ar' ? 'الاسم الكامل' : 'Full Name'} *
+              {language === 'ar' ? 'الاسم' : 'Name'} *
             </Label>
             <Input
               id="popup-name"
               {...register('name')}
-              placeholder={language === 'ar' ? 'أدخل اسمك الكامل' : 'Enter your full name'}
+              placeholder={language === 'ar' ? 'اسمك' : 'Your name'}
               className={errors.name ? 'border-red-500' : ''}
             />
             {errors.name && (
@@ -266,74 +254,31 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
             )}
           </div>
 
-          {/* Email Field (Optional) */}
-          <div className="space-y-2">
-            <Label htmlFor="popup-email">
-              {language === 'ar' ? 'البريد الإلكتروني (اختياري)' : 'Email Address (Optional)'}
-            </Label>
-            <Input
-              id="popup-email"
-              type="email"
-              {...register('email')}
-              placeholder={language === 'ar' ? 'example@company.com' : 'example@company.com'}
-              className={errors.email ? 'border-red-500' : ''}
-            />
-            {errors.email && (
-              <p className="text-sm text-red-500">{errors.email.message}</p>
-            )}
-          </div>
+          {/* Submit Button */}
+          <Button
+            type="submit"
+            disabled={submitPhoneRequest.isPending}
+            className="w-full bg-gradient-to-r from-primary to-green-600 hover:from-primary/90 hover:to-green-600/90"
+            size="lg"
+          >
+            {submitPhoneRequest.isPending
+              ? (language === 'ar' ? 'جاري الإرسال...' : 'Submitting...')
+              : (language === 'ar' ? 'احصل على الخصم الآن!' : 'Get Discount Now!')
+            }
+          </Button>
 
-          {/* Benefits List */}
-          <div className="bg-primary/5 p-4 rounded-lg">
-            <h4 className="font-semibold text-sm text-gray-700 mb-2">
-              {language === 'ar' ? 'ستحصل على:' : 'You will get:'}
-            </h4>
-            <ul className="text-xs text-gray-600 space-y-1">
-              <li className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 bg-primary rounded-full"></span>
-                {language === 'ar' ? 'استشارة مجانية مع خبير أودو معتمد' : 'Free consultation with certified Odoo expert'}
-              </li>
-              <li className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 bg-primary rounded-full"></span>
-                {language === 'ar' ? 'عرض سعر مخصص ومفصل' : 'Customized detailed quote'}
-              </li>
-              <li className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 bg-primary rounded-full"></span>
-                {language === 'ar' ? 'تواصل سريع خلال ساعة واحدة' : 'Quick response within 1 hour'}
-              </li>
-            </ul>
-          </div>
-
-          {/* Submit Buttons */}
-          <div className="flex gap-3 pt-2">
-            <Button
-              type="submit"
-              disabled={submitPhoneRequest.isPending}
-              className="flex-1"
-            >
-              {submitPhoneRequest.isPending
-                ? (language === 'ar' ? 'جاري الإرسال...' : 'Submitting...')
-                : (language === 'ar' ? 'احصل على عرض مجاني' : 'Get Free Quote')
-              }
-            </Button>
+          <div className="flex justify-between items-center pt-2">
             <Button
               type="button"
-              variant="outline"
+              variant="ghost"
               onClick={handleClose}
               disabled={submitPhoneRequest.isPending}
-              className="px-3"
+              className="text-sm text-gray-500"
             >
-              {language === 'ar' ? 'لاحقاً' : 'Later'}
+              {language === 'ar' ? 'لاحقاً' : 'Maybe later'}
             </Button>
-          </div>
-
-          {/* Trust Message */}
-          <div className="text-center pt-2">
             <p className="text-xs text-gray-500">
-              {language === 'ar' 
-                ? '🔒 معلوماتك آمنة ومحمية. لا نشارك بياناتك مع أطراف ثالثة'
-                : '🔒 Your information is secure. We never share your data with third parties'
-              }
+              {language === 'ar' ? '🔒 آمن ومحمي' : '🔒 Safe & secure'}
             </p>
           </div>
         </form>

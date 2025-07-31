@@ -265,7 +265,7 @@ function Router() {
       </div>
       <Footer />
       <WhatsAppFloat />
-      <ActivityPopup activityThreshold={8000} />
+      <ActivityPopup activityThreshold={20000} />
     </div>
   );
 }
