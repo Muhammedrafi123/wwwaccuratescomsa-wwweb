@@ -105,6 +105,7 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
 
   const resetActivityTimer = () => {
     lastActivity.current = Date.now();
+    console.log('Resetting activity timer');
     
     if (activityTimer.current) {
       clearTimeout(activityTimer.current);
@@ -112,29 +113,51 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
 
     // Don't show popup if user has already interacted with it or it's been shown
     if (hasShown || localStorage.getItem('odoo-activity-popup-interacted') || localStorage.getItem('odoo-activity-popup-seen')) {
+      console.log('Popup already shown or interacted with, not setting timer');
       return;
     }
 
+    console.log(`Setting timer for ${activityThreshold}ms`);
     activityTimer.current = setTimeout(() => {
-      // Only show if user is still active and hasn't seen popup yet
-      if (Date.now() - lastActivity.current < 5000 && !hasShown) { // within 5 seconds of last activity
+      console.log('Timer fired, checking if user is still active');
+      console.log('Time since last activity:', Date.now() - lastActivity.current);
+      console.log('Has shown popup:', hasShown);
+      
+      // Show popup if it hasn't been shown yet (removed strict activity check for testing)
+      if (!hasShown) {
+        console.log('Showing popup now');
         setIsOpen(true);
         setHasShown(true);
+      } else {
+        console.log('Popup already shown', { hasShown });
       }
     }, activityThreshold);
   };
 
   useEffect(() => {
+    // Debug logging
+    console.log('ActivityPopup initialized');
+    console.log('Has interacted:', localStorage.getItem('odoo-activity-popup-interacted'));
+    console.log('Has seen:', localStorage.getItem('odoo-activity-popup-seen'));
+    
+    // Clear localStorage for testing - remove this in production
+    localStorage.removeItem('odoo-activity-popup-interacted');
+    localStorage.removeItem('odoo-activity-popup-seen');
+    console.log('Cleared popup localStorage for testing');
+    
     // Skip if user has already interacted with popup
     if (localStorage.getItem('odoo-activity-popup-interacted') || localStorage.getItem('odoo-activity-popup-seen')) {
+      console.log('Popup already shown, skipping');
       return;
     }
 
     const events = ['mousedown', 'mousemove', 'keypress', 'scroll', 'touchstart', 'click'];
     
     const handleActivity = () => {
+      console.log('Activity detected');
       if (isFirstSession.current) {
         isFirstSession.current = false;
+        console.log('First session, starting timer');
         resetActivityTimer();
       } else {
         resetActivityTimer();
@@ -146,6 +169,7 @@ export default function ActivityPopup({ activityThreshold = 20000 }: ActivityPop
     });
 
     // Start timer on first load
+    console.log('Starting initial timer');
     resetActivityTimer();
 
     return () => {
