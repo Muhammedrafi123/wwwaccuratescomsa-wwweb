@@ -1,7 +1,6 @@
 import { lazy, Suspense } from "react";
 import Hero from "@/components/home/Hero";
 import { SEO } from "@/components/shared/SEO";
-import WhatsAppLeadCapture from "@/components/shared/WhatsAppLeadCapture";
 
 // Lazy load components that are below the fold
 const Services = lazy(() => import("@/components/home/Services"));
@@ -147,16 +146,6 @@ export default function Home() {
         <Suspense fallback={<SectionSkeleton height="h-80" />}>
           <Services />
         </Suspense>
-        
-        {/* WhatsApp Lead Capture */}
-        <section className="py-16 bg-gradient-to-r from-green-50 to-emerald-50">
-          <div className="container mx-auto px-4">
-            <div className="max-w-md mx-auto">
-              <WhatsAppLeadCapture />
-            </div>
-          </div>
-        </section>
-        
         <Suspense fallback={<SectionSkeleton height="h-96" />}>
           <WhyChooseUs />
         </Suspense>
