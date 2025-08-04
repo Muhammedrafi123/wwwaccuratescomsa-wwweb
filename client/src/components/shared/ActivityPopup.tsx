@@ -158,7 +158,7 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
             <p className="text-gray-600 mb-6">
               {language === 'ar' 
                 ? 'تم حفظ بياناتك وفتح واتساب للتواصل المباشر مع فريق خبراء أودو لدينا.'
-                : 'Your details have been saved and WhatsApp opened for direct communication with our Odoo experts team.'
+                : 'Your information has been securely saved and WhatsApp has been opened to connect you with our Odoo experts.'
               }
             </p>
             <Button onClick={handleClose} className="w-full">
