@@ -30,10 +30,7 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [hasShown, setHasShown] = useState(false);
   
-  const exitIntentDetected = useRef<boolean>(false);
-  const mobileTimer = useRef<NodeJS.Timeout | null>(null);
-  const scrollDepth = useRef<number>(0);
-  const startTime = useRef<number>(Date.now());
+  // Simple 10-second timer approach
 
   const {
     register,
@@ -115,34 +112,7 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
     localStorage.setItem('odoo-activity-popup-seen', 'true');
   };
 
-  const isMobile = () => {
-    return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || 
-           window.innerWidth <= 768;
-  };
-
-  const handleExitIntent = (e: MouseEvent) => {
-    // Desktop exit intent detection
-    if (e.clientY <= 10 && e.movementY < 0 && !exitIntentDetected.current) {
-      exitIntentDetected.current = true;
-      showPopupIfAllowed();
-    }
-  };
-
-  const handleMobileScroll = () => {
-    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-    const documentHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const scrollPercent = (scrollTop / documentHeight) * 100;
-    
-    // Track maximum scroll depth
-    scrollDepth.current = Math.max(scrollDepth.current, scrollPercent);
-    
-    // Show popup if user scrolled 60% or spent 20 seconds on page
-    const timeOnPage = Date.now() - startTime.current;
-    if ((scrollDepth.current >= 60 || timeOnPage >= 20000) && !exitIntentDetected.current) {
-      exitIntentDetected.current = true;
-      showPopupIfAllowed();
-    }
-  };
+  // Removed complex mobile/desktop detection - using simple 10-second timer
 
   const showPopupIfAllowed = () => {
     // Don't show popup if user has already interacted with it or it's been shown
@@ -160,32 +130,13 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
       return;
     }
 
-    if (isMobile()) {
-      // Mobile: Use scroll depth and time-based triggers
-      document.addEventListener('scroll', handleMobileScroll, { passive: true });
-      
-      // Also set a backup timer for mobile users who don't scroll much
-      mobileTimer.current = setTimeout(() => {
-        if (!exitIntentDetected.current) {
-          exitIntentDetected.current = true;
-          showPopupIfAllowed();
-        }
-      }, 30000); // 30 seconds fallback for mobile
-      
-    } else {
-      // Desktop: Use exit intent detection
-      document.addEventListener('mousemove', handleExitIntent);
-    }
+    // Show popup after 10 seconds
+    const timer = setTimeout(() => {
+      showPopupIfAllowed();
+    }, 10000); // 10 seconds
 
     return () => {
-      if (isMobile()) {
-        document.removeEventListener('scroll', handleMobileScroll);
-        if (mobileTimer.current) {
-          clearTimeout(mobileTimer.current);
-        }
-      } else {
-        document.removeEventListener('mousemove', handleExitIntent);
-      }
+      clearTimeout(timer);
     };
   }, [hasShown]);
 
