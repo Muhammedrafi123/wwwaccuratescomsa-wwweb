@@ -11,12 +11,13 @@ import { useToast } from '@/hooks/use-toast';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { X, CheckCircle, Phone, Gift } from 'lucide-react';
 
-const phoneRequestSchema = z.object({
+const whatsappRequestSchema = z.object({
   name: z.string().min(2, 'Name must be at least 2 characters'),
-  phone: z.string().min(10, 'Please enter a valid phone number'),
+  phone: z.string().min(10, 'Please enter a valid WhatsApp number'),
+  email: z.string().email('Please enter a valid email').optional().or(z.literal('')),
 });
 
-type PhoneRequestData = z.infer<typeof phoneRequestSchema>;
+type WhatsAppRequestData = z.infer<typeof whatsappRequestSchema>;
 
 interface ExitIntentPopupProps {
   // Exit intent popup - no props needed
@@ -39,25 +40,28 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
     handleSubmit,
     formState: { errors },
     reset,
-  } = useForm<PhoneRequestData>({
-    resolver: zodResolver(phoneRequestSchema),
+  } = useForm<WhatsAppRequestData>({
+    resolver: zodResolver(whatsappRequestSchema),
     defaultValues: {
       name: '',
       phone: '',
+      email: '',
     },
   });
 
-  const submitPhoneRequest = useMutation({
-    mutationFn: async (data: PhoneRequestData) => {
+  const submitWhatsAppRequest = useMutation({
+    mutationFn: async (data: WhatsAppRequestData) => {
       const response = await fetch('/api/contact-submissions', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({
-          ...data,
-          service: 'Free Quote Request - Activity Popup',
-          message: 'User requested free quote through activity popup',
+          name: data.name,
+          phone: data.phone,
+          email: data.email || undefined,
+          service: 'WhatsApp Quote Request - Activity Popup',
+          message: 'User requested free quote through WhatsApp popup',
         }),
       });
       
@@ -67,13 +71,22 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
       
       return response.json();
     },
-    onSuccess: () => {
+    onSuccess: (response, variables) => {
       setIsSubmitted(true);
+      
+      // Open WhatsApp with pre-filled message
+      const message = language === 'ar' 
+        ? `مرحباً، أود الحصول على عرض سعر مجاني لخدمات أودو. اسمي ${variables.name} ورقم هاتفي ${variables.phone}${variables.email ? ` وإيميلي ${variables.email}` : ''}. أريد الاستفادة من عرض توفير حتى ٥٠٠٠ ريال سعودي.`
+        : `Hello, I would like to get a free quote for Odoo services. My name is ${variables.name} and my phone number is ${variables.phone}${variables.email ? ` and email is ${variables.email}` : ''}. I want to take advantage of the save up to 5000 SAR offer.`;
+      
+      const whatsappUrl = `https://wa.me/966536326303?text=${encodeURIComponent(message)}`;
+      window.open(whatsappUrl, '_blank');
+      
       toast({
-        title: language === 'ar' ? 'تم إرسال طلبك بنجاح!' : 'Request Submitted Successfully!',
+        title: language === 'ar' ? 'تم حفظ بياناتك!' : 'Details Saved!',
         description: language === 'ar' 
-          ? 'سنتواصل معك خلال ساعة واحدة مع عرض سعر مجاني'
-          : 'We will contact you within 1 hour with a free quote',
+          ? 'تم فتح واتساب للمتابعة مع فريقنا'
+          : 'WhatsApp opened to continue with our team',
       });
       
       // Mark that user has interacted with popup
@@ -90,8 +103,8 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
     },
   });
 
-  const onSubmit = (data: PhoneRequestData) => {
-    submitPhoneRequest.mutate(data);
+  const onSubmit = (data: WhatsAppRequestData) => {
+    submitWhatsAppRequest.mutate(data);
   };
 
   const handleClose = () => {
@@ -193,8 +206,8 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
             </h3>
             <p className="text-gray-600 mb-6">
               {language === 'ar' 
-                ? 'فريقنا من خبراء أودو سيتواصل معك خلال ساعة واحدة مع عرض سعر مجاني ومفصل لاحتياجاتك.'
-                : 'Our Odoo experts will contact you within 1 hour with a free, detailed quote for your needs.'
+                ? 'تم حفظ بياناتك وفتح واتساب للتواصل المباشر مع فريق خبراء أودو لدينا.'
+                : 'Your details have been saved and WhatsApp opened for direct communication with our Odoo experts team.'
               }
             </p>
             <Button onClick={handleClose} className="w-full">
@@ -256,17 +269,34 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
             )}
           </div>
 
-          {/* Phone Field */}
+          {/* Email Field */}
+          <div className="space-y-2">
+            <Label htmlFor="popup-email">
+              {language === 'ar' ? 'البريد الإلكتروني (اختياري)' : 'Email (Optional)'}
+            </Label>
+            <Input
+              id="popup-email"
+              type="email"
+              {...register('email')}
+              placeholder={language === 'ar' ? 'your.email@example.com' : 'your.email@example.com'}
+              className={errors.email ? 'border-red-500' : ''}
+            />
+            {errors.email && (
+              <p className="text-sm text-red-500">{errors.email.message}</p>
+            )}
+          </div>
+
+          {/* WhatsApp Number Field */}
           <div className="space-y-2">
             <Label htmlFor="popup-phone" className="flex items-center gap-2">
               <Phone className="h-4 w-4" />
-              {language === 'ar' ? 'رقم الهاتف' : 'Phone Number'} *
+              {language === 'ar' ? 'رقم الواتساب' : 'WhatsApp Number'} *
             </Label>
             <Input
               id="popup-phone"
               type="tel"
               {...register('phone')}
-              placeholder={language === 'ar' ? '+966 50 123 4567' : '+966 50 123 4567'}
+              placeholder={language === 'ar' ? 'رقم الواتساب: +966 50 123 4567' : 'WhatsApp: +966 50 123 4567'}
               className={errors.phone ? 'border-red-500' : ''}
             />
             {errors.phone && (
@@ -277,13 +307,13 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
           {/* Submit Button */}
           <Button
             type="submit"
-            disabled={submitPhoneRequest.isPending}
+            disabled={submitWhatsAppRequest.isPending}
             className="w-full bg-gradient-to-r from-primary to-green-600 hover:from-primary/90 hover:to-green-600/90"
             size="lg"
           >
-            {submitPhoneRequest.isPending
-              ? (language === 'ar' ? 'جاري الإرسال...' : 'Submitting...')
-              : (language === 'ar' ? 'احصل على الخصم الآن!' : 'Get Discount Now!')
+            {submitWhatsAppRequest.isPending
+              ? (language === 'ar' ? 'جاري الحفظ...' : 'Saving...')
+              : (language === 'ar' ? 'فتح واتساب والحصول على الخصم!' : 'Open WhatsApp & Get Discount!')
             }
           </Button>
 
@@ -292,7 +322,7 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
               type="button"
               variant="ghost"
               onClick={handleClose}
-              disabled={submitPhoneRequest.isPending}
+              disabled={submitWhatsAppRequest.isPending}
               className="text-sm text-gray-500"
             >
               {language === 'ar' ? 'لاحقاً' : 'Maybe later'}
