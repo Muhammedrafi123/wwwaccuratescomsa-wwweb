@@ -89,7 +89,7 @@ const SchemaValidation = lazy(() => import("@/pages/SchemaValidation"));
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
-import ActivityPopup from "@/components/shared/ActivityPopup";
+import { QuotePopup, useQuotePopup } from "@/components/shared/QuotePopup";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { CriticalCSS } from "@/components/shared/CriticalCSS";
@@ -265,12 +265,14 @@ function Router() {
       </div>
       <Footer />
       <WhatsAppFloat />
-      {/* <ActivityPopup /> */}
+
     </div>
   );
 }
 
 function App() {
+  const { isOpen, closePopup } = useQuotePopup();
+
   // Initialize Google Analytics and performance optimizations when app loads
   useEffect(() => {
     // Initialize comprehensive performance optimizations
@@ -307,6 +309,7 @@ function App() {
             <ScrollToTop />
             <Toaster />
             <Router />
+            <QuotePopup isOpen={isOpen} onClose={closePopup} />
           </TooltipProvider>
         </LanguageProvider>
       </AuthProvider>
