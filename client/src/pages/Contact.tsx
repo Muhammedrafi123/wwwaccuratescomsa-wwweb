@@ -12,6 +12,7 @@ import BlobShape from "@/assets/svg/BlobShape";
 import { apiRequest } from "@/lib/queryClient";
 import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
+import WhatsAppLeadCapture from "@/components/shared/WhatsAppLeadCapture";
 
 const getContactFormSchema = (language: string) => z.object({
   name: z.string().min(2, { 
@@ -243,8 +244,21 @@ export default function Contact() {
                 </div>
               </div>
 
-              {/* Contact Form */}
-              <div className="lg:w-2/3">
+              {/* Contact Options */}
+              <div className="lg:w-2/3 space-y-8">
+                {/* WhatsApp Quick Contact */}
+                <div>
+                  <h3 className="text-xl font-black text-[#000000] mb-4">
+                    {language === 'ar' ? "الطريقة السريعة - واتساب" : "Quick Way - WhatsApp"}
+                  </h3>
+                  <WhatsAppLeadCapture 
+                    compact={true}
+                    title={language === 'ar' ? "تواصل سريع عبر واتساب" : "Quick WhatsApp Contact"}
+                    description={language === 'ar' ? "احصل على رد فوري على استفساراتك" : "Get instant response to your inquiries"}
+                  />
+                </div>
+                
+                {/* Traditional Contact Form */}
                 <div className="bg-white rounded-xl shadow-md p-8">
                   <h2 className="text-2xl font-black text-[#000000] mb-4">
                     {language === 'ar' 

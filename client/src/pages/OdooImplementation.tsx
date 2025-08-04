@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { SEO } from "@/components/shared/SEO";
+import WhatsAppLeadCapture from "@/components/shared/WhatsAppLeadCapture";
 import { 
   CheckIcon, 
   BarChart3Icon, 
@@ -491,6 +492,18 @@ export default function OdooImplementation() {
                 </ul>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* WhatsApp Lead Capture */}
+      <section className="py-16 bg-gradient-to-r from-green-50 to-emerald-50">
+        <div className="container mx-auto px-4">
+          <div className="max-w-md mx-auto">
+            <WhatsAppLeadCapture 
+              title={language === 'ar' ? "احصل على عرض سعر مجاني لتطبيق أودو" : "Get Free Odoo Implementation Quote"}
+              description={language === 'ar' ? "وفر حتى 5000 ريال سعودي على تطبيق أودو" : "Save up to 5000 SAR on Odoo implementation"}
+            />
           </div>
         </div>
       </section>
