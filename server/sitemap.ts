@@ -56,19 +56,52 @@ export async function generateSitemap(): Promise<string> {
       return a.url.localeCompare(b.url);
     });
 
-    const urlEntries = routes.map(route => `
+    // Build URL entries with hreflang support
+    const urlEntries = await Promise.all(routes.map(async route => {
+      let hreflangLinks = '';
+      
+      // Find alternate language version for this page
+      if (route.url === '/' || route.url === '/ar') {
+        // Special case for home pages - they reference each other
+        hreflangLinks = `
+    <xhtml:link rel="alternate" hreflang="en" href="${baseUrl}/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="${baseUrl}/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="${baseUrl}/" />`;
+      } else {
+        // Find alternate page in database
+        const currentPage = activePages.find(p => p.slug === route.url);
+        if (currentPage?.alternatePageId) {
+          const alternatePage = activePages.find(p => p.id === currentPage.alternatePageId);
+          if (alternatePage) {
+            const isArabic = currentPage.slug.startsWith('/ar');
+            const englishUrl = isArabic ? alternatePage.slug : currentPage.slug;
+            const arabicUrl = isArabic ? currentPage.slug : alternatePage.slug;
+            
+            hreflangLinks = `
+    <xhtml:link rel="alternate" hreflang="en" href="${baseUrl}${englishUrl}" />
+    <xhtml:link rel="alternate" hreflang="ar" href="${baseUrl}${arabicUrl}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="${baseUrl}${englishUrl}" />`;
+          }
+        }
+      }
+      
+      return `
   <url>
     <loc>${baseUrl}${route.url}</loc>
     <lastmod>${typeof route.lastmod === 'string' ? route.lastmod : new Date(route.lastmod).toISOString()}</lastmod>
     <changefreq>${route.changefreq}</changefreq>
-    <priority>${route.priority}</priority>
-  </url>`).join('');
+    <priority>${route.priority}</priority>${hreflangLinks}
+  </url>`;
+    }));
+
+    const urlEntriesString = (await Promise.all(urlEntries)).join('');
 
     return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">${urlEntries}
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">${urlEntriesString}
 </urlset>`;
   } catch (error) {
     console.error('Error generating sitemap from database:', error);
@@ -92,6 +125,7 @@ export async function generateSitemap(): Promise<string> {
 
     return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">${urlEntries}
