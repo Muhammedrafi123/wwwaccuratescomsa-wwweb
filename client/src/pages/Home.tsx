@@ -1,6 +1,8 @@
 import { lazy, Suspense } from "react";
 import Hero from "@/components/home/Hero";
 import { SEO } from "@/components/shared/SEO";
+import { useHreflang } from "@/hooks/useHreflang";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 // Lazy load components that are below the fold
 const Services = lazy(() => import("@/components/home/Services"));
@@ -19,6 +21,9 @@ const SectionSkeleton = ({ height = "h-64" }: { height?: string }) => (
 );
 
 export default function Home() {
+  const { language } = useLanguage();
+  const hreflangLinks = useHreflang();
+  
   // Comprehensive schema markup for Accurate Management Systems
   const organizationSchema = {
     "@context": "https://schema.org",
@@ -121,25 +126,49 @@ export default function Home() {
   return (
     <>
       <SEO 
-        title="Accurate Management System - Certified Odoo Silver Partner"
-        description="Certified Odoo Silver Partner in Saudi Arabia with 10+ years of expertise. Specializing in ERP implementation for Construction, Trading, Manufacturing, and Service industries. 100+ Happy Clients."
-        keywords={[
-          "Odoo Partner Saudi Arabia", 
-          "Odoo Silver Partner KSA", 
-          "Accurate Management System",
-          "Odoo Implementation Saudi Arabia",
-          "ZATCA E-Invoicing Odoo", 
-          "Arabic Odoo Support", 
-          "ERP Saudi Arabia",
-          "Odoo Dammam", 
-          "Odoo Riyadh", 
-          "Odoo Jeddah",
-          "ZATCA Compliant Odoo",
-          "Manufacturing ERP Saudi Arabia",
-          "Construction ERP KSA"
-        ]}
+        title={language === 'ar' 
+          ? "نظام الإدارة الدقيقة - شريك أودو الفضي المعتمد"
+          : "Accurate Management System - Certified Odoo Silver Partner"
+        }
+        description={language === 'ar'
+          ? "شريك أودو الفضي المعتمد في المملكة العربية السعودية مع خبرة تزيد عن 10 سنوات. نتخصص في تنفيذ تخطيط موارد المؤسسات لقطاعات البناء والتجارة والتصنيع والخدمات. أكثر من 100 عميل سعيد."
+          : "Certified Odoo Silver Partner in Saudi Arabia with 10+ years of expertise. Specializing in ERP implementation for Construction, Trading, Manufacturing, and Service industries. 100+ Happy Clients."
+        }
+        keywords={language === 'ar'
+          ? [
+              "شريك أودو المملكة العربية السعودية", 
+              "شريك أودو الفضي السعودية", 
+              "نظام الإدارة الدقيقة",
+              "تنفيذ أودو المملكة العربية السعودية",
+              "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك أودو", 
+              "دعم أودو بالعربية", 
+              "تخطيط موارد المؤسسات السعودية",
+              "أودو الدمام", 
+              "أودو الرياض", 
+              "أودو جدة",
+              "أودو متوافق مع الزكاة والضريبة والجمارك",
+              "تخطيط موارد المؤسسات للتصنيع السعودية",
+              "تخطيط موارد المؤسسات للبناء السعودية"
+            ]
+          : [
+              "Odoo Partner Saudi Arabia", 
+              "Odoo Silver Partner KSA", 
+              "Accurate Management System",
+              "Odoo Implementation Saudi Arabia",
+              "ZATCA E-Invoicing Odoo", 
+              "Arabic Odoo Support", 
+              "ERP Saudi Arabia",
+              "Odoo Dammam", 
+              "Odoo Riyadh", 
+              "Odoo Jeddah",
+              "ZATCA Compliant Odoo",
+              "Manufacturing ERP Saudi Arabia",
+              "Construction ERP KSA"
+            ]
+        }
         ogType="website"
         structuredData={combinedSchema}
+        alternateLanguages={hreflangLinks}
       />
       <main>
         <Hero />

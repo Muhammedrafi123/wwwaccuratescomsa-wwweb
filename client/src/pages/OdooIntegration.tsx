@@ -11,9 +11,11 @@ import {
   SettingsIcon
 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useHreflang } from "@/hooks/useHreflang";
 
 export default function OdooIntegration() {
   const { language } = useLanguage();
+  const hreflangLinks = useHreflang();
   return (
     <>
       <SEO 
@@ -25,7 +27,11 @@ export default function OdooIntegration() {
           ? "خدمات تكامل أودو متخصصة في المملكة العربية السعودية. قم بربط نظام أودو لتخطيط موارد المؤسسات الخاص بك مع تطبيقات وأنظمة الطرف الثالث لتبسيط عمليات الأعمال."
           : "Expert Odoo integration services in Saudi Arabia. Connect your Odoo ERP with third-party applications and systems for streamlined business operations."
         }
-        keywords={["Odoo Integration", "Third-Party Integration", "API Integration", "ERP Connection", "Odoo Saudi Arabia"]}
+        keywords={language === 'ar'
+          ? ["تكامل أودو", "تكامل الطرف الثالث", "تكامل واجهة برمجة التطبيقات", "اتصال تخطيط موارد المؤسسات", "أودو السعودية"]
+          : ["Odoo Integration", "Third-Party Integration", "API Integration", "ERP Connection", "Odoo Saudi Arabia"]
+        }
+        alternateLanguages={hreflangLinks}
       />
       
       {/* Hero Section */}

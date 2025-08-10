@@ -3,6 +3,7 @@ import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useHreflang } from "@/hooks/useHreflang";
 import { 
   Link 
 } from "wouter";
@@ -33,6 +34,7 @@ export default function ZatcaBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
   const { language } = useLanguage();
+  const hreflangLinks = useHreflang();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   
@@ -105,6 +107,7 @@ export default function ZatcaBlogPost() {
             ]
         }
         ogType="article"
+        alternateLanguages={hreflangLinks}
       />
       <main className="pb-8" dir={language === 'ar' ? 'rtl' : 'ltr'}>
         {/* Hero Section */}

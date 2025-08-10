@@ -1,4 +1,6 @@
 import React, { createContext, useState, useContext, useEffect } from 'react';
+import { useLocation } from 'wouter';
+import { getLanguageFromPath } from '@/utils/hreflang';
 
 export type Language = 'en' | 'ar';
 
@@ -336,18 +338,17 @@ const translations: Record<Language, Record<string, string>> = {
 };
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const [location] = useLocation();
+  
   // Detect language from URL path (URL takes precedence over localStorage)
   const [language, setLanguageState] = useState<Language>(() => {
-    // Always check URL first for language detection
-    const isArabicPath = window.location.pathname.startsWith('/ar');
-    return isArabicPath ? 'ar' : 'en';
+    return getLanguageFromPath(window.location.pathname);
   });
 
   // Monitor URL changes to update language automatically
   useEffect(() => {
     const handleLocationChange = () => {
-      const isArabicPath = window.location.pathname.startsWith('/ar');
-      const urlLanguage = isArabicPath ? 'ar' : 'en';
+      const urlLanguage = getLanguageFromPath(window.location.pathname);
       if (urlLanguage !== language) {
         setLanguageState(urlLanguage);
       }

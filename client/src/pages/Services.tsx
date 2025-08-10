@@ -15,6 +15,7 @@ import ZatcaEInvoicing from "@/assets/svg/ZatcaEInvoicing";
 import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Language } from "@/contexts/LanguageContext";
+import { useHreflang } from "@/hooks/useHreflang";
 
 interface ServiceItem {
   id: string;
@@ -108,6 +109,7 @@ const getServicesData = (language: Language): ServiceItem[] => [
 
 export default function Services() {
   const { language } = useLanguage();
+  const hreflangLinks = useHreflang();
   const servicesData = getServicesData(language);
   
   // Schema markup for Services page - detailed service offerings
@@ -241,23 +243,41 @@ export default function Services() {
           ? "استكشف خدمات أودو الشاملة من شريك أودو الفضي المعتمد: الاستشارات، التنفيذ، تكامل هيئة الزكاة والضريبة والجمارك، التخصيص، الترحيل، والدعم باللغة العربية للشركات في جميع أنحاء المملكة العربية السعودية."
           : "Explore comprehensive Odoo services from a certified Silver Partner: consultation, implementation, ZATCA integration, customization, migration, and Arabic support for businesses across Saudi Arabia."
         }
-        keywords={[
-          "Accurate Management System services",
-          "Odoo services Saudi Arabia", 
-          "Odoo ERP implementation KSA", 
-          "ZATCA e-invoicing Odoo", 
-          "Odoo Silver Partner services",
-          "Odoo consulting Riyadh", 
-          "Odoo consulting Dammam", 
-          "Odoo consulting Jeddah", 
-          "Odoo migration Saudi Arabia", 
-          "Odoo training Arabic", 
-          "Odoo support KSA",
-          "Aramco Ariba integration",
-          "ERP customization Saudi Arabia"
-        ]}
+        keywords={language === 'ar'
+          ? [
+              "خدمات نظام الإدارة الدقيقة",
+              "خدمات أودو المملكة العربية السعودية", 
+              "تنفيذ أودو لتخطيط موارد المؤسسات السعودية", 
+              "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك أودو", 
+              "خدمات شريك أودو الفضي",
+              "استشارات أودو الرياض", 
+              "استشارات أودو الدمام", 
+              "استشارات أودو جدة", 
+              "ترحيل أودو المملكة العربية السعودية", 
+              "تدريب أودو بالعربية", 
+              "دعم أودو السعودية",
+              "تكامل أرامكو أريبا",
+              "تخصيص تخطيط موارد المؤسسات السعودية"
+            ]
+          : [
+              "Accurate Management System services",
+              "Odoo services Saudi Arabia", 
+              "Odoo ERP implementation KSA", 
+              "ZATCA e-invoicing Odoo", 
+              "Odoo Silver Partner services",
+              "Odoo consulting Riyadh", 
+              "Odoo consulting Dammam", 
+              "Odoo consulting Jeddah", 
+              "Odoo migration Saudi Arabia", 
+              "Odoo training Arabic", 
+              "Odoo support KSA",
+              "Aramco Ariba integration",
+              "ERP customization Saudi Arabia"
+            ]
+        }
         ogType="website"
         structuredData={combinedServicesSchema}
+        alternateLanguages={hreflangLinks}
       />
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">

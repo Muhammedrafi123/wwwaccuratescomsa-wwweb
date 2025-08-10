@@ -1,4 +1,6 @@
 import { Helmet } from "react-helmet";
+import { useLanguage } from "@/contexts/LanguageContext";
+import { generateHreflangLinks } from "@/utils/hreflang";
 
 interface SEOProps {
   title: string;
@@ -13,6 +15,7 @@ interface SEOProps {
   noIndex?: boolean; // Control indexing of specific pages
   publishedTime?: string; // For articles, publication time
   modifiedTime?: string; // For articles, last update time
+  enableAutoHreflang?: boolean; // Auto-generate hreflang tags based on current path
 }
 
 export function SEO({
@@ -28,7 +31,9 @@ export function SEO({
   noIndex = false,
   publishedTime,
   modifiedTime,
+  enableAutoHreflang = true,
 }: SEOProps) {
+  const { language } = useLanguage();
   // Prepare the full title with company name and Odoo partnership
   const fullTitle = `${title} | Accurate Management System - Certified Odoo Silver Partner in Saudi Arabia`;
   
@@ -44,6 +49,17 @@ export function SEO({
   // Determine robots content based on noIndex
   const robotsContent = noIndex ? "noindex, nofollow" : "index, follow";
 
+  // Auto-generate hreflang links if enabled and none provided
+  const hreflangLinks = alternateLanguages.length > 0 
+    ? alternateLanguages 
+    : enableAutoHreflang 
+      ? generateHreflangLinks(currentUrl.replace(window.location.origin, ''))
+      : [];
+
+  // Get language-specific values
+  const languageName = language === 'ar' ? 'Arabic' : 'English';
+  const languageCode = language === 'ar' ? 'ar-SA' : 'en-US';
+
   return (
     <Helmet>
       {/* Basic meta tags */}
@@ -54,8 +70,8 @@ export function SEO({
       {/* Canonical URL */}
       <link rel="canonical" href={canonical} />
       
-      {/* Alternate language links */}
-      {alternateLanguages.map((lang) => (
+      {/* Alternate language links (hreflang) */}
+      {hreflangLinks.map((lang) => (
         <link 
           key={lang.hrefLang}
           rel="alternate" 
@@ -63,6 +79,10 @@ export function SEO({
           href={lang.href} 
         />
       ))}
+      
+      {/* Language and locale meta tags */}
+      <meta httpEquiv="content-language" content={languageCode} />
+      <meta name="language" content={languageName} />
       
       {/* Open Graph tags for social sharing */}
       <meta property="og:title" content={fullTitle} />
@@ -87,11 +107,15 @@ export function SEO({
       
       {/* Additional SEO-friendly tags */}
       <meta name="robots" content={robotsContent} />
-      <meta name="language" content="English" />
       <meta name="author" content="Accurate Management System - Odoo Silver Partner" />
       <meta name="geo.region" content="SA" />
       <meta name="geo.placename" content="Riyadh, Dammam, Jeddah" />
       <meta name="geo.position" content="24.7136;46.6753" />
+      
+      {/* Open Graph locale */}
+      <meta property="og:locale" content={languageCode} />
+      {language === 'ar' && <meta property="og:locale:alternate" content="en-US" />}
+      {language === 'en' && <meta property="og:locale:alternate" content="ar-SA" />}
       
       {/* JSON-LD structured data */}
       {structuredData && (

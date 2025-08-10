@@ -2,9 +2,11 @@ import { CheckIcon } from "@/assets/svg/ServiceIcons";
 import BlobShape from "@/assets/svg/BlobShape";
 import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useHreflang } from "@/hooks/useHreflang";
 
 export default function About() {
   const { language } = useLanguage();
+  const hreflangLinks = useHreflang();
   
   // Schema markup for About page - emphasizing expertise and credentials
   const aboutPageSchema = {
@@ -96,21 +98,37 @@ export default function About() {
           ? "تعرف على أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد في المملكة العربية السعودية مع أكثر من 10 سنوات من الخبرة في تنفيذ أنظمة تخطيط موارد المؤسسات."
           : "Learn about Accurate Management System, a certified Odoo Silver Partner in Saudi Arabia with over 10 years of experience in ERP implementation and digital transformation."
         }
-        keywords={[
-          "Accurate Management System",
-          "Odoo Silver Partner Saudi Arabia", 
-          "Odoo certified partner KSA", 
-          "ERP implementation expertise",
-          "Odoo consultants Dammam", 
-          "Odoo consultants Riyadh",
-          "Odoo consultants Jeddah", 
-          "ZATCA compliant Odoo", 
-          "Odoo Arabic support", 
-          "Digital transformation Saudi Arabia",
-          "Business process optimization"
-        ]}
+        keywords={language === 'ar'
+          ? [
+              "نظام الإدارة الدقيقة",
+              "شريك أودو الفضي المملكة العربية السعودية", 
+              "شريك أودو معتمد السعودية", 
+              "خبرة تنفيذ تخطيط موارد المؤسسات",
+              "مستشارو أودو الدمام", 
+              "مستشارو أودو الرياض",
+              "مستشارو أودو جدة", 
+              "أودو متوافق مع الزكاة والضريبة والجمارك", 
+              "دعم أودو بالعربية", 
+              "التحول الرقمي المملكة العربية السعودية",
+              "تحسين العمليات التجارية"
+            ]
+          : [
+              "Accurate Management System",
+              "Odoo Silver Partner Saudi Arabia", 
+              "Odoo certified partner KSA", 
+              "ERP implementation expertise",
+              "Odoo consultants Dammam", 
+              "Odoo consultants Riyadh",
+              "Odoo consultants Jeddah", 
+              "ZATCA compliant Odoo", 
+              "Odoo Arabic support", 
+              "Digital transformation Saudi Arabia",
+              "Business process optimization"
+            ]
+        }
         ogType="website"
         structuredData={combinedAboutSchema}
+        alternateLanguages={hreflangLinks}
       />
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">

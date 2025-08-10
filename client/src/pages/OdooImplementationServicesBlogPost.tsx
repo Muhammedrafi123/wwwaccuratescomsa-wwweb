@@ -3,6 +3,7 @@ import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useHreflang } from "@/hooks/useHreflang";
 import { 
   Link 
 } from "wouter";
@@ -33,6 +34,7 @@ export default function OdooImplementationServicesBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
   const { language } = useLanguage();
+  const hreflangLinks = useHreflang();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = "Odoo ERP Implementation Services in Saudi Arabia: Streamlining Your Business";
@@ -96,6 +98,7 @@ export default function OdooImplementationServicesBlogPost() {
             ]
         }
         ogType="article"
+        alternateLanguages={hreflangLinks}
       />
       <main className="pb-8">
         {/* Hero Section */}

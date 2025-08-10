@@ -3,6 +3,7 @@ import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useHreflang } from "@/hooks/useHreflang";
 import { 
   Link 
 } from "wouter";
@@ -45,6 +46,7 @@ export default function OdooVsErpnextBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
   const { language } = useLanguage();
+  const hreflangLinks = useHreflang();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = "Odoo vs ERPNext: Which ERP Solution is Right for Your Business?";
@@ -110,6 +112,7 @@ export default function OdooVsErpnextBlogPost() {
             ]
         }
         ogType="article"
+        alternateLanguages={hreflangLinks}
       />
       <main className="pb-8">
         {/* Hero Section */}
