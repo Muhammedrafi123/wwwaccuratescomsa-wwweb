@@ -22,7 +22,13 @@ const SectionSkeleton = ({ height = "h-64" }: { height?: string }) => (
 
 export default function Home() {
   const { language } = useLanguage();
-  const hreflangLinks = useHreflang();
+  const hreflangData = useHreflang();
+  
+  // Transform hreflang data to match SEO component interface
+  const hreflangLinks = hreflangData.map(link => ({
+    hrefLang: link.lang,
+    href: link.url
+  }));
   
   // Comprehensive schema markup for Accurate Management Systems
   const organizationSchema = {
@@ -34,7 +40,11 @@ export default function Home() {
     "url": "https://accurates.com.sa",
     "logo": "https://accurates.com.sa/assets/accurate-logo-CCMRPRCd.png",
     "foundingDate": "2014",
-    "numberOfEmployees": "50-100",
+    "numberOfEmployees": {
+      "@type": "QuantitativeValue",
+      "minValue": 50,
+      "maxValue": 100
+    },
     "slogan": "Your Trusted ERP Implementation Partner",
     "knowsAbout": [
       "Odoo ERP Implementation",
@@ -56,6 +66,7 @@ export default function Home() {
       "streetAddress": "3rd Floor, Bldg No 2869, King Faisal St, At Tubayshi",
       "addressLocality": "Ad Dammam",
       "addressRegion": "Eastern Province",
+      "postalCode": "32415",
       "addressCountry": "SA"
     },
     "contactPoint": [
@@ -111,6 +122,14 @@ export default function Home() {
     "description": "Certified Odoo Silver Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia",
     "url": "https://accurates.com.sa",
     "serviceType": "ERP Implementation and Consulting",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3rd Floor, Bldg No 2869, King Faisal St, At Tubayshi",
+      "addressLocality": "Ad Dammam",
+      "addressRegion": "Eastern Province",
+      "postalCode": "32415",
+      "addressCountry": "SA"
+    },
     "areaServed": {
       "@type": "Country",
       "name": "Saudi Arabia"

@@ -1,0 +1,159 @@
+error
+4 items detected: Some are invalid
+Invalid items are not eligible for Google Search's rich results. Learn more
+Details
+Crawl
+check_circle
+Crawled successfully on Aug 10, 2025, 10:52:47 PM
+Crawled as
+Google Inspection Tool smartphone
+Crawl allowed?
+Yes
+Page fetch
+Successful
+Indexing allowed?
+Yes
+Detected items
+check_circle
+Accurate Management System
+2 non-critical issues
+
+type
+Organization
+name
+Accurate Management System
+alternateName
+Accurate
+description
+Certified Odoo Silver Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.
+url
+https://accurates.com.sa/
+logo
+https://accurates.com.sa/accurate-logo.png
+image
+https://accurates.com.sa/accurate-logo.png
+foundingDate
+2014
+numberOfEmployees
+50-100
+Invalid object type for field "numberOfEmployees" (optional)
+slogan
+Your Trusted ERP Implementation Partner
+knowsAbout
+Odoo ERP Implementation
+knowsAbout
+Business Process Optimization
+knowsAbout
+Digital Transformation
+knowsAbout
+ZATCA E-Invoicing Compliance
+knowsAbout
+Manufacturing Management
+knowsAbout
+Inventory Management
+knowsAbout
+Financial Management
+knowsAbout
+CRM Solutions
+knowsAbout
+Arabic Localization
+areaServed
+type
+Country
+name
+Saudi Arabia
+address
+Missing field "postalCode" (optional)
+type
+PostalAddress
+streetAddress
+3rd Floor, Bldg No 2869, King Faisal St, At Tubayshi
+addressLocality
+Ad Dammam
+addressRegion
+Eastern Province
+addressCountry
+type
+Country
+name
+SA
+contactPoint
+type
+ContactPoint
+telephone
++966 53 632 6303
+contactType
+customer service
+areaServed
+SA
+availableLanguage
+English
+availableLanguage
+Arabic
+contactPoint
+type
+ContactPoint
+email
+info@accurates.com.sa
+contactType
+customer service
+areaServed
+SA
+hasCredential
+type
+EducationalOccupationalCredential
+credentialCategory
+certification
+recognizedBy
+type
+Organization
+name
+Odoo S.A.
+url
+https://www.odoo.com/
+name
+Odoo Silver Partner Certification
+check_circle
+Accurate Management System
+2 non-critical issues
+
+error
+Accurate Management System
+1 critical issue
+
+Missing field "address"
+type
+ProfessionalService
+name
+Accurate Management System
+description
+Certified Odoo Silver Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia
+url
+https://accurates.com.sa/
+serviceType
+ERP Implementation and Consulting
+areaServed
+type
+Country
+name
+Saudi Arabia
+error
+Accurate Management System
+1 critical issue
+
+Missing field "address"
+type
+ProfessionalService
+name
+Accurate Management System
+description
+Certified Odoo Silver Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia
+url
+https://accurates.com.sa/
+serviceType
+ERP Implementation and Consulting
+areaServed
+type
+Country
+name
+Saudi Arabia
