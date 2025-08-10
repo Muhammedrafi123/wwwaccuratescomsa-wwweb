@@ -40,11 +40,21 @@ export function SEO({
   // Join keywords
   const keywordsString = keywords.join(", ");
   
-  // Use window.location if canonicalUrl is not provided
+  // Build proper canonical URL - always use production domain
   const currentUrl = typeof window !== "undefined" 
     ? window.location.href 
     : "";
-  const canonical = canonicalUrl || currentUrl;
+  
+  // Force canonical URLs to production domain to resolve conflicts with old erp.accurates.com.sa
+  const buildCanonicalUrl = (url: string) => {
+    if (canonicalUrl) return canonicalUrl;
+    if (typeof window === "undefined") return "https://accurates.com.sa/";
+    
+    const currentPath = window.location.pathname;
+    return `https://accurates.com.sa${currentPath}`;
+  };
+  
+  const canonical = buildCanonicalUrl(currentUrl);
 
   // Determine robots content based on noIndex
   const robotsContent = noIndex ? "noindex, nofollow" : "index, follow";

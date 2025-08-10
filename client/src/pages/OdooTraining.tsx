@@ -490,6 +490,7 @@ export default function OdooTraining() {
           "ERP training videos",
           "Odoo user guide videos"
         ]}
+        canonicalUrl="https://accurates.com.sa/resources/training-materials"
         structuredData={trainingSchema}
       />
       
