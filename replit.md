@@ -42,6 +42,7 @@ Preferred communication style: Simple, everyday language.
 - **Redirection System:** Comprehensive server-level and database-level redirects (e.g., www subdomain redirection, legacy URL handling).
 - **Geolocation Restriction:** Content restriction for specific regions (e.g., pricing visible only to Saudi Arabian visitors).
 - **SEO Enhancements:** JSON-LD schema markup for organization details, optimized sitemap, comprehensive social media meta tag injection for all pages.
+- **Security Enhancement:** Removed publicly accessible Database Manager and Schema Validation pages that posed security risks (January 2025).
 
 ## External Dependencies
 

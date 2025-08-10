@@ -84,8 +84,7 @@ const Locations = lazy(() => import("@/pages/Locations"));
 
 // Admin pages - lazy loaded
 const Admin = lazy(() => import("@/pages/Admin"));
-const DatabaseManager = lazy(() => import("@/pages/DatabaseManager"));
-const SchemaValidation = lazy(() => import("@/pages/SchemaValidation"));
+// DatabaseManager and SchemaValidation removed for security - they were publicly accessible
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
@@ -176,7 +175,6 @@ function Router() {
           <Route path="/odoo-implementation-in-dammam" component={OdooImplementationDammam} />
           <Route path="/contact" component={Contact} />
           <Route path="/admin" component={Admin} />
-          <Route path="/database" component={DatabaseManager} />
           <Route path="/blog" component={Blog} />
           <Route path="/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
           <Route path="/blog/inventory-valuation-odoo-14" component={InventoryValuationBlogPost} />
@@ -191,8 +189,9 @@ function Router() {
           <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
           <Route path="/blog/odoo-implementation-guide" component={BlogPost} />
           <Route path="/blog/zatca-compliance-odoo" component={BlogPost} />
-          <Route path="/admin" component={Admin} />
-          <Route path="/schema-validation" component={SchemaValidation} />
+          {/* Security: Block dangerous admin routes */}
+          <Route path="/database" component={() => <NotFound />} />
+          <Route path="/schema-validation" component={() => <NotFound />} />
           
           {/* Arabic Routes */}
           <Route path="/ar" component={Home} />
