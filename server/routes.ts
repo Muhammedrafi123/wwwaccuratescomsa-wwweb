@@ -431,6 +431,41 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Get hreflang links for a specific page
+  app.get("/api/hreflang/:path(*)", async (req, res) => {
+    try {
+      const path = req.params.path;
+      const slug = path.startsWith('/') ? path : '/' + path;
+      
+      const pageData = await storage.getPageWithAlternate(slug);
+      
+      if (!pageData) {
+        return res.json({ alternateLanguages: [] });
+      }
+      
+      const alternateLanguages = [];
+      
+      // Add current page
+      alternateLanguages.push({
+        lang: pageData.page.language,
+        url: `https://accurates.com.sa${pageData.page.slug}`
+      });
+      
+      // Add alternate page if it exists
+      if (pageData.alternate) {
+        alternateLanguages.push({
+          lang: pageData.alternate.language,
+          url: `https://accurates.com.sa${pageData.alternate.slug}`
+        });
+      }
+      
+      res.json({ alternateLanguages });
+    } catch (error) {
+      console.error("Error fetching hreflang data:", error);
+      res.status(500).json({ error: "Failed to fetch hreflang data" });
+    }
+  });
+
   // Sitemap generation
   app.get("/sitemap.xml", async (req, res) => {
     try {

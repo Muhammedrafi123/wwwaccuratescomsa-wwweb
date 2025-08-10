@@ -19,6 +19,7 @@ export const pages = pgTable("pages", {
   seoKeywords: text("seo_keywords"),
   isActive: boolean("is_active").default(true),
   language: varchar("language", { length: 2 }).default("en"),
+  alternatePageId: integer("alternate_page_id"), // References the corresponding page in other language
   createdAt: timestamp("created_at").defaultNow(),
   updatedAt: timestamp("updated_at").defaultNow(),
 });
@@ -59,6 +60,7 @@ export const insertPageSchema = createInsertSchema(pages).pick({
   seoDescription: true,
   seoKeywords: true,
   language: true,
+  alternatePageId: true,
   isActive: true,
 });
 

@@ -11,6 +11,7 @@ export interface IStorage {
   // Page operations
   getAllPages(): Promise<Page[]>;
   getPageBySlug(slug: string): Promise<Page | undefined>;
+  getPageWithAlternate(slug: string): Promise<{ page: Page; alternate: Page | null } | undefined>;
   createPage(page: InsertPage): Promise<Page>;
   updatePage(id: number, page: Partial<InsertPage>): Promise<Page>;
   deletePage(id: number): Promise<void>;
@@ -56,6 +57,18 @@ export class DatabaseStorage implements IStorage {
   async getPageBySlug(slug: string): Promise<Page | undefined> {
     const [page] = await db.select().from(pages).where(eq(pages.slug, slug));
     return page || undefined;
+  }
+
+  async getPageWithAlternate(slug: string): Promise<{ page: Page; alternate: Page | null } | undefined> {
+    const [page] = await db.select().from(pages).where(eq(pages.slug, slug));
+    if (!page) return undefined;
+
+    let alternate = null;
+    if (page.alternatePageId) {
+      [alternate] = await db.select().from(pages).where(eq(pages.id, page.alternatePageId));
+    }
+
+    return { page, alternate };
   }
 
   async createPage(insertPage: InsertPage): Promise<Page> {
