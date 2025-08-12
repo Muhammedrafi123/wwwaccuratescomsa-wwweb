@@ -214,9 +214,25 @@ app.use((req, res, next) => {
         const safeDescription = metaTags.description.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
         const safeKeywords = metaTags.keywords.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 
+        // Detect language from URL for proper lang attribute
+        const isArabic = req.path.startsWith('/ar/') || req.path === '/ar';
+        const langCode = isArabic ? 'ar' : 'en';
+        
+        // Generate hreflang tags based on current path
+        const hreflangLinks = [];
+        if (isArabic) {
+          const englishPath = req.path.replace('/ar', '') || '/';
+          hreflangLinks.push(`<link rel="alternate" hreflang="en" href="https://accurates.com.sa${englishPath}" />`);
+          hreflangLinks.push(`<link rel="alternate" hreflang="ar" href="https://accurates.com.sa${req.path}" />`);
+        } else {
+          hreflangLinks.push(`<link rel="alternate" hreflang="en" href="https://accurates.com.sa${req.path}" />`);
+          hreflangLinks.push(`<link rel="alternate" hreflang="ar" href="https://accurates.com.sa/ar${req.path}" />`);
+        }
+        hreflangLinks.push(`<link rel="alternate" hreflang="x-default" href="https://accurates.com.sa/" />`);
+
         // Send custom HTML for crawlers with proper meta tags and schema markup
         const crawlerHtml = `<!DOCTYPE html>
-<html lang="en">
+<html lang="${langCode}">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -233,6 +249,7 @@ app.use((req, res, next) => {
     <meta name="twitter:description" content="${safeDescription}" />
     <meta name="twitter:image" content="https://accurates.com.sa/accurate-logo.png" />
     <link rel="canonical" href="https://accurates.com.sa${req.path}" />
+    ${hreflangLinks.join('\n    ')}
     <script type="application/ld+json">
       ${JSON.stringify(organizationSchema, null, 2)}
     </script>
