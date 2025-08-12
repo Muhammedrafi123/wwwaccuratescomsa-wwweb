@@ -6,8 +6,21 @@ import { generateSitemap } from "./sitemap";
 import fs from "fs";
 import path from "path";
 
-// Generate page-specific meta tags for SEO
-export function generatePageMetaTags(urlPath: string): { title: string; description: string; keywords: string } {
+// Generate database-driven meta tags for SEO
+export async function generatePageMetaTags(urlPath: string): Promise<{ title: string; description: string; keywords: string }> {
+  try {
+    // Try to get page data from database first
+    const page = await storage.getPageBySlug(urlPath);
+    if (page && page.isActive) {
+      return {
+        title: page.seoTitle || page.title || "Accurate Management System",
+        description: page.seoDescription || "Professional Odoo ERP solutions from certified Silver Partner in Saudi Arabia",
+        keywords: page.seoKeywords || "Odoo Saudi Arabia, ERP implementation, business management"
+      };
+    }
+  } catch (error) {
+    console.warn('Failed to get page data from database:', error);
+  }
   // Comprehensive meta data for all pages
   const pageMetaData: { [key: string]: { title: string; description: string; keywords: string } } = {
     "/": {
@@ -273,61 +286,76 @@ export function generatePageMetaTags(urlPath: string): { title: string; descript
 
 export function registerSeoMiddleware(app: Express): void {
   // SEO Meta Tag Injection Middleware - must be before Vite middleware
-  app.use("*", (req, res, next) => {
-    // Skip API routes, static files, and special routes
-    if (req.path.startsWith("/api/") || 
-        req.path.startsWith("/attached_assets/") || 
-        req.path.includes(".") ||
-        req.path === "/sitemap.xml" ||
-        req.path === "/robots.txt") {
-      return next();
-    }
+  app.use("*", async (req, res, next) => {
+    try {
+      // Skip API routes, static files, and special routes
+      if (req.path.startsWith("/api/") || 
+          req.path.startsWith("/attached_assets/") || 
+          req.path.includes(".") ||
+          req.path === "/sitemap.xml" ||
+          req.path === "/robots.txt") {
+        return next();
+      }
 
-    // Generate dynamic meta tags for the page
-    const metaTags = generatePageMetaTags(req.path);
-    
-    // Override the response to inject meta tags into HTML
-    const originalSend = res.send;
-    res.send = function(data: any) {
-      if (typeof data === 'string' && data.includes('<html')) {
-        // Replace default meta tags with page-specific ones
-        data = data.replace(
-          /<title>.*?<\/title>/,
-          `<title>${metaTags.title}</title>`
-        );
-        
-        data = data.replace(
-          /<meta name="description" content=".*?" \/>/,
-          `<meta name="description" content="${metaTags.description}" />`
-        );
-        
-        data = data.replace(
-          /<meta name="keywords" content=".*?" \/>/,
-          `<meta name="keywords" content="${metaTags.keywords}" />`
-        );
-        
-        // Add Open Graph and Twitter Card meta tags after existing meta tags
-        const socialMetaTags = `
-    <meta property="og:title" content="${metaTags.title}" />
-    <meta property="og:description" content="${metaTags.description}" />
+      // Generate dynamic meta tags for the page
+      const metaTags = await generatePageMetaTags(req.path);
+      
+      // Override the response to inject meta tags into HTML
+      const originalSend = res.send;
+      res.send = function(data: any) {
+        // Only process HTML responses with proper DOCTYPE
+        if (typeof data === 'string' && 
+            data.includes('<!DOCTYPE html') && 
+            data.includes('<html') &&
+            (res.get('Content-Type') || '').includes('text/html')) {
+          
+          // Escape quotes for safe injection
+          const safeTitle = metaTags.title.replace(/"/g, '&quot;');
+          const safeDescription = metaTags.description.replace(/"/g, '&quot;');
+          const safeKeywords = metaTags.keywords.replace(/"/g, '&quot;');
+          
+          // Replace default meta tags with page-specific ones
+          data = data.replace(
+            /<title>.*?<\/title>/,
+            `<title>${safeTitle}</title>`
+          );
+          
+          data = data.replace(
+            /<meta name="description" content=".*?" \/>/,
+            `<meta name="description" content="${safeDescription}" />`
+          );
+          
+          data = data.replace(
+            /<meta name="keywords" content=".*?" \/>/,
+            `<meta name="keywords" content="${safeKeywords}" />`
+          );
+          
+          // Add Open Graph and Twitter Card meta tags
+          const socialMetaTags = `
+    <meta property="og:title" content="${safeTitle}" />
+    <meta property="og:description" content="${safeDescription}" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://accurates.com.sa${req.path}" />
     <meta property="og:image" content="https://accurates.com.sa/accurate-logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="${metaTags.title}" />
-    <meta name="twitter:description" content="${metaTags.description}" />
+    <meta name="twitter:title" content="${safeTitle}" />
+    <meta name="twitter:description" content="${safeDescription}" />
     <meta name="twitter:image" content="https://accurates.com.sa/accurate-logo.png" />`;
-        
-        // Insert social meta tags after the existing meta tags
-        data = data.replace(
-          /(<meta name="keywords"[^>]*>)/,
-          `$1${socialMetaTags}`
-        );
-      }
-      return originalSend.call(this, data);
-    };
-    
-    next();
+          
+          // Insert social meta tags after the existing meta tags
+          data = data.replace(
+            /(<meta name="keywords"[^>]*>)/,
+            `$1${socialMetaTags}`
+          );
+        }
+        return originalSend.call(this, data);
+      };
+      
+      next();
+    } catch (error) {
+      console.error('SEO middleware error:', error);
+      next();
+    }
   });
 }
 

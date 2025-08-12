@@ -3,8 +3,13 @@ import { registerRoutes } from "./routes";
 import { setupVite, serveStatic, log } from "./vite";
 import { updateSitemapDates } from "./updateSitemap";
 import path from "path";
+import compression from "compression";
 
 const app = express();
+
+// Enable gzip compression for all responses (fixes Google Search Console issue)
+app.use(compression());
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 
@@ -84,7 +89,7 @@ app.use((req, res, next) => {
       const redirect = await redirects.storage.getRedirectByPath(req.path);
       
       if (redirect && redirect.isActive) {
-        return res.redirect(redirect.statusCode, redirect.toPath);
+        return res.redirect(redirect.statusCode || 301, redirect.toPath);
       }
     } catch (error) {
       console.error("Error checking redirects:", error);
@@ -111,7 +116,7 @@ app.use((req, res, next) => {
     if (isCrawler) {
       try {
         const { generatePageMetaTags } = await import("./routes");
-        const metaTags = generatePageMetaTags(req.path);
+        const metaTags = await generatePageMetaTags(req.path);
         
         // Comprehensive organization schema markup for crawlers
         const organizationSchema = {
@@ -204,23 +209,28 @@ app.use((req, res, next) => {
           ]
         };
 
+        // Escape HTML entities for safe injection
+        const safeTitle = metaTags.title.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+        const safeDescription = metaTags.description.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+        const safeKeywords = metaTags.keywords.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
         // Send custom HTML for crawlers with proper meta tags and schema markup
         const crawlerHtml = `<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>${metaTags.title}</title>
-    <meta name="description" content="${metaTags.description}" />
-    <meta name="keywords" content="${metaTags.keywords}" />
-    <meta property="og:title" content="${metaTags.title}" />
-    <meta property="og:description" content="${metaTags.description}" />
+    <title>${safeTitle}</title>
+    <meta name="description" content="${safeDescription}" />
+    <meta name="keywords" content="${safeKeywords}" />
+    <meta property="og:title" content="${safeTitle}" />
+    <meta property="og:description" content="${safeDescription}" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://accurates.com.sa${req.path}" />
     <meta property="og:image" content="https://accurates.com.sa/accurate-logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="${metaTags.title}" />
-    <meta name="twitter:description" content="${metaTags.description}" />
+    <meta name="twitter:title" content="${safeTitle}" />
+    <meta name="twitter:description" content="${safeDescription}" />
     <meta name="twitter:image" content="https://accurates.com.sa/accurate-logo.png" />
     <link rel="canonical" href="https://accurates.com.sa${req.path}" />
     <script type="application/ld+json">
@@ -228,9 +238,31 @@ app.use((req, res, next) => {
     </script>
 </head>
 <body>
-    <h1>${metaTags.title}</h1>
-    <p>${metaTags.description}</p>
-    <script>window.location.href = 'https://accurates.com.sa${req.path}';</script>
+    <header>
+      <h1>${safeTitle}</h1>
+    </header>
+    <main>
+      <section>
+        <p>${safeDescription}</p>
+        <p>For the full interactive experience, please enable JavaScript or visit: <a href="https://accurates.com.sa${req.path}">https://accurates.com.sa${req.path}</a></p>
+        <h2>About Accurate Management System</h2>
+        <p>Accurate Management System is a certified Odoo Silver Partner in Saudi Arabia with over 10 years of expertise in ERP implementation, customization, and digital transformation. We specialize in helping Saudi businesses optimize their operations through tailored Odoo solutions.</p>
+        <h2>Our Services</h2>
+        <ul>
+          <li>Odoo ERP Implementation</li>
+          <li>Business Process Optimization</li>
+          <li>ZATCA E-Invoicing Compliance</li>
+          <li>Manufacturing Management</li>
+          <li>Inventory Management</li>
+          <li>Financial Management</li>
+          <li>CRM Solutions</li>
+          <li>Arabic Localization</li>
+        </ul>
+      </section>
+    </main>
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=https://accurates.com.sa${req.path}" />
+    </noscript>
 </body>
 </html>`;
         
