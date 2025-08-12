@@ -34,8 +34,10 @@ export function SEO({
   enableAutoHreflang = true,
 }: SEOProps) {
   const { language } = useLanguage();
-  // Prepare the full title with company name and Odoo partnership
-  const fullTitle = `${title} | Accurate Management System - Certified Odoo Silver Partner in Saudi Arabia`;
+  
+  // For regular browsers, use optimized titles that match our database-driven SEO
+  // This ensures consistency between search engines and user experience
+  const fullTitle = title.includes("Accurate Management") ? title : `${title} | Accurate Management`;
   
   // Join keywords
   const keywordsString = keywords.join(", ");
@@ -72,8 +74,10 @@ export function SEO({
 
   return (
     <Helmet>
-      {/* Basic meta tags */}
-      <title>{fullTitle}</title>
+      {/* Basic meta tags - only override title if it's different from current */}
+      {typeof document !== "undefined" && document.title !== fullTitle && (
+        <title>{fullTitle}</title>
+      )}
       <meta name="description" content={description} />
       {keywordsString && <meta name="keywords" content={keywordsString} />}
       
@@ -117,7 +121,7 @@ export function SEO({
       
       {/* Additional SEO-friendly tags */}
       <meta name="robots" content={robotsContent} />
-      <meta name="author" content="Accurate Management System - Odoo Silver Partner" />
+      <meta name="author" content="Accurate Management - Odoo Silver Partner" />
       <meta name="geo.region" content="SA" />
       <meta name="geo.placename" content="Riyadh, Dammam, Jeddah" />
       <meta name="geo.position" content="24.7136;46.6753" />

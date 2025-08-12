@@ -11,33 +11,33 @@ interface SEOData {
 // Comprehensive SEO data for all pages
 const seoData: { [key: string]: SEOData } = {
   "/": {
-    title: "Accurate Management System | Certified Odoo Silver Partner in Saudi Arabia",
-    description: "Leading Odoo Silver Partner in Saudi Arabia offering ERP implementation, customization & support. Transform your business with our certified Odoo solutions.",
-    keywords: "Odoo Saudi Arabia, ERP implementation, Odoo partner, business management, Accurate Management Systems",
+    title: "Accurate Management - Leading Odoo Silver Partner SA",
+    description: "Transform your business with Saudi Arabia's leading Odoo ERP solutions provider. Certified Silver Partner offering comprehensive implementation, customization, and support services for digital transformation.",
+    keywords: "Odoo Saudi Arabia, ERP implementation, Odoo Silver Partner, business automation, digital transformation, ZATCA compliance",
     canonical: "https://accurates.com.sa/"
   },
   "/about": {
-    title: "About Us | Accurate Management Systems - Your Trusted Odoo Partner",
-    description: "Learn about Accurate Management Systems, your trusted Odoo Silver Partner in Saudi Arabia with years of ERP implementation experience.",
+    title: "About Accurate Management - Certified Odoo Experts SA",
+    description: "Learn about Accurate Management System, your trusted Odoo Silver Partner in Saudi Arabia with over 10 years of ERP implementation expertise and proven track record.",
     keywords: "About Accurate, Odoo partner, ERP consulting, Saudi Arabia",
     canonical: "https://accurates.com.sa/about"
   },
   "/services": {
-    title: "Odoo ERP Services | Implementation, Customization & Support",
+    title: "Odoo ERP Services - Implementation & Customization",
     description: "Comprehensive Odoo ERP services including implementation, customization, migration, training and ongoing support for Saudi businesses.",
     keywords: "Odoo services, ERP implementation, Odoo customization, business consulting",
     canonical: "https://accurates.com.sa/services"
   },
   "/services/odoo-consultation": {
-    title: "Odoo Consultation Services | Expert ERP Advisory in Saudi Arabia",
-    description: "Professional Odoo consultation services from certified experts. Get strategic ERP guidance and implementation planning for your business.",
+    title: "Expert Odoo Consultation - Free Business Assessment SA",
+    description: "Professional Odoo consultation services to assess your business needs and design the perfect ERP solution. Free initial consultation with certified experts.",
     keywords: "Odoo consultation, ERP advisory, business analysis, implementation planning",
     canonical: "https://accurates.com.sa/services/odoo-consultation"
   },
   "/services/odoo-implementation": {
-    title: "Odoo Implementation Services | Professional ERP Setup & Configuration",
-    description: "Expert Odoo implementation services with full project management, data migration, and system configuration for Saudi businesses.",
-    keywords: "Odoo implementation, ERP setup, system configuration, data migration",
+    title: "Professional Odoo Implementation - Success Guaranteed",
+    description: "End-to-end Odoo implementation services with guaranteed success and minimal business disruption. Certified Silver Partner with proven track record.",
+    keywords: "Odoo implementation Saudi Arabia, ERP deployment, system integration, guaranteed success",
     canonical: "https://accurates.com.sa/services/odoo-implementation"
   },
   "/services/odoo-training": {
