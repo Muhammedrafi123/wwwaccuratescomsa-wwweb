@@ -169,7 +169,7 @@ export default function Footer() {
             </div>
           </div>
           <p className="text-neutral-400 mb-2">
-            &copy; {new Date().getFullYear()} Accurate Management System. 
+            &copy; {new Date().getFullYear()} Accurates Management System. 
             {language === 'en' ? ' All rights reserved.' : ' جميع الحقوق محفوظة.'}
           </p>
           <div className="flex items-center justify-center">

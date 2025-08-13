@@ -38,7 +38,7 @@ export function SEO({
   
   // For regular browsers, use optimized titles that match our database-driven SEO
   // This ensures consistency between search engines and user experience
-  const fullTitle = title.includes("Accurate Management") ? title : `${title} | Accurate Management`;
+  const fullTitle = title.includes("Accurates Management") ? title : `${title} | Accurates Management System`;
   
   // Join keywords
   const keywordsString = keywords.join(", ");
@@ -153,7 +153,7 @@ export function SEO({
       
       {/* Additional SEO-friendly tags */}
       <meta name="robots" content={robotsContent} />
-      <meta name="author" content="Accurate Management - Odoo Silver Partner" />
+      <meta name="author" content="Accurates Management System - Odoo Silver Partner" />
       <meta name="geo.region" content="SA" />
       <meta name="geo.placename" content="Riyadh, Dammam, Jeddah" />
       <meta name="geo.position" content="24.7136;46.6753" />

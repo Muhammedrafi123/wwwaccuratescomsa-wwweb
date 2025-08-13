@@ -53,7 +53,7 @@ export default function Header() {
             <Link href="/" className="flex items-center">
               <img 
                 src={accurateLogo} 
-                alt="Accurate Management System - Certified Odoo Silver Partner" 
+                alt="Accurates Management System - Certified Odoo Silver Partner" 
                 className="h-24 w-auto -my-3"
                 loading="eager"
                 decoding="sync"

@@ -16,7 +16,7 @@ interface TestimonialData {
 
 const testimonialData: TestimonialData[] = [
   {
-    quote: "We are extremely satisfied with the after-sales support provided by Accurate Management System. After transitioning from another service provider, we have experienced a significant improvement in the quality of support and service. We are now collaborating with Accurate on our new projects and are impressed with the professionalism and efficiency. We highly recommend Accurate Management System to other companies seeking reliable and innovative solutions.",
+    quote: "We are extremely satisfied with the after-sales support provided by Accurates Management System. After transitioning from another service provider, we have experienced a significant improvement in the quality of support and service. We are now collaborating with Accurates on our new projects and are impressed with the professionalism and efficiency. We highly recommend Accurates Management System to other companies seeking reliable and innovative solutions.",
     quoteAr: "نحن راضون تمامًا عن خدمة ما بعد البيع التي تقدمها شركة أكيوريت لأنظمة الإدارة. بعد الانتقال من مزود خدمة آخر، لاحظنا تحسنًا كبيرًا في جودة الدعم والخدمة. نحن الآن نتعاون مع أكيوريت في مشاريعنا الجديدة وقد أعجبنا بالاحترافية والكفاءة. نوصي بشدة بأكيوريت لأنظمة الإدارة للشركات الأخرى التي تبحث عن حلول موثوقة ومبتكرة.",
     name: "Ahmed Shkoukani",
     title: "Group Finance Director, Tanajib Group, Saudi Arabia",
@@ -25,7 +25,7 @@ const testimonialData: TestimonialData[] = [
     bottomTextAr: "تقديم دعم استثنائي لما بعد البيع يفوق توقعات العملاء في جميع أنحاء المملكة العربية السعودية"
   },
   {
-    quote: "Accurate Management System has greatly improved our business operations with its ERP solution. It helps manage all aspects of company operations across multiple companies efficiently. Their expertise in multi-company management has streamlined our processes and improved decision-making. The team is professional, supportive, and always available when needed. We are happy with their service and would recommend Accurate to businesses looking for reliable ERP system.",
+    quote: "Accurates Management System has greatly improved our business operations with its ERP solution. It helps manage all aspects of company operations across multiple companies efficiently. Their expertise in multi-company management has streamlined our processes and improved decision-making. The team is professional, supportive, and always available when needed. We are happy with their service and would recommend Accurates to businesses looking for reliable ERP system.",
     quoteAr: "لقد حسّن نظام أكيوريت للإدارة بشكل كبير عمليات أعمالنا من خلال حل تخطيط موارد المؤسسات. يساعد في إدارة جميع جوانب عمليات الشركة عبر شركات متعددة بكفاءة. خبرتهم في إدارة الشركات المتعددة ساهمت في تبسيط عملياتنا وتحسين اتخاذ القرارات. الفريق محترف وداعم ومتاح دائمًا عند الحاجة. نحن سعداء بخدمتهم ونوصي بأكيوريت للشركات التي تبحث عن نظام موثوق لتخطيط موارد المؤسسات.",
     name: "Sirajudheen Thambi",
     title: "General Manager, Industrial Technology Co. Ltd, Saudi Arabia",
