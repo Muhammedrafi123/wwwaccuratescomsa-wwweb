@@ -336,11 +336,11 @@ export function registerSeoMiddleware(app: Express): void {
     <meta property="og:description" content="${safeDescription}" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://accurates.com.sa${req.path}" />
-    <meta property="og:image" content="https://accurates.com.sa/static/logo.png" />
+    <meta property="og:image" content="https://accurates.com.sa/accurate-logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${safeTitle}" />
     <meta name="twitter:description" content="${safeDescription}" />
-    <meta name="twitter:image" content="https://accurates.com.sa/static/logo.png" />`;
+    <meta name="twitter:image" content="https://accurates.com.sa/accurate-logo.png" />`;
           
           // Insert social meta tags after the existing meta tags
           data = data.replace(
