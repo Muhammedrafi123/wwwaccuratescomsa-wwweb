@@ -131,8 +131,8 @@ app.use((req, res, next) => {
               "alternateName": "Accurate",
               "description": "Certified Odoo Silver Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.",
               "url": "https://accurates.com.sa",
-              "logo": "https://accurates.com.sa/accurate-logo.png",
-              "image": "https://accurates.com.sa/accurate-logo.png",
+              "logo": "https://accurates.com.sa/static/logo.png",
+              "image": "https://accurates.com.sa/static/logo.png",
               "foundingDate": "2014",
               "numberOfEmployees": "50-100",
               "slogan": "Your Trusted ERP Implementation Partner",
@@ -246,11 +246,11 @@ app.use((req, res, next) => {
     <meta property="og:description" content="${safeDescription}" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://accurates.com.sa${req.path}" />
-    <meta property="og:image" content="https://accurates.com.sa/accurate-logo.png" />
+    <meta property="og:image" content="https://accurates.com.sa/static/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${safeTitle}" />
     <meta name="twitter:description" content="${safeDescription}" />
-    <meta name="twitter:image" content="https://accurates.com.sa/accurate-logo.png" />
+    <meta name="twitter:image" content="https://accurates.com.sa/static/logo.png" />
     <link rel="canonical" href="https://accurates.com.sa${req.path}" />
     ${hreflangLinks.join('\n    ')}
     <script type="application/ld+json">
