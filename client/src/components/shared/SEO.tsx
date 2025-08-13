@@ -38,7 +38,7 @@ export function SEO({
   
   // For regular browsers, use optimized titles that match our database-driven SEO
   // This ensures consistency between search engines and user experience
-  const fullTitle = title.includes("Accurates Management") ? title : `${title} | Accurates Management System`;
+  const fullTitle = title.includes("Accurate Management") ? title : `${title} | Accurate Management System`;
   
   // Join keywords
   const keywordsString = keywords.join(", ");
