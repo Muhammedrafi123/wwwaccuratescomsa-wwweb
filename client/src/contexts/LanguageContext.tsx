@@ -113,7 +113,7 @@ const translations: Record<Language, Record<string, string>> = {
     'contact.form.submit': 'Send Message',
     
     // About
-    'about.title': 'About Accurate Management System',
+    'about.title': 'About Accurates Management System',
     'about.subtitle': 'Saudi Arabia\'s Trusted Odoo Partner',
     
     // Common terms

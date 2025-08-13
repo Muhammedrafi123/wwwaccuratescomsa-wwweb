@@ -14,8 +14,8 @@ export default function About() {
     "@type": "AboutPage",
     "mainEntity": {
       "@type": "Organization",
-      "name": "Accurate Management System",
-      "alternateName": "Accurate",
+      "name": "Accurates Management System",
+      "alternateName": "Accurates",
       "description": "Certified Odoo Silver Partner in Saudi Arabia with over 10 years of experience in ERP implementation and business digital transformation",
       "url": "https://accurates.com.sa",
       "logo": "https://accurates.com.sa/assets/accurate-logo-CCMRPRCd.png",
@@ -92,11 +92,11 @@ export default function About() {
       <SEO
         title={language === 'ar' 
           ? "عن أكيوريت لأنظمة الإدارة - شريك أودو الفضي المعتمد" 
-          : "About Accurate Management System - Certified Odoo Silver Partner"
+          : "About Accurates Management System - Certified Odoo Silver Partner"
         }
         description={language === 'ar'
           ? "تعرف على أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد في المملكة العربية السعودية مع أكثر من 10 سنوات من الخبرة في تنفيذ أنظمة تخطيط موارد المؤسسات."
-          : "Learn about Accurate Management System, a certified Odoo Silver Partner in Saudi Arabia with over 10 years of experience in ERP implementation and digital transformation."
+          : "Learn about Accurates Management System, a certified Odoo Silver Partner in Saudi Arabia with over 10 years of experience in ERP implementation and digital transformation."
         }
         keywords={language === 'ar'
           ? [
@@ -113,7 +113,7 @@ export default function About() {
               "تحسين العمليات التجارية"
             ]
           : [
-              "Accurate Management System",
+              "Accurates Management System",
               "Odoo Silver Partner Saudi Arabia", 
               "Odoo certified partner KSA", 
               "ERP implementation expertise",
@@ -128,7 +128,10 @@ export default function About() {
         }
         ogType="website"
         structuredData={combinedAboutSchema}
-        alternateLanguages={hreflangLinks}
+        alternateLanguages={hreflangLinks.map(link => ({
+          hrefLang: link.lang,
+          href: link.url
+        }))}
       />
       <main>
         <section className="relative py-16 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">

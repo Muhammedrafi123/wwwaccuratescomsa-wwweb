@@ -77,7 +77,7 @@ export async function sendContactFormEmail(data: {
       
       <div style="margin-top: 20px; padding: 15px; background-color: #e8f5f3; border-radius: 8px; text-align: center;">
         <p style="margin: 0; color: #1ea18c; font-weight: bold;">
-          Accurate Management System - Odoo ERP Solutions
+          Accurates Management System - Odoo ERP Solutions
         </p>
         <p style="margin: 5px 0 0 0; color: #666; font-size: 14px;">
           accurates.com.sa | +966536326303
@@ -100,7 +100,7 @@ Message:
 ${message}
 
 ---
-Accurate Management System - Odoo ERP Solutions
+Accurates Management System - Odoo ERP Solutions
 accurates.com.sa | +966536326303
   `;
 
@@ -118,7 +118,7 @@ export async function sendAutoReply(customerEmail: string, customerName: string)
   const emailHtml = `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
       <div style="text-align: center; margin-bottom: 30px;">
-        <h1 style="color: #1ea18c; margin: 0;">Accurate Management System</h1>
+        <h1 style="color: #1ea18c; margin: 0;">Accurates Management System</h1>
         <p style="color: #666; margin: 5px 0 0 0;">Certified Odoo Silver Partner in Saudi Arabia</p>
       </div>
       
@@ -151,7 +151,7 @@ export async function sendAutoReply(customerEmail: string, customerName: string)
   `;
 
   const emailText = `
-Thank you for contacting Accurate Management System!
+Thank you for contacting Accurates Management System!
 
 Dear ${customerName},
 
@@ -169,7 +169,7 @@ This is an automated response. Please do not reply to this email.
   return await sendEmail({
     to: customerEmail,
     from: process.env.GMAIL_EMAIL!,
-    subject: 'Thank you for contacting Accurate Management System',
+    subject: 'Thank you for contacting Accurates Management System',
     text: emailText,
     html: emailHtml,
   });
