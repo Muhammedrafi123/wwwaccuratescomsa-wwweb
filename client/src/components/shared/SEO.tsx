@@ -146,6 +146,11 @@ export function SEO({
       <meta name="twitter:description" content={description} />
       {ogImage && <meta name="twitter:image" content={ogImage} />}
       
+      {/* Favicon links for better search result display */}
+      <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
+      <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=3" />
+      <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
+      
       {/* Additional SEO-friendly tags */}
       <meta name="robots" content={robotsContent} />
       <meta name="author" content="Accurate Management - Odoo Silver Partner" />
