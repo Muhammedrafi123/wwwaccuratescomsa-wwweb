@@ -32,6 +32,9 @@ app.use((req, res, next) => {
 // Serve attached assets statically
 app.use('/attached_assets', express.static(path.join(process.cwd(), 'attached_assets')));
 
+// Serve static assets (favicon, logo, etc.)
+app.use('/static', express.static(path.join(process.cwd(), 'static')));
+
 app.use((req, res, next) => {
   const start = Date.now();
   const path = req.path;
