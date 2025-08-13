@@ -1,4 +1,5 @@
-import { Helmet } from "react-helmet";
+import React from "react";
+import { Helmet } from "react-helmet-async";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { generateHreflangLinks } from "@/utils/hreflang";
 
@@ -72,16 +73,42 @@ export function SEO({
   const languageName = language === 'ar' ? 'Arabic' : 'English';
   const languageCode = language === 'ar' ? 'ar-SA' : 'en-US';
 
+  // Direct DOM manipulation as fallback if Helmet fails
+  React.useEffect(() => {
+    if (typeof document !== "undefined") {
+      // Update title
+      document.title = fullTitle;
+      
+      // Update description
+      let descMeta = document.querySelector('meta[name="description"]');
+      if (descMeta) {
+        descMeta.setAttribute('content', description);
+      }
+      
+      // Update canonical - this is critical for SEO
+      let canonicalLink = document.querySelector('link[rel="canonical"]');
+      if (canonicalLink) {
+        canonicalLink.setAttribute('href', canonical);
+      }
+      
+      // Update keywords if provided
+      if (keywordsString) {
+        let keywordsMeta = document.querySelector('meta[name="keywords"]');
+        if (keywordsMeta) {
+          keywordsMeta.setAttribute('content', keywordsString);
+        }
+      }
+    }
+  }, [fullTitle, description, canonical, keywordsString]);
+
   return (
     <Helmet>
-      {/* Basic meta tags - only override title if it's different from current */}
-      {typeof document !== "undefined" && document.title !== fullTitle && (
-        <title>{fullTitle}</title>
-      )}
+      {/* Basic meta tags - always override for proper SEO */}
+      <title>{fullTitle}</title>
       <meta name="description" content={description} />
       {keywordsString && <meta name="keywords" content={keywordsString} />}
       
-      {/* Canonical URL */}
+      {/* Canonical URL - always override the static one */}
       <link rel="canonical" href={canonical} />
       
       {/* Alternate language links (hreflang) */}
