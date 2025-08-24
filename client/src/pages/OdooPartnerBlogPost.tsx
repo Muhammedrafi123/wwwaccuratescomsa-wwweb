@@ -420,8 +420,15 @@ export default function OdooPartnerBlogPost() {
                 </h2>
                 <p>
                   {language === 'ar'
-                    ? 'الاعتماد ليس مجرد شهادة—إنه يعني خبرة مثبتة، تدريب مستمر، ودعم مباشر من أودو. شريك فضي أو ذهبي أتم مشاريع مؤهلة، اجتاز اختبارات صارمة، وحافظ على معايير الأداء. تحقق دائماً من الحالة في دليل شركاء أودو الرسمي ولاحظ مرتبة الشريك (مثل Silver/Gold) والصناعات والمشاريع الحديثة. اطلب مرجعين يمكن التواصل معهما في المملكة في قطاعك.'
-                    : 'Certification isn\'t just a badge—it means proven expertise, ongoing training, and direct Odoo support. A Silver or Gold partner has completed qualifying projects, passed rigorous testing, and maintains performance standards. Always verify status in the official Odoo partner directory and note partner grade (e.g., Silver/Gold), industries, and recent projects. Ask for two contactable KSA references in your sector.'
+                    ? 'الاعتماد ليس مجرد شهادة—إنه يعني خبرة مثبتة، تدريب مستمر، ودعم مباشر من أودو. شريك فضي أو ذهبي أتم مشاريع مؤهلة، اجتاز اختبارات صارمة، وحافظ على معايير الأداء. تحقق دائماً من الحالة في '
+                    : 'Certification isn\'t just a badge—it means proven expertise, ongoing training, and direct Odoo support. A Silver or Gold partner has completed qualifying projects, passed rigorous testing, and maintains performance standards. Always verify status in the '
+                  }
+                  <a href="https://www.odoo.com/partners/country/saudi-arabia-185" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                    {language === 'ar' ? 'دليل شركاء أودو الرسمي للمملكة العربية السعودية' : 'official Odoo partner directory for Saudi Arabia'}
+                  </a>
+                  {language === 'ar'
+                    ? ' ولاحظ مرتبة الشريك (مثل Silver/Gold) والصناعات والمشاريع الحديثة. اطلب مرجعين يمكن التواصل معهما في المملكة في قطاعك.'
+                    : ' and note partner grade (e.g., Silver/Gold), industries, and recent projects. Ask for two contactable KSA references in your sector.'
                   }
                 </p>
                 
@@ -638,8 +645,15 @@ export default function OdooPartnerBlogPost() {
                 </h2>
                 <p>
                   {language === 'ar'
-                    ? 'كشريك أودو الفضي المعتمد، نحن نقدم تطبيق أودو، والفوترة الإلكترونية لزاتكا، والواجهة العربية، والتكاملات، والترقيات، والدعم المستمر في جميع أنحاء المملكة. خبرتنا تمتد عبر صناعات متنوعة بما في ذلك التصنيع والتوزيع والخدمات والرعاية الصحية.'
-                    : 'As a certified Odoo Silver Partner, we deliver Odoo implementation, ZATCA e-invoicing, Arabic UI, integrations, upgrades, and ongoing support across KSA. Our expertise spans diverse industries including manufacturing, distribution, services, and healthcare.'
+                    ? 'كـ'
+                    : 'As a '
+                  }
+                  <a href="https://www.odoo.com/partners/accurate-management-system-14430467" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                    {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'certified Odoo Silver Partner'}
+                  </a>
+                  {language === 'ar'
+                    ? '، نحن نقدم تطبيق أودو، والفوترة الإلكترونية لزاتكا، والواجهة العربية، والتكاملات، والترقيات، والدعم المستمر في جميع أنحاء المملكة. خبرتنا تمتد عبر صناعات متنوعة بما في ذلك التصنيع والتوزيع والخدمات والرعاية الصحية.'
+                    : ', we deliver Odoo implementation, ZATCA e-invoicing, Arabic UI, integrations, upgrades, and ongoing support across KSA. Our expertise spans diverse industries including manufacturing, distribution, services, and healthcare.'
                   }
                   {' '}
                   <Link href="/services/odoo-implementation" className="text-primary hover:underline">
@@ -761,8 +775,15 @@ export default function OdooPartnerBlogPost() {
                       </h3>
                       <p className="text-gray-600">
                         {language === 'ar' 
-                          ? 'نعم—استخدم الدليل الرسمي؛ تحقق من المرتبة والصناعات وعدد المشاريع.'
-                          : 'Yes—use the official directory; check grade, industries, and project count.'
+                          ? 'نعم—استخدم '
+                          : 'Yes—use the '
+                        }
+                        <a href="https://www.odoo.com/partners/country/saudi-arabia-185" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                          {language === 'ar' ? 'الدليل الرسمي' : 'official directory'}
+                        </a>
+                        {language === 'ar' 
+                          ? '؛ تحقق من المرتبة والصناعات وعدد المشاريع.'
+                          : '; check grade, industries, and project count.'
                         }
                       </p>
                     </CardContent>
