@@ -163,23 +163,6 @@ export default function Manufacturing() {
       ]
     },
     {
-      title: language === 'ar' ? "إدارة قائمة المواد" : "Bill of Material Management",
-      icon: <Box className="h-6 w-6 text-primary" />,
-      image: "attached_assets/image_1747667783322.png",
-      description: language === 'ar' ? "نظام مرن وقوي لقائمة المواد" : "Flexible and powerful BOM system",
-      benefits: language === 'ar' ? [
-        "دعم لقوائم المواد متعددة المستويات",
-        "قوائم مواد قابلة للتكوين والتنويع",
-        "التحكم بالإصدار وسجل المراجعة",
-        "حساب التكلفة وتحليلها"
-      ] : [
-        "Support for multi-level BOMs",
-        "Configurable and variant BOMs",
-        "Version control and revision history",
-        "Cost calculation and analysis"
-      ]
-    },
-    {
       title: language === 'ar' ? "مخطط تحليل الإنتاج" : "Production Analysis Chart",
       icon: <LineChart className="h-6 w-6 text-primary" />,
       image: productionAnalysisImg,
