@@ -23,7 +23,8 @@ import {
   Check,
   CheckCircle2,
   XCircle,
-  Minus
+  Minus,
+  Phone
 } from "lucide-react";
 import {
   Popover,
@@ -72,6 +73,10 @@ export default function OdooVsErpnextBlogPost() {
   
   const shareViaWhatsApp = () => {
     window.open(`https://wa.me/966536263303?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
+  };
+  
+  const handleCall = () => {
+    window.open('tel:+966536326303', '_self');
   };
   
   return (
@@ -182,6 +187,9 @@ export default function OdooVsErpnextBlogPost() {
                             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                               <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                             </svg>
+                          </Button>
+                          <Button onClick={handleCall} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-blue-600 hover:bg-blue-600/90 text-white">
+                            <Phone className="h-4 w-4" />
                           </Button>
                         </div>
                         <div className="flex items-center rounded-md border p-2">
