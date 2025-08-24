@@ -549,50 +549,50 @@ export default function OdooVsErpnextBlogPost() {
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#pricing-tco" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "1. الأسعار وإجمالي تكلفة الملكية" : "1. Pricing & TCO"}
+                      <a href="#licensing-cost" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "1. التراخيص والتكلفة" : "1. Licensing and Cost"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#ksa-features" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "2. الميزات المهمة في المملكة" : "2. Features that Matter in KSA"}
+                      <a href="#customization-flexibility" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "2. التخصيص والمرونة" : "2. Customization and Flexibility"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#ecosystem-scalability" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "3. النظام البيئي وقابلية التوسع" : "3. Ecosystem & Scalability"}
+                      <a href="#modules" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "3. وحدات أودو الأساسية وتأثيرها" : "3. Core Odoo ERP Modules and Their Impact"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#customization-reality" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "4. واقع التخصيص" : "4. Customization Reality"}
+                      <a href="#scalability" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "4. قابلية التوسع والأداء" : "4. Scalability and Performance"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#migration-paths" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "5. مسارات الهجرة" : "5. Migration Paths"}
+                      <a href="#integrations" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "5. التكاملات والقابلية للتوسع" : "5. Integrations and Extensibility"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#decision-guide" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "6. دليل اتخاذ القرار" : "6. Decision Guide"}
+                      <a href="#community" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "6. المجتمع والدعم" : "6. Community and Support"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#real-examples" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "7. أمثلة حقيقية" : "7. Real Examples"}
+                      <a href="#which-to-choose" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "أيهما تختار: أودو أم ERPNext؟" : "Odoo vs ERPNext: Which Should You Choose?"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
                       <a href="#faq" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "8. الأسئلة الشائعة" : "8. FAQ"}
+                        {language === 'ar' ? "الأسئلة الشائعة" : "Frequently Asked Questions"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
