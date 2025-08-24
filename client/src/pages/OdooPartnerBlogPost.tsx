@@ -69,41 +69,123 @@ export default function OdooPartnerBlogPost() {
   
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify([
+            {
+              "@context": "https://schema.org",
+              "@type": ["Article", "TechArticle"],
+              "headline": language === 'ar' 
+                ? "شريك أودو في المملكة العربية السعودية (KSA) – كيفية الاختيار في 2025"
+                : "Odoo Partner in Saudi Arabia (KSA) – How to Choose the Right One in 2025",
+              "datePublished": "2025-08-24",
+              "dateModified": "2025-08-24",
+              "mainEntityOfPage": currentUrl,
+              "author": {
+                "@type": "Person",
+                "name": "Mohammed Roshan"
+              },
+              "publisher": {
+                "@type": "Organization",
+                "name": "Accurate Management Systems"
+              }
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": language === 'ar' ? "هل هناك قائمة رسمية بشركاء أودو في المملكة؟" : "Is there an official list of Odoo partners in KSA?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": language === 'ar' ? "نعم—استخدم الدليل الرسمي؛ تحقق من المرتبة والصناعات وعدد المشاريع." : "Yes—use the official directory; check grade, industries, and project count."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": language === 'ar' ? "كيف أتحقق من شريك أودو في المملكة العربية السعودية؟" : "How do I verify an Odoo partner in Saudi Arabia?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": language === 'ar' ? "ابحث عن الشركة، وأكد المرتبة، واطلب مراجع محلية يمكن التواصل معها." : "Look up the company, confirm grade, and request contactable KSA references."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": language === 'ar' ? "هل يت käitlعامل شركاء أودو في المملكة مع الفوترة الإلكترونية ZATCA وضريبة القيمة المضافة؟" : "Do Odoo partners in KSA handle ZATCA e-invoicing and VAT?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": language === 'ar' ? "الشركاء المؤهلون يجب أن يظهروا تطبيقات حية في المملكة وعرضاً تقديمياً لتدفق الفواتير." : "Qualified partners should show live KSA rollouts and a demo of invoice flows."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": language === 'ar' ? "ما هي المدن التي تخدمونها؟" : "Which cities do you serve?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": language === 'ar' ? "الرياض، الدمام، وعن بعد في جميع أنحاء المملكة." : "Riyadh, Dammam, and remote across the Kingdom."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": language === 'ar' ? "أين يمكنني رؤية أمثلة العملاء؟" : "Where can I see client examples?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": language === 'ar' ? "راجع صفحة عملائنا للحصول على شعارات الصناعة ولمحات موجزة عن الحالات." : "See our Clients page for industry logos and brief case snapshots."
+                  }
+                }
+              ]
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "ImageObject",
+              "name": language === 'ar' ? "قائمة تقييم شريك أودو – المملكة العربية السعودية (KSA)" : "Odoo partner evaluation checklist – Saudi Arabia (KSA)",
+              "caption": language === 'ar' ? "الشكل: شريك أودو في المملكة – قائمة تقييم عملية." : "Figure: Odoo partner in KSA – practical evaluation checklist.",
+              "contentUrl": "https://accurates.com.sa/odoo-partner-evaluation-checklist.png",
+              "representativeOfPage": true
+            }
+          ])
+        }}
+      />
       <SEO
         title={language === 'ar' 
-          ? "اختيار شريك أودو المناسب في المملكة العربية السعودية"
-          : "Choosing the Right Odoo Partner in Saudi Arabia"
+          ? "شريك أودو في المملكة العربية السعودية (KSA) – كيفية الاختيار في 2025"
+          : "Odoo Partner in Saudi Arabia (KSA) – How to Choose in 2025"
         }
         description={language === 'ar'
-          ? "تعلم كيفية تقييم واختيار أفضل شريك أودو لعملك في المملكة العربية السعودية. المعايير الرئيسية التي يجب مراعاتها عند اختيار شريك أودو معتمد للتطبيق والتخصيص والدعم."
-          : "Learn how to evaluate and select the best Odoo partner for your business in Saudi Arabia. Key criteria to consider when choosing a certified Odoo partner for implementation, customization, and support."
+          ? "قارن شركاء أودو في المملكة وتعلم كيفية اختيار الشريك المناسب في السعودية—زاتكا، الواجهة العربية، المراجع المحلية، الأسعار، واتفاقيات الخدمة. احجز عرضاً تقديمياً ثنائي اللغة."
+          : "Compare Odoo partners in KSA and learn how to choose the right Odoo partner in Saudi Arabia—ZATCA, Arabic UI, local references, pricing, and SLAs. Book a bilingual demo."
         }
         keywords={language === 'ar'
           ? [
-              "شريك أودو المملكة العربية السعودية",
+              "شريك أودو في المملكة العربية السعودية",
+              "شركاء أودو KSA",
+              "شريك أودو في السعودية",
+              "شريك أودو في KSA",
               "اختيار شريك أودو",
               "شريك أودو معتمد المملكة العربية السعودية",
               "شريك تطبيق أودو",
               "خبرة أودو السعودية",
-              "شريك أودو الفضي",
-              "اختيار شريك تخطيط موارد المؤسسات",
-              "مستشار أودو السعودية",
-              "دعم أودو المحلي"
+              "شريك أودو الفضي"
             ]
           : [
-              "Odoo partner Saudi Arabia", 
+              "Odoo partner in Saudi Arabia", 
+              "odoo partners KSA", 
+              "odoo partner in Saudi", 
+              "odoo partner in KSA",
               "Choose Odoo partner", 
               "Certified Odoo partner KSA", 
               "Odoo implementation partner", 
               "Saudi Odoo expertise", 
-              "Odoo Silver Partner", 
-              "ERP partner selection", 
-              "Odoo consultant Saudi",
-              "Local Odoo support"
+              "Odoo Silver Partner"
             ]
         }
         ogType="article"
-        alternateLanguages={hreflangLinks}
+        alternateLanguages={hreflangLinks?.map(link => ({
+          hrefLang: link.lang,
+          href: link.url
+        })) || []}
       />
       <main className="pb-8">
         {/* Hero Section */}
@@ -138,7 +220,7 @@ export default function OdooPartnerBlogPost() {
                 </span>
                 <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
-                  <span>{language === 'ar' ? '15 فبراير 2024' : 'February 15, 2024'}</span>
+                  <span>{language === 'ar' ? 'محدث: أغسطس 2025' : 'Updated: August 2025'}</span>
                 </div>
                 <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
@@ -200,17 +282,30 @@ export default function OdooPartnerBlogPost() {
               
               <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
-                  ? 'اختيار شريك أودو المناسب في المملكة العربية السعودية'
-                  : 'Choosing the Right Odoo Partner in Saudi Arabia'
+                  ? 'شريك أودو في المملكة العربية السعودية (KSA): كيفية اختيار الشريك المناسب في 2025'
+                  : 'Odoo Partner in Saudi Arabia (KSA): How to Choose the Right One in 2025'
                 }
               </h1>
               
               <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
-                  ? 'اختيار شريك تطبيق أودو المناسب أمر بالغ الأهمية لنجاح ERP. تعلم العوامل الرئيسية التي يجب مراعاتها عند اختيار شريك أودو معتمد في المملكة العربية السعودية.'
-                  : 'Selecting the right Odoo implementation partner is crucial for ERP success. Learn the key factors to consider when choosing a certified Odoo partner in Saudi Arabia.'
+                  ? 'اختيار شريك أودو المناسب في المملكة العربية السعودية أمر بالغ الأهمية لنجاح ERP. تعلم العوامل الرئيسية التي يجب مراعاتها عند اختيار شريك أودو معتمد في المملكة العربية السعودية لضمان تطبيق ناجح وامتثال كامل لمتطلبات زاتكا.'
+                  : 'Choosing the right Odoo partner in Saudi Arabia is crucial for ERP success. Learn the key factors to consider when selecting a certified Odoo partner in KSA to ensure successful implementation and full ZATCA compliance.'
                 }
               </p>
+              
+              {/* TL;DR Section */}
+              <div className={`bg-gradient-to-r from-primary/10 to-green-100 p-6 rounded-lg mb-6 border-l-4 border-primary ${language === 'ar' ? 'text-right border-r-4 border-l-0' : ''}`}>
+                <h3 className="font-black text-lg mb-3">
+                  {language === 'ar' ? 'ملخص سريع:' : 'TL;DR:'}
+                </h3>
+                <p className="text-gray-800">
+                  {language === 'ar'
+                    ? 'تحقق من حالة شريك أودو الرسمي، اطلب مراجع محلية في المملكة، تحقق من اتفاقيات مستوى الخدمة وجدولة التحديثات، أكد التدريب باللغة العربية، وقارن إجمالي تكلفة الملكية—وليس فقط رسوم اليوم الأول.'
+                    : 'Verify official Odoo partner status, demand KSA references, check SLAs & upgrade cadence, confirm Arabic training, and compare total cost of ownership—not just day-1 fees.'
+                  }
+                </p>
+              </div>
               
               {/* Author Info */}
               <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
@@ -265,74 +360,38 @@ export default function OdooPartnerBlogPost() {
                   <ul className="space-y-2 text-gray-700">
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#intro" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'مقدمة' : 'Introduction'}
+                      <a href="#certified-partner-meaning" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'ما معنى "شريك أودو معتمد" حقاً' : 'What "certified Odoo partner" really means'}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#evaluation" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'تقييم شريك أودو' : 'Odoo Partner Evaluation'}
+                      <a href="#checklist-ksa" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'قائمة مراجعة شركاء أودو في المملكة' : 'Checklist for Odoo partners in KSA'}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#expertise" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'خبرة الصناعة' : 'Industry Expertise'}
+                      <a href="#strong-proposal" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'ما يجب أن يتضمنه الاقتراح القوي (وما يجب تجنبه)' : 'What a strong proposal includes (and what to avoid)'}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#certified" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'شريك أودو معتمد' : 'Certified Odoo Partner'}
+                      <a href="#about-us" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'حولنا: شريكك في أودو في المملكة' : 'About us: your Odoo partner in Saudi'}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#local" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'التواجد المحلي والفهم' : 'Local Presence and Understanding'}
+                      <a href="#decision-path" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'مسار اتخاذ القرار (سريع)' : 'Decision path (fast)'}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#customization" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'قدرات التخصيص' : 'Customization Capabilities'}
-                      </a>
-                    </li>
-                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#support" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'خدمات الدعم والصيانة' : 'Support and Maintenance Services'}
-                      </a>
-                    </li>
-                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#references" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'المراجع وشهادات العملاء' : 'References and Client Testimonials'}
-                      </a>
-                    </li>
-                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#management" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'نهج إدارة المشاريع' : 'Project Management Approach'}
-                      </a>
-                    </li>
-                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#training" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'قدرات التدريب' : 'Training Capabilities'}
-                      </a>
-                    </li>
-                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#cost" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'شفافية التكلفة' : 'Cost Transparency'}
-                      </a>
-                    </li>
-                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#conclusion" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? 'خاتمة' : 'Conclusion'}
+                      <a href="#faqs" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'الأسئلة الشائعة' : 'FAQs'}
                       </a>
                     </li>
                   </ul>
@@ -347,581 +406,324 @@ export default function OdooPartnerBlogPost() {
           <div className={`container mx-auto px-4 ${language === 'ar' ? 'rtl' : ''}`}>
             <div className="max-w-4xl mx-auto">
               <div className={`prose prose-lg prose-teal max-w-none ${language === 'ar' ? 'text-right' : ''}`}>
-                <h2 id="intro" className="scroll-mt-20 font-black text-[#000000]">
-                  {language === 'ar' ? 'مقدمة' : 'Introduction'}
+                {/* Sticky CTA Button */}
+                <div className="fixed bottom-6 right-6 z-50">
+                  <Link href="/services/odoo-implementation">
+                    <Button className="rounded-full shadow-lg bg-primary hover:bg-primary/90 text-white px-6 py-3">
+                      {language === 'ar' ? 'عرض تقديمي مخصص للمملكة' : 'Book a KSA-specific Odoo demo'}
+                    </Button>
+                  </Link>
+                </div>
+
+                <h2 id="certified-partner-meaning" className={`scroll-mt-20 font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'ما معنى "شريك أودو معتمد" حقاً' : 'What "certified Odoo partner" really means'}
                 </h2>
                 <p>
                   {language === 'ar'
-                    ? 'اختيار شريك تطبيق أودو ERP المناسب قرار بالغ الأهمية يمكن أن يؤثر بشكل كبير على نجاح رحلة التحول الرقمي. للشركات في المملكة العربية السعودية التي تتطلع إلى تطبيق أودو، اختيار شريك بالخبرة المناسبة والمعرفة المحلية والقدرات التقنية أمر أساسي.'
-                    : 'Choosing the right Odoo ERP implementation partner is a critical decision that can significantly impact the success of your digital transformation journey. For businesses in Saudi Arabia looking to implement Odoo, selecting a partner with the right expertise, local knowledge, and technical capabilities is essential.'
-                  }
-                </p>
-                <p>
-                  {language === 'ar'
-                    ? 'سيرشدك هذا الدليل عبر العوامل الرئيسية التي يجب مراعاتها عند تقييم واختيار شريك أودو في المملكة العربية السعودية، مما يساعدك على اتخاذ قرار مدروس يتماشى مع احتياجات وأهداف عملك.'
-                    : 'This guide will walk you through the key factors to consider when evaluating and selecting an Odoo partner in Saudi Arabia, helping you make an informed decision that aligns with your business needs and objectives.'
+                    ? 'تحقق دائماً من الحالة في دليل شركاء أودو الرسمي ولاحظ مرتبة الشريك (مثل Silver/Gold) والصناعات والمشاريع الحديثة. اطلب مرجعين يمكن التواصل معهما في المملكة في قطاعك.'
+                    : 'Always verify status in the official Odoo partner directory and note partner grade (e.g., Silver/Gold), industries, and recent projects. Ask for two contactable KSA references in your sector.'
                   }
                 </p>
                 
-                <h2 id="evaluation" className="scroll-mt-20 font-black text-[#000000] mt-8">
-                  {language === 'ar' ? 'تقييم شريك أودو' : 'Odoo Partner Evaluation'}
+                <h2 id="checklist-ksa" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'قائمة مراجعة شركاء أودو في المملكة' : 'Checklist for Odoo partners in KSA'}
                 </h2>
-                <p>
-                  {language === 'ar'
-                    ? 'عند تقييم شركاء أودو المحتملين في المملكة العربية السعودية، من المهم مراعاة عدة عوامل رئيسية لضمان اختيار شريك يمكنه تحقيق تطبيق ناجح. ابحث عن شريك يُظهر:'
-                    : "When evaluating potential Odoo partners in Saudi Arabia, it's important to consider several key factors to ensure you select a partner that can deliver a successful implementation. Look for a partner that demonstrates:"
-                  }
-                </p>
                 
-                {/* Odoo Partner Evaluation image */}
+                {/* Keep existing Odoo Partner Evaluation image with updated alt text */}
                 <div className="my-8 text-center">
                   <img 
                     src="/attached_assets/Odoo Partner Evaluation_1752231174001.png" 
-                    alt={language === 'ar' ? 'تقييم شريك أودو - الخصائص والأوصاف للاختيار المناسب' : 'Odoo Partner Evaluation - Characteristics and Descriptions for Right Selection'}
+                    alt="Odoo partner evaluation checklist for Saudi Arabia (KSA): industry expertise, certification, local presence, customization, support, testimonials, project management, training, and cost transparency."
                     className="mx-auto max-w-full h-auto rounded-lg shadow-sm"
+                    width="800"
+                    height="600"
                   />
                   <p className="text-sm text-gray-500 mt-2">
-                    {language === 'ar' ? 'معايير تقييم شريك أودو - دليل شامل لاختيار الشريك المناسب' : 'Odoo Partner Evaluation Criteria - Comprehensive Guide for Choosing the Right Partner'}
+                    {language === 'ar' ? 'الشكل: شريك أودو في المملكة – قائمة تقييم عملية.' : 'Figure: Odoo partner in KSA – practical evaluation checklist.'}
                   </p>
                 </div>
+
+                {/* Table mirroring the checklist image */}
+                <div className="overflow-x-auto">
+                  <table className="w-full border border-gray-300 rounded-lg overflow-hidden">
+                    <thead className="bg-primary text-white">
+                      <tr>
+                        <th className={`p-3 border-b ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                          {language === 'ar' ? 'المعيار' : 'Criteria'}
+                        </th>
+                        <th className={`p-3 border-b ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                          {language === 'ar' ? 'التفاصيل المطلوبة للمملكة' : 'KSA-Specific Requirements'}
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td className="p-3 border-b bg-gray-50 font-semibold">
+                          {language === 'ar' ? 'خبرة الصناعة' : 'Industry Expertise'}
+                        </td>
+                        <td className="p-3 border-b">
+                          {language === 'ar' ? 'تجربة في قطاعك، مشاريع مماثلة في المملكة' : 'Experience in your sector, similar projects in KSA'}
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3 border-b bg-gray-50 font-semibold">
+                          {language === 'ar' ? 'شريك أودو معتمد' : 'Certified Odoo Partner'}
+                        </td>
+                        <td className="p-3 border-b">
+                          {language === 'ar' ? 'تحقق من الدليل الرسمي، مرتبة Silver/Gold، سنوات الشراكة' : 'Verify in official directory, Silver/Gold grade, years of partnership'}
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3 border-b bg-gray-50 font-semibold">
+                          {language === 'ar' ? 'التواجد المحلي' : 'Local Presence'}
+                        </td>
+                        <td className="p-3 border-b">
+                          {language === 'ar' ? 'مكتب في الرياض/الدمام، دعم منطقة زمنية المملكة، تفهم ثقافي' : 'Office in Riyadh/Dammam, KSA timezone support, cultural understanding'}
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3 border-b bg-gray-50 font-semibold">
+                          {language === 'ar' ? 'قدرات التخصيص' : 'Customization Capabilities'}
+                        </td>
+                        <td className="p-3 border-b">
+                          {language === 'ar' ? 'زاتكا، ضريبة القيمة المضافة، تكامل مع الأنظمة المحلية، التقويم الهجري' : 'ZATCA, VAT compliance, local system integrations, Hijri calendar'}
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3 border-b bg-gray-50 font-semibold">
+                          {language === 'ar' ? 'الدعم والصيانة' : 'Support & Maintenance'}
+                        </td>
+                        <td className="p-3 border-b">
+                          {language === 'ar' ? 'اتفاقيات مستوى الخدمة، نسخ احتياطية، خطة الترقيات، دعم طوارئ' : 'SLAs, backup plans, upgrade roadmap, emergency support'}
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3 border-b bg-gray-50 font-semibold">
+                          {language === 'ar' ? 'شهادات العملاء' : 'Client Testimonials'}
+                        </td>
+                        <td className="p-3 border-b">
+                          {language === 'ar' ? 'مراجع محلية قابلة للتواصل، دراسات حالة من المملكة، تقييمات مؤكدة' : 'Contactable local references, KSA case studies, verified reviews'}
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3 border-b bg-gray-50 font-semibold">
+                          {language === 'ar' ? 'إدارة المشاريع' : 'Project Management'}
+                        </td>
+                        <td className="p-3 border-b">
+                          {language === 'ar' ? 'منهجية واضحة، أدوار ومسؤوليات، معالم محددة، خطط طوارئ' : 'Clear methodology, RACI matrix, defined milestones, contingency plans'}
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3 border-b bg-gray-50 font-semibold">
+                          {language === 'ar' ? 'قدرات التدريب' : 'Training Capabilities'}
+                        </td>
+                        <td className="p-3 border-b">
+                          {language === 'ar' ? 'تدريب عربي/إنجليزي، مواد محلية، برامج مستمرة' : 'Arabic/English training, localized materials, ongoing programs'}
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3 bg-gray-50 font-semibold">
+                          {language === 'ar' ? 'شفافية التكلفة' : 'Cost Transparency'}
+                        </td>
+                        <td className="p-3">
+                          {language === 'ar' ? 'تكلفة شاملة للملكية، بدون رسوم مخفية، خطط دفع مرنة' : 'Total cost of ownership, no hidden fees, flexible payment plans'}
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
                 
-                <h2 id="expertise" className="scroll-mt-20 font-black text-[#000000] mt-8">
-                  {language === 'ar' ? 'خبرة الصناعة' : 'Industry Expertise'}
+                <h2 id="strong-proposal" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'ما يجب أن يتضمنه الاقتراح القوي (وما يجب تجنبه)' : 'What a strong proposal includes (and what to avoid)'}
+                </h2>
+                
+                <div className="grid md:grid-cols-2 gap-6">
+                  <div className="bg-green-50 p-6 rounded-lg border border-green-200">
+                    <h3 className={`font-bold text-green-800 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'يجب أن يتضمن:' : 'Must include:'}
+                    </h3>
+                    <ul className="space-y-2 text-sm">
+                      <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <Check className={`h-4 w-4 text-green-600 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                        <span>{language === 'ar' ? 'النطاق + مؤشرات الأداء الرئيسية' : 'scope + KPIs'}</span>
+                      </li>
+                      <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <Check className={`h-4 w-4 text-green-600 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                        <span>{language === 'ar' ? 'اكتشاف ← تجريبي ← تطبيق ← دعم فائق' : 'discovery → pilot → rollout → hypercare'}</span>
+                      </li>
+                      <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <Check className={`h-4 w-4 text-green-600 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                        <span>{language === 'ar' ? 'نقل البيانات ونصوص اختبار القبول' : 'data migration & UAT scripts'}</span>
+                      </li>
+                      <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <Check className={`h-4 w-4 text-green-600 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                        <span>{language === 'ar' ? 'RACI والموارد البشرية' : 'RACI & manpower'}</span>
+                      </li>
+                      <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <Check className={`h-4 w-4 text-green-600 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                        <span>{language === 'ar' ? 'خارطة طريق الترقية/التحديث' : 'upgrade/patch roadmap'}</span>
+                      </li>
+                    </ul>
+                  </div>
+                  
+                  <div className="bg-red-50 p-6 rounded-lg border border-red-200">
+                    <h3 className={`font-bold text-red-800 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'إشارات تحذيرية:' : 'Red flags:'}
+                    </h3>
+                    <ul className="space-y-2 text-sm">
+                      <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <X className={`h-4 w-4 text-red-600 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                        <span>{language === 'ar' ? '"المرحلة 2" غامضة' : 'vague "phase 2"'}</span>
+                      </li>
+                      <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <X className={`h-4 w-4 text-red-600 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                        <span>{language === 'ar' ? 'لا توجد نصوص اختبار/معايير قبول' : 'no test scripts/acceptance criteria'}</span>
+                      </li>
+                      <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <X className={`h-4 w-4 text-red-600 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                        <span>{language === 'ar' ? 'استشاري واحد فقط للتطبيقات المعقدة' : 'only one consultant for complex rollouts'}</span>
+                      </li>
+                      <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                        <X className={`h-4 w-4 text-red-600 mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                        <span>{language === 'ar' ? 'لا توجد خطة استرداد' : 'no rollback plan'}</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <h2 id="about-us" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'حولنا: شريكك في أودو في المملكة' : 'About us: your Odoo partner in Saudi'}
                 </h2>
                 <p>
                   {language === 'ar'
-                    ? 'أفضل شركاء أودو يجلبون المعرفة والخبرة الخاصة بالصناعة التي يمكن أن تعزز تطبيقك. ابحث عن شركاء لديهم:'
-                    : 'The best Odoo partners bring industry-specific knowledge and experience that can enhance your implementation. Look for partners who have:'
+                    ? 'نحن نقدم تطبيق أودو، والفوترة الإلكترونية لزاتكا، والواجهة العربية، والتكاملات، والترقيات، والدعم المستمر في جميع أنحاء المملكة.'
+                    : 'We deliver Odoo implementation, ZATCA e-invoicing, Arabic UI, integrations, upgrades, and ongoing support across KSA.'
                   }
+                  {' '}
+                  <Link href="/services/odoo-implementation" className="text-primary hover:underline">
+                    {language === 'ar' ? 'مركز خدمات أودو' : 'Odoo Services hub'}
+                  </Link>
+                  {', '}
+                  <Link href="/clients" className="text-primary hover:underline">
+                    {language === 'ar' ? 'عملاؤنا' : 'Clients'}
+                  </Link>
+                  {', '}
+                  <Link href="/locations/riyadh" className="text-primary hover:underline">
+                    {language === 'ar' ? 'الرياض' : 'Riyadh'}
+                  </Link>
+                  {', '}
+                  <Link href="/locations/dammam" className="text-primary hover:underline">
+                    {language === 'ar' ? 'الدمام' : 'Dammam'}
+                  </Link>
+                  {language === 'ar' ? ' الصفحات.' : ' pages.'}
                 </p>
-                <ul className="space-y-3">
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'خبرة سابقة في صناعتك:' : 'Previous experience in your industry:'}
-                      </strong> {language === 'ar'
-                        ? 'الشركاء الذين يفهمون العمليات والتحديات الخاصة بصناعتك يمكنهم تقديم رؤى وحلول أكثر قيمة.'
-                        : "Partners who understand your industry's specific processes and challenges can provide more valuable insights and solutions."
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'دراسات حالة ذات صلة:' : 'Relevant case studies:'}
-                      </strong> {language === 'ar'
-                        ? 'اطلب أمثلة على التطبيقات الناجحة في الشركات المشابهة لك في الحجم والصناعة.'
-                        : 'Ask for examples of successful implementations in businesses similar to yours in size and industry.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'معرفة لوائح الصناعة:' : 'Knowledge of industry regulations:'}
-                      </strong> {language === 'ar'
-                        ? 'مهم بشكل خاص للصناعات ذات متطلبات الامتثال المحددة في المملكة العربية السعودية.'
-                        : 'Especially important for industries with specific compliance requirements in Saudi Arabia.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'وحدات وتخصيصات خاصة بالصناعة:' : 'Industry-specific modules and customizations:'}
-                      </strong> {language === 'ar'
-                        ? 'خبرة في تطوير أو تطبيق حلول متخصصة لصناعتك.'
-                        : 'Experience developing or implementing specialized solutions for your industry.'
-                      }
-                    </div>
-                  </li>
-                </ul>
-                
-                <h2 id="certified" className="scroll-mt-20 font-black text-[#000000] mt-8">
-                  {language === 'ar' ? 'شريك أودو معتمد' : 'Certified Odoo Partner'}
+
+                <h2 id="decision-path" className={`scroll-mt-20 font-black text-[#000000] mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مسار اتخاذ القرار (سريع)' : 'Decision path (fast)'}
                 </h2>
-                <p>
-                  {language === 'ar'
-                    ? 'برنامج اعتماد شركاء أودو يحدد الشركاء ذوي الخبرة والتجربة المثبتة. عند اختيار شريك، اعتبر مستوى اعتمادهم:'
-                    : "Odoo's partner certification program identifies partners with proven expertise and experience. When selecting a partner, consider their certification level:"
-                  }
-                </p>
-                <ul className="space-y-3">
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'الاعتماد الرسمي:' : 'Official certification:'}
-                      </strong> {language === 'ar'
-                        ? 'تأكد من أن شريكك المحتمل شريك أودو معترف به رسمياً (Ready، Silver، Gold، أو Platinum).'
-                        : 'Ensure your potential partner is an officially recognized Odoo partner (Ready, Silver, Gold, or Platinum).'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'مستوى الاعتماد:' : 'Certification level:'}
-                      </strong> {language === 'ar'
-                        ? 'مستويات الاعتماد الأعلى تشير إلى خبرة وتجربة أكبر مع تطبيقات أودو.'
-                        : 'Higher certification levels indicate greater experience and expertise with Odoo implementations.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'مستشارون معتمدون:' : 'Certified consultants:'}
-                      </strong> {language === 'ar'
-                        ? 'تحقق من عدد مستشاري أودو المعتمدين لدى الشريك في فريقهم.'
-                        : 'Check how many certified Odoo consultants the partner has on their team.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'سنوات كشريك أودو:' : 'Years as an Odoo partner:'}
-                      </strong> {language === 'ar'
-                        ? 'الشراكات الأطول تشير إلى الاستقرار والالتزام المستمر بخبرة أودو.'
-                        : 'Longer partnerships indicate stability and continued commitment to Odoo expertise.'
-                      }
-                    </div>
-                  </li>
-                </ul>
-                
-                <h2 id="local" className="scroll-mt-20 font-black text-[#000000] mt-8">
-                  {language === 'ar' ? 'التواجد المحلي وفهم السوق السعودي' : 'Local Presence and Understanding of the Saudi Market'}
+                <div className="space-y-4">
+                  <div className={`flex items-center gap-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <div className="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold text-sm">1</div>
+                    <p>
+                      {language === 'ar' ? 'احجز مكالمة اكتشاف ثنائية اللغة لمدة 30 دقيقة.' : 'Book a 30-minute bilingual discovery call.'}
+                    </p>
+                  </div>
+                  <div className={`flex items-center gap-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <div className="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold text-sm">2</div>
+                    <p>
+                      {language === 'ar' ? 'احصل على نطاق مكتوب مع معالم ثابتة وخطة تجريبية.' : 'Receive a written scope with fixed milestones and pilot plan.'}
+                    </p>
+                  </div>
+                  <div className={`flex items-center gap-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <div className="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold text-sm">3</div>
+                    <p>
+                      {language === 'ar' ? 'تشغيل تجريبي لمدة أسبوعين: تدفقات حرجة + اختبار زاتكا.' : 'Run a 2-week pilot: critical flows + ZATCA test.'}
+                    </p>
+                  </div>
+                  <div className={`flex items-center gap-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <div className="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold text-sm">4</div>
+                    <p>
+                      {language === 'ar' ? 'البدء مع الدعم الفائق وخطة تحسين لمدة 90 يوماً.' : 'Go-live with hypercare and a 90-day optimization plan.'}
+                    </p>
+                  </div>
+                </div>
+
+                <h2 id="faqs" className={`scroll-mt-20 font-black text-[#000000] mt-12 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'الأسئلة الشائعة' : 'FAQs'}
                 </h2>
-                <p>
-                  {language === 'ar'
-                    ? 'للشركات في المملكة العربية السعودية، الشريك الذي لديه تواجد محلي وفهم للسوق السعودي لا يقدر بثمن:'
-                    : 'For businesses in Saudi Arabia, a partner with local presence and understanding of the Saudi market is invaluable:'
-                  }
-                </p>
-                <ul className="space-y-3">
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'مكتب وفريق محلي:' : 'Local office and team:'}
-                      </strong> {language === 'ar'
-                        ? 'شريك له تواجد مادي في المملكة العربية السعودية يمكنه تقديم دعم شخصي أفضل وأوقات استجابة أسرع.'
-                        : 'A partner with physical presence in Saudi Arabia can provide better in-person support and faster response times.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'دعم اللغة العربية:' : 'Arabic language support:'}
-                      </strong> {language === 'ar'
-                        ? 'القدرة على تقديم الخدمات والدعم باللغتين العربية والإنجليزية.'
-                        : 'Ability to provide services and support in both Arabic and English.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'معرفة اللوائح المحلية:' : 'Knowledge of local regulations:'}
-                      </strong> {language === 'ar'
-                        ? 'فهم القوانين السعودية ولوائح الضرائب (بما في ذلك هيئة الزكاة والضريبة والجمارك) وقوانين العمل ومتطلبات تنظيمية أخرى.'
-                        : 'Understanding of Saudi laws, tax regulations (including ZATCA), labor laws, and other regulatory requirements.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'الوعي الثقافي:' : 'Cultural awareness:'}
-                      </strong> {language === 'ar'
-                        ? 'فهم ثقافة الأعمال السعودية والممارسات، مما يمكن أن يسهل التواصل السلس وإدارة المشاريع.'
-                        : 'Understanding of Saudi business culture and practices, which can facilitate smoother communication and project management.'
-                      }
-                    </div>
-                  </li>
-                </ul>
-                
-                <h2 id="customization" className="scroll-mt-20 font-black text-[#000000] mt-8">
-                  {language === 'ar' ? 'قدرات التخصيص' : 'Customization Capabilities'}
-                </h2>
-                <p>
-                  {language === 'ar'
-                    ? 'بينما يوفر أودو وظائف قوية جاهزة للاستخدام، معظم الشركات تتطلب مستوى معين من التخصيص لتلبية احتياجاتها المحددة:'
-                    : 'While Odoo offers robust out-of-the-box functionality, most businesses require some level of customization to meet their specific needs:'
-                  }
-                </p>
-                <ul className="space-y-3">
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'الخبرة التقنية:' : 'Technical expertise:'}
-                      </strong> {language === 'ar'
-                        ? 'تأكد من أن الشريك لديه فريق تقني قوي مع خبرة في تخصيص وتطوير أودو.'
-                        : 'Ensure the partner has a strong technical team with experience in Odoo customization and development.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'تطوير وحدات مخصصة:' : 'Custom module development:'}
-                      </strong> {language === 'ar'
-                        ? 'القدرة على تطوير وحدات مخصصة لمعالجة متطلبات العمل المحددة غير المغطاة بوحدات أودو القياسية.'
-                        : 'Ability to develop custom modules to address specific business requirements not covered by standard Odoo modules.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'خبرة التكامل:' : 'Integration expertise:'}
-                      </strong> {language === 'ar'
-                        ? 'خبرة في دمج أودو مع الأنظمة الأخرى المستخدمة بشكل شائع في المملكة العربية السعودية، مثل الأنظمة المصرفية أو البوابات الحكومية أو التطبيقات الخاصة بالصناعة.'
-                        : 'Experience integrating Odoo with other systems commonly used in Saudi Arabia, such as banking systems, government portals, or industry-specific applications.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'نهج التخصيص:' : 'Customization approach:'}
-                      </strong> {language === 'ar'
-                        ? 'نهج متوازن يلبي احتياجات عملك مع الحفاظ على قابلية الترقية والأداء.'
-                        : 'A balanced approach that meets your business needs while maintaining upgradeability and performance.'
-                      }
-                    </div>
-                  </li>
-                </ul>
-                
-                <h2 id="support" className="scroll-mt-20 font-black text-[#000000] mt-8">
-                  {language === 'ar' ? 'خدمات الدعم والصيانة' : 'Support and Maintenance Services'}
-                </h2>
-                <p>
-                  {language === 'ar'
-                    ? 'تطبيق ERP هو مجرد بداية رحلة أودو. الدعم والصيانة المستمرة أمران بالغا الأهمية للنجاح طويل الأمد:'
-                    : 'ERP implementation is just the beginning of your Odoo journey. Ongoing support and maintenance are crucial for long-term success:'
-                  }
-                </p>
-                <ul className="space-y-3">
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'حزم الدعم:' : 'Support packages:'}
-                      </strong> {language === 'ar'
-                        ? 'راجع حزم دعم الشريك، بما في ذلك أوقات الاستجابة وساعات التغطية وقنوات الدعم.'
-                        : "Review the partner's support packages, including response times, coverage hours, and support channels."
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'فريق دعم محلي:' : 'Local support team:'}
-                      </strong> {language === 'ar'
-                        ? 'الوصول إلى موظفي الدعم المحليين الذين يفهمون سياق عملك ويمكنهم تقديم المساعدة في الوقت المناسب.'
-                        : 'Access to local support staff who understand your business context and can provide timely assistance.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'خدمات الترقية:' : 'Upgrade services:'}
-                      </strong> {language === 'ar'
-                        ? 'النهج والخبرة في إدارة ترقيات أودو إلى إصدارات أحدث.'
-                        : 'Approach and experience with managing Odoo upgrades to newer versions.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'الصيانة الاستباقية:' : 'Proactive maintenance:'}
-                      </strong> {language === 'ar'
-                        ? 'خدمات تتجاوز دعم الإصلاح عند التعطل، مثل تحسين الأداء وتحديثات الأمان وفحوصات صحة النظام.'
-                        : 'Services that go beyond break-fix support, such as performance optimization, security updates, and system health checks.'
-                      }
-                    </div>
-                  </li>
-                </ul>
-                
-                <h2 id="references" className="scroll-mt-20 font-black text-[#000000] mt-8">
-                  {language === 'ar' ? 'المراجع وشهادات العملاء' : 'References and Client Testimonials'}
-                </h2>
-                <p>
-                  {language === 'ar'
-                    ? 'تجارب العملاء السابقة يمكن أن تقدم رؤى قيمة حول قدرات الشريك وأسلوب العمل:'
-                    : "Previous client experiences can provide valuable insights into a partner's capabilities and working style:"
-                  }
-                </p>
-                <ul className="space-y-3">
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'مراجع العملاء:' : 'Client references:'}
-                      </strong> {language === 'ar'
-                        ? 'اطلب مراجع من العملاء في المملكة العربية السعودية، خاصة أولئك في الصناعات المشابهة لك.'
-                        : 'Ask for references from clients in Saudi Arabia, particularly those in industries similar to yours.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'دراسات الحالة:' : 'Case studies:'}
-                      </strong> {language === 'ar'
-                        ? 'دراسات حالة مفصلة تُظهر نهج الشريك والنتائج المحققة.'
-                        : "Detailed case studies that demonstrate the partner's approach and results achieved."
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'الشهادات:' : 'Testimonials:'}
-                      </strong> {language === 'ar'
-                        ? 'مراجعات وشهادات من العملاء الحاليين أو السابقين.'
-                        : 'Reviews and testimonials from current or former clients.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'زيارات الموقع:' : 'Site visits:'}
-                      </strong> {language === 'ar'
-                        ? 'فرص لزيارة أو التحدث مع العملاء الحاليين لفهم تجربتهم بشكل مباشر.'
-                        : 'Opportunities to visit or speak with current clients to understand their experience firsthand.'
-                      }
-                    </div>
-                  </li>
-                </ul>
-                
-                <h2 id="management" className="scroll-mt-20 font-black text-[#000000] mt-8">
-                  {language === 'ar' ? 'نهج إدارة المشاريع' : 'Project Management Approach'}
-                </h2>
-                <p>
-                  {language === 'ar'
-                    ? 'إدارة المشاريع الفعالة عامل رئيسي في تطبيقات أودو الناجحة:'
-                    : 'Effective project management is a key factor in successful Odoo implementations:'
-                  }
-                </p>
-                <ul className="space-y-3">
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'المنهجية:' : 'Methodology:'}
-                      </strong> {language === 'ar'
-                        ? 'منهجية تطبيق منظمة تتضمن مراحل واضحة ومعالم ومخرجات.'
-                        : 'A structured implementation methodology that includes clear phases, milestones, and deliverables.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'حوكمة المشروع:' : 'Project governance:'}
-                      </strong> {language === 'ar'
-                        ? 'إطار واضح لاتخاذ القرارات وحل المشكلات وإدارة التغيير.'
-                        : 'Clear framework for decision-making, issue resolution, and change management.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'خطة التواصل:' : 'Communication plan:'}
-                      </strong> {language === 'ar'
-                        ? 'اجتماعات تحديث منتظمة وتقارير تقدم وقنوات للتواصل المستمر.'
-                        : 'Regular update meetings, progress reports, and channels for ongoing communication.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'إدارة المخاطر:' : 'Risk management:'}
-                      </strong> {language === 'ar'
-                        ? 'تحديد وتخفيف استباقي للمخاطر المحتملة للتطبيق.'
-                        : 'Proactive identification and mitigation of potential implementation risks.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'تخصيص الموارد:' : 'Resource allocation:'}
-                      </strong> {language === 'ar'
-                        ? 'فرق مشاريع مخصصة بأدوار ومسؤوليات محددة بوضوح.'
-                        : 'Dedicated project teams with clearly defined roles and responsibilities.'
-                      }
-                    </div>
-                  </li>
-                </ul>
-                
-                <h2 id="training" className="scroll-mt-20 font-black text-[#000000] mt-8">
-                  {language === 'ar' ? 'قدرات التدريب' : 'Training Capabilities'}
-                </h2>
-                <p>
-                  {language === 'ar'
-                    ? 'التدريب الشامل أساسي لتبني المستخدمين وتحقيق أقصى قيمة من تطبيق أودو:'
-                    : 'Comprehensive training is essential for user adoption and maximizing the value of your Odoo implementation:'
-                  }
-                </p>
-                <ul className="space-y-3">
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'نهج التدريب:' : 'Training approach:'}
-                      </strong> {language === 'ar'
-                        ? 'برامج تدريب منظمة مصممة لأدوار المستخدمين المختلفة ومستويات المهارة.'
-                        : 'Structured training programs tailored to different user roles and skill levels.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'مواد التدريب:' : 'Training materials:'}
-                      </strong> {language === 'ar'
-                        ? 'توفر مواد التدريب باللغتين الإنجليزية والعربية، بما في ذلك أدلة المستخدم والدروس المرئية وأدلة المرجع السريع.'
-                        : 'Availability of training materials in both English and Arabic, including user manuals, video tutorials, and quick reference guides.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'نقل المعرفة:' : 'Knowledge transfer:'}
-                      </strong> {language === 'ar'
-                        ? 'استراتيجية لنقل المعرفة إلى فريقك الداخلي للاكتفاء الذاتي طويل الأمد.'
-                        : 'Strategy for transferring knowledge to your internal team for long-term self-sufficiency.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'التعليم المستمر:' : 'Ongoing education:'}
-                      </strong> {language === 'ar'
-                        ? 'خيارات للتعلم المستمر والتدريب المتقدم مع نمو خبرة فريقك.'
-                        : "Options for continued learning and advanced training as your team's expertise grows."
-                      }
-                    </div>
-                  </li>
-                </ul>
-                
-                <h2 id="cost" className="scroll-mt-20 font-black text-[#000000] mt-8">
-                  {language === 'ar' ? 'شفافية التكلفة' : 'Cost Transparency'}
-                </h2>
-                <p>
-                  {language === 'ar'
-                    ? 'فهم التكلفة الكاملة لتطبيق أودو والعمليات المستمرة أمر بالغ الأهمية للميزانية وتقييم القيمة:'
-                    : 'Understanding the full cost of your Odoo implementation and ongoing operations is crucial for budgeting and evaluating value:'
-                  }
-                </p>
-                <ul className="space-y-3">
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'التسعير المفصل:' : 'Detailed pricing:'}
-                      </strong> {language === 'ar'
-                        ? 'تفكيك واضح لتكاليف التطبيق، بما في ذلك الترخيص والتخصيص والتدريب والدعم.'
-                        : 'Clear breakdown of implementation costs, including licensing, customization, training, and support.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'هيكل الدفع:' : 'Payment structure:'}
-                      </strong> {language === 'ar'
-                        ? 'شروط الدفع والمعالم التي تتماشى مع مخرجات المشروع.'
-                        : 'Payment terms and milestones that align with project deliverables.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'التكاليف المخفية:' : 'Hidden costs:'}
-                      </strong> {language === 'ar'
-                        ? 'شفافية حول التكاليف الإضافية المحتملة أو العوامل التي قد تؤثر على إجمالي الاستثمار.'
-                        : 'Transparency about potential additional costs or factors that might affect the total investment.'
-                      }
-                    </div>
-                  </li>
-                  <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <Check className={`h-5 w-5 text-primary mt-1 flex-shrink-0 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                    <div>
-                      <strong className="text-black">
-                        {language === 'ar' ? 'التكاليف طويلة الأمد:' : 'Long-term costs:'}
-                      </strong> {language === 'ar'
-                        ? 'فهم واضح للتكاليف المستمرة للدعم والصيانة والتحسينات المستقبلية.'
-                        : 'Clear understanding of ongoing costs for support, maintenance, and future enhancements.'
-                      }
-                    </div>
-                  </li>
-                </ul>
-                
-                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">
-                  {language === 'ar' ? 'خاتمة' : 'Conclusion'}
-                </h2>
-                <p>
-                  {language === 'ar'
-                    ? 'اختيار شريك أودو المناسب في المملكة العربية السعودية قرار بالغ الأهمية سيؤثر بشكل كبير على نجاح تطبيق ERP ورحلة التحول الرقمي لعملك. من خلال التقييم الشامل للشركاء المحتملين عبر العوامل الموضحة في هذا الدليل، يمكنك اتخاذ خيار مدروس يتماشى مع احتياجات وأهداف عملك.'
-                    : "Selecting the right Odoo partner in Saudi Arabia is a crucial decision that will significantly impact the success of your ERP implementation and your business's digital transformation journey. By thoroughly evaluating potential partners across the factors outlined in this guide, you can make an informed choice that aligns with your business needs and objectives."
-                  }
-                </p>
-                <p>
-                  {language === 'ar'
-                    ? 'تذكر أن أفضل شريك قد لا يكون دائماً الذي لديه أقل سعر أو أسرع جدول زمني للتطبيق. ركز على العثور على شريك يُظهر فهماً عميقاً لاحتياجات عملك، ولديه خبرة مثبتة مع أودو، ويقدم دعماً محلياً قوياً، ويُظهر التزاماً بنجاحك طويل الأمد.'
-                    : 'Remember that the best partner may not always be the one with the lowest price or the fastest implementation timeline. Focus on finding a partner who demonstrates a deep understanding of your business needs, has proven experience with Odoo, offers strong local support, and shows a commitment to your long-term success.'
-                  }
-                </p>
-                <p>
-                  {language === 'ar'
-                    ? 'كشريك أودو الفضي المعتمد في المملكة العربية السعودية، أنظمة الإدارة الدقيقة تجلب خبرة واسعة في تطبيقات أودو عبر صناعات مختلفة. فريقنا من المستشارين المعتمدين يفهم التحديات والمتطلبات الفريدة للشركات في المملكة العربية السعودية وملتزم بتقديم حلول أودو ناجحة تدفع قيمة الأعمال.'
-                    : 'As a certified Odoo Silver Partner in Saudi Arabia, Accurate Management Systems brings extensive experience in Odoo implementations across various industries. Our team of certified consultants understands the unique challenges and requirements of businesses in Saudi Arabia and is committed to delivering successful Odoo solutions that drive business value.'
-                  }
-                </p>
-                
+
+                <div className="space-y-6">
+                  <Card className="shadow-md">
+                    <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? 'هل هناك قائمة رسمية بشركاء أودو في المملكة؟' : 'Is there an official list of Odoo partners in KSA?'}
+                      </h3>
+                      <p className="text-gray-600">
+                        {language === 'ar' 
+                          ? 'نعم—استخدم الدليل الرسمي؛ تحقق من المرتبة والصناعات وعدد المشاريع.'
+                          : 'Yes—use the official directory; check grade, industries, and project count.'
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+
+                  <Card className="shadow-md">
+                    <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? 'كيف أتحقق من شريك أودو في المملكة العربية السعودية؟' : 'How do I verify an Odoo partner in Saudi Arabia?'}
+                      </h3>
+                      <p className="text-gray-600">
+                        {language === 'ar'
+                          ? 'ابحث عن الشركة، وأكد المرتبة، واطلب مراجع محلية يمكن التواصل معها.'
+                          : 'Look up the company, confirm grade, and request contactable KSA references.'
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+
+                  <Card className="shadow-md">
+                    <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? 'هل يتعامل شركاء أودو في المملكة مع الفوترة الإلكترونية ZATCA وضريبة القيمة المضافة؟' : 'Do Odoo partners in KSA handle ZATCA e-invoicing and VAT?'}
+                      </h3>
+                      <p className="text-gray-600">
+                        {language === 'ar'
+                          ? 'الشركاء المؤهلون يجب أن يظهروا تطبيقات حية في المملكة وعرضاً تقديمياً لتدفق الفواتير.'
+                          : 'Qualified partners should show live KSA rollouts and a demo of invoice flows.'
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+
+                  <Card className="shadow-md">
+                    <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? 'ما هي المدن التي تخدمونها؟' : 'Which cities do you serve?'}
+                      </h3>
+                      <p className="text-gray-600">
+                        {language === 'ar'
+                          ? 'الرياض، الدمام، وعن بعد في جميع أنحاء المملكة.'
+                          : 'Riyadh, Dammam, and remote across the Kingdom.'
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+
+                  <Card className="shadow-md">
+                    <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? 'أين يمكنني رؤية أمثلة العملاء؟' : 'Where can I see client examples?'}
+                      </h3>
+                      <p className="text-gray-600">
+                        {language === 'ar'
+                          ? 'راجع صفحة عملائنا للحصول على شعارات الصناعة ولمحات موجزة عن الحالات.'
+                          : 'See our Clients page for industry logos and brief case snapshots.'
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+                </div>
+
                 <div className="bg-gray-50 p-6 rounded-lg mt-10">
                   <h3 className={`font-black text-lg text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                     {language === 'ar' ? 'مستعد لبدء رحلة تطبيق أودو؟' : 'Ready to Start Your Odoo Implementation Journey?'}
@@ -935,7 +737,7 @@ export default function OdooPartnerBlogPost() {
                   <div className={`flex flex-wrap gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <Link href="/contact">
                       <Button className="rounded-full">
-                        {language === 'ar' ? 'تواصل معنا' : 'Contact Us'}
+                        {language === 'ar' ? 'احصل على عرض تقديمي مصمم للمملكة' : 'Get a tailored KSA demo'}
                       </Button>
                     </Link>
                     <Link href="/services/odoo-implementation">

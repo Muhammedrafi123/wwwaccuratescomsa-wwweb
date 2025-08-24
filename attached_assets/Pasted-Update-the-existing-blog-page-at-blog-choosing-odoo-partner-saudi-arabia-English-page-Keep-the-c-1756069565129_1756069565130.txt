@@ -1,0 +1,144 @@
+Update the existing blog page at
+/blog/choosing-odoo-partner-saudi-arabia (English page). Keep the current layout, styling, and components. Only revise copy/SEO and insert small HTML blocks where noted. Do not change the URL or sitewide templates.
+
+Keywords to target (primary → variations)
+
+Primary: Odoo partner in Saudi Arabia
+
+Variations: odoo partners KSA, odoo partner in Saudi, odoo partner in KSA
+Use naturally: 1× in H1, 1–2× in first 120 words, 3–4× across body/H2s, 1× in image alt, 1× in meta description.
+
+1) Head <title> and meta
+
+Title: Odoo Partner in Saudi Arabia (KSA) – How to Choose in 2025
+
+Meta description (≤160):
+Compare Odoo partners in KSA and learn how to choose the right Odoo partner in Saudi Arabia—ZATCA, Arabic UI, local references, pricing, and SLAs. Book a bilingual demo.
+
+Keep canonical pointing to the current URL.
+
+Add/keep OG & Twitter tags using the checklist image already on the page:
+
+og:image → the same checklist image URL on this page
+
+og:image:alt → Odoo partner evaluation checklist for Saudi Arabia (KSA)
+
+2) H1 + opening (replace existing hero copy, keep design)
+
+H1: Odoo Partner in Saudi Arabia (KSA): How to Choose the Right One in 2025
+
+Place this TL;DR note directly under the intro paragraph (use your site’s callout component or a simple <div>):
+
+TL;DR: Verify official Odoo partner status, demand KSA references, check SLAs & upgrade cadence, confirm Arabic training, and compare total cost of ownership—not just day-1 fees.
+
+3) Sections to update (use these exact H2s/H3s and copy)
+
+H2: What “certified Odoo partner” really means
+Always verify status in the official Odoo partner directory and note partner grade (e.g., Silver/Gold), industries, and recent projects. Ask for two contactable KSA references in your sector. (Link “partner directory” to your verification page or external directory.)
+
+H2: Checklist for Odoo partners in KSA
+
+Keep your existing Odoo Partner Evaluation image.
+
+Set its alt to:
+Odoo partner evaluation checklist for Saudi Arabia (KSA): industry expertise, certification, local presence, customization, support, testimonials, project management, training, and cost transparency.
+
+If possible, add a short caption under the image:
+Figure: Odoo partner in KSA – practical evaluation checklist.
+
+Immediately below the image, add an HTML table mirroring the same 9 rows (Industry Expertise, Certified Odoo Partner, Local Presence, Customization Capabilities, Support & Maintenance, Client Testimonials, Project Management, Training Capabilities, Cost Transparency). Keep descriptions concise and KSA-specific (Arabic/English training, ZATCA, Riyadh/Dammam presence).
+
+H2: What a strong proposal includes (and what to avoid)
+
+Must include: scope + KPIs; discovery → pilot → rollout → hypercare; data migration & UAT scripts; RACI & manpower; upgrade/patch roadmap.
+
+Red flags: vague “phase 2”; no test scripts/acceptance criteria; only one consultant for complex rollouts; no rollback plan.
+
+H2: About us: your Odoo partner in Saudi
+We deliver Odoo implementation, ZATCA e-invoicing, Arabic UI, integrations, upgrades, and ongoing support across KSA. Link inline to: Odoo Services hub, Clients, Riyadh, Dammam pages.
+
+H2: Decision path (fast)
+
+Book a 30-minute bilingual discovery call.
+
+Receive a written scope with fixed milestones and pilot plan.
+
+Run a 2-week pilot: critical flows + ZATCA test.
+
+Go-live with hypercare and a 90-day optimization plan.
+
+H2: FAQs (add as H3 + short answers)
+
+Is there an official list of Odoo partners in KSA? Yes—use the official directory; check grade, industries, and project count.
+
+How do I verify an Odoo partner in Saudi Arabia? Look up the company, confirm grade, and request contactable KSA references.
+
+Do Odoo partners in KSA handle ZATCA e-invoicing and VAT? Qualified partners should show live KSA rollouts and a demo of invoice flows.
+
+Which cities do you serve? Riyadh, Dammam, and remote across the Kingdom.
+
+Where can I see client examples? See our Clients page for industry logos and brief case snapshots.
+
+4) CTAs (reuse components; no redesign)
+
+Add a sticky button near the top/right: Book a KSA-specific Odoo demo → link to Odoo Services hub.
+
+Repeat a standard CTA near the end: Get a tailored KSA demo →.
+
+5) Structured data (inject into the page head)
+
+Add/merge JSON-LD (do not duplicate if already present):
+
+Article JSON-LD
+
+@type: Article and TechArticle
+
+headline: same as Title
+
+datePublished and dateModified: today’s date
+
+mainEntityOfPage: this page URL
+
+FAQPage JSON-LD
+
+5 Q&As exactly matching the FAQ section above.
+
+ImageObject JSON-LD (for the checklist image)
+
+name: Odoo partner evaluation checklist – Saudi Arabia (KSA)
+
+caption: Figure: Odoo partner in KSA – practical evaluation checklist.
+
+contentUrl: URL of the same checklist image used on the page
+
+representativeOfPage: true
+
+6) Image & performance tweaks (on this page only)
+
+Keep the existing checklist image. Provide explicit width/height.
+
+If the image is above the fold, do not lazy-load; else loading="lazy".
+
+If possible, serve as WebP/AVIF; keep the original as fallback.
+
+Add srcset for responsive sizes (e.g., 768w, 1024w, full).
+
+7) Internal links (insert or confirm)
+
+Link to: Odoo Services hub, Clients, Riyadh, Dammam, and your Odoo partner directory profile (if public).
+
+Ensure rel="noopener" on external links and keep all internal links crawlable.
+
+8) Acceptance criteria
+
+Page renders unchanged visually except for updated copy, CTAs, table, FAQs, and metadata.
+
+Lighthouse: no CLS regressions; image properly sized; meta tags present.
+
+Rich Results test passes for Article and FAQ.
+
+Keywords appear naturally and are not over-stuffed.
+
+“Updated: August 2025” line appears near the top intro.
+
+End of prompt.
