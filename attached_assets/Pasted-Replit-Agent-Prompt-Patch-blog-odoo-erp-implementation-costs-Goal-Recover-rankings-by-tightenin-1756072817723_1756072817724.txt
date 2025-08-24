@@ -1,0 +1,171 @@
+Replit Agent Prompt — Patch /blog/odoo-erp-implementation-costs
+
+Goal: Recover rankings by tightening intent signals around costs + KSA. Keep layout, calculator, and existing sections. Only update copy/metadata, schema, and language/canonical wiring.
+
+0) Locate the file
+
+Open the React/TSX (or MDX/HTML) source that renders the route /blog/odoo-erp-implementation-costs.
+
+Confirm the code that defines:
+
+<title> around lines 301–302
+
+Meta description around lines 331–333
+
+Article JSON-LD around 365–401
+
+FAQ JSON-LD around 405–451
+
+H1 around 585–589
+
+Intro paragraph (first ~150 words) around 712–726
+
+Create a backup copy before edits.
+
+1) Update TITLE (keep <= 60 chars)
+
+Find (approx lines 301–302):
+
+Odoo Implementation Cost 2025 – Detailed Breakdown & Calculator (Saudi Arabia)
+
+
+Replace with:
+
+Odoo ERP Implementation Costs (2025) – Pricing in KSA
+
+
+(Adds “ERP” + “KSA” and keeps “Costs / Pricing” intent tight.)
+
+2) Update META DESCRIPTION (<= 160 chars each)
+
+English (lines 331–333) – Replace with:
+
+Odoo ERP implementation costs in Saudi Arabia (KSA) for 2025: SAR 42,000–123,000 for small teams. Full pricing/TCO guide, ZATCA, Arabic training, and cost calculator.
+
+
+Arabic – Replace with:
+
+تكاليف تنفيذ أودو ERP في السعودية (KSA) لعام 2025: من 42,000 إلى 123,000 ريال للشركات الصغيرة. دليل التسعير وتكاليف التملك وزكاتا والتدريب العربي مع حاسبة تكلفة.
+
+3) H1 (lines 585–589)
+
+Find:
+
+Odoo Implementation Cost Breakdown (2025 Guide)
+
+
+Replace with:
+
+Odoo ERP Implementation Costs: 2025 Guide for Saudi Arabia (KSA)
+
+
+Arabic replace analogously:
+
+تكاليف تنفيذ أودو ERP: دليل 2025 للمملكة العربية السعودية (KSA)
+
+4) Rewrite the FIRST 150 WORDS (lines 712–726)
+
+Replace the whole block with:
+
+Odoo ERP implementation costs in Saudi Arabia (KSA) typically range from SAR 42,000–123,000 for small teams and SAR 123,000–387,000 for mid-market projects. This 2025 pricing guide focuses on KSA-specific total cost of ownership (TCO): licenses (if Enterprise), hosting (Odoo Online, Odoo.sh, or self-host), implementation services, data migration, ZATCA e-invoicing setup, Arabic/RTL user training, and 90-day hypercare. Use the cost calculator below to model your scenario and see how user counts, modules, and integrations impact your budget. We keep numbers transparent and version-safe so you can compare options fairly and plan a realistic go-live.
+
+
+(Keeps your SAR bands, adds “ERP”, “KSA”, “ZATCA”, “Arabic training”, “calculator” early.)
+
+5) Image ALT & LCP hygiene (if present near top)
+
+Ensure any above-the-fold hero image has explicit width/height and no loading="lazy".
+
+If the page shows your price table graphic or checklist image, set alt to include “Odoo ERP implementation costs in KSA” once.
+
+6) FAQ CONTENT (on-page H3s) — tighten to KSA + cost
+
+Ensure these exact questions exist in the FAQ section (keep Arabic twins):
+
+How much does Odoo ERP implementation cost in KSA?
+
+What drives Odoo ERP costs (users, modules, hosting, integrations)?
+
+Odoo Online vs Odoo.sh vs self-host — cost differences in Saudi Arabia?
+
+Hidden costs in KSA: data migration, ZATCA e-invoicing, training, hypercare?
+
+How long does an Odoo implementation take in Saudi Arabia?
+
+Keep answers concise (≤ 50–60 words each) and mention “KSA” once.
+
+7) JSON-LD — align to content (Article + FAQ)
+
+Article JSON-LD (lines 365–401):
+
+headline → "Odoo ERP Implementation Costs (2025) – Pricing in KSA"
+
+description → mirror the English meta description above (<= 160).
+
+dateModified → today’s date (Asia/Kolkata), e.g., 2025-08-25.
+
+Keep author/publisher as is.
+
+FAQ JSON-LD (lines 405–451):
+
+Replace Q&A list to exactly match the 5 questions in step 6 (and Arabic equivalents if you output bilingual).
+
+Keep only one FAQPage block (avoid duplicates).
+
+HowTo JSON-LD (lines 455–493):
+
+Keep as is (valid and useful).
+
+8) Canonical & Hreflang de-duplication
+
+Goal: one canonical English URL, one canonical Arabic URL; no ?lang=ar indexed.
+
+Canonical on this page should be self-referential:
+https://accurates.com.sa/blog/odoo-erp-implementation-costs
+
+Hreflang:
+
+en-sa → this URL
+
+ar-sa → /ar/blog/odoo-erp-implementation-costs (path-based)
+
+x-default → English or a selector page
+
+Action: Add rel="canonical" on the ?lang=ar variant pointing to the Arabic path (or set noindex, follow on ?lang=ar). Remove ?lang=ar from sitemaps.
+
+Keep the legacy /blog/odoo-implementation-costs as 301 to the main canonical.
+
+9) Internal link anchors (to this page)
+
+Keep your 7 internal links, but adjust anchor text on at least 2–3 pages to include geo + cost intent. Examples to use once each:
+
+“Odoo ERP implementation costs in KSA”
+
+“Odoo implementation pricing in Saudi Arabia”
+
+(Small anchor text tweaks help re-focus term associations without adding new links.)
+
+10) Optional title A/B (choose one if CTR drops)
+
+Variant A: Odoo Implementation Cost in Saudi Arabia (2025) – Pricing & Calculator (KSA)
+
+Variant B: Odoo ERP Pricing in KSA (2025): Implementation Costs & TCO Guide
+(Keep only one live. If you test, do it once every ~2–3 weeks.)
+
+11) Update “Updated:” stamp near the top
+
+Add or refresh a muted line under the hero: Updated: August 2025.
+
+12) Acceptance criteria
+
+Page renders identically except for title/meta/H1/intro, tightened FAQs, schema updates, and hreflang/canonical fixes.
+
+Rich Results validate for Article + FAQ.
+
+No CLS regressions; LCP image sized.
+
+“KSA” present in title, H1, meta, intro, and one FAQ answer.
+
+?lang=ar no longer indexable/canonical.
+
+End of prompt.

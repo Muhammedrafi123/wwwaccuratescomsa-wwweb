@@ -1553,7 +1553,7 @@ export default function OdooVsErpnextBlogPost() {
                     <CardContent className="p-6">
                       <h4 className="font-black text-lg text-[#000000] mb-2">
                         <Link href="/blog/odoo-erp-implementation-costs" className="hover:text-primary">
-                          Comprehensive Breakdown of Odoo ERP Implementation Costs
+                          Odoo ERP Implementation Costs in KSA
                         </Link>
                       </h4>
                       <p className="text-gray-600 text-sm mb-3 line-clamp-2">
@@ -1562,7 +1562,7 @@ export default function OdooVsErpnextBlogPost() {
                       <div className="flex items-center justify-between">
                         <span className="text-xs text-gray-500">January 15, 2024</span>
                         <Link href="/blog/odoo-erp-implementation-costs" className="text-primary text-sm font-semibold flex items-center hover:underline">
-                          Read More <ArrowRight className="ml-1 h-3 w-3" />
+                          View Pricing Guide <ArrowRight className="ml-1 h-3 w-3" />
                         </Link>
                       </div>
                     </CardContent>

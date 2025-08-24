@@ -994,7 +994,7 @@ export default function ImplementationStepsBlogPost() {
                         ? 'مقارنة بحلول ERP المؤسسية الأخرى، أودو يقدم قيمة ممتازة مع تكاليف تطبيق وصيانة أقل. إصدار المجتمع يوفر الوظائف الأساسية مجاناً.'
                         : (
                           <>
-                            Compared to other enterprise ERP solutions, Odoo offers excellent value with lower <Link href="/blog/odoo-erp-implementation-costs" className="text-primary hover:underline">implementation and maintenance costs</Link>. The community edition provides core functionality for free.
+                            Compared to other enterprise ERP solutions, Odoo offers excellent value with lower <Link href="/blog/odoo-erp-implementation-costs" className="text-primary hover:underline">Odoo ERP implementation costs in KSA</Link>. The community edition provides core functionality for free.
                           </>
                         )
                       }

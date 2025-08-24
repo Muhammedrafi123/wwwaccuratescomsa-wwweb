@@ -298,8 +298,8 @@ export default function ImplementationCostsBlogPost() {
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = language === 'ar' 
-    ? "تكلفة تطبيق أودو 2025 - تفصيل مفصل وحاسبة (المملكة العربية السعودية)"
-    : "Odoo Implementation Cost 2025 – Detailed Breakdown & Calculator (Saudi Arabia)";
+    ? "تكاليف تنفيذ أودو ERP (2025) - التسعير في KSA"
+    : "Odoo ERP Implementation Costs (2025) – Pricing in KSA";
   
   const handleCopyLink = () => {
     navigator.clipboard.writeText(currentUrl).then(() => {
@@ -329,8 +329,8 @@ export default function ImplementationCostsBlogPost() {
       <SEO
         title={blogTitle}
         description={language === 'ar'
-          ? "تكلفة تطبيق أودو 2025 تتراوح من 42,000-123,000 ريال للشركات الصغيرة. دليل شامل لتكاليف الترخيص والتخصيص والتدريب ونفقات الدعم المستمر للشركات في المملكة العربية السعودية مع حاسبة التكلفة."
-          : "Odoo implementation costs 2025 range from SAR 42,000-123,000 for small businesses. Complete guide to licensing, customization, training, and ongoing support expenses for businesses in Saudi Arabia with cost calculator."
+          ? "تكاليف تنفيذ أودو ERP في السعودية (KSA) لعام 2025: من 42,000 إلى 123,000 ريال للشركات الصغيرة. دليل التسعير وتكاليف التملك وزكاتا والتدريب العربي مع حاسبة تكلفة."
+          : "Odoo ERP implementation costs in Saudi Arabia (KSA) for 2025: SAR 42,000–123,000 for small teams. Full pricing/TCO guide, ZATCA, Arabic training, and cost calculator."
         }
         keywords={language === 'ar'
           ? [
@@ -366,10 +366,10 @@ export default function ImplementationCostsBlogPost() {
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Article",
-          "headline": language === 'ar' ? "تفصيل تكلفة تطبيق أودو (دليل 2025)" : "Odoo Implementation Cost Breakdown (2025 Guide)",
+          "headline": language === 'ar' ? "تكاليف تنفيذ أودو ERP: دليل 2025 للمملكة العربية السعودية (KSA)" : "Odoo ERP Implementation Costs (2025) – Pricing in KSA",
           "description": language === 'ar' 
-            ? "دليل شامل لتكاليف تطبيق أودو في المملكة العربية السعودية مع تفصيل مفصل لجميع عوامل التكلفة"
-            : "Complete guide to Odoo implementation costs in Saudi Arabia with detailed breakdown of all cost factors",
+            ? "تكاليف تنفيذ أودو ERP في السعودية (KSA) لعام 2025: من 42,000 إلى 123,000 ريال للشركات الصغيرة. دليل التسعير وتكاليف التملك وزكاتا والتدريب العربي مع حاسبة تكلفة."
+            : "Odoo ERP implementation costs in Saudi Arabia (KSA) for 2025: SAR 42,000–123,000 for small teams. Full pricing/TCO guide, ZATCA, Arabic training, and cost calculator.",
           "author": {
             "@type": "Person",
             "name": "محمد روشان",
@@ -389,7 +389,7 @@ export default function ImplementationCostsBlogPost() {
             }
           },
           "datePublished": "2025-01-29",
-          "dateModified": "2025-01-29",
+          "dateModified": "2025-08-25",
           "image": {
             "@type": "ImageObject", 
             "url": "https://accurates.com.sa/attached_assets/Comprehensive Breakdown of Odoo ERP Implementation Costs (1)_1751450850894.png"
@@ -409,42 +409,52 @@ export default function ImplementationCostsBlogPost() {
           "mainEntity": [
             {
               "@type": "Question",
-              "name": language === 'ar' ? "كم تكلف أودو لكل مستخدم؟" : "How much does Odoo cost per user?",
+              "name": language === 'ar' ? "كم تكلف تنفيذ أودو ERP في KSA؟" : "How much does Odoo ERP implementation cost in KSA?",
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": language === 'ar' 
-                  ? "تراخيص أودو المؤسسي تكلف عادة 45-75 ريال سعودي لكل مستخدم شهرياً (تُفوتر سنوياً)، اعتماداً على عدد المستخدمين والتطبيقات المطلوبة."
-                  : "Odoo Enterprise licenses typically cost SAR 45-75 per user per month (billed annually), depending on the number of users and required applications."
+                  ? "تاليف تنفيذ أودو ERP في السعودية تتراوح من 42,000-123,000 ريال للفرق الصغيرة و123,000-387,000 ريال للشركات المتوسطة، بما يشمل التراخيص والتنفيذ وزكاتا والتدريب العربي."
+                  : "Odoo ERP implementation costs in KSA range from SAR 42,000-123,000 for small teams and SAR 123,000-387,000 for mid-market, including licenses, implementation, ZATCA, and Arabic training."
               }
             },
             {
               "@type": "Question", 
-              "name": language === 'ar' ? "ما الذي يؤثر على تسعير تخطيط موارد المؤسسات؟" : "What drives ERP pricing?",
+              "name": language === 'ar' ? "ما الذي يؤثر على تكاليف أودو ERP (المستخدمين، الوحدات، الاستضافة، التكامل)؟" : "What drives Odoo ERP costs (users, modules, hosting, integrations)?",
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": language === 'ar'
-                  ? "تسعير تخطيط موارد المؤسسات يتأثر بحجم الأعمال وتعقيدها، وخيارات النشر، ومتطلبات التخصيص، ونهج التطبيق، واحتياجات التدريب، والدعم المستمر."
-                  : "ERP pricing is driven by business size and complexity, deployment options, customization requirements, implementation approach, training needs, and ongoing support."
+                  ? "تأثر تكاليف أودو ERP بعدد المستخدمين، والوحدات المطلوبة، وخيار الاستضافة (Online/ذاتي)، والتكامل مع الأنظمة الموجودة، ومستوى التخصيص في KSA."
+                  : "Odoo ERP costs in KSA are driven by user count, required modules, hosting choice (Online/self-host), existing system integrations, and customization level."
               }
             },
             {
               "@type": "Question",
-              "name": language === 'ar' ? "كم تكلفة تطبيق أودو للشركات الصغيرة؟" : "What is the cost of Odoo implementation for small businesses?",
+              "name": language === 'ar' ? "Odoo Online مقابل Odoo.sh مقابل الاستضافة الذاتية - اختلافات التكلفة في المملكة العربية السعودية؟" : "Odoo Online vs Odoo.sh vs self-host — cost differences in Saudi Arabia?",
               "acceptedAnswer": {
                 "@type": "Answer", 
                 "text": language === 'ar'
-                  ? "تكلفة تطبيق أودو للشركات الصغيرة (5-50 موظف) تتراوح من 42,000 إلى 123,000 ريال سعودي في السنة الأولى، شاملة الترخيص والتطبيق والتدريب."
-                  : "Odoo implementation costs for small businesses (5-50 employees) range from SAR 42,000 to 123,000 in the first year, including licensing, implementation, and training."
+                  ? "Odoo Online: 45-75 ريال/مستخدم/شهر، Odoo.sh: 60-90 ريال/مستخدم/شهر مع مرونة أكبر، الاستضافة الذاتية: ترخيص + خادم + صيانة في KSA."
+                  : "Odoo Online: SAR 45-75/user/month, Odoo.sh: SAR 60-90/user/month with more flexibility, self-host: licenses + server + maintenance costs in KSA."
               }
             },
             {
               "@type": "Question",
-              "name": language === 'ar' ? "ما هو عائد الاستثمار لتطبيق أودو؟" : "What is the ROI of Odoo implementation?",
+              "name": language === 'ar' ? "التكاليف الخفية في KSA: نقل البيانات، زكاتا الفوترة الإلكترونية، التدريب، الرعاية الفائقة؟" : "Hidden costs in KSA: data migration, ZATCA e-invoicing, training, hypercare?",
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": language === 'ar'
-                  ? "الشركات تحقق عادة تحسن 15-30% في الكفاءة التشغيلية، وتقليل 20-35% في تكاليف تقنية المعلومات، وتحسين 10-25% في إدارة المخزون بعد تطبيق أودو."
-                  : "Businesses typically achieve 15-30% improvement in operational efficiency, 20-35% reduction in IT costs, and 10-25% better inventory management after Odoo implementation."
+                  ? "التكاليف الإضافية في KSA: نقل البيانات (15,000-45,000 ريال)، تنفيذ زكاتا (8,000-25,000 ريال)، التدريب بالعربية (12,000-30,000 ريال)، ودعم 90 يوم (10,000-20,000 ريال)."
+                  : "Hidden costs in KSA: data migration (SAR 15,000-45,000), ZATCA implementation (SAR 8,000-25,000), Arabic training (SAR 12,000-30,000), and 90-day hypercare (SAR 10,000-20,000)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": language === 'ar' ? "كم تستغرق عملية تنفيذ أودو في المملكة العربية السعودية؟" : "How long does an Odoo implementation take in Saudi Arabia?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": language === 'ar'
+                  ? "تنفيذ أودو في KSA يستغرق عادة 3-6 شهور للشركات الصغيرة، و6-12 شهر للمتوسطة، بما يشمل زكاتا والتدريب بالعربية والدعم لـ90 يوم."
+                  : "Odoo implementation in KSA typically takes 3-6 months for small businesses and 6-12 months for mid-market, including ZATCA setup, Arabic training, and 90-day hypercare support."
               }
             }
           ]
@@ -499,7 +509,7 @@ export default function ImplementationCostsBlogPost() {
           <div className="w-full h-auto">
             <img 
               src={implementationCostsBannerImg} 
-              alt="Comprehensive Breakdown of Odoo ERP Implementation Costs"
+              alt="Odoo ERP implementation costs in KSA - 2025 pricing guide"
               className="w-full h-auto object-contain"
             />
           </div>
@@ -584,8 +594,8 @@ export default function ImplementationCostsBlogPost() {
               
               <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar' 
-                  ? "تفصيل تكلفة تطبيق أودو (دليل 2025)"
-                  : "Odoo Implementation Cost Breakdown (2025 Guide)"
+                  ? "تكاليف تنفيذ أودو ERP: دليل 2025 للمملكة العربية السعودية (KSA)"
+                  : "Odoo ERP Implementation Costs: 2025 Guide for Saudi Arabia (KSA)"
                 }
               </h1>
               
@@ -710,20 +720,14 @@ export default function ImplementationCostsBlogPost() {
                 </h2>
                 <p>
                   {language === 'ar'
-                    ? "تكلفة تطبيق أودو تتراوح من 42,000-123,000 ريال سعودي للشركات الصغيرة و 123,000-387,000 ريال للمتوسطة. في بيئة الأعمال التنافسية اليوم، أصبح فهم تكلفة أودو لكل مستخدم وتسعير تخطيط موارد المؤسسات ضرورياً للشركات التي تهدف إلى تحسين العمليات وتعزيز الإنتاجية ودفع النمو. أودو، بمجموعة تطبيقات الأعمال الشاملة الخاصة به، يبرز كحل مرن وقابل للتوسع للمؤسسات من جميع الأحجام عبر الصناعات المختلفة."
-                    : "Odoo implementation cost ranges from SAR 42,000-123,000 for small businesses and SAR 123,000-387,000 for mid-market projects. In today's competitive business landscape, understanding Odoo cost per user and ERP pricing has become essential for businesses aiming to optimize operations, enhance productivity, and drive growth. Odoo, with its comprehensive suite of business applications, stands out as a flexible and scalable solution for organizations of all sizes across various industries."
+                    ? "تكاليف تنفيذ أودو ERP في المملكة العربية السعودية (KSA) تتراوح عادة من 42,000-123,000 ريال للفرق الصغيرة و123,000-387,000 ريال للمشاريع المتوسطة. يركز دليل التسعير لعام 2025 على إجمالي تكاليف التملك (TCO) الخاصة بالKSA: التراخيص (إذا كان مؤسسي)، والاستضافة (Odoo Online، Odoo.sh، أو الاستضافة الذاتية)، وخدمات التنفيذ، ونقل البيانات، وإعداد الفواتير الإلكترونية زكاتا، والتدريب بالعربية/RTL، والدعم لـ90 يوم. استخدم حاسبة التكلفة أدناه لنمذجة سيناريوهاتك ومعرفة لماذا اختارت 500+ شركة في الKSA شراكة Accurate في مشاريع تحويلها الرقمي."
+                    : "Odoo ERP implementation costs in Saudi Arabia (KSA) typically range from SAR 42,000–42,000 for small teams and SAR 123,000–387,000 for mid-market projects. This 2025 pricing guide focuses on KSA-specific total cost of ownership (TCO): licenses (if Enterprise), hosting (Odoo Online, Odoo.sh, or self-host), implementation services, data migration, ZATCA e-invoicing setup, Arabic/RTL user training, and 90-day hypercare. Use the cost calculator below to model your scenario and see why 500+ businesses in KSA chose Accurate as their digital transformation partner."
                   }
                 </p>
                 <p>
                   {language === 'ar'
-                    ? "ومع ذلك، فإن فهم هيكل تكلفة مشروع تطبيق أودو تخطيط موارد المؤسسات أمر بالغ الأهمية للشركات للتخطيط بفعالية وضمان النشر الناجح. على عكس بعض حلول تخطيط موارد المؤسسات ذات نماذج التسعير الغامضة، يقدم أودو الشفافية في تكاليف الترخيص، لكن نفقات التطبيق الإجمالية تعتمد على عوامل مختلفة خاصة باحتياجات وظروف كل مؤسسة."
-                    : "However, understanding the cost structure of an Odoo implementation plan is critical for businesses to plan effectively and ensure a successful deployment. Unlike some ERP solutions with opaque pricing models, Odoo offers transparency in its licensing costs, but the total implementation expenses depend on various factors specific to each organization's needs and circumstances."
-                  }
-                </p>
-                <p>
-                  {language === 'ar'
-                    ? "يفصل هذا الدليل الشامل التكاليف المرتبطة بتكلفة تطبيق أودو، مما يساعد صناع القرار على وضع توقعات ميزانية واقعية والتخطيط لرحلة تحول رقمي ناجحة."
-                    : "This comprehensive guide breaks down the costs associated with Odoo implementation cost, helping decision-makers develop realistic budget expectations and plan for a successful digital transformation journey."
+                    ? "على عكس حلول ERP الأخرى ذات التكاليف المخفية، يقدم أودو ERP شفافية في التراخيص، لكن التكاليف الإجمالية تعتمد على عوامل محددة في KSA: خبرة الشريك، ومتطلبات زكاتا، والتخصيصات المحلية، والتدريب بالعربية. هذا الدليل 2025 يبسط جميع التكاليف، ويتضمن حاسبة تفاعلية، ويعرض لماذا تعتبر Accurate الشريك الفضي الرائد في تنفيذ أودو ERP في الKSA."
+                    : "Unlike other ERP solutions with hidden costs, Odoo ERP offers transparent licensing, but total expenses depend on KSA-specific factors: partner expertise, ZATCA requirements, local customizations, and Arabic training. This 2025 guide simplifies all costs, includes an interactive calculator, and shows why Accurate is the leading Silver Partner for Odoo ERP implementation in KSA."
                   }
                 </p>
                 

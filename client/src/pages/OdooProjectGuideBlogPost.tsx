@@ -1566,8 +1566,8 @@ export default function OdooProjectGuideBlogPost() {
                       <h4 className="font-black text-lg text-[#000000] mb-2">
                         <Link href="/blog/odoo-erp-implementation-costs" className="hover:text-primary">
                           {language === 'ar'
-                            ? "تفصيل شامل لتكاليف تنفيذ أودو ERP"
-                            : "Comprehensive Breakdown of Odoo ERP Implementation Costs"
+                            ? "تكاليف تنفيذ أودو ERP في السعودية"
+                            : "Odoo Implementation Pricing in Saudi Arabia"
                           }
                         </Link>
                       </h4>
@@ -1582,7 +1582,7 @@ export default function OdooProjectGuideBlogPost() {
                           {language === 'ar' ? "15 يناير 2024" : "January 15, 2024"}
                         </span>
                         <Link href="/blog/odoo-erp-implementation-costs" className={`text-primary text-sm font-semibold flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                          {language === 'ar' ? "اقرأ المزيد" : "Read More"}
+                          {language === 'ar' ? "عرض دليل التسعير" : "View Cost Guide"}
                           <ArrowRight className={`h-3 w-3 ${language === 'ar' ? 'mr-1 rotate-180' : 'ml-1'}`} />
                         </Link>
                       </div>
