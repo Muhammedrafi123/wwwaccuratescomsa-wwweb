@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { X, MessageCircle, Mail } from 'lucide-react';
+import { X, MessageCircle, Mail, Phone } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -27,6 +27,11 @@ export function QuotePopup({ isOpen, onClose }: QuotePopupProps) {
     
     const whatsappUrl = `https://wa.me/966536326303?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
+    onClose();
+  };
+
+  const handleCallClick = () => {
+    window.open('tel:+966536326303', '_self');
     onClose();
   };
 
@@ -72,14 +77,25 @@ export function QuotePopup({ isOpen, onClose }: QuotePopupProps) {
               />
             </div>
 
-            <Button
-              onClick={handleWhatsAppClick}
-              className="w-full bg-green-600 hover:bg-green-700 text-white"
-              size="lg"
-            >
-              <MessageCircle className="mr-2 h-4 w-4" />
-              {isArabic ? 'تواصل عبر واتساب' : 'Contact via WhatsApp'}
-            </Button>
+            <div className="flex gap-3">
+              <Button
+                onClick={handleWhatsAppClick}
+                className="flex-1 bg-green-600 hover:bg-green-700 text-white"
+                size="lg"
+              >
+                <MessageCircle className="mr-2 h-4 w-4" />
+                {isArabic ? 'واتساب' : 'WhatsApp'}
+              </Button>
+              
+              <Button
+                onClick={handleCallClick}
+                className="flex-1 bg-blue-600 hover:bg-blue-700 text-white"
+                size="lg"
+              >
+                <Phone className="mr-2 h-4 w-4" />
+                {isArabic ? 'اتصال' : 'Call'}
+              </Button>
+            </div>
 
             <p className="text-xs text-gray-500 text-center">
               {isArabic 
