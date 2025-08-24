@@ -50,7 +50,7 @@ export default function OdooVsErpnextBlogPost() {
   const hreflangLinks = useHreflang();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
-  const blogTitle = "Odoo vs ERPNext: Which ERP Solution is Right for Your Business?";
+  const blogTitle = language === 'ar' ? "أودو مقابل ERPNext: مقارنة 2025 للشركات السعودية" : "Odoo vs ERPNext (2025): Pricing, Features & KSA Guide";
   
   const handleCopyLink = () => {
     navigator.clipboard.writeText(currentUrl).then(() => {
@@ -81,14 +81,124 @@ export default function OdooVsErpnextBlogPost() {
   
   return (
     <>
+      {/* JSON-LD Structured Data */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "headline": language === 'ar' 
+                  ? "أودو مقابل ERPNext: مقارنة 2025 للشركات السعودية"
+                  : "Odoo vs ERPNext: 2025 Comparison for Saudi Businesses",
+                "description": language === 'ar'
+                  ? "مقارنة شاملة بين أودو وERPNext لعام 2025 - الأسعار، الميزات، ضريبة القيمة المضافة السعودية/فاتورة، الاستضافة وقابلية التوسع."
+                  : "Compare Odoo vs ERPNext for 2025—pricing, features, KSA VAT/ZATCA, hosting & scalability.",
+                "author": {
+                  "@type": "Person",
+                  "name": "Mohammed Roshan",
+                  "jobTitle": "Odoo Functional Consultant",
+                  "worksFor": {
+                    "@type": "Organization",
+                    "name": "Accurate Management Systems"
+                  }
+                },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Accurate Management Systems",
+                  "url": "https://accurates.com.sa"
+                },
+                "datePublished": "2025-08-24",
+                "dateModified": "2025-08-24",
+                "wordCount": 2200,
+                "image": erpnextBannerImagePath,
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": currentUrl
+                }
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": language === 'ar' ? "هل ERPNext مجاني حقاً؟" : "Is ERPNext really free?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": language === 'ar'
+                        ? "نعم، ERPNext مجاني بالكامل ومفتوح المصدر. لكن قد تحتاج إلى دفع تكاليف الاستضافة، التنفيذ، والدعم."
+                        : "Yes, ERPNext is completely free and open-source. However, you'll still need to pay for hosting, implementation, and support services."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": language === 'ar' ? "هل أودو مجاني؟" : "Is Odoo free?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": language === 'ar'
+                        ? "أودو لديه إصدار مجتمعي مجاني بميزات محدودة، وإصدار مؤسسي مدفوع بميزات متقدمة."
+                        : "Odoo has a free Community Edition with limited features, and a paid Enterprise Edition with advanced functionality."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": language === 'ar' ? "أيهما أفضل للشركات الصغيرة في المملكة؟" : "Which is better for SMEs in KSA?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": language === 'ar'
+                        ? "للشركات الصغيرة في المملكة، ننصح بأودو لجاهزيته لمتطلبات زاتكا وضريبة القيمة المضافة."
+                        : "For Saudi SMEs, we recommend Odoo due to its superior ZATCA and VAT compliance readiness."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": language === 'ar' ? "هل يدعم أودو زاتكا؟" : "Does Odoo support ZATCA e-invoicing?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": language === 'ar'
+                        ? "نعم، أودو يدعم زاتكا من خلال شركاء معتمدين وحلول تكامل جاهزة."
+                        : "Yes, Odoo supports ZATCA through certified partners and ready-made integration solutions."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": language === 'ar' ? "الرئيسية" : "Home",
+                    "item": "https://accurates.com.sa"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": language === 'ar' ? "المدونة" : "Blog",
+                    "item": "https://accurates.com.sa/blog"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": language === 'ar' ? "أودو مقابل ERPNext" : "Odoo vs ERPNext",
+                    "item": currentUrl
+                  }
+                ]
+              }
+            ]
+          })
+        }}
+      />
       <SEO
         title={language === 'ar' 
-          ? "أودو مقابل ERPNext: أي حل تخطيط موارد المؤسسات مناسب لعملك؟"
-          : "Odoo vs ERPNext: Which ERP Solution is Right for Your Business?"
+          ? "أودو مقابل ERPNext: مقارنة 2025 للشركات السعودية"
+          : "Odoo vs ERPNext (2025): Pricing, Features & KSA Guide"
         }
         description={language === 'ar'
-          ? "مقارنة تفصيلية بين أنظمة تخطيط موارد المؤسسات أودو وERPNext، تغطي تكاليف الترخيص، وخيارات التخصيص، وقابلية التوسع، والأداء، والتكاملات، ودعم المجتمع لمساعدتك على اتخاذ قرار مستنير."
-          : "A detailed comparison of Odoo and ERPNext ERP systems, covering licensing costs, customization options, scalability, performance, integrations, and community support to help you make an informed decision."
+          ? "مقارنة شاملة بين أودو وERPNext لعام 2025 - الأسعار، الميزات، ضريبة القيمة المضافة السعودية/فاتورة، الاستضافة وقابلية التوسع. احصل على عرض تقديمي محلي ثنائي اللغة من شريك أودو الفضي."
+          : "Compare Odoo vs ERPNext for 2025—pricing, features, KSA VAT/ZATCA, hosting & scalability. Get a local, bilingual demo from an Odoo Silver Partner."
         }
         keywords={language === 'ar'
           ? [
@@ -117,7 +227,10 @@ export default function OdooVsErpnextBlogPost() {
             ]
         }
         ogType="article"
-        alternateLanguages={hreflangLinks}
+        alternateLanguages={hreflangLinks?.map(link => ({
+          hrefLang: link.lang,
+          href: link.url
+        })) || []}
       />
       <main className="pb-8">
         {/* Hero Section */}
@@ -151,11 +264,11 @@ export default function OdooVsErpnextBlogPost() {
                 </span>
                 <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
-                  <span>{language === 'ar' ? "15 فبراير 2024" : "February 15, 2024"}</span>
+                  <span>{language === 'ar' ? "محدث: أغسطس 2025" : "Updated: August 2025"}</span>
                 </div>
                 <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
-                  <span>{language === 'ar' ? "7 دقائق قراءة" : "7 min read"}</span>
+                  <span>{language === 'ar' ? "12 دقيقة قراءة" : "12 min read"}</span>
                 </div>
                 <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
@@ -211,17 +324,169 @@ export default function OdooVsErpnextBlogPost() {
               
               <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar' 
-                  ? "أودو مقابل ERPNext: أي حل تخطيط موارد المؤسسات مناسب لعملك؟"
-                  : "Odoo vs ERPNext: Which ERP Solution is Right for Your Business?"
+                  ? "أودو مقابل ERPNext: مقارنة 2025 للشركات السعودية"
+                  : "Odoo vs ERPNext: 2025 Comparison for Saudi Businesses"
                 }
               </h1>
               
               <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
-                  ? "عندما يتعلق الأمر بحلول تخطيط موارد المؤسسات (ERP)، فإن أودو وERPNext هما خياران رائدان مفتوحا المصدر. ستساعدك هذه المقارنة الشاملة على تحديد أي منصة تناسب احتياجات عملك بشكل أفضل."
-                  : "When it comes to Enterprise Resource Planning (ERP) solutions, Odoo and ERPNext are two leading open-source options. This comprehensive comparison will help you determine which platform better suits your business needs."
+                  ? "عندما يتعلق الأمر بحلول تخطيط موارد المؤسسات (ERP)، فإن أودو وERPNext هما خياران رائدان مفتوحا المصدر. هذه المقارنة الشاملة لعام 2025 سترشدك في اختيار المنصة المناسبة لأعمالك في المملكة العربية السعودية."
+                  : "When it comes to Enterprise Resource Planning (ERP) solutions, Odoo and ERPNext are two leading open-source options. This comprehensive 2025 comparison will guide you in choosing the right platform for your Saudi Arabian business."
                 }
               </p>
+              
+              {/* TL;DR Verdict Block */}
+              <Card className="mb-8 border-l-4 border-l-primary bg-gradient-to-r from-blue-50 to-green-50">
+                <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-black text-xl text-[#000000] mb-4 flex items-center">
+                    <span className="bg-primary text-white px-3 py-1 rounded-full text-sm font-black mr-2">
+                      {language === 'ar' ? 'الخلاصة السريعة' : 'TL;DR VERDICT'}
+                    </span>
+                  </h3>
+                  <div className="grid md:grid-cols-2 gap-6">
+                    <div className="bg-white p-4 rounded-lg border border-green-200">
+                      <h4 className="font-black text-green-800 mb-2 flex items-center">
+                        <CheckCircle2 className="h-5 w-5 mr-2" />
+                        {language === 'ar' ? 'اختر أودو إذا...' : 'Choose Odoo if…'}
+                      </h4>
+                      <p className="text-gray-700 text-sm">
+                        {language === 'ar'
+                          ? 'تريد وحدات شاملة، تطبيقات متجر إلكتروني، وخيارات استضافة جاهزة للتوسع.'
+                          : 'you want broad modules, marketplace apps, and scale-ready hosting options.'
+                        }
+                      </p>
+                    </div>
+                    <div className="bg-white p-4 rounded-lg border border-blue-200">
+                      <h4 className="font-black text-blue-800 mb-2 flex items-center">
+                        <CheckCircle2 className="h-5 w-5 mr-2" />
+                        {language === 'ar' ? 'اختر ERPNext إذا...' : 'Choose ERPNext if…'}
+                      </h4>
+                      <p className="text-gray-700 text-sm">
+                        {language === 'ar'
+                          ? 'تفضل مصدر مفتوح بالكامل، عمليات بسيطة، وتكلفة إجمالية أقل للفرق الصغيرة.'
+                          : 'you prefer fully open-source, simpler out-of-box flows, and lower TCO for small teams.'
+                        }
+                      </p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+              
+              {/* Quick Comparison Table */}
+              <Card className="mb-8">
+                <CardContent className="p-6">
+                  <h3 className={`font-black text-xl text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'مقارنة سريعة: أودو مقابل ERPNext' : 'Quick Comparison: Odoo vs ERPNext'}
+                  </h3>
+                  <div className="overflow-x-auto">
+                    <Table>
+                      <TableHeader>
+                        <TableRow>
+                          <TableHead className="font-black">{language === 'ar' ? 'المعيار' : 'Criteria'}</TableHead>
+                          <TableHead className="font-black text-center">Odoo</TableHead>
+                          <TableHead className="font-black text-center">ERPNext</TableHead>
+                        </TableRow>
+                      </TableHeader>
+                      <TableBody>
+                        <TableRow>
+                          <TableCell className="font-semibold">{language === 'ar' ? 'الاستضافة' : 'Hosting'}</TableCell>
+                          <TableCell className="text-center">
+                            <div className="flex items-center justify-center">
+                              <CheckCircle2 className="h-4 w-4 text-green-600 mr-1" />
+                              <span className="text-sm">{language === 'ar' ? 'متعدد' : 'Multiple options'}</span>
+                            </div>
+                          </TableCell>
+                          <TableCell className="text-center">
+                            <div className="flex items-center justify-center">
+                              <Minus className="h-4 w-4 text-yellow-600 mr-1" />
+                              <span className="text-sm">{language === 'ar' ? 'محدود' : 'Limited'}</span>
+                            </div>
+                          </TableCell>
+                        </TableRow>
+                        <TableRow>
+                          <TableCell className="font-semibold">{language === 'ar' ? 'نموذج التسعير' : 'Pricing Model'}</TableCell>
+                          <TableCell className="text-center">
+                            <span className="text-sm">{language === 'ar' ? 'مجاني + مدفوع' : 'Free + Paid'}</span>
+                          </TableCell>
+                          <TableCell className="text-center">
+                            <div className="flex items-center justify-center">
+                              <CheckCircle2 className="h-4 w-4 text-green-600 mr-1" />
+                              <span className="text-sm">{language === 'ar' ? 'مجاني بالكامل' : 'Fully Free'}</span>
+                            </div>
+                          </TableCell>
+                        </TableRow>
+                        <TableRow>
+                          <TableCell className="font-semibold">{language === 'ar' ? 'النظام البيئي/التطبيقات' : 'Ecosystem/Apps'}</TableCell>
+                          <TableCell className="text-center">
+                            <div className="flex items-center justify-center">
+                              <CheckCircle2 className="h-4 w-4 text-green-600 mr-1" />
+                              <span className="text-sm">{language === 'ar' ? 'ألاف التطبيقات' : 'Thousands'}</span>
+                            </div>
+                          </TableCell>
+                          <TableCell className="text-center">
+                            <div className="flex items-center justify-center">
+                              <Minus className="h-4 w-4 text-yellow-600 mr-1" />
+                              <span className="text-sm">{language === 'ar' ? 'محدود' : 'Limited'}</span>
+                            </div>
+                          </TableCell>
+                        </TableRow>
+                        <TableRow>
+                          <TableCell className="font-semibold">{language === 'ar' ? 'جاهزية ضريبة القيمة المضافة/زاتكا' : 'KSA VAT/ZATCA Readiness'}</TableCell>
+                          <TableCell className="text-center">
+                            <div className="flex items-center justify-center">
+                              <CheckCircle2 className="h-4 w-4 text-green-600 mr-1" />
+                              <span className="text-sm">{language === 'ar' ? 'جاهز' : 'Ready'}</span>
+                            </div>
+                          </TableCell>
+                          <TableCell className="text-center">
+                            <div className="flex items-center justify-center">
+                              <Minus className="h-4 w-4 text-yellow-600 mr-1" />
+                              <span className="text-sm">{language === 'ar' ? 'يحتاج تخصيص' : 'Needs customization'}</span>
+                            </div>
+                          </TableCell>
+                        </TableRow>
+                        <TableRow>
+                          <TableCell className="font-semibold">{language === 'ar' ? 'المجتمع' : 'Community'}</TableCell>
+                          <TableCell className="text-center">
+                            <div className="flex items-center justify-center">
+                              <CheckCircle2 className="h-4 w-4 text-green-600 mr-1" />
+                              <span className="text-sm">{language === 'ar' ? 'كبير' : 'Large'}</span>
+                            </div>
+                          </TableCell>
+                          <TableCell className="text-center">
+                            <span className="text-sm">{language === 'ar' ? 'متوسط' : 'Medium'}</span>
+                          </TableCell>
+                        </TableRow>
+                        <TableRow>
+                          <TableCell className="font-semibold">{language === 'ar' ? 'قابلية التوسع' : 'Scalability'}</TableCell>
+                          <TableCell className="text-center">
+                            <div className="flex items-center justify-center">
+                              <CheckCircle2 className="h-4 w-4 text-green-600 mr-1" />
+                              <span className="text-sm">{language === 'ar' ? 'ممتاز' : 'Excellent'}</span>
+                            </div>
+                          </TableCell>
+                          <TableCell className="text-center">
+                            <span className="text-sm">{language === 'ar' ? 'جيد' : 'Good'}</span>
+                          </TableCell>
+                        </TableRow>
+                        <TableRow>
+                          <TableCell className="font-semibold">{language === 'ar' ? 'مسار التخصيص' : 'Customization Path'}</TableCell>
+                          <TableCell className="text-center">
+                            <span className="text-sm">{language === 'ar' ? 'متعدد الطبقات' : 'Multi-tier'}</span>
+                          </TableCell>
+                          <TableCell className="text-center">
+                            <div className="flex items-center justify-center">
+                              <CheckCircle2 className="h-4 w-4 text-green-600 mr-1" />
+                              <span className="text-sm">{language === 'ar' ? 'مرون' : 'Flexible'}</span>
+                            </div>
+                          </TableCell>
+                        </TableRow>
+                      </TableBody>
+                    </Table>
+                  </div>
+                </CardContent>
+              </Card>
               
               {/* Author Info */}
               <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
@@ -282,44 +547,50 @@ export default function OdooVsErpnextBlogPost() {
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#licensing-cost" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "1. التراخيص والتكلفة" : "1. Licensing and Cost"}
+                      <a href="#pricing-tco" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "1. الأسعار وإجمالي تكلفة الملكية" : "1. Pricing & TCO"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#customization-flexibility" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "2. التخصيص والمرونة" : "2. Customization and Flexibility"}
+                      <a href="#ksa-features" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "2. الميزات المهمة في المملكة" : "2. Features that Matter in KSA"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#modules" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "3. وحدات أودو الأساسية وتأثيرها" : "3. Core Odoo ERP Modules and Their Impact"}
+                      <a href="#ecosystem-scalability" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "3. النظام البيئي وقابلية التوسع" : "3. Ecosystem & Scalability"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#scalability" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "4. قابلية التوسع والأداء" : "4. Scalability and Performance"}
+                      <a href="#customization-reality" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "4. واقع التخصيص" : "4. Customization Reality"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#integrations" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "5. التكاملات والقابلية للتوسع" : "5. Integrations and Extensibility"}
+                      <a href="#migration-paths" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "5. مسارات الهجرة" : "5. Migration Paths"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#community" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "6. المجتمع والدعم" : "6. Community and Support"}
+                      <a href="#decision-guide" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "6. دليل اتخاذ القرار" : "6. Decision Guide"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                      <a href="#which-to-choose" className="hover:text-primary transition-colors">
-                        {language === 'ar' ? "أودو مقابل ERPNext: أيهما تختار؟" : "Odoo vs ERPNext: Which Should You Choose?"}
+                      <a href="#real-examples" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "7. أمثلة حقيقية" : "7. Real Examples"}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#faq" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "8. الأسئلة الشائعة" : "8. FAQ"}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
@@ -1138,31 +1409,170 @@ export default function OdooVsErpnextBlogPost() {
                   </li>
                 </ul>
                 
-                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">Conclusion</h2>
+                {/* FAQ Section */}
+                <h2 id="faq" className={`scroll-mt-20 font-black text-[#000000] mt-12 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الأسئلة الشائعة" : "Frequently Asked Questions"}
+                </h2>
+                
+                <div className="space-y-6 my-8">
+                  <Card className="border-l-4 border-l-primary">
+                    <CardContent className="p-6">
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? "هل ERPNext مجاني حقاً؟" : "Is ERPNext really free?"}
+                      </h3>
+                      <p className="text-gray-700">
+                        {language === 'ar'
+                          ? "نعم، ERPNext مجاني بالكامل ومفتوح المصدر. لكن قد تحتاج إلى دفع تكاليف الاستضافة، التنفيذ، والدعم."
+                          : "Yes, ERPNext is completely free and open-source. However, you'll still need to pay for hosting, implementation, and support services."
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+                  
+                  <Card className="border-l-4 border-l-primary">
+                    <CardContent className="p-6">
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? "هل أودو مجاني؟" : "Is Odoo free?"}
+                      </h3>
+                      <p className="text-gray-700">
+                        {language === 'ar'
+                          ? "أودو لديه إصدار مجتمعي مجاني بميزات محدودة، وإصدار مؤسسي مدفوع بميزات متقدمة."
+                          : "Odoo has a free Community Edition with limited features, and a paid Enterprise Edition with advanced functionality."
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+                  
+                  <Card className="border-l-4 border-l-primary">
+                    <CardContent className="p-6">
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? "أيهما أفضل للشركات الصغيرة في المملكة؟" : "Which is better for SMEs in KSA?"}
+                      </h3>
+                      <p className="text-gray-700">
+                        {language === 'ar'
+                          ? "للشركات الصغيرة في المملكة، ننصح بأودو لجاهزيته لمتطلبات زاتكا وضريبة القيمة المضافة."
+                          : "For Saudi SMEs, we recommend Odoo due to its superior ZATCA and VAT compliance readiness."
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+                  
+                  <Card className="border-l-4 border-l-primary">
+                    <CardContent className="p-6">
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? "هل يدعم أودو زاتكا؟" : "Does Odoo support ZATCA e-invoicing?"}
+                      </h3>
+                      <p className="text-gray-700">
+                        {language === 'ar'
+                          ? "نعم، أودو يدعم زاتكا من خلال شركاء معتمدين وحلول تكامل جاهزة."
+                          : "Yes, Odoo supports ZATCA through certified partners and ready-made integration solutions."
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+                  
+                  <Card className="border-l-4 border-l-primary">
+                    <CardContent className="p-6">
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? "هل يمكن لـ ERPNext التعامل مع ضريبة القيمة المضافة السعودية؟" : "Can ERPNext handle KSA VAT?"}
+                      </h3>
+                      <p className="text-gray-700">
+                        {language === 'ar'
+                          ? "ERPNext يدعم حسابات ضريبة القيمة المضافة الأساسية، لكن يحتاج إلى تخصيص لتلبية متطلبات زاتكا."
+                          : "ERPNext supports basic VAT calculations but requires customization for full ZATCA compliance."
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+                  
+                  <Card className="border-l-4 border-l-primary">
+                    <CardContent className="p-6">
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? "ما الفرق بين أودو المجتمعي مقابل المؤسسي مقابل ERPNext؟" : "Odoo Community vs Enterprise vs ERPNext—what's the difference?"}
+                      </h3>
+                      <p className="text-gray-700">
+                        {language === 'ar'
+                          ? "أودو المجتمعي: مجاني بميزات أساسية. أودو المؤسسي: مدفوع بميزات متقدمة. ERPNext: مجاني بالكامل لكن بنظام بيئي أقل."
+                          : "Odoo Community: Free with basic features. Odoo Enterprise: Paid with advanced features. ERPNext: Fully free but smaller ecosystem."
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+                  
+                  <Card className="border-l-4 border-l-primary">
+                    <CardContent className="p-6">
+                      <h3 className="font-black text-lg mb-3">
+                        {language === 'ar' ? "كيف أهاجر بين أودو وERPNext؟" : "How do I migrate between Odoo and ERPNext?"}
+                      </h3>
+                      <p className="text-gray-700">
+                        {language === 'ar'
+                          ? "الهجرة تتطلب تخطيطاً دقيقاً وتحويل البيانات والتقارير والاختبار. ننصح بالعمل مع شريك معتمد."
+                          : "Migration requires careful planning for data conversion, report recreation, and testing. We recommend working with a certified partner."
+                        }
+                      </p>
+                    </CardContent>
+                  </Card>
+                </div>
+                
+                <h2 id="conclusion" className={`scroll-mt-20 font-black text-[#000000] mt-12 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "الخلاصة" : "Conclusion"}
+                </h2>
                 <p>
-                  Both Odoo and ERPNext are powerful ERP platforms with distinct advantages. ERPNext offers a completely free, open-source solution that works well for small to medium-sized businesses with budget constraints and basic ERP needs. Odoo, particularly its Enterprise edition, provides a more comprehensive, mature, and scalable solution with superior features, integrations, and support, albeit at a higher cost.
+                  {language === 'ar'
+                    ? "في النهاية، كلا من أودو وERPNext يقدمان حلولاً قوية لتخطيط موارد المؤسسات. للشركات السعودية في عام 2025، يقدم أودو مزايا واضحة في جاهزيته لمتطلبات زاتكا وضريبة القيمة المضافة، ودعم اللغة العربية، وشبكة شركاء محليين معتمدين."
+                    : "Both Odoo and ERPNext offer powerful ERP solutions. For Saudi businesses in 2025, Odoo provides clear advantages in ZATCA and VAT readiness, Arabic language support, and a network of certified local partners."
+                  }
                 </p>
                 <p>
-                  When making your decision, consider not just your current requirements but also your long-term business growth and the total cost of ownership over time. Remember that the success of your ERP implementation depends not just on the software itself but also on proper planning, implementation expertise, user training, and ongoing support.
-                </p>
-                <p>
-                  As a certified Odoo Silver Partner, Accurate Management Systems specializes in helping businesses in Saudi Arabia and the Middle East region implement and optimize Odoo solutions tailored to their specific needs. Our team has extensive experience across various industries and can guide you through the entire ERP implementation journey, from initial assessment and planning to deployment, training, and ongoing support.
+                  {language === 'ar'
+                    ? "عند اتخاذ قرارك، ضع في اعتبارك ليس فقط متطلباتك الحالية، بل أيضاً خطط نمو عملك طويلة المدى وإجمالي تكلفة الملكية عبر الوقت. كشريك أودو فضي معتمد، نتخصص في مساعدة الشركات في المملكة على تنفيذ وتحسين حلول أودو."
+                    : "When making your decision, consider not just current requirements but also long-term growth plans and total cost of ownership. As a certified Odoo Silver Partner, we specialize in helping Saudi businesses implement and optimize Odoo solutions."
+                  }
                 </p>
                 
-                <div className="bg-gray-50 p-6 rounded-lg mt-10">
-                  <h3 className="font-black text-lg text-[#000000] mb-4">Need Help Choosing the Right ERP Solution?</h3>
-                  <p className="mb-4">
-                    Contact our team of ERP experts for a personalized consultation to evaluate your specific business needs and determine whether Odoo or ERPNext is the better fit for your organization.
+                {/* Lead Magnet CTA */}
+                <div className="bg-gradient-to-r from-primary/10 to-green-100 p-8 rounded-lg mt-10 text-center">
+                  <h3 className={`font-black text-2xl text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'احصل على دليل RFP لـERP (إصدار المملكة)' : 'Get Your ERP RFP Checklist (KSA Edition)'}
+                  </h3>
+                  <p className={`text-lg text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'دليل شامل بصيغة PDF يغطي جميع متطلبات ومعايير اختيار نظام ERP في البيئة السعودية.'
+                      : 'Comprehensive PDF guide covering all requirements and criteria for selecting an ERP system in the Saudi business environment.'
+                    }
                   </p>
-                  <div className="flex flex-wrap gap-3">
+                  
+                  {/* Social Proof */}
+                  <div className={`flex items-center justify-center gap-4 mb-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg flex items-center">
+                      <span className="font-black text-sm">
+                        {language === 'ar' ? 'شريك فضي معتمد' : 'Certified Silver Partner'}
+                      </span>
+                      <span className="font-black text-lg mx-2">Odoo</span>
+                    </div>
+                    <div className="text-sm text-gray-600">
+                      {language === 'ar' ? '50+ مشروع ناجح في المملكة' : '50+ Successful Projects in KSA'}
+                    </div>
+                  </div>
+                  
+                  <div className={`flex flex-wrap justify-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <Link href="/contact">
-                      <Button className="rounded-full">
-                        Request a Free Consultation
+                      <Button className="rounded-full bg-primary hover:bg-primary/90 px-8 py-3">
+                        {language === 'ar' ? 'احصل على الدليل مجاناً' : 'Get Free RFP Guide'}
                       </Button>
                     </Link>
                     <Link href="/services/odoo-implementation">
-                      <Button variant="outline" className="rounded-full">
-                        Learn About Our Odoo Services
+                      <Button variant="outline" className="rounded-full px-6 py-3">
+                        {language === 'ar' ? 'عرض تقديمي شخصي' : 'Book Demo'}
+                      </Button>
+                    </Link>
+                  </div>
+                  
+                  {/* Sticky CTA Button */}
+                  <div className="fixed bottom-6 right-6 z-50">
+                    <Link href="/contact">
+                      <Button className="rounded-full shadow-lg bg-green-600 hover:bg-green-700 text-white px-6 py-3">
+                        {language === 'ar' ? 'عرض تقديمي جاهز للمملكة' : 'Get KSA-ready Demo'}
                       </Button>
                     </Link>
                   </div>
@@ -1217,21 +1627,29 @@ export default function OdooVsErpnextBlogPost() {
         </section>
         
         {/* Call to Action */}
-        <section className="py-12 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
+        <section className={`py-12 bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee] ${language === 'ar' ? 'text-right' : ''}`}>
           <div className="container mx-auto px-4 text-center max-w-3xl">
-            <h2 className="text-3xl font-black text-[#000000] mb-4">Ready to Transform Your Business with the Right ERP?</h2>
-            <p className="text-lg text-gray-700 mb-6">
-              Our team of Odoo experts can help you evaluate your options, develop an implementation strategy, and ensure a successful ERP deployment that drives business growth.
+            <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar'
+                ? "هل أنت مستعد لتحويل عملك بنظام ERP المناسب؟"
+                : "Ready to Transform Your Business with the Right ERP?"
+              }
+            </h2>
+            <p className={`text-lg text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar'
+                ? "فريقنا من خبراء أودو يمكنه مساعدتك في تقييم خياراتك، وتطوير استراتيجية التنفيذ، وضمان نشر ناجح لنظام ERP يقود نمو الأعمال."
+                : "Our team of Odoo experts can help you evaluate your options, develop an implementation strategy, and ensure a successful ERP deployment that drives business growth."
+              }
             </p>
-            <div className="flex flex-wrap justify-center gap-4">
+            <div className={`flex flex-wrap justify-center gap-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
               <Link href="/contact">
                 <Button className="rounded-full" size="lg">
-                  Schedule a Free Consultation
+                  {language === 'ar' ? "احجز استشارة مجانية" : "Schedule a Free Consultation"}
                 </Button>
               </Link>
               <Link href="/services/odoo-implementation">
                 <Button variant="outline" className="rounded-full" size="lg">
-                  Explore Our Odoo Services
+                  {language === 'ar' ? "استكشف خدمات أودو" : "Explore Our Odoo Services"}
                 </Button>
               </Link>
             </div>
