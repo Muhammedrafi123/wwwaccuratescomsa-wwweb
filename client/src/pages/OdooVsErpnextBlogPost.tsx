@@ -921,6 +921,7 @@ export default function OdooVsErpnextBlogPost() {
                   <img 
                     src={coreOdooModulesImagePath} 
                     alt={language === 'ar' ? "وحدات أودو الأساسية وتأثيرها على الأعمال" : "Core Odoo ERP Modules and Their Impact"} 
+                    title={language === 'ar' ? "وحدات إدارة الأعمال وتأثيراتها - المبيعات، المخزون، CRM، المحاسبة، والمشاريع" : "Business Management Modules and Their Impacts - Sales, Inventory, CRM, Accounting, and Project"}
                     className="mx-auto max-w-full rounded-lg shadow-lg" 
                   />
                   <p className={`text-sm text-gray-500 mt-2 ${language === 'ar' ? 'text-center' : ''}`}>
@@ -1309,6 +1310,7 @@ export default function OdooVsErpnextBlogPost() {
                   <img 
                     src={erpnextVsOdooComparisonImagePath} 
                     alt={language === 'ar' ? "مقارنة المجتمع والدعم بين أودو وERPNext" : "ERPNext vs Odoo Community and Support Comparison"} 
+                    title={language === 'ar' ? "مقارنة شاملة بين ERPNext وأودو - دعم المجتمع، الدعم الرسمي، التوثيق، ودعم المؤسسات" : "Comprehensive ERPNext vs Odoo comparison - Community Support, Official Support, Documentation, and Enterprise Support"}
                     className="mx-auto max-w-full rounded-lg shadow-lg" 
                   />
                   <p className={`text-sm text-gray-500 mt-2 ${language === 'ar' ? 'text-center' : ''}`}>
