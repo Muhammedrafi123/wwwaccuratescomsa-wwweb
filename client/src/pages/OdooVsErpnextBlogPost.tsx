@@ -1543,54 +1543,6 @@ export default function OdooVsErpnextBlogPost() {
                     : "When making your decision, consider not just current requirements but also long-term growth plans and total cost of ownership. As a certified Odoo Silver Partner, we specialize in helping Saudi businesses implement and optimize Odoo solutions."
                   }
                 </p>
-                
-                {/* Lead Magnet CTA */}
-                <div className="bg-gradient-to-r from-primary/10 to-green-100 p-8 rounded-lg mt-10 text-center">
-                  <h3 className={`font-black text-2xl text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                    {language === 'ar' ? 'احصل على دليل RFP لـERP (إصدار المملكة)' : 'Get Your ERP RFP Checklist (KSA Edition)'}
-                  </h3>
-                  <p className={`text-lg text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
-                    {language === 'ar'
-                      ? 'دليل شامل بصيغة PDF يغطي جميع متطلبات ومعايير اختيار نظام ERP في البيئة السعودية.'
-                      : 'Comprehensive PDF guide covering all requirements and criteria for selecting an ERP system in the Saudi business environment.'
-                    }
-                  </p>
-                  
-                  {/* Social Proof */}
-                  <div className={`flex items-center justify-center gap-4 mb-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                    <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg flex items-center">
-                      <span className="font-black text-sm">
-                        {language === 'ar' ? 'شريك فضي معتمد' : 'Certified Silver Partner'}
-                      </span>
-                      <span className="font-black text-lg mx-2">Odoo</span>
-                    </div>
-                    <div className="text-sm text-gray-600">
-                      {language === 'ar' ? '50+ مشروع ناجح في المملكة' : '50+ Successful Projects in KSA'}
-                    </div>
-                  </div>
-                  
-                  <div className={`flex flex-wrap justify-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                    <Link href="/contact">
-                      <Button className="rounded-full bg-primary hover:bg-primary/90 px-8 py-3">
-                        {language === 'ar' ? 'احصل على الدليل مجاناً' : 'Get Free RFP Guide'}
-                      </Button>
-                    </Link>
-                    <Link href="/services/odoo-implementation">
-                      <Button variant="outline" className="rounded-full px-6 py-3">
-                        {language === 'ar' ? 'عرض تقديمي شخصي' : 'Book Demo'}
-                      </Button>
-                    </Link>
-                  </div>
-                  
-                  {/* Sticky CTA Button */}
-                  <div className="fixed bottom-6 right-6 z-50">
-                    <Link href="/contact">
-                      <Button className="rounded-full shadow-lg bg-green-600 hover:bg-green-700 text-white px-6 py-3">
-                        {language === 'ar' ? 'عرض تقديمي جاهز للمملكة' : 'Get KSA-ready Demo'}
-                      </Button>
-                    </Link>
-                  </div>
-                </div>
               </div>
               
               {/* Related Articles */}
