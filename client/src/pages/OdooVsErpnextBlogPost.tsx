@@ -42,6 +42,8 @@ import {
 } from "@/components/ui/table";
 import OdooVsErpnextBlogBanner from "@/assets/svg/OdooVsErpnextBlogBanner";
 import erpnextBannerImagePath from "@assets/Odoo Project Example A Step-by-Step Guide with Odoo 17 (1)_1751451430983.png";
+import coreOdooModulesImagePath from "@assets/Core Odoo Modules and Imapct_1756068711911.png";
+import erpnextVsOdooComparisonImagePath from "@assets/erpnext vs odoo_1756068711911.png";
 
 export default function OdooVsErpnextBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -916,9 +918,13 @@ export default function OdooVsErpnextBlogPost() {
                 
                 {/* Image for Odoo Modules */}
                 <div className="my-8 text-center">
-                  <img src="/odoo-erp-modules.png" alt="Core Odoo ERP Modules and Their Impact" className="mx-auto max-w-full" />
+                  <img 
+                    src={coreOdooModulesImagePath} 
+                    alt={language === 'ar' ? "وحدات أودو الأساسية وتأثيرها على الأعمال" : "Core Odoo ERP Modules and Their Impact"} 
+                    className="mx-auto max-w-full rounded-lg shadow-lg" 
+                  />
                   <p className={`text-sm text-gray-500 mt-2 ${language === 'ar' ? 'text-center' : ''}`}>
-                    {language === 'ar' ? "وحدات أودو الأساسية وتأثيرها على الأعمال" : "Core Odoo modules and their business impact"}
+                    {language === 'ar' ? "وحدات إدارة الأعمال وتأثيراتها - أودو" : "Business Management Modules and Their Impacts - Odoo"}
                   </p>
                 </div>
                 
@@ -1300,8 +1306,14 @@ export default function OdooVsErpnextBlogPost() {
                 
                 {/* Community Support Comparison Image */}
                 <div className="my-8 text-center">
-                  <img src="/erp-community-support-comparison.png" alt="Community and Support Comparison" className="mx-auto max-w-full" />
-                  <p className="text-sm text-gray-500 mt-2">Comparison of community and support options for Odoo and ERPNext</p>
+                  <img 
+                    src={erpnextVsOdooComparisonImagePath} 
+                    alt={language === 'ar' ? "مقارنة المجتمع والدعم بين أودو وERPNext" : "ERPNext vs Odoo Community and Support Comparison"} 
+                    className="mx-auto max-w-full rounded-lg shadow-lg" 
+                  />
+                  <p className={`text-sm text-gray-500 mt-2 ${language === 'ar' ? 'text-center' : ''}`}>
+                    {language === 'ar' ? "مقارنة شاملة بين أودو وERPNext - المجتمع والدعم" : "Comprehensive comparison: ERPNext vs Odoo - Community and Support"}
+                  </p>
                 </div>
                 
                 <h3 className="font-bold text-[#000000]">ERPNext:</h3>
