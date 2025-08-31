@@ -233,84 +233,89 @@ export default function ManufacturingIndustry() {
           </div>
         </section>
 
-        {/* Benefits & Features */}
+        {/* Benefits */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
               <h2 className="text-3xl font-black text-center mb-12 text-gray-900">
-                Key Benefits & Features
+                Manufacturing Benefits
               </h2>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="space-y-6">
-                  <h3 className="text-xl font-bold text-gray-900 mb-4">Manufacturing Benefits</h3>
-                  
-                  <div className="flex items-start space-x-3">
-                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900">Reduce Production Time</h4>
-                      <p className="text-gray-600">Streamlined workflows cut lead times by 30-40%</p>
-                    </div>
-                  </div>
-                  
-                  <div className="flex items-start space-x-3">
-                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900">Real-Time Visibility</h4>
-                      <p className="text-gray-600">See exactly where every order stands right now</p>
-                    </div>
-                  </div>
-                  
-                  <div className="flex items-start space-x-3">
-                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900">Quality Control</h4>
-                      <p className="text-gray-600">Built-in checks and traceability at every step</p>
-                    </div>
-                  </div>
-                  
-                  <div className="flex items-start space-x-3">
-                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900">Cost Optimization</h4>
-                      <p className="text-gray-600">Track true costs per product and work center</p>
-                    </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div className="flex items-start space-x-3">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900">Reduce Production Time</h4>
+                    <p className="text-gray-600">Streamlined workflows cut lead times by 30-40%</p>
                   </div>
                 </div>
                 
-                <div className="space-y-6">
-                  <h3 className="text-xl font-bold text-gray-900 mb-4">Key Features</h3>
-                  
-                  <div className="flex items-start space-x-3">
-                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900">Bill of Materials (BOM)</h4>
-                      <p className="text-gray-600">Multi-level BOMs with automatic costing</p>
-                    </div>
+                <div className="flex items-start space-x-3">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900">Real-Time Visibility</h4>
+                    <p className="text-gray-600">See exactly where every order stands right now</p>
                   </div>
-                  
-                  <div className="flex items-start space-x-3">
-                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900">Work Order Routing</h4>
-                      <p className="text-gray-600">Define step-by-step production processes</p>
-                    </div>
+                </div>
+                
+                <div className="flex items-start space-x-3">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900">Quality Control</h4>
+                    <p className="text-gray-600">Built-in checks and traceability at every step</p>
                   </div>
-                  
-                  <div className="flex items-start space-x-3">
-                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900">Capacity Planning</h4>
-                      <p className="text-gray-600">Schedule based on actual work center capacity</p>
-                    </div>
+                </div>
+                
+                <div className="flex items-start space-x-3">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900">Cost Optimization</h4>
+                    <p className="text-gray-600">Track true costs per product and work center</p>
                   </div>
-                  
-                  <div className="flex items-start space-x-3">
-                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900">Mobile Work Orders</h4>
-                      <p className="text-gray-600">Tablet-friendly interface for shop floor workers</p>
-                    </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Features */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <h2 className="text-3xl font-black text-center mb-12 text-gray-900">
+                Key Features
+              </h2>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div className="flex items-start space-x-3">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900">Bill of Materials (BOM)</h4>
+                    <p className="text-gray-600">Multi-level BOMs with automatic costing</p>
+                  </div>
+                </div>
+                
+                <div className="flex items-start space-x-3">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900">Work Order Routing</h4>
+                    <p className="text-gray-600">Define step-by-step production processes</p>
+                  </div>
+                </div>
+                
+                <div className="flex items-start space-x-3">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900">Capacity Planning</h4>
+                    <p className="text-gray-600">Schedule based on actual work center capacity</p>
+                  </div>
+                </div>
+                
+                <div className="flex items-start space-x-3">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900">Mobile Work Orders</h4>
+                    <p className="text-gray-600">Tablet-friendly interface for shop floor workers</p>
                   </div>
                 </div>
               </div>
