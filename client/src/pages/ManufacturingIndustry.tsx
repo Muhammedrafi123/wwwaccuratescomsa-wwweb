@@ -282,36 +282,6 @@ export default function ManufacturingIndustry() {
         </div>
         </section>
 
-        {/* All Screens Gallery */}
-        <section id="all-screens" className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="max-w-6xl mx-auto">
-              <div className="text-center mb-12">
-                <h2 className="text-3xl font-black mb-4 text-gray-900">All Screens</h2>
-                <p className="text-lg text-gray-700">
-                  Open any screen to zoom—this is the interface your team will use.
-                </p>
-              </div>
-              
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {sections.map((section) => (
-                  <Card key={section.id} className="group cursor-pointer hover:shadow-lg transition-shadow">
-                    <CardContent className="p-4">
-                      <img
-                        src={section.image}
-                        alt={section.title}
-                        className="w-full rounded-md mb-3 group-hover:opacity-95 transition-opacity"
-                        loading="lazy"
-                        onClick={() => openLightbox(section.image)}
-                      />
-                      <h3 className="font-semibold text-gray-900">{section.title}</h3>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
 
         {/* Use Cases */}
         <section id="use-cases" className="py-16 bg-gray-50">
