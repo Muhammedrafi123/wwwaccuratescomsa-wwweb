@@ -17,6 +17,7 @@ export default function ManufacturingIndustry() {
   const navSections = [
     { id: 'screenshots', label: 'Screenshots' },
     { id: 'all-screens', label: 'All Screens' },
+    { id: 'use-cases', label: 'Use Cases' },
     { id: 'faq', label: 'FAQ' },
     { id: 'book-demo', label: 'Book Demo' }
   ];
@@ -349,8 +350,57 @@ export default function ManufacturingIndustry() {
           </div>
         </section>
 
+        {/* Use Cases */}
+        <section id="use-cases" className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <h2 className="text-3xl font-black text-center mb-12 text-gray-900">
+                Real Use Cases
+              </h2>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <Card className="p-6">
+                  <h3 className="font-bold text-lg mb-3 text-gray-900">Electronics Assembly</h3>
+                  <p className="text-gray-600 mb-4">Track PCB production with automated quality checks and component traceability from supplier to finished device.</p>
+                  <Badge variant="secondary">Serial Number Tracking</Badge>
+                </Card>
+                
+                <Card className="p-6">
+                  <h3 className="font-bold text-lg mb-3 text-gray-900">Food & Beverage</h3>
+                  <p className="text-gray-600 mb-4">Manage batch production with expiration dates, recipe variations, and regulatory compliance documentation.</p>
+                  <Badge variant="secondary">Batch Management</Badge>
+                </Card>
+                
+                <Card className="p-6">
+                  <h3 className="font-bold text-lg mb-3 text-gray-900">Automotive Parts</h3>
+                  <p className="text-gray-600 mb-4">Schedule multi-stage production lines with work center capacity planning and real-time progress tracking.</p>
+                  <Badge variant="secondary">Multi-stage Production</Badge>
+                </Card>
+                
+                <Card className="p-6">
+                  <h3 className="font-bold text-lg mb-3 text-gray-900">Textile Manufacturing</h3>
+                  <p className="text-gray-600 mb-4">Plan fabric production runs with color management, quality control, and efficient material consumption tracking.</p>
+                  <Badge variant="secondary">Material Planning</Badge>
+                </Card>
+                
+                <Card className="p-6">
+                  <h3 className="font-bold text-lg mb-3 text-gray-900">Medical Devices</h3>
+                  <p className="text-gray-600 mb-4">Ensure complete compliance with detailed work instructions, calibration records, and full production traceability.</p>
+                  <Badge variant="secondary">Compliance Ready</Badge>
+                </Card>
+                
+                <Card className="p-6">
+                  <h3 className="font-bold text-lg mb-3 text-gray-900">Custom Fabrication</h3>
+                  <p className="text-gray-600 mb-4">Handle make-to-order production with flexible routing, custom BOMs, and project-based manufacturing.</p>
+                  <Badge variant="secondary">Make-to-Order</Badge>
+                </Card>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* FAQ */}
-        <section id="faq" className="py-16 bg-gray-50">
+        <section id="faq" className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto">
               <h2 className="text-3xl font-black text-center mb-12 text-gray-900">FAQ</h2>
