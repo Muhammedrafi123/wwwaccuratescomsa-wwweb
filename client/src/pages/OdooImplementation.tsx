@@ -35,7 +35,7 @@ export default function OdooImplementation() {
           <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
             <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
+                {language === 'ar' ? 'شريك أودو الرسمي' : 'OFFICIAL ODOO PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                 {language === 'ar' ? 'عملية تطبيق أودو في المملكة العربية السعودية' : 'Odoo Implementation Process in Saudi Arabia'}
@@ -429,7 +429,7 @@ export default function OdooImplementation() {
                 Local Implementation Support
               </h2>
               <p className="text-gray-700 mb-4">
-                Odoo Saudi Arabia is proudly delivered by Accurate, your trusted Odoo Silver Partner with local expertise and implementation experience across the Kingdom.
+                Odoo Saudi Arabia is proudly delivered by Accurate, your trusted Official Odoo Partner with local expertise and implementation experience across the Kingdom.
               </p>
               <p className="text-gray-700 mb-6">
                 Our implementation projects help businesses adopt a modern ERP system with the convenience of local support. The entire process from system configuration to user training and post-go-live support is provided by our certified experts who understand Saudi Arabian business practices.

@@ -39,7 +39,7 @@ const getServicesData = (language: Language): ServiceItem[] => [
     title: language === 'ar' ? "تحليل الفجوة أودو" : "Odoo Gap Analysis",
     description: language === 'ar'
       ? "اكتشف فرص التحسين مع خدمات تحليل الفجوة الشاملة لأودو. يقوم فريقنا بتقييم إعدادك الحالي بدقة، وتحديد أوجه القصور، وتقديم رؤى قابلة للتنفيذ لسد الفجوات. نقوم بتحسين نظام أودو الخاص بك لتحقيق أداء ذروة، مما يضمن أنه يعمل بالضبط كما يتطلب عملك."
-      : "Uncover opportunities for improvement with our comprehensive Odoo Gap Analysis services. Our team meticulously evaluates your current setup, identifies inefficiencies, and provides actionable insights to bridge the gaps. We optimize your Odoo system for peak performance, ensuring it operates exactly as your business requires."
+      : "Uncover opportunities for improvement with our complete Odoo Gap Analysis services. Our team carefully evaluates your current setup, identifies inefficiencies, and provides actionable insights to bridge the gaps. We improve your Odoo system for peak performance, ensuring it operates exactly as your business requires."
   },
   {
     id: "customization",
@@ -47,7 +47,7 @@ const getServicesData = (language: Language): ServiceItem[] => [
     title: language === 'ar' ? "تخصيص أودو" : "Odoo Customization",
     description: language === 'ar'
       ? "أطلق العنان للإمكانات الكاملة لنظام أودو للتخطيط موارد المؤسسات من خلال خدمات التخصيص لدينا. في أكيوريت، نقوم بتخصيص أودو خصيصًا لتلبية احتياجات عملك الفريدة، مما يمكنك من تبسيط العمليات وزيادة الكفاءة وتعزيز الإنتاجية."
-      : "Unlock the full potential of Odoo ERP with our customization services. At Accurates, we tailor Odoo specifically to meet your unique business needs, enabling you to streamline operations, maximize efficiency, and boost productivity."
+      : "Unlock the full potential of Odoo ERP with our customization services. At Accurates, we adapt Odoo specifically to meet your unique business needs, enabling you to improve operations, maximize efficiency, and boost productivity."
   },
   {
     id: "implementation",
@@ -55,7 +55,7 @@ const getServicesData = (language: Language): ServiceItem[] => [
     title: language === 'ar' ? "تنفيذ نظام أودو للتخطيط موارد المؤسسات" : "Odoo ERP Implementation",
     description: language === 'ar'
       ? "استمتع بتنفيذ سلس لنظام أودو للتخطيط موارد المؤسسات في المملكة العربية السعودية، بما في ذلك الرياض والدمام. يضمن فريقنا من الخبراء انتقالًا ناجحًا يتوافق تمامًا مع احتياجات عملك، مما يساعدك على تحسين العمليات ودفع النمو بكفاءة."
-      : "Experience seamless Odoo ERP implementation in Saudi Arabia, including Riyadh and Dammam. Our expert team ensures a successful transition that aligns perfectly with your business needs, helping you optimize processes and drive growth efficiently."
+      : "Experience smooth Odoo ERP implementation in Saudi Arabia, including Riyadh and Dammam. Our expert team ensures a successful transition that aligns perfectly with your business needs, helping you improve processes and drive growth efficiently."
   },
   {
     id: "migration",
@@ -63,7 +63,7 @@ const getServicesData = (language: Language): ServiceItem[] => [
     title: language === 'ar' ? "ترحيل أودو" : "Odoo Migration",
     description: language === 'ar'
       ? "هل أنت مستعد للترقية؟ اجعل انتقالك إلى أودو خاليًا من المتاعب مع خدمات الترحيل المتخصصة لدينا. نقوم بنقل بياناتك بسلاسة، مما يضمن عدم انقطاع عملياتك، والحفاظ على جميع بياناتك بأقصى قدر من العناية."
-      : "Ready to upgrade? Make your transition to Odoo hassle-free with our expert migration services. We seamlessly transfer your data, ensuring that your processes remain uninterrupted, and all your data is preserved with the utmost care."
+      : "Ready to upgrade? Make your transition to Odoo hassle-free with our expert migration services. We smoothly transfer your data, ensuring that your processes remain uninterrupted, and all your data is preserved with the utmost care."
   },
   {
     id: "training",
@@ -71,7 +71,7 @@ const getServicesData = (language: Language): ServiceItem[] => [
     title: language === 'ar' ? "تدريب أودو" : "Odoo Training",
     description: language === 'ar'
       ? "احصل على تدريب شامل على أودو مع خبرائنا المعتمدين. نقدم برامج تدريبية مخصصة باللغتين العربية والإنجليزية، مصممة لضمان أن فريقك يتقن استخدام نظام أودو بكفاءة وثقة تامة."
-      : "Get comprehensive Odoo training with our certified experts. We offer customized training programs in both Arabic and English, designed to ensure your team masters Odoo system usage with efficiency and complete confidence."
+      : "Get complete Odoo training with our certified experts. We offer custom training programs in both Arabic and English, designed to ensure your team masters Odoo system usage with efficiency and complete confidence."
   },
   {
     id: "support",
@@ -87,7 +87,7 @@ const getServicesData = (language: Language): ServiceItem[] => [
     title: language === 'ar' ? "تكامل أودو" : "Odoo Integration",
     description: language === 'ar'
       ? "اعتمد على فريقنا المتخصص للتكامل السلس مع أودو، المصمم لربط عملك بالأدوات التي تحتاجها للازدهار. مع الدعم المستمر والتخصيص، نضمن أن تكامل أودو يلبي أهداف عملك، ويحافظ على سلاسة وكفاءة العمليات."
-      : "Rely on our expert team for seamless Odoo integration, designed to connect your business with the tools you need to thrive. With ongoing support and customization, we ensure your Odoo integration meets your business goals, keeping operations smooth and efficient."
+      : "Rely on our expert team for smooth Odoo integration, designed to connect your business with the tools you need to thrive. With ongoing support and customization, we ensure your Odoo integration meets your business goals, keeping operations running efficiently."
   },
   {
     id: "aramco-ariba-integration",
@@ -95,7 +95,7 @@ const getServicesData = (language: Language): ServiceItem[] => [
     title: language === 'ar' ? "تكامل أرامكو أريبا" : "Aramco Ariba Integration",
     description: language === 'ar'
       ? "تحقيق التكامل السلس بين نظام أودو وبوابة المشتريات أرامكو أريبا. نساعد الموردين في المملكة العربية السعودية على تبسيط عمليات التوريد، وإدارة أوامر الشراء تلقائيًا، والالتزام بمتطلبات أرامكو السعودية."
-      : "Achieve seamless integration between Odoo and the Aramco Ariba procurement portal. We help Saudi suppliers streamline procurement processes, automatically manage purchase orders, and comply with Saudi Aramco requirements."
+      : "Achieve smooth integration between Odoo and the Aramco Ariba procurement portal. We help Saudi suppliers improve procurement processes, automatically manage purchase orders, and comply with Saudi Aramco requirements."
   },
   {
     id: "zatca-e-invoicing",
@@ -240,8 +240,8 @@ export default function Services() {
           : "Odoo ERP Services in Saudi Arabia - Accurate Management System"
         }
         description={language === 'ar'
-          ? "استكشف خدمات أودو الشاملة من شريك أودو الفضي المعتمد: الاستشارات، التنفيذ، تكامل هيئة الزكاة والضريبة والجمارك، التخصيص، الترحيل، والدعم باللغة العربية للشركات في جميع أنحاء المملكة العربية السعودية."
-          : "Explore comprehensive Odoo services from a certified Silver Partner: consultation, implementation, ZATCA integration, customization, migration, and Arabic support for businesses across Saudi Arabia."
+          ? "استكشف خدمات أودو الكاملة من شريك أودو الرسمي: الاستشارات، التنفيذ، تكامل هيئة الزكاة والضريبة والجمارك، التخصيص، الترحيل، والدعم باللغة العربية للشركات في جميع أنحاء المملكة العربية السعودية."
+          : "Explore complete Odoo services from an Official Partner: consultation, implementation, ZATCA integration, customization, migration, and Arabic support for businesses across Saudi Arabia."
         }
         keywords={language === 'ar'
           ? [
@@ -249,7 +249,7 @@ export default function Services() {
               "خدمات أودو المملكة العربية السعودية", 
               "تنفيذ أودو لتخطيط موارد المؤسسات السعودية", 
               "الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك أودو", 
-              "خدمات شريك أودو الفضي",
+              "خدمات شريك أودو الرسمي",
               "استشارات أودو الرياض", 
               "استشارات أودو الدمام", 
               "استشارات أودو جدة", 
@@ -264,7 +264,7 @@ export default function Services() {
               "Odoo services Saudi Arabia", 
               "Odoo ERP implementation KSA", 
               "ZATCA e-invoicing Odoo", 
-              "Odoo Silver Partner services",
+              "Official Odoo Partner services",
               "Odoo consulting Riyadh", 
               "Odoo consulting Dammam", 
               "Odoo consulting Jeddah", 
@@ -294,8 +294,8 @@ export default function Services() {
               </h1>
               <p className={`text-lg mb-6 ${language === 'ar' ? 'rtl' : ''}`}>
                 {language === 'ar'
-                  ? "بصفتنا شريك أودو الفضي المعتمد مع أكثر من 10 سنوات من الخبرة، نقدم مجموعة كاملة من خدمات أودو في جميع أنحاء المملكة العربية السعودية، مما يساعد الشركات على تنفيذ وتخصيص وتحسين حلول أودو لتخطيط موارد المؤسسات في جميع أنحاء المملكة."
-                  : "As a Certified Odoo Silver Partner with over 10 years of experience, we offer a complete range of Odoo services across Saudi Arabia, helping businesses implement and customize their Odoo ERP solutions throughout the Kingdom."
+                  ? "بصفتنا شريك أودو الرسمي مع أكثر من 10 سنوات من الخبرة، نقدم مجموعة كاملة من خدمات أودو في جميع أنحاء المملكة العربية السعودية، مما يساعد الشركات على تنفيذ وتخصيص وتحسين حلول أودو لتخطيط موارد المؤسسات في جميع أنحاء المملكة."
+                  : "As an Official Odoo Partner with over 10 years of experience, we offer a complete range of Odoo services across Saudi Arabia, helping businesses implement and customize their Odoo ERP solutions throughout the Kingdom."
                 }
               </p>
               <div className="flex justify-center mb-6">
@@ -305,13 +305,13 @@ export default function Services() {
                       <>
                         <span className="ml-1 font-medium">شريك</span>
                         <span className="font-black text-xl mx-1">أودو</span>
-                        <span className="mr-1 font-medium">الفضي المعتمد</span>
+                        <span className="mr-1 font-medium">الرسمي</span>
                       </>
                     ) : (
                       <>
                         <span className="mr-1 font-medium">Certified</span>
                         <span className="font-black text-xl mx-1">Odoo</span>
-                        <span className="ml-1 font-medium">Silver Partner</span>
+                        <span className="ml-1 font-medium">Official Partner</span>
                       </>
                     )
                   }
@@ -384,7 +384,7 @@ export default function Services() {
                 <p className={`text-lg mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
                     ? "تأكد من أن عملك يلبي جميع المتطلبات التنظيمية مع حل الفوترة الإلكترونية المستند إلى أودو. تم بناؤه بواسطة شركاء أودو الفضيين المعتمدين، حلنا متوافق تمامًا مع المرحلة الثانية من لوائح هيئة الزكاة والضريبة والجمارك، وهو مصمم لتبسيط عملية الفوترة الخاصة بك وضمان الامتثال الضريبي السلس للشركات في جميع أنحاء المملكة العربية السعودية."
-                    : "Ensure your business meets all regulatory requirements with our Odoo-based ZATCA e-Invoicing solution. Built by Certified Odoo Silver Partners, our solution is fully compliant with Phase II of ZATCA regulations, designed to simplify your invoicing process and ensure seamless tax compliance for businesses across Saudi Arabia."
+                    : "Ensure your business meets all regulatory requirements with our Odoo-based ZATCA e-Invoicing solution. Built by Official Odoo Partners, our solution is fully compliant with Phase II of ZATCA regulations, designed to simplify your invoicing process and ensure smooth tax compliance for businesses across Saudi Arabia."
                   }
                 </p>
                 

@@ -24,7 +24,7 @@ export default function OdooConsultation() {
         }
         description={language === 'ar'
           ? "استفد من قوة نظام أودو لتخطيط موارد المؤسسات إلى أقصى حد مع خدمات الاستشارة المتخصصة من أكيوريت، شريك أودو الفضي المعتمد في المملكة العربية السعودية."
-          : "Leverage the power of Odoo ERP to its maximum with specialized consultation services from Accurate, Saudi Arabia's certified Odoo Silver Partner."
+          : "Use the power of Odoo ERP to its maximum with specialized consultation services from Accurate, Saudi Arabia's Official Odoo Partner."
         }
         keywords={["Odoo Consultation", "ERP Consultation", "Odoo Saudi Arabia", "Business Process Analysis"]}
       />
@@ -35,7 +35,7 @@ export default function OdooConsultation() {
           <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
             <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
+                {language === 'ar' ? 'شريك أودو الرسمي' : 'OFFICIAL ODOO PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                 {language === 'ar' ? 'استشارات أودو' : 'Odoo Consultation'}
@@ -88,7 +88,7 @@ export default function OdooConsultation() {
             <p className={`text-lg mb-6 text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
               {language === 'ar'
                 ? <>بصفتنا <span className="font-bold text-primary">شريك أودو الفضي المعتمد في المملكة العربية السعودية</span>، نحن شريكك الموثوق في الإدارة لخدمات التحول الرقمي وأتمتة العمليات التجارية. مع أكثر من 10 سنوات من الخبرة في جميع أنحاء المملكة، ساعدنا العديد من الشركات في المملكة العربية السعودية على الوصول إلى الإمكانات الكاملة لأودو.</>
-                : <>As the <span className="font-bold text-primary">Certified Odoo Silver Partner in Saudi Arabia</span>, we're your trusted management partner for digital transformation and business process automation services. With over 10 years of experience throughout the Kingdom, we've helped numerous businesses across Saudi Arabia access Odoo's full potential.</>
+                : <>As the <span className="font-bold text-primary">Official Odoo Partner in Saudi Arabia</span>, we're your trusted management partner for digital transformation and business process automation services. With over 10 years of experience throughout the Kingdom, we've helped numerous businesses across Saudi Arabia access Odoo's full potential.</>
               }
             </p>
             <div className={`flex flex-col sm:flex-row gap-4 ${language === 'ar' ? 'justify-center sm:flex-row-reverse' : 'justify-center'}`}>

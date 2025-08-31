@@ -38,7 +38,7 @@ export default function OdooMigration() {
           <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
             <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
+                {language === 'ar' ? 'شريك أودو الرسمي' : 'OFFICIAL ODOO PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                 {language === 'ar' ? 'ترحيل أودو' : 'Odoo Migration'}
@@ -474,7 +474,7 @@ export default function OdooMigration() {
               <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? 'كشريك أودو الفضي المعتمد مع خبرة واسعة في السوق السعودي، نجمع بين الخبرة التقنية والمعرفة المحلية لضمان عمليات ترحيل سلسة. يفهم فريقنا تعقيدات نقل البيانات، بما في ذلك متطلبات اللغة العربية، وممارسات الأعمال المحلية، واحتياجات الامتثال التنظيمي. نركز على تقليل تعطيل الأعمال مع تعظيم سلامة البيانات.'
-                  : 'As a certified Odoo Silver Partner with extensive experience in the Saudi Arabian market, we combine technical expertise with local knowledge to ensure smooth migrations. Our team understands the complexities of data transfer, including Arabic language requirements, local business practices, and regulatory compliance needs. We focus on minimizing business disruption while maximizing data integrity.'
+                  : 'As an Official Odoo Partner with extensive experience in the Saudi Arabian market, we combine technical expertise with local knowledge to ensure smooth migrations. Our team understands the complexities of data transfer, including Arabic language requirements, local business practices, and regulatory compliance needs. We focus on minimizing business disruption while maximizing data integrity.'
                 }
               </p>
             </div>

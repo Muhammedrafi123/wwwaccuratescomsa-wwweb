@@ -103,7 +103,7 @@ export default function Solutions() {
               "أودو لإدارة دورة حياة المنتج",
               "حلول تخطيط موارد المؤسسات في السعودية",
               "برامج إدارة الأعمال",
-              "شريك أودو الفضي في السعودية",
+              "شريك أودو الرسمي في السعودية",
               "حلول أودو في الرياض"
             ]
           : [
@@ -115,7 +115,7 @@ export default function Solutions() {
               "Odoo PLM", 
               "ERP Solutions Saudi Arabia", 
               "Business Management Software",
-              "Odoo Silver Partner Saudi",
+              "Official Odoo Partner Saudi",
               "Odoo solutions Riyadh"
             ]
         }
