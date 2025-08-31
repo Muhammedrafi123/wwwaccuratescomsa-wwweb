@@ -15,7 +15,6 @@ export default function ManufacturingIndustry() {
 
   // Sticky navigation sections
   const navSections = [
-    { id: 'features', label: 'Features' },
     { id: 'screenshots', label: 'Screenshots' },
     { id: 'all-screens', label: 'All Screens' },
     { id: 'faq', label: 'FAQ' },
