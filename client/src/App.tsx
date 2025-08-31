@@ -53,6 +53,7 @@ const Downloads = lazy(() => import("@/pages/Downloads"));
 
 
 // Industries pages - lazy loaded
+const Industries = lazy(() => import("@/pages/Industries"));
 const ManufacturingIndustry = lazy(() => import("@/pages/ManufacturingIndustry"));
 const HrmsIndustry = lazy(() => import("@/pages/HrmsIndustry"));
 const RentalIndustry = lazy(() => import("@/pages/RentalIndustry"));
@@ -165,6 +166,7 @@ function Router() {
           <Route path="/solutions/equipment-rental" component={EquipmentRental} />
           
           {/* Industries Routes */}
+          <Route path="/industries" component={Industries} />
           <Route path="/industries/manufacturing" component={ManufacturingIndustry} />
           <Route path="/industries/hrms" component={HrmsIndustry} />
           <Route path="/industries/rental" component={RentalIndustry} />
@@ -244,6 +246,7 @@ function Router() {
           <Route path="/ar/solutions/equipment-rental" component={EquipmentRental} />
           
           {/* Arabic Industries Routes */}
+          <Route path="/ar/industries" component={Industries} />
           <Route path="/ar/industries/manufacturing" component={ManufacturingIndustry} />
           <Route path="/ar/industries/hrms" component={HrmsIndustry} />
           <Route path="/ar/industries/rental" component={RentalIndustry} />
