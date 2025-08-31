@@ -204,26 +204,7 @@ export default function ManufacturingIndustry() {
           </div>
         </section>
 
-        {/* Sticky Sub-Navigation */}
-        <nav className="sticky top-0 bg-white border-b z-40 shadow-sm">
-          <div className="container mx-auto px-4">
-            <div className="flex items-center space-x-6 overflow-x-auto py-3">
-              {navSections.map((section) => (
-                <button
-                  key={section.id}
-                  onClick={() => scrollToSection(section.id)}
-                  className={`whitespace-nowrap px-3 py-1 text-sm font-medium transition-colors ${
-                    activeSection === section.id
-                      ? 'text-primary border-b-2 border-primary'
-                      : 'text-gray-600 hover:text-primary'
-                  }`}
-                >
-                  {section.label}
-                </button>
-              ))}
-            </div>
-          </div>
-        </nav>
+        
 
         {/* Module Features */}
         <section id="features" className="py-16 bg-white">
