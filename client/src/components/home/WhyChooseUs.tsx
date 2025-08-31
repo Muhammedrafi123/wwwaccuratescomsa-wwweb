@@ -13,10 +13,10 @@ export default function WhyChooseUs() {
   const reasons = [
     {
       icon: PartnerIcon,
-      title: language === 'en' ? "Certified Odoo Silver Partner" : "شريك أودو الفضي المعتمد",
+      title: language === 'en' ? "Official Odoo Partner" : "شريك أودو الرسمي",
       description: language === 'en' 
-        ? "As a certified Odoo Silver Partner in Saudi Arabia, we deliver official, endorsed solutions with direct Odoo support access."
-        : "بصفتنا شريك أودو الفضي المعتمد في المملكة العربية السعودية، نقدم حلولًا رسمية ومعتمدة مع وصول مباشر لدعم أودو."
+        ? "As an official Odoo Partner in Saudi Arabia, we deliver official, endorsed solutions with direct Odoo support access."
+        : "بصفتنا شريك أودو الرسمي في المملكة العربية السعودية، نقدم حلولًا رسمية ومعتمدة مع وصول مباشر لدعم أودو."
     },
     {
       icon: ExperienceIcon,
@@ -66,8 +66,8 @@ export default function WhyChooseUs() {
           </h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
             {language === 'en'
-              ? "As a Certified Odoo Silver Partner in Saudi Arabia, we provide expert ERP solutions tailored to local business requirements with official Odoo certification."
-              : "بصفتنا شريك أودو الفضي المعتمد في المملكة العربية السعودية، نقدم حلول ERP متخصصة مصممة لمتطلبات الأعمال المحلية مع شهادة أودو الرسمية."
+              ? "As an Official Odoo Partner in Saudi Arabia, we provide expert ERP solutions tailored to local business requirements with official Odoo certification."
+              : "بصفتنا شريك أودو الرسمي في المملكة العربية السعودية، نقدم حلول ERP متخصصة مصممة لمتطلبات الأعمال المحلية مع شهادة أودو الرسمية."
             }
           </p>
         </div>

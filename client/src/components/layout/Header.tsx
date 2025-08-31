@@ -53,14 +53,14 @@ export default function Header() {
             <Link href="/" className="flex items-center">
               <img 
                 src={accurateLogo} 
-                alt="Accurates Management System - Certified Odoo Silver Partner" 
+                alt="Accurates Management System - Official Odoo Partner" 
                 className="h-24 w-auto -my-3"
                 loading="eager"
                 decoding="sync"
               />
             </Link>
             <div className="hidden lg:flex ml-6 bg-gradient-to-r from-[#714B67] to-[#714B67]/90 text-white text-xs font-bold px-4 py-2 rounded-full items-center shadow-md">
-              <span className="mr-1">Certified Odoo Silver Partner in Saudi Arabia</span>
+              <span className="mr-1">Official Odoo Partner in Saudi Arabia</span>
             </div>
           </div>
           

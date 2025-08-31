@@ -126,7 +126,7 @@ app.use((req, res, next) => {
               "@type": "Organization",
               "name": "Accurate Management System",
               "alternateName": "Accurate",
-              "description": "Certified Odoo Silver Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.",
+              "description": "Official Odoo Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.",
               "url": "https://accurates.com.sa",
               "logo": "https://accurates.com.sa/accurate-logo.png",
               "image": "https://accurates.com.sa/accurate-logo.png",
@@ -178,7 +178,7 @@ app.use((req, res, next) => {
                   "name": "Odoo S.A.",
                   "url": "https://www.odoo.com"
                 },
-                "name": "Odoo Silver Partner Certification"
+                "name": "Odoo Partner Certification"
               }
             },
             {
@@ -198,7 +198,7 @@ app.use((req, res, next) => {
             {
               "@type": "ProfessionalService",
               "name": "Accurate Management System",
-              "description": "Certified Odoo Silver Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia",
+              "description": "Official Odoo Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia",
               "url": "https://accurates.com.sa",
               "serviceType": "ERP Implementation and Consulting",
               "areaServed": {
@@ -263,7 +263,7 @@ app.use((req, res, next) => {
         <p>${safeDescription}</p>
         <p>For the full interactive experience, please enable JavaScript or visit: <a href="https://accurates.com.sa${req.path}">https://accurates.com.sa${req.path}</a></p>
         <h2>About Accurate Management System</h2>
-        <p>Accurate Management System is a certified Odoo Silver Partner in Saudi Arabia with over 10 years of expertise in ERP implementation, customization, and digital transformation. We specialize in helping Saudi businesses optimize their operations through tailored Odoo solutions.</p>
+        <p>Accurate Management System is an official Odoo Partner in Saudi Arabia with over 10 years of expertise in ERP implementation, customization, and digital transformation. We specialize in helping Saudi businesses optimize their operations through tailored Odoo solutions.</p>
         <h2>Our Services</h2>
         <ul>
           <li>Odoo ERP Implementation</li>

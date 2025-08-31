@@ -25,7 +25,7 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.contact': 'Contact',
     
     // Hero section
-    'hero.title': 'Certified Odoo Silver Partner in Saudi Arabia',
+    'hero.title': 'Official Odoo Partner in Saudi Arabia',
     'hero.subtitle': 'Empower your business with custom Odoo ERP solutions tailored for Saudi businesses, complete with ZATCA e-invoicing compliance.',
     'hero.button.consultation': 'Schedule a Free Consultation',
     'hero.button.learn': 'Learn About Our Solutions',
@@ -47,7 +47,7 @@ const translations: Record<Language, Record<string, string>> = {
     'services.support.description': 'Comprehensive training and ongoing technical support for your team',
     
     // Stats section
-    'stats.title': 'Certified Odoo Silver Partner',
+    'stats.title': 'Official Odoo Partner',
     'stats.description': 'With over a decade of experience implementing Odoo ERP solutions in Saudi Arabia, our team delivers customized, ZATCA-compliant systems for businesses across the Kingdom.',
     'stats.years': 'Years as Odoo Partner',
     'stats.implementations': 'Odoo Implementations',
@@ -90,7 +90,7 @@ const translations: Record<Language, Record<string, string>> = {
     
     // Call to Action section
     'cta.title': 'Ready to Transform Your Business with Odoo?',
-    'cta.subtitle': 'Contact Saudi Arabia\'s Certified Odoo Silver Partner today and discover how our tailored ERP solutions can help your business grow with ZATCA-compliant systems.',
+    'cta.subtitle': 'Contact Saudi Arabia\'s Official Odoo Partner today and discover how our tailored ERP solutions can help your business grow with ZATCA-compliant systems.',
     'cta.button.consultation': 'Schedule a Free Consultation',
     'cta.button.learn': 'Learn About Odoo Solutions',
     
@@ -99,7 +99,7 @@ const translations: Record<Language, Record<string, string>> = {
     'footer.odooServices': 'Odoo Services',
     'footer.contact': 'Contact Us',
     'footer.copyright': 'All rights reserved.',
-    'footer.certifiedPartner': 'Certified Odoo Silver Partner in Saudi Arabia',
+    'footer.certifiedPartner': 'Official Odoo Partner in Saudi Arabia',
     'footer.zatcaCompliant': 'ZATCA-Compliant E-Invoicing Solutions',
     
     // Contact
@@ -162,7 +162,7 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.contact': 'اتصل بنا',
     
     // Hero section
-    'hero.title': 'شريك أودو الفضي المعتمد في المملكة العربية السعودية',
+    'hero.title': 'شريك أودو الرسمي في المملكة العربية السعودية',
     'hero.subtitle': 'تمكين عملك بحلول أودو ERP المخصصة للشركات السعودية، مع التوافق الكامل مع متطلبات الفاتورة الإلكترونية من هيئة الزكاة والضريبة والجمارك.',
     'hero.button.consultation': 'جدولة استشارة مجانية',
     'hero.button.learn': 'تعرف على حلولنا',
@@ -184,7 +184,7 @@ const translations: Record<Language, Record<string, string>> = {
     'services.support.description': 'تدريب شامل ودعم فني مستمر لفريقك',
     
     // Stats section
-    'stats.title': 'شريك أودو الفضي المعتمد',
+    'stats.title': 'شريك أودو الرسمي',
     'stats.description': 'مع أكثر من عقد من الخبرة في تنفيذ حلول أودو ERP في المملكة العربية السعودية، يقدم فريقنا أنظمة مخصصة متوافقة مع متطلبات هيئة الزكاة والضريبة والجمارك للشركات في جميع أنحاء المملكة.',
     'stats.years': 'سنوات كشريك أودو',
     'stats.implementations': 'تطبيقات أودو',
@@ -227,7 +227,7 @@ const translations: Record<Language, Record<string, string>> = {
     
     // Call to Action section
     'cta.title': 'هل أنت مستعد لتحويل عملك مع أودو؟',
-    'cta.subtitle': 'اتصل بشريك أودو الفضي المعتمد في المملكة العربية السعودية اليوم واكتشف كيف يمكن لحلول ERP المخصصة لدينا مساعدة عملك على النمو مع أنظمة متوافقة مع هيئة الزكاة والضريبة والجمارك.',
+    'cta.subtitle': 'اتصل بشريك أودو الرسمي في المملكة العربية السعودية اليوم واكتشف كيف يمكن لحلول ERP المخصصة لدينا مساعدة عملك على النمو مع أنظمة متوافقة مع هيئة الزكاة والضريبة والجمارك.',
     'cta.button.consultation': 'جدولة استشارة مجانية',
     'cta.button.learn': 'تعرف على حلول أودو',
     
@@ -236,7 +236,7 @@ const translations: Record<Language, Record<string, string>> = {
     'footer.odooServices': 'خدمات أودو',
     'footer.contact': 'اتصل بنا',
     'footer.copyright': 'جميع الحقوق محفوظة.',
-    'footer.certifiedPartner': 'شريك أودو الفضي المعتمد في المملكة العربية السعودية',
+    'footer.certifiedPartner': 'شريك أودو الرسمي في المملكة العربية السعودية',
     'footer.zatcaCompliant': 'حلول الفوترة الإلكترونية المتوافقة مع هيئة الزكاة والضريبة والجمارك',
     
     // Contact

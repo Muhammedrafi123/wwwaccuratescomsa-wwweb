@@ -119,7 +119,7 @@ export async function sendAutoReply(customerEmail: string, customerName: string)
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
       <div style="text-align: center; margin-bottom: 30px;">
         <h1 style="color: #1ea18c; margin: 0;">Accurate Management System</h1>
-        <p style="color: #666; margin: 5px 0 0 0;">Certified Odoo Silver Partner in Saudi Arabia</p>
+        <p style="color: #666; margin: 5px 0 0 0;">Official Odoo Partner in Saudi Arabia</p>
       </div>
       
       <h2 style="color: #333;">Thank you for contacting us!</h2>

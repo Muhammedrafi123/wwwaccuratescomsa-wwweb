@@ -1,7 +1,7 @@
 # Accurates Management System
 
 ## Overview
-This is a full-stack web application for Accurates Management System, an Odoo Silver Partner in Saudi Arabia. The application serves as a comprehensive business website and client management platform, built with React (frontend) and Express.js (backend), offering multi-language support (English/Arabic). Its purpose is to provide a robust online presence, streamline client interactions, and manage business content effectively.
+This is a full-stack web application for Accurates Management System, an Official Odoo Partner in Saudi Arabia. The application serves as a comprehensive business website and client management platform, built with React (frontend) and Express.js (backend), offering multi-language support (English/Arabic). Its purpose is to provide a robust online presence, streamline client interactions, and manage business content effectively.
 
 ## User Preferences
 Preferred communication style: Simple, everyday language.

@@ -97,8 +97,8 @@ export default function Services() {
           </h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
             {language === 'en' 
-              ? 'As a Certified Odoo Silver Partner, we offer comprehensive ERP solutions tailored specifically for Saudi businesses with local regulations and requirements in mind.'
-              : 'بصفتنا شريك أودو الفضي المعتمد، نقدم حلول ERP شاملة مصممة خصيصًا للشركات السعودية مع مراعاة اللوائح والمتطلبات المحلية.'
+              ? 'As an Official Odoo Partner, we offer comprehensive ERP solutions tailored specifically for Saudi businesses with local regulations and requirements in mind.'
+              : 'بصفتنا شريك أودو الرسمي، نقدم حلول ERP شاملة مصممة خصيصًا للشركات السعودية مع مراعاة اللوائح والمتطلبات المحلية.'
             }
           </p>
         </div>

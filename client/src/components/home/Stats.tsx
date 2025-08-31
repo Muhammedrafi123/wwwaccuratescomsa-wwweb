@@ -32,7 +32,7 @@ export default function Stats() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-10">
           <h2 className="text-3xl font-black text-[#000000] mb-4">
-            {language === 'en' ? "Certified Odoo Silver Partner" : "شريك أودو الفضي المعتمد"}
+            {language === 'en' ? "Official Odoo Partner" : "شريك أودو الرسمي"}
           </h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
             {language === 'en' 

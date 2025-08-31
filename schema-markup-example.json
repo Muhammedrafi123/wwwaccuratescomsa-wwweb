@@ -5,7 +5,7 @@
       "@type": "Organization",
       "name": "Accurate Management System",
       "alternateName": "Accurate",
-      "description": "Certified Odoo Silver Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.",
+      "description": "Official Odoo Partner in Saudi Arabia specializing in ERP implementation, customization, and digital transformation solutions for businesses across various industries.",
       "url": "https://accurates.com.sa",
       "logo": "/accurate-logo.png",
       "image": "/accurate-logo.png",
@@ -60,7 +60,7 @@
           "name": "Odoo S.A.",
           "url": "https://www.odoo.com"
         },
-        "name": "Odoo Silver Partner Certification"
+        "name": "Odoo Partner Certification"
       },
       "serviceArea": {
         "@type": "AdministrativeArea",
@@ -110,7 +110,7 @@
     {
       "@type": "ProfessionalService",
       "name": "Accurate Management System",
-      "description": "Certified Odoo Silver Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia",
+      "description": "Official Odoo Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia",
       "url": "https://accurates.com.sa",
       "telephone": "+966 53 632 6303",
       "email": "info@accurates.com.sa",

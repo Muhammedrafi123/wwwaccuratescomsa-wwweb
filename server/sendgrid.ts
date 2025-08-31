@@ -114,7 +114,7 @@ export async function sendAutoReply(customerEmail: string, customerName: string)
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
       <div style="text-align: center; margin-bottom: 30px;">
         <h1 style="color: #1ea18c; margin: 0;">Accurate Management System</h1>
-        <p style="color: #666; margin: 5px 0;">Certified Odoo Silver Partner in Saudi Arabia</p>
+        <p style="color: #666; margin: 5px 0;">Official Odoo Partner in Saudi Arabia</p>
       </div>
       
       <h2 style="color: #333;">Thank you for contacting us, ${customerName}!</h2>
@@ -127,7 +127,7 @@ export async function sendAutoReply(customerEmail: string, customerName: string)
       <div style="background-color: #f8f9fa; padding: 20px; border-radius: 8px; margin: 20px 0;">
         <h3 style="color: #1ea18c; margin-top: 0;">Why Choose Accurate?</h3>
         <ul style="color: #555; line-height: 1.6;">
-          <li>Certified Odoo Silver Partner</li>
+          <li>Official Odoo Partner</li>
           <li>120+ Successful Odoo Projects</li>
           <li>Serving 14+ regions across Saudi Arabia</li>
           <li>Specialized in local compliance (ZATCA, Aramco)</li>
@@ -160,7 +160,7 @@ Dear ${customerName},
 We have received your inquiry and appreciate your interest in our Odoo ERP solutions. Our team will review your message and get back to you within 24 hours.
 
 Why Choose Accurate?
-- Certified Odoo Silver Partner
+- Official Odoo Partner
 - 120+ Successful Odoo Projects  
 - Serving 14+ regions across Saudi Arabia
 - Specialized in local compliance (ZATCA, Aramco)

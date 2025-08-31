@@ -95,7 +95,7 @@ export default function PricingPromo() {
                   <div className="flex flex-wrap items-center gap-6 text-sm text-gray-600">
                     <div className="flex items-center gap-2">
                       <CheckCircle className="h-4 w-4 text-primary" />
-                      <span>{language === 'ar' ? 'شريك أودو فضي معتمد' : 'Certified Odoo Silver Partner'}</span>
+                      <span>{language === 'ar' ? 'شريك أودو رسمي' : 'Official Odoo Partner'}</span>
                     </div>
                     <div className="flex items-center gap-2">
                       <CheckCircle className="h-4 w-4 text-primary" />

@@ -342,11 +342,11 @@ export default function OdooPartnerBlogPost() {
               <div className={`flex mb-4 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
                   <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
-                    {language === 'ar' ? 'معتمد' : 'Certified'}
+                    {language === 'ar' ? 'رسمي' : 'Official'}
                   </span>
                   <span className="font-black text-xl mx-1">Odoo</span>
                   <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
-                    {language === 'ar' ? 'شريك فضي' : 'Silver Partner'}
+                    {language === 'ar' ? 'شريك رسمي' : 'Partner'}
                   </span>
                 </div>
               </div>

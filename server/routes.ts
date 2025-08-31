@@ -14,7 +14,7 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
     if (page && page.isActive) {
       return {
         title: page.seoTitle || page.title || "Accurate Management System",
-        description: page.seoDescription || "Professional Odoo ERP solutions from certified Silver Partner in Saudi Arabia",
+        description: page.seoDescription || "Professional Odoo ERP solutions from official Partner in Saudi Arabia",
         keywords: page.seoKeywords || "Odoo Saudi Arabia, ERP implementation, business management"
       };
     }
@@ -24,13 +24,13 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
   // Comprehensive meta data for all pages
   const pageMetaData: { [key: string]: { title: string; description: string; keywords: string } } = {
     "/": {
-      title: "Accurate Management System | Certified Odoo Silver Partner in Saudi Arabia",
-      description: "Leading Odoo Silver Partner in Saudi Arabia offering ERP implementation, customization & support. Transform your business with our certified Odoo solutions.",
+      title: "Accurate Management System | Official Odoo Partner in Saudi Arabia",
+      description: "Leading Official Odoo Partner in Saudi Arabia offering ERP implementation, customization & support. Transform your business with our certified Odoo solutions.",
       keywords: "Odoo Saudi Arabia, ERP implementation, Odoo partner, business management, Accurate Management Systems"
     },
     "/about": {
       title: "About Us | Accurate Management Systems - Your Trusted Odoo Partner",
-      description: "Learn about Accurate Management Systems, your trusted Odoo Silver Partner in Saudi Arabia with years of ERP implementation experience.",
+      description: "Learn about Accurate Management Systems, your trusted Official Odoo Partner in Saudi Arabia with years of ERP implementation experience.",
       keywords: "About Accurate, Odoo partner, ERP consulting, Saudi Arabia"
     },
     "/services": {
@@ -95,7 +95,7 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
     },
     "/resources": {
       title: "Odoo Resources | Training Videos, Blog Articles & Demos",
-      description: "Comprehensive Odoo resources including professional training videos, expert blog articles, live demos, and implementation samples from certified Silver Partner.",
+      description: "Comprehensive Odoo resources including professional training videos, expert blog articles, live demos, and implementation samples from official Partner.",
       keywords: "Odoo resources, training videos, blog articles, demos, implementation samples, ERP resources Saudi Arabia"
     },
     "/resources/training-materials": {
@@ -208,13 +208,13 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
   // Arabic pages
   const arabicMetaData: { [key: string]: { title: string; description: string; keywords: string } } = {
     "/ar": {
-      title: "أكيوريت لأنظمة الإدارة | شريك أودو الفضي المعتمد في السعودية",
+      title: "أكيوريت لأنظمة الإدارة | شريك أودو الرسمي في السعودية",
       description: "الشريك الرائد لأودو في السعودية يقدم تنفيذ أنظمة تخطيط موارد المؤسسات والتخصيص والدعم. حوّل عملك بحلول أودو المعتمدة.",
       keywords: "أودو السعودية, تنفيذ ERP, شريك أودو, إدارة الأعمال"
     },
     "/ar/about": {
       title: "من نحن | أكيوريت لأنظمة الإدارة - شريك أودو الموثوق",
-      description: "تعرف على أكيوريت لأنظمة الإدارة، شريك أودو الفضي الموثوق في السعودية مع سنوات من الخبرة في تنفيذ أنظمة تخطيط موارد المؤسسات.",
+      description: "تعرف على أكيوريت لأنظمة الإدارة، شريك أودو الرسمي الموثوق في السعودية مع سنوات من الخبرة في تنفيذ أنظمة تخطيط موارد المؤسسات.",
       keywords: "عن أكيوريت, شريك أودو, استشارات ERP, السعودية"
     },
     "/ar/services": {
@@ -224,7 +224,7 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
     },
     "/ar/resources": {
       title: "موارد أودو | فيديوهات التدريب ومقالات المدونة والعروض التوضيحية",
-      description: "موارد أودو الشاملة تتضمن فيديوهات تدريبية احترافية ومقالات خبراء وعروض مباشرة ونماذج تنفيذ من الشريك الفضي المعتمد.",
+      description: "موارد أودو الشاملة تتضمن فيديوهات تدريبية احترافية ومقالات خبراء وعروض مباشرة ونماذج تنفيذ من الشريك الرسمي.",
       keywords: "موارد أودو, فيديوهات تدريبية, مقالات المدونة, عروض توضيحية, نماذج التنفيذ, موارد ERP السعودية"
     },
     "/ar/contact": {
@@ -278,7 +278,7 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
 
   // Default fallback
   return {
-    title: "Accurate Management Systems | Certified Odoo Silver Partner in Saudi Arabia",
+    title: "Accurate Management Systems | Official Odoo Partner in Saudi Arabia",
     description: "Professional Odoo ERP services from Accurate Management Systems, your trusted Odoo partner in Saudi Arabia.",
     keywords: "Odoo Saudi Arabia, ERP solutions, business management"
   };

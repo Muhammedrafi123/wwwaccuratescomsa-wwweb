@@ -16,7 +16,7 @@ export default function About() {
       "@type": "Organization",
       "name": "Accurate Management System",
       "alternateName": "Accurate",
-      "description": "Certified Odoo Silver Partner in Saudi Arabia with over 10 years of experience in ERP implementation and business digital transformation",
+      "description": "Official Odoo Partner in Saudi Arabia with over 10 years of experience in ERP implementation and business digital transformation",
       "url": "https://accurates.com.sa",
       "logo": "https://accurates.com.sa/assets/accurate-logo-CCMRPRCd.png",
       "foundingDate": "2014",
@@ -34,7 +34,7 @@ export default function About() {
       "hasCredential": {
         "@type": "EducationalOccupationalCredential",
         "credentialCategory": "Professional Certification",
-        "name": "Odoo Silver Partner",
+        "name": "Odoo Partner",
         "recognizedBy": {
           "@type": "Organization",
           "name": "Odoo S.A.",
@@ -91,17 +91,17 @@ export default function About() {
     <>
       <SEO
         title={language === 'ar' 
-          ? "عن أكيوريت لأنظمة الإدارة - شريك أودو الفضي المعتمد" 
-          : "About Accurate Management System - Certified Odoo Silver Partner"
+          ? "عن أكيوريت لأنظمة الإدارة - شريك أودو الرسمي" 
+          : "About Accurate Management System - Official Odoo Partner"
         }
         description={language === 'ar'
-          ? "تعرف على أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد في المملكة العربية السعودية مع أكثر من 10 سنوات من الخبرة في تنفيذ أنظمة تخطيط موارد المؤسسات."
-          : "Learn about Accurate Management System, a certified Odoo Silver Partner in Saudi Arabia with over 10 years of experience in ERP implementation and digital transformation."
+          ? "تعرف على أكيوريت لأنظمة الإدارة، شريك أودو الرسمي في المملكة العربية السعودية مع أكثر من 10 سنوات من الخبرة في تنفيذ أنظمة تخطيط موارد المؤسسات."
+          : "Learn about Accurate Management System, an official Odoo Partner in Saudi Arabia with over 10 years of experience in ERP implementation and digital transformation."
         }
         keywords={language === 'ar'
           ? [
               "نظام الإدارة الدقيقة",
-              "شريك أودو الفضي المملكة العربية السعودية", 
+              "شريك أودو الرسمي المملكة العربية السعودية", 
               "شريك أودو معتمد السعودية", 
               "خبرة تنفيذ تخطيط موارد المؤسسات",
               "مستشارو أودو الدمام", 
@@ -114,7 +114,7 @@ export default function About() {
             ]
           : [
               "Accurate Management System",
-              "Odoo Silver Partner Saudi Arabia", 
+              "Odoo Partner Saudi Arabia", 
               "Odoo certified partner KSA", 
               "ERP implementation expertise",
               "Odoo consultants Dammam", 
@@ -142,14 +142,14 @@ export default function About() {
             <div className="max-w-4xl mx-auto">
               <h1 className="text-4xl font-black text-[#000000] text-center mb-8">
                 {language === 'ar' 
-                  ? "شريك أودو الفضي الموثوق به في المملكة العربية السعودية"
-                  : "Your Trusted Odoo Silver Partner in Saudi Arabia"
+                  ? "شريك أودو الرسمي الموثوق به في المملكة العربية السعودية"
+                  : "Your Trusted Odoo Partner in Saudi Arabia"
                 }
               </h1>
               <p className={`text-lg mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
-                  ? "مرحبًا بك في أكيوريت لأنظمة الإدارة، شريك أودو الفضي المعتمد مع أكثر من 12 عامًا من الخبرة في خدمة الشركات في جميع أنحاء المملكة العربية السعودية. من خلال خبرتنا المتخصصة في أودو ERP، نجحنا في تنفيذ أكثر من 120 حل أودو للشركات السعودية من جميع الأحجام."
-                  : "Welcome to Accurate Management System, a Certified Odoo Silver Partner with over 12 years of experience serving businesses throughout Saudi Arabia. Through our specialized Odoo ERP expertise, we've successfully implemented 120+ Odoo solutions for Saudi businesses of all sizes."
+                  ? "مرحبًا بك في أكيوريت لأنظمة الإدارة، شريك أودو الرسمي مع أكثر من 12 عامًا من الخبرة في خدمة الشركات في جميع أنحاء المملكة العربية السعودية. من خلال خبرتنا المتخصصة في أودو ERP، نجحنا في تنفيذ أكثر من 120 حل أودو للشركات السعودية من جميع الأحجام."
+                  : "Welcome to Accurate Management System, an Official Odoo Partner with over 12 years of experience serving businesses throughout Saudi Arabia. Through our specialized Odoo ERP expertise, we've successfully implemented 120+ Odoo solutions for Saudi businesses of all sizes."
                 }
               </p>
               <div className="flex justify-center my-6">
@@ -159,13 +159,13 @@ export default function About() {
                       <>
                         <span className="ml-1 font-medium">شريك</span>
                         <span className="font-black text-xl mx-1">أودو</span>
-                        <span className="mr-1 font-medium">الفضي المعتمد</span>
+                        <span className="mr-1 font-medium">الرسمي</span>
                       </>
                     ) : (
                       <>
-                        <span className="mr-1 font-medium">Certified</span>
+                        <span className="mr-1 font-medium">Official</span>
                         <span className="font-black text-xl mx-1">Odoo</span>
-                        <span className="ml-1 font-medium">Silver Partner</span>
+                        <span className="ml-1 font-medium">Partner</span>
                       </>
                     )
                   }
