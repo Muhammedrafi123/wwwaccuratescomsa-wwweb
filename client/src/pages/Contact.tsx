@@ -80,8 +80,8 @@ export default function Contact() {
           : "Contact Your Odoo Partner in Saudi Arabia"
         }
         description={language === 'ar'
-          ? "تواصل مع أكيوريت لإدارة الأنظمة، شريك أودو الفضي الموثوق مع أكثر من 10 سنوات من الخبرة في جميع أنحاء المملكة العربية السعودية. اتصل بنا للاستفسارات حول أودو، أو الدعم، أو لجدولة استشارة."
-          : "Get in touch with Accurate Management System, your trusted Odoo Silver Partner with over 10 years of experience across Saudi Arabia. Contact us for Odoo inquiries, support, or to schedule a consultation."
+          ? "تواصل مع أكيوريت لإدارة الأنظمة، شريك أودو الرسمي الموثوق مع أكثر من 10 سنوات من الخبرة في جميع أنحاء المملكة العربية السعودية. اتصل بنا للاستفسارات حول أودو، أو الدعم، أو لجدولة استشارة."
+          : "Get in touch with Accurate Management System, your trusted Official Odoo Partner with over 10 years of experience across Saudi Arabia. Contact us for Odoo inquiries, support, or to schedule a consultation."
         }
         keywords={language === 'ar'
           ? [
@@ -125,8 +125,8 @@ export default function Contact() {
               </h1>
               <p className="text-lg mb-6">
                 {language === 'ar'
-                  ? "نود أن نسمع منك. بصفتنا شريك أودو فضي معتمد، فإن فريقنا من متخصصي أودو مستعد لمناقشة كيف يمكننا مساعدة عملك على النمو من خلال حلول تخطيط موارد المؤسسات أودو المخصصة."
-                  : "We'd love to hear from you. As a Certified Odoo Silver Partner, our team of Odoo specialists is ready to discuss how we can help your business grow with tailored Odoo ERP solutions."
+                  ? "نود أن نسمع منك. بصفتنا شريك أودو رسمي، فإن فريقنا من متخصصي أودو مستعد لمناقشة كيف يمكننا مساعدة عملك على النمو من خلال حلول تخطيط موارد المؤسسات أودو المصممة خصيصاً."
+                  : "We'd love to hear from you. As an Official Odoo Partner, our team of Odoo specialists is ready to discuss how we can help your business grow with custom Odoo ERP solutions."
                 }
               </p>
               <div className="flex justify-center mb-6">
@@ -135,13 +135,13 @@ export default function Contact() {
                     <>
                       <span className="ml-1 font-medium">شريك</span>
                       <span className="font-black text-xl mx-1">أودو</span>
-                      <span className="mr-1 font-medium">فضي معتمد</span>
+                      <span className="mr-1 font-medium">رسمي</span>
                     </>
                   ) : (
                     <>
-                      <span className="mr-1 font-medium">Certified</span>
+                      <span className="mr-1 font-medium">Official</span>
                       <span className="font-black text-xl mx-1">Odoo</span>
-                      <span className="ml-1 font-medium">Silver Partner</span>
+                      <span className="ml-1 font-medium">Partner</span>
                     </>
                   )}
                 </div>
