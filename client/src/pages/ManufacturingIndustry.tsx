@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useState, useEffect } from "react";
-import { MessageCircle, ExternalLink } from "lucide-react";
+import { MessageCircle, ExternalLink, Factory, Cog, Gauge, BarChart3 } from "lucide-react";
 
 export default function ManufacturingIndustry() {
   const hreflangLinks = useHreflang();
@@ -15,14 +15,8 @@ export default function ManufacturingIndustry() {
 
   // Sticky navigation sections
   const navSections = [
-    { id: 'overview', label: 'Overview' },
-    { id: 'work-centers', label: 'Work Centers' },
-    { id: 'manufacturing-orders', label: 'Manufacturing Orders' },
-    { id: 'work-orders', label: 'Work Orders' },
-    { id: 'oee', label: 'OEE' },
-    { id: 'production-analysis', label: 'Production Analysis' },
-    { id: 'scrap-unbuild', label: 'Scrap & Unbuild' },
-    { id: 'work-centers-overview', label: 'Work Centers Overview' },
+    { id: 'features', label: 'Features' },
+    { id: 'screenshots', label: 'Screenshots' },
     { id: 'all-screens', label: 'All Screens' },
     { id: 'faq', label: 'FAQ' },
     { id: 'book-demo', label: 'Book Demo' }
@@ -162,7 +156,7 @@ export default function ManufacturingIndustry() {
           "Production Management"
         ]}
         ogType="website"
-        alternateLanguages={hreflangLinks}
+        alternateLanguages={hreflangLinks.map(link => ({ hrefLang: link.hreflang, href: link.href }))}
       />
 
       <main className="overflow-hidden">
@@ -171,7 +165,7 @@ export default function ManufacturingIndustry() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-black mb-6 tracking-tight">
-                Odoo Manufacturing for Saudi Arabia (KSA)
+                Odoo Manufacturing
               </h1>
               
               <p className="text-xl md:text-2xl mb-8 font-medium text-teal-50 max-w-4xl mx-auto">
@@ -200,24 +194,13 @@ export default function ManufacturingIndustry() {
                 size="lg" 
                 variant="secondary" 
                 className="rounded-full px-8 shadow-lg mb-8"
-                onClick={() => scrollToSection('overview')}
+                onClick={() => scrollToSection('book-demo')}
               >
                 <ExternalLink className="h-5 w-5 mr-2" />
-                See it live
+                Request a demo
               </Button>
             </div>
             
-            {/* Hero Image */}
-            <div className="max-w-5xl mx-auto">
-              <div className="bg-white/10 p-4 rounded-2xl backdrop-blur-sm border border-white/20">
-                <img
-                  src="/assets/mrp/03-manufacturing-orders-overview.png"
-                  alt="Manufacturing Orders Overview"
-                  className="w-full rounded-lg shadow-xl"
-                  loading="eager"
-                />
-              </div>
-            </div>
           </div>
         </section>
 
@@ -242,7 +225,53 @@ export default function ManufacturingIndustry() {
           </div>
         </nav>
 
+        {/* Module Features */}
+        <section id="features" className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <h2 className="text-3xl font-black text-center mb-12 text-gray-900">
+                Odoo Manufacturing Module
+              </h2>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <Card className="text-center p-6">
+                  <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <Factory className="h-6 w-6 text-primary" />
+                  </div>
+                  <h3 className="font-bold mb-2">Production Planning</h3>
+                  <p className="text-sm text-gray-600">Schedule and manage manufacturing orders efficiently</p>
+                </Card>
+                
+                <Card className="text-center p-6">
+                  <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <Cog className="h-6 w-6 text-primary" />
+                  </div>
+                  <h3 className="font-bold mb-2">Work Centers</h3>
+                  <p className="text-sm text-gray-600">Configure capacity, costing, and efficiency targets</p>
+                </Card>
+                
+                <Card className="text-center p-6">
+                  <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <Gauge className="h-6 w-6 text-primary" />
+                  </div>
+                  <h3 className="font-bold mb-2">OEE Tracking</h3>
+                  <p className="text-sm text-gray-600">Monitor overall equipment effectiveness</p>
+                </Card>
+                
+                <Card className="text-center p-6">
+                  <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <BarChart3 className="h-6 w-6 text-primary" />
+                  </div>
+                  <h3 className="font-bold mb-2">Analytics</h3>
+                  <p className="text-sm text-gray-600">Real-time production insights and reporting</p>
+                </Card>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Section Blocks - Screenshot First */}
+        <section id="screenshots">
         <div className="py-8">
           {sections.map((section, index) => (
             <section 
@@ -288,6 +317,7 @@ export default function ManufacturingIndustry() {
             </section>
           ))}
         </div>
+        </section>
 
         {/* All Screens Gallery */}
         <section id="all-screens" className="py-16 bg-white">
@@ -352,7 +382,7 @@ export default function ManufacturingIndustry() {
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" variant="secondary" className="rounded-full px-8 shadow-lg">
-                  Book a Saudi demo
+                  Request a demo
                 </Button>
                 <Button 
                   size="lg" 
