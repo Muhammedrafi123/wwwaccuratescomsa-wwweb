@@ -207,7 +207,7 @@ export default function Industries() {
                             className="w-full group-hover:bg-primary/90 transition-colors"
                             size="lg"
                           >
-                            View Screenshots
+                            Take Product Tour
                             <ArrowRight className="h-4 w-4 ml-2" />
                           </Button>
                         </Link>
