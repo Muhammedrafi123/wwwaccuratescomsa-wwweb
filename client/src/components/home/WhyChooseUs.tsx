@@ -43,8 +43,8 @@ export default function WhyChooseUs() {
       icon: CustomersIcon,
       title: language === 'en' ? "Multilingual Odoo Support" : "دعم أودو متعدد اللغات",
       description: language === 'en'
-        ? "Our Arabic and English-speaking Odoo consultants provide seamless technical support and training across Saudi Arabia."
-        : "يقدم مستشارو أودو لدينا الناطقون باللغتين العربية والإنجليزية دعمًا فنيًا سلسًا وتدريبًا في جميع أنحاء المملكة العربية السعودية."
+        ? "Our Arabic and English-speaking Odoo consultants provide reliable technical support and training across Saudi Arabia."
+        : "يقدم مستشارو أودو لدينا الناطقون باللغتين العربية والإنجليزية دعمًا فنيًا موثوقًا وتدريبًا في جميع أنحاء المملكة العربية السعودية."
     },
     {
       icon: BusinessFocusIcon,
@@ -66,7 +66,7 @@ export default function WhyChooseUs() {
           </h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
             {language === 'en'
-              ? "As an Official Odoo Partner in Saudi Arabia, we provide expert ERP solutions tailored to local business requirements with official Odoo certification."
+              ? "As an Official Odoo Partner in Saudi Arabia, we provide expert ERP solutions designed for local business requirements with official Odoo certification."
               : "بصفتنا شريك أودو الرسمي في المملكة العربية السعودية، نقدم حلول ERP متخصصة مصممة لمتطلبات الأعمال المحلية مع شهادة أودو الرسمية."
             }
           </p>

@@ -119,7 +119,7 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "Accurate Management System",
-    "description": "Certified Odoo Silver Partner providing comprehensive ERP implementation and business transformation services in Saudi Arabia",
+    "description": "Certified Odoo Silver Partner providing ERP implementation and business transformation services in Saudi Arabia",
     "url": "https://accurates.com.sa",
     "serviceType": "ERP Implementation and Consulting",
     "address": {

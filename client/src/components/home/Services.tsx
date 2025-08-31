@@ -18,8 +18,8 @@ export default function Services() {
       icon: ConsultationIcon,
       title: language === 'en' ? "Odoo Consultation" : "استشارات أودو",
       description: language === 'en' 
-        ? "Expert Odoo guidance tailored to Saudi business requirements and regulations."
-        : "خبرة متخصصة في أودو مصممة لتلبية متطلبات ولوائح الأعمال السعودية.",
+        ? "Expert Odoo guidance for Saudi business requirements and regulations."
+        : "خبرة متخصصة في أودو لتلبية متطلبات ولوائح الأعمال السعودية.",
       colorClass: "bg-primary/10 text-primary",
       url: "/services/odoo-consultation"
     },
@@ -27,8 +27,8 @@ export default function Services() {
       icon: ConsultationIcon,
       title: language === 'en' ? "Gap Analysis" : "تحليل الفجوات",
       description: language === 'en'
-        ? "Comprehensive assessment of your needs and how Odoo can address them effectively."
-        : "تقييم شامل لاحتياجاتك وكيف يمكن لأودو تلبيتها بفعالية.",
+        ? "Assessment of your needs and how Odoo can address them effectively."
+        : "تقييم لاحتياجاتك وكيف يمكن لأودو تلبيتها بفعالية.",
       colorClass: "bg-accent/10 text-accent",
       url: "/services/odoo-gap-analysis"
     },
@@ -36,7 +36,7 @@ export default function Services() {
       icon: CustomizationIcon,
       title: language === 'en' ? "Odoo Customization" : "تخصيص أودو",
       description: language === 'en'
-        ? "Tailored Odoo modules and features to match your unique business processes."
+        ? "Custom Odoo modules and features to match your unique business processes."
         : "وحدات وميزات أودو مخصصة لتتناسب مع عمليات عملك الفريدة.",
       colorClass: "bg-secondary/10 text-secondary",
       url: "/services/odoo-customization"
@@ -45,8 +45,8 @@ export default function Services() {
       icon: IntegrationsIcon,
       title: language === 'en' ? "Odoo Integration" : "تكامل أودو",
       description: language === 'en'
-        ? "Seamless integration with existing systems, ZATCA, and third-party applications."
-        : "تكامل سلس مع الأنظمة الحالية، هيئة الزكاة والضريبة والجمارك، والتطبيقات الخارجية.",
+        ? "Easy integration with existing systems, ZATCA, and third-party applications."
+        : "تكامل سهل مع الأنظمة الحالية، هيئة الزكاة والضريبة والجمارك، والتطبيقات الخارجية.",
       colorClass: "bg-accent/10 text-accent",
       url: "/services/odoo-integration"
     },
@@ -63,8 +63,8 @@ export default function Services() {
       icon: MigrationIcon,
       title: language === 'en' ? "Odoo Migration" : "ترحيل البيانات",
       description: language === 'en'
-        ? "Smooth transition from legacy systems to Odoo with data integrity guaranteed."
-        : "انتقال سلس من الأنظمة القديمة إلى أودو مع ضمان سلامة البيانات.",
+        ? "Safe transition from legacy systems to Odoo with data integrity guaranteed."
+        : "انتقال آمن من الأنظمة القديمة إلى أودو مع ضمان سلامة البيانات.",
       colorClass: "bg-secondary/10 text-secondary",
       url: "/services/odoo-migration"
     },
@@ -72,8 +72,8 @@ export default function Services() {
       icon: SupportIcon,
       title: language === 'en' ? "Odoo Training" : "تدريب أودو",
       description: language === 'en'
-        ? "Comprehensive Odoo training programs for users and administrators in Arabic and English."
-        : "برامج تدريب شاملة على أودو للمستخدمين والمديرين باللغتين العربية والإنجليزية.",
+        ? "Complete Odoo training programs for users and administrators in Arabic and English."
+        : "برامج تدريب كاملة على أودو للمستخدمين والمديرين باللغتين العربية والإنجليزية.",
       colorClass: "bg-accent/10 text-accent",
       url: "/services/odoo-training"
     },
@@ -97,8 +97,8 @@ export default function Services() {
           </h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
             {language === 'en' 
-              ? 'As an Official Odoo Partner, we offer comprehensive ERP solutions tailored specifically for Saudi businesses with local regulations and requirements in mind.'
-              : 'بصفتنا شريك أودو الرسمي، نقدم حلول ERP شاملة مصممة خصيصًا للشركات السعودية مع مراعاة اللوائح والمتطلبات المحلية.'
+              ? 'As an Official Odoo Partner, we offer ERP solutions designed for Saudi businesses with local regulations and requirements in mind.'
+              : 'بصفتنا شريك أودو الرسمي، نقدم حلول ERP مصممة للشركات السعودية مع مراعاة اللوائح والمتطلبات المحلية.'
             }
           </p>
         </div>

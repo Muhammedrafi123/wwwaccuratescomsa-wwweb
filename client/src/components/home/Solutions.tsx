@@ -18,7 +18,7 @@ export default function Solutions() {
           </h2>
           <p className="text-neutral-800 max-w-2xl mx-auto">
             {language === 'en'
-              ? "As leaders in ZATCA-compliant e-invoicing and industry-specific solutions, we deliver specialized Odoo implementations tailored for Saudi businesses."
+              ? "As leaders in ZATCA-compliant e-invoicing and industry-specific solutions, we deliver specialized Odoo implementations designed for Saudi businesses."
               : "كروّاد في حلول الفوترة الإلكترونية المتوافقة مع هيئة الزكاة والضريبة والجمارك والحلول الخاصة بالصناعة، نقدم تطبيقات أودو متخصصة مصممة للشركات السعودية."
             }
           </p>
@@ -87,8 +87,8 @@ export default function Solutions() {
               </h3>
               <p className="opacity-90 text-base">
                 {language === 'en'
-                  ? "Seamless vendor operations with Aramco"
-                  : "عمليات سلسة للموردين مع أرامكو"
+                  ? "Efficient vendor operations with Aramco"
+                  : "عمليات فعالة للموردين مع أرامكو"
                 }
               </p>
             </div>
