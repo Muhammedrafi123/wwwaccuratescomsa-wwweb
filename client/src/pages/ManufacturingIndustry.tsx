@@ -173,15 +173,16 @@ export default function ManufacturingIndustry() {
                 </Badge>
               </div>
               
-              <Button 
-                size="lg" 
-                variant="secondary" 
-                className="rounded-full px-8 shadow-lg mb-8"
-                onClick={() => scrollToSection('book-demo')}
-              >
-                <ExternalLink className="h-5 w-5 mr-2" />
-                Request a demo
-              </Button>
+              <Link href="/contact">
+                <Button 
+                  size="lg" 
+                  variant="secondary" 
+                  className="rounded-full px-8 shadow-lg mb-4"
+                >
+                  <ExternalLink className="h-5 w-5 mr-2" />
+                  Request a demo
+                </Button>
+              </Link>
             </div>
             
           </div>
@@ -190,7 +191,7 @@ export default function ManufacturingIndustry() {
         
 
         {/* Module Features */}
-        <section id="features" className="py-16 bg-white">
+        <section id="features" className="py-12 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
               <h2 className="text-3xl font-black text-center mb-12 text-gray-900">
@@ -430,7 +431,7 @@ export default function ManufacturingIndustry() {
         </section>
 
         {/* Final CTA */}
-        <section id="book-demo" className="py-16 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+        <section id="book-demo" className="py-12 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <h2 className="text-3xl font-black mb-8">
