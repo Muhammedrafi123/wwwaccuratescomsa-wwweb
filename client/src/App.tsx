@@ -55,6 +55,7 @@ const Downloads = lazy(() => import("@/pages/Downloads"));
 // Industries pages - lazy loaded
 const ManufacturingIndustry = lazy(() => import("@/pages/ManufacturingIndustry"));
 const HrmsIndustry = lazy(() => import("@/pages/HrmsIndustry"));
+const RentalIndustry = lazy(() => import("@/pages/RentalIndustry"));
 const OdooManufacturingKSA = lazy(() => import("@/pages/OdooManufacturingKSA"));
 
 // Location-specific pages - lazy loaded
@@ -164,6 +165,7 @@ function Router() {
           {/* Industries Routes */}
           <Route path="/industries/manufacturing" component={ManufacturingIndustry} />
           <Route path="/industries/hrms" component={HrmsIndustry} />
+          <Route path="/industries/rental" component={RentalIndustry} />
           <Route path="/industries/odoo-manufacturing-ksa" component={OdooManufacturingKSA} />
           
           <Route path="/clients" component={Clients} />
@@ -240,6 +242,7 @@ function Router() {
           {/* Arabic Industries Routes */}
           <Route path="/ar/industries/manufacturing" component={ManufacturingIndustry} />
           <Route path="/ar/industries/hrms" component={HrmsIndustry} />
+          <Route path="/ar/industries/rental" component={RentalIndustry} />
           <Route path="/ar/industries/odoo-manufacturing-ksa" component={OdooManufacturingKSA} />
           
           <Route path="/ar/clients" component={Clients} />
