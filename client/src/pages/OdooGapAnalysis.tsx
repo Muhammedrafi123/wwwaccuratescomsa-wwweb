@@ -16,7 +16,7 @@ export default function OdooGapAnalysis() {
         }
         description={language === 'ar'
           ? "تحديد الفجوات بين متطلبات عملك وإمكانيات أودو من خلال خدمة تحليل الفجوة الشاملة الخاصة بنا."
-          : "Identify the gaps between your business requirements and Odoo's capabilities with our comprehensive gap analysis service."
+          : "Identify the gaps between your business requirements and Odoo's capabilities with our complete gap analysis service."
         }
         keywords={["Odoo Gap Analysis", "ERP Requirements Analysis", "Business Process Evaluation", "Odoo Customization"]}
       />
@@ -27,7 +27,7 @@ export default function OdooGapAnalysis() {
           <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
             <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
+                {language === 'ar' ? 'شريك أودو الرسمي' : 'OFFICIAL ODOO PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                 {language === 'ar' ? 'تحليل الفجوة أودو' : 'Odoo Gap Analysis'}
@@ -130,7 +130,7 @@ export default function OdooGapAnalysis() {
                     <p className="text-gray-700 leading-relaxed">
                       {language === 'ar'
                         ? "يتم إجراء فحص شامل لوظائف أودو الجاهزة. تحدد هذه الخطوة ما هي الميزات القياسية المتاحة لتلبية احتياجات العمل وأين يمكن الاستفادة من قدرات أودو الأصلية."
-                        : "A thorough examination of Odoo out-of-the-box functionalities is performed. This step identifies what standard features are available to meet business needs and where Odoo native capabilities can be leveraged."
+                        : "A thorough examination of Odoo out-of-the-box functionalities is performed. This step identifies what standard features are available to meet business needs and where Odoo native capabilities can be used."
                       }
                     </p>
                   </div>
@@ -176,7 +176,7 @@ export default function OdooGapAnalysis() {
                     <p className="text-gray-700 leading-relaxed">
                       {language === 'ar'
                         ? "بناءً على التأثير التجاري والتعقيد التقني، يتم تحديد أولويات الفجوات المحددة. يوفر هذا خارطة طريق واضحة للتنفيذ المرحلي، مما يتيح معالجة الوظائف الحاسمة أولاً، مع خطة شاملة لتنفيذ أودو المستمر."
-                        : "Based on business impact and technical complexity, identified gaps are prioritized. This provides a clear roadmap for phased implementations, allowing critical functionalities to be addressed first, with a comprehensive plan for ongoing Odoo implementation."
+                        : "Based on business impact and technical complexity, identified gaps are prioritized. This provides a clear roadmap for phased implementations, allowing critical functionalities to be addressed first, with a complete plan for ongoing Odoo implementation."
                       }
                     </p>
                   </div>
@@ -352,7 +352,7 @@ export default function OdooGapAnalysis() {
               <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? 'نجري تحليلاً شاملاً للفجوة لتحديد التناقضات بين احتياجات عملك الحالية وقدرات أودو. تساعد هذه الخطوة الحاسمة في إنشاء خطة تنفيذ مخصصة، وتقليل مخاطر المشروع، وضمان أن الحل النهائي يتوافق تمامًا مع أهداف عملك.'
-                  : 'We conduct a thorough gap analysis to identify discrepancies between your existing business needs and Odoo\'s capabilities. This crucial step helps create a tailored implementation plan, reduces project risks, and ensures that the final solution aligns perfectly with your business objectives.'}
+                  : 'We conduct a thorough gap analysis to identify discrepancies between your existing business needs and Odoo\'s capabilities. This crucial step helps create a custom implementation plan, reduces project risks, and ensures that the final solution aligns perfectly with your business objectives.'}
               </p>
             </div>
             
@@ -366,7 +366,7 @@ export default function OdooGapAnalysis() {
               <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? 'يساعد تحليل الفجوة الشامل في تحسين التكاليف من خلال تحديد ميزات أودو القياسية التي يمكن استخدامها مقابل ما يحتاج إلى تخصيص. يخلق خارطة طريق واضحة للتنفيذ، ويساعد في تحديد أولويات جهود التطوير، ويضمن تلبية جميع احتياجات العمل الحرجة.'
-                  : 'A comprehensive gap analysis helps optimize costs by identifying which Odoo standard features can be utilized versus what needs customization. It creates a clear roadmap for implementation, helps prioritize development efforts, and ensures that all critical business needs are addressed.'}
+                  : 'A complete gap analysis helps optimize costs by identifying which Odoo standard features can be utilized versus what needs customization. It creates a clear roadmap for implementation, helps prioritize development efforts, and ensures that all critical business needs are addressed.'}
               </p>
             </div>
             
@@ -380,7 +380,7 @@ export default function OdooGapAnalysis() {
               <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? 'نعم، حتى عندما تحدد وحدات معينة، يساعد تحليل الفجوة في الكشف عن الترابط بين الوحدات، ويكشف عن إمكانات تحسين سير العمل، ويضمن أن الوحدات المختارة ستعمل معًا بسلاسة لتلبية متطلبات عملك دون فجوات وظيفية غير متوقعة.'
-                  : 'Yes, even when you have identified specific modules, a gap analysis helps uncover interdependencies between modules, reveals potential workflow optimizations, and ensures that the selected modules will work together seamlessly to meet your business requirements without unexpected functionality gaps.'}
+                  : 'Yes, even when you have identified specific modules, a gap analysis helps uncover interdependencies between modules, reveals potential workflow optimizations, and ensures that the selected modules will work together smoothly to meet your business requirements without unexpected functionality gaps.'}
               </p>
             </div>
             
@@ -394,7 +394,7 @@ export default function OdooGapAnalysis() {
               <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? 'تعتمد المدة على حجم وتعقيد مؤسستك. بالنسبة للشركات الصغيرة والمتوسطة، يستغرق تحليل الفجوة الشامل عادة من 2 إلى 4 أسابيع. أما بالنسبة للمؤسسات الكبيرة ذات العمليات المعقدة، فقد تمتد إلى 4-8 أسابيع. يضمن نهجنا المنظم تحليلاً فعالاً دون المساس بالشمولية.'
-                  : 'The duration depends on your organization\'s size and complexity. For small to medium businesses, a comprehensive gap analysis typically takes 2-4 weeks. For larger enterprises with complex processes, it may extend to 4-8 weeks. Our structured approach ensures efficient analysis without compromising thoroughness.'}
+                  : 'The duration depends on your organization\'s size and complexity. For small to medium businesses, a complete gap analysis typically takes 2-4 weeks. For larger enterprises with complex processes, it may extend to 4-8 weeks. Our structured approach ensures efficient analysis without compromising thoroughness.'}
               </p>
             </div>
           </div>
@@ -426,7 +426,7 @@ export default function OdooGapAnalysis() {
           <p className={`text-lg mb-10 max-w-2xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
             {language === 'ar'
               ? 'سيقوم فريق الخبراء لدينا بإجراء تحليل شامل لضمان توافق تنفيذ أودو تمامًا مع احتياجات وأهداف عملك.'
-              : 'Our expert team will conduct a comprehensive analysis to ensure your Odoo implementation perfectly aligns with your business needs and goals.'
+              : 'Our expert team will conduct a complete analysis to ensure your Odoo implementation perfectly aligns with your business needs and goals.'
             }
           </p>
           

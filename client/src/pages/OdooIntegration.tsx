@@ -25,7 +25,7 @@ export default function OdooIntegration() {
         }
         description={language === 'ar'
           ? "خدمات تكامل أودو متخصصة في المملكة العربية السعودية. قم بربط نظام أودو لتخطيط موارد المؤسسات الخاص بك مع تطبيقات وأنظمة الطرف الثالث لتبسيط عمليات الأعمال."
-          : "Expert Odoo integration services in Saudi Arabia. Connect your Odoo ERP with third-party applications and systems for streamlined business operations."
+          : "Expert Odoo integration services in Saudi Arabia. Connect your Odoo ERP with third-party applications and systems for improved business operations."
         }
         keywords={language === 'ar'
           ? ["تكامل أودو", "تكامل الطرف الثالث", "تكامل واجهة برمجة التطبيقات", "اتصال تخطيط موارد المؤسسات", "أودو السعودية"]
@@ -48,7 +48,7 @@ export default function OdooIntegration() {
               <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar' 
                   ? "ربط نظام أودو لتخطيط موارد المؤسسات الخاص بك مع تطبيقات وأنظمة الطرف الثالث لتدفق بيانات سلس وعمليات أعمال محسنة."
-                  : "Connect your Odoo ERP with third-party applications and systems for seamless data flow and optimized business processes."
+                  : "Connect your Odoo ERP with third-party applications and systems for smooth data flow and optimized business processes."
                 }
               </p>
             </div>
@@ -60,7 +60,7 @@ export default function OdooIntegration() {
                 <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
                     ? "أطلق العنان للإمكانات الكاملة لعملك من خلال دمج أودو بسلاسة مع تطبيقات ومنصات الطرف الثالث الحالية. يقوم فريقنا المتخصص بإنشاء اتصالات فعالة بين أودو والبرامج التي تعتمد عليها بالفعل، مما يحسن عمليات أعمالك ويعزز الإنتاجية في جميع أنحاء مؤسستك."
-                    : "Unlock the full potential of your business by seamlessly integrating Odoo with your existing third-party applications and platforms. Our expert team creates efficient connections between Odoo and the software you already rely on, improving your business processes and enhancing productivity across your organization."
+                    : "Unlock the full potential of your business by smoothly integrating Odoo with your existing third-party applications and platforms. Our expert team creates efficient connections between Odoo and the software you already rely on, improving your business processes and enhancing productivity across your organization."
                   }
                 </p>
                 <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
@@ -175,7 +175,7 @@ export default function OdooIntegration() {
                     <p className="text-gray-700 leading-relaxed">
                       {language === 'ar'
                         ? "قدم تجربة عملاء سلسة من خلال ربط أنظمة العملاء الخاصة بك مع نظام أودو الداخلي. عزز تقديم الخدمات مع أنظمة إدارة علاقات العملاء المتكاملة وأدوات أتمتة التسويق."
-                        : "Deliver a seamless customer experience by connecting your customer-facing systems with your internal Odoo system. Enhance service delivery with integrated CRM systems and marketing automation tools."
+                        : "Deliver a smooth customer experience by connecting your customer-facing systems with your internal Odoo system. Enhance service delivery with integrated CRM systems and marketing automation tools."
                       }
                     </p>
                   </div>
@@ -223,7 +223,7 @@ export default function OdooIntegration() {
                     <p className="text-gray-700 leading-relaxed">
                       {language === 'ar'
                         ? "احصل على رؤى شاملة من خلال دمج البيانات من مصادر متعددة في أنظمة تقارير موحدة. استفد من قوة التحليلات المتكاملة لاتخاذ قرارات استراتيجية أكثر استنارة."
-                        : "Gain comprehensive insights by consolidating data from multiple sources into unified reporting systems. Leverage the power of integrated analytics for more informed strategic decisions."
+                        : "Gain complete insights by consolidating data from multiple sources into unified reporting systems. Use the power of integrated analytics for more informed strategic decisions."
                       }
                     </p>
                   </div>

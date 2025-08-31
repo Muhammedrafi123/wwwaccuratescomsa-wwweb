@@ -501,7 +501,7 @@ export default function OdooTraining() {
             <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
               <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
                 <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                  {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
+                  {language === 'ar' ? 'شريك أودو الرسمي' : 'OFFICIAL ODOO PARTNER'}
                 </span>
                 <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                   {language === 'ar' 

@@ -49,7 +49,7 @@ export default function ZatcaInvoicing() {
         title={language === 'ar' ? "خدمات برمجيات الفوترة الإلكترونية المعتمدة من هيئة الزكاة والضريبة والجمارك" : "ZATCA E-Invoicing Approved Software Services"}
         description={language === 'ar' 
           ? "امتثل للوائح الفوترة الإلكترونية في المملكة العربية السعودية مع حلول أودو المعتمدة. تلبية متطلبات المرحلة 1 و 2 بتكامل سلس."
-          : "Get compliant with Saudi Arabia's ZATCA e-invoicing regulations with our certified Odoo ERP solution. Meet Phase 1 & 2 requirements with seamless integration."
+          : "Get compliant with Saudi Arabia's ZATCA e-invoicing regulations with our certified Odoo ERP solution. Meet Phase 1 & 2 requirements with smooth integration."
         }
         keywords={[
           "ZATCA",

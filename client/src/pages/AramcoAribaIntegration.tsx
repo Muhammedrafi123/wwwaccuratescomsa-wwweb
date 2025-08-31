@@ -42,8 +42,8 @@ export default function AramcoAribaIntegration() {
     {
       title: language === 'ar' ? "دعم سير العمل المخصص" : "Custom Workflow Support",
       description: language === 'ar'
-        ? "سير عمل مخصص للتوافق مع عمليات أرامكو؛ بما في ذلك الموافقات."
-        : "Tailored workflows to align with Aramco's processes; including approvals.",
+        ? "سير عمل مصمم للتوافق مع عمليات أرامكو؛ بما في ذلك الموافقات."
+        : "Custom workflows to align with Aramco's processes; including approvals.",
       icon: <Workflow className="h-8 w-8 text-primary" />
     },
     {
@@ -105,7 +105,7 @@ export default function AramcoAribaIntegration() {
             <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
               <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
                 <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                  {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
+                  {language === 'ar' ? 'شريك أودو الرسمي' : 'OFFICIAL ODOO PARTNER'}
                 </span>
                 <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                   {language === 'ar' ? 'تكامل أرامكو أريبا' : 'Aramco Ariba Integration'}
@@ -125,7 +125,7 @@ export default function AramcoAribaIntegration() {
                   <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                     {language === 'ar'
                       ? 'يساعد حل تكامل أودو-أريبا الخاص بنا الموردين والمصنعين على الاتصال بسلاسة بنظام المشتريات في أرامكو. قم بأتمتة تبادل البيانات، وتحسين الاتصال، والحفاظ على التحديثات في الوقت الفعلي مع خدمات التكامل المتخصصة لدينا.'
-                      : 'Our Odoo-Ariba integration solution helps vendors and manufacturers seamlessly connect with Aramco\'s procurement system. Automate data exchange, improve communication, and maintain real-time updates with our specialized integration services.'
+                      : 'Our Odoo-Ariba integration solution helps vendors and manufacturers smoothly connect with Aramco\'s procurement system. Automate data exchange, improve communication, and maintain real-time updates with our specialized integration services.'
                     }
                   </p>
                   <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
@@ -152,7 +152,7 @@ export default function AramcoAribaIntegration() {
               <p className={`text-lg text-gray-700 mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? "أرامكو أريبا، مدعوم بـ SAP أريبا، هو بوابة شاملة لإدارة الموردين تستخدمها أرامكو لتبسيط العمليات المتعلقة بالموردين. يمكن الموردين والمصنعين والشركات الأخرى من الاتصال بأرامكو من خلال منصة واحدة. تضمن هذه البوابة التواصل والتعاون السلس من خلال السماح لأصحاب المصلحة بالوصول إلى البيانات الحيوية في الوقت الفعلي."
-                  : "Aramco Ariba, powered by SAP Ariba, is a comprehensive vendor management portal utilized by Aramco to streamline vendor-related operations. It enables vendors, manufacturers, and other businesses to connect with Aramco through a single platform. This portal ensures seamless communication and collaboration by allowing stakeholders to access critical data in real-time."
+                  : "Aramco Ariba, powered by SAP Ariba, is a complete vendor management portal utilized by Aramco to improve vendor-related operations. It enables vendors, manufacturers, and other businesses to connect with Aramco through a single platform. This portal ensures smooth communication and collaboration by allowing stakeholders to access critical data in real-time."
                 }
               </p>
 
@@ -201,7 +201,7 @@ export default function AramcoAribaIntegration() {
               <p className={`text-lg text-gray-700 mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? "أرامكو أريبا يسهل التفاعل بين عدة أصحاب مصلحة رئيسيين، مما يضمن التواصل السلس والعمليات المبسطة عبر سلسلة التوريد. يشمل هؤلاء أصحاب المصلحة:"
-                  : "Aramco Ariba facilitates interactions among several key stakeholders, ensuring seamless communication and streamlined processes across the supply chain. These stakeholders include:"
+                  : "Aramco Ariba facilitates interactions among several key stakeholders, ensuring smooth communication and improved processes across the supply chain. These stakeholders include:"
                 }
               </p>
 
@@ -258,7 +258,7 @@ export default function AramcoAribaIntegration() {
               <p className={`text-lg text-gray-700 mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? "نحن متخصصون في تقديم خدمات تكامل أودو المخصصة لتعزيز وظائف أرامكو-أريبا. وحدة أودو المخصصة لدينا تلتقط وتزامن البيانات الأساسية المشتركة بواسطة أرامكو-أريبا، مما يضمن نقل البيانات بكفاءة ودقة بين أنظمتك والبوابة. يبسط هذا التكامل سير عمل المشتريات من خلال أتمتة تبادل البيانات، مثل أوامر الشراء والفواتير وجداول التسليم. من خلال الاستفادة من حل التكامل لدينا، يمكنك تعظيم فوائد المشاركة في عملية المشتريات في أرامكو دون عبء الإدخال اليدوي للبيانات، مما يضمن إدارة مثلى للمخزون والحفاظ على التحديثات في الوقت الفعلي والسيطرة على عمليات المشتريات."
-                  : "We specialize in providing tailored Odoo integration services to enhance the functionality of Aramco-Ariba. Our custom Odoo module captures and synchronizes essential data shared by Aramco-Ariba, ensuring efficient and accurate data transfer between your systems and the portal. This integration streamlines procurement workflows by automating data exchange, such as purchase orders, invoices, and delivery schedules. By leveraging our integration solution, you can maximize the benefits of participation in Aramco's procurement process without the overhead of manual data entry, ensuring optimal inventory management and maintaining real-time updates and control over procurement operations."
+                  : "We specialize in providing custom Odoo integration services to enhance the functionality of Aramco-Ariba. Our custom Odoo module captures and synchronizes essential data shared by Aramco-Ariba, ensuring efficient and accurate data transfer between your systems and the portal. This integration improves procurement workflows by automating data exchange, such as purchase orders, invoices, and delivery schedules. By using our integration solution, you can maximize the benefits of participation in Aramco's procurement process without the overhead of manual data entry, ensuring optimal inventory management and maintaining real-time updates and control over procurement operations."
                 }
               </p>
 

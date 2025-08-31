@@ -36,7 +36,7 @@ export default function OdooTrainingSupport() {
           <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
             <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
+                {language === 'ar' ? 'شريك أودو الرسمي' : 'OFFICIAL ODOO PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                 {language === 'ar' ? 'دعم أودو' : 'Odoo Support'}
@@ -55,7 +55,7 @@ export default function OdooTrainingSupport() {
                 <p className={`mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
                     ? 'نحن نقدم خدمات دعم شاملة لضمان أن نظام أودو الخاص بك يعمل بسلاسة ويلبي احتياجات عملك المتطورة. فريق الدعم المتخصص لدينا متاح على مدار الساعة لمساعدتك.'
-                    : 'We provide comprehensive support services to ensure your Odoo system runs smoothly and meets your evolving business needs. Our expert support team is available around the clock to assist you.'}
+                    : 'We provide complete support services to ensure your Odoo system runs smoothly and meets your evolving business needs. Our expert support team is available around the clock to assist you.'}
                 </p>
                 <Button asChild size="lg" className="w-full rounded-full bg-white text-primary hover:bg-gray-100">
                   <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
@@ -80,7 +80,7 @@ export default function OdooTrainingSupport() {
           <p className={`text-center text-gray-700 mb-12 max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
             {language === 'ar'
               ? 'برامج الدعم الشاملة لدينا مصممة لتعظيم عائد الاستثمار وضمان تشغيل نظامك بأفضل أداء.'
-              : 'Our comprehensive support programs are designed to maximize your return on investment and ensure your system operates at peak performance.'
+              : 'Our complete support programs are designed to maximize your return on investment and ensure your system operates at peak performance.'
             }
           </p>
 
@@ -333,7 +333,7 @@ export default function OdooTrainingSupport() {
               <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
                 {language === 'ar'
                   ? 'بعد التطبيق، نقدم حزمة دعم شاملة تشمل استكشاف الأخطاء التقنية، ومساعدة المستخدمين، ومراقبة النظام، والصيانة المنتظمة، وتحسين الأداء، وخدمات مكتب المساعدة. فريق الدعم لدينا متاح من خلال قنوات متعددة (الهاتف، البريد الإلكتروني، نظام التذاكر) لضمان الحل السريع لأي مشاكل تنشأ. نقدم أيضاً إرشادات مستمرة للحفاظ على كفاءة فريقك مع تطور النظام.'
-                  : 'After implementation, we offer a comprehensive support package that includes technical troubleshooting, user assistance, system monitoring, regular maintenance, performance optimization, and help desk services. Our support team is available through multiple channels (phone, email, ticket system) to ensure prompt resolution of any issues that arise. We also provide ongoing guidance to keep your team proficient as the system evolves.'
+                  : 'After implementation, we offer a complete support package that includes technical troubleshooting, user assistance, system monitoring, regular maintenance, performance optimization, and help desk services. Our support team is available through multiple channels (phone, email, ticket system) to ensure prompt resolution of any issues that arise. We also provide ongoing guidance to keep your team proficient as the system evolves.'
                 }
               </p>
             </div>
@@ -346,7 +346,7 @@ export default function OdooTrainingSupport() {
               <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
                 {language === 'ar'
                   ? 'للبدء، تواصل معنا على موقعنا الإلكتروني، أو أرسل طلباً من خلال حسابك، أو اتصل بنا. سيقوم فريقنا بتقييم احتياجاتك، وإنشاء خطة دعم مخصصة، والبدء في تقديم الخدمات وفقاً للجدول المتفق عليه. بعد التقييم الأولي، سنساعدك في الاختيار بين مستويات دعم مختلفة تناسب متطلباتك واحتياجات عملك بأفضل شكل.'
-                  : 'To get started, contact us on our website, send a request through your account, or give us a call. Our team will assess your needs, create a tailored support plan, and begin delivering services according to the agreed schedule. After initial assessment, we will help you choose between different support tiers that best match your requirements and business needs.'
+                  : 'To get started, contact us on our website, send a request through your account, or give us a call. Our team will assess your needs, create a custom support plan, and begin delivering services according to the agreed schedule. After initial assessment, we will help you choose between different support tiers that best match your requirements and business needs.'
                 }
               </p>
             </div>

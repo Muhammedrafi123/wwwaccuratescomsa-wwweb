@@ -35,7 +35,7 @@ export default function OdooCustomization() {
           <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
             <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
               <span className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
-                {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'CERTIFIED ODOO SILVER PARTNER'}
+                {language === 'ar' ? 'شريك أودو الرسمي' : 'OFFICIAL ODOO PARTNER'}
               </span>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                 {language === 'ar' ? 'تخصيص أودو' : 'Odoo Customization'}
@@ -90,7 +90,7 @@ export default function OdooCustomization() {
                     <p className="text-gray-700 leading-relaxed">
                       {language === 'ar'
                         ? 'تحليل شامل لعمليات عملك وإجراءاتك. هذا هو الأساس للتخصيص الناجح، حيث يساعدنا على فهم متطلباتك المحددة وأوجه القصور في الكفاءة.'
-                        : 'A comprehensive analysis of your business operations and processes. This is the foundation for successful customization, as it helps us understand your specific requirements and inefficiencies.'}
+                        : 'A complete analysis of your business operations and processes. This is the foundation for successful customization, as it helps us understand your specific requirements and inefficiencies.'}
                     </p>
                   </div>
                 </div>
@@ -200,7 +200,7 @@ export default function OdooCustomization() {
                     <p className="text-gray-700 leading-relaxed">
                       {language === 'ar'
                         ? 'ضمان استفادة المستخدمين من أودو بأقصى قدر ممكن من خلال خدمات التدريب الشاملة لدينا. نقدم برامج تدريبية مخصصة مصممة لأدوار المستخدمين المختلفة داخل مؤسستك، إلى جانب وثائق مفصلة للرجوع إليها في المستقبل.'
-                        : 'Ensuring users can make the most of Odoo with our comprehensive training services. We provide customized training programs tailored to different user roles within your organization, along with detailed documentation for future reference.'}
+                        : 'Ensuring users can make the most of Odoo with our complete training services. We provide customized training programs designed for different user roles within your organization, along with detailed documentation for future reference.'}
                     </p>
                   </div>
                 </div>
@@ -258,7 +258,7 @@ export default function OdooCustomization() {
                 <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
                     ? 'يقوم فريقنا بتحليل متطلباتك وإنشاء خطة شاملة توضح نطاق ومدة وموارد مشروع التخصيص المطلوبة.'
-                    : 'Our team analyzes your requirements and creates a comprehensive plan outlining the scope, timeline, and resources needed for the customization project.'}
+                    : 'Our team analyzes your requirements and creates a complete plan outlining the scope, timeline, and resources needed for the customization project.'}
                 </p>
               </div>
             </div>
@@ -284,7 +284,7 @@ export default function OdooCustomization() {
                 <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
                     ? 'نقوم بتصميم وتطوير الميزات المخصصة أو الوحدات أو سير العمل وفقًا للمواصفات، مع ضمان تكاملها بسلاسة مع وظائف أودو القياسية.'
-                    : 'We design and develop the custom features, modules, or workflows according to the specifications, ensuring they integrate seamlessly with the standard Odoo functionality.'}
+                    : 'We design and develop the custom features, modules, or workflows according to the specifications, ensuring they integrate smoothly with the standard Odoo functionality.'}
                 </p>
               </div>
             </div>
@@ -350,7 +350,7 @@ export default function OdooCustomization() {
                 <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
                     ? 'نقدم تدريبًا شاملاً لفريقك ودعمًا مستمرًا لضمان حصولك على أقصى قيمة من تنفيذ أودو المخصص الخاص بك.'
-                    : 'We provide comprehensive training for your team and ongoing support to ensure you get the maximum value from your customized Odoo implementation.'}
+                    : 'We provide complete training for your team and ongoing support to ensure you get the maximum value from your customized Odoo implementation.'}
                 </p>
               </div>
             </div>
@@ -376,7 +376,7 @@ export default function OdooCustomization() {
               <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? 'مع خبرة واسعة في تخصيص أودو وفريق متخصص من مطوري أودو المعتمدين، نضمن أن تكون حلولنا مصممة خصيصًا لتلبية الاحتياجات المحددة لكل عميل. نركز على تعظيم قابلية الاستخدام وقابلية التوسع والتوافق مع تحديثات أودو المستقبلية.'
-                  : 'With extensive experience in Odoo customization and a dedicated team of Odoo-certified developers, we ensure our solutions are tailored to meet each client\'s specific needs. Our focus is on maximizing usability, scalability, and compatibility with future Odoo updates.'}
+                  : 'With extensive experience in Odoo customization and a dedicated team of Odoo-certified developers, we ensure our solutions are designed to meet each client\'s specific needs. Our focus is on maximizing usability, scalability, and compatibility with future Odoo updates.'}
               </p>
             </div>
             
