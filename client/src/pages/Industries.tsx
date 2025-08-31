@@ -269,11 +269,7 @@ export default function Industries() {
                 No guesswork. Each industry page shows you the exact Odoo interface screens your team will use daily. Click through real workflows with actual data examples.
               </p>
               
-              <div className="grid grid-cols-2 md:grid-cols-5 gap-4 text-center">
-                <div>
-                  <div className="text-2xl font-black text-primary">60+</div>
-                  <div className="text-sm text-gray-600">Real Screenshots</div>
-                </div>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
                 <div>
                   <div className="text-2xl font-black text-primary">5</div>
                   <div className="text-sm text-gray-600">Industries Covered</div>
@@ -281,10 +277,6 @@ export default function Industries() {
                 <div>
                   <div className="text-2xl font-black text-primary">100%</div>
                   <div className="text-sm text-gray-600">Actual Interface</div>
-                </div>
-                <div>
-                  <div className="text-2xl font-black text-primary">0</div>
-                  <div className="text-sm text-gray-600">Mock Data</div>
                 </div>
                 <div>
                   <div className="text-2xl font-black text-primary">∞</div>
