@@ -6,6 +6,15 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useState, useEffect } from "react";
 import { MessageCircle, ExternalLink, Factory, Cog, Gauge, BarChart3 } from "lucide-react";
+import operationsManagementImg from "@assets/Odoo Manufacturing - Operations Management_1756666424413.png";
+import workCentersConfigImg from "@assets/Odoo Manufacturing - Work Centers Configuration_1756666424414.png";
+import manufacturingOrdersImg from "@assets/Odoo Manufacturing - Manufacturing Orders Overview_1756666424415.png";
+import oeeAnalysisImg from "@assets/Odoo Manufacturing - Overall Equipment Effectiveness (OEE) Analysis_1756666424415.png";
+import productionAnalysisImg from "@assets/Odoo Manufacturing - Production Analysis Chart_1756666424416.png";
+import scrapOrdersImg from "@assets/Odoo Manufacturing - Scrap Orders Overview_1756666424416.png";
+import unbuildOrdersImg from "@assets/Odoo Manufacturing - Unbuild Orders Overview_1756666424417.png";
+import workCentersOverviewImg from "@assets/Odoo Manufacturing - Work Centers Overview_1756666424417.png";
+import workOrdersImg from "@assets/Odoo Manufacturing - Work Orders Overview_1756666424417.png";
 
 export default function ManufacturingIndustry() {
   const hreflangLinks = useHreflang();
@@ -18,55 +27,55 @@ export default function ManufacturingIndustry() {
     {
       id: 'operations-management',
       title: 'Operations Management',
-      image: '/assets/manufacturing/operations-management.png',
+      image: operationsManagementImg,
       description: 'Top-down control of operations, bills of materials, and work center assignments.'
     },
     {
       id: 'work-centers-config',
       title: 'Work Centers Configuration',
-      image: '/assets/manufacturing/work-centers-config.png',
+      image: workCentersConfigImg,
       description: 'Configure capacity, costing, and efficiency targets for each workstation.'
     },
     {
       id: 'manufacturing-orders',
       title: 'Manufacturing Orders',
-      image: '/assets/manufacturing/manufacturing-orders.png',
+      image: manufacturingOrdersImg,
       description: 'Track production orders with real-time status and component availability.'
     },
     {
       id: 'oee-analysis',
       title: 'OEE Analysis',
-      image: '/assets/manufacturing/oee-analysis.png',
+      image: oeeAnalysisImg,
       description: 'Monitor overall equipment effectiveness with detailed performance charts.'
     },
     {
       id: 'production-analysis',
       title: 'Production Analysis',
-      image: '/assets/manufacturing/production-analysis.png',
+      image: productionAnalysisImg,
       description: 'Visualize production trends and performance metrics over time.'
     },
     {
       id: 'scrap-orders',
       title: 'Scrap Orders',
-      image: '/assets/manufacturing/scrap-orders.png',
+      image: scrapOrdersImg,
       description: 'Manage defective products and inventory adjustments efficiently.'
     },
     {
       id: 'unbuild-orders',
       title: 'Unbuild Orders',
-      image: '/assets/manufacturing/unbuild-orders.png',
+      image: unbuildOrdersImg,
       description: 'Break down finished products back into component materials.'
     },
     {
       id: 'work-centers-overview',
       title: 'Work Centers Overview',
-      image: '/assets/manufacturing/work-centers-overview.png',
+      image: workCentersOverviewImg,
       description: 'Real-time dashboard view of all work centers and their current status.'
     },
     {
       id: 'work-orders',
       title: 'Work Orders',
-      image: '/assets/manufacturing/work-orders.png',
+      image: workOrdersImg,
       description: 'Detailed work order management with progress tracking and timing.'
     }
   ];
