@@ -9,74 +9,65 @@ import { MessageCircle, ExternalLink, Factory, Cog, Gauge, BarChart3 } from "luc
 
 export default function ManufacturingIndustry() {
   const hreflangLinks = useHreflang();
-  const [activeSection, setActiveSection] = useState('');
   const [showLightbox, setShowLightbox] = useState(false);
   const [lightboxImage, setLightboxImage] = useState('');
 
-  // Sticky navigation sections
-  const navSections = [
-    { id: 'screenshots', label: 'Screenshots' },
-    { id: 'all-screens', label: 'All Screens' },
-    { id: 'use-cases', label: 'Use Cases' },
-    { id: 'faq', label: 'FAQ' },
-    { id: 'book-demo', label: 'Book Demo' }
-  ];
 
   // Screenshot sections data
   const sections = [
     {
-      id: 'overview',
-      title: 'Overview',
-      image: '/assets/mrp/01-operations-management.png',
-      description: 'Top-down control of MOs, shortages, and stock moves—everything visible at a glance.'
+      id: 'operations-management',
+      title: 'Operations Management',
+      image: '@assets/Odoo Manufacturing - Operations Management_1756666424413.png',
+      description: 'Top-down control of operations, bills of materials, and work center assignments.'
     },
     {
-      id: 'work-centers',
-      title: 'Work Centers',
-      image: '/assets/mrp/02-work-centers-config.png',
-      description: 'Set capacity, costing, and targets per station—keep each center honest and predictable.'
+      id: 'work-centers-config',
+      title: 'Work Centers Configuration',
+      image: '@assets/Odoo Manufacturing - Work Centers Configuration_1756666424414.png',
+      description: 'Configure capacity, costing, and efficiency targets for each workstation.'
     },
     {
       id: 'manufacturing-orders',
       title: 'Manufacturing Orders',
-      image: '/assets/mrp/03-manufacturing-orders-overview.png',
-      description: 'Track every MO by stage with clear material availability and backorder status.'
+      image: '@assets/Odoo Manufacturing - Manufacturing Orders Overview_1756666424415.png',
+      description: 'Track production orders with real-time status and component availability.'
     },
     {
-      id: 'work-orders',
-      title: 'Work Orders',
-      image: '/assets/mrp/09-work-orders-overview.png',
-      description: 'Operator-friendly tablet view with steps, timers, and quality checks built in.'
-    },
-    {
-      id: 'oee',
-      title: 'OEE',
-      image: '/assets/mrp/04-oee-analysis.png',
-      description: 'Availability × Performance × Quality—pinpoint bottlenecks and measure improvements daily.'
+      id: 'oee-analysis',
+      title: 'OEE Analysis',
+      image: '@assets/Odoo Manufacturing - Overall Equipment Effectiveness (OEE) Analysis_1756666424415.png',
+      description: 'Monitor overall equipment effectiveness with detailed performance charts.'
     },
     {
       id: 'production-analysis',
       title: 'Production Analysis',
-      image: '/assets/mrp/05-production-analysis-chart.png',
-      description: 'Throughput, cycle time, and lead-time trends to spot issues before they spread.'
+      image: '@assets/Odoo Manufacturing - Production Analysis Chart_1756666424416.png',
+      description: 'Visualize production trends and performance metrics over time.'
     },
     {
       id: 'scrap-orders',
       title: 'Scrap Orders',
-      image: '/assets/mrp/06-scrap-orders-overview.png',
-      description: 'Record and reason scrap with clean approvals to tighten feedback into quality.'
+      image: '@assets/Odoo Manufacturing - Scrap Orders Overview_1756666424416.png',
+      description: 'Manage defective products and inventory adjustments efficiently.'
     },
     {
       id: 'unbuild-orders',
-      title: 'Unbuild Orders', 
-      image: '/assets/mrp/07-unbuild-orders-overview.png',
-      description: 'Safely reverse finished goods back to components with full traceability.'
+      title: 'Unbuild Orders',
+      image: '@assets/Odoo Manufacturing - Unbuild Orders Overview_1756666424417.png',
+      description: 'Break down finished products back into component materials.'
     },
     {
       id: 'work-centers-overview',
       title: 'Work Centers Overview',
-      image: '/assets/mrp/08-work-centers-overview.png',
-      description: 'Live load, utilization, and planned downtime—balance lines with real numbers.'
+      image: '@assets/Odoo Manufacturing - Work Centers Overview_1756666424417.png',
+      description: 'Real-time dashboard view of all work centers and their current status.'
+    },
+    {
+      id: 'work-orders',
+      title: 'Work Orders',
+      image: '@assets/Odoo Manufacturing - Work Orders Overview_1756666424417.png',
+      description: 'Detailed work order management with progress tracking and timing.'
     }
   ];
 
@@ -124,24 +115,6 @@ export default function ManufacturingIndustry() {
     window.open(`https://wa.me/966920003229?text=${message}`, '_blank');
   };
 
-  // Handle scroll for active section highlighting
-  useEffect(() => {
-    const handleScroll = () => {
-      const sections = navSections.map(nav => nav.id);
-      const scrollPosition = window.scrollY + 150;
-
-      for (let i = sections.length - 1; i >= 0; i--) {
-        const element = document.getElementById(sections[i]);
-        if (element && element.offsetTop <= scrollPosition) {
-          setActiveSection(sections[i]);
-          break;
-        }
-      }
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
 
   return (
     <>
@@ -156,7 +129,7 @@ export default function ManufacturingIndustry() {
           "Production Management"
         ]}
         ogType="website"
-        alternateLanguages={hreflangLinks.map(link => ({ hrefLang: link.hreflang, href: link.href }))}
+        alternateLanguages={hreflangLinks.map(link => ({ hrefLang: link.lang, href: link.url }))}
       />
 
       <main className="overflow-hidden">
