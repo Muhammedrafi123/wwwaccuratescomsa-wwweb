@@ -1,0 +1,400 @@
+import { SEO } from "@/components/shared/SEO";
+import { useHreflang } from "@/hooks/useHreflang";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import { Card, CardContent } from "@/components/ui/card";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { useState, useEffect } from "react";
+import { MessageCircle, ExternalLink } from "lucide-react";
+
+export default function ManufacturingIndustry() {
+  const hreflangLinks = useHreflang();
+  const [activeSection, setActiveSection] = useState('');
+  const [showLightbox, setShowLightbox] = useState(false);
+  const [lightboxImage, setLightboxImage] = useState('');
+
+  // Sticky navigation sections
+  const navSections = [
+    { id: 'overview', label: 'Overview' },
+    { id: 'work-centers', label: 'Work Centers' },
+    { id: 'manufacturing-orders', label: 'Manufacturing Orders' },
+    { id: 'work-orders', label: 'Work Orders' },
+    { id: 'oee', label: 'OEE' },
+    { id: 'production-analysis', label: 'Production Analysis' },
+    { id: 'scrap-unbuild', label: 'Scrap & Unbuild' },
+    { id: 'work-centers-overview', label: 'Work Centers Overview' },
+    { id: 'all-screens', label: 'All Screens' },
+    { id: 'faq', label: 'FAQ' },
+    { id: 'book-demo', label: 'Book Demo' }
+  ];
+
+  // Screenshot sections data
+  const sections = [
+    {
+      id: 'overview',
+      title: 'Overview',
+      image: '/assets/mrp/01-operations-management.png',
+      description: 'Top-down control of MOs, shortages, and stock moves—everything visible at a glance.'
+    },
+    {
+      id: 'work-centers',
+      title: 'Work Centers',
+      image: '/assets/mrp/02-work-centers-config.png',
+      description: 'Set capacity, costing, and targets per station—keep each center honest and predictable.'
+    },
+    {
+      id: 'manufacturing-orders',
+      title: 'Manufacturing Orders',
+      image: '/assets/mrp/03-manufacturing-orders-overview.png',
+      description: 'Track every MO by stage with clear material availability and backorder status.'
+    },
+    {
+      id: 'work-orders',
+      title: 'Work Orders',
+      image: '/assets/mrp/09-work-orders-overview.png',
+      description: 'Operator-friendly tablet view with steps, timers, and quality checks built in.'
+    },
+    {
+      id: 'oee',
+      title: 'OEE',
+      image: '/assets/mrp/04-oee-analysis.png',
+      description: 'Availability × Performance × Quality—pinpoint bottlenecks and measure improvements daily.'
+    },
+    {
+      id: 'production-analysis',
+      title: 'Production Analysis',
+      image: '/assets/mrp/05-production-analysis-chart.png',
+      description: 'Throughput, cycle time, and lead-time trends to spot issues before they spread.'
+    },
+    {
+      id: 'scrap-orders',
+      title: 'Scrap Orders',
+      image: '/assets/mrp/06-scrap-orders-overview.png',
+      description: 'Record and reason scrap with clean approvals to tighten feedback into quality.'
+    },
+    {
+      id: 'unbuild-orders',
+      title: 'Unbuild Orders', 
+      image: '/assets/mrp/07-unbuild-orders-overview.png',
+      description: 'Safely reverse finished goods back to components with full traceability.'
+    },
+    {
+      id: 'work-centers-overview',
+      title: 'Work Centers Overview',
+      image: '/assets/mrp/08-work-centers-overview.png',
+      description: 'Live load, utilization, and planned downtime—balance lines with real numbers.'
+    }
+  ];
+
+  const faqData = [
+    {
+      question: 'Is onboarding fast?',
+      answer: 'Yes—import your BOMs and routes, review flows, and start a pilot within days.'
+    },
+    {
+      question: 'Does this scale?',
+      answer: 'From a single line to multiple plants, add work centers and rules as you grow.'
+    },
+    {
+      question: 'Can we localize later?',
+      answer: 'Yes—Arabic UI and Saudi invoicing can be added when you\'re ready.'
+    }
+  ];
+
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      const offset = 100; // Account for sticky nav
+      const elementPosition = element.offsetTop - offset;
+      window.scrollTo({
+        top: elementPosition,
+        behavior: 'smooth'
+      });
+    }
+  };
+
+  const openLightbox = (imageSrc: string) => {
+    setLightboxImage(imageSrc);
+    setShowLightbox(true);
+    document.body.style.overflow = 'hidden';
+  };
+
+  const closeLightbox = () => {
+    setShowLightbox(false);
+    setLightboxImage('');
+    document.body.style.overflow = 'unset';
+  };
+
+  const handleWhatsAppClick = () => {
+    const message = encodeURIComponent('Hello! I\'d like to see Odoo Manufacturing live for our Saudi operations.');
+    window.open(`https://wa.me/966920003229?text=${message}`, '_blank');
+  };
+
+  // Handle scroll for active section highlighting
+  useEffect(() => {
+    const handleScroll = () => {
+      const sections = navSections.map(nav => nav.id);
+      const scrollPosition = window.scrollY + 150;
+
+      for (let i = sections.length - 1; i >= 0; i--) {
+        const element = document.getElementById(sections[i]);
+        if (element && element.offsetTop <= scrollPosition) {
+          setActiveSection(sections[i]);
+          break;
+        }
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  return (
+    <>
+      <SEO
+        title="Odoo Manufacturing (MRP) for Saudi Arabia | Screenshot Tour | Accurates"
+        description="Explore Odoo Manufacturing with real screens—Work Centers, Work Orders, OEE, Analysis, and Scrap/Unbuild—built and supported in KSA."
+        keywords={[
+          "Odoo Manufacturing Saudi Arabia",
+          "MRP Screenshots",
+          "Work Centers KSA", 
+          "Manufacturing Software",
+          "Production Management"
+        ]}
+        ogType="website"
+        alternateLanguages={hreflangLinks}
+      />
+
+      <main className="overflow-hidden">
+        {/* Hero Section */}
+        <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white py-16 md:py-24">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-black mb-6 tracking-tight">
+                Odoo Manufacturing for Saudi Arabia (KSA)
+              </h1>
+              
+              <p className="text-xl md:text-2xl mb-8 font-medium text-teal-50 max-w-4xl mx-auto">
+                Plan, produce, and trace—fast daily workflows with the exact screens you'll use.
+              </p>
+              
+              <div className="flex flex-wrap justify-center gap-3 mb-8">
+                <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-3 py-1">
+                  Work Centers
+                </Badge>
+                <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-3 py-1">
+                  Work Orders
+                </Badge>
+                <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-3 py-1">
+                  OEE
+                </Badge>
+                <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-3 py-1">
+                  Production Analysis
+                </Badge>
+                <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-3 py-1">
+                  Scrap/Unbuild
+                </Badge>
+              </div>
+              
+              <Button 
+                size="lg" 
+                variant="secondary" 
+                className="rounded-full px-8 shadow-lg mb-8"
+                onClick={() => scrollToSection('overview')}
+              >
+                <ExternalLink className="h-5 w-5 mr-2" />
+                See it live
+              </Button>
+            </div>
+            
+            {/* Hero Image */}
+            <div className="max-w-5xl mx-auto">
+              <div className="bg-white/10 p-4 rounded-2xl backdrop-blur-sm border border-white/20">
+                <img
+                  src="/assets/mrp/03-manufacturing-orders-overview.png"
+                  alt="Manufacturing Orders Overview"
+                  className="w-full rounded-lg shadow-xl"
+                  loading="eager"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Sticky Sub-Navigation */}
+        <nav className="sticky top-0 bg-white border-b z-40 shadow-sm">
+          <div className="container mx-auto px-4">
+            <div className="flex items-center space-x-6 overflow-x-auto py-3">
+              {navSections.map((section) => (
+                <button
+                  key={section.id}
+                  onClick={() => scrollToSection(section.id)}
+                  className={`whitespace-nowrap px-3 py-1 text-sm font-medium transition-colors ${
+                    activeSection === section.id
+                      ? 'text-primary border-b-2 border-primary'
+                      : 'text-gray-600 hover:text-primary'
+                  }`}
+                >
+                  {section.label}
+                </button>
+              ))}
+            </div>
+          </div>
+        </nav>
+
+        {/* Section Blocks - Screenshot First */}
+        <div className="py-8">
+          {sections.map((section, index) => (
+            <section 
+              key={section.id} 
+              id={section.id} 
+              className={`py-16 ${index % 2 === 0 ? 'bg-white' : 'bg-gray-50'}`}
+            >
+              <div className="container mx-auto px-4">
+                <div className="max-w-6xl mx-auto">
+                  {/* Screenshot First */}
+                  <div className="mb-8">
+                    <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                      <div className="p-1 bg-gray-100">
+                        <div className="flex space-x-1.5 p-2">
+                          <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                          <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                          <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                        </div>
+                      </div>
+                      <div className="p-4">
+                        <img
+                          src={section.image}
+                          alt={section.title}
+                          className="w-full rounded-md cursor-pointer hover:opacity-95 transition-opacity"
+                          loading="lazy"
+                          onClick={() => openLightbox(section.image)}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  
+                  {/* Title and One Line Description */}
+                  <div className="text-center">
+                    <h2 className="text-3xl font-black mb-4 text-gray-900">
+                      {section.title}
+                    </h2>
+                    <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                      {section.description}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          ))}
+        </div>
+
+        {/* All Screens Gallery */}
+        <section id="all-screens" className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <div className="text-center mb-12">
+                <h2 className="text-3xl font-black mb-4 text-gray-900">All Screens</h2>
+                <p className="text-lg text-gray-700">
+                  Open any screen to zoom—this is the interface your team will use.
+                </p>
+              </div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {sections.map((section) => (
+                  <Card key={section.id} className="group cursor-pointer hover:shadow-lg transition-shadow">
+                    <CardContent className="p-4">
+                      <img
+                        src={section.image}
+                        alt={section.title}
+                        className="w-full rounded-md mb-3 group-hover:opacity-95 transition-opacity"
+                        loading="lazy"
+                        onClick={() => openLightbox(section.image)}
+                      />
+                      <h3 className="font-semibold text-gray-900">{section.title}</h3>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section id="faq" className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-3xl mx-auto">
+              <h2 className="text-3xl font-black text-center mb-12 text-gray-900">FAQ</h2>
+              
+              <Accordion type="single" collapsible>
+                {faqData.map((faq, index) => (
+                  <AccordionItem key={index} value={`item-${index}`}>
+                    <AccordionTrigger className="text-left">
+                      {faq.question}
+                    </AccordionTrigger>
+                    <AccordionContent>
+                      {faq.answer}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </div>
+          </div>
+        </section>
+
+        {/* Final CTA */}
+        <section id="book-demo" className="py-16 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto text-center">
+              <h2 className="text-3xl font-black mb-8">
+                Ready to see your data on these screens?
+              </h2>
+              
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <Button size="lg" variant="secondary" className="rounded-full px-8 shadow-lg">
+                  Book a Saudi demo
+                </Button>
+                <Button 
+                  size="lg" 
+                  variant="outline" 
+                  className="rounded-full px-8 border-white text-white hover:bg-white hover:text-primary"
+                  onClick={handleWhatsAppClick}
+                >
+                  <MessageCircle className="h-5 w-5 mr-2" />
+                  WhatsApp us
+                </Button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      {/* Lightbox */}
+      {showLightbox && (
+        <div className="fixed inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center p-4">
+          <div className="relative max-w-7xl max-h-full">
+            <button
+              onClick={closeLightbox}
+              className="absolute -top-12 right-0 text-white text-xl hover:text-gray-300 z-10"
+            >
+              ✕ Close
+            </button>
+            <img
+              src={lightboxImage}
+              alt="Screenshot"
+              className="max-w-full max-h-full object-contain rounded-lg"
+            />
+          </div>
+        </div>
+      )}
+
+      {/* Click outside to close lightbox */}
+      {showLightbox && (
+        <div
+          className="fixed inset-0 z-40"
+          onClick={closeLightbox}
+        />
+      )}
+    </>
+  );
+}

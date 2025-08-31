@@ -1,0 +1,109 @@
+Replit Prompt — Odoo Manufacturing (KSA) — Screenshot-First Page
+
+URL/path: /industries/manufacturing
+Goal: Minimal copy, image-led sections, sticky sub-nav, end gallery, 1 clear CTA.
+Tone: Simple, confident, product tour style.
+Audience: Saudi manufacturers (EN copy only for now).
+Do not write extra paragraphs—each block below is ONE line.
+
+HERO
+
+Title: Odoo Manufacturing for Saudi Arabia (KSA)
+
+Sub-title (one line): Plan, produce, and trace—fast daily workflows with the exact screens you’ll use.
+
+Badges (one line): Work Centers • Work Orders • OEE • Production Analysis • Scrap/Unbuild
+
+Primary CTA label: See it live
+
+Hero image: /assets/mrp/03-manufacturing-orders-overview.png
+
+STICKY SUB-NAV (anchors)
+
+Overview • Work Centers • Manufacturing Orders • Work Orders • OEE • Production Analysis • Scrap & Unbuild • Work Centers Overview • All Screens • FAQ • Book Demo
+
+SECTION BLOCKS (image first, each is EXACTLY one line under the title)
+
+Overview
+
+Screenshot: /assets/mrp/01-operations-management.png
+
+One-line: “Top-down control of MOs, shortages, and stock moves—everything visible at a glance.”
+
+Work Centers
+
+Screenshot: /assets/mrp/02-work-centers-config.png
+
+One-line: “Set capacity, costing, and targets per station—keep each center honest and predictable.”
+
+Manufacturing Orders
+
+Screenshot: /assets/mrp/03-manufacturing-orders-overview.png
+
+One-line: “Track every MO by stage with clear material availability and backorder status.”
+
+Work Orders
+
+Screenshot: /assets/mrp/09-work-orders-overview.png
+
+One-line: “Operator-friendly tablet view with steps, timers, and quality checks built in.”
+
+OEE
+
+Screenshot: /assets/mrp/04-oee-analysis.png
+
+One-line: “Availability × Performance × Quality—pinpoint bottlenecks and measure improvements daily.”
+
+Production Analysis
+
+Screenshot: /assets/mrp/05-production-analysis-chart.png
+
+One-line: “Throughput, cycle time, and lead-time trends to spot issues before they spread.”
+
+Scrap Orders
+
+Screenshot: /assets/mrp/06-scrap-orders-overview.png
+
+One-line: “Record and reason scrap with clean approvals to tighten feedback into quality.”
+
+Unbuild Orders
+
+Screenshot: /assets/mrp/07-unbuild-orders-overview.png
+
+One-line: “Safely reverse finished goods back to components with full traceability.”
+
+Work Centers Overview
+
+Screenshot: /assets/mrp/08-work-centers-overview.png
+
+One-line: “Live load, utilization, and planned downtime—balance lines with real numbers.”
+
+ALL SCREENS (gallery)
+
+Grid note (one line above grid): “Open any screen to zoom—this is the interface your team will use.”
+
+Thumbnails: all nine images above; clicking opens a lightbox.
+
+FAQ (each answer is one line)
+
+Is onboarding fast? “Yes—import your BOMs and routes, review flows, and start a pilot within days.”
+
+Does this scale? “From a single line to multiple plants, add work centers and rules as you grow.”
+
+Can we localize later? “Yes—Arabic UI and Saudi invoicing can be added when you’re ready.”
+
+FINAL CTA
+
+Headline (one line): “Ready to see your data on these screens?”
+
+Buttons: Book a Saudi demo • WhatsApp us
+
+SEO (simple)
+
+Title: Odoo Manufacturing (MRP) for Saudi Arabia | Screenshot Tour | Accurates
+
+Meta description (one line): “Explore Odoo Manufacturing with real screens—Work Centers, Work Orders, OEE, Analysis, and Scrap/Unbuild—built and supported in KSA.”
+
+ACCESSIBILITY & PERFORMANCE (brief instruction)
+
+Alt text = the section titles; lazy-load images; add a simple lightbox on click.
