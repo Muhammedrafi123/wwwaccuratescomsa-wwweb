@@ -144,7 +144,7 @@ export default function ManufacturingIndustry() {
 
       <main className="overflow-hidden">
         {/* Hero Section */}
-        <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white py-16 md:py-24">
+        <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white py-12 md:py-16">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-black mb-6 tracking-tight">
@@ -177,7 +177,7 @@ export default function ManufacturingIndustry() {
                 <Button 
                   size="lg" 
                   variant="secondary" 
-                  className="rounded-full px-8 shadow-lg mb-4"
+                  className="rounded-full px-8 shadow-lg"
                 >
                   <ExternalLink className="h-5 w-5 mr-2" />
                   Request a demo
@@ -188,17 +188,15 @@ export default function ManufacturingIndustry() {
           </div>
         </section>
 
-        
-
         {/* Module Features */}
         <section id="features" className="py-12 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
-              <h2 className="text-3xl font-black text-center mb-12 text-gray-900">
+              <h2 className="text-3xl font-black text-center mb-8 text-gray-900">
                 Odoo Manufacturing Module
               </h2>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <Card className="text-center p-6">
                   <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                     <Factory className="h-6 w-6 text-primary" />
