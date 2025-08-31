@@ -18,7 +18,7 @@ export default function Footer() {
             <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white text-xs font-semibold px-2 py-1 rounded-lg inline-flex items-center mb-4">
               {language === 'en' ? (
                 <>
-                  <span className="mr-1">Certified</span>
+                  <span className="mr-1">Official</span>
                   <span className="font-black">Odoo</span>
                   <span className="ml-1">Silver Partner</span>
                 </>
