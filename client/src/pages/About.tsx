@@ -185,7 +185,7 @@ export default function About() {
                 <p className={`mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
                     ? "في أكيوريت لأنظمة الإدارة، مهمتنا هي تمكين الشركات من خلال تزويدها بالأدوات التي تحتاجها للنمو والتكيف والنجاح. نحن متخصصون في تقديم حلول إدارية مخصصة مصممة لتبسيط العمليات التجارية وتعظيم الإنتاجية."
-                    : "At Accurate Management System, our mission is to empower businesses by providing them with the tools they need to grow, adapt, and succeed. We specialize in offering customized management solutions that are designed to streamline business processes and maximize productivity."
+                    : "At Accurate Management System, our mission is to help businesses grow, adapt, and succeed by providing them with the right tools. We specialize in offering custom management solutions that improve business processes and boost productivity."
                   }
                 </p>
               </div>
@@ -264,8 +264,8 @@ export default function About() {
                   </h3>
                   <p>
                     {language === 'ar'
-                      ? "بصفتنا شريك أودو الفضي المعتمد، نحافظ على أعلى مستويات الشهادات التقنية والتدريب المستمر مباشرة من أودو لتقديم تطبيقات متفوقة."
-                      : "As a Certified Odoo Silver Partner, we maintain the highest levels of technical certification and ongoing training directly from Odoo to deliver superior implementations."
+                      ? "بصفتنا شريك أودو الرسمي، نحافظ على أعلى مستويات الشهادات التقنية والتدريب المستمر مباشرة من أودو لتقديم تطبيقات متفوقة."
+                      : "As an Official Odoo Partner, we maintain the highest levels of technical certification and ongoing training directly from Odoo to deliver excellent implementations."
                     }
                   </p>
                 </div>
@@ -281,7 +281,7 @@ export default function About() {
                   <p>
                     {language === 'ar'
                       ? "مع أكثر من 12 عامًا من خبرة تنفيذ أودو في جميع أنحاء المملكة العربية السعودية، نقدم خبرة محلية لا مثيل لها في لوائح هيئة الزكاة والضريبة والجمارك، والتعريب، ومتطلبات الأعمال السعودية."
-                      : "With 12+ years of Odoo implementation experience across Saudi Arabia, we bring unparalleled local expertise in ZATCA regulations, Arabic localization, and Saudi business requirements."
+                      : "With 12+ years of Odoo implementation experience across Saudi Arabia, we bring deep local expertise in ZATCA regulations, Arabic localization, and Saudi business requirements."
                     }
                   </p>
                 </div>
@@ -297,7 +297,7 @@ export default function About() {
                   <p>
                     {language === 'ar'
                       ? "نقدم دعمًا شاملاً لأودو مع أكثر من 10 سنوات من الخبرة ومع استشاريين وفنيين يتحدثون العربية يخدمون العملاء في جميع أنحاء المملكة."
-                      : "We provide comprehensive Odoo support with over 10 years of experience and Arabic-speaking consultants and technicians serving clients throughout the Kingdom."
+                      : "We provide complete Odoo support with over 10 years of experience and Arabic-speaking consultants and technicians serving clients throughout the Kingdom."
                     }
                   </p>
                 </div>
@@ -339,8 +339,8 @@ export default function About() {
             </div>
             <p className={`text-xl font-medium max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
               {language === 'ar' 
-                ? "بصفتنا شريك أودو الفضي في المملكة العربية السعودية، نحن ملتزمون بتقديم حلول تخطيط موارد المؤسسات التي تدفع النمو الحقيقي للأعمال للشركات من جميع الأحجام في جميع أنحاء المملكة."
-                : "As your Odoo Silver Partner in Saudi Arabia, we're committed to delivering ERP solutions that drive real business growth for companies of all sizes across the Kingdom."
+                ? "بصفتنا شريك أودو الرسمي في المملكة العربية السعودية، نحن ملتزمون بتقديم حلول تخطيط موارد المؤسسات التي تدفع النمو الحقيقي للأعمال للشركات من جميع الأحجام في جميع أنحاء المملكة."
+                : "As your Official Odoo Partner in Saudi Arabia, we're committed to delivering ERP solutions that drive real business growth for companies of all sizes across the Kingdom."
               }
             </p>
           </div>
@@ -358,8 +358,8 @@ export default function About() {
               </h2>
               <p className="text-lg mb-8">
                 {language === 'ar'
-                  ? "تواصل مع شريك أودو الفضي المعتمد الخاص بك في المملكة العربية السعودية. نحن نقدم استشارات مجانية لمساعدتك في البدء في رحلة التحول الرقمي الخاصة بك."
-                  : "Connect with your certified Odoo Silver Partner in Saudi Arabia. We offer free consultations to help you get started on your digital transformation journey."
+                  ? "تواصل مع شريك أودو الرسمي الخاص بك في المملكة العربية السعودية. نحن نقدم استشارات مجانية لمساعدتك في البدء في رحلة التحول الرقمي الخاصة بك."
+                  : "Connect with your Official Odoo Partner in Saudi Arabia. We offer free consultations to help you get started on your digital transformation journey."
                 }
               </p>
               <div className="flex flex-wrap justify-center gap-4">
