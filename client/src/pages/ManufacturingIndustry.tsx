@@ -5,7 +5,8 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useState, useEffect } from "react";
-import { MessageCircle, ExternalLink, Factory, Cog, Gauge, BarChart3 } from "lucide-react";
+import { ExternalLink, Factory, Cog, Gauge, BarChart3 } from "lucide-react";
+import { Link } from "wouter";
 import operationsManagementImg from "@assets/Odoo Manufacturing - Operations Management_1756666424413.png";
 import workCentersConfigImg from "@assets/Odoo Manufacturing - Work Centers Configuration_1756666424414.png";
 import manufacturingOrdersImg from "@assets/Odoo Manufacturing - Manufacturing Orders Overview_1756666424415.png";
@@ -299,8 +300,16 @@ export default function ManufacturingIndustry() {
           </div>
         </section>
 
-        {/* Section Blocks - Screenshot First */}
-        <section id="screenshots">
+        {/* Screenshots */}
+        <section id="screenshots" className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <div className="text-center mb-12">
+                <h2 className="text-3xl font-black mb-4 text-gray-900">See Odoo Manufacturing in Action</h2>
+                <p className="text-lg text-gray-700">Click any screen to view full size and explore the interface your team will use daily.</p>
+              </div>
+            </div>
+          </div>
         <div className="py-8">
           {sections.map((section, index) => (
             <section 
@@ -428,19 +437,12 @@ export default function ManufacturingIndustry() {
                 Ready to see your data on these screens?
               </h2>
               
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" variant="secondary" className="rounded-full px-8 shadow-lg">
-                  Request a demo
-                </Button>
-                <Button 
-                  size="lg" 
-                  variant="outline" 
-                  className="rounded-full px-8 border-white text-white hover:bg-white hover:text-primary"
-                  onClick={handleWhatsAppClick}
-                >
-                  <MessageCircle className="h-5 w-5 mr-2" />
-                  WhatsApp us
-                </Button>
+              <div className="flex justify-center">
+                <Link href="/contact">
+                  <Button size="lg" variant="secondary" className="rounded-full px-8 shadow-lg">
+                    Request a demo
+                  </Button>
+                </Link>
               </div>
             </div>
           </div>
