@@ -241,38 +241,26 @@ export default function ManufacturingIndustry() {
                 Manufacturing Benefits
               </h2>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <div>
-                    <h4 className="font-semibold text-gray-900">Reduce Production Time</h4>
-                    <p className="text-gray-600">Streamlined workflows cut lead times by 30-40%</p>
-                  </div>
-                </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <Card className="p-6 border-l-4 border-l-primary">
+                  <h4 className="font-semibold text-gray-900 mb-2">Reduce Production Time</h4>
+                  <p className="text-gray-600">Streamlined workflows cut lead times by 30-40%</p>
+                </Card>
                 
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <div>
-                    <h4 className="font-semibold text-gray-900">Real-Time Visibility</h4>
-                    <p className="text-gray-600">See exactly where every order stands right now</p>
-                  </div>
-                </div>
+                <Card className="p-6 border-l-4 border-l-primary">
+                  <h4 className="font-semibold text-gray-900 mb-2">Real-Time Visibility</h4>
+                  <p className="text-gray-600">See exactly where every order stands right now</p>
+                </Card>
                 
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <div>
-                    <h4 className="font-semibold text-gray-900">Quality Control</h4>
-                    <p className="text-gray-600">Built-in checks and traceability at every step</p>
-                  </div>
-                </div>
+                <Card className="p-6 border-l-4 border-l-primary">
+                  <h4 className="font-semibold text-gray-900 mb-2">Quality Control</h4>
+                  <p className="text-gray-600">Built-in checks and traceability at every step</p>
+                </Card>
                 
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <div>
-                    <h4 className="font-semibold text-gray-900">Cost Optimization</h4>
-                    <p className="text-gray-600">Track true costs per product and work center</p>
-                  </div>
-                </div>
+                <Card className="p-6 border-l-4 border-l-primary">
+                  <h4 className="font-semibold text-gray-900 mb-2">Cost Optimization</h4>
+                  <p className="text-gray-600">Track true costs per product and work center</p>
+                </Card>
               </div>
             </div>
           </div>
@@ -286,38 +274,26 @@ export default function ManufacturingIndustry() {
                 Key Features
               </h2>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <div>
-                    <h4 className="font-semibold text-gray-900">Bill of Materials (BOM)</h4>
-                    <p className="text-gray-600">Multi-level BOMs with automatic costing</p>
-                  </div>
-                </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <Card className="p-6 border-l-4 border-l-primary">
+                  <h4 className="font-semibold text-gray-900 mb-2">Bill of Materials (BOM)</h4>
+                  <p className="text-gray-600">Multi-level BOMs with automatic costing</p>
+                </Card>
                 
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <div>
-                    <h4 className="font-semibold text-gray-900">Work Order Routing</h4>
-                    <p className="text-gray-600">Define step-by-step production processes</p>
-                  </div>
-                </div>
+                <Card className="p-6 border-l-4 border-l-primary">
+                  <h4 className="font-semibold text-gray-900 mb-2">Work Order Routing</h4>
+                  <p className="text-gray-600">Define step-by-step production processes</p>
+                </Card>
                 
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <div>
-                    <h4 className="font-semibold text-gray-900">Capacity Planning</h4>
-                    <p className="text-gray-600">Schedule based on actual work center capacity</p>
-                  </div>
-                </div>
+                <Card className="p-6 border-l-4 border-l-primary">
+                  <h4 className="font-semibold text-gray-900 mb-2">Capacity Planning</h4>
+                  <p className="text-gray-600">Schedule based on actual work center capacity</p>
+                </Card>
                 
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <div>
-                    <h4 className="font-semibold text-gray-900">Mobile Work Orders</h4>
-                    <p className="text-gray-600">Tablet-friendly interface for shop floor workers</p>
-                  </div>
-                </div>
+                <Card className="p-6 border-l-4 border-l-primary">
+                  <h4 className="font-semibold text-gray-900 mb-2">Mobile Work Orders</h4>
+                  <p className="text-gray-600">Tablet-friendly interface for shop floor workers</p>
+                </Card>
               </div>
             </div>
           </div>
