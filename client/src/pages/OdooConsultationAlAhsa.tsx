@@ -379,8 +379,8 @@ export default function OdooConsultationAlAhsa() {
               </h2>
               <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                 <TranslatedText
-                  en="Our structured methodology ensures we deliver comprehensive, actionable insights for your Al Ahsa business."
-                  ar="تضمن منهجيتنا المنظمة تقديم رؤى شاملة وقابلة للتنفيذ لعملك في الأحساء."
+                  en="Our structured methodology ensures we deliver practical insights for your Al Ahsa business."
+                  ar="تضمن منهجيتنا المنظمة تقديم رؤى عملية وقابلة للتنفيذ لعملك في الأحساء."
                 />
               </p>
             </div>
@@ -543,7 +543,7 @@ export default function OdooConsultationAlAhsa() {
               </h2>
               <p className={`text-xl text-white mb-8 opacity-90 ${language === 'ar' ? 'text-center' : ''}`}>
                 <TranslatedText
-                  en="Contact our experts today for a personalized consultation tailored to your business needs."
+                  en="Contact our experts today for a consultation about your business needs."
                   ar="تواصل مع خبرائنا اليوم للحصول على استشارة مخصصة تناسب احتياجات عملك."
                 />
               </p>

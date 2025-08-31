@@ -295,7 +295,7 @@ export default function Services() {
               <p className={`text-lg mb-6 ${language === 'ar' ? 'rtl' : ''}`}>
                 {language === 'ar'
                   ? "بصفتنا شريك أودو الفضي المعتمد مع أكثر من 10 سنوات من الخبرة، نقدم مجموعة كاملة من خدمات أودو في جميع أنحاء المملكة العربية السعودية، مما يساعد الشركات على تنفيذ وتخصيص وتحسين حلول أودو لتخطيط موارد المؤسسات في جميع أنحاء المملكة."
-                  : "As a Certified Odoo Silver Partner with over 10 years of experience, we offer a complete range of Odoo services across Saudi Arabia, helping businesses implement, customize, and optimize their Odoo ERP solutions throughout the Kingdom."
+                  : "As a Certified Odoo Silver Partner with over 10 years of experience, we offer a complete range of Odoo services across Saudi Arabia, helping businesses implement and customize their Odoo ERP solutions throughout the Kingdom."
                 }
               </p>
               <div className="flex justify-center mb-6">
@@ -400,12 +400,12 @@ export default function Services() {
                     </div>
                     <div>
                       <h5 className="font-black">
-                        {language === 'ar' ? "تكامل سلس" : "Seamless Integration"}
+                        {language === 'ar' ? "تكامل سهل" : "Easy Integration"}
                       </h5>
                       <p>
                         {language === 'ar'
-                          ? "تكامل بسلاسة مع أنظمة تخطيط موارد المؤسسات أو نقاط البيع الحالية، مما يقلل من الاضطرابات ويضمن التبني السريع."
-                          : "Integrate seamlessly with your existing ERP or POS systems, reducing disruption and ensuring quick adoption."
+                          ? "تكامل مع أنظمة تخطيط موارد المؤسسات أو نقاط البيع الحالية، مما يقلل من الاضطرابات ويضمن التبني السريع."
+                          : "Integrate with your existing ERP or POS systems, reducing disruption and ensuring quick adoption."
                         }
                       </p>
                     </div>

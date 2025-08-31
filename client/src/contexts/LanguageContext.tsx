@@ -32,13 +32,13 @@ const translations: Record<Language, Record<string, string>> = {
     
     // Services section
     'services.title': 'Our Odoo Services',
-    'services.subtitle': 'Comprehensive Odoo ERP solutions to transform your business operations',
+    'services.subtitle': 'Odoo ERP solutions to transform your business operations',
     'services.consultation.title': 'Business Consultation',
     'services.consultation.description': 'Expert advice on implementing Odoo ERP solutions for your specific business needs',
     'services.implementation.title': 'Odoo Implementation',
-    'services.implementation.description': 'Seamless deployment of Odoo ERP with minimal disruption to your operations',
+    'services.implementation.description': 'Professional deployment of Odoo ERP with minimal disruption to your operations',
     'services.customization.title': 'Custom Development',
-    'services.customization.description': 'Tailor-made modifications to enhance Odoo functionality for your unique requirements',
+    'services.customization.description': 'Custom modifications to enhance Odoo functionality for your business requirements',
     'services.integrations.title': 'System Integrations',
     'services.integrations.description': 'Connect Odoo with your existing software ecosystem for unified operations',
     'services.migration.title': 'Data Migration',
@@ -48,7 +48,7 @@ const translations: Record<Language, Record<string, string>> = {
     
     // Stats section
     'stats.title': 'Official Odoo Partner',
-    'stats.description': 'With over a decade of experience implementing Odoo ERP solutions in Saudi Arabia, our team delivers customized, ZATCA-compliant systems for businesses across the Kingdom.',
+    'stats.description': 'With over a decade of experience implementing Odoo ERP solutions in Saudi Arabia, our team delivers ZATCA-compliant systems for businesses across the Kingdom.',
     'stats.years': 'Years as Odoo Partner',
     'stats.implementations': 'Odoo Implementations',
     'stats.clients': 'Happy Clients',
@@ -62,7 +62,7 @@ const translations: Record<Language, Record<string, string>> = {
     'solutions.rental.title': 'Rental Management',
     'solutions.rental.description': 'Comprehensive rental and leasing management system for equipment and property',
     'solutions.manufacturing.title': 'Manufacturing',
-    'solutions.manufacturing.description': 'Streamline your manufacturing operations with comprehensive management tools',
+    'solutions.manufacturing.description': 'Manage your manufacturing operations with complete management tools',
     'solutions.finance.title': 'Finance Management',
     'solutions.finance.description': 'Complete financial management system for your business',
     'solutions.hrms.title': 'HRMS',
@@ -90,7 +90,7 @@ const translations: Record<Language, Record<string, string>> = {
     
     // Call to Action section
     'cta.title': 'Ready to Transform Your Business with Odoo?',
-    'cta.subtitle': 'Contact Saudi Arabia\'s Official Odoo Partner today and discover how our tailored ERP solutions can help your business grow with ZATCA-compliant systems.',
+    'cta.subtitle': 'Contact Saudi Arabia\'s Official Odoo Partner today and discover how our ERP solutions can help your business grow with ZATCA-compliant systems.',
     'cta.button.consultation': 'Schedule a Free Consultation',
     'cta.button.learn': 'Learn About Odoo Solutions',
     

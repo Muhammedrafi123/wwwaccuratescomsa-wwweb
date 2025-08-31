@@ -15,8 +15,8 @@ export default function CallToAction() {
         </h2>
         <p className="max-w-2xl mx-auto mb-8 opacity-90">
           {language === 'en'
-            ? "Contact Saudi Arabia's Official Odoo Partner today and discover how our tailored ERP solutions can help your business grow with ZATCA-compliant systems."
-            : "اتصل بشريك أودو الرسمي في المملكة العربية السعودية اليوم واكتشف كيف يمكن لحلول ERP المخصصة لدينا مساعدة عملك على النمو مع أنظمة متوافقة مع هيئة الزكاة والضريبة والجمارك."
+            ? "Contact Saudi Arabia's Official Odoo Partner today and discover how our ERP solutions can help your business grow with ZATCA-compliant systems."
+            : "اتصل بشريك أودو الرسمي في المملكة العربية السعودية اليوم واكتشف كيف يمكن لحلول ERP لدينا مساعدة عملك على النمو مع أنظمة متوافقة مع هيئة الزكاة والضريبة والجمارك."
           }
         </p>
         <div className="flex flex-wrap justify-center gap-4">

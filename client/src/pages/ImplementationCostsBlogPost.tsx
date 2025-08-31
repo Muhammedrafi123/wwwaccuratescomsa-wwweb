@@ -1675,7 +1675,7 @@ export default function ImplementationCostsBlogPost() {
                 <p>
                   {language === 'ar'
                     ? "نساعدك في الاستفادة من وظائف أودو المعيارية حيثما أمكن، مع تقليل التخصيصات غير الضرورية بينما نضمن تلبية متطلبات أعمالك الحاسمة. هذا النهج يقلل كلاً من تكاليف التطبيق الأولية ونفقات الصيانة طويلة المدى."
-                    : "We help you leverage Odoo's standard functionality wherever possible, minimizing unnecessary customizations while ensuring your critical business requirements are met. This approach reduces both initial Odoo ERP implementation costs and long-term maintenance expenses."
+                    : "We help you use Odoo's standard functionality wherever possible, minimizing unnecessary customizations while ensuring your critical business requirements are met. This approach reduces both initial Odoo ERP implementation costs and long-term maintenance expenses."
                   }
                 </p>
                 

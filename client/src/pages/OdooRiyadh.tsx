@@ -298,7 +298,7 @@ export default function OdooRiyadh() {
         : "What is the cost of Odoo implementation in Riyadh?",
       answer: language === 'ar'
         ? "تختلف التكاليف بناءً على الوحدات المطلوبة وتعقيد الأعمال واحتياجات التخصيص. نحن نقدم نماذج تسعير مرنة تشمل رسوم التطبيق لمرة واحدة أو خيارات الاشتراك الشهري. اتصل بنا للحصول على عرض أسعار مخصص بناءً على متطلباتك المحددة."
-        : "Costs vary based on the modules required, business complexity, and customization needs. We offer flexible pricing models including one-time implementation fees or monthly subscription options. Contact us for a personalized quote based on your specific requirements."
+        : "Costs vary based on the modules required, business complexity, and customization needs. We offer flexible pricing models including one-time implementation fees or monthly subscription options. Contact us for a quote based on your specific requirements."
     },
     {
       question: language === 'ar'
