@@ -18,55 +18,55 @@ export default function ManufacturingIndustry() {
     {
       id: 'operations-management',
       title: 'Operations Management',
-      image: '@assets/Odoo Manufacturing - Operations Management_1756666424413.png',
+      image: '/assets/manufacturing/operations-management.png',
       description: 'Top-down control of operations, bills of materials, and work center assignments.'
     },
     {
       id: 'work-centers-config',
       title: 'Work Centers Configuration',
-      image: '@assets/Odoo Manufacturing - Work Centers Configuration_1756666424414.png',
+      image: '/assets/manufacturing/work-centers-config.png',
       description: 'Configure capacity, costing, and efficiency targets for each workstation.'
     },
     {
       id: 'manufacturing-orders',
       title: 'Manufacturing Orders',
-      image: '@assets/Odoo Manufacturing - Manufacturing Orders Overview_1756666424415.png',
+      image: '/assets/manufacturing/manufacturing-orders.png',
       description: 'Track production orders with real-time status and component availability.'
     },
     {
       id: 'oee-analysis',
       title: 'OEE Analysis',
-      image: '@assets/Odoo Manufacturing - Overall Equipment Effectiveness (OEE) Analysis_1756666424415.png',
+      image: '/assets/manufacturing/oee-analysis.png',
       description: 'Monitor overall equipment effectiveness with detailed performance charts.'
     },
     {
       id: 'production-analysis',
       title: 'Production Analysis',
-      image: '@assets/Odoo Manufacturing - Production Analysis Chart_1756666424416.png',
+      image: '/assets/manufacturing/production-analysis.png',
       description: 'Visualize production trends and performance metrics over time.'
     },
     {
       id: 'scrap-orders',
       title: 'Scrap Orders',
-      image: '@assets/Odoo Manufacturing - Scrap Orders Overview_1756666424416.png',
+      image: '/assets/manufacturing/scrap-orders.png',
       description: 'Manage defective products and inventory adjustments efficiently.'
     },
     {
       id: 'unbuild-orders',
       title: 'Unbuild Orders',
-      image: '@assets/Odoo Manufacturing - Unbuild Orders Overview_1756666424417.png',
+      image: '/assets/manufacturing/unbuild-orders.png',
       description: 'Break down finished products back into component materials.'
     },
     {
       id: 'work-centers-overview',
       title: 'Work Centers Overview',
-      image: '@assets/Odoo Manufacturing - Work Centers Overview_1756666424417.png',
+      image: '/assets/manufacturing/work-centers-overview.png',
       description: 'Real-time dashboard view of all work centers and their current status.'
     },
     {
       id: 'work-orders',
       title: 'Work Orders',
-      image: '@assets/Odoo Manufacturing - Work Orders Overview_1756666424417.png',
+      image: '/assets/manufacturing/work-orders.png',
       description: 'Detailed work order management with progress tracking and timing.'
     }
   ];
