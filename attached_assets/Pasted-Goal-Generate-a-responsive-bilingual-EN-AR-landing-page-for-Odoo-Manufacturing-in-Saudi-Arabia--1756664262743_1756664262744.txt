@@ -1,0 +1,150 @@
+Goal: Generate a responsive, bilingual (EN/AR) landing page for “Odoo Manufacturing in Saudi Arabia (KSA)” for accurates.com.sa.
+Tech: Single static page (HTML/CSS/JS). No frameworks. SEO-ready.
+Brand: Use Accurates as Certified Odoo Silver Partner in KSA.
+Primary CTA: “Book a Saudi Demo” (tel: + WhatsApp deep link).
+Accessibility: Semantic HTML, alt text for every screenshot.
+
+Structure & requirements
+
+Head/SEO
+
+<title>: “Odoo Manufacturing (MRP) in Saudi Arabia | ZATCA-Ready | Accurates”
+
+<meta name="description">: “Plan, produce, and trace with Odoo MRP in KSA. BOM, Work Orders, OEE, Quality, Maintenance—plus ZATCA e-invoicing, Arabic/RTL, and 15% VAT.”
+
+link rel="alternate" hreflang="en-sa" and ar-sa.
+
+Add JSON-LD Organization + Product (Odoo MRP) with service area “Saudi Arabia”.
+
+Header / Language switch
+
+Sticky header with EN/AR toggle; when AR is active, apply dir="rtl" and appropriate fonts.
+
+Hero: H1 “Odoo Manufacturing for Saudi Arabia (KSA)” + subhead “Plan, Produce, Invoice—ZATCA Ready.” Badges: Arabic/RTL, 15% VAT, ZATCA e-Invoicing, Certified Partner.
+
+“Why for KSA” proof bar
+
+Short bullets referencing KSA localization (Arabic, SAR/15% VAT), ZATCA Phase 2 readiness (QR on simplified invoices, XML/UBL), and Manufacturing app capabilities (BOM, Work Orders, Work Centers, OEE, Maintenance, Quality).
+
+Add small “Learn more” links pointing to Odoo docs anchors (we’ll add later).
+
+Screenshot gallery (your images)
+
+Nine cards with captions (grid, lazy-loaded WebP):
+
+01-operations-management.png → Operations Management — “Top-down control of MOs, WOs, inventory moves.”
+
+02-work-centers-config.png → Work Centers Configuration — “Capacity, OEE targets, costing, IoT panel.”
+
+03-manufacturing-orders-overview.png → Manufacturing Orders — “Stages, shortages, backorders, traceability.”
+
+04-oee-analysis.png → OEE Analysis — “Availability × Performance × Quality at a glance.”
+
+05-production-analysis-chart.png → Production Analysis — “Throughput, lead time, bottlenecks.”
+
+06-scrap-orders-overview.png → Scrap Orders — “Controlled scrap with reasons & quality loops.”
+
+07-unbuild-orders-overview.png → Unbuild Orders — “Reverse a finished product back to components.”
+
+08-work-centers-overview.png → Work Centers Overview — “Load, utilization, planned downtime.”
+
+09-work-orders-overview.png → Work Orders Overview — “Operator tablet, instructions, QC checks.”
+
+Each card includes a 1-line pain solved tag.
+
+KSA compliance card
+
+Mini section explaining: KSA fiscal localization (Arabic, SAR, 15% VAT), ZATCA Phase 2 e-invoicing (v15+ requirement, QR on simplified invoices), and how Accurates configures Sales/Manufacturing invoices to comply. Add a small checklist.
+
+Flow: “From BOM to ZATCA invoice”
+
+5-step horizontal flow: BOM & Routings → Work Orders → Quality & Maintenance → Finished Goods → ZATCA-ready Invoice.
+
+Use-case tiles
+
+Discrete manufacturing, process manufacturing, assembly/kit, subcontracting—with 1-2 lines each.
+
+FAQ (accordion)
+
+“Does this support ZATCA Phase 2?”
+
+“Arabic/RTL and dual-language invoices?”
+
+“How do we track OEE?”
+
+“Can we handle scrap/unbuild safely?”
+
+“Go-live timeline & data migration?”
+
+CTA section
+
+Lead form (name, company, phone, city, email, notes) + WhatsApp button.
+
+Performance
+
+Lazy-load images, <picture> with WebP fallback to PNG.
+
+Inline critical CSS, defer JS.
+
+Content i18n
+
+Provide EN and AR strings for: titles, captions, FAQ, CTAs. Toggle switches innerText and dir.
+
+Copy blocks to include (source-of-truth)
+
+Paragraph “Odoo Manufacturing helps manufacturers schedule, plan, and process manufacturing orders…” (paraphrase from Odoo docs).
+
+Short OEE explainer (availability, performance, quality).
+
+ZATCA note: v15+ requirement for Phase 2, QR on simplified invoices; Accurates config + onboarding with Fatoora.
+(We’ll link to sources post-deploy.)
+
+Assets
+
+Expect images at /assets/mrp/*.png; generate WebP versions at build.
+
+Deliverables
+
+Single index.html, styles.css, app.js, and /assets/mrp/ placeholder.
+
+Clean, modern, neutral styling; light/dark friendly.
+
+What to actually write on the page (short, accurate, cited)
+
+Use/echo these references in tiny “learn more” links (footnote style):
+
+Manufacturing app overview (features & flow). 
+Odoo
+
+OEE explanation (how it’s calculated in Odoo). 
+Odoo
+
+KSA fiscal localization (Arabic/RTL, 15% VAT, SAR). 
+Odoo
++1
+
+ZATCA Phase 2 readiness (v15+, Fatoora onboarding, QR/XML). 
+Odoo
+
+Local partner trust (your Silver Partner credibility). 
+Accurates
+
+Bonus: ready-to-paste captions for your nine screenshots
+
+Operations Management — “Top-down control of MOs, WOs & stock moves to keep lines flowing.”
+
+Work Centers Configuration — “Capacity, OEE goals, costing & IoT settings in one place.”
+
+Manufacturing Orders Overview — “Stage-based MO control with shortages & backorders.”
+
+OEE Analysis — “Availability × Performance × Quality to pinpoint bottlenecks.”
+
+Production Analysis Chart — “Throughput, cycle time & lead time trends.”
+
+Scrap Orders Overview — “Controlled scrap with reasons and quality feedback.”
+
+Unbuild Orders Overview — “Safely reverse finished goods into components.”
+
+Work Centers Overview — “Load, utilization & planned downtime at a glance.”
+
+Work Orders Overview — “Operator tablet with instructions, QC steps & time tracking.”
