@@ -74,6 +74,317 @@ export default function OdooIntegration() {
         </div>
       </section>
       
+      {/* Integration Services Section - Moved before Key Benefits */}
+      <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
+            {language === 'ar' ? "خدمات التكامل لدينا" : "Our Integration Services"}
+          </h2>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {/* Aramco Ariba Integration */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-blue-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-blue-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M8 6H21M8 12H21M8 18H21M3 6H3.01M3 12H3.01M3 18H3.01" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "تكامل أرامكو أريبا" : "Aramco Ariba Integration"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "ربط مباشر مع منصة أرامكو أريبا للموردين لعمليات شراء مبسطة ومزامنة فورية للطلبات والفواتير."
+                      : "Direct connection with Aramco Ariba vendor platform for streamlined procurement and real-time order and invoice synchronization."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-blue-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "معالجة آلية للطلبات" : "Automated order processing"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-blue-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "مزامنة فورية للبيانات" : "Real-time data sync"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* WooCommerce Integration */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-purple-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-purple-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M3 3H5L5.4 5M7 13H17L21 5H5.4M7 13L5.4 5M7 13L4.7 15.3C4.3 15.7 4.6 16.5 5.1 16.5H17M17 13V17A2 2 0 0115 19H9A2 2 0 017 17V13M17 13H7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "تكامل ووكومرس" : "WooCommerce Integration"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "ربط متجر ووكومرس الإلكتروني مع أودو لمزامنة المنتجات والطلبات والمخزون والعملاء تلقائياً."
+                      : "Connect your WooCommerce online store with Odoo for automatic synchronization of products, orders, inventory, and customers."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-purple-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "مزامنة المنتجات والمخزون" : "Product & inventory sync"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-purple-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "إدارة الطلبات الآلية" : "Automated order management"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Custom E-commerce Platforms */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-green-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-green-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M2 17L12 22L22 17" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M2 12L12 17L22 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "منصات التجارة الإلكترونية المخصصة" : "Custom E-commerce Platforms"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "تكامل مخصص مع منصات التجارة الإلكترونية المطورة خصيصاً أو المنصات المخصصة الأخرى."
+                      : "Custom integration with bespoke e-commerce platforms or other custom-built platforms."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-green-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "حلول مخصصة" : "Tailored solutions"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-green-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "واجهات برمجة تطبيقات مرنة" : "Flexible APIs"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Custom Mobile Apps */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-indigo-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-indigo-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="5" y="2" width="14" height="20" rx="2" ry="2" stroke="currentColor" strokeWidth="2"/>
+                      <line x1="12" y1="18" x2="12.01" y2="18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "تطبيقات الجوال المخصصة" : "Custom Mobile Apps"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "ربط تطبيقات الجوال المخصصة مع أودو لمزامنة البيانات وإدارة العمليات عن بُعد."
+                      : "Connect custom mobile applications with Odoo for data synchronization and remote operations management."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-indigo-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "إدارة عن بُعد" : "Remote management"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-indigo-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "مزامنة فورية" : "Real-time sync"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Timesheet Apps */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-yellow-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-yellow-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="2"/>
+                      <polyline points="12,6 12,12 16,14" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "تطبيقات جداول العمل" : "Timesheet Apps"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "تكامل تطبيقات تتبع الوقت وجداول العمل لمزامنة ساعات العمل والمشاريع مع أودو."
+                      : "Integration of time tracking and timesheet applications for synchronizing work hours and projects with Odoo."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-yellow-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "تتبع الوقت الآلي" : "Automated time tracking"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-yellow-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "تقارير المشاريع" : "Project reporting"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Custom GPS Integration */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-red-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-red-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M21 10C21 17 12 23 12 23S3 17 3 10A9 9 0 0121 10Z" stroke="currentColor" strokeWidth="2"/>
+                      <circle cx="12" cy="10" r="3" stroke="currentColor" strokeWidth="2"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "تكامل GPS مخصص" : "Custom GPS Integration"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "حلول تتبع مخصصة باستخدام تقنية GPS لإدارة الأساطيل ومراقبة المواقع والتوصيل."
+                      : "Custom GPS tracking solutions for fleet management, location monitoring, and delivery operations."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-red-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "تتبع الأساطيل" : "Fleet tracking"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-red-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "مراقبة التوصيل" : "Delivery monitoring"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Afaqi GPS */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-orange-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-orange-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" stroke="currentColor" strokeWidth="2"/>
+                      <polyline points="14,2 14,8 20,8" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M12 18V15L10 13" stroke="currentColor" strokeWidth="2"/>
+                      <circle cx="12" cy="13" r="2" stroke="currentColor" strokeWidth="2"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "آفاق GPS" : "Afaqi GPS"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "تكامل مباشر مع نظام آفاق لتتبع المركبات وإدارة الأساطيل مع مزامنة البيانات في أودو."
+                      : "Direct integration with Afaqi GPS system for vehicle tracking and fleet management with data sync in Odoo."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-orange-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "تتبع المركبات" : "Vehicle tracking"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-orange-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "إدارة الأساطيل" : "Fleet management"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Tookan Integration */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-teal-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-teal-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9 11V6a2 2 0 0 1 2-2v0a2 2 0 0 1 2 2v0" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M13 11V4a2 2 0 0 1 2-2v0a2 2 0 0 1 2 2v7" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M9 12a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-3" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M16 16L20 20" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M20 16L16 20" stroke="currentColor" strokeWidth="2"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "تكامل توكان" : "Tookan Integration"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "ربط منصة توكان لإدارة التوصيل مع أودو لتتبع الطلبات وإدارة عمليات التوصيل."
+                      : "Connect Tookan delivery management platform with Odoo for order tracking and delivery operations management."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-teal-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "إدارة التوصيل" : "Delivery management"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-teal-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "تتبع الطلبات" : "Order tracking"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
       {/* Key Benefits Section */}
       <section id="benefits" className="py-16">
         <div className="container mx-auto px-4">
@@ -227,146 +538,6 @@ export default function OdooIntegration() {
                       }
                     </p>
                   </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      
-      {/* Integration Types Section */}
-      <section className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-black text-center mb-12 text-gray-900 tracking-tight">
-            {language === 'ar' ? "خدمات التكامل لدينا" : "Our Integration Services"}
-          </h2>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {/* Service 1 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
-              <div className="p-6">
-                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
-                  <div className="bg-primary/10 p-3 rounded-full mb-3">
-                    <svg className="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M8 9H16M8 13H14M8 17H10M19 5V19C19 20.1046 18.1046 21 17 21H7C5.89543 21 5 20.1046 5 19V5C5 3.89543 5.89543 3 7 3H17C18.1046 3 19 3.89543 19 5Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>
-                  </div>
-                  <h3 className="text-lg font-black mb-2 text-gray-900">
-                    {language === 'ar' ? "تكامل إدارة علاقات العملاء والتسويق" : "CRM & Marketing Integration"}
-                  </h3>
-                  <p className="text-gray-700">
-                    {language === 'ar'
-                      ? "دمج أودو مع منصات إدارة علاقات العملاء مثل Salesforce وHubSpot، أو أدوات التسويق الآلي مثل Mailchimp. إنشاء عرض موحد لتفاعلات العملاء وأتمتة حملات التسويق."
-                      : "Integrate Odoo with CRM platforms like Salesforce, HubSpot, or marketing automation tools like Mailchimp. Create a unified view of customer interactions and automate marketing campaigns."
-                    }
-                  </p>
-                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-4 w-4 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700 text-sm">
-                        {language === 'ar' ? "ملفات تعريف العملاء الموحدة" : "Unified customer profiles"}
-                      </span>
-                    </li>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-4 w-4 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700 text-sm">
-                        {language === 'ar' ? "التسويق عبر البريد الإلكتروني الآلي" : "Automated email marketing"}
-                      </span>
-                    </li>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-4 w-4 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700 text-sm">
-                        {language === 'ar' ? "مزامنة تتبع العملاء المحتملين" : "Lead tracking synchronization"}
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            
-            {/* Service 2 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
-              <div className="p-6">
-                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
-                  <div className="bg-primary/10 p-3 rounded-full mb-3">
-                    <svg className="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M21 4H3C1.89543 4 1 4.89543 1 6V18C1 19.1046 1.89543 20 3 20H21C22.1046 20 23 19.1046 23 18V6C23 4.89543 22.1046 4 21 4Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                      <path d="M1 10H23" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>
-                  </div>
-                  <h3 className="text-lg font-black mb-2 text-gray-900">
-                    {language === 'ar' ? "تكامل بوابات الدفع" : "Payment Gateway Integration"}
-                  </h3>
-                  <p className="text-gray-700">
-                    {language === 'ar'
-                      ? "ربط أودو مع أنظمة معالجة الدفع الشهيرة مثل PayPal وStripe وبوابات الدفع السعودية المحلية وأنظمة البنوك لعمليات مالية مبسطة."
-                      : "Connect Odoo with popular payment processing systems like PayPal, Stripe, local Saudi payment gateways, and banking systems for streamlined financial operations."
-                    }
-                  </p>
-                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-4 w-4 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700 text-sm">
-                        {language === 'ar' ? "معالجة معاملات آمنة" : "Secure transaction processing"}
-                      </span>
-                    </li>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-4 w-4 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700 text-sm">
-                        {language === 'ar' ? "تسوية الدفعات الآلية" : "Automated payment reconciliation"}
-                      </span>
-                    </li>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-4 w-4 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700 text-sm">
-                        {language === 'ar' ? "دعم متعدد العملات" : "Multi-currency support"}
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            
-            {/* Service 3 */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
-              <div className="p-6">
-                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
-                  <div className="bg-primary/10 p-3 rounded-full mb-3">
-                    <svg className="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                      <path d="M2 12H22" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                      <path d="M12 2C14.5013 4.73835 15.9228 8.29203 16 12C15.9228 15.708 14.5013 19.2616 12 22C9.49872 19.2616 8.07725 15.708 8 12C8.07725 8.29203 9.49872 4.73835 12 2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>
-                  </div>
-                  <h3 className="text-lg font-black mb-2 text-gray-900">
-                    {language === 'ar' ? "تطوير واجهات برمجة التطبيقات المخصصة" : "Custom API Development"}
-                  </h3>
-                  <p className="text-gray-700">
-                    {language === 'ar'
-                      ? "تطوير واجهات برمجة التطبيقات والموصلات المخصصة لدمج أودو مع الأنظمة المملوكة أو الأنظمة القديمة الخاصة بمتطلبات عملك."
-                      : "Development of custom APIs and connectors for integrating Odoo with proprietary or legacy systems specific to your business requirements."
-                    }
-                  </p>
-                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-4 w-4 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700 text-sm">
-                        {language === 'ar' ? "حلول تكامل مخصصة" : "Tailored integration solutions"}
-                      </span>
-                    </li>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-4 w-4 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700 text-sm">
-                        {language === 'ar' ? "الاتصال بالأنظمة القديمة" : "Legacy system connectivity"}
-                      </span>
-                    </li>
-                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                      <CheckIcon className={`h-4 w-4 text-primary mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
-                      <span className="text-gray-700 text-sm">
-                        {language === 'ar' ? "بروتوكولات تبادل البيانات الآمنة" : "Secure data exchange protocols"}
-                      </span>
-                    </li>
-                  </ul>
                 </div>
               </div>
             </div>
