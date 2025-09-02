@@ -722,37 +722,7 @@ export default function OdooIntegration() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-r from-primary/10 to-purple-100">
-        <div className="container mx-auto px-4">
-          <div className={`max-w-3xl mx-auto text-center ${language === 'ar' ? 'rtl' : ''}`}>
-            <h2 className="text-3xl font-black text-[#000000] mb-6">
-              {language === 'ar' 
-                ? "جاهز لربط أنظمتك مع أودو؟" 
-                : "Ready to Connect Your Systems with Odoo?"
-              }
-            </h2>
-            <p className="text-lg mb-8">
-              {language === 'ar'
-                ? "تواصل مع فريقنا المتخصص لمناقشة احتياجات التكامل الخاصة بك ولمعرفة كيف يمكننا مساعدتك في تحقيق أقصى استفادة من نظام أودو الخاص بك."
-                : "Contact our expert team to discuss your integration needs and learn how we can help you get the most out of your Odoo system."
-              }
-            </p>
-            <div className="flex flex-wrap justify-center gap-4">
-              <Button asChild size="lg" className="rounded-full">
-                <Link href={`${language === 'ar' ? '/ar' : ''}/contact`}>
-                  {language === 'ar' ? "تواصل معنا" : "Contact Us"}
-                </Link>
-              </Button>
-              <Button asChild variant="outline" size="lg" className="rounded-full">
-                <Link href={`${language === 'ar' ? '/ar' : ''}/services/odoo-consultation`}>
-                  {language === 'ar' ? "طلب استشارة مجانية" : "Request Free Consultation"}
-                </Link>
-              </Button>
-            </div>
-          </div>
-        </div>
-      </section>
+      
     </>
   );
 }
