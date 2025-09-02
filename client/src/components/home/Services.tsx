@@ -4,7 +4,9 @@ import {
   IntegrationsIcon,
   ImplementationIcon,
   MigrationIcon,
-  SupportIcon
+  SupportIcon,
+  ProductionAnalysisIcon,
+  QualityControlIcon
 } from "@/assets/svg/ServiceIcons";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Link } from "wouter";
@@ -24,7 +26,7 @@ export default function Services() {
       url: "/services/odoo-consultation"
     },
     {
-      icon: ConsultationIcon,
+      icon: ProductionAnalysisIcon,
       title: language === 'en' ? "Gap Analysis" : "تحليل الفجوات",
       description: language === 'en'
         ? "Assessment of your needs and how Odoo can address them effectively."
@@ -78,7 +80,7 @@ export default function Services() {
       url: "/services/odoo-training"
     },
     {
-      icon: SupportIcon,
+      icon: QualityControlIcon,
       title: language === 'en' ? "Odoo Support" : "دعم أودو",
       description: language === 'en'
         ? "24/7 multilingual technical support and maintenance for your Odoo system."
