@@ -34,10 +34,10 @@ export default function WhyChooseUs() {
     },
     {
       icon: CustomerSatisfactionIcon,
-      title: language === 'en' ? "ZATCA-Compliant Odoo Solutions" : "حلول أودو المتوافقة مع هيئة الزكاة والضريبة والجمارك",
+      title: language === 'en' ? "Local Saudi Presence" : "حضور محلي سعودي",
       description: language === 'en'
-        ? "We are leaders in delivering ZATCA-compliant Odoo e-invoicing solutions with full Saudi tax authority approval."
-        : "نحن رواد في تقديم حلول الفوترة الإلكترونية لأودو المتوافقة مع هيئة الزكاة والضريبة والجمارك مع موافقة كاملة من السلطة الضريبية السعودية."
+        ? "With offices and teams based in Saudi Arabia, we provide hands-on support and understand local business culture and requirements."
+        : "مع مكاتب وفرق مقرها في المملكة العربية السعودية، نقدم دعمًا عمليًا ونفهم ثقافة الأعمال المحلية والمتطلبات."
     },
     {
       icon: CustomersIcon,
