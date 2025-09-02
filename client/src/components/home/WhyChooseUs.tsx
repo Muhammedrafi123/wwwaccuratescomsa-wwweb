@@ -40,11 +40,11 @@ export default function WhyChooseUs() {
         : "مع مكاتب وفرق مقرها في المملكة العربية السعودية، نقدم دعمًا عمليًا ونفهم ثقافة الأعمال المحلية والمتطلبات."
     },
     {
-      icon: CustomersIcon,
-      title: language === 'en' ? "Multilingual Odoo Support" : "دعم أودو متعدد اللغات",
+      icon: CustomerSatisfactionIcon,
+      title: language === 'en' ? "100% Client Retention Rate" : "معدل الاحتفاظ بالعملاء 100%",
       description: language === 'en'
-        ? "Our Arabic and English-speaking Odoo consultants provide reliable technical support and training across Saudi Arabia."
-        : "يقدم مستشارو أودو لدينا الناطقون باللغتين العربية والإنجليزية دعمًا فنيًا موثوقًا وتدريبًا في جميع أنحاء المملكة العربية السعودية."
+        ? "Our commitment to excellence has resulted in 100% client retention - every single client continues to rely on our Odoo expertise and support."
+        : "التزامنا بالتميز أدى إلى الاحتفاظ بنسبة 100% من العملاء - كل عميل واحد يواصل الاعتماد على خبرتنا ودعمنا في أودو."
     },
     {
       icon: BusinessFocusIcon,
@@ -73,19 +73,22 @@ export default function WhyChooseUs() {
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {reasons.map((reason, index) => (
-            <div key={index} className="bg-white rounded-xl shadow-md p-6">
-              <div className={`flex items-start mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                <div className={`w-10 h-10 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 ${language === 'ar' ? 'mr-0 ml-4' : 'mr-4'}`}>
-                  <reason.icon className="h-5 w-5 text-primary" />
-                </div>
-                <div className={language === 'ar' ? 'text-right' : ''}>
-                  <h3 className="text-lg font-black text-[#000000] mb-2">{reason.title}</h3>
-                  <p className="text-neutral-800">{reason.description}</p>
+          {reasons.map((reason, index) => {
+            const isRetentionCard = reason.title.includes('100%') || reason.title.includes('الاحتفاظ');
+            return (
+              <div key={index} className={`${isRetentionCard ? 'bg-primary/5 border-2 border-primary/20 shadow-lg' : 'bg-white shadow-md'} rounded-xl p-6`}>
+                <div className={`flex items-start mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className={`w-10 h-10 ${isRetentionCard ? 'bg-primary/20' : 'bg-green-100'} rounded-full flex items-center justify-center flex-shrink-0 ${language === 'ar' ? 'mr-0 ml-4' : 'mr-4'}`}>
+                    <reason.icon className={`h-5 w-5 ${isRetentionCard ? 'text-primary' : 'text-primary'}`} />
+                  </div>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className={`${isRetentionCard ? 'text-xl' : 'text-lg'} font-black text-[#000000] mb-2`}>{reason.title}</h3>
+                    <p className="text-neutral-800">{reason.description}</p>
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>
