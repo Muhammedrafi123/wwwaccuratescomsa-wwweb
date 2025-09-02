@@ -64,13 +64,7 @@ export default function Strengths() {
               key={index} 
               className={`relative ${strength.highlight ? 'bg-gradient-to-br from-primary/10 to-purple-100 border-2 border-primary/20' : 'bg-white'} rounded-xl shadow-lg p-6 text-center transform hover:scale-105 transition-all duration-300`}
             >
-              {strength.highlight && (
-                <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
-                  <span className="bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">
-                    {language === 'en' ? 'USP' : 'ميزة فريدة'}
-                  </span>
-                </div>
-              )}
+              
               <div className={`w-16 h-16 ${strength.highlight ? 'bg-primary/20' : 'bg-primary/10'} rounded-full flex items-center justify-center mx-auto mb-4`}>
                 <strength.icon className="h-8 w-8 text-primary" />
               </div>
