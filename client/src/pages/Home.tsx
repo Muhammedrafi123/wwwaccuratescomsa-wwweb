@@ -10,6 +10,7 @@ const WhyChooseUs = lazy(() => import("@/components/home/WhyChooseUs"));
 const Solutions = lazy(() => import("@/components/home/Solutions"));
 const ClientsSlider = lazy(() => import("@/components/home/ClientsSlider"));
 const Stats = lazy(() => import("@/components/home/Stats"));
+const Strengths = lazy(() => import("@/components/home/Strengths"));
 const Testimonials = lazy(() => import("@/components/home/Testimonials"));
 const CallToAction = lazy(() => import("@/components/home/CallToAction"));
 
@@ -205,6 +206,9 @@ export default function Home() {
         </Suspense>
         <Suspense fallback={<SectionSkeleton height="h-72" />}>
           <Stats />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton height="h-80" />}>
+          <Strengths />
         </Suspense>
         <Suspense fallback={<SectionSkeleton height="h-96" />}>
           <Testimonials />
