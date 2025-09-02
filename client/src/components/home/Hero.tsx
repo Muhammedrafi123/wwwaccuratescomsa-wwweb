@@ -43,7 +43,7 @@ export default function Hero() {
           <div className={`md:w-1/2 flex justify-center ${language === 'ar' ? 'md:order-1' : ''}`}>
             <div className="relative w-full max-w-xl h-96 rounded-xl shadow-lg bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden" style={{ minHeight: '384px' }}>
               {!isVideoPlaying ? (
-                // Thumbnail with play button
+                // Video thumbnail with play button
                 <div 
                   className="relative w-full h-full group cursor-pointer"
                   onClick={() => setIsVideoPlaying(true)}
@@ -66,19 +66,22 @@ export default function Hero() {
                   </div>
                 </div>
               ) : (
-                // Video player
+                // Onscreen Video Player
                 <div className="relative w-full h-full">
-                  <iframe
+                  <video
                     width="100%"
                     height="100%"
-                    src="https://www.youtube.com/embed/nbso3NVz3p8?si=ptv7rTl1FhfOgecj&autoplay=1&mute=1"
-                    title="YouTube video player"
-                    frameBorder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerPolicy="strict-origin-when-cross-origin"
-                    allowFullScreen
-                    className="rounded-xl w-full h-full"
-                  />
+                    controls
+                    autoPlay
+                    muted
+                    className="w-full h-full object-cover rounded-xl"
+                    poster="https://img.youtube.com/vi/nbso3NVz3p8/maxresdefault.jpg"
+                  >
+                    {/* Replace this src with your actual video file */}
+                    <source src="/path-to-your-video.mp4" type="video/mp4" />
+                    <source src="/path-to-your-video.webm" type="video/webm" />
+                    Your browser does not support the video tag.
+                  </video>
                   
                   {/* Close button to return to thumbnail */}
                   <button
