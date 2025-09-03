@@ -1,7 +1,8 @@
 import express, { type Request, Response, NextFunction } from "express";
-import { registerRoutes } from "./routes";
+import { registerRoutes, generatePageMetaTags } from "./routes";
 import { setupVite, serveStatic, log } from "./vite";
 import { updateSitemapDates } from "./updateSitemap";
+import { storage } from "./storage";
 import path from "path";
 import compression from "compression";
 
@@ -85,8 +86,7 @@ app.use((req, res, next) => {
 
     try {
       // Check if there's a redirect for this path
-      const redirects = await import("./storage");
-      const redirect = await redirects.storage.getRedirectByPath(req.path);
+      const redirect = await storage.getRedirectByPath(req.path);
       
       if (redirect && redirect.isActive) {
         return res.redirect(redirect.statusCode || 301, redirect.toPath);
@@ -115,7 +115,6 @@ app.use((req, res, next) => {
     
     if (isCrawler) {
       try {
-        const { generatePageMetaTags } = await import("./routes");
         const metaTags = await generatePageMetaTags(req.path);
         
         // Comprehensive organization schema markup for crawlers
