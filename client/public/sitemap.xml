@@ -7,7 +7,7 @@
   <!-- Home Page -->
   <url>
     <loc>https://accurates.com.sa/</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,49 +15,49 @@
   <!-- Main Pages -->
   <url>
     <loc>https://accurates.com.sa/about</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/services</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/solutions</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/clients</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/contact</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/blog</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/locations</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/implementations</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -65,19 +65,19 @@
   <!-- Solution Pages -->
   <url>
     <loc>https://accurates.com.sa/solutions/manufacturing</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/solutions/aramco-ariba-integration</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/solutions/zatca-e-invoicing</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -85,43 +85,43 @@
   <!-- Service Pages -->
   <url>
     <loc>https://accurates.com.sa/services/odoo-consultation</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/services/odoo-gap-analysis</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/services/odoo-customization</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/services/odoo-implementation</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/services/odoo-migration</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/services/odoo-training-support</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/services/odoo-integration</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -129,49 +129,49 @@
   <!-- Location Pages -->
   <url>
     <loc>https://accurates.com.sa/locations/odoo-riyadh</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/locations/odoo-nairyah</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/locations/odoo-khobar</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/locations/odoo-dammam</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/locations/odoo-jubail</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/locations/odoo-jeddah</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/locations/odoo-ras-tanura</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/locations/odoo-hafuf</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -179,31 +179,31 @@
   <!-- Implementation Pages -->
   <url>
     <loc>https://accurates.com.sa/implementations/odoo-implementation-nairyah</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/implementations/odoo-implementation-al-ahsa</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/implementations/odoo-implementation-jubail</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/implementations/odoo-implementation-dharan</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/implementations/odoo-implementation-dammam</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -211,67 +211,67 @@
   <!-- Blog Posts -->
   <url>
     <loc>https://accurates.com.sa/blog/odoo-implementation-steps-guide</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/blog/inventory-valuation-odoo-14</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/blog/odoo-erp-implementation-costs</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/blog/erp-implementation-approaches</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/blog/odoo-vs-erpnext-comparison</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/blog/odoo-project-example-guide</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/blog/choosing-odoo-partner-saudi-arabia</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/blog/odoo-implementation-services-saudi-arabia</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/blog/benefits-odoo-implementation-saudi-arabia</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/blog/odoo-implementation-guide</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/blog/zatca-compliance-odoo</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -279,139 +279,139 @@
   <!-- Arabic Pages -->
   <url>
     <loc>https://accurates.com.sa/ar</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/about</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/services</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/services/odoo-consultation</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/services/odoo-gap-analysis</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/services/odoo-customization</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/services/odoo-implementation</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/services/odoo-migration</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/services/odoo-training-support</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/services/odoo-integration</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/services/aramco-ariba-integration</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/services/zatca-e-invoicing</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/solutions</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/solutions/manufacturing</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/solutions/finance-management</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/solutions/hrms</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/solutions/fleet-management</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/solutions/plm</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/solutions/equipment-rental</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/clients</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/locations</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/contact</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/blog</loc>
-    <lastmod>2025-09-03</lastmod>
+    <lastmod>2025-09-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
