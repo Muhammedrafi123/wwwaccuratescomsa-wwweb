@@ -7,85 +7,12 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { useState, useEffect } from "react";
 import { ExternalLink, Truck, Calendar, DollarSign, BarChart3 } from "lucide-react";
 import { Link } from "wouter";
-import rentalProductImg from "@assets/1. Rental Product_1757013792806.png";
-import rentalPricingImg from "@assets/2. Rental pricing_1757013792807.png";
-import rentalSerialImg from "@assets/3. Rental Serial Number_1757013792808.png";
-import rentalOrderImg from "@assets/4. Rental order_1757013792809.png";
-import rentalDeliveryImg from "@assets/5. Rental delivery_1757013792810.png";
-import rentalMobilizationImg from "@assets/6. Mobilization and demobilization_1757013792811.png";
-import rentalTimesheetImg from "@assets/7. Timesheet_1757013792811.png";
-import rentalInvoiceImg from "@assets/8. Rental invoice_1757013792812.png";
-import rentalUtilizationImg from "@assets/9. Utilization report_1757013792813.png";
-import rentalReplacementImg from "@assets/10. Rental equipment replacement_1757013792813.png";
 
 export default function RentalIndustry() {
   const hreflangLinks = useHreflang();
   const [showLightbox, setShowLightbox] = useState(false);
   const [lightboxImage, setLightboxImage] = useState('');
 
-  // Screenshot sections data
-  const sections = [
-    {
-      id: 'rental-product',
-      title: 'Rental Product Management',
-      image: rentalProductImg,
-      description: 'Comprehensive management of all rental equipment with detailed specifications and pricing.'
-    },
-    {
-      id: 'rental-pricing',
-      title: 'Rental Pricing Configuration',
-      image: rentalPricingImg,
-      description: 'Flexible pricing structure based on duration - daily, weekly, and monthly rates.'
-    },
-    {
-      id: 'serial-tracking',
-      title: 'Serial Number Tracking',
-      image: rentalSerialImg,
-      description: 'Precise tracking of each equipment piece with serial numbers and full maintenance history.'
-    },
-    {
-      id: 'rental-orders',
-      title: 'Rental Order Management',
-      image: rentalOrderImg,
-      description: 'Complete rental order processing from quotation to delivery with customer details.'
-    },
-    {
-      id: 'rental-delivery',
-      title: 'Delivery & Return Management',
-      image: rentalDeliveryImg,
-      description: 'Track delivery and return operations with smart scheduling and location management.'
-    },
-    {
-      id: 'rental-mobilization',
-      title: 'Mobilization & Demobilization',
-      image: rentalMobilizationImg,
-      description: 'Advanced mobilization and demobilization management with date tracking and logistics.'
-    },
-    {
-      id: 'rental-timesheet',
-      title: 'Equipment Timesheet Management',
-      image: rentalTimesheetImg,
-      description: 'Track equipment usage hours and generate accurate timesheets for billing purposes.'
-    },
-    {
-      id: 'rental-invoicing',
-      title: 'Rental Invoicing System',
-      image: rentalInvoiceImg,
-      description: 'Generate professional ZATCA-compliant invoices with automated billing calculations.'
-    },
-    {
-      id: 'utilization-report',
-      title: 'Equipment Utilization Reports',
-      image: rentalUtilizationImg,
-      description: 'Detailed reports on equipment utilization rates and fleet performance analytics.'
-    },
-    {
-      id: 'equipment-replacement',
-      title: 'Equipment Replacement System',
-      image: rentalReplacementImg,
-      description: 'Seamless equipment replacement management for maintenance or upgrade scenarios.'
-    }
-  ];
 
   const faqData = [
     {
@@ -114,17 +41,6 @@ export default function RentalIndustry() {
     }
   };
 
-  const openLightbox = (imageSrc: string) => {
-    setLightboxImage(imageSrc);
-    setShowLightbox(true);
-    document.body.style.overflow = 'hidden';
-  };
-
-  const closeLightbox = () => {
-    setShowLightbox(false);
-    setLightboxImage('');
-    document.body.style.overflow = 'unset';
-  };
 
   return (
     <>
@@ -299,62 +215,6 @@ export default function RentalIndustry() {
           </div>
         </section>
 
-        {/* Screenshots */}
-        <section id="screenshots" className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="max-w-6xl mx-auto">
-              <div className="text-center mb-12">
-                <h2 className="text-3xl font-black mb-4 text-gray-900">See Odoo Rental Management in Action</h2>
-                <p className="text-lg text-gray-700">Click any screen to view full size and explore the interface your rental team will use daily.</p>
-              </div>
-            </div>
-          </div>
-        <div className="py-8">
-          {sections.map((section, index) => (
-            <section 
-              key={section.id} 
-              id={section.id} 
-              className={`py-16 ${index % 2 === 0 ? 'bg-white' : 'bg-gray-50'}`}
-            >
-              <div className="container mx-auto px-4">
-                <div className="max-w-6xl mx-auto">
-                  {/* Screenshot First */}
-                  <div className="mb-8">
-                    <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-                      <div className="p-1 bg-gray-100">
-                        <div className="flex space-x-1.5 p-2">
-                          <div className="w-3 h-3 rounded-full bg-red-400"></div>
-                          <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
-                          <div className="w-3 h-3 rounded-full bg-green-400"></div>
-                        </div>
-                      </div>
-                      <div className="p-4">
-                        <img
-                          src={section.image}
-                          alt={section.title}
-                          className="w-full rounded-md cursor-pointer hover:opacity-95 transition-opacity"
-                          loading="lazy"
-                          onClick={() => openLightbox(section.image)}
-                        />
-                      </div>
-                    </div>
-                  </div>
-                  
-                  {/* Title and One Line Description */}
-                  <div className="text-center">
-                    <h2 className="text-3xl font-black mb-4 text-gray-900">
-                      {section.title}
-                    </h2>
-                    <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                      {section.description}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </section>
-          ))}
-        </div>
-        </section>
 
         {/* Use Cases */}
         <section id="use-cases" className="py-16 bg-gray-50">
@@ -447,32 +307,6 @@ export default function RentalIndustry() {
         </section>
       </main>
 
-      {/* Lightbox */}
-      {showLightbox && (
-        <div className="fixed inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center p-4">
-          <div className="relative max-w-7xl max-h-full">
-            <button
-              onClick={closeLightbox}
-              className="absolute -top-12 right-0 text-white text-xl hover:text-gray-300 z-10"
-            >
-              ✕ Close
-            </button>
-            <img
-              src={lightboxImage}
-              alt="Screenshot"
-              className="max-w-full max-h-full object-contain rounded-lg"
-            />
-          </div>
-        </div>
-      )}
-
-      {/* Click outside to close lightbox */}
-      {showLightbox && (
-        <div
-          className="fixed inset-0 z-40"
-          onClick={closeLightbox}
-        />
-      )}
     </>
   );
 }
