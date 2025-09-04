@@ -7,19 +7,19 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { useState, useEffect } from "react";
 import { ExternalLink, Truck, Calendar, DollarSign, BarChart3 } from "lucide-react";
 import { Link } from "wouter";
-import rentalDashboardImg from "@assets/Odoo Rental Management Dashboard_1756668589730.png";
-import rentalMobilizationImg from "@assets/Odoo Rental Management Mobilization_1756668589731.png";
-import rentalPricingImg from "@assets/Odoo Rental Management Rental  pricing_1756668589732.png";
-import rentalCategoryImg from "@assets/Odoo Rental Management Rental Category_1756668589732.png";
-import rentalDeliveryImg from "@assets/Odoo Rental Management Rental delivery_1756668589733.png";
-import rentalDocumentImg from "@assets/Odoo Rental Management Rental document_1756668589733.png";
-import rentalEquipmentsImg from "@assets/Odoo Rental Management Rental equipments_1756668589734.png";
-import rentalInvoiceImg from "@assets/Odoo Rental Management Rental Invoice_1756668589734.png";
-import rentalOrderImg from "@assets/Odoo Rental Management Rental Order_1756668589734.png";
-import rentalReplacementImg from "@assets/Odoo Rental Management Rental replacement_1756668589735.png";
-import rentalSerialImg from "@assets/Odoo Rental Management Rental serial number_1756668589735.png";
-import rentalTimesheetImg from "@assets/Odoo Rental Management Timesheet_1756668589736.png";
-import rentalUtilizationImg from "@assets/Odoo Rental Management Utilization report_1756668589736.png";
+import rentalDashboardImg from "@assets/1. Rental Product_1757013792806.png";
+import rentalMobilizationImg from "@assets/6. Mobilization and demobilization_1757013792811.png";
+import rentalPricingImg from "@assets/2. Rental pricing_1757013792807.png";
+import rentalCategoryImg from "@assets/1. Rental Product_1757013792806.png";
+import rentalDeliveryImg from "@assets/5. Rental delivery_1757013792810.png";
+import rentalDocumentImg from "@assets/4. Rental order_1757013792809.png";
+import rentalEquipmentsImg from "@assets/1. Rental Product_1757013792806.png";
+import rentalInvoiceImg from "@assets/8. Rental invoice_1757013792812.png";
+import rentalOrderImg from "@assets/4. Rental order_1757013792809.png";
+import rentalReplacementImg from "@assets/10. Rental equipment replacement_1757013792813.png";
+import rentalSerialImg from "@assets/3. Rental Serial Number_1757013792808.png";
+import rentalTimesheetImg from "@assets/7. Timesheet_1757013792811.png";
+import rentalUtilizationImg from "@assets/9. Utilization report_1757013792813.png";
 
 export default function RentalIndustry() {
   const hreflangLinks = useHreflang();
