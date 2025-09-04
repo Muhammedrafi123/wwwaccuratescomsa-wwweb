@@ -7,19 +7,16 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { useState, useEffect } from "react";
 import { ExternalLink, Truck, Calendar, DollarSign, BarChart3 } from "lucide-react";
 import { Link } from "wouter";
-import rentalDashboardImg from "@assets/1. Rental Product_1757013792806.png";
-import rentalMobilizationImg from "@assets/6. Mobilization and demobilization_1757013792811.png";
+import rentalProductImg from "@assets/1. Rental Product_1757013792806.png";
 import rentalPricingImg from "@assets/2. Rental pricing_1757013792807.png";
-import rentalCategoryImg from "@assets/1. Rental Product_1757013792806.png";
-import rentalDeliveryImg from "@assets/5. Rental delivery_1757013792810.png";
-import rentalDocumentImg from "@assets/4. Rental order_1757013792809.png";
-import rentalEquipmentsImg from "@assets/1. Rental Product_1757013792806.png";
-import rentalInvoiceImg from "@assets/8. Rental invoice_1757013792812.png";
-import rentalOrderImg from "@assets/4. Rental order_1757013792809.png";
-import rentalReplacementImg from "@assets/10. Rental equipment replacement_1757013792813.png";
 import rentalSerialImg from "@assets/3. Rental Serial Number_1757013792808.png";
+import rentalOrderImg from "@assets/4. Rental order_1757013792809.png";
+import rentalDeliveryImg from "@assets/5. Rental delivery_1757013792810.png";
+import rentalMobilizationImg from "@assets/6. Mobilization and demobilization_1757013792811.png";
 import rentalTimesheetImg from "@assets/7. Timesheet_1757013792811.png";
+import rentalInvoiceImg from "@assets/8. Rental invoice_1757013792812.png";
 import rentalUtilizationImg from "@assets/9. Utilization report_1757013792813.png";
+import rentalReplacementImg from "@assets/10. Rental equipment replacement_1757013792813.png";
 
 export default function RentalIndustry() {
   const hreflangLinks = useHreflang();
@@ -29,82 +26,64 @@ export default function RentalIndustry() {
   // Screenshot sections data
   const sections = [
     {
-      id: 'rental-dashboard',
-      title: 'Rental Dashboard',
-      image: rentalDashboardImg,
-      description: 'Complete overview of rental equipment, categories, quotes, and invoice status.'
-    },
-    {
-      id: 'rental-mobilization',
-      title: 'Equipment Mobilization',
-      image: rentalMobilizationImg,
-      description: 'Track equipment delivery and mobilization with detailed logistics management.'
+      id: 'rental-product',
+      title: 'Rental Product Management',
+      image: rentalProductImg,
+      description: 'Comprehensive management of all rental equipment with detailed specifications and pricing.'
     },
     {
       id: 'rental-pricing',
-      title: 'Rental Pricing',
+      title: 'Rental Pricing Configuration',
       image: rentalPricingImg,
-      description: 'Configure daily, weekly, and monthly rental rates for each equipment type.'
-    },
-    {
-      id: 'rental-categories',
-      title: 'Equipment Categories',
-      image: rentalCategoryImg,
-      description: 'Organize rental inventory by categories like welding machines, generators, and tools.'
-    },
-    {
-      id: 'rental-delivery',
-      title: 'Delivery Management',
-      image: rentalDeliveryImg,
-      description: 'Manage delivery schedules, locations, and equipment transfer operations.'
-    },
-    {
-      id: 'rental-agreements',
-      title: 'Rental Agreements',
-      image: rentalDocumentImg,
-      description: 'Generate and manage rental contracts with terms and expiration tracking.'
-    },
-    {
-      id: 'rental-equipment',
-      title: 'Equipment Inventory',
-      image: rentalEquipmentsImg,
-      description: 'Browse available rental equipment with pricing and availability status.'
-    },
-    {
-      id: 'rental-invoicing',
-      title: 'Rental Invoicing',
-      image: rentalInvoiceImg,
-      description: 'Automated billing for rental periods with detailed line items and VAT.'
-    },
-    {
-      id: 'rental-orders',
-      title: 'Rental Orders',
-      image: rentalOrderImg,
-      description: 'Complete rental order management from quotation to delivery and return.'
-    },
-    {
-      id: 'equipment-replacement',
-      title: 'Equipment Replacement',
-      image: rentalReplacementImg,
-      description: 'Handle equipment swaps and replacements during active rental periods.'
+      description: 'Flexible pricing structure based on duration - daily, weekly, and monthly rates.'
     },
     {
       id: 'serial-tracking',
       title: 'Serial Number Tracking',
       image: rentalSerialImg,
-      description: 'Track individual equipment units with serial numbers and service history.'
+      description: 'Precise tracking of each equipment piece with serial numbers and full maintenance history.'
+    },
+    {
+      id: 'rental-orders',
+      title: 'Rental Order Management',
+      image: rentalOrderImg,
+      description: 'Complete rental order processing from quotation to delivery with customer details.'
+    },
+    {
+      id: 'rental-delivery',
+      title: 'Delivery & Return Management',
+      image: rentalDeliveryImg,
+      description: 'Track delivery and return operations with smart scheduling and location management.'
+    },
+    {
+      id: 'rental-mobilization',
+      title: 'Mobilization & Demobilization',
+      image: rentalMobilizationImg,
+      description: 'Advanced mobilization and demobilization management with date tracking and logistics.'
     },
     {
       id: 'rental-timesheet',
-      title: 'Project Timesheet',
+      title: 'Equipment Timesheet Management',
       image: rentalTimesheetImg,
-      description: 'Track equipment usage hours and project-based billing integration.'
+      description: 'Track equipment usage hours and generate accurate timesheets for billing purposes.'
+    },
+    {
+      id: 'rental-invoicing',
+      title: 'Rental Invoicing System',
+      image: rentalInvoiceImg,
+      description: 'Generate professional ZATCA-compliant invoices with automated billing calculations.'
     },
     {
       id: 'utilization-report',
-      title: 'Utilization Reports',
+      title: 'Equipment Utilization Reports',
       image: rentalUtilizationImg,
-      description: 'Analyze equipment utilization rates and optimize rental fleet performance.'
+      description: 'Detailed reports on equipment utilization rates and fleet performance analytics.'
+    },
+    {
+      id: 'equipment-replacement',
+      title: 'Equipment Replacement System',
+      image: rentalReplacementImg,
+      description: 'Seamless equipment replacement management for maintenance or upgrade scenarios.'
     }
   ];
 
