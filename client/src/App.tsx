@@ -163,7 +163,6 @@ function Router() {
           <Route path="/solutions/hrms" component={HrmsManagement} />
           <Route path="/solutions/fleet-management" component={FleetManagement} />
           <Route path="/solutions/plm" component={PlmManagement} />
-          <Route path="/solutions/equipment-rental" component={EquipmentRental} />
           
           {/* Industries Routes */}
           <Route path="/industries" component={Industries} />
@@ -243,7 +242,6 @@ function Router() {
           <Route path="/ar/solutions/hrms" component={HrmsManagement} />
           <Route path="/ar/solutions/fleet-management" component={FleetManagement} />
           <Route path="/ar/solutions/plm" component={PlmManagement} />
-          <Route path="/ar/solutions/equipment-rental" component={EquipmentRental} />
           
           {/* Arabic Industries Routes */}
           <Route path="/ar/industries" component={Industries} />
