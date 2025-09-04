@@ -297,7 +297,7 @@ export default function EquipmentRental() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <img 
-                  src="@assets/1. Rental Product_1757013552751.png" 
+                  src="@assets/1. Rental Product_1757013792806.png" 
                   alt="Rental Product Management"
                   className="w-full h-64 object-cover"
                   loading="lazy"
@@ -317,7 +317,7 @@ export default function EquipmentRental() {
 
               <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <img 
-                  src="@assets/2. Rental pricing_1757013552752.png" 
+                  src="@assets/2. Rental pricing_1757013792807.png" 
                   alt="Rental Pricing Management"
                   className="w-full h-64 object-cover"
                   loading="lazy"
@@ -337,7 +337,7 @@ export default function EquipmentRental() {
 
               <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <img 
-                  src="@assets/3. Rental Serial Number_1757013552745.png" 
+                  src="@assets/3. Rental Serial Number_1757013792808.png" 
                   alt="Serial Number Tracking"
                   className="w-full h-64 object-cover"
                   loading="lazy"
@@ -357,7 +357,7 @@ export default function EquipmentRental() {
 
               <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <img 
-                  src="@assets/4. Rental order_1757013552746.png" 
+                  src="@assets/4. Rental order_1757013792809.png" 
                   alt="Rental Order Management"
                   className="w-full h-64 object-cover"
                   loading="lazy"
@@ -377,7 +377,7 @@ export default function EquipmentRental() {
 
               <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <img 
-                  src="@assets/5. Rental delivery_1757013552747.png" 
+                  src="@assets/5. Rental delivery_1757013792810.png" 
                   alt="Rental Delivery Management"
                   className="w-full h-64 object-cover"
                   loading="lazy"
@@ -397,7 +397,7 @@ export default function EquipmentRental() {
 
               <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <img 
-                  src="@assets/6. Mobilization and demobilization_1757013552748.png" 
+                  src="@assets/6. Mobilization and demobilization_1757013792811.png" 
                   alt="Mobilization Management"
                   className="w-full h-64 object-cover"
                   loading="lazy"
@@ -417,7 +417,7 @@ export default function EquipmentRental() {
 
               <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <img 
-                  src="@assets/7. Timesheet_1757013552748.png" 
+                  src="@assets/7. Timesheet_1757013792811.png" 
                   alt="Timesheet Management"
                   className="w-full h-64 object-cover"
                   loading="lazy"
@@ -437,7 +437,7 @@ export default function EquipmentRental() {
 
               <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <img 
-                  src="@assets/8. Rental invoice_1757013552749.png" 
+                  src="@assets/8. Rental invoice_1757013792812.png" 
                   alt="Rental Invoicing"
                   className="w-full h-64 object-cover"
                   loading="lazy"
@@ -457,7 +457,7 @@ export default function EquipmentRental() {
 
               <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <img 
-                  src="@assets/9. Utilization report_1757013552750.png" 
+                  src="@assets/9. Utilization report_1757013792813.png" 
                   alt="Utilization Reports"
                   className="w-full h-64 object-cover"
                   loading="lazy"
@@ -477,7 +477,7 @@ export default function EquipmentRental() {
 
               <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <img 
-                  src="@assets/10. Rental equipment replacement_1757013552750.png" 
+                  src="@assets/10. Rental equipment replacement_1757013792813.png" 
                   alt="Equipment Replacement"
                   className="w-full h-64 object-cover"
                   loading="lazy"
