@@ -8,6 +8,18 @@ import { useState, useEffect } from "react";
 import { ExternalLink, Truck, Calendar, DollarSign, BarChart3 } from "lucide-react";
 import { Link } from "wouter";
 
+// Import rental system screenshots
+import rentalProduct from "@assets/1. Rental Product_1757014717447.png";
+import rentalPricing from "@assets/2. Rental pricing_1757014717444.png";
+import rentalSerial from "@assets/3. Rental Serial Number_1757014717444.png";
+import rentalOrder from "@assets/4. Rental order_1757014717444.png";
+import rentalDelivery from "@assets/5. Rental delivery_1757014717445.png";
+import rentalMobilization from "@assets/6. Mobilization and demobilization_1757014717445.png";
+import rentalTimesheet from "@assets/7. Timesheet_1757014717445.png";
+import rentalInvoice from "@assets/8. Rental invoice_1757014717446.png";
+import rentalUtilization from "@assets/9. Utilization report_1757014717446.png";
+import rentalReplacement from "@assets/10. Rental equipment replacement_1757014717447.png";
+
 export default function RentalIndustry() {
   const hreflangLinks = useHreflang();
   const [showLightbox, setShowLightbox] = useState(false);
@@ -241,7 +253,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/1. Rental Product_1757014717447.png" 
+                        src={rentalProduct} 
                         alt="Rental Product Management"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -275,7 +287,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/2. Rental pricing_1757014717444.png" 
+                        src={rentalPricing} 
                         alt="Rental Pricing Configuration"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -309,7 +321,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/3. Rental Serial Number_1757014717444.png" 
+                        src={rentalSerial} 
                         alt="Rental Serial Number Tracking"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -343,7 +355,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/4. Rental order_1757014717444.png" 
+                        src={rentalOrder} 
                         alt="Rental Order Management"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -377,7 +389,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/5. Rental delivery_1757014717445.png" 
+                        src={rentalDelivery} 
                         alt="Rental Delivery Management"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -411,7 +423,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/6. Mobilization and demobilization_1757014717445.png" 
+                        src={rentalMobilization} 
                         alt="Mobilization and Demobilization"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -445,7 +457,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/7. Timesheet_1757014717445.png" 
+                        src={rentalTimesheet} 
                         alt="Equipment Timesheet Management"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -479,7 +491,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/8. Rental invoice_1757014717446.png" 
+                        src={rentalInvoice} 
                         alt="Rental Invoice System"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -513,7 +525,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/9. Utilization report_1757014717446.png" 
+                        src={rentalUtilization} 
                         alt="Equipment Utilization Reports"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -547,7 +559,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/10. Rental equipment replacement_1757014717447.png" 
+                        src={rentalReplacement} 
                         alt="Rental Equipment Replacement"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
