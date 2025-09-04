@@ -130,6 +130,47 @@ export default function Solutions() {
           </div>
           
           {/* New Solutions */}
+          {/* Light and Heavy Equipment Rental */}
+          <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div className="bg-gradient-to-r from-orange-500 to-red-500 text-white p-6">
+              <div className="flex items-center mb-3">
+                <OrderTrackerIcon className="h-8 w-8 mr-3" />
+                <h3 className="text-xl font-black">
+                  {language === 'en' 
+                    ? "Light and Heavy Equipment Rental" 
+                    : "تأجير المعدات الخفيفة والثقيلة"}
+                </h3>
+              </div>
+              <p className="opacity-90 text-sm">
+                {language === 'en'
+                  ? "Complete equipment rental management"
+                  : "إدارة شاملة لتأجير المعدات"
+                }
+              </p>
+            </div>
+            <div className="p-6">
+              <p className="text-base text-neutral-800 mb-4">
+                {language === 'en'
+                  ? "Streamlined equipment rental operations with inventory tracking, maintenance scheduling, and billing automation."
+                  : "عمليات تأجير معدات مبسطة مع تتبع المخزون وجدولة الصيانة وأتمتة الفوترة."
+                }
+              </p>
+              <div className="space-y-2">
+                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span>{language === 'en' ? "Equipment Tracking" : "تتبع المعدات"}</span>
+                </div>
+                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span>{language === 'en' ? "Maintenance Management" : "إدارة الصيانة"}</span>
+                </div>
+                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                  <span>{language === 'en' ? "Billing Automation" : "أتمتة الفوترة"}</span>
+                </div>
+              </div>
+            </div>
+          </div>
 
           {/* Construction / Contracting */}
           <div className="bg-white rounded-xl shadow-lg overflow-hidden">
