@@ -240,9 +240,13 @@ export default function RentalIndustry() {
                       </div>
                     </div>
                     <div className="p-4">
-                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
-                        <span className="text-gray-500 text-lg">Rental Product Screenshot</span>
-                      </div>
+                      <img 
+                        src="@assets/1. Rental Product_1757014437350.png" 
+                        alt="Rental Product Management"
+                        className="w-full h-auto rounded-md"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                   </div>
                 </div>
@@ -270,9 +274,13 @@ export default function RentalIndustry() {
                       </div>
                     </div>
                     <div className="p-4">
-                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
-                        <span className="text-gray-500 text-lg">Rental Pricing Screenshot</span>
-                      </div>
+                      <img 
+                        src="@assets/2. Rental pricing_1757014437350.png" 
+                        alt="Rental Pricing Configuration"
+                        className="w-full h-auto rounded-md"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                   </div>
                 </div>
@@ -300,9 +308,13 @@ export default function RentalIndustry() {
                       </div>
                     </div>
                     <div className="p-4">
-                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
-                        <span className="text-gray-500 text-lg">Serial Number Tracking Screenshot</span>
-                      </div>
+                      <img 
+                        src="@assets/3. Rental Serial Number_1757014437346.png" 
+                        alt="Rental Serial Number Tracking"
+                        className="w-full h-auto rounded-md"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                   </div>
                 </div>
@@ -330,9 +342,13 @@ export default function RentalIndustry() {
                       </div>
                     </div>
                     <div className="p-4">
-                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
-                        <span className="text-gray-500 text-lg">Rental Order Screenshot</span>
-                      </div>
+                      <img 
+                        src="@assets/4. Rental order_1757014437347.png" 
+                        alt="Rental Order Management"
+                        className="w-full h-auto rounded-md"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                   </div>
                 </div>
@@ -360,9 +376,13 @@ export default function RentalIndustry() {
                       </div>
                     </div>
                     <div className="p-4">
-                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
-                        <span className="text-gray-500 text-lg">Rental Delivery Screenshot</span>
-                      </div>
+                      <img 
+                        src="@assets/5. Rental delivery_1757014437348.png" 
+                        alt="Rental Delivery Management"
+                        className="w-full h-auto rounded-md"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                   </div>
                 </div>
@@ -390,9 +410,13 @@ export default function RentalIndustry() {
                       </div>
                     </div>
                     <div className="p-4">
-                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
-                        <span className="text-gray-500 text-lg">Mobilization Screenshot</span>
-                      </div>
+                      <img 
+                        src="@assets/6. Mobilization and demobilization_1757014437348.png" 
+                        alt="Mobilization and Demobilization"
+                        className="w-full h-auto rounded-md"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                   </div>
                 </div>
@@ -420,9 +444,13 @@ export default function RentalIndustry() {
                       </div>
                     </div>
                     <div className="p-4">
-                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
-                        <span className="text-gray-500 text-lg">Timesheet Screenshot</span>
-                      </div>
+                      <img 
+                        src="@assets/7. Timesheet_1757014437349.png" 
+                        alt="Equipment Timesheet Management"
+                        className="w-full h-auto rounded-md"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                   </div>
                 </div>
@@ -450,9 +478,13 @@ export default function RentalIndustry() {
                       </div>
                     </div>
                     <div className="p-4">
-                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
-                        <span className="text-gray-500 text-lg">Rental Invoice Screenshot</span>
-                      </div>
+                      <img 
+                        src="@assets/8. Rental invoice_1757014437349.png" 
+                        alt="Rental Invoice System"
+                        className="w-full h-auto rounded-md"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                   </div>
                 </div>
@@ -480,9 +512,13 @@ export default function RentalIndustry() {
                       </div>
                     </div>
                     <div className="p-4">
-                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
-                        <span className="text-gray-500 text-lg">Utilization Report Screenshot</span>
-                      </div>
+                      <img 
+                        src="@assets/9. Utilization report_1757014437349.png" 
+                        alt="Equipment Utilization Reports"
+                        className="w-full h-auto rounded-md"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                   </div>
                 </div>
@@ -510,9 +546,13 @@ export default function RentalIndustry() {
                       </div>
                     </div>
                     <div className="p-4">
-                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
-                        <span className="text-gray-500 text-lg">Equipment Replacement Screenshot</span>
-                      </div>
+                      <img 
+                        src="@assets/10. Rental equipment replacement_1757014437350.png" 
+                        alt="Rental Equipment Replacement"
+                        className="w-full h-auto rounded-md"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                   </div>
                 </div>
