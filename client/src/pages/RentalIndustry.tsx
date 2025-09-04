@@ -241,7 +241,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/1. Rental Product_1757014437350.png" 
+                        src="@assets/1. Rental Product_1757014717447.png" 
                         alt="Rental Product Management"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -275,7 +275,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/2. Rental pricing_1757014437350.png" 
+                        src="@assets/2. Rental pricing_1757014717444.png" 
                         alt="Rental Pricing Configuration"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -309,7 +309,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/3. Rental Serial Number_1757014437346.png" 
+                        src="@assets/3. Rental Serial Number_1757014717444.png" 
                         alt="Rental Serial Number Tracking"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -343,7 +343,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/4. Rental order_1757014437347.png" 
+                        src="@assets/4. Rental order_1757014717444.png" 
                         alt="Rental Order Management"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -377,7 +377,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/5. Rental delivery_1757014437348.png" 
+                        src="@assets/5. Rental delivery_1757014717445.png" 
                         alt="Rental Delivery Management"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -411,7 +411,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/6. Mobilization and demobilization_1757014437348.png" 
+                        src="@assets/6. Mobilization and demobilization_1757014717445.png" 
                         alt="Mobilization and Demobilization"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -445,7 +445,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/7. Timesheet_1757014437349.png" 
+                        src="@assets/7. Timesheet_1757014717445.png" 
                         alt="Equipment Timesheet Management"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -479,7 +479,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/8. Rental invoice_1757014437349.png" 
+                        src="@assets/8. Rental invoice_1757014717446.png" 
                         alt="Rental Invoice System"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -513,7 +513,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/9. Utilization report_1757014437349.png" 
+                        src="@assets/9. Utilization report_1757014717446.png" 
                         alt="Equipment Utilization Reports"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
@@ -547,7 +547,7 @@ export default function RentalIndustry() {
                     </div>
                     <div className="p-4">
                       <img 
-                        src="@assets/10. Rental equipment replacement_1757014437350.png" 
+                        src="@assets/10. Rental equipment replacement_1757014717447.png" 
                         alt="Rental Equipment Replacement"
                         className="w-full h-auto rounded-md"
                         loading="lazy"
