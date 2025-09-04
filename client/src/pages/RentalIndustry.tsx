@@ -215,6 +215,317 @@ export default function RentalIndustry() {
           </div>
         </section>
 
+        {/* System Screenshots */}
+        <section id="screenshots" className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <div className="text-center mb-12">
+                <h2 className="text-3xl font-black mb-4 text-gray-900">See Odoo Rental Management in Action</h2>
+                <p className="text-lg text-gray-700">Explore the comprehensive interface your rental team will use daily.</p>
+              </div>
+            </div>
+          </div>
+
+          {/* 1. Rental Product */}
+          <section className="py-16 bg-white">
+            <div className="container mx-auto px-4">
+              <div className="max-w-6xl mx-auto">
+                <div className="mb-8">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div className="p-1 bg-gray-100">
+                      <div className="flex space-x-1.5 p-2">
+                        <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                      </div>
+                    </div>
+                    <div className="p-4">
+                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
+                        <span className="text-gray-500 text-lg">Rental Product Screenshot</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="text-center">
+                  <h2 className="text-3xl font-black mb-4 text-gray-900">1. Rental Product Management</h2>
+                  <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                    Comprehensive product catalog management with detailed specifications, pricing tiers, and availability tracking. Configure rental products with categories, brands, and custom attributes.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* 2. Rental Pricing */}
+          <section className="py-16 bg-gray-50">
+            <div className="container mx-auto px-4">
+              <div className="max-w-6xl mx-auto">
+                <div className="mb-8">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div className="p-1 bg-gray-100">
+                      <div className="flex space-x-1.5 p-2">
+                        <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                      </div>
+                    </div>
+                    <div className="p-4">
+                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
+                        <span className="text-gray-500 text-lg">Rental Pricing Screenshot</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="text-center">
+                  <h2 className="text-3xl font-black mb-4 text-gray-900">2. Rental Pricing Configuration</h2>
+                  <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                    Flexible pricing structure with daily, weekly, and monthly rates. Set up dynamic pricing rules, seasonal adjustments, and volume discounts for different customer segments.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* 3. Rental Serial Number */}
+          <section className="py-16 bg-white">
+            <div className="container mx-auto px-4">
+              <div className="max-w-6xl mx-auto">
+                <div className="mb-8">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div className="p-1 bg-gray-100">
+                      <div className="flex space-x-1.5 p-2">
+                        <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                      </div>
+                    </div>
+                    <div className="p-4">
+                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
+                        <span className="text-gray-500 text-lg">Serial Number Tracking Screenshot</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="text-center">
+                  <h2 className="text-3xl font-black mb-4 text-gray-900">3. Rental Serial Number Tracking</h2>
+                  <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                    Precise tracking of individual equipment pieces with unique serial numbers. Maintain complete service history, warranty information, and maintenance records for each asset.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* 4. Rental Order */}
+          <section className="py-16 bg-gray-50">
+            <div className="container mx-auto px-4">
+              <div className="max-w-6xl mx-auto">
+                <div className="mb-8">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div className="p-1 bg-gray-100">
+                      <div className="flex space-x-1.5 p-2">
+                        <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                      </div>
+                    </div>
+                    <div className="p-4">
+                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
+                        <span className="text-gray-500 text-lg">Rental Order Screenshot</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="text-center">
+                  <h2 className="text-3xl font-black mb-4 text-gray-900">4. Rental Order Management</h2>
+                  <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                    Complete rental order processing from quotation to confirmation. Manage customer details, rental periods, equipment selection, and automated approval workflows.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* 5. Rental Delivery */}
+          <section className="py-16 bg-white">
+            <div className="container mx-auto px-4">
+              <div className="max-w-6xl mx-auto">
+                <div className="mb-8">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div className="p-1 bg-gray-100">
+                      <div className="flex space-x-1.5 p-2">
+                        <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                      </div>
+                    </div>
+                    <div className="p-4">
+                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
+                        <span className="text-gray-500 text-lg">Rental Delivery Screenshot</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="text-center">
+                  <h2 className="text-3xl font-black mb-4 text-gray-900">5. Rental Delivery Management</h2>
+                  <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                    Efficient delivery and return scheduling with route optimization. Track equipment location, delivery status, and manage logistics with real-time updates.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* 6. Mobilization and Demobilization */}
+          <section className="py-16 bg-gray-50">
+            <div className="container mx-auto px-4">
+              <div className="max-w-6xl mx-auto">
+                <div className="mb-8">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div className="p-1 bg-gray-100">
+                      <div className="flex space-x-1.5 p-2">
+                        <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                      </div>
+                    </div>
+                    <div className="p-4">
+                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
+                        <span className="text-gray-500 text-lg">Mobilization Screenshot</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="text-center">
+                  <h2 className="text-3xl font-black mb-4 text-gray-900">6. Mobilization and Demobilization</h2>
+                  <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                    Advanced mobilization management with date tracking, resource allocation, and logistics coordination. Plan and execute equipment deployment with precision.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* 7. Timesheet */}
+          <section className="py-16 bg-white">
+            <div className="container mx-auto px-4">
+              <div className="max-w-6xl mx-auto">
+                <div className="mb-8">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div className="p-1 bg-gray-100">
+                      <div className="flex space-x-1.5 p-2">
+                        <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                      </div>
+                    </div>
+                    <div className="p-4">
+                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
+                        <span className="text-gray-500 text-lg">Timesheet Screenshot</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="text-center">
+                  <h2 className="text-3xl font-black mb-4 text-gray-900">7. Equipment Timesheet Management</h2>
+                  <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                    Track equipment usage hours with automated timesheet generation. Monitor operating time, maintenance schedules, and generate accurate billing records.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* 8. Rental Invoice */}
+          <section className="py-16 bg-gray-50">
+            <div className="container mx-auto px-4">
+              <div className="max-w-6xl mx-auto">
+                <div className="mb-8">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div className="p-1 bg-gray-100">
+                      <div className="flex space-x-1.5 p-2">
+                        <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                      </div>
+                    </div>
+                    <div className="p-4">
+                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
+                        <span className="text-gray-500 text-lg">Rental Invoice Screenshot</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="text-center">
+                  <h2 className="text-3xl font-black mb-4 text-gray-900">8. Rental Invoice System</h2>
+                  <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                    Generate professional ZATCA-compliant invoices with automated billing calculations. Handle VAT, discounts, and multiple payment terms seamlessly.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* 9. Utilization Report */}
+          <section className="py-16 bg-white">
+            <div className="container mx-auto px-4">
+              <div className="max-w-6xl mx-auto">
+                <div className="mb-8">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div className="p-1 bg-gray-100">
+                      <div className="flex space-x-1.5 p-2">
+                        <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                      </div>
+                    </div>
+                    <div className="p-4">
+                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
+                        <span className="text-gray-500 text-lg">Utilization Report Screenshot</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="text-center">
+                  <h2 className="text-3xl font-black mb-4 text-gray-900">9. Equipment Utilization Reports</h2>
+                  <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                    Comprehensive analytics on equipment utilization rates, fleet performance, and revenue optimization. Make data-driven decisions for fleet management.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* 10. Rental Equipment Replacement */}
+          <section className="py-16 bg-gray-50">
+            <div className="container mx-auto px-4">
+              <div className="max-w-6xl mx-auto">
+                <div className="mb-8">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div className="p-1 bg-gray-100">
+                      <div className="flex space-x-1.5 p-2">
+                        <div className="w-3 h-3 rounded-full bg-red-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
+                        <div className="w-3 h-3 rounded-full bg-green-400"></div>
+                      </div>
+                    </div>
+                    <div className="p-4">
+                      <div className="w-full h-64 bg-gray-200 rounded-md flex items-center justify-center">
+                        <span className="text-gray-500 text-lg">Equipment Replacement Screenshot</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="text-center">
+                  <h2 className="text-3xl font-black mb-4 text-gray-900">10. Rental Equipment Replacement</h2>
+                  <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                    Seamless equipment replacement management for maintenance or upgrade scenarios. Handle swaps with complete audit trails and customer notifications.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </section>
 
         {/* Use Cases */}
         <section id="use-cases" className="py-16 bg-gray-50">
