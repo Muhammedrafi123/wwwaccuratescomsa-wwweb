@@ -282,6 +282,222 @@ export default function EquipmentRental() {
           </div>
         </section>
 
+        {/* System Screenshots Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <h2 className="text-3xl font-black text-center text-[#000000] mb-4">
+              {language === 'ar' ? "لقطات من نظام إدارة التأجير" : "Rental Management System Screenshots"}
+            </h2>
+            <p className="text-xl text-center mb-12 text-gray-600">
+              {language === 'ar' 
+                ? "اكتشف واجهة النظام وميزاته المتقدمة"
+                : "Explore the system interface and advanced features"}
+            </p>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <img 
+                  src="@assets/1. Rental Product_1757013552751.png" 
+                  alt="Rental Product Management"
+                  className="w-full h-64 object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-bold mb-2 text-[#000000]">
+                    {language === 'ar' ? "إدارة منتجات التأجير" : "Rental Product Management"}
+                  </h3>
+                  <p className="text-gray-600">
+                    {language === 'ar' 
+                      ? "إدارة شاملة لجميع معدات التأجير مع تفاصيل كاملة ومرنة"
+                      : "Comprehensive management of all rental equipment with detailed specifications"}
+                  </p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <img 
+                  src="@assets/2. Rental pricing_1757013552752.png" 
+                  alt="Rental Pricing Management"
+                  className="w-full h-64 object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-bold mb-2 text-[#000000]">
+                    {language === 'ar' ? "إدارة أسعار التأجير" : "Rental Pricing Management"}
+                  </h3>
+                  <p className="text-gray-600">
+                    {language === 'ar' 
+                      ? "تحديد أسعار مرنة حسب المدة مع إدارة متقدمة للعروض"
+                      : "Flexible pricing based on duration with advanced offer management"}
+                  </p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <img 
+                  src="@assets/3. Rental Serial Number_1757013552745.png" 
+                  alt="Serial Number Tracking"
+                  className="w-full h-64 object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-bold mb-2 text-[#000000]">
+                    {language === 'ar' ? "تتبع الأرقام المسلسلة" : "Serial Number Tracking"}
+                  </h3>
+                  <p className="text-gray-600">
+                    {language === 'ar' 
+                      ? "تتبع دقيق لكل معدة بالرقم المسلسل مع تفاصيل كاملة"
+                      : "Precise tracking of each equipment piece with serial numbers and full details"}
+                  </p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <img 
+                  src="@assets/4. Rental order_1757013552746.png" 
+                  alt="Rental Order Management"
+                  className="w-full h-64 object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-bold mb-2 text-[#000000]">
+                    {language === 'ar' ? "إدارة طلبات التأجير" : "Rental Order Management"}
+                  </h3>
+                  <p className="text-gray-600">
+                    {language === 'ar' 
+                      ? "إدارة شاملة لطلبات التأجير من الطلب حتى التسليم"
+                      : "Complete rental order management from request to delivery"}
+                  </p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <img 
+                  src="@assets/5. Rental delivery_1757013552747.png" 
+                  alt="Rental Delivery Management"
+                  className="w-full h-64 object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-bold mb-2 text-[#000000]">
+                    {language === 'ar' ? "إدارة التسليم والاستلام" : "Delivery & Return Management"}
+                  </h3>
+                  <p className="text-gray-600">
+                    {language === 'ar' 
+                      ? "تتبع عمليات التسليم والاستلام مع الجدولة الذكية"
+                      : "Track delivery and return operations with smart scheduling"}
+                  </p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <img 
+                  src="@assets/6. Mobilization and demobilization_1757013552748.png" 
+                  alt="Mobilization Management"
+                  className="w-full h-64 object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-bold mb-2 text-[#000000]">
+                    {language === 'ar' ? "إدارة التعبئة والتفريغ" : "Mobilization Management"}
+                  </h3>
+                  <p className="text-gray-600">
+                    {language === 'ar' 
+                      ? "إدارة متقدمة لعمليات التعبئة والتفريغ مع تتبع التواريخ"
+                      : "Advanced mobilization and demobilization management with date tracking"}
+                  </p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <img 
+                  src="@assets/7. Timesheet_1757013552748.png" 
+                  alt="Timesheet Management"
+                  className="w-full h-64 object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-bold mb-2 text-[#000000]">
+                    {language === 'ar' ? "إدارة الجداول الزمنية" : "Timesheet Management"}
+                  </h3>
+                  <p className="text-gray-600">
+                    {language === 'ar' 
+                      ? "تتبع ساعات الاستخدام وإنشاء جداول زمنية دقيقة"
+                      : "Track usage hours and generate accurate timesheets automatically"}
+                  </p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <img 
+                  src="@assets/8. Rental invoice_1757013552749.png" 
+                  alt="Rental Invoicing"
+                  className="w-full h-64 object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-bold mb-2 text-[#000000]">
+                    {language === 'ar' ? "فواتير التأجير" : "Rental Invoicing"}
+                  </h3>
+                  <p className="text-gray-600">
+                    {language === 'ar' 
+                      ? "إنشاء فواتير احترافية متوافقة مع هيئة الزكاة والضريبة"
+                      : "Generate professional ZATCA-compliant invoices automatically"}
+                  </p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <img 
+                  src="@assets/9. Utilization report_1757013552750.png" 
+                  alt="Utilization Reports"
+                  className="w-full h-64 object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-bold mb-2 text-[#000000]">
+                    {language === 'ar' ? "تقارير الاستخدام" : "Utilization Reports"}
+                  </h3>
+                  <p className="text-gray-600">
+                    {language === 'ar' 
+                      ? "تقارير تفصيلية لمعدلات استخدام المعدات والأداء"
+                      : "Detailed reports on equipment utilization rates and performance"}
+                  </p>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <img 
+                  src="@assets/10. Rental equipment replacement_1757013552750.png" 
+                  alt="Equipment Replacement"
+                  className="w-full h-64 object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="p-6">
+                  <h3 className="text-xl font-bold mb-2 text-[#000000]">
+                    {language === 'ar' ? "استبدال المعدات" : "Equipment Replacement"}
+                  </h3>
+                  <p className="text-gray-600">
+                    {language === 'ar' 
+                      ? "إدارة سلسة لعمليات استبدال المعدات عند الحاجة"
+                      : "Seamless equipment replacement management when needed"}
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Benefits Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
