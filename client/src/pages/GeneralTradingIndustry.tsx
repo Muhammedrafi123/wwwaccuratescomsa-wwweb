@@ -112,7 +112,7 @@ export default function GeneralTradingIndustry() {
     },
     {
       question: 'Is commission tracking included?',
-      answer: 'Built-in commission calculations with team performance dashboards and reporting.'
+      answer: 'Automatic commission calculations with team performance dashboards and reporting.'
     }
   ];
 
@@ -166,7 +166,7 @@ export default function GeneralTradingIndustry() {
               </h1>
               
               <p className="text-xl md:text-2xl mb-8 font-medium text-teal-50 max-w-4xl mx-auto">
-                Sell, track, and grow—complete sales and CRM workflows with the exact screens you'll use.
+                Sell, track, and grow your business using these sales and CRM screens.
               </p>
               
               <div className="flex flex-wrap justify-center gap-3 mb-8">
@@ -319,7 +319,7 @@ export default function GeneralTradingIndustry() {
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-12">
                 <h2 className="text-3xl font-black mb-4 text-gray-900">See Odoo General Trading in Action</h2>
-                <p className="text-lg text-gray-700">Click any screen to view full size and explore the interface your sales team will use daily.</p>
+                <p className="text-lg text-gray-700">Click any screen to view full size and explore the interface your sales team will use.</p>
               </div>
             </div>
           </div>

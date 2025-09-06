@@ -152,7 +152,7 @@ export default function ManufacturingIndustry() {
               </h1>
               
               <p className="text-xl md:text-2xl mb-8 font-medium text-teal-50 max-w-4xl mx-auto">
-                Plan, produce, and trace—fast daily workflows with the exact screens you'll use.
+                Plan, produce, and trace manufacturing orders using these production screens.
               </p>
               
               <div className="flex flex-wrap justify-center gap-3 mb-8">
@@ -254,7 +254,7 @@ export default function ManufacturingIndustry() {
                 
                 <Card className="p-6 border-l-4 border-l-primary">
                   <h4 className="font-semibold text-gray-900 mb-2">Quality Control</h4>
-                  <p className="text-gray-600">Built-in checks and traceability at every step</p>
+                  <p className="text-gray-600">Quality checks and traceability at every step</p>
                 </Card>
                 
                 <Card className="p-6 border-l-4 border-l-primary">
@@ -305,7 +305,7 @@ export default function ManufacturingIndustry() {
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-12">
                 <h2 className="text-3xl font-black mb-4 text-gray-900">See Odoo Manufacturing in Action</h2>
-                <p className="text-lg text-gray-700">Click any screen to view full size and explore the interface your team will use daily.</p>
+                <p className="text-lg text-gray-700">Click any screen to view full size and explore the interface your team will use.</p>
               </div>
             </div>
           </div>

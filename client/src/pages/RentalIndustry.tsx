@@ -80,7 +80,7 @@ export default function RentalIndustry() {
               </h1>
               
               <p className="text-xl md:text-2xl mb-8 font-medium text-teal-50 max-w-4xl mx-auto">
-                Rent, track, and bill—complete equipment rental workflows with the exact screens you'll use.
+                Rent, track, and bill equipment using these rental management screens.
               </p>
               
               <div className="flex flex-wrap justify-center gap-3 mb-8">
@@ -171,8 +171,8 @@ export default function RentalIndustry() {
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
                 <Card className="p-6 border-l-4 border-l-primary">
-                  <h4 className="font-semibold text-gray-900 mb-2">Maximize Utilization</h4>
-                  <p className="text-gray-600">Track usage patterns to optimize equipment deployment and revenue</p>
+                  <h4 className="font-semibold text-gray-900 mb-2">Track Utilization</h4>
+                  <p className="text-gray-600">Track usage patterns to improve equipment deployment and revenue</p>
                 </Card>
                 
                 <Card className="p-6 border-l-4 border-l-primary">
@@ -233,7 +233,7 @@ export default function RentalIndustry() {
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-12">
                 <h2 className="text-3xl font-black mb-4 text-gray-900">See Odoo Rental Management in Action</h2>
-                <p className="text-lg text-gray-700">Explore the comprehensive interface your rental team will use daily.</p>
+                <p className="text-lg text-gray-700">Explore the interface your rental team will use daily.</p>
               </div>
             </div>
           </div>
@@ -265,7 +265,7 @@ export default function RentalIndustry() {
                 <div className="text-center">
                   <h2 className="text-3xl font-black mb-4 text-gray-900">1. Rental Product Management</h2>
                   <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                    Comprehensive product catalog management with detailed specifications, pricing tiers, and availability tracking. Configure rental products with categories, brands, and custom attributes.
+                    Product catalog management with specifications, pricing tiers, and availability tracking. Configure rental products with categories, brands, and custom attributes.
                   </p>
                 </div>
               </div>
@@ -435,7 +435,7 @@ export default function RentalIndustry() {
                 <div className="text-center">
                   <h2 className="text-3xl font-black mb-4 text-gray-900">6. Mobilization and Demobilization</h2>
                   <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                    Advanced mobilization management with date tracking, resource allocation, and logistics coordination. Plan and execute equipment deployment with precision.
+                    Mobilization management with date tracking, resource allocation, and logistics coordination. Plan and execute equipment deployment with precision.
                   </p>
                 </div>
               </div>
@@ -503,7 +503,7 @@ export default function RentalIndustry() {
                 <div className="text-center">
                   <h2 className="text-3xl font-black mb-4 text-gray-900">8. Rental Invoice System</h2>
                   <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                    Generate professional ZATCA-compliant invoices with automated billing calculations. Handle VAT, discounts, and multiple payment terms seamlessly.
+                    Generate professional ZATCA-compliant invoices with automated billing calculations. Handle VAT, discounts, and multiple payment terms.
                   </p>
                 </div>
               </div>
@@ -571,7 +571,7 @@ export default function RentalIndustry() {
                 <div className="text-center">
                   <h2 className="text-3xl font-black mb-4 text-gray-900">10. Rental Equipment Replacement</h2>
                   <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                    Seamless equipment replacement management for maintenance or upgrade scenarios. Handle swaps with complete audit trails and customer notifications.
+                    Equipment replacement management for maintenance or upgrade scenarios. Handle swaps with complete audit trails and customer notifications.
                   </p>
                 </div>
               </div>

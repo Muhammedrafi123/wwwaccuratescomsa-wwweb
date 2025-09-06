@@ -104,11 +104,11 @@ export default function ContractingIndustry() {
   const faqData = [
     {
       question: 'Can we track multi-project costs?',
-      answer: 'Yes—comprehensive project accounting with cross-project cost analysis and reporting.'
+      answer: 'Yes—project accounting with cross-project cost analysis and reporting.'
     },
     {
       question: 'How does timesheet approval work?',
-      answer: 'Built-in approval workflows with manager oversight and automatic project allocation.'
+      answer: 'Approval workflows with manager oversight and automatic project allocation.'
     },
     {
       question: 'Is subcontractor management included?',
@@ -166,7 +166,7 @@ export default function ContractingIndustry() {
               </h1>
               
               <p className="text-xl md:text-2xl mb-8 font-medium text-teal-50 max-w-4xl mx-auto">
-                Build, track, and deliver—complete project management workflows with the exact screens you'll use.
+                Build, track, and deliver projects using these project management screens.
               </p>
               
               <div className="flex flex-wrap justify-center gap-3 mb-8">
@@ -319,7 +319,7 @@ export default function ContractingIndustry() {
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-12">
                 <h2 className="text-3xl font-black mb-4 text-gray-900">See Odoo Contracting in Action</h2>
-                <p className="text-lg text-gray-700">Click any screen to view full size and explore the interface your project team will use daily.</p>
+                <p className="text-lg text-gray-700">Click any screen to view full size and explore the interface your project team will use.</p>
               </div>
             </div>
           </div>

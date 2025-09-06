@@ -69,7 +69,7 @@ export default function HrmsIndustry() {
   const faqData = [
     {
       question: 'Does this handle Saudi labor law?',
-      answer: 'Yes—built-in support for Saudi working hours, overtime rules, and labor regulations.'
+      answer: 'Yes—includes support for Saudi working hours, overtime rules, and labor regulations.'
     },
     {
       question: 'Can we track remote employees?',
@@ -131,7 +131,7 @@ export default function HrmsIndustry() {
               </h1>
               
               <p className="text-xl md:text-2xl mb-8 font-medium text-teal-50 max-w-4xl mx-auto">
-                Hire, track, and manage—streamlined HR workflows with the exact screens you'll use.
+                Hire, track, and manage employees using these HR management screens.
               </p>
               
               <div className="flex flex-wrap justify-center gap-3 mb-8">
@@ -197,7 +197,7 @@ export default function HrmsIndustry() {
                     <UserCheck className="h-6 w-6 text-primary" />
                   </div>
                   <h3 className="font-bold mb-2">Recruitment</h3>
-                  <p className="text-sm text-gray-600">End-to-end hiring process from job posting to onboarding</p>
+                  <p className="text-sm text-gray-600">Complete hiring process from job posting to onboarding</p>
                 </Card>
                 
                 <Card className="text-center p-6">
@@ -233,7 +233,7 @@ export default function HrmsIndustry() {
                 
                 <Card className="p-6 border-l-4 border-l-primary">
                   <h4 className="font-semibold text-gray-900 mb-2">Compliance Ready</h4>
-                  <p className="text-gray-600">Built-in Saudi labor law compliance and reporting</p>
+                  <p className="text-gray-600">Includes Saudi labor law compliance and reporting</p>
                 </Card>
                 
                 <Card className="p-6 border-l-4 border-l-primary">
@@ -284,7 +284,7 @@ export default function HrmsIndustry() {
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-12">
                 <h2 className="text-3xl font-black mb-4 text-gray-900">See Odoo HRMS in Action</h2>
-                <p className="text-lg text-gray-700">Click any screen to view full size and explore the interface your HR team will use daily.</p>
+                <p className="text-lg text-gray-700">Click any screen to view full size and explore the interface your HR team will use.</p>
               </div>
             </div>
           </div>
