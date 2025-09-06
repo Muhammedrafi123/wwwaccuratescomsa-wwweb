@@ -40,11 +40,29 @@ export default function ImplementationStepsBlogPost() {
     ? "خطوات تطبيق أودو: دليلك الشامل (النسخة السعودية)" 
     : "Odoo Implementation Steps: Your Complete Guide (Saudi Edition)";
   
-  const handleCopyLink = () => {
-    navigator.clipboard.writeText(currentUrl).then(() => {
+  const handleCopyLink = async () => {
+    try {
+      await navigator.clipboard.writeText(currentUrl);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
-    });
+    } catch (error) {
+      console.error('Failed to copy link:', error);
+      // Fallback: try to select text if clipboard fails
+      try {
+        const textArea = document.createElement('textarea');
+        textArea.value = currentUrl;
+        document.body.appendChild(textArea);
+        textArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textArea);
+        setCopied(true);
+        setTimeout(() => setCopied(false), 2000);
+      } catch (fallbackError) {
+        console.error('Fallback copy also failed:', fallbackError);
+        // Show user-friendly message
+        alert('Unable to copy link. Please copy manually from the address bar.');
+      }
+    }
   };
   
   const shareViaEmail = () => {
