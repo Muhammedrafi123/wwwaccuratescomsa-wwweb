@@ -33,7 +33,7 @@ export default function Header() {
     { label: t('nav.home'), href: language === 'ar' ? '/ar' : '/' },
     { label: t('nav.about'), href: `${language === 'ar' ? '/ar' : ''}/about` },
     { label: t('nav.services'), href: `${language === 'ar' ? '/ar' : ''}/services` },
-    { label: t('nav.solutions'), href: `${language === 'ar' ? '/ar' : ''}/solutions` },
+    { label: language === 'ar' ? 'الصناعات' : 'Industries', href: `${language === 'ar' ? '/ar' : ''}/industries` },
     { label: t('nav.clients'), href: `${language === 'ar' ? '/ar' : ''}/clients` },
     { label: language === 'ar' ? 'الموارد' : 'Resources', href: `${language === 'ar' ? '/ar' : ''}/resources` },
     { label: t('nav.contact'), href: `${language === 'ar' ? '/ar' : ''}/contact` }
@@ -67,7 +67,7 @@ export default function Header() {
           <div className="hidden md:flex items-center">
             <div className="flex space-x-2 items-center mr-2">
               {navItems.map((item) => {
-                if (item.href === "/solutions") {
+                if (item.href.includes('/industries')) {
                   return (
                     <DropdownMenu key={item.href}>
                       <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
@@ -78,38 +78,33 @@ export default function Header() {
                       </DropdownMenuTrigger>
                       <DropdownMenuContent className={language === 'ar' ? 'text-right' : ''}>
                         <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions`} className="w-full cursor-pointer font-bold">
-                            {language === 'ar' ? 'جميع الحلول' : 'All Solutions'}
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/industries`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'جميع الصناعات' : 'All Industries'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/manufacturing`} className="w-full cursor-pointer font-bold">
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/industries/manufacturing`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'التصنيع' : 'Manufacturing'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/finance-management`} className="w-full cursor-pointer font-bold">
-                            {language === 'ar' ? 'إدارة المالية' : 'Finance Management'}
-                          </Link>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/hrms`} className="w-full cursor-pointer font-bold">
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/industries/hrms`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'إدارة الموارد البشرية' : 'HRMS'}
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/fleet-management`} className="w-full cursor-pointer font-bold">
-                            {language === 'ar' ? 'إدارة الأسطول' : 'Fleet Management'}
-                          </Link>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/plm`} className="w-full cursor-pointer font-bold">
-                            {language === 'ar' ? 'إدارة دورة حياة المنتج' : 'PLM'}
-                          </Link>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/solutions/equipment-rental`} className="w-full cursor-pointer font-bold">
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/industries/rental`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'تأجير المعدات' : 'Equipment Rental'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/industries/general-trading`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'التجارة العامة' : 'General Trading'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/industries/contracting`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'المقاولات' : 'Contracting'}
                           </Link>
                         </DropdownMenuItem>
                       </DropdownMenuContent>
@@ -263,7 +258,7 @@ export default function Header() {
               </div>
               <nav className="flex flex-col space-y-6 overflow-y-auto max-h-[calc(100vh-150px)] pb-8">
                 {navItems.map((item) => {
-                  if (item.href === "/solutions") {
+                  if (item.href.includes('/industries')) {
                     return (
                       <div key={item.href} className="space-y-3">
                         <div className="flex items-center justify-between">
@@ -280,60 +275,53 @@ export default function Header() {
                           </Link>
                           <button
                             onClick={() => setExpandedMobileSection(
-                              expandedMobileSection === 'solutions' ? null : 'solutions'
+                              expandedMobileSection === 'industries' ? null : 'industries'
                             )}
                             className="p-2 text-neutral-600 hover:text-primary transition-colors"
                           >
                             <ChevronDown 
                               className={`w-4 h-4 transition-transform ${
-                                expandedMobileSection === 'solutions' ? 'rotate-180' : ''
+                                expandedMobileSection === 'industries' ? 'rotate-180' : ''
                               }`} 
                             />
                           </button>
                         </div>
-                        {expandedMobileSection === 'solutions' && (
+                        {expandedMobileSection === 'industries' && (
                           <div className="pl-4 space-y-3 border-l-2 border-gray-200">
                             <Link
-                            href="/solutions/manufacturing"
+                            href="/industries/manufacturing"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             Manufacturing
                           </Link>
                           <Link
-                            href="/solutions/finance-management"
-                            className="block text-base font-bold text-neutral-600 hover:text-primary"
-                            onClick={() => setMobileMenuOpen(false)}
-                          >
-                            Finance Management
-                          </Link>
-                          <Link
-                            href="/solutions/hrms"
+                            href="/industries/hrms"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             HRMS
                           </Link>
                           <Link
-                            href="/solutions/fleet-management"
-                            className="block text-base font-bold text-neutral-600 hover:text-primary"
-                            onClick={() => setMobileMenuOpen(false)}
-                          >
-                            Fleet Management
-                          </Link>
-                          <Link
-                            href="/solutions/plm"
-                            className="block text-base font-bold text-neutral-600 hover:text-primary"
-                            onClick={() => setMobileMenuOpen(false)}
-                          >
-                            PLM
-                          </Link>
-                          <Link
-                            href="/solutions/equipment-rental"
+                            href="/industries/rental"
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             Equipment Rental
+                          </Link>
+                          <Link
+                            href="/industries/general-trading"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            General Trading
+                          </Link>
+                          <Link
+                            href="/industries/contracting"
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            Contracting
                           </Link>
                           </div>
                         )}
