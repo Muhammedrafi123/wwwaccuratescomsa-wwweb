@@ -100,7 +100,6 @@ import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
 import ActivityPopup from "@/components/shared/ActivityPopup";
 import { LanguageProvider } from "@/contexts/LanguageContext";
-import { ScrollToTop } from "@/components/ScrollToTop";
 import { CriticalCSS } from "@/components/shared/CriticalCSS";
 
 // Loading fallback component
@@ -336,7 +335,6 @@ function App() {
           <LanguageProvider>
             <TooltipProvider>
               <CriticalCSS />
-              <ScrollToTop />
               <Toaster />
               <Router />
             </TooltipProvider>
