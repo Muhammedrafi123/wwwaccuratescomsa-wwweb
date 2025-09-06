@@ -87,7 +87,7 @@ export default function Industries() {
               </h1>
               
               <p className="text-xl md:text-2xl mb-8 font-medium text-teal-50 max-w-4xl mx-auto">
-                Complete business solutions tailored for your industry—see exactly how Odoo works with real interface screenshots.
+                See how Odoo works for your industry with real interface screenshots.
               </p>
               
               <div className="flex flex-wrap justify-center gap-3 mb-8">
