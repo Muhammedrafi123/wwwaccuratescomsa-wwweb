@@ -64,7 +64,7 @@ export default function Industries() {
     <>
       <SEO
         title="Odoo Industry Solutions for Saudi Arabia | Manufacturing, HRMS, Rental, Trading & Contracting | Accurate Management System"
-        description="Comprehensive Odoo implementations across 5 key industries in Saudi Arabia—Manufacturing, HRMS, Rental Management, General Trading, and Contracting with real interface screenshots."
+        description="Odoo implementations across 5 industries in Saudi Arabia: Manufacturing, HRMS, Rental Management, General Trading, and Contracting with real interface screenshots."
         keywords={[
           "Odoo Industries Saudi Arabia",
           "Manufacturing ERP KSA",
@@ -128,7 +128,7 @@ export default function Industries() {
                   Why Industry-Specific Solutions?
                 </h2>
                 <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                  Each industry has unique workflows, compliance requirements, and business processes. Our Odoo implementations are tailored for your specific needs.
+                  Each industry has unique workflows, compliance requirements, and business processes. Our Odoo implementations are built for your specific needs.
                 </p>
               </div>
               
@@ -137,8 +137,8 @@ export default function Industries() {
                   <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                     <Factory className="h-6 w-6 text-primary" />
                   </div>
-                  <h3 className="font-bold mb-2">Pre-configured Workflows</h3>
-                  <p className="text-gray-600">Industry-specific processes built in from day one</p>
+                  <h3 className="font-bold mb-2">Ready-Made Workflows</h3>
+                  <p className="text-gray-600">Industry processes built in from day one</p>
                 </Card>
                 
                 <Card className="p-6 text-center">
@@ -146,7 +146,7 @@ export default function Industries() {
                     <Users className="h-6 w-6 text-primary" />
                   </div>
                   <h3 className="font-bold mb-2">Faster Implementation</h3>
-                  <p className="text-gray-600">Reduce setup time by 60% with industry templates</p>
+                  <p className="text-gray-600">Reduce setup time by 60% with templates</p>
                 </Card>
                 
                 <Card className="p-6 text-center">
@@ -154,7 +154,7 @@ export default function Industries() {
                     <TrendingUp className="h-6 w-6 text-primary" />
                   </div>
                   <h3 className="font-bold mb-2">Better ROI</h3>
-                  <p className="text-gray-600">Purpose-built features deliver immediate business value</p>
+                  <p className="text-gray-600">Custom features deliver immediate value</p>
                 </Card>
               </div>
             </div>
@@ -170,7 +170,7 @@ export default function Industries() {
                   Choose Your Industry
                 </h2>
                 <p className="text-lg text-gray-700">
-                  Explore complete Odoo workflows with real interface screenshots for your specific industry.
+                  Explore Odoo workflows with real interface screenshots for your industry.
                 </p>
               </div>
               
@@ -229,7 +229,7 @@ export default function Industries() {
                   Why Accurate Management System?
                 </h2>
                 <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                  As an Official Odoo Partner in Saudi Arabia, we bring deep industry expertise and local market knowledge.
+                  As an Official Odoo Partner in Saudi Arabia, we bring industry expertise and local market knowledge.
                 </p>
               </div>
               
@@ -250,8 +250,8 @@ export default function Industries() {
                 </Card>
                 
                 <Card className="p-6 border-l-4 border-l-primary">
-                  <h4 className="font-semibold text-gray-900 mb-2">Complete Support</h4>
-                  <p className="text-gray-600">End-to-end implementation, training, and ongoing technical support</p>
+                  <h4 className="font-semibold text-gray-900 mb-2">Full Support</h4>
+                  <p className="text-gray-600">Implementation, training, and ongoing technical support</p>
                 </Card>
               </div>
             </div>
@@ -266,7 +266,7 @@ export default function Industries() {
                 See Before You Buy
               </h2>
               <p className="text-lg text-gray-700 mb-8 max-w-3xl mx-auto">
-                No guesswork. Each industry page shows you the exact Odoo interface screens your team will use daily. Click through real workflows with actual data examples.
+                Each industry page shows you the exact Odoo interface screens your team will use daily. Click through real workflows with actual data examples.
               </p>
               
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
@@ -295,7 +295,7 @@ export default function Industries() {
                 Ready to see your business on these screens?
               </h2>
               <p className="text-lg mb-8 text-teal-50">
-                Start with the industry that matches your business and explore the complete Odoo workflow.
+                Start with the industry that matches your business and explore the Odoo workflow.
               </p>
               
               <div className="flex justify-center">
