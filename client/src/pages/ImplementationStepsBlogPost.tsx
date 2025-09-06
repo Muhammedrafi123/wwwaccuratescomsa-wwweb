@@ -117,24 +117,21 @@ export default function ImplementationStepsBlogPost() {
             ]
         }
         ogType="article"
-      >
-        {/* Hreflang Tags for Multilingual SEO */}
-        <link 
-          rel="alternate" 
-          hrefLang="en" 
-          href="https://erp.accurates.com.sa/blog/odoo-implementation-steps-guide" 
-        />
-        <link 
-          rel="alternate" 
-          hrefLang="ar" 
-          href="https://erp.accurates.com.sa/ar/blog/odoo-implementation-steps-guide" 
-        />
-        <link 
-          rel="alternate" 
-          hrefLang="x-default" 
-          href="https://erp.accurates.com.sa/blog/odoo-implementation-steps-guide" 
-        />
-      </SEO>
+        alternateLanguages={[
+          {
+            hrefLang: "en",
+            href: "https://erp.accurates.com.sa/blog/odoo-implementation-steps-guide"
+          },
+          {
+            hrefLang: "ar",
+            href: "https://erp.accurates.com.sa/ar/blog/odoo-implementation-steps-guide"
+          },
+          {
+            hrefLang: "x-default",
+            href: "https://erp.accurates.com.sa/blog/odoo-implementation-steps-guide"
+          }
+        ]}
+      />
       
       {/* Article Structured Data */}
       <script
