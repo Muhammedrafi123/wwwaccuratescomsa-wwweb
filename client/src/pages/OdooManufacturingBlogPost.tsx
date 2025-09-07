@@ -114,7 +114,7 @@ export default function OdooManufacturingBlogPost() {
             ]
         }
         ogType="article"
-        alternateLanguages={hreflangLinks}
+        alternateLanguages={hreflangLinks.map(link => ({ hrefLang: link.lang, href: link.url }))}
       />
       <main className="pb-8">
         {/* Hero Section */}
