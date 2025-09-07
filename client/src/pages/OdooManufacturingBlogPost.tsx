@@ -209,6 +209,29 @@ export default function OdooManufacturingBlogPost() {
                 }
               </p>
               
+              {/* Author Section */}
+              <div className={`flex items-center gap-4 mb-8 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <div className="w-12 h-12 bg-gray-300 rounded-full flex items-center justify-center">
+                  <User className="w-6 h-6 text-gray-600" />
+                </div>
+                <div className={`flex-1 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h4 className="font-semibold text-gray-900 text-lg">
+                    {language === 'ar' ? 'محمد روشان' : 'Mohammed Roshan'}
+                  </h4>
+                  <p className="text-gray-600 text-sm">
+                    {language === 'ar' ? 'مستشار أودو الوظيفي | أنظمة الإدارة الدقيقة' : 'Odoo Functional Consultant | Accurate Management Systems'}
+                  </p>
+                </div>
+                <div className="flex items-center gap-2">
+                  <a href="https://www.linkedin.com/company/accurates" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#0A66C2] transition-colors">
+                    <Linkedin className="w-5 h-5" />
+                  </a>
+                  <a href="mailto:info@accurates.com.sa" className="text-gray-500 hover:text-gray-700 transition-colors">
+                    <Mail className="w-5 h-5" />
+                  </a>
+                </div>
+              </div>
+              
               <div className={`flex items-center gap-6 mb-8 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <Button onClick={handleCall} className="bg-primary hover:bg-primary/90 text-white font-semibold px-6 py-2">
                   <Phone className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
