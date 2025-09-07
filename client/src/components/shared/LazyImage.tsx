@@ -71,6 +71,7 @@ export function LazyImage({
         ref={imgRef}
         src={isInView ? src : placeholder}
         alt={alt}
+        title=""
         width={width}
         height={height}
         className={`transition-opacity duration-300 w-full h-full object-cover ${

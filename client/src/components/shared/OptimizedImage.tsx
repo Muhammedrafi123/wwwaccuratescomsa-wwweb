@@ -111,6 +111,7 @@ export function OptimizedImage({
       <img
         src={hasError ? placeholder : sources.original}
         alt={alt}
+        title=""
         width={width}
         height={height}
         className={`transition-opacity duration-300 ${
