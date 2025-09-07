@@ -26,7 +26,7 @@ const translations: Record<Language, Record<string, string>> = {
     
     // Hero section
     'hero.title': 'Official Odoo Partner in Saudi Arabia',
-    'hero.subtitle': 'Empower your business with custom Odoo ERP solutions tailored for Saudi businesses, complete with ZATCA e-invoicing compliance.',
+    'hero.subtitle': 'Empower your business with custom Odoo ERP solutions tailored for Saudi businesses, complete with ZATCA\u00A0e-invoicing compliance.',
     'hero.button.consultation': 'Schedule a Free Consultation',
     'hero.button.learn': 'Learn About Our Solutions',
     
