@@ -54,6 +54,7 @@ export default function Header() {
               <img 
                 src={accurateLogo} 
                 alt="Accurates Management System - Official Odoo Partner" 
+                title=""
                 className="h-24 w-auto -my-3"
                 loading="eager"
                 decoding="sync"
@@ -245,7 +246,7 @@ export default function Header() {
             <SheetContent className={`py-8 ${language === 'ar' ? 'right-auto left-0' : ''} overflow-y-auto`}>
               <div className="flex items-center justify-between mb-8">
                 <div className="flex items-center">
-                  <img src={accurateLogo} alt="Accurate Logo" className="h-12 w-auto -my-2" />
+                  <img src={accurateLogo} alt="Accurate Logo" title="" className="h-12 w-auto -my-2" />
                 </div>
                 <Button variant="ghost" size="icon" onClick={() => setMobileMenuOpen(false)}>
                   <X className="h-5 w-5" />

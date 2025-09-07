@@ -528,6 +528,7 @@ export default function ImplementationCostsBlogPost() {
             <img 
               src={implementationCostsBannerImg} 
               alt="Odoo ERP implementation costs in KSA - 2025 pricing guide"
+              title=""
               className="w-full h-auto object-contain"
             />
           </div>

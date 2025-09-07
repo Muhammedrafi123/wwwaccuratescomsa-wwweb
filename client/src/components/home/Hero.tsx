@@ -45,6 +45,7 @@ export default function Hero() {
                   <img 
                     src="https://img.youtube.com/vi/nbso3NVz3p8/maxresdefault.jpg"
                     alt="Odoo ERP System Overview - Comprehensive business management platform"
+                    title=""
                     className="w-full h-full object-cover rounded-xl transition-transform duration-300 group-hover:scale-105"
                     loading="eager"
                     decoding="async"

@@ -67,6 +67,7 @@ export default function ClientsSlider() {
                   <img 
                     src={client.logo} 
                     alt={`${client.name} logo`} 
+                    title=""
                     className="h-20 object-contain"
                   />
                 </div>
@@ -83,6 +84,7 @@ export default function ClientsSlider() {
                   <img 
                     src={client.logo} 
                     alt={`${client.name} logo`} 
+                    title=""
                     className="h-20 object-contain"
                   />
                 </div>

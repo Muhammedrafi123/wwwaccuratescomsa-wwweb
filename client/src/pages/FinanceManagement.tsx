@@ -293,6 +293,7 @@ export default function FinanceManagement() {
                     <img 
                       src="/images/finance-illustration.svg" 
                       alt={language === 'ar' ? "توضيح إدارة المالية" : "Finance Management Illustration"} 
+                      title=""
                       className="w-full h-auto"
                       onError={(e) => {
                         const target = e.target as HTMLImageElement;

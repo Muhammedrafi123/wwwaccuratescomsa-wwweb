@@ -112,6 +112,7 @@ export default function InventoryValuationBlogPost() {
             <img 
               src={inventoryValuationBannerPath} 
               alt={language === 'ar' ? 'تقييم المخزون في أودو 14: فهم قيمة مخزونك' : 'Inventory Valuation in Odoo 14: Understanding Your Stock Value'}
+              title=""
               className="w-full h-auto object-contain"
             />
           </div>
@@ -494,6 +495,7 @@ export default function InventoryValuationBlogPost() {
                   <img 
                     src="/attached_assets/Inventory Valuation Methods Comparisons_1752231248889.png" 
                     alt={language === 'ar' ? 'مقارنة طرق تقييم المخزون - السعر المعياري، الوارد أولاً يصرف أولاً، ومتوسط التكلفة' : 'Inventory Valuation Methods Comparison - Standard Price, FIFO, and Average Cost'}
+                    title=""
                     className="mx-auto max-w-full h-auto rounded-lg shadow-sm"
                   />
                   <p className="text-sm text-gray-500 mt-2">
@@ -813,6 +815,7 @@ export default function InventoryValuationBlogPost() {
                   <img 
                     src="/inventory-valuation-report-example.png" 
                     alt={language === 'ar' ? 'مثال على تقرير تقييم المخزون' : 'Inventory Valuation Report Example'}
+                    title=""
                     className="mx-auto max-w-full h-auto"
                   />
                   <p className="text-sm text-gray-500 mt-2">

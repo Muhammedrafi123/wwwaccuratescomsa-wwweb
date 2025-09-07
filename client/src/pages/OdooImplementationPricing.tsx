@@ -161,22 +161,22 @@ export default function OdooImplementationPricing() {
     { 
       id: 'sales', 
       label: language === 'ar' ? 'المبيعات' : 'Sales', 
-      icon: <img src={salesIcon} alt="Sales" className="h-8 w-8" />
+      icon: <img src={salesIcon} alt="Sales" title="" className="h-8 w-8" />
     },
     { 
       id: 'purchase', 
       label: language === 'ar' ? 'المشتريات' : 'Purchase', 
-      icon: <img src={accountingIcon} alt="Purchase" className="h-8 w-8" />
+      icon: <img src={accountingIcon} alt="Purchase" title="" className="h-8 w-8" />
     },
     { 
       id: 'inventory', 
       label: language === 'ar' ? 'المخزون' : 'Inventory', 
-      icon: <img src={inventoryIcon} alt="Inventory" className="h-8 w-8" />
+      icon: <img src={inventoryIcon} alt="Inventory" title="" className="h-8 w-8" />
     },
     { 
       id: 'accounting', 
       label: language === 'ar' ? 'المحاسبة' : 'Accounting', 
-      icon: <img src={purchaseIcon} alt="Accounting" className="h-8 w-8" />
+      icon: <img src={purchaseIcon} alt="Accounting" title="" className="h-8 w-8" />
     },
   ];
 
@@ -389,7 +389,7 @@ export default function OdooImplementationPricing() {
                   label={language === 'ar' ? 'وحدة الموارد البشرية' : 'HR Module'} 
                   checked={hrModuleSelected} 
                   onChange={(e) => setHrModuleSelected(e.target.checked)}
-                  icon={<img src={hrIcon} alt="HR Module" className="h-8 w-8" />}
+                  icon={<img src={hrIcon} alt="HR Module" title="" className="h-8 w-8" />}
                 />
                 {hrModuleSelected && (
                   <div className={`mt-6 ${language === 'ar' ? 'pr-6 border-r-2' : 'pl-6 border-l-2'} border-primary/20`}>

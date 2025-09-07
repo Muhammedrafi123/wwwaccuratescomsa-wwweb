@@ -242,6 +242,7 @@ export default function OdooVsErpnextBlogPost() {
             <img 
               src={erpnextBannerImagePath} 
               alt="Odoo vs ERPNext: Which ERP Solution is Right for Your Business?" 
+              title=""
               className="w-full h-auto object-contain"
             />
           </div>

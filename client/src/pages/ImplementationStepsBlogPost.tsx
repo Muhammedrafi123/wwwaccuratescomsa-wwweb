@@ -188,6 +188,7 @@ export default function ImplementationStepsBlogPost() {
             <img 
               src={implementationStepsBannerPath} 
               alt={language === 'ar' ? 'خطوات تطبيق أودو: دليلك الشامل (النسخة السعودية)' : 'Odoo Implementation Steps: Your Complete Guide (Saudi Edition)'}
+              title=""
               className="w-full h-auto object-contain"
             />
           </div>
@@ -565,6 +566,7 @@ export default function ImplementationStepsBlogPost() {
                   <img 
                     src="/attached_assets/GAP Analysis Radar Chart_1752231093520.png" 
                     alt={language === 'ar' ? 'تحليل الفجوة - نتائج العمليات الحالية مقابل عمليات أودو المحسّنة' : 'GAP analysis outcomes – current vs optimized Odoo processes'} 
+                    title=""
                     className="mx-auto max-w-full h-auto rounded-lg shadow-sm"
                   />
                   <p className="text-sm text-gray-500 mt-2">
@@ -962,6 +964,7 @@ export default function ImplementationStepsBlogPost() {
                   <img 
                     src={odooAdvantagesImagePath} 
                     alt={language === 'ar' ? 'مزايا أودو ERP' : 'Advantages of Odoo ERP'}
+                    title=""
                     className="max-w-full h-auto rounded-lg shadow-lg"
                   />
                 </div>

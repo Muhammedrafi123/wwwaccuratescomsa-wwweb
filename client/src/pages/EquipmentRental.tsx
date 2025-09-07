@@ -299,6 +299,7 @@ export default function EquipmentRental() {
                 <img 
                   src="@assets/1. Rental Product_1757013792806.png" 
                   alt="Rental Product Management"
+                  title=""
                   className="w-full h-64 object-cover"
                   loading="lazy"
                   decoding="async"
@@ -319,6 +320,7 @@ export default function EquipmentRental() {
                 <img 
                   src="@assets/2. Rental pricing_1757013792807.png" 
                   alt="Rental Pricing Management"
+                  title=""
                   className="w-full h-64 object-cover"
                   loading="lazy"
                   decoding="async"
@@ -339,6 +341,7 @@ export default function EquipmentRental() {
                 <img 
                   src="@assets/3. Rental Serial Number_1757013792808.png" 
                   alt="Serial Number Tracking"
+                  title=""
                   className="w-full h-64 object-cover"
                   loading="lazy"
                   decoding="async"
@@ -359,6 +362,7 @@ export default function EquipmentRental() {
                 <img 
                   src="@assets/4. Rental order_1757013792809.png" 
                   alt="Rental Order Management"
+                  title=""
                   className="w-full h-64 object-cover"
                   loading="lazy"
                   decoding="async"
@@ -379,6 +383,7 @@ export default function EquipmentRental() {
                 <img 
                   src="@assets/5. Rental delivery_1757013792810.png" 
                   alt="Rental Delivery Management"
+                  title=""
                   className="w-full h-64 object-cover"
                   loading="lazy"
                   decoding="async"
@@ -399,6 +404,7 @@ export default function EquipmentRental() {
                 <img 
                   src="@assets/6. Mobilization and demobilization_1757013792811.png" 
                   alt="Mobilization Management"
+                  title=""
                   className="w-full h-64 object-cover"
                   loading="lazy"
                   decoding="async"
@@ -419,6 +425,7 @@ export default function EquipmentRental() {
                 <img 
                   src="@assets/7. Timesheet_1757013792811.png" 
                   alt="Timesheet Management"
+                  title=""
                   className="w-full h-64 object-cover"
                   loading="lazy"
                   decoding="async"
