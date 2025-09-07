@@ -6,6 +6,42 @@ This is a full-stack web application for Accurates Management System, an Officia
 ## User Preferences
 Preferred communication style: Simple, everyday language.
 
+### Blog Post Standard Format
+**MANDATORY for all blog posts created on this website:**
+
+#### Content Requirements:
+- Write in natural, human language without AI/marketing buzzwords
+- Use real screenshots and data, never mock/placeholder content
+- Focus on practical explanations and real-world use cases
+- Provide detailed, technical depth without being overwhelming
+- Include bilingual content (English/Arabic) with proper RTL support
+
+#### Template Structure (REQUIRED):
+1. **Custom SVG Banner**: Manufacturing/topic-themed illustration
+2. **Hero Section**: Title, description, author info, CTA buttons
+3. **Author Section**: Mohammed Roshan profile with:
+   - Name: "Mohammed Roshan" / "محمد روشان"
+   - Title: "Odoo Functional Consultant | Accurate Management Systems"
+   - LinkedIn: https://www.linkedin.com/in/mohammed-roshan-056b2bb4/
+   - Email: info@accurates.com.sa
+4. **Table of Contents**: Numbered sections with icons
+5. **Detailed Content Sections**: Each with screenshot, explanation, bullet points
+6. **SEO Optimization**: Meta tags, structured data, keyword optimization
+
+#### Technical Implementation:
+- React TypeScript component with Wouter routing
+- Tailwind CSS responsive design with brand colors
+- Custom SVG assets (banner + thumbnail)
+- Integration with existing blog listing page
+- Proper route registration in App.tsx
+
+#### Content Quality Standards:
+- 1,000+ lines of comprehensive content
+- Real screenshots with descriptive alt text
+- Practical feature breakdowns with benefits
+- Mobile-responsive design
+- Fast loading optimization
+
 ## System Architecture
 
 ### Frontend
