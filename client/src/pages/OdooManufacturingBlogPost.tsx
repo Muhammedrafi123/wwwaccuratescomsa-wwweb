@@ -146,7 +146,7 @@ export default function OdooManufacturingBlogPost() {
                 </span>
                 <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
-                  <span>{language === 'ar' ? '7 يناير 2025' : 'January 7, 2025'}</span>
+                  <span>{language === 'ar' ? '8 سبتمبر 2025' : 'September 8, 2025'}</span>
                 </div>
                 <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
@@ -325,8 +325,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>جدول العمليات المركزي:</strong> يعرض جميع أوامر التصنيع النشطة مع معلومات مفصلة عن المنتج، الكمية، التاريخ المتوقع للإنتهاء، والحالة الحالية.'
-                          : '<strong>Central Operations Table:</strong> Displays all active manufacturing orders with detailed information about product, quantity, expected completion date, and current status.'
+                          ? <><strong>جدول العمليات المركزي:</strong> يعرض جميع أوامر التصنيع النشطة مع معلومات مفصلة عن المنتج، الكمية، التاريخ المتوقع للإنتهاء، والحالة الحالية.</>
+                          : <><strong>Central Operations Table:</strong> Displays all active manufacturing orders with detailed information about product, quantity, expected completion date, and current status.</>
                         }
                       </span>
                     </li>
@@ -334,8 +334,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>إدارة قوائم المواد (BOM):</strong> عرض وتحرير قوائم المواد متعددة المستويات مع حساب التكلفة التلقائي لكل مكون.'
-                          : '<strong>Bill of Materials (BOM) Management:</strong> View and edit multi-level BOMs with automatic cost calculation for each component.'
+                          ? <><strong>إدارة قوائم المواد (BOM):</strong> عرض وتحرير قوائم المواد متعددة المستويات مع حساب التكلفة التلقائي لكل مكون.</>
+                          : <><strong>Bill of Materials (BOM) Management:</strong> View and edit multi-level BOMs with automatic cost calculation for each component.</>
                         }
                       </span>
                     </li>
@@ -343,8 +343,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تعيين مراكز العمل:</strong> ربط كل عملية تصنيع بمركز العمل المناسب مع مراعاة السعة والكفاءة.'
-                          : '<strong>Work Center Assignment:</strong> Link each manufacturing operation to the appropriate work center considering capacity and efficiency.'
+                          ? <><strong>تعيين مراكز العمل:</strong> ربط كل عملية تصنيع بمركز العمل المناسب مع مراعاة السعة والكفاءة.</>
+                          : <><strong>Work Center Assignment:</strong> Link each manufacturing operation to the appropriate work center considering capacity and efficiency.</>
                         }
                       </span>
                     </li>
@@ -352,8 +352,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>مؤشرات الحالة الفورية:</strong> ألوان وأيقونات تدل على حالة كل أمر تصنيع (قيد الانتظار، قيد التشغيل، مكتمل، متأخر).'
-                          : '<strong>Instant Status Indicators:</strong> Colors and icons indicating the status of each manufacturing order (waiting, in progress, completed, delayed).'
+                          ? <><strong>مؤشرات الحالة الفورية:</strong> ألوان وأيقونات تدل على حالة كل أمر تصنيع (قيد الانتظار، قيد التشغيل، مكتمل، متأخر).</>
+                          : <><strong>Instant Status Indicators:</strong> Colors and icons indicating the status of each manufacturing order (waiting, in progress, completed, delayed).</>
                         }
                       </span>
                     </li>
@@ -368,8 +368,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحسين تخطيط الإنتاج:</strong> رؤية شاملة تساعد في تحديد الأولويات وتوزيع الموارد بكفاءة أعلى.'
-                          : '<strong>Improved Production Planning:</strong> Comprehensive visibility helps prioritize and allocate resources more efficiently.'
+                          ? <><strong>تحسين تخطيط الإنتاج:</strong> رؤية شاملة تساعد في تحديد الأولويات وتوزيع الموارد بكفاءة أعلى.</>
+                          : <><strong>Improved Production Planning:</strong> Comprehensive visibility helps prioritize and allocate resources more efficiently.</>
                         }
                       </span>
                     </li>
@@ -377,8 +377,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تقليل أوقات التوقف:</strong> التنبؤ المبكر بالمشاكل المحتملة وإعادة جدولة العمليات قبل حدوث تأخير.'
-                          : '<strong>Reduced Downtime:</strong> Early prediction of potential issues and rescheduling operations before delays occur.'
+                          ? <><strong>تقليل أوقات التوقف:</strong> التنبؤ المبكر بالمشاكل المحتملة وإعادة جدولة العمليات قبل حدوث تأخير.</>
+                          : <><strong>Reduced Downtime:</strong> Early prediction of potential issues and rescheduling operations before delays occur.</>
                         }
                       </span>
                     </li>
@@ -386,8 +386,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحكم دقيق في التكاليف:</strong> حساب دقيق لتكلفة كل منتج بناءً على المواد الخام ووقت مراكز العمل.'
-                          : '<strong>Precise Cost Control:</strong> Accurate calculation of each product\'s cost based on raw materials and work center time.'
+                          ? <><strong>تحكم دقيق في التكاليف:</strong> حساب دقيق لتكلفة كل منتج بناءً على المواد الخام ووقت مراكز العمل.</>
+                          : <><strong>Precise Cost Control:</strong> Accurate calculation of each product's cost based on raw materials and work center time.</>
                         }
                       </span>
                     </li>
@@ -429,8 +429,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحديد السعة الإنتاجية:</strong> تحديد عدد الساعات التشغيلية اليومية والأسبوعية لكل مركز عمل.'
-                          : '<strong>Production Capacity Definition:</strong> Set daily and weekly operating hours for each work center.'
+                          ? <><strong>تحديد السعة الإنتاجية:</strong> تحديد عدد الساعات التشغيلية اليومية والأسبوعية لكل مركز عمل.</>
+                          : <><strong>Production Capacity Definition:</strong> Set daily and weekly operating hours for each work center.</>
                         }
                       </span>
                     </li>
@@ -438,8 +438,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>حساب التكاليف التفصيلي:</strong> تكلفة الساعة الواحدة للمعدات والعمالة، مع حساب التكاليف الإضافية.'
-                          : '<strong>Detailed Cost Calculation:</strong> Hourly cost for equipment and labor, including additional overhead costs.'
+                          ? <><strong>حساب التكاليف التفصيلي:</strong> تكلفة الساعة الواحدة للمعدات والعمالة، مع حساب التكاليف الإضافية.</>
+                          : <><strong>Detailed Cost Calculation:</strong> Hourly cost for equipment and labor, including additional overhead costs.</>
                         }
                       </span>
                     </li>
@@ -447,8 +447,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>أهداف الكفاءة:</strong> تحديد معايير الأداء المتوقع ومقارنة الأداء الفعلي بالأهداف المحددة.'
-                          : '<strong>Efficiency Targets:</strong> Set expected performance standards and compare actual performance to defined targets.'
+                          ? <><strong>أهداف الكفاءة:</strong> تحديد معايير الأداء المتوقع ومقارنة الأداء الفعلي بالأهداف المحددة.</>
+                          : <><strong>Efficiency Targets:</strong> Set expected performance standards and compare actual performance to defined targets.</>
                         }
                       </span>
                     </li>
@@ -456,8 +456,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>أوقات الإعداد والتنظيف:</strong> حساب الأوقات اللازمة لإعداد المعدات وتنظيفها بين العمليات.'
-                          : '<strong>Setup and Cleaning Times:</strong> Calculate time required for equipment setup and cleaning between operations.'
+                          ? <><strong>أوقات الإعداد والتنظيف:</strong> حساب الأوقات اللازمة لإعداد المعدات وتنظيفها بين العمليات.</>
+                          : <><strong>Setup and Cleaning Times:</strong> Calculate time required for equipment setup and cleaning between operations.</>
                         }
                       </span>
                     </li>
@@ -481,8 +481,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تسعير المنتجات بدقة:</strong> حساب التكلفة الحقيقية لكل منتج بناءً على الوقت المستغرق في كل مركز عمل.'
-                          : '<strong>Accurate Product Pricing:</strong> Calculate true cost of each product based on time spent in each work center.'
+                          ? <><strong>تسعير المنتجات بدقة:</strong> حساب التكلفة الحقيقية لكل منتج بناءً على الوقت المستغرق في كل مركز عمل.</>
+                          : <><strong>Accurate Product Pricing:</strong> Calculate true cost of each product based on time spent in each work center.</>
                         }
                       </span>
                     </li>
@@ -490,8 +490,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تخطيط الإنتاج الواقعي:</strong> جدولة العمليات بناءً على السعة الفعلية المتاحة.'
-                          : '<strong>Realistic Production Planning:</strong> Schedule operations based on actual available capacity.'
+                          ? <><strong>تخطيط الإنتاج الواقعي:</strong> جدولة العمليات بناءً على السعة الفعلية المتاحة.</>
+                          : <><strong>Realistic Production Planning:</strong> Schedule operations based on actual available capacity.</>
                         }
                       </span>
                     </li>
@@ -499,8 +499,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحديد نقاط الاختناق:</strong> معرفة مراكز العمل التي تحد من الإنتاجية العامة.'
-                          : '<strong>Bottleneck Identification:</strong> Identify work centers that limit overall productivity.'
+                          ? <><strong>تحديد نقاط الاختناق:</strong> معرفة مراكز العمل التي تحد من الإنتاجية العامة.</>
+                          : <><strong>Bottleneck Identification:</strong> Identify work centers that limit overall productivity.</>
                         }
                       </span>
                     </li>
@@ -542,8 +542,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تفاصيل المنتج:</strong> اسم المنتج، الكمية المطلوبة، ورقم المرجع الفريد لكل أمر.'
-                          : '<strong>Product Details:</strong> Product name, required quantity, and unique reference number for each order.'
+                          ? <><strong>تفاصيل المنتج:</strong> اسم المنتج، الكمية المطلوبة، ورقم المرجع الفريد لكل أمر.</>
+                          : <><strong>Product Details:</strong> Product name, required quantity, and unique reference number for each order.</>
                         }
                       </span>
                     </li>
@@ -551,8 +551,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>حالة توفر المكونات:</strong> مؤشرات ملونة تظهر ما إذا كانت جميع المواد الخام متوفرة أم لا.'
-                          : '<strong>Component Availability Status:</strong> Color-coded indicators showing whether all raw materials are available or not.'
+                          ? <><strong>حالة توفر المكونات:</strong> مؤشرات ملونة تظهر ما إذا كانت جميع المواد الخام متوفرة أم لا.</>
+                          : <><strong>Component Availability Status:</strong> Color-coded indicators showing whether all raw materials are available or not.</>
                         }
                       </span>
                     </li>
@@ -560,8 +560,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>التواريخ المجدولة:</strong> تاريخ البدء المخطط، تاريخ الإنتهاء المتوقع، وحالة التقدم الحالية.'
-                          : '<strong>Scheduled Dates:</strong> Planned start date, expected completion date, and current progress status.'
+                          ? <><strong>التواريخ المجدولة:</strong> تاريخ البدء المخطط، تاريخ الإنتهاء المتوقع، وحالة التقدم الحالية.</>
+                          : <><strong>Scheduled Dates:</strong> Planned start date, expected completion date, and current progress status.</>
                         }
                       </span>
                     </li>
@@ -569,8 +569,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>مسؤولية الإنتاج:</strong> تعيين المسؤول عن كل أمر تصنيع لضمان المساءلة.'
-                          : '<strong>Production Responsibility:</strong> Assignment of responsible person for each manufacturing order to ensure accountability.'
+                          ? <><strong>مسؤولية الإنتاج:</strong> تعيين المسؤول عن كل أمر تصنيع لضمان المساءلة.</>
+                          : <><strong>Production Responsibility:</strong> Assignment of responsible person for each manufacturing order to ensure accountability.</>
                         }
                       </span>
                     </li>
@@ -594,8 +594,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>اتخاذ قرارات سريعة:</strong> معرفة الأوامر التي يمكن بدء تنفيذها فوراً والأوامر التي تحتاج انتظار توفر المواد.'
-                          : '<strong>Quick Decision Making:</strong> Know which orders can be started immediately and which need to wait for material availability.'
+                          ? <><strong>اتخاذ قرارات سريعة:</strong> معرفة الأوامر التي يمكن بدء تنفيذها فوراً والأوامر التي تحتاج انتظار توفر المواد.</>
+                          : <><strong>Quick Decision Making:</strong> Know which orders can be started immediately and which need to wait for material availability.</>
                         }
                       </span>
                     </li>
@@ -603,8 +603,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>إدارة الأولويات:</strong> ترتيب أوامر التصنيع حسب الأهمية والمواعيد النهائية.'
-                          : '<strong>Priority Management:</strong> Arrange manufacturing orders by importance and deadlines.'
+                          ? <><strong>إدارة الأولويات:</strong> ترتيب أوامر التصنيع حسب الأهمية والمواعيد النهائية.</>
+                          : <><strong>Priority Management:</strong> Arrange manufacturing orders by importance and deadlines.</>
                         }
                       </span>
                     </li>
@@ -612,8 +612,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحسين تدفق العمل:</strong> تحديد التسلسل الأمثل لتنفيذ الأوامر لتقليل أوقات الانتظار.'
-                          : '<strong>Workflow Optimization:</strong> Determine optimal sequence for executing orders to minimize wait times.'
+                          ? <><strong>تحسين تدفق العمل:</strong> تحديد التسلسل الأمثل لتنفيذ الأوامر لتقليل أوقات الانتظار.</>
+                          : <><strong>Workflow Optimization:</strong> Determine optimal sequence for executing orders to minimize wait times.</>
                         }
                       </span>
                     </li>
@@ -655,8 +655,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>التوفر (Availability):</strong> النسبة المئوية للوقت الذي تكون فيه المعدات قيد التشغيل مقابل الوقت المجدول.'
-                          : '<strong>Availability:</strong> Percentage of time equipment is operating versus scheduled time.'
+                          ? <><strong>التوفر (Availability):</strong> النسبة المئوية للوقت الذي تكون فيه المعدات قيد التشغيل مقابل الوقت المجدول.</>
+                          : <><strong>Availability:</strong> Percentage of time equipment is operating versus scheduled time.</>
                         }
                       </span>
                     </li>
@@ -664,8 +664,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>الأداء (Performance):</strong> مقارنة معدل الإنتاج الفعلي بالمعدل المثالي المحدد للمعدات.'
-                          : '<strong>Performance:</strong> Comparison of actual production rate to the ideal rate defined for equipment.'
+                          ? <><strong>الأداء (Performance):</strong> مقارنة معدل الإنتاج الفعلي بالمعدل المثالي المحدد للمعدات.</>
+                          : <><strong>Performance:</strong> Comparison of actual production rate to the ideal rate defined for equipment.</>
                         }
                       </span>
                     </li>
@@ -673,8 +673,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>الجودة (Quality):</strong> نسبة المنتجات الجيدة (غير المعيبة) من إجمالي الإنتاج.'
-                          : '<strong>Quality:</strong> Ratio of good products (non-defective) to total production.'
+                          ? <><strong>الجودة (Quality):</strong> نسبة المنتجات الجيدة (غير المعيبة) من إجمالي الإنتاج.</>
+                          : <><strong>Quality:</strong> Ratio of good products (non-defective) to total production.</>
                         }
                       </span>
                     </li>
@@ -698,8 +698,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحديد المشاكل بسرعة:</strong> الألوان الحمراء تشير إلى أوقات التوقف غير المخططة التي تحتاج تدخل فوري.'
-                          : '<strong>Quick Problem Identification:</strong> Red colors indicate unplanned downtime requiring immediate intervention.'
+                          ? <><strong>تحديد المشاكل بسرعة:</strong> الألوان الحمراء تشير إلى أوقات التوقف غير المخططة التي تحتاج تدخل فوري.</>
+                          : <><strong>Quick Problem Identification:</strong> Red colors indicate unplanned downtime requiring immediate intervention.</>
                         }
                       </span>
                     </li>
@@ -707,8 +707,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>مقارنة أداء المعدات:</strong> إمكانية مقارنة OEE بين مراكز العمل المختلفة لتحديد الأفضل أداءً.'
-                          : '<strong>Equipment Performance Comparison:</strong> Ability to compare OEE between different work centers to identify best performers.'
+                          ? <><strong>مقارنة أداء المعدات:</strong> إمكانية مقارنة OEE بين مراكز العمل المختلفة لتحديد الأفضل أداءً.</>
+                          : <><strong>Equipment Performance Comparison:</strong> Ability to compare OEE between different work centers to identify best performers.</>
                         }
                       </span>
                     </li>
@@ -716,8 +716,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تخطيط الصيانة:</strong> استخدام بيانات التوقف لتخطيط برامج الصيانة الوقائية.'
-                          : '<strong>Maintenance Planning:</strong> Use downtime data to plan preventive maintenance programs.'
+                          ? <><strong>تخطيط الصيانة:</strong> استخدام بيانات التوقف لتخطيط برامج الصيانة الوقائية.</>
+                          : <><strong>Maintenance Planning:</strong> Use downtime data to plan preventive maintenance programs.</>
                         }
                       </span>
                     </li>
@@ -759,8 +759,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحليل الإنتاجية الزمني:</strong> مخططات خطية تعرض تطور معدلات الإنتاج على مدى أسابيع أو أشهر.'
-                          : '<strong>Time-based Productivity Analysis:</strong> Line charts showing production rate evolution over weeks or months.'
+                          ? <><strong>تحليل الإنتاجية الزمني:</strong> مخططات خطية تعرض تطور معدلات الإنتاج على مدى أسابيع أو أشهر.</>
+                          : <><strong>Time-based Productivity Analysis:</strong> Line charts showing production rate evolution over weeks or months.</>
                         }
                       </span>
                     </li>
@@ -768,8 +768,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>مقارنة المعايير:</strong> مقارنة الأداء الفعلي بالأهداف المحددة مسبقاً لكل مركز عمل.'
-                          : '<strong>Benchmark Comparison:</strong> Compare actual performance to predefined targets for each work center.'
+                          ? <><strong>مقارنة المعايير:</strong> مقارنة الأداء الفعلي بالأهداف المحددة مسبقاً لكل مركز عمل.</>
+                          : <><strong>Benchmark Comparison:</strong> Compare actual performance to predefined targets for each work center.</>
                         }
                       </span>
                     </li>
@@ -777,8 +777,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحليل الكفاءة:</strong> رسوم بيانية تظهر نسب الكفاءة ومناطق التحسين المحتملة.'
-                          : '<strong>Efficiency Analysis:</strong> Charts showing efficiency ratios and potential improvement areas.'
+                          ? <><strong>تحليل الكفاءة:</strong> رسوم بيانية تظهر نسب الكفاءة ومناطق التحسين المحتملة.</>
+                          : <><strong>Efficiency Analysis:</strong> Charts showing efficiency ratios and potential improvement areas.</>
                         }
                       </span>
                     </li>
@@ -802,8 +802,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>اكتشاف الأنماط:</strong> تحديد الأوقات والفترات التي يكون فيها الأداء أفضل أو أسوأ.'
-                          : '<strong>Pattern Discovery:</strong> Identify times and periods when performance is better or worse.'
+                          ? <><strong>اكتشاف الأنماط:</strong> تحديد الأوقات والفترات التي يكون فيها الأداء أفضل أو أسوأ.</>
+                          : <><strong>Pattern Discovery:</strong> Identify times and periods when performance is better or worse.</>
                         }
                       </span>
                     </li>
@@ -811,8 +811,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>التنبؤ بالاتجاهات:</strong> استخدام البيانات التاريخية للتنبؤ بالأداء المستقبلي وتخطيط الموارد.'
-                          : '<strong>Trend Forecasting:</strong> Use historical data to predict future performance and plan resources.'
+                          ? <><strong>التنبؤ بالاتجاهات:</strong> استخدام البيانات التاريخية للتنبؤ بالأداء المستقبلي وتخطيط الموارد.</>
+                          : <><strong>Trend Forecasting:</strong> Use historical data to predict future performance and plan resources.</>
                         }
                       </span>
                     </li>
@@ -820,8 +820,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>قياس تأثير التحسينات:</strong> تتبع تأثير التغييرات والتحسينات على الأداء العام.'
-                          : '<strong>Measuring Improvement Impact:</strong> Track the impact of changes and improvements on overall performance.'
+                          ? <><strong>قياس تأثير التحسينات:</strong> تتبع تأثير التغييرات والتحسينات على الأداء العام.</>
+                          : <><strong>Measuring Improvement Impact:</strong> Track the impact of changes and improvements on overall performance.</>
                         }
                       </span>
                     </li>
@@ -863,8 +863,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تصنيف نوع الخردة:</strong> تحديد ما إذا كانت المواد الخام، منتجات نصف مصنعة، أو منتجات نهائية.'
-                          : '<strong>Scrap Type Classification:</strong> Identify whether it\'s raw materials, semi-finished, or finished products.'
+                          ? <><strong>تصنيف نوع الخردة:</strong> تحديد ما إذا كانت المواد الخام، منتجات نصف مصنعة، أو منتجات نهائية.</>
+                          : <><strong>Scrap Type Classification:</strong> Identify whether it's raw materials, semi-finished, or finished products.</>
                         }
                       </span>
                     </li>
@@ -872,8 +872,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>سبب الخردة:</strong> توثيق أسباب التلف أو العيوب لتحليل الجودة اللاحق.'
-                          : '<strong>Scrap Reason:</strong> Document reasons for damage or defects for subsequent quality analysis.'
+                          ? <><strong>سبب الخردة:</strong> توثيق أسباب التلف أو العيوب لتحليل الجودة اللاحق.</>
+                          : <><strong>Scrap Reason:</strong> Document reasons for damage or defects for subsequent quality analysis.</>
                         }
                       </span>
                     </li>
@@ -881,8 +881,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>الموقع والمسؤولية:</strong> تحديد موقع حدوث التلف والشخص المسؤول عن التسجيل.'
-                          : '<strong>Location and Responsibility:</strong> Identify damage location and person responsible for recording.'
+                          ? <><strong>الموقع والمسؤولية:</strong> تحديد موقع حدوث التلف والشخص المسؤول عن التسجيل.</>
+                          : <><strong>Location and Responsibility:</strong> Identify damage location and person responsible for recording.</>
                         }
                       </span>
                     </li>
@@ -890,8 +890,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>التكلفة المرتبطة:</strong> حساب التكلفة المالية للخردة لتقييم تأثيرها على الربحية.'
-                          : '<strong>Associated Cost:</strong> Calculate financial cost of scrap to assess impact on profitability.'
+                          ? <><strong>التكلفة المرتبطة:</strong> حساب التكلفة المالية للخردة لتقييم تأثيرها على الربحية.</>
+                          : <><strong>Associated Cost:</strong> Calculate financial cost of scrap to assess impact on profitability.</>
                         }
                       </span>
                     </li>
@@ -915,8 +915,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحسين الجودة:</strong> تحليل أسباب الخردة لتحديد نقاط الضعف في العمليات.'
-                          : '<strong>Quality Improvement:</strong> Analyze scrap reasons to identify weak points in processes.'
+                          ? <><strong>تحسين الجودة:</strong> تحليل أسباب الخردة لتحديد نقاط الضعف في العمليات.</>
+                          : <><strong>Quality Improvement:</strong> Analyze scrap reasons to identify weak points in processes.</>
                         }
                       </span>
                     </li>
@@ -924,8 +924,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>دقة المخزون:</strong> تحديث أرقام المخزون تلقائياً عند تسجيل الخردة.'
-                          : '<strong>Inventory Accuracy:</strong> Automatically update inventory numbers when recording scrap.'
+                          ? <><strong>دقة المخزون:</strong> تحديث أرقام المخزون تلقائياً عند تسجيل الخردة.</>
+                          : <><strong>Inventory Accuracy:</strong> Automatically update inventory numbers when recording scrap.</>
                         }
                       </span>
                     </li>
@@ -933,8 +933,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تقارير التكلفة:</strong> حساب دقيق لتكلفة الفاقد وتأثيرها على الأرباح.'
-                          : '<strong>Cost Reporting:</strong> Accurate calculation of waste cost and its impact on profits.'
+                          ? <><strong>تقارير التكلفة:</strong> حساب دقيق لتكلفة الفاقد وتأثيرها على الأرباح.</>
+                          : <><strong>Cost Reporting:</strong> Accurate calculation of waste cost and its impact on profits.</>
                         }
                       </span>
                     </li>
@@ -976,8 +976,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>المنتجات المرتجعة:</strong> تفكيك المنتجات المرتجعة من العملاء لاستخدام مكوناتها في منتجات أخرى.'
-                          : '<strong>Returned Products:</strong> Disassemble products returned by customers to use components in other products.'
+                          ? <><strong>المنتجات المرتجعة:</strong> تفكيك المنتجات المرتجعة من العملاء لاستخدام مكوناتها في منتجات أخرى.</>
+                          : <><strong>Returned Products:</strong> Disassemble products returned by customers to use components in other products.</>
                         }
                       </span>
                     </li>
@@ -985,8 +985,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تغيير المواصفات:</strong> تفكيك منتجات لإعادة تجميعها بمواصفات مختلفة حسب طلب العملاء.'
-                          : '<strong>Specification Changes:</strong> Disassemble products to reassemble them with different specifications per customer requests.'
+                          ? <><strong>تغيير المواصفات:</strong> تفكيك منتجات لإعادة تجميعها بمواصفات مختلفة حسب طلب العملاء.</>
+                          : <><strong>Specification Changes:</strong> Disassemble products to reassemble them with different specifications per customer requests.</>
                         }
                       </span>
                     </li>
@@ -994,8 +994,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>استخدام المكونات القيمة:</strong> استخراج المكونات عالية القيمة من منتجات منتهية الصلاحية أو قديمة.'
-                          : '<strong>Valuable Component Usage:</strong> Extract high-value components from expired or obsolete products.'
+                          ? <><strong>استخدام المكونات القيمة:</strong> استخراج المكونات عالية القيمة من منتجات منتهية الصلاحية أو قديمة.</>
+                          : <><strong>Valuable Component Usage:</strong> Extract high-value components from expired or obsolete products.</>
                         }
                       </span>
                     </li>
@@ -1019,8 +1019,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحديث المخزون التلقائي:</strong> النظام يقلل كمية المنتج المفكك ويزيد كمية المكونات المستردة.'
-                          : '<strong>Automatic Inventory Update:</strong> System reduces quantity of disassembled product and increases recovered component quantities.'
+                          ? <><strong>تحديث المخزون التلقائي:</strong> النظام يقلل كمية المنتج المفكك ويزيد كمية المكونات المستردة.</>
+                          : <><strong>Automatic Inventory Update:</strong> System reduces quantity of disassembled product and increases recovered component quantities.</>
                         }
                       </span>
                     </li>
@@ -1028,8 +1028,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تتبع تكلفة التفكيك:</strong> حساب تكلفة عملية التفكيك وتأثيرها على قيمة المكونات المستردة.'
-                          : '<strong>Unbuild Cost Tracking:</strong> Calculate cost of unbuild process and its impact on recovered component values.'
+                          ? <><strong>تتبع تكلفة التفكيك:</strong> حساب تكلفة عملية التفكيك وتأثيرها على قيمة المكونات المستردة.</>
+                          : <><strong>Unbuild Cost Tracking:</strong> Calculate cost of unbuild process and its impact on recovered component values.</>
                         }
                       </span>
                     </li>
@@ -1037,8 +1037,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>التتبع المسلسل:</strong> الحفاظ على معلومات التتبع والرقم المسلسل للمكونات المستردة.'
-                          : '<strong>Serial Tracking:</strong> Maintain tracking information and serial numbers for recovered components.'
+                          ? <><strong>التتبع المسلسل:</strong> الحفاظ على معلومات التتبع والرقم المسلسل للمكونات المستردة.</>
+                          : <><strong>Serial Tracking:</strong> Maintain tracking information and serial numbers for recovered components.</>
                         }
                       </span>
                     </li>
@@ -1080,8 +1080,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>الحالة الحالية:</strong> مؤشرات ملونة تظهر ما إذا كان مركز العمل في حالة تشغيل، توقف، أو صيانة.'
-                          : '<strong>Current Status:</strong> Color-coded indicators showing whether work center is operating, stopped, or under maintenance.'
+                          ? <><strong>الحالة الحالية:</strong> مؤشرات ملونة تظهر ما إذا كان مركز العمل في حالة تشغيل، توقف، أو صيانة.</>
+                          : <><strong>Current Status:</strong> Color-coded indicators showing whether work center is operating, stopped, or under maintenance.</>
                         }
                       </span>
                     </li>
@@ -1089,8 +1089,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>الحمولة الحالية:</strong> نسبة الاستخدام الحالي مقارنة بالسعة القصوى لمركز العمل.'
-                          : '<strong>Current Load:</strong> Current utilization percentage compared to work center maximum capacity.'
+                          ? <><strong>الحمولة الحالية:</strong> نسبة الاستخدام الحالي مقارنة بالسعة القصوى لمركز العمل.</>
+                          : <><strong>Current Load:</strong> Current utilization percentage compared to work center maximum capacity.</>
                         }
                       </span>
                     </li>
@@ -1098,8 +1098,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>أوامر العمل المعلقة:</strong> عدد أوامر العمل المنتظرة في طابور كل مركز عمل.'
-                          : '<strong>Pending Work Orders:</strong> Number of work orders waiting in each work center queue.'
+                          ? <><strong>أوامر العمل المعلقة:</strong> عدد أوامر العمل المنتظرة في طابور كل مركز عمل.</>
+                          : <><strong>Pending Work Orders:</strong> Number of work orders waiting in each work center queue.</>
                         }
                       </span>
                     </li>
@@ -1107,8 +1107,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>أداء اليوم:</strong> إحصائيات أداء اليوم الحالي مقارنة بالأهداف المحددة.'
-                          : '<strong>Today\'s Performance:</strong> Current day performance statistics compared to set targets.'
+                          ? <><strong>أداء اليوم:</strong> إحصائيات أداء اليوم الحالي مقارنة بالأهداف المحددة.</>
+                          : <><strong>Today\'s Performance:</strong> Current day performance statistics compared to set targets.</>
                         }
                       </span>
                     </li>
@@ -1132,8 +1132,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>إعادة توزيع الأحمال:</strong> نقل أوامر العمل من مراكز مكتظة إلى مراكز أقل حملاً.'
-                          : '<strong>Load Redistribution:</strong> Move work orders from congested centers to less loaded centers.'
+                          ? <><strong>إعادة توزيع الأحمال:</strong> نقل أوامر العمل من مراكز مكتظة إلى مراكز أقل حملاً.</>
+                          : <><strong>Load Redistribution:</strong> Move work orders from congested centers to less loaded centers.</>
                         }
                       </span>
                     </li>
@@ -1141,8 +1141,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>التدخل السريع:</strong> اكتشاف مراكز العمل المتوقفة أو التي تعاني من مشاكل تقنية.'
-                          : '<strong>Quick Intervention:</strong> Detect stopped work centers or those experiencing technical problems.'
+                          ? <><strong>التدخل السريع:</strong> اكتشاف مراكز العمل المتوقفة أو التي تعاني من مشاكل تقنية.</>
+                          : <><strong>Quick Intervention:</strong> Detect stopped work centers or those experiencing technical problems.</>
                         }
                       </span>
                     </li>
@@ -1150,8 +1150,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحسين الجدولة:</strong> اتخاذ قرارات فورية لتحسين جدولة الإنتاج وتقليل أوقات الانتظار.'
-                          : '<strong>Schedule Optimization:</strong> Make instant decisions to optimize production scheduling and reduce wait times.'
+                          ? <><strong>تحسين الجدولة:</strong> اتخاذ قرارات فورية لتحسين جدولة الإنتاج وتقليل أوقات الانتظار.</>
+                          : <><strong>Schedule Optimization:</strong> Make instant decisions to optimize production scheduling and reduce wait times.</>
                         }
                       </span>
                     </li>
@@ -1193,8 +1193,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تعليمات العمل المفصلة:</strong> وصف دقيق لكل خطوة في العملية مع الإرشادات اللازمة.'
-                          : '<strong>Detailed Work Instructions:</strong> Precise description of each step in the process with necessary guidelines.'
+                          ? <><strong>تعليمات العمل المفصلة:</strong> وصف دقيق لكل خطوة في العملية مع الإرشادات اللازمة.</>
+                          : <><strong>Detailed Work Instructions:</strong> Precise description of each step in the process with necessary guidelines.</>
                         }
                       </span>
                     </li>
@@ -1202,8 +1202,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تتبع الوقت المفصل:</strong> تسجيل وقت البدء، التوقف، والانتهاء لكل مرحلة عمل.'
-                          : '<strong>Detailed Time Tracking:</strong> Record start, pause, and completion time for each work stage.'
+                          ? <><strong>تتبع الوقت المفصل:</strong> تسجيل وقت البدء، التوقف، والانتهاء لكل مرحلة عمل.</>
+                          : <><strong>Detailed Time Tracking:</strong> Record start, pause, and completion time for each work stage.</>
                         }
                       </span>
                     </li>
@@ -1211,8 +1211,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>إدارة العمالة:</strong> تحديد العمال المسؤولين عن كل أمر عمل وتتبع ساعات عملهم.'
-                          : '<strong>Labor Management:</strong> Assign workers responsible for each work order and track their working hours.'
+                          ? <><strong>إدارة العمالة:</strong> تحديد العمال المسؤولين عن كل أمر عمل وتتبع ساعات عملهم.</>
+                          : <><strong>Labor Management:</strong> Assign workers responsible for each work order and track their working hours.</>
                         }
                       </span>
                     </li>
@@ -1220,8 +1220,8 @@ export default function OdooManufacturingBlogPost() {
                       <Check className="h-5 w-5 text-green-600 mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>مراقبة الجودة:</strong> نقاط فحص الجودة المدمجة في كل مرحلة من مراحل العمل.'
-                          : '<strong>Quality Control:</strong> Quality check points integrated into each work stage.'
+                          ? <><strong>مراقبة الجودة:</strong> نقاط فحص الجودة المدمجة في كل مرحلة من مراحل العمل.</>
+                          : <><strong>Quality Control:</strong> Quality check points integrated into each work stage.</>
                         }
                       </span>
                     </li>
@@ -1245,8 +1245,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>تحسين الإنتاجية:</strong> توفير تعليمات واضحة يقلل أوقات التدريب وأخطاء التنفيذ.'
-                          : '<strong>Productivity Improvement:</strong> Clear instructions reduce training time and execution errors.'
+                          ? <><strong>تحسين الإنتاجية:</strong> توفير تعليمات واضحة يقلل أوقات التدريب وأخطاء التنفيذ.</>
+                          : <><strong>Productivity Improvement:</strong> Clear instructions reduce training time and execution errors.</>
                         }
                       </span>
                     </li>
@@ -1254,8 +1254,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>حساب التكاليف الدقيق:</strong> تتبع دقيق للعمالة والوقت يؤدي إلى حساب تكلفة حقيقية.'
-                          : '<strong>Accurate Costing:</strong> Precise tracking of labor and time leads to true cost calculation.'
+                          ? <><strong>حساب التكاليف الدقيق:</strong> تتبع دقيق للعمالة والوقت يؤدي إلى حساب تكلفة حقيقية.</>
+                          : <><strong>Accurate Costing:</strong> Precise tracking of labor and time leads to true cost calculation.</>
                         }
                       </span>
                     </li>
@@ -1263,8 +1263,8 @@ export default function OdooManufacturingBlogPost() {
                       <ArrowRight className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
                       <span>
                         {language === 'ar'
-                          ? '<strong>ضمان الجودة:</strong> نقاط فحص مدمجة تضمن الحفاظ على معايير الجودة طوال العملية.'
-                          : '<strong>Quality Assurance:</strong> Integrated check points ensure quality standards are maintained throughout the process.'
+                          ? <><strong>ضمان الجودة:</strong> نقاط فحص مدمجة تضمن الحفاظ على معايير الجودة طوال العملية.</>
+                          : <><strong>Quality Assurance:</strong> Integrated check points ensure quality standards are maintained throughout the process.</>
                         }
                       </span>
                     </li>
