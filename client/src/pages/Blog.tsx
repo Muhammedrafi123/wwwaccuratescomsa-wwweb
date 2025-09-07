@@ -40,8 +40,22 @@ import projectGuideThumbnailPath from "@assets/Odoo Project Example  A Step-by-S
 import erpnextComparisonImagePath from "@assets/Odoo vs ERPNext Which ERP Solution is Right for Your Business blog_1750936315423.png";
 import erpImplementationThumbnailPath from "@assets/ERP Implementation Approaches Choosing the Best Strategy for Your Business blog_1750937205311.png";
 import odooImplementationServicesThumbnailPath from "@assets/Odoo ERP Implementation Services in Saudi Arabia Streamlining Your Business Thumb_1751452932665.png";
+import { OdooManufacturingBlogThumbnail } from "@/assets/svg/OdooManufacturingBlogThumbnail";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-manufacturing-complete-guide",
+    title: "Complete Guide to Odoo Manufacturing: Real Screenshots & Practical Use Cases",
+    titleAr: "دليل شامل لأودو التصنيع: لقطات شاشة حقيقية وحالات استخدام عملية",
+    excerpt: "A detailed walkthrough of Odoo Manufacturing with real screenshots and practical explanations of every interface. Learn about production management, work centers, OEE analysis, and quality control.",
+    excerptAr: "شرح تفصيلي لنظام أودو التصنيع مع لقطات شاشة حقيقية وتوضيحات عملية لكل واجهة. تعلم عن إدارة الإنتاج ومراكز العمل وتحليل OEE ومراقبة الجودة.",
+    date: "2025-01-07",
+    readTime: "15 min read",
+    readTimeAr: "15 دقيقة قراءة",
+    category: "Manufacturing",
+    categoryAr: "التصنيع",
+    thumbnail: <OdooManufacturingBlogThumbnail className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-project-example-guide",
     title: "Odoo Project Example: A Step-by-Step Guide with Odoo 17",

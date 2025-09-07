@@ -40,6 +40,7 @@ const ImplementationCostsBlogPost = lazy(() => import("@/pages/ImplementationCos
 const ImplementationApproachesBlogPost = lazy(() => import("@/pages/ImplementationApproachesBlogPost"));
 const OdooVsErpnextBlogPost = lazy(() => import("@/pages/OdooVsErpnextBlogPost"));
 const OdooProjectGuideBlogPost = lazy(() => import("@/pages/OdooProjectGuideBlogPost"));
+const OdooManufacturingBlogPost = lazy(() => import("@/pages/OdooManufacturingBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -203,6 +204,7 @@ function Router() {
           <Route path="/blog/odoo-vs-erpnext-comparison" component={OdooVsErpnextBlogPost} />
           <Route path="/blog/odoo-project-example-guide" component={OdooProjectGuideBlogPost} />
           <Route path="/blog/odoo-project-guide" component={OdooProjectGuideBlogPost} />
+          <Route path="/blog/odoo-manufacturing-complete-guide" component={OdooManufacturingBlogPost} />
           <Route path="/blog/choosing-odoo-partner-saudi-arabia" component={OdooPartnerBlogPost} />
           <Route path="/blog/odoo-implementation-services-saudi-arabia" component={OdooImplementationServicesBlogPost} />
           <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
@@ -282,6 +284,7 @@ function Router() {
           <Route path="/ar/blog/odoo-vs-erpnext-comparison" component={OdooVsErpnextBlogPost} />
           <Route path="/ar/blog/odoo-project-example-guide" component={OdooProjectGuideBlogPost} />
           <Route path="/ar/blog/odoo-project-guide" component={OdooProjectGuideBlogPost} />
+          <Route path="/ar/blog/odoo-manufacturing-complete-guide" component={OdooManufacturingBlogPost} />
           <Route path="/ar/blog/choosing-odoo-partner-saudi-arabia" component={OdooPartnerBlogPost} />
           <Route path="/ar/blog/odoo-implementation-services-saudi-arabia" component={OdooImplementationServicesBlogPost} />
           <Route path="/ar/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
