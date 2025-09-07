@@ -1,17 +1,17 @@
 import nodemailer from 'nodemailer';
 
-if (!process.env.GMAIL_EMAIL || !process.env.GMAIL_APP_PASSWORD) {
-  throw new Error("GMAIL_EMAIL and GMAIL_APP_PASSWORD environment variables must be set");
+if (!process.env.WEBMAIL_EMAIL || !process.env.WEBMAIL_PASSWORD) {
+  throw new Error("WEBMAIL_EMAIL and WEBMAIL_PASSWORD environment variables must be set");
 }
 
-// Create Gmail SMTP transporter
+// Create webmail SMTP transporter for domain mail server
 const transporter = nodemailer.createTransport({
-  host: 'smtp.gmail.com',
-  port: 587,
-  secure: false,
+  host: 'mail.amzsys.com',
+  port: 465,
+  secure: true,
   auth: {
-    user: process.env.GMAIL_EMAIL,
-    pass: process.env.GMAIL_APP_PASSWORD,
+    user: process.env.WEBMAIL_EMAIL,
+    pass: process.env.WEBMAIL_PASSWORD,
   },
   tls: {
     rejectUnauthorized: false
@@ -39,7 +39,7 @@ export async function sendEmail(params: EmailParams): Promise<boolean> {
     });
     return true;
   } catch (error) {
-    console.error('Gmail email error:', error);
+    console.error('Webmail email error:', error);
     return false;
   }
 }
@@ -106,7 +106,7 @@ accurates.com.sa | +966536326303
 
   return await sendEmail({
     to: 'website@amzsys.com',
-    from: process.env.GMAIL_EMAIL!,
+    from: process.env.WEBMAIL_EMAIL!,
     subject: `New Contact Form Submission from ${name}`,
     text: emailText,
     html: emailHtml,
@@ -168,7 +168,7 @@ This is an automated response. Please do not reply to this email.
 
   return await sendEmail({
     to: customerEmail,
-    from: process.env.GMAIL_EMAIL!,
+    from: process.env.WEBMAIL_EMAIL!,
     subject: 'Thank you for contacting Accurate Management System',
     text: emailText,
     html: emailHtml,
