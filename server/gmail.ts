@@ -105,7 +105,7 @@ accurates.com.sa | +966536326303
   `;
 
   return await sendEmail({
-    to: 'saudieinvoice@gmail.com',
+    to: 'website@amzsys.com',
     from: process.env.GMAIL_EMAIL!,
     subject: `New Contact Form Submission from ${name}`,
     text: emailText,
