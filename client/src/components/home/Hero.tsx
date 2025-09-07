@@ -25,12 +25,6 @@ export default function Hero() {
             <h2 className="text-xl md:text-2xl text-[#000000] font-black mb-6">
               {t('hero.subtitle')}
             </h2>
-            <p className="text-lg mb-8 text-neutral-800">
-              {language === 'en' ? 
-                "Transform your business with our Odoo ERP solutions, featuring industry-leading ZATCA compliance, Arabic language support, and expert implementation services from Saudi Arabia's trusted Odoo experts." :
-                "حوّل عملك مع حلول أودو ERP، تتميز بالتوافق مع هيئة الزكاة والضريبة والجمارك وبدعم اللغة العربية وخدمات تنفيذ من خبراء أودو الموثوق بهم في المملكة العربية السعودية."
-              }
-            </p>
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" className="rounded-full shadow-lg">
                 <Link href="/contact">{t('hero.button.consultation')}</Link>
