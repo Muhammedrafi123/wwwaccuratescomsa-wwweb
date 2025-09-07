@@ -169,7 +169,7 @@ This is an automated response. Please do not reply to this email.
 
   return await sendEmail({
     to: customerEmail,
-    from: process.env.WEBMAIL_EMAIL!,
+    from: 'roshan@accurates.com.sa',
     subject: 'Thank you for contacting Accurate Management System',
     text: emailText,
     html: emailHtml,
