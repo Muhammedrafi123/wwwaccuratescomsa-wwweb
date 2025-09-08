@@ -41,6 +41,7 @@ const ImplementationApproachesBlogPost = lazy(() => import("@/pages/Implementati
 const OdooVsErpnextBlogPost = lazy(() => import("@/pages/OdooVsErpnextBlogPost"));
 const OdooProjectGuideBlogPost = lazy(() => import("@/pages/OdooProjectGuideBlogPost"));
 const OdooManufacturingBlogPost = lazy(() => import("@/pages/OdooManufacturingBlogPost"));
+const OdooHrmsBlogPost = lazy(() => import("@/pages/OdooHrmsBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -205,6 +206,7 @@ function Router() {
           <Route path="/blog/odoo-project-example-guide" component={OdooProjectGuideBlogPost} />
           <Route path="/blog/odoo-project-guide" component={OdooProjectGuideBlogPost} />
           <Route path="/blog/odoo-manufacturing-complete-guide" component={OdooManufacturingBlogPost} />
+          <Route path="/blog/odoo-hrms-complete-guide" component={OdooHrmsBlogPost} />
           <Route path="/blog/choosing-odoo-partner-saudi-arabia" component={OdooPartnerBlogPost} />
           <Route path="/blog/odoo-implementation-services-saudi-arabia" component={OdooImplementationServicesBlogPost} />
           <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
