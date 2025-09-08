@@ -42,8 +42,22 @@ import erpImplementationThumbnailPath from "@assets/ERP Implementation Approache
 import odooImplementationServicesThumbnailPath from "@assets/Odoo ERP Implementation Services in Saudi Arabia Streamlining Your Business Thumb_1751452932665.png";
 import { OdooManufacturingBlogThumbnail } from "@/assets/svg/OdooManufacturingBlogThumbnail";
 import odooHrmsThumbnailPath from "@assets/generated_images/Odoo_HRMS_blog_thumbnail_78e96d62.png";
+import rentalManagementThumbnailPath from "@assets/generated_images/Rental_equipment_blog_thumbnail_3f7a558d.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-rental-management-complete-guide",
+    title: "Complete Guide to Odoo Rental Management: Real Screenshots & Practical Use Cases",
+    titleAr: "دليل شامل لإدارة أودو الإيجار: لقطات شاشة حقيقية وحالات استخدام عملية",
+    excerpt: "A comprehensive guide to Odoo Rental Management with real screenshots and practical explanations of every interface. Learn about equipment tracking, pricing, delivery management, and utilization reports.",
+    excerptAr: "دليل شامل لإدارة أودو الإيجار مع لقطات شاشة حقيقية وتوضيحات عملية لكل واجهة. تعلم عن تتبع المعدات، التسعير، إدارة التسليم، وتقارير الاستخدام.",
+    date: "2025-09-08",
+    readTime: "18 min read",
+    readTimeAr: "18 دقيقة قراءة",
+    category: "Rental Management",
+    categoryAr: "إدارة الإيجار",
+    thumbnail: <img src={rentalManagementThumbnailPath} alt="Complete Guide to Odoo Rental Management" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-hrms-complete-guide",
     title: "Complete Guide to Odoo HRMS: Real Screenshots & Practical Use Cases",
