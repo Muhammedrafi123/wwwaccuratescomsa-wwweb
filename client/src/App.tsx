@@ -100,6 +100,7 @@ const Admin = lazy(() => import("@/pages/Admin"));
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
+import LiveChat from "@/components/shared/LiveChat";
 import ActivityPopup from "@/components/shared/ActivityPopup";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import { CriticalCSS } from "@/components/shared/CriticalCSS";
@@ -298,6 +299,7 @@ function Router() {
       </div>
       <Footer />
       <WhatsAppFloat />
+      <LiveChat />
       <ActivityPopup />
 
     </div>
