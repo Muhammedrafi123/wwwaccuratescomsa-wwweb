@@ -43,8 +43,22 @@ import odooImplementationServicesThumbnailPath from "@assets/Odoo ERP Implementa
 import { OdooManufacturingBlogThumbnail } from "@/assets/svg/OdooManufacturingBlogThumbnail";
 import odooHrmsThumbnailPath from "@assets/generated_images/Odoo_HRMS_blog_thumbnail_78e96d62.png";
 import rentalManagementThumbnailPath from "@assets/generated_images/Rental_equipment_blog_thumbnail_3f7a558d.png";
+import generalTradingThumbnailPath from "@assets/generated_images/Trading_business_blog_thumbnail_3487b343.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-general-trading-complete-guide",
+    title: "Complete Guide to Odoo General Trading: Real Screenshots & Practical Use Cases",
+    titleAr: "دليل شامل لأودو التجارة العامة: لقطات شاشة حقيقية وحالات استخدام عملية",
+    excerpt: "A comprehensive guide to Odoo General Trading and Sales Management with real screenshots and practical explanations of every interface. Learn about CRM pipelines, customer management, sales analytics, and invoice management.",
+    excerptAr: "دليل شامل لأودو التجارة العامة وإدارة المبيعات مع لقطات شاشة حقيقية وتوضيحات عملية لكل واجهة. تعلم عن أنابيب CRM، إدارة العملاء، تحليلات المبيعات، وإدارة الفواتير.",
+    date: "2025-09-08",
+    readTime: "16 min read",
+    readTimeAr: "16 دقيقة قراءة",
+    category: "General Trading",
+    categoryAr: "التجارة العامة",
+    thumbnail: <img src={generalTradingThumbnailPath} alt="Complete Guide to Odoo General Trading" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-rental-management-complete-guide",
     title: "Complete Guide to Odoo Rental Management: Real Screenshots & Practical Use Cases",
