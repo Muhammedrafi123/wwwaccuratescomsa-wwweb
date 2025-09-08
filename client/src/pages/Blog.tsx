@@ -44,8 +44,22 @@ import { OdooManufacturingBlogThumbnail } from "@/assets/svg/OdooManufacturingBl
 import odooHrmsThumbnailPath from "@assets/generated_images/Odoo_HRMS_blog_thumbnail_78e96d62.png";
 import rentalManagementThumbnailPath from "@assets/generated_images/Rental_equipment_blog_thumbnail_3f7a558d.png";
 import generalTradingThumbnailPath from "@assets/generated_images/Trading_business_blog_thumbnail_3487b343.png";
+import contractingThumbnailPath from "@assets/generated_images/Contracting_business_blog_thumbnail_0425472c.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-contracting-complete-guide",
+    title: "Complete Guide to Odoo Contracting & Project Management: Real Screenshots & Use Cases",
+    titleAr: "دليل شامل لأودو المقاولات وإدارة المشاريع: لقطات شاشة حقيقية وحالات استخدام",
+    excerpt: "A comprehensive guide to Odoo Contracting and Project Management with real screenshots and practical explanations of every interface. Learn about project estimation, cost tracking, labor timesheets, and margin analysis.",
+    excerptAr: "دليل شامل لأودو المقاولات وإدارة المشاريع مع لقطات شاشة حقيقية وتوضيحات عملية لكل واجهة. تعلم عن تقدير المشاريع، تتبع التكاليف، جداول العمالة، وتحليل الهوامش.",
+    date: "2025-09-08",
+    readTime: "20 min read",
+    readTimeAr: "20 دقيقة قراءة",
+    category: "Contracting",
+    categoryAr: "المقاولات",
+    thumbnail: <img src={contractingThumbnailPath} alt="Complete Guide to Odoo Contracting" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-general-trading-complete-guide",
     title: "Complete Guide to Odoo General Trading: Real Screenshots & Practical Use Cases",

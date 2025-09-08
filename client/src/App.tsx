@@ -44,6 +44,7 @@ const OdooManufacturingBlogPost = lazy(() => import("@/pages/OdooManufacturingBl
 const OdooHrmsBlogPost = lazy(() => import("@/pages/OdooHrmsBlogPost"));
 const OdooRentalManagementBlogPost = lazy(() => import("@/pages/OdooRentalManagementBlogPost"));
 const OdooGeneralTradingBlogPost = lazy(() => import("@/pages/OdooGeneralTradingBlogPost"));
+const OdooContractingBlogPost = lazy(() => import("@/pages/OdooContractingBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -212,6 +213,7 @@ function Router() {
           <Route path="/blog/odoo-hrms-complete-guide" component={OdooHrmsBlogPost} />
           <Route path="/blog/odoo-rental-management-complete-guide" component={OdooRentalManagementBlogPost} />
           <Route path="/blog/odoo-general-trading-complete-guide" component={OdooGeneralTradingBlogPost} />
+          <Route path="/blog/odoo-contracting-complete-guide" component={OdooContractingBlogPost} />
           <Route path="/blog/choosing-odoo-partner-saudi-arabia" component={OdooPartnerBlogPost} />
           <Route path="/blog/odoo-implementation-services-saudi-arabia" component={OdooImplementationServicesBlogPost} />
           <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
@@ -296,6 +298,7 @@ function Router() {
           <Route path="/ar/blog/odoo-implementation-services-saudi-arabia" component={OdooImplementationServicesBlogPost} />
           <Route path="/ar/blog/odoo-rental-management-complete-guide" component={OdooRentalManagementBlogPost} />
           <Route path="/ar/blog/odoo-general-trading-complete-guide" component={OdooGeneralTradingBlogPost} />
+          <Route path="/ar/blog/odoo-contracting-complete-guide" component={OdooContractingBlogPost} />
           <Route path="/ar/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
           <Route path="/ar/blog/odoo-implementation-guide" component={BlogPost} />
           <Route path="/ar/blog/zatca-compliance-odoo" component={ZatcaBlogPost} />
