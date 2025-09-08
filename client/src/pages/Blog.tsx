@@ -41,8 +41,22 @@ import erpnextComparisonImagePath from "@assets/Odoo vs ERPNext Which ERP Soluti
 import erpImplementationThumbnailPath from "@assets/ERP Implementation Approaches Choosing the Best Strategy for Your Business blog_1750937205311.png";
 import odooImplementationServicesThumbnailPath from "@assets/Odoo ERP Implementation Services in Saudi Arabia Streamlining Your Business Thumb_1751452932665.png";
 import { OdooManufacturingBlogThumbnail } from "@/assets/svg/OdooManufacturingBlogThumbnail";
+import odooHrmsThumbnailPath from "@assets/generated_images/Odoo_HRMS_blog_thumbnail_78e96d62.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-hrms-complete-guide",
+    title: "Complete Guide to Odoo HRMS: Real Screenshots & Practical Use Cases",
+    titleAr: "دليل شامل لأودو HRMS: لقطات شاشة حقيقية وحالات استخدام عملية",
+    excerpt: "A detailed walkthrough of Odoo HRMS with real screenshots and practical explanations of every interface. Learn about attendance management, recruitment, overtime tracking, and HR analytics.",
+    excerptAr: "شرح تفصيلي لنظام أودو HRMS مع لقطات شاشة حقيقية وتوضيحات عملية لكل واجهة. تعلم عن إدارة الحضور والتوظيف وتتبع الوقت الإضافي وتحليلات الموارد البشرية.",
+    date: "2025-09-08",
+    readTime: "12 min read",
+    readTimeAr: "12 دقيقة قراءة",
+    category: "Human Resources",
+    categoryAr: "الموارد البشرية",
+    thumbnail: <img src={odooHrmsThumbnailPath} alt="Complete Guide to Odoo HRMS" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-manufacturing-complete-guide",
     title: "Complete Guide to Odoo Manufacturing: Real Screenshots & Practical Use Cases",
