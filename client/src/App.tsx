@@ -287,7 +287,7 @@ function Router() {
       </div>
       <Footer />
       <WhatsAppFloat />
-      <LiveChat />
+      {/* <LiveChat /> */}
       <ActivityPopup />
 
     </div>
