@@ -35,7 +35,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import odooManufacturingBannerPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia_1757877946874.png";
+import odooManufacturingBannerPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia_1757878184136.png";
 import operationsManagementPath from "@assets/Odoo Manufacturing - Operations Management.png";
 import workCentersConfigPath from "@assets/Odoo Manufacturing - Work Centers Configuration.png";
 import manufacturingOrdersPath from "@assets/Odoo Manufacturing - Manufacturing Orders Overview.png";
@@ -130,14 +130,22 @@ export default function OdooManufacturingBlogPost() {
         {/* Hero Section */}
         {/* Banner */}
         <section className="relative">
-          <div className="w-full">
-            <div className="relative w-full aspect-[16/9] md:aspect-[21/9] overflow-hidden">
-              <img 
-                src={odooManufacturingBannerPath} 
-                alt={language === 'ar' ? 'دليل شامل لأودو التصنيع في السعودية' : 'Complete Guide to Odoo Manufacturing in Saudi Arabia'}
-                title=""
-                className="absolute inset-0 h-full w-full object-cover"
-              />
+          <div className="w-full h-auto">
+            <img 
+              src={odooManufacturingBannerPath} 
+              alt={language === 'ar' ? 'دليل شامل لأودو التصنيع في السعودية' : 'Complete Guide to Odoo Manufacturing in Saudi Arabia'}
+              title=""
+              className="w-full h-auto object-contain"
+            />
+          </div>
+          <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
+            <div className="max-w-6xl mx-auto">
+              <Link href="/blog">
+                <Button variant="secondary" className="mb-4 rounded-full" size="sm">
+                  <ArrowLeft className={`h-4 w-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} /> 
+                  {language === 'ar' ? 'العودة إلى المدونة' : 'Back to Blog'}
+                </Button>
+              </Link>
             </div>
           </div>
         </section>
