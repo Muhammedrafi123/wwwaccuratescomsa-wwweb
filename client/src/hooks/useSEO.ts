@@ -87,6 +87,49 @@ const seoData: { [key: string]: SEOData } = {
     description: "Discover successful Odoo ERP implementations across various industries in Saudi Arabia. Read client success stories and case studies.",
     keywords: "Odoo clients, success stories, case studies, ERP implementations",
     canonical: "https://accurates.com.sa/clients"
+  },
+  // Industries pages
+  "/industries": {
+    title: "Odoo Industry Solutions for Saudi Arabia | Manufacturing, HRMS, Rental, Trading & Contracting | Accurate Management System",
+    description: "Odoo implementations across 5 industries in Saudi Arabia: Manufacturing, HRMS, Rental Management, General Trading, and Contracting with real interface screenshots.",
+    keywords: "Odoo industries, manufacturing ERP, HRMS Saudi Arabia, rental management, general trading software, contracting project management, industry-specific Odoo",
+    canonical: "https://accurates.com.sa/industries"
+  },
+  "/industries/manufacturing": {
+    title: "Odoo Manufacturing for Saudi Arabia | Screenshot Tour | Accurate Management System",
+    description: "Comprehensive Odoo Manufacturing implementation with real screenshots: production planning, work centers, quality control, and OEE analysis for Saudi manufacturing companies.",
+    keywords: "Odoo Manufacturing, production planning Saudi Arabia, work centers management, quality control ERP, manufacturing analytics, OEE analysis",
+    canonical: "https://accurates.com.sa/industries/manufacturing"
+  },
+  "/industries/hrms": {
+    title: "Odoo HRMS for Saudi Arabia | Screenshot Tour | Accurate Management System",
+    description: "Complete Odoo HRMS implementation with real screenshots: attendance tracking, recruitment pipeline, employee management, and payroll integration for Saudi companies.",
+    keywords: "Odoo HRMS, human resources Saudi Arabia, attendance tracking, recruitment software, employee management ERP, payroll integration",
+    canonical: "https://accurates.com.sa/industries/hrms"
+  },
+  "/industries/rental": {
+    title: "Odoo Rental Management for Saudi Arabia | Screenshot Tour | Accurate Management System",
+    description: "Comprehensive Odoo Rental Management with real screenshots: equipment tracking, rental pricing, delivery management, and utilization reports for Saudi rental companies.",
+    keywords: "Odoo Rental Management, equipment tracking Saudi Arabia, rental pricing software, delivery management, utilization reports ERP",
+    canonical: "https://accurates.com.sa/industries/rental"
+  },
+  "/industries/general-trading": {
+    title: "Odoo General Trading for Saudi Arabia | Screenshot Tour | Accurate Management System",
+    description: "Complete Odoo General Trading implementation with real screenshots: CRM pipelines, lead management, sales analytics, and customer database for Saudi trading companies.",
+    keywords: "Odoo General Trading, CRM pipelines Saudi Arabia, lead management software, sales analytics, customer database ERP",
+    canonical: "https://accurates.com.sa/industries/general-trading"
+  },
+  "/industries/contracting": {
+    title: "Odoo Contracting for Saudi Arabia | Screenshot Tour | Accurate Management System",
+    description: "Comprehensive Odoo Contracting implementation with real screenshots: project management, cost control, timesheet tracking, and financial reports for Saudi contracting companies.",
+    keywords: "Odoo Contracting, project management Saudi Arabia, cost control software, timesheet tracking, contracting ERP",
+    canonical: "https://accurates.com.sa/industries/contracting"
+  },
+  "/industries/odoo-manufacturing-ksa": {
+    title: "Odoo Manufacturing KSA | Specialized Solutions for Saudi Arabia | Accurate Management System",
+    description: "Specialized Odoo Manufacturing solutions designed specifically for Saudi Arabian manufacturing sector with compliance, localization, and industry best practices.",
+    keywords: "Odoo Manufacturing KSA, Saudi manufacturing ERP, manufacturing compliance, localization, industry solutions",
+    canonical: "https://accurates.com.sa/industries/odoo-manufacturing-ksa"
   }
 };
 
@@ -115,6 +158,49 @@ const arabicSeoData: { [key: string]: SEOData } = {
     description: "تواصل مع خبراء أودو لدينا في السعودية. اتصل بنا للحصول على استشارة وتنفيذ وخدمات دعم أنظمة تخطيط موارد المؤسسات.",
     keywords: "تواصل مع شريك أودو, استشارة ERP, اتصال السعودية",
     canonical: "https://accurates.com.sa/ar/contact"
+  },
+  // Arabic Industries pages
+  "/ar/industries": {
+    title: "حلول أودو الصناعية للمملكة العربية السعودية | التصنيع وإدارة الموارد البشرية والتأجير والتجارة والمقاولات | أكيوريت لأنظمة الإدارة",
+    description: "تنفيذ أودو عبر 5 صناعات في المملكة العربية السعودية: التصنيع، إدارة الموارد البشرية، إدارة التأجير، التجارة العامة، والمقاولات مع لقطات شاشة حقيقية.",
+    keywords: "صناعات أودو، تخطيط موارد التصنيع، إدارة الموارد البشرية السعودية، إدارة التأجير، برمجيات التجارة العامة، إدارة مشاريع المقاولات",
+    canonical: "https://accurates.com.sa/ar/industries"
+  },
+  "/ar/industries/manufacturing": {
+    title: "أودو التصنيع للمملكة العربية السعودية | جولة لقطات الشاشة | أكيوريت لأنظمة الإدارة",
+    description: "تنفيذ شامل لأودو التصنيع مع لقطات شاشة حقيقية: تخطيط الإنتاج، مراكز العمل، مراقبة الجودة، وتحليل فعالية المعدات الإجمالية للشركات السعودية.",
+    keywords: "أودو التصنيع، تخطيط الإنتاج السعودية، إدارة مراكز العمل، مراقبة الجودة، تحليلات التصنيع، تحليل فعالية المعدات",
+    canonical: "https://accurates.com.sa/ar/industries/manufacturing"
+  },
+  "/ar/industries/hrms": {
+    title: "أودو إدارة الموارد البشرية للمملكة العربية السعودية | جولة لقطات الشاشة | أكيوريت لأنظمة الإدارة",
+    description: "تنفيذ كامل لأودو إدارة الموارد البشرية مع لقطات شاشة حقيقية: تتبع الحضور، خط توظيف، إدارة الموظفين، وتكامل كشوف المرتبات للشركات السعودية.",
+    keywords: "أودو إدارة الموارد البشرية، الموارد البشرية السعودية، تتبع الحضور، برمجيات التوظيف، إدارة الموظفين، تكامل كشوف المرتبات",
+    canonical: "https://accurates.com.sa/ar/industries/hrms"
+  },
+  "/ar/industries/rental": {
+    title: "إدارة تأجير أودو للمملكة العربية السعودية | جولة لقطات الشاشة | أكيوريت لأنظمة الإدارة",
+    description: "إدارة شاملة لتأجير أودو مع لقطات شاشة حقيقية: تتبع المعدات، تسعير التأجير، إدارة التسليم، وتقارير الاستخدام لشركات التأجير السعودية.",
+    keywords: "إدارة تأجير أودو، تتبع المعدات السعودية، برمجيات تسعير التأجير، إدارة التسليم، تقارير الاستخدام",
+    canonical: "https://accurates.com.sa/ar/industries/rental"
+  },
+  "/ar/industries/general-trading": {
+    title: "أودو التجارة العامة للمملكة العربية السعودية | جولة لقطات الشاشة | أكيوريت لأنظمة الإدارة",
+    description: "تنفيذ كامل لأودو التجارة العامة مع لقطات شاشة حقيقية: خطوط إدارة علاقات العملاء، إدارة العملاء المحتملين، تحليلات المبيعات، وقاعدة بيانات العملاء للشركات التجارية السعودية.",
+    keywords: "أودو التجارة العامة، خطوط إدارة علاقات العملاء السعودية، برمجيات إدارة العملاء المحتملين، تحليلات المبيعات، قاعدة بيانات العملاء",
+    canonical: "https://accurates.com.sa/ar/industries/general-trading"
+  },
+  "/ar/industries/contracting": {
+    title: "أودو المقاولات للمملكة العربية السعودية | جولة لقطات الشاشة | أكيوريت لأنظمة الإدارة",
+    description: "تنفيذ شامل لأودو المقاولات مع لقطات شاشة حقيقية: إدارة المشاريع، مراقبة التكاليف، تتبع الجداول الزمنية، والتقارير المالية لشركات المقاولات السعودية.",
+    keywords: "أودو المقاولات، إدارة المشاريع السعودية، برمجيات مراقبة التكاليف، تتبع الجداول الزمنية، تخطيط موارد المقاولات",
+    canonical: "https://accurates.com.sa/ar/industries/contracting"
+  },
+  "/ar/industries/odoo-manufacturing-ksa": {
+    title: "أودو التصنيع السعودية | حلول متخصصة للمملكة العربية السعودية | أكيوريت لأنظمة الإدارة",
+    description: "حلول أودو التصنيع المتخصصة المصممة خصيصاً لقطاع التصنيع السعودي مع الامتثال والتوطين وأفضل الممارسات الصناعية.",
+    keywords: "أودو التصنيع السعودية، تخطيط موارد التصنيع السعودي، امتثال التصنيع، التوطين، الحلول الصناعية",
+    canonical: "https://accurates.com.sa/ar/industries/odoo-manufacturing-ksa"
   }
 };
 
