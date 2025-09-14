@@ -36,6 +36,15 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import odooManufacturingBannerPath from "@assets/5_1757873820649.png";
+import operationsManagementPath from "@assets/Odoo Manufacturing - Operations Management.png";
+import workCentersConfigPath from "@assets/Odoo Manufacturing - Work Centers Configuration.png";
+import manufacturingOrdersPath from "@assets/Odoo Manufacturing - Manufacturing Orders Overview.png";
+import oeeAnalysisPath from "@assets/Odoo Manufacturing - Overall Equipment Effectiveness (OEE) Analysis.png";
+import productionAnalysisPath from "@assets/Odoo Manufacturing - Production Analysis Chart.png";
+import scrapOrdersPath from "@assets/Odoo Manufacturing - Scrap Orders Overview.png";
+import unbuildOrdersPath from "@assets/Odoo Manufacturing - Unbuild Orders Overview.png";
+import workCentersOverviewPath from "@assets/Odoo Manufacturing - Work Centers Overview.png";
+import workOrdersPath from "@assets/Odoo Manufacturing - Work Orders Overview.png";
 
 export default function OdooManufacturingBlogPost() {
   const { language } = useLanguage();
@@ -330,7 +339,7 @@ export default function OdooManufacturingBlogPost() {
                 
                 <div className="bg-gray-50 rounded-lg p-6 mb-6">
                   <img 
-                    src="https://accurates.com.sa/assets/Odoo%20Manufacturing%20-%20Operations%20Management-CChZqW4q.png" 
+                    src={operationsManagementPath} 
                     alt={language === 'ar' ? 'واجهة إدارة العمليات في أودو التصنيع' : 'Odoo Manufacturing Operations Management Interface'}
                     className="w-full rounded-lg shadow-lg"
                   />
@@ -434,7 +443,7 @@ export default function OdooManufacturingBlogPost() {
                 
                 <div className="bg-gray-50 rounded-lg p-6 mb-6">
                   <img 
-                    src="https://accurates.com.sa/assets/Odoo%20Manufacturing%20-%20Work%20Centers%20Configuration-DgLO7lCC.png" 
+                    src={workCentersConfigPath} 
                     alt={language === 'ar' ? 'واجهة إعداد مراكز العمل في أودو التصنيع' : 'Odoo Manufacturing Work Centers Configuration Interface'}
                     className="w-full rounded-lg shadow-lg"
                   />
@@ -547,7 +556,7 @@ export default function OdooManufacturingBlogPost() {
                 
                 <div className="bg-gray-50 rounded-lg p-6 mb-6">
                   <img 
-                    src="https://accurates.com.sa/assets/Odoo%20Manufacturing%20-%20Manufacturing%20Orders%20Overview-CyJ4HXdw.png" 
+                    src={manufacturingOrdersPath} 
                     alt={language === 'ar' ? 'واجهة أوامر التصنيع في أودو' : 'Odoo Manufacturing Orders Interface'}
                     className="w-full rounded-lg shadow-lg"
                   />
@@ -660,7 +669,7 @@ export default function OdooManufacturingBlogPost() {
                 
                 <div className="bg-gray-50 rounded-lg p-6 mb-6">
                   <img 
-                    src="https://accurates.com.sa/assets/Odoo%20Manufacturing%20-%20Overall%20Equipment%20Effectiveness%20(OEE)%20Analysis-D_r1fYDE.png" 
+                    src={oeeAnalysisPath} 
                     alt={language === 'ar' ? 'تحليل فعالية المعدات الشاملة في أودو' : 'Odoo Overall Equipment Effectiveness Analysis'}
                     className="w-full rounded-lg shadow-lg"
                   />
@@ -764,7 +773,7 @@ export default function OdooManufacturingBlogPost() {
                 
                 <div className="bg-gray-50 rounded-lg p-6 mb-6">
                   <img 
-                    src="https://accurates.com.sa/assets/Odoo%20Manufacturing%20-%20Production%20Analysis%20Chart-Cmaypo6f.png" 
+                    src={productionAnalysisPath} 
                     alt={language === 'ar' ? 'مخطط تحليل الإنتاج في أودو' : 'Odoo Production Analysis Chart'}
                     className="w-full rounded-lg shadow-lg"
                   />
@@ -868,7 +877,7 @@ export default function OdooManufacturingBlogPost() {
                 
                 <div className="bg-gray-50 rounded-lg p-6 mb-6">
                   <img 
-                    src="https://accurates.com.sa/assets/Odoo%20Manufacturing%20-%20Scrap%20Orders%20Overview-B41y97Ip.png" 
+                    src={scrapOrdersPath} 
                     alt={language === 'ar' ? 'واجهة أوامر الخردة في أودو التصنيع' : 'Odoo Manufacturing Scrap Orders Interface'}
                     className="w-full rounded-lg shadow-lg"
                   />
@@ -981,7 +990,7 @@ export default function OdooManufacturingBlogPost() {
                 
                 <div className="bg-gray-50 rounded-lg p-6 mb-6">
                   <img 
-                    src="https://accurates.com.sa/assets/Odoo%20Manufacturing%20-%20Unbuild%20Orders%20Overview_1756666424417-CSLvCzTS.png" 
+                    src={unbuildOrdersPath} 
                     alt={language === 'ar' ? 'واجهة أوامر التفكيك في أودو التصنيع' : 'Odoo Manufacturing Unbuild Orders Interface'}
                     className="w-full rounded-lg shadow-lg"
                   />
@@ -1085,7 +1094,7 @@ export default function OdooManufacturingBlogPost() {
                 
                 <div className="bg-gray-50 rounded-lg p-6 mb-6">
                   <img 
-                    src="https://accurates.com.sa/assets/Odoo%20Manufacturing%20-%20Work%20Centers%20Overview_1756666424417-C0oW_FTb.png" 
+                    src={workCentersOverviewPath} 
                     alt={language === 'ar' ? 'نظرة عامة على مراكز العمل في أودو التصنيع' : 'Odoo Manufacturing Work Centers Overview'}
                     className="w-full rounded-lg shadow-lg"
                   />
@@ -1198,7 +1207,7 @@ export default function OdooManufacturingBlogPost() {
                 
                 <div className="bg-gray-50 rounded-lg p-6 mb-6">
                   <img 
-                    src="https://accurates.com.sa/assets/Odoo%20Manufacturing%20-%20Work%20Orders%20Overview-HfDVgrbn.png" 
+                    src={workOrdersPath} 
                     alt={language === 'ar' ? 'واجهة أوامر العمل في أودو التصنيع' : 'Odoo Manufacturing Work Orders Interface'}
                     className="w-full rounded-lg shadow-lg"
                   />
