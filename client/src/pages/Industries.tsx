@@ -57,14 +57,6 @@ export default function Industries() {
       features: ["Project Management", "Cost Control", "Time Tracking", "Financial Reports"],
       link: "/industries/contracting",
       color: "bg-red-500"
-    },
-    {
-      title: "Manufacturing KSA",
-      description: "Specialized Saudi Arabian manufacturing solutions with local compliance and best practices.",
-      icon: Factory,
-      features: ["Saudi Compliance", "Local Regulations", "Manufacturing Excellence", "Industry Standards"],
-      link: "/industries/odoo-manufacturing-ksa",
-      color: "bg-cyan-500"
     }
   ];
 
@@ -72,7 +64,7 @@ export default function Industries() {
     <>
       <SEO
         title="Odoo Industry Solutions for Saudi Arabia | Manufacturing, HRMS, Rental, Trading & Contracting | Accurate Management System"
-        description="Comprehensive Odoo implementations across 6 industry verticals in Saudi Arabia: Manufacturing, HRMS, Rental Management, General Trading, Contracting, and specialized manufacturing solutions with real interface screenshots."
+        description="Comprehensive Odoo implementations across 5 industry verticals in Saudi Arabia: Manufacturing, HRMS, Rental Management, General Trading, and Contracting with real interface screenshots."
         keywords={[
           "Odoo Industries Saudi Arabia",
           "Manufacturing ERP KSA",
@@ -100,7 +92,7 @@ export default function Industries() {
               
               <div className="flex flex-wrap justify-center gap-3 mb-8">
                 <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-3 py-1">
-                  6 Industry Solutions
+                  5 Industry Solutions
                 </Badge>
                 <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-3 py-1">
                   60+ Screenshots

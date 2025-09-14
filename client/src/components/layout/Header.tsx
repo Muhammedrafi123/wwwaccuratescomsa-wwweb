@@ -108,11 +108,6 @@ export default function Header() {
                             {language === 'ar' ? 'المقاولات' : 'Contracting'}
                           </Link>
                         </DropdownMenuItem>
-                        <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/industries/odoo-manufacturing-ksa`} className="w-full cursor-pointer font-bold">
-                            {language === 'ar' ? 'تصنيع أودو السعودية' : 'Odoo Manufacturing KSA'}
-                          </Link>
-                        </DropdownMenuItem>
                       </DropdownMenuContent>
                     </DropdownMenu>
                   );
@@ -335,13 +330,6 @@ export default function Header() {
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             {language === 'ar' ? 'المقاولات' : 'Contracting'}
-                          </Link>
-                          <Link
-                            href={`${language === 'ar' ? '/ar' : ''}/industries/odoo-manufacturing-ksa`}
-                            className="block text-base font-bold text-neutral-600 hover:text-primary"
-                            onClick={() => setMobileMenuOpen(false)}
-                          >
-                            {language === 'ar' ? 'تصنيع أودو السعودية' : 'Odoo Manufacturing KSA'}
                           </Link>
                           </div>
                         )}
