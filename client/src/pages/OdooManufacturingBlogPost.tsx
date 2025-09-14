@@ -35,7 +35,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import odooManufacturingBannerPath from "@assets/5_1757873820649.png";
+import odooManufacturingBannerPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia_1757877946874.png";
 import operationsManagementPath from "@assets/Odoo Manufacturing - Operations Management.png";
 import workCentersConfigPath from "@assets/Odoo Manufacturing - Work Centers Configuration.png";
 import manufacturingOrdersPath from "@assets/Odoo Manufacturing - Manufacturing Orders Overview.png";
