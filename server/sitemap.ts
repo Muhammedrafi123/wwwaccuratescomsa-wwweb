@@ -26,9 +26,9 @@ export async function generateSitemap(): Promise<string> {
       } else if (page.slug.includes('/about') || page.slug.includes('/services')) {
         priority = '0.9';
         changefreq = page.slug.includes('/services') ? 'weekly' : 'monthly';
-      } else if (page.slug.includes('/training') || page.slug.includes('/contact') || page.slug.includes('/clients') || page.slug.includes('/locations') || page.slug.includes('/implementations') || (page.slug.includes('/blog') && !page.slug.includes('/blog/'))) {
+      } else if (page.slug.includes('/training') || page.slug.includes('/contact') || page.slug.includes('/clients') || page.slug.includes('/locations') || page.slug.includes('/implementations') || page.slug.includes('/industries') || (page.slug.includes('/blog') && !page.slug.includes('/blog/'))) {
         priority = '0.8';
-        changefreq = page.slug.includes('/training') || page.slug.includes('/blog') || page.slug.includes('/implementations') ? 'weekly' : 'monthly';
+        changefreq = page.slug.includes('/training') || page.slug.includes('/blog') || page.slug.includes('/implementations') || page.slug.includes('/industries') ? 'weekly' : 'monthly';
       } else if (page.slug.includes('/services/')) {
         priority = '0.8';
         changefreq = 'monthly';
