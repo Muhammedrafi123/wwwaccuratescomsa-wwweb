@@ -39,7 +39,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import tradingBannerPath from "@assets/generated_images/General_trading_management_banner_d0b6d5f4.png";
+import tradingBannerPath from "@assets/Complete Guide to Odoo General Trading in saudi arabia_1757879497923.png";
 
 export default function OdooGeneralTradingBlogPost() {
   const { language } = useLanguage();
@@ -127,7 +127,8 @@ export default function OdooGeneralTradingBlogPost() {
           <div className="w-full h-auto">
             <img 
               src={tradingBannerPath} 
-              alt={language === 'ar' ? "دليل أودو التجارة العامة" : "Odoo General Trading Guide"} 
+              alt={language === 'ar' ? 'دليل شامل لأودو التجارة العامة في السعودية' : 'Complete Guide to Odoo General Trading in Saudi Arabia'}
+              title=""
               className="w-full h-auto object-contain"
             />
           </div>
