@@ -227,7 +227,7 @@ export default function Solutions() {
               </div>
               <p className="opacity-90 text-sm">
                 {language === 'en'
-                  ? "refabrication and manufacturing management"
+                  ? "Refabrication and manufacturing management"
                   : "إدارة إعادة التصنيع والتصنيع"
                 }
               </p>
