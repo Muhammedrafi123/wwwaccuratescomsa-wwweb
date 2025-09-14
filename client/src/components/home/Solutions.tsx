@@ -221,14 +221,14 @@ export default function Solutions() {
                 <MRPIcon className="h-8 w-8 mr-3" />
                 <h3 className="text-xl font-black">
                   {language === 'en' 
-                    ? "API Shop Floor Management" 
-                    : "إدارة ورشة العمل API"}
+                    ? "Aramco API Shop Floor Management" 
+                    : "إدارة ورشة العمل أرامكو API"}
                 </h3>
               </div>
               <p className="opacity-90 text-sm">
                 {language === 'en'
-                  ? "Real-time production monitoring"
-                  : "مراقبة الإنتاج في الوقت الفعلي"
+                  ? "refabrication and manufacturing management"
+                  : "إدارة إعادة التصنيع والتصنيع"
                 }
               </p>
             </div>
