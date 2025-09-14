@@ -266,8 +266,8 @@ function getDynamicSeoData(path: string): SEOData {
 
   // Default fallback
   return {
-    title: "Accurate Management Systems | Certified Odoo Silver Partner in Saudi Arabia",
-    description: "Professional Odoo ERP services from Accurate Management Systems, your trusted Odoo partner in Saudi Arabia.",
+    title: "Accurate Management System | Certified Odoo Silver Partner in Saudi Arabia",
+    description: "Professional Odoo ERP services from Accurate Management System, your trusted Odoo partner in Saudi Arabia.",
     keywords: "Odoo Saudi Arabia, ERP solutions, business management",
     canonical: "https://accurates.com.sa/"
   };

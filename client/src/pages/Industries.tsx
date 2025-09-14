@@ -57,6 +57,14 @@ export default function Industries() {
       features: ["Project Management", "Cost Control", "Time Tracking", "Financial Reports"],
       link: "/industries/contracting",
       color: "bg-red-500"
+    },
+    {
+      title: "Manufacturing KSA",
+      description: "Specialized Saudi Arabian manufacturing solutions with local compliance and best practices.",
+      icon: Factory,
+      features: ["Saudi Compliance", "Local Regulations", "Manufacturing Excellence", "Industry Standards"],
+      link: "/industries/odoo-manufacturing-ksa",
+      color: "bg-cyan-500"
     }
   ];
 
@@ -64,7 +72,7 @@ export default function Industries() {
     <>
       <SEO
         title="Odoo Industry Solutions for Saudi Arabia | Manufacturing, HRMS, Rental, Trading & Contracting | Accurate Management System"
-        description="Odoo implementations across 5 industries in Saudi Arabia: Manufacturing, HRMS, Rental Management, General Trading, and Contracting with real interface screenshots."
+        description="Comprehensive Odoo implementations across 6 industry verticals in Saudi Arabia: Manufacturing, HRMS, Rental Management, General Trading, Contracting, and specialized manufacturing solutions with real interface screenshots."
         keywords={[
           "Odoo Industries Saudi Arabia",
           "Manufacturing ERP KSA",
@@ -92,7 +100,7 @@ export default function Industries() {
               
               <div className="flex flex-wrap justify-center gap-3 mb-8">
                 <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-3 py-1">
-                  5 Industries
+                  6 Industry Solutions
                 </Badge>
                 <Badge variant="secondary" className="bg-white/20 text-white border-white/30 px-3 py-1">
                   60+ Screenshots
@@ -105,16 +113,17 @@ export default function Industries() {
                 </Badge>
               </div>
               
-              <Link href="/contact">
-                <Button 
-                  size="lg" 
-                  variant="secondary" 
-                  className="rounded-full px-8 shadow-lg"
-                >
+              <Button 
+                size="lg" 
+                variant="secondary" 
+                className="rounded-full px-8 shadow-lg"
+                asChild
+              >
+                <Link href="/contact" data-testid="button-get-started">
                   <ExternalLink className="h-5 w-5 mr-2" />
                   Get started
-                </Button>
-              </Link>
+                </Link>
+              </Button>
             </div>
           </div>
         </section>
@@ -202,15 +211,16 @@ export default function Industries() {
                           </div>
                         </div>
                         
-                        <Link href={industry.link}>
-                          <Button 
-                            className="w-full group-hover:bg-primary/90 transition-colors"
-                            size="lg"
-                          >
+                        <Button 
+                          className="w-full group-hover:bg-primary/90 transition-colors"
+                          size="lg"
+                          asChild
+                        >
+                          <Link href={industry.link} data-testid={`link-industry-${industry.title.toLowerCase().replace(/\s+/g, '-')}`}>
                             Take Product Tour
                             <ArrowRight className="h-4 w-4 ml-2" />
-                          </Button>
-                        </Link>
+                          </Link>
+                        </Button>
                       </CardContent>
                     </Card>
                   );
@@ -271,8 +281,8 @@ export default function Industries() {
               
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
                 <div>
-                  <div className="text-2xl font-black text-primary">5</div>
-                  <div className="text-sm text-gray-600">Industries Covered</div>
+                  <div className="text-2xl font-black text-primary">6</div>
+                  <div className="text-sm text-gray-600">Industry Solutions</div>
                 </div>
                 <div>
                   <div className="text-2xl font-black text-primary">100%</div>
@@ -282,6 +292,156 @@ export default function Industries() {
                   <div className="text-2xl font-black text-primary">∞</div>
                   <div className="text-sm text-gray-600">Customization</div>
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Latest Industry Insights - Blog Integration */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <div className="text-center mb-12">
+                <h2 className="text-3xl font-black mb-4 text-gray-900">
+                  Latest Industry Insights
+                </h2>
+                <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                  Deep dive into industry-specific Odoo implementations with comprehensive guides and real-world use cases.
+                </p>
+              </div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {/* Manufacturing Blog */}
+                <Card className="group hover:shadow-lg transition-shadow duration-300">
+                  <CardContent className="p-6">
+                    <div className="flex items-center mb-3">
+                      <Factory className="h-6 w-6 text-primary mr-2" />
+                      <Badge variant="secondary" className="text-xs">Manufacturing</Badge>
+                    </div>
+                    <h3 className="font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                      Complete Guide to Odoo Manufacturing
+                    </h3>
+                    <p className="text-sm text-gray-600 mb-4">
+                      Real screenshots & practical use cases for production planning, work centers, and OEE analysis.
+                    </p>
+                    <Button variant="outline" size="sm" className="w-full" asChild>
+                      <Link href="/blog/odoo-manufacturing-guide" data-testid="link-manufacturing-guide">
+                        <ArrowRight className="h-4 w-4 ml-1" />
+                        Read Guide
+                      </Link>
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* HRMS Blog */}
+                <Card className="group hover:shadow-lg transition-shadow duration-300">
+                  <CardContent className="p-6">
+                    <div className="flex items-center mb-3">
+                      <Users className="h-6 w-6 text-primary mr-2" />
+                      <Badge variant="secondary" className="text-xs">HRMS</Badge>
+                    </div>
+                    <h3 className="font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                      Complete Guide to Odoo HRMS
+                    </h3>
+                    <p className="text-sm text-gray-600 mb-4">
+                      Real screenshots & practical use cases for attendance, recruitment, and employee management.
+                    </p>
+                    <Button variant="outline" size="sm" className="w-full" asChild>
+                      <Link href="/blog/odoo-hrms-guide" data-testid="link-hrms-guide">
+                        <ArrowRight className="h-4 w-4 ml-1" />
+                        Read Guide
+                      </Link>
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* Rental Blog */}
+                <Card className="group hover:shadow-lg transition-shadow duration-300">
+                  <CardContent className="p-6">
+                    <div className="flex items-center mb-3">
+                      <Truck className="h-6 w-6 text-primary mr-2" />
+                      <Badge variant="secondary" className="text-xs">Rental</Badge>
+                    </div>
+                    <h3 className="font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                      Complete Guide to Odoo Rental Management
+                    </h3>
+                    <p className="text-sm text-gray-600 mb-4">
+                      Real screenshots & practical use cases for equipment tracking and rental operations.
+                    </p>
+                    <Button variant="outline" size="sm" className="w-full" asChild>
+                      <Link href="/blog/odoo-rental-management-guide" data-testid="link-rental-guide">
+                        <ArrowRight className="h-4 w-4 ml-1" />
+                        Read Guide
+                      </Link>
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* General Trading Blog */}
+                <Card className="group hover:shadow-lg transition-shadow duration-300">
+                  <CardContent className="p-6">
+                    <div className="flex items-center mb-3">
+                      <TrendingUp className="h-6 w-6 text-primary mr-2" />
+                      <Badge variant="secondary" className="text-xs">Trading</Badge>
+                    </div>
+                    <h3 className="font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                      Complete Guide to Odoo General Trading
+                    </h3>
+                    <p className="text-sm text-gray-600 mb-4">
+                      Real screenshots & practical use cases for CRM pipelines and sales management.
+                    </p>
+                    <Button variant="outline" size="sm" className="w-full" asChild>
+                      <Link href="/blog/odoo-general-trading-guide" data-testid="link-trading-guide">
+                        <ArrowRight className="h-4 w-4 ml-1" />
+                        Read Guide
+                      </Link>
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* Contracting Blog */}
+                <Card className="group hover:shadow-lg transition-shadow duration-300">
+                  <CardContent className="p-6">
+                    <div className="flex items-center mb-3">
+                      <Building2 className="h-6 w-6 text-primary mr-2" />
+                      <Badge variant="secondary" className="text-xs">Contracting</Badge>
+                    </div>
+                    <h3 className="font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                      Complete Guide to Odoo Contracting
+                    </h3>
+                    <p className="text-sm text-gray-600 mb-4">
+                      Real screenshots & practical use cases for project management and cost control.
+                    </p>
+                    <Button variant="outline" size="sm" className="w-full" asChild>
+                      <Link href="/blog/odoo-contracting-guide" data-testid="link-contracting-guide">
+                        <ArrowRight className="h-4 w-4 ml-1" />
+                        Read Guide
+                      </Link>
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* View All Blogs CTA */}
+                <Card className="group hover:shadow-lg transition-shadow duration-300 border-dashed border-2 border-primary">
+                  <CardContent className="p-6 text-center flex flex-col justify-center h-full">
+                    <div className="mb-4">
+                      <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <ArrowRight className="h-6 w-6 text-primary" />
+                      </div>
+                      <h3 className="font-bold text-gray-900 mb-2">
+                        More Industry Guides
+                      </h3>
+                      <p className="text-sm text-gray-600 mb-4">
+                        Explore all our industry-specific resources and implementation guides.
+                      </p>
+                    </div>
+                    <Button variant="outline" size="sm" className="w-full border-primary text-primary hover:bg-primary hover:text-white" asChild>
+                      <Link href="/blog" data-testid="link-view-all-guides">
+                        View All Guides
+                      </Link>
+                    </Button>
+                  </CardContent>
+                </Card>
               </div>
             </div>
           </div>
@@ -299,11 +459,11 @@ export default function Industries() {
               </p>
               
               <div className="flex justify-center">
-                <Link href="/contact">
-                  <Button size="lg" variant="secondary" className="rounded-full px-8 shadow-lg">
+                <Button size="lg" variant="secondary" className="rounded-full px-8 shadow-lg" asChild>
+                  <Link href="/contact" data-testid="button-industry-demo">
                     Get your industry demo
-                  </Button>
-                </Link>
+                  </Link>
+                </Button>
               </div>
             </div>
           </div>
