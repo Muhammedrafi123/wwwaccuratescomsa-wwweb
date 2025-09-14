@@ -35,7 +35,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import { OdooHrmsBlogBanner } from "@/assets/svg/OdooHrmsBlogBanner";
+import odooHrmsBannerPath from "@assets/Complete Guide to Odoo HRMS in saudi arabia_1757878785474.png";
 
 export default function OdooHrmsBlogPost() {
   const { language } = useLanguage();
@@ -122,7 +122,12 @@ export default function OdooHrmsBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <OdooHrmsBlogBanner className="w-full h-auto object-contain" />
+            <img 
+              src={odooHrmsBannerPath} 
+              alt={language === 'ar' ? 'دليل شامل لأودو HRMS في السعودية' : 'Complete Guide to Odoo HRMS in Saudi Arabia'}
+              title=""
+              className="w-full h-auto object-contain"
+            />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
