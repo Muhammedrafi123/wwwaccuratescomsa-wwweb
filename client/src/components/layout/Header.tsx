@@ -108,6 +108,11 @@ export default function Header() {
                             {language === 'ar' ? 'المقاولات' : 'Contracting'}
                           </Link>
                         </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/industries/odoo-manufacturing-ksa`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'تصنيع أودو السعودية' : 'Odoo Manufacturing KSA'}
+                          </Link>
+                        </DropdownMenuItem>
                       </DropdownMenuContent>
                     </DropdownMenu>
                   );
@@ -288,41 +293,55 @@ export default function Header() {
                           </button>
                         </div>
                         {expandedMobileSection === 'industries' && (
-                          <div className="pl-4 space-y-3 border-l-2 border-gray-200">
+                          <div className={`pl-4 space-y-3 border-l-2 border-gray-200 ${language === 'ar' ? 'text-right' : ''}`}>
                             <Link
-                            href="/industries/manufacturing"
+                            href={`${language === 'ar' ? '/ar' : ''}/industries`}
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            Manufacturing
+                            {language === 'ar' ? 'جميع الصناعات' : 'All Industries'}
                           </Link>
                           <Link
-                            href="/industries/hrms"
+                            href={`${language === 'ar' ? '/ar' : ''}/industries/manufacturing`}
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            HRMS
+                            {language === 'ar' ? 'التصنيع' : 'Manufacturing'}
                           </Link>
                           <Link
-                            href="/industries/rental"
+                            href={`${language === 'ar' ? '/ar' : ''}/industries/hrms`}
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            Equipment Rental
+                            {language === 'ar' ? 'إدارة الموارد البشرية' : 'HRMS'}
                           </Link>
                           <Link
-                            href="/industries/general-trading"
+                            href={`${language === 'ar' ? '/ar' : ''}/industries/rental`}
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            General Trading
+                            {language === 'ar' ? 'تأجير المعدات' : 'Equipment Rental'}
                           </Link>
                           <Link
-                            href="/industries/contracting"
+                            href={`${language === 'ar' ? '/ar' : ''}/industries/general-trading`}
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >
-                            Contracting
+                            {language === 'ar' ? 'التجارة العامة' : 'General Trading'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/industries/contracting`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'المقاولات' : 'Contracting'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/industries/odoo-manufacturing-ksa`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'تصنيع أودو السعودية' : 'Odoo Manufacturing KSA'}
                           </Link>
                           </div>
                         )}
