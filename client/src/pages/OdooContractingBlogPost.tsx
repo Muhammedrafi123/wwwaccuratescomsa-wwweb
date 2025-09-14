@@ -46,7 +46,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import contractingBannerPath from "@assets/generated_images/Construction_contracting_management_banner_439e54b0.png";
+import contractingBannerPath from "@assets/Odoo Contracting_1757879800872.png";
 
 export default function OdooContractingBlogPost() {
   const { language } = useLanguage();
@@ -134,7 +134,8 @@ export default function OdooContractingBlogPost() {
           <div className="w-full h-auto">
             <img 
               src={contractingBannerPath} 
-              alt={language === 'ar' ? "دليل أودو المقاولات وإدارة المشاريع" : "Odoo Contracting & Project Management Guide"} 
+              alt={language === 'ar' ? 'دليل شامل لأودو المقاولات في السعودية' : 'Complete Guide to Odoo Contracting in Saudi Arabia'}
+              title=""
               className="w-full h-auto object-contain"
             />
           </div>

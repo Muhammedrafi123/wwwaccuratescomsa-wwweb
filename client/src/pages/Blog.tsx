@@ -44,7 +44,7 @@ import odooManufacturingThumbnailPath from "@assets/5_1757878563700.png";
 import odooHrmsThumbnailPath from "@assets/6_1757878716121.png";
 import rentalManagementThumbnailPath from "@assets/7_1757879039107.png";
 import generalTradingThumbnailPath from "@assets/8_1757879520964.png";
-import contractingThumbnailPath from "@assets/generated_images/Contracting_business_blog_thumbnail_0425472c.png";
+import contractingThumbnailPath from "@assets/9_1757879782316.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
