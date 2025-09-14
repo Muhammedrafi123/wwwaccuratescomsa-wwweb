@@ -24,52 +24,52 @@ export default function Solutions() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6">
           {/* ZATCA E-Invoicing Solution */}
-          <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+          <div className="bg-white rounded-xl shadow-lg overflow-hidden h-full flex flex-col">
             <div className="gradient-primary text-white p-6">
-              <h3 className="text-2xl font-black mb-3">
+              <h3 className="text-xl font-bold mb-2">
                 {language === 'en' 
                   ? "ZATCA E-Invoicing" 
                   : "الفوترة الإلكترونية"}
               </h3>
-              <p className="opacity-90 text-base">
+              <p className="opacity-90 text-sm">
                 {language === 'en'
                   ? "Phase II compliant Odoo implementation"
                   : "تنفيذ أودو متوافق مع المرحلة الثانية"
                 }
               </p>
             </div>
-            <div className="p-6">
-              <div className="mb-6">
-                <p className="text-base text-neutral-800">
+            <div className="p-6 flex-grow flex flex-col">
+              <div className="mb-4 flex-grow">
+                <p className="text-sm text-neutral-800 mb-4">
                   {language === 'en'
                     ? "Complete ZATCA compliance with certified Odoo modules for Saudi businesses."
                     : "امتثال كامل لهيئة الزكاة والضريبة مع وحدات أودو المعتمدة."
                   }
                 </p>
-              </div>
-              
-              <div className="space-y-3 mb-6">
-                <div className={`flex items-center text-base ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                  <span>{language === 'en' ? "QR Code Generation" : "إنشاء رمز الاستجابة"}</span>
-                </div>
-                <div className={`flex items-center text-base ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                  <span>{language === 'en' ? "XML Validation" : "تحقق XML"}</span>
-                </div>
-                <div className={`flex items-center text-base ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                  <span>{language === 'en' ? "Arabic/English Support" : "دعم العربية/الإنجليزية"}</span>
+                
+                <div className="space-y-2">
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "QR Code Generation" : "إنشاء رمز الاستجابة"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "XML Validation" : "تحقق XML"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Arabic/English Support" : "دعم العربية/الإنجليزية"}</span>
+                  </div>
                 </div>
               </div>
               
               <Link href={language === 'ar' ? "/ar/services/zatca-e-invoicing" : "/services/zatca-e-invoicing"} 
-                    className={`text-primary font-medium text-base flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                    className={`text-primary font-medium text-sm flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
                 {language === 'en' ? "Learn More" : "اعرف المزيد"}
                 <svg xmlns="http://www.w3.org/2000/svg" 
-                  className={`h-5 w-5 ${language === 'ar' ? 'mr-2 rotate-180' : 'ml-2'}`} 
+                  className={`h-4 w-4 ${language === 'ar' ? 'mr-2 rotate-180' : 'ml-2'}`} 
                   fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                 </svg>
@@ -78,50 +78,50 @@ export default function Solutions() {
           </div>
           
           {/* Aramco Ariba Integration */}
-          <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+          <div className="bg-white rounded-xl shadow-lg overflow-hidden h-full flex flex-col">
             <div className="bg-gradient-to-r from-secondary to-blue-500 text-white p-6">
-              <h3 className="text-2xl font-black mb-3">
+              <h3 className="text-xl font-bold mb-2">
                 {language === 'en' 
                   ? "Aramco Ariba Integration" 
                   : "تكامل أرامكو أريبا"}
               </h3>
-              <p className="opacity-90 text-base">
+              <p className="opacity-90 text-sm">
                 {language === 'en'
                   ? "Efficient vendor operations with Aramco"
                   : "عمليات فعالة للموردين مع أرامكو"
                 }
               </p>
             </div>
-            <div className="p-6">
-              <div className="mb-6">
-                <p className="text-base text-neutral-800">
+            <div className="p-6 flex-grow flex flex-col">
+              <div className="mb-4 flex-grow">
+                <p className="text-sm text-neutral-800 mb-4">
                   {language === 'en'
                     ? "Automated procurement processes with real-time Aramco integration."
                     : "عمليات شراء آلية مع تكامل أرامكو في الوقت الفعلي."
                   }
                 </p>
-              </div>
 
-              <div className="space-y-3 mb-6">
-                <div className={`flex items-center text-base ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                  <span>{language === 'en' ? "Auto PO Processing" : "معالجة الطلبات"}</span>
-                </div>
-                <div className={`flex items-center text-base ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                  <span>{language === 'en' ? "Real-time Updates" : "تحديثات فورية"}</span>
-                </div>
-                <div className={`flex items-center text-base ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-5 w-5 text-primary ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                  <span>{language === 'en' ? "Data Sync" : "مزامنة البيانات"}</span>
+                <div className="space-y-2">
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Auto PO Processing" : "معالجة الطلبات التلقائية"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Real-time Updates" : "تحديثات فورية"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Data Synchronization" : "مزامنة البيانات"}</span>
+                  </div>
                 </div>
               </div>
               
               <Link href={language === 'ar' ? "/ar/services/aramco-ariba-integration" : "/services/aramco-ariba-integration"} 
-                    className={`text-secondary font-medium text-base flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
+                    className={`text-secondary font-medium text-sm flex items-center hover:underline ${language === 'ar' ? 'flex-row-reverse justify-end' : ''}`}>
                 {language === 'en' ? "Learn More" : "اعرف المزيد"}
                 <svg xmlns="http://www.w3.org/2000/svg" 
-                  className={`h-5 w-5 ${language === 'ar' ? 'mr-2 rotate-180' : 'ml-2'}`} 
+                  className={`h-4 w-4 ${language === 'ar' ? 'mr-2 rotate-180' : 'ml-2'}`} 
                   fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                 </svg>
@@ -129,143 +129,156 @@ export default function Solutions() {
             </div>
           </div>
           
-          {/* New Solutions */}
-          {/* Light and Heavy Equipment Rental */}
-          <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+          {/* Equipment Rental Management */}
+          <div className="bg-white rounded-xl shadow-lg overflow-hidden h-full flex flex-col">
             <div className="bg-gradient-to-r from-orange-500 to-red-500 text-white p-6">
-              <div className="flex items-center mb-3">
-                <OrderTrackerIcon className="h-8 w-8 mr-3" />
-                <h3 className="text-xl font-black">
-                  {language === 'en' 
-                    ? "Light and Heavy Equipment Rental" 
-                    : "تأجير المعدات الخفيفة والثقيلة"}
-                </h3>
+              <div className="flex items-start mb-2">
+                <OrderTrackerIcon className={`h-6 w-6 flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'} mt-0.5`} />
+                <div>
+                  <h3 className="text-lg font-bold">
+                    {language === 'en' 
+                      ? "Equipment Rental Management" 
+                      : "إدارة تأجير المعدات"}
+                  </h3>
+                </div>
               </div>
               <p className="opacity-90 text-sm">
                 {language === 'en'
-                  ? "Complete equipment rental management"
-                  : "إدارة شاملة لتأجير المعدات"
+                  ? "Complete rental operations management"
+                  : "إدارة شاملة لعمليات التأجير"
                 }
               </p>
             </div>
-            <div className="p-6">
-              <p className="text-base text-neutral-800 mb-4">
-                {language === 'en'
-                  ? "Streamlined equipment rental operations with inventory tracking, maintenance scheduling, and billing automation."
-                  : "عمليات تأجير معدات مبسطة مع تتبع المخزون وجدولة الصيانة وأتمتة الفوترة."
-                }
-              </p>
-              <div className="space-y-2">
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Equipment Tracking" : "تتبع المعدات"}</span>
-                </div>
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Maintenance Management" : "إدارة الصيانة"}</span>
-                </div>
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Billing Automation" : "أتمتة الفوترة"}</span>
+            <div className="p-6 flex-grow flex flex-col">
+              <div className="mb-4 flex-grow">
+                <p className="text-sm text-neutral-800 mb-4">
+                  {language === 'en'
+                    ? "Streamlined equipment rental operations with inventory tracking, maintenance scheduling, and automated billing."
+                    : "عمليات تأجير معدات مبسطة مع تتبع المخزون وجدولة الصيانة والفوترة الآلية."
+                  }
+                </p>
+                <div className="space-y-2">
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Equipment Tracking" : "تتبع المعدات"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Maintenance Scheduling" : "جدولة الصيانة"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Automated Billing" : "الفوترة الآلية"}</span>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Construction / Contracting */}
-          <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+          {/* Construction & Contracting */}
+          <div className="bg-white rounded-xl shadow-lg overflow-hidden h-full flex flex-col">
             <div className="bg-gradient-to-r from-yellow-500 to-orange-500 text-white p-6">
-              <div className="flex items-center mb-3">
-                <QualityControlIcon className="h-8 w-8 mr-3" />
-                <h3 className="text-xl font-black">
-                  {language === 'en' 
-                    ? "Construction / Contracting" 
-                    : "البناء / المقاولات"}
-                </h3>
+              <div className="flex items-start mb-2">
+                <QualityControlIcon className={`h-6 w-6 flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'} mt-0.5`} />
+                <div>
+                  <h3 className="text-lg font-bold">
+                    {language === 'en' 
+                      ? "Construction & Contracting" 
+                      : "البناء والمقاولات"}
+                  </h3>
+                </div>
               </div>
               <p className="opacity-90 text-sm">
                 {language === 'en'
-                  ? "End-to-end project management"
-                  : "إدارة شاملة للمشاريع"
+                  ? "Complete project lifecycle management"
+                  : "إدارة دورة حياة المشروع الكاملة"
                 }
               </p>
             </div>
-            <div className="p-6">
-              <p className="text-base text-neutral-800 mb-4">
-                {language === 'en'
-                  ? "Complete construction project management from planning to completion with resource allocation and progress tracking."
-                  : "إدارة شاملة لمشاريع البناء من التخطيط إلى الإنجاز مع تخصيص الموارد وتتبع التقدم."
-                }
-              </p>
-              <div className="space-y-2">
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Project Planning" : "تخطيط المشاريع"}</span>
-                </div>
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Resource Management" : "إدارة الموارد"}</span>
-                </div>
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Progress Tracking" : "تتبع التقدم"}</span>
+            <div className="p-6 flex-grow flex flex-col">
+              <div className="mb-4 flex-grow">
+                <p className="text-sm text-neutral-800 mb-4">
+                  {language === 'en'
+                    ? "Comprehensive construction project management from planning to completion with resource allocation and progress tracking."
+                    : "إدارة شاملة لمشاريع البناء من التخطيط إلى الإنجاز مع تخصيص الموارد وتتبع التقدم."
+                  }
+                </p>
+                <div className="space-y-2">
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Project Planning" : "تخطيط المشاريع"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Resource Management" : "إدارة الموارد"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Progress Tracking" : "تتبع التقدم"}</span>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* API Shop Floor Management */}
-          <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+          {/* Shop Floor Management */}
+          <div className="bg-white rounded-xl shadow-lg overflow-hidden h-full flex flex-col">
             <div className="bg-gradient-to-r from-green-500 to-teal-500 text-white p-6">
-              <div className="flex items-center mb-3">
-                <MRPIcon className="h-8 w-8 mr-3" />
-                <h3 className="text-xl font-black">
-                  {language === 'en' 
-                    ? "API Shop Floor Management" 
-                    : "إدارة ورشة العمل API"}
-                </h3>
+              <div className="flex items-start mb-2">
+                <MRPIcon className={`h-6 w-6 flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'} mt-0.5`} />
+                <div>
+                  <h3 className="text-lg font-bold">
+                    {language === 'en' 
+                      ? "Shop Floor Management" 
+                      : "إدارة ورشة العمل"}
+                  </h3>
+                </div>
               </div>
               <p className="opacity-90 text-sm">
                 {language === 'en'
-                  ? "Real-time production monitoring"
-                  : "مراقبة الإنتاج في الوقت الفعلي"
+                  ? "Real-time production monitoring & control"
+                  : "مراقبة وتحكم الإنتاج في الوقت الفعلي"
                 }
               </p>
             </div>
-            <div className="p-6">
-              <p className="text-base text-neutral-800 mb-4">
-                {language === 'en'
-                  ? "Advanced shop floor management with real-time production monitoring, quality control, and performance analytics."
-                  : "إدارة متقدمة لورشة العمل مع مراقبة الإنتاج في الوقت الفعلي ومراقبة الجودة وتحليل الأداء."
-                }
-              </p>
-              <div className="space-y-2">
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Production Monitoring" : "مراقبة الإنتاج"}</span>
-                </div>
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Quality Control" : "مراقبة الجودة"}</span>
-                </div>
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Performance Analytics" : "تحليل الأداء"}</span>
+            <div className="p-6 flex-grow flex flex-col">
+              <div className="mb-4 flex-grow">
+                <p className="text-sm text-neutral-800 mb-4">
+                  {language === 'en'
+                    ? "Advanced shop floor management with real-time production monitoring, quality control, and performance analytics."
+                    : "إدارة متقدمة لورشة العمل مع مراقبة الإنتاج في الوقت الفعلي ومراقبة الجودة وتحليل الأداء."
+                  }
+                </p>
+                <div className="space-y-2">
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Production Monitoring" : "مراقبة الإنتاج"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Quality Control" : "مراقبة الجودة"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Performance Analytics" : "تحليل الأداء"}</span>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Fabrication */}
-          <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+          {/* Fabrication Management */}
+          <div className="bg-white rounded-xl shadow-lg overflow-hidden h-full flex flex-col">
             <div className="bg-gradient-to-r from-indigo-500 to-purple-500 text-white p-6">
-              <div className="flex items-center mb-3">
-                <ManufactureIcon className="h-8 w-8 mr-3" />
-                <h3 className="text-xl font-black">
-                  {language === 'en' 
-                    ? "Fabrication" 
-                    : "التصنيع"}
-                </h3>
+              <div className="flex items-start mb-2">
+                <ManufactureIcon className={`h-6 w-6 flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'} mt-0.5`} />
+                <div>
+                  <h3 className="text-lg font-bold">
+                    {language === 'en' 
+                      ? "Fabrication Management" 
+                      : "إدارة التصنيع"}
+                  </h3>
+                </div>
               </div>
               <p className="opacity-90 text-sm">
                 {language === 'en'
@@ -274,25 +287,27 @@ export default function Solutions() {
                 }
               </p>
             </div>
-            <div className="p-6">
-              <p className="text-base text-neutral-800 mb-4">
-                {language === 'en'
-                  ? "Comprehensive fabrication management covering job scheduling, material planning, and custom manufacturing workflows."
-                  : "إدارة شاملة للتصنيع تشمل جدولة العمل وتخطيط المواد وسير عمل التصنيع المخصص."
-                }
-              </p>
-              <div className="space-y-2">
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Job Scheduling" : "جدولة العمل"}</span>
-                </div>
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Material Planning" : "تخطيط المواد"}</span>
-                </div>
-                <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
-                  <span>{language === 'en' ? "Custom Workflows" : "سير العمل المخصص"}</span>
+            <div className="p-6 flex-grow flex flex-col">
+              <div className="mb-4 flex-grow">
+                <p className="text-sm text-neutral-800 mb-4">
+                  {language === 'en'
+                    ? "Comprehensive fabrication management covering job scheduling, material planning, and custom manufacturing workflows."
+                    : "إدارة شاملة للتصنيع تشمل جدولة العمل وتخطيط المواد وسير عمل التصنيع المخصص."
+                  }
+                </p>
+                <div className="space-y-2">
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Job Scheduling" : "جدولة العمل"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Material Planning" : "تخطيط المواد"}</span>
+                  </div>
+                  <div className={`flex items-center text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <CheckIcon className={`h-4 w-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'} flex-shrink-0`} />
+                    <span>{language === 'en' ? "Custom Workflows" : "سير العمل المخصص"}</span>
+                  </div>
                 </div>
               </div>
             </div>
