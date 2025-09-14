@@ -40,7 +40,7 @@ import projectGuideThumbnailPath from "@assets/Odoo Project Example  A Step-by-S
 import erpnextComparisonImagePath from "@assets/Odoo vs ERPNext Which ERP Solution is Right for Your Business blog_1750936315423.png";
 import erpImplementationThumbnailPath from "@assets/ERP Implementation Approaches Choosing the Best Strategy for Your Business blog_1750937205311.png";
 import odooImplementationServicesThumbnailPath from "@assets/Odoo ERP Implementation Services in Saudi Arabia Streamlining Your Business Thumb_1751452932665.png";
-import { OdooManufacturingBlogThumbnail } from "@/assets/svg/OdooManufacturingBlogThumbnail";
+import odooManufacturingThumbnailPath from "@assets/5_1757878563700.png";
 import odooHrmsThumbnailPath from "@assets/generated_images/Odoo_HRMS_blog_thumbnail_78e96d62.png";
 import rentalManagementThumbnailPath from "@assets/generated_images/Rental_equipment_blog_thumbnail_3f7a558d.png";
 import generalTradingThumbnailPath from "@assets/generated_images/Trading_business_blog_thumbnail_3487b343.png";
@@ -110,7 +110,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "15 دقيقة قراءة",
     category: "Manufacturing",
     categoryAr: "التصنيع",
-    thumbnail: <OdooManufacturingBlogThumbnail className="w-full h-full object-cover" />
+    thumbnail: <img src={odooManufacturingThumbnailPath} alt="Complete Guide to Odoo Manufacturing" className="w-full h-full object-cover" />
   },
   {
     id: "odoo-project-example-guide",
