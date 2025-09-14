@@ -26,12 +26,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://accurates.com.sa/solutions</loc>
-    <lastmod>2025-09-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://accurates.com.sa/clients</loc>
     <lastmod>2025-09-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -62,21 +56,14 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Solution Pages -->
   <url>
-    <loc>https://accurates.com.sa/solutions/manufacturing</loc>
+    <loc>https://accurates.com.sa/services/aramco-ariba-integration</loc>
     <lastmod>2025-09-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://accurates.com.sa/solutions/aramco-ariba-integration</loc>
-    <lastmod>2025-09-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://accurates.com.sa/solutions/zatca-e-invoicing</loc>
+    <loc>https://accurates.com.sa/services/zatca-e-invoicing</loc>
     <lastmod>2025-09-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -345,48 +332,6 @@
   </url>
   <url>
     <loc>https://accurates.com.sa/ar/services/zatca-e-invoicing</loc>
-    <lastmod>2025-09-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://accurates.com.sa/ar/solutions</loc>
-    <lastmod>2025-09-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://accurates.com.sa/ar/solutions/manufacturing</loc>
-    <lastmod>2025-09-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://accurates.com.sa/ar/solutions/finance-management</loc>
-    <lastmod>2025-09-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://accurates.com.sa/ar/solutions/hrms</loc>
-    <lastmod>2025-09-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://accurates.com.sa/ar/solutions/fleet-management</loc>
-    <lastmod>2025-09-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://accurates.com.sa/ar/solutions/plm</loc>
-    <lastmod>2025-09-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://accurates.com.sa/ar/solutions/equipment-rental</loc>
     <lastmod>2025-09-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

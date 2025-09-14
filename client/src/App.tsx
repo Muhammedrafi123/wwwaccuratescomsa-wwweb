@@ -25,8 +25,6 @@ import NotFound from "@/pages/not-found";
 // Lazy load most pages to improve initial loading
 const About = lazy(() => import("@/pages/About"));
 const Services = lazy(() => import("@/pages/Services"));
-const Solutions = lazy(() => import("@/pages/Solutions"));
-const Manufacturing = lazy(() => import("@/pages/Manufacturing"));
 const Contact = lazy(() => import("@/pages/Contact"));
 const Blog = lazy(() => import("@/pages/Blog"));
 const BlogPost = lazy(() => import("@/pages/BlogPost"));
@@ -89,11 +87,6 @@ const Implementations = lazy(() => import("@/pages/Implementations"));
 // Service pages - lazy loaded
 const AramcoAribaIntegration = lazy(() => import("@/pages/AramcoAribaIntegration"));
 const ZatcaInvoicing = lazy(() => import("@/pages/ZatcaInvoicing"));
-const FinanceManagement = lazy(() => import("@/pages/FinanceManagement"));
-const HrmsManagement = lazy(() => import("@/pages/HrmsManagement"));
-const FleetManagement = lazy(() => import("@/pages/FleetManagement"));
-const PlmManagement = lazy(() => import("@/pages/PlmManagement"));
-const EquipmentRental = lazy(() => import("@/pages/EquipmentRental"));
 const Clients = lazy(() => import("@/pages/Clients"));
 const Locations = lazy(() => import("@/pages/Locations"));
 
@@ -162,13 +155,6 @@ function Router() {
           <Route path="/services/odoo-integration" component={OdooIntegration} />
           <Route path="/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/services/zatca-e-invoicing" component={ZatcaInvoicing} />
-          <Route path="/solutions" component={Solutions} />
-          <Route path="/solutions/manufacturing" component={Manufacturing} />
-          <Route path="/solutions/finance-management" component={FinanceManagement} />
-          <Route path="/solutions/hrms" component={HrmsManagement} />
-          <Route path="/solutions/fleet-management" component={FleetManagement} />
-          <Route path="/solutions/plm" component={PlmManagement} />
-          <Route path="/solutions/equipment-rental" component={EquipmentRental} />
           
           {/* Industries Routes */}
           <Route path="/industries" component={Industries} />
@@ -247,13 +233,6 @@ function Router() {
           <Route path="/ar/services/odoo-integration" component={OdooIntegration} />
           <Route path="/ar/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/ar/services/zatca-e-invoicing" component={ZatcaInvoicing} />
-          <Route path="/ar/solutions" component={Solutions} />
-          <Route path="/ar/solutions/manufacturing" component={Manufacturing} />
-          <Route path="/ar/solutions/finance-management" component={FinanceManagement} />
-          <Route path="/ar/solutions/hrms" component={HrmsManagement} />
-          <Route path="/ar/solutions/fleet-management" component={FleetManagement} />
-          <Route path="/ar/solutions/plm" component={PlmManagement} />
-          <Route path="/ar/solutions/equipment-rental" component={EquipmentRental} />
           
           {/* Arabic Industries Routes */}
           <Route path="/ar/industries" component={Industries} />

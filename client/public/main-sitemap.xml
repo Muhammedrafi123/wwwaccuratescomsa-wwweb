@@ -39,14 +39,6 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/services?lang=ar"/>
   </url>
   
-  <url>
-    <loc>https://accurates.com.sa/solutions</loc>
-    <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/solutions"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/solutions?lang=ar"/>
-  </url>
   
   <url>
     <loc>https://accurates.com.sa/clients</loc>
@@ -93,31 +85,22 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/implementations?lang=ar"/>
   </url>
 
-  <!-- Solution Pages -->
+  
   <url>
-    <loc>https://accurates.com.sa/solutions/manufacturing</loc>
+    <loc>https://accurates.com.sa/services/aramco-ariba-integration</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/solutions/manufacturing"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/solutions/manufacturing?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/services/aramco-ariba-integration"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/services/aramco-ariba-integration?lang=ar"/>
   </url>
   
   <url>
-    <loc>https://accurates.com.sa/solutions/aramco-ariba-integration</loc>
-    <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/solutions/aramco-ariba-integration"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/solutions/aramco-ariba-integration?lang=ar"/>
-  </url>
-  
-  <url>
-    <loc>https://accurates.com.sa/solutions/zatca-e-invoicing</loc>
+    <loc>https://accurates.com.sa/services/zatca-e-invoicing</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/solutions/zatca-e-invoicing"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/solutions/zatca-e-invoicing?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/services/zatca-e-invoicing"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/services/zatca-e-invoicing?lang=ar"/>
   </url>
 </urlset>

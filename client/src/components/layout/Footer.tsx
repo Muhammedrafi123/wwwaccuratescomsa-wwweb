@@ -72,9 +72,6 @@ export default function Footer() {
               <li><Link href="/services" className="text-neutral-300 hover:text-white transition">
                 {language === 'en' ? 'Services' : 'خدماتنا'}
               </Link></li>
-              <li><Link href="/solutions" className="text-neutral-300 hover:text-white transition">
-                {language === 'en' ? 'Solutions' : 'الحلول'}
-              </Link></li>
               <li><Link href="/blog" className="text-neutral-300 hover:text-white transition">
                 {language === 'en' ? 'Blog' : 'المدونة'}
               </Link></li>

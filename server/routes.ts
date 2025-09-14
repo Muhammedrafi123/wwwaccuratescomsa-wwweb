@@ -73,26 +73,6 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       description: "Get transparent Odoo implementation pricing with our interactive calculator. Core modules from SAR 7,000 with progressive discounts. Professional ERP solutions tailored for your business.",
       keywords: "Odoo implementation pricing, ERP costs Saudi Arabia, Odoo pricing calculator, implementation costs, Odoo modules pricing"
     },
-    "/solutions": {
-      title: "Odoo ERP Solutions | Industry-Specific Business Solutions",
-      description: "Discover comprehensive Odoo ERP solutions tailored for various industries including manufacturing, finance, healthcare, and retail.",
-      keywords: "Odoo solutions, ERP solutions, industry solutions, business solutions"
-    },
-    "/solutions/manufacturing": {
-      title: "Odoo Manufacturing Solutions | Production Management ERP",
-      description: "Comprehensive Odoo manufacturing solutions for production planning, inventory management, quality control, and supply chain optimization.",
-      keywords: "Odoo manufacturing, production management, inventory control, supply chain"
-    },
-    "/solutions/finance-management": {
-      title: "Odoo Finance Management | Accounting & Financial ERP Solutions",
-      description: "Complete financial management solutions with Odoo ERP including accounting, invoicing, budgeting, and financial reporting.",
-      keywords: "Odoo accounting, financial management, invoicing, budgeting, financial reporting"
-    },
-    "/solutions/hrms": {
-      title: "Odoo HRMS | Human Resource Management Solutions",
-      description: "Comprehensive HR management solutions with Odoo including employee management, payroll, attendance, and performance tracking.",
-      keywords: "Odoo HRMS, human resources, payroll management, employee management, attendance tracking"
-    },
     "/resources": {
       title: "Odoo Resources | Training Videos, Blog Articles & Demos",
       description: "Comprehensive Odoo resources including professional training videos, expert blog articles, live demos, and implementation samples from official Partner.",
@@ -132,21 +112,6 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "Aramco Ariba Integration | SAP Ariba Odoo Integration Services",
       description: "Professional Aramco Ariba integration with Odoo ERP. Streamline procurement processes and vendor management for Saudi Aramco suppliers.",
       keywords: "Aramco Ariba integration, SAP Ariba Odoo, procurement integration, vendor management"
-    },
-    "/solutions/fleet-management": {
-      title: "Odoo Fleet Management | Vehicle & Equipment Management Solutions",
-      description: "Comprehensive fleet management solutions with Odoo including vehicle tracking, maintenance scheduling, fuel management, and driver management.",
-      keywords: "Odoo fleet management, vehicle management, equipment tracking, maintenance scheduling"
-    },
-    "/solutions/plm-management": {
-      title: "Odoo PLM | Product Lifecycle Management Solutions",
-      description: "Complete Product Lifecycle Management solutions with Odoo PLM including product design, development tracking, and change management.",
-      keywords: "Odoo PLM, product lifecycle management, product design, development tracking"
-    },
-    "/solutions/equipment-rental": {
-      title: "Odoo Equipment Rental | Rental Business Management Solutions",
-      description: "Specialized equipment rental management solutions with Odoo including inventory tracking, rental scheduling, and maintenance management.",
-      keywords: "Odoo equipment rental, rental management, inventory tracking, rental scheduling"
     },
     "/blog/comprehensive-breakdown-of-odoo-erp-implementation-costs": {
       title: "Comprehensive Breakdown of Odoo ERP Implementation Costs",

@@ -232,10 +232,6 @@ export default function OdooImplementationAlAhsa() {
             <Breadcrumbs 
               items={[
                 { 
-                  name: <TranslatedText en="Solutions" ar="الحلول" />, 
-                  href: "/solutions" 
-                },
-                { 
                   name: <TranslatedText en="Odoo Implementation" ar="تطبيق أودو" />, 
                   href: "/implementations" 
                 },

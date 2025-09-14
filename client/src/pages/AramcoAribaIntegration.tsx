@@ -302,7 +302,7 @@ export default function AramcoAribaIntegration() {
                 </Link>
               </Button>
               <Button variant="outline" asChild className="rounded-full bg-transparent border-white text-white hover:bg-white/10" size="lg">
-                <Link href={language === 'ar' ? '/ar/services' : '/solutions'}>
+                <Link href={language === 'ar' ? '/ar/services' : '/services'}>
                   {language === 'ar' ? 'استكشف الحلول الأخرى' : 'Explore Other Solutions'}
                 </Link>
               </Button>

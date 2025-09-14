@@ -23,7 +23,7 @@ export default function CallToAction() {
           <Link href="/contact" className="inline-block px-8 py-3 bg-white text-primary hover:bg-gray-100 rounded-full font-medium text-lg shadow-lg transition duration-300">
             {language === 'en' ? "Schedule a Free Consultation" : "جدولة استشارة مجانية"}
           </Link>
-          <Link href="/solutions" className="inline-block px-8 py-3 border-2 border-white text-white hover:bg-white/10 rounded-full font-medium text-lg transition duration-300">
+          <Link href="/services" className="inline-block px-8 py-3 border-2 border-white text-white hover:bg-white/10 rounded-full font-medium text-lg transition duration-300">
             {language === 'en' ? "Learn About Odoo Solutions" : "تعرف على حلول أودو"}
           </Link>
         </div>

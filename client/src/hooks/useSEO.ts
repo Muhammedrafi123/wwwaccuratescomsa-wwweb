@@ -64,30 +64,6 @@ const seoData: { [key: string]: SEOData } = {
     keywords: "ZATCA e-invoicing, electronic invoicing Saudi Arabia, Odoo ZATCA, tax compliance",
     canonical: "https://accurates.com.sa/services/zatca-e-invoicing"
   },
-  "/solutions": {
-    title: "Odoo ERP Solutions | Industry-Specific Business Solutions",
-    description: "Discover comprehensive Odoo ERP solutions tailored for various industries including manufacturing, finance, healthcare, and retail.",
-    keywords: "Odoo solutions, ERP solutions, industry solutions, business solutions",
-    canonical: "https://accurates.com.sa/solutions"
-  },
-  "/solutions/manufacturing": {
-    title: "Odoo Manufacturing Solutions | Production Management ERP",
-    description: "Comprehensive Odoo manufacturing solutions for production planning, inventory management, quality control, and supply chain optimization.",
-    keywords: "Odoo manufacturing, production management, inventory control, supply chain",
-    canonical: "https://accurates.com.sa/solutions/manufacturing"
-  },
-  "/solutions/finance-management": {
-    title: "Odoo Finance Management | Accounting & Financial ERP Solutions",
-    description: "Complete financial management solutions with Odoo ERP including accounting, invoicing, budgeting, and financial reporting.",
-    keywords: "Odoo accounting, financial management, invoicing, budgeting, financial reporting",
-    canonical: "https://accurates.com.sa/solutions/finance-management"
-  },
-  "/solutions/hrms": {
-    title: "Odoo HRMS | Human Resource Management Solutions",
-    description: "Comprehensive HR management solutions with Odoo including employee management, payroll, attendance, and performance tracking.",
-    keywords: "Odoo HRMS, human resources, payroll management, employee management, attendance tracking",
-    canonical: "https://accurates.com.sa/solutions/hrms"
-  },
   "/resources/training-videos": {
     title: "Odoo Training Videos | Comprehensive Learning Resources",
     description: "Access comprehensive Odoo training videos and documentation covering all modules. Learn Odoo from basic to advanced levels.",

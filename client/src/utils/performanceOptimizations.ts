@@ -97,7 +97,7 @@ export function optimizeScrolling(): void {
 export function prefetchCriticalPages(): void {
   if ('requestIdleCallback' in window) {
     (window as any).requestIdleCallback(() => {
-      const criticalRoutes = ['/about', '/services', '/contact', '/solutions'];
+      const criticalRoutes = ['/about', '/services', '/contact'];
       
       criticalRoutes.forEach(route => {
         const link = document.createElement('link');

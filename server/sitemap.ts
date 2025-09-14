@@ -23,13 +23,13 @@ export async function generateSitemap(): Promise<string> {
       if (page.slug === '/' || page.slug === '/ar') {
         priority = '1.0';
         changefreq = 'weekly';
-      } else if (page.slug.includes('/about') || page.slug.includes('/services') || page.slug.includes('/solutions')) {
+      } else if (page.slug.includes('/about') || page.slug.includes('/services')) {
         priority = '0.9';
-        changefreq = page.slug.includes('/services') || page.slug.includes('/solutions') ? 'weekly' : 'monthly';
+        changefreq = page.slug.includes('/services') ? 'weekly' : 'monthly';
       } else if (page.slug.includes('/training') || page.slug.includes('/contact') || page.slug.includes('/clients') || page.slug.includes('/locations') || page.slug.includes('/implementations') || (page.slug.includes('/blog') && !page.slug.includes('/blog/'))) {
         priority = '0.8';
         changefreq = page.slug.includes('/training') || page.slug.includes('/blog') || page.slug.includes('/implementations') ? 'weekly' : 'monthly';
-      } else if (page.slug.includes('/services/') || page.slug.includes('/solutions/')) {
+      } else if (page.slug.includes('/services/')) {
         priority = '0.8';
         changefreq = 'monthly';
       } else if (page.slug.includes('/odoo-') && !page.slug.includes('/blog/')) {

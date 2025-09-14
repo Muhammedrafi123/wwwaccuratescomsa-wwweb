@@ -13,7 +13,6 @@ Disallow: /attached_assets/
 Allow: /
 Allow: /about
 Allow: /services
-Allow: /solutions
 Allow: /blog
 Allow: /contact
 Allow: /resources
