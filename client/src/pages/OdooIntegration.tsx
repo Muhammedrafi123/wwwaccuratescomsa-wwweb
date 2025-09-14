@@ -31,7 +31,10 @@ export default function OdooIntegration() {
           ? ["تكامل أودو", "تكامل الطرف الثالث", "تكامل واجهة برمجة التطبيقات", "اتصال تخطيط موارد المؤسسات", "أودو السعودية"]
           : ["Odoo Integration", "Third-Party Integration", "API Integration", "ERP Connection", "Odoo Saudi Arabia"]
         }
-        alternateLanguages={hreflangLinks}
+        alternateLanguages={hreflangLinks?.map(link => ({
+          hrefLang: link.lang,
+          href: link.url
+        }))}
       />
       
       {/* Hero Section */}
@@ -335,6 +338,244 @@ export default function OdooIntegration() {
                       <CheckIcon className={`h-3 w-3 text-orange-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
                       <span className="text-gray-700">
                         {language === 'ar' ? "إدارة الأساطيل" : "Fleet management"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            {/* Babelway EDI Integration */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-blue-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-blue-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" strokeWidth="2"/>
+                      <polyline points="14,2 14,8 20,8" stroke="currentColor" strokeWidth="2"/>
+                      <line x1="16" y1="13" x2="8" y2="13" stroke="currentColor" strokeWidth="2"/>
+                      <line x1="16" y1="17" x2="8" y2="17" stroke="currentColor" strokeWidth="2"/>
+                      <polyline points="10,9 9,9 8,9" stroke="currentColor" strokeWidth="2"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "تكامل بابلواي EDI" : "Babelway EDI Integration"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "تكامل شامل مع نظام بابلواي لتبادل البيانات الإلكترونية للطلبات والشحن والفوترة."
+                      : "Complete Babelway EDI integration for electronic data interchange on orders, shipping, and invoicing."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-blue-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "تبادل البيانات الآلي" : "Automated data exchange"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-blue-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "معايير EDI متوافقة" : "EDI standards compliant"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* GLS Integration */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-red-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-red-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M16 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8z" stroke="currentColor" strokeWidth="2"/>
+                      <polyline points="16,3 16,8 21,8" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M12 18V12l-4-2 4-2v6z" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M16 14l-4 2" stroke="currentColor" strokeWidth="2"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "تكامل GLS" : "GLS Integration"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "تكامل مباشر مع خدمات الشحن GLS لتتبع الطرود وإدارة التوصيل الآلي."
+                      : "Direct integration with GLS shipping services for parcel tracking and automated delivery management."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-red-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "تتبع الطرود الفوري" : "Real-time parcel tracking"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-red-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "إدارة التوصيل الآلي" : "Automated delivery management"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* Dynamic ZPL Label Generation */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-green-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-green-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="3" y="3" width="18" height="18" rx="2" ry="2" stroke="currentColor" strokeWidth="2"/>
+                      <rect x="7" y="7" width="3" height="3" fill="currentColor"/>
+                      <rect x="14" y="7" width="3" height="3" fill="currentColor"/>
+                      <rect x="7" y="14" width="10" height="3" fill="currentColor"/>
+                      <rect x="7" y="11" width="6" height="1" fill="currentColor"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "إنشاء ملصقات ZPL الديناميكية" : "Dynamic ZPL Label Generation"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "إنشاء تلقائي لملصقات الشحن بتقنية ZPL مع بيانات ديناميكية من أودو."
+                      : "Automatic generation of ZPL shipping labels with dynamic data from Odoo systems."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-green-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "ملصقات ديناميكية" : "Dynamic label creation"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-green-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "دعم طابعات ZPL" : "ZPL printer support"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* PrintNode Integration */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-purple-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-purple-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <polyline points="6,9 6,2 18,2 18,9" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" stroke="currentColor" strokeWidth="2"/>
+                      <rect x="6" y="14" width="12" height="8" stroke="currentColor" strokeWidth="2"/>
+                      <line x1="8" y1="18" x2="16" y2="18" stroke="currentColor" strokeWidth="2"/>
+                      <circle cx="17" cy="11" r="1" fill="currentColor"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "تكامل PrintNode" : "PrintNode Integration"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "طباعة سحابية لتقارير ووثائق أودو عبر منصة PrintNode للطباعة عن بُعد."
+                      : "Cloud printing for Odoo reports and documents through PrintNode platform for remote printing."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-purple-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "طباعة سحابية" : "Cloud printing"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-purple-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "طباعة عن بُعد" : "Remote printing"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* Google Drive Integration */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-yellow-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-yellow-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" stroke="currentColor" strokeWidth="2"/>
+                      <circle cx="12" cy="12" r="3" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M12 1v6m0 6v6m11-7h-6m-6 0H1" stroke="currentColor" strokeWidth="1"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "تكامل Google Drive" : "Google Drive Integration"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "مزامنة ملفات ووثائق أودو مع Google Drive للنسخ الاحتياطي والوصول السحابي."
+                      : "Synchronize Odoo files and documents with Google Drive for backup and cloud access."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-yellow-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "نسخ احتياطي آلي" : "Automatic backup"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-yellow-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "مشاركة الملفات السحابية" : "Cloud file sharing"}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* Dachser Integration */}
+            <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 relative">
+              <div className="p-6">
+                <div className={`flex flex-col items-center text-center ${language === 'ar' ? 'rtl' : ''}`}>
+                  <div className="bg-indigo-100 p-3 rounded-full mb-3">
+                    <svg className="w-8 h-8 text-indigo-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M1 3h15v13H1z" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M16 8h4l3 5v4h-2" stroke="currentColor" strokeWidth="2"/>
+                      <circle cx="5.5" cy="18.5" r="2.5" stroke="currentColor" strokeWidth="2"/>
+                      <circle cx="18.5" cy="18.5" r="2.5" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M5 16V8" stroke="currentColor" strokeWidth="2"/>
+                      <path d="M11 16V8" stroke="currentColor" strokeWidth="2"/>
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-black mb-2 text-gray-900">
+                    {language === 'ar' ? "تكامل Dachser" : "Dachser Integration"}
+                  </h3>
+                  <p className="text-gray-700 text-sm mb-4">
+                    {language === 'ar'
+                      ? "تكامل مع خدمات الشحن واللوجستيات Dachser لإدارة النقل والتوصيل الدولي."
+                      : "Integration with Dachser shipping and logistics services for international transport and delivery management."
+                    }
+                  </p>
+                  <ul className={`mt-3 space-y-1 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-indigo-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "شحن دولي" : "International shipping"}
+                      </span>
+                    </li>
+                    <li className={`flex items-start text-xs ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckIcon className={`h-3 w-3 text-indigo-600 mt-0.5 ${language === 'ar' ? 'ml-2' : 'mr-2'} shrink-0`} />
+                      <span className="text-gray-700">
+                        {language === 'ar' ? "إدارة اللوجستيات" : "Logistics management"}
                       </span>
                     </li>
                   </ul>
