@@ -35,7 +35,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import { OdooManufacturingBlogBanner } from "@/assets/svg/OdooManufacturingBlogBanner";
+import odooManufacturingBannerPath from "@assets/5_1757873820649.png";
 
 export default function OdooManufacturingBlogPost() {
   const { language } = useLanguage();
@@ -122,7 +122,12 @@ export default function OdooManufacturingBlogPost() {
         {/* Banner */}
         <section className="relative">
           <div className="w-full h-auto">
-            <OdooManufacturingBlogBanner className="w-full h-auto object-contain" />
+            <img 
+              src={odooManufacturingBannerPath} 
+              alt={language === 'ar' ? 'دليل شامل لأودو التصنيع في السعودية' : 'Complete Guide to Odoo Manufacturing in Saudi Arabia'}
+              title=""
+              className="w-full h-auto object-contain"
+            />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
