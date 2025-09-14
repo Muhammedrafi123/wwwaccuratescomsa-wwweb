@@ -130,7 +130,7 @@ export default function OdooManufacturingBlogPost() {
         {/* Hero Section */}
         {/* Banner */}
         <section className="relative">
-          <div className="mx-auto max-w-6xl">
+          <div className="w-full">
             <div className="relative w-full aspect-[16/9] md:aspect-[21/9] overflow-hidden">
               <img 
                 src={odooManufacturingBannerPath} 
