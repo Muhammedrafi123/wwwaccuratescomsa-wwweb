@@ -42,7 +42,7 @@ import erpImplementationThumbnailPath from "@assets/ERP Implementation Approache
 import odooImplementationServicesThumbnailPath from "@assets/Odoo ERP Implementation Services in Saudi Arabia Streamlining Your Business Thumb_1751452932665.png";
 import odooManufacturingThumbnailPath from "@assets/5_1757878563700.png";
 import odooHrmsThumbnailPath from "@assets/6_1757878716121.png";
-import rentalManagementThumbnailPath from "@assets/generated_images/Rental_equipment_blog_thumbnail_3f7a558d.png";
+import rentalManagementThumbnailPath from "@assets/7_1757879039107.png";
 import generalTradingThumbnailPath from "@assets/generated_images/Trading_business_blog_thumbnail_3487b343.png";
 import contractingThumbnailPath from "@assets/generated_images/Contracting_business_blog_thumbnail_0425472c.png";
 

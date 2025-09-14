@@ -39,7 +39,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import rentalBannerPath from "@assets/generated_images/Equipment_rental_management_banner_8474ecac.png";
+import rentalBannerPath from "@assets/Complete Guide to Odoo Rental Management in saudi arabia_1757879047069.png";
 
 export default function OdooRentalManagementBlogPost() {
   const { language } = useLanguage();
@@ -127,7 +127,8 @@ export default function OdooRentalManagementBlogPost() {
           <div className="w-full h-auto">
             <img 
               src={rentalBannerPath} 
-              alt={language === 'ar' ? "دليل إدارة أودو الإيجار" : "Odoo Rental Management Guide"} 
+              alt={language === 'ar' ? 'دليل شامل لأودو إدارة الإيجار في السعودية' : 'Complete Guide to Odoo Rental Management in Saudi Arabia'}
+              title=""
               className="w-full h-auto object-contain"
             />
           </div>
