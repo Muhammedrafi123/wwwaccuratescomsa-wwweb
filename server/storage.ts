@@ -55,12 +55,16 @@ export class DatabaseStorage implements IStorage {
   }
 
   async getPageBySlug(slug: string): Promise<Page | undefined> {
-    const [page] = await db.select().from(pages).where(eq(pages.slug, slug));
+    // Normalize slug: ensure leading slash, remove trailing slash (except for root)
+    const normalizedSlug = slug === '/' ? '/' : ('/' + slug.replace(/^\/+|\/+$/g, '')).replace(/\/+/g, '/');
+    const [page] = await db.select().from(pages).where(eq(pages.slug, normalizedSlug));
     return page || undefined;
   }
 
   async getPageWithAlternate(slug: string): Promise<{ page: Page; alternate: Page | null } | undefined> {
-    const [page] = await db.select().from(pages).where(eq(pages.slug, slug));
+    // Normalize slug: ensure leading slash, remove trailing slash (except for root)
+    const normalizedSlug = slug === '/' ? '/' : ('/' + slug.replace(/^\/+|\/+$/g, '')).replace(/\/+/g, '/');
+    const [page] = await db.select().from(pages).where(eq(pages.slug, normalizedSlug));
     if (!page) return undefined;
 
     let alternate = null;
