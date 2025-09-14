@@ -130,15 +130,16 @@ export default function OdooManufacturingBlogPost() {
         {/* Hero Section */}
         {/* Banner */}
         <section className="relative">
-          <div className="w-full h-auto">
-            <img 
-              src={odooManufacturingBannerPath} 
-              alt={language === 'ar' ? 'دليل شامل لأودو التصنيع في السعودية' : 'Complete Guide to Odoo Manufacturing in Saudi Arabia'}
-              title=""
-              className="w-full h-auto object-contain"
-            />
+          <div className="mx-auto max-w-6xl">
+            <div className="relative w-full aspect-[16/9] md:aspect-[21/9] overflow-hidden">
+              <img 
+                src={odooManufacturingBannerPath} 
+                alt={language === 'ar' ? 'دليل شامل لأودو التصنيع في السعودية' : 'Complete Guide to Odoo Manufacturing in Saudi Arabia'}
+                title=""
+                className="absolute inset-0 h-full w-full object-cover"
+              />
+            </div>
           </div>
-
         </section>
         
         {/* Blog Header */}
