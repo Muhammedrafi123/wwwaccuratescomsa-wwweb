@@ -28,6 +28,26 @@ import {
   Building2
 } from "lucide-react";
 
+// Import assets for visual enhancement
+import gulfMarineLogo from "@assets/Gulf Marine.png";
+import industrialTechLogo from "@assets/Industrial Technology Co Ltd.png";
+import petrogistixLogo from "@assets/Petrogistix.png";
+import zamilMorrisLogo from "@assets/Zamil Eastern Morris Cranes.png";
+import gulfConsolidatedLogo from "@assets/Gulf Consolidated.png";
+import zamilPromechLogo from "@assets/ZAMIL PROMECH.png";
+import tanajibHoldingLogo from "@assets/Tanajib holding.png";
+import innovationsEquipmentLogo from "@assets/Innovations Equipment Rental Co..png";
+
+import odooOperationsManagement from "@assets/Odoo Manufacturing - Operations Management.png";
+import odooWorkOrdersOverview from "@assets/Odoo Manufacturing - Work Orders Overview.png";
+import odooProductionAnalysis from "@assets/Odoo Manufacturing - Production Analysis Chart.png";
+import odooOeeAnalysis from "@assets/Odoo Manufacturing - Overall Equipment Effectiveness (OEE) Analysis.png";
+import odooWorkCentersOverview from "@assets/Odoo Manufacturing - Work Centers Overview.png";
+
+import saudiComplianceSpectrum from "@assets/saudi-compliance-spectrum.png";
+import odooImplementationChallenges from "@assets/odoo-implementation-challenges-new.png";
+import odooIntegratedOverview from "@assets/odoo-integrated-overview.png";
+
 const getQuoteFormSchema = (language: string) => z.object({
   name: z.string().min(2, { 
     message: language === 'ar' ? "الاسم يجب أن يكون على الأقل حرفين." : "Name must be at least 2 characters." 
@@ -234,10 +254,12 @@ Lead Source: Google Ads Landing Page`
                 }
               </p>
               
-              {/* Pain Points */}
+              {/* Pain Points with Visual Enhancement */}
               <div className="grid md:grid-cols-3 gap-6 mb-8">
                 <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm">
-                  <div className="text-3xl mb-3">📊</div>
+                  <div className="flex items-center justify-center w-16 h-16 bg-red-500/20 rounded-full mb-4 mx-auto">
+                    <div className="text-2xl">📊</div>
+                  </div>
                   <h3 className="font-bold mb-2">
                     {language === 'ar' ? 'تقارير غير دقيقة' : 'Inaccurate Reports'}
                   </h3>
@@ -249,7 +271,9 @@ Lead Source: Google Ads Landing Page`
                   </p>
                 </div>
                 <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm">
-                  <div className="text-3xl mb-3">⏰</div>
+                  <div className="flex items-center justify-center w-16 h-16 bg-red-500/20 rounded-full mb-4 mx-auto">
+                    <div className="text-2xl">⏰</div>
+                  </div>
                   <h3 className="font-bold mb-2">
                     {language === 'ar' ? 'هدر في الوقت' : 'Time Wastage'}
                   </h3>
@@ -261,7 +285,9 @@ Lead Source: Google Ads Landing Page`
                   </p>
                 </div>
                 <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm">
-                  <div className="text-3xl mb-3">💸</div>
+                  <div className="flex items-center justify-center w-16 h-16 bg-red-500/20 rounded-full mb-4 mx-auto">
+                    <div className="text-2xl">💸</div>
+                  </div>
                   <h3 className="font-bold mb-2">
                     {language === 'ar' ? 'تكاليف خفية' : 'Hidden Costs'}
                   </h3>
@@ -274,12 +300,89 @@ Lead Source: Google Ads Landing Page`
                 </div>
               </div>
               
+              {/* Chaos Visualization */}
+              <div className="bg-white/5 rounded-lg p-6 mb-8 backdrop-blur-sm">
+                <div className="flex flex-col md:flex-row items-center gap-6">
+                  <div className="md:w-1/3">
+                    <img 
+                      src={odooImplementationChallenges} 
+                      alt={language === 'ar' ? 'تحديات الأنظمة المتناثرة' : 'Scattered Systems Challenges'} 
+                      className="w-full h-auto rounded-lg shadow-lg"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="md:w-2/3 text-center md:text-left">
+                    <h3 className="text-xl font-bold mb-3">
+                      {language === 'ar' ? 'هذا ما يحدث بدون نظام موحد' : 'This is What Happens Without a Unified System'}
+                    </h3>
+                    <p className="text-sm leading-relaxed">
+                      {language === 'ar' 
+                        ? 'أنظمة متناثرة، بيانات مفقودة، تقارير متضاربة، وأخطاء مكلفة تحدث يومياً في شركتك'
+                        : 'Scattered systems, lost data, conflicting reports, and costly errors happening daily in your business'
+                      }
+                    </p>
+                  </div>
+                </div>
+              </div>
+              
               <div className="bg-yellow-400 text-black p-4 rounded-lg mb-8 font-semibold">
                 ⚠️ {language === 'ar' 
                   ? 'كل يوم تأخير في الحل يعني خسائر أكبر في الإيرادات والكفاءة'
                   : 'Every day of delay in solution means bigger losses in revenue and efficiency'
                 }
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Client Logo Strip - Social Proof */}
+        <section className="bg-white py-8 border-b border-gray-100">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-6">
+              <p className="text-sm text-gray-600 font-medium">
+                {language === 'ar' 
+                  ? 'يثق بنا أكثر من 200 شركة في المملكة العربية السعودية'
+                  : 'Trusted by 200+ companies across Saudi Arabia'
+                }
+              </p>
+            </div>
+            <div className="flex flex-wrap justify-center items-center gap-8 opacity-70 hover:opacity-100 transition-opacity duration-300">
+              <img 
+                src={gulfMarineLogo} 
+                alt={language === 'ar' ? 'Gulf Marine' : 'Gulf Marine'} 
+                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
+                loading="lazy"
+              />
+              <img 
+                src={industrialTechLogo} 
+                alt={language === 'ar' ? 'Industrial Technology Co Ltd' : 'Industrial Technology Co Ltd'} 
+                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
+                loading="lazy"
+              />
+              <img 
+                src={petrogistixLogo} 
+                alt={language === 'ar' ? 'Petrogistix' : 'Petrogistix'} 
+                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
+                loading="lazy"
+              />
+              <img 
+                src={zamilMorrisLogo} 
+                alt={language === 'ar' ? 'Zamil Eastern Morris Cranes' : 'Zamil Eastern Morris Cranes'} 
+                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
+                loading="lazy"
+              />
+              <img 
+                src={gulfConsolidatedLogo} 
+                alt={language === 'ar' ? 'Gulf Consolidated' : 'Gulf Consolidated'} 
+                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
+                loading="lazy"
+              />
+              <img 
+                src={tanajibHoldingLogo} 
+                alt={language === 'ar' ? 'Tanajib Holding' : 'Tanajib Holding'} 
+                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
+                loading="lazy"
+              />
             </div>
           </div>
         </section>
@@ -357,6 +460,106 @@ Lead Source: Google Ads Landing Page`
                       : 'Compliant with ZATCA and Saudi e-invoicing regulations'
                     }
                   </p>
+                </div>
+              </div>
+              
+              {/* Product Demonstration with Odoo Screenshots */}
+              <div className="mt-12">
+                <h3 className="text-2xl md:text-3xl font-bold text-center mb-8">
+                  {language === 'ar' ? 'شاهد أودو في العمل' : 'See Odoo in Action'}
+                </h3>
+                <div className="grid md:grid-cols-2 gap-8">
+                  <div className="bg-white/10 rounded-lg p-4 backdrop-blur-sm">
+                    <img 
+                      src={odooOperationsManagement} 
+                      alt={language === 'ar' ? 'إدارة العمليات في أودو' : 'Odoo Operations Management'} 
+                      className="w-full h-auto rounded-lg shadow-lg mb-4"
+                      loading="lazy"
+                    />
+                    <h4 className="font-bold text-lg mb-2">
+                      {language === 'ar' ? 'إدارة العمليات المتكاملة' : 'Integrated Operations Management'}
+                    </h4>
+                    <p className="text-sm">
+                      {language === 'ar' 
+                        ? 'تحكم كامل في جميع عمليات التصنيع والإنتاج من مكان واحد'
+                        : 'Complete control over all manufacturing and production operations from one place'
+                      }
+                    </p>
+                  </div>
+                  
+                  <div className="bg-white/10 rounded-lg p-4 backdrop-blur-sm">
+                    <img 
+                      src={odooProductionAnalysis} 
+                      alt={language === 'ar' ? 'تحليل الإنتاج في أودو' : 'Odoo Production Analysis'} 
+                      className="w-full h-auto rounded-lg shadow-lg mb-4"
+                      loading="lazy"
+                    />
+                    <h4 className="font-bold text-lg mb-2">
+                      {language === 'ar' ? 'تحليلات الإنتاج المتقدمة' : 'Advanced Production Analytics'}
+                    </h4>
+                    <p className="text-sm">
+                      {language === 'ar' 
+                        ? 'تقارير مفصلة وتحليلات في الوقت الفعلي لتحسين الأداء'
+                        : 'Detailed reports and real-time analytics to optimize performance'
+                      }
+                    </p>
+                  </div>
+                  
+                  <div className="bg-white/10 rounded-lg p-4 backdrop-blur-sm">
+                    <img 
+                      src={odooWorkOrdersOverview} 
+                      alt={language === 'ar' ? 'إدارة أوامر العمل' : 'Work Orders Management'} 
+                      className="w-full h-auto rounded-lg shadow-lg mb-4"
+                      loading="lazy"
+                    />
+                    <h4 className="font-bold text-lg mb-2">
+                      {language === 'ar' ? 'إدارة أوامر العمل' : 'Work Orders Management'}
+                    </h4>
+                    <p className="text-sm">
+                      {language === 'ar' 
+                        ? 'تتبع ومراقبة جميع أوامر العمل بكفاءة عالية'
+                        : 'Track and monitor all work orders with high efficiency'
+                      }
+                    </p>
+                  </div>
+                  
+                  <div className="bg-white/10 rounded-lg p-4 backdrop-blur-sm">
+                    <img 
+                      src={odooOeeAnalysis} 
+                      alt={language === 'ar' ? 'تحليل الكفاءة العامة للمعدات' : 'Overall Equipment Effectiveness Analysis'} 
+                      className="w-full h-auto rounded-lg shadow-lg mb-4"
+                      loading="lazy"
+                    />
+                    <h4 className="font-bold text-lg mb-2">
+                      {language === 'ar' ? 'تحليل الكفاءة العامة' : 'Overall Equipment Effectiveness'}
+                    </h4>
+                    <p className="text-sm">
+                      {language === 'ar' 
+                        ? 'قياس وتحليل كفاءة المعدات لتحسين الإنتاجية'
+                        : 'Measure and analyze equipment efficiency to improve productivity'
+                      }
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="text-center mt-8">
+                  <div className="bg-white/10 rounded-lg p-6 backdrop-blur-sm inline-block">
+                    <img 
+                      src={odooIntegratedOverview} 
+                      alt={language === 'ar' ? 'نظرة عامة على أودو المتكامل' : 'Odoo Integrated Overview'} 
+                      className="w-full max-w-md h-auto rounded-lg shadow-lg mb-4"
+                      loading="lazy"
+                    />
+                    <h4 className="font-bold text-lg mb-2">
+                      {language === 'ar' ? 'منصة واحدة لكل شيء' : 'One Platform for Everything'}
+                    </h4>
+                    <p className="text-sm">
+                      {language === 'ar' 
+                        ? 'جميع عمليات عملك في نظام واحد متكامل وسهل الاستخدام'
+                        : 'All your business operations in one integrated and easy-to-use system'
+                      }
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -750,26 +953,49 @@ Lead Source: Google Ads Landing Page`
         {/* Trust Section */}
         <section className="bg-gray-50 py-12">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
-              <div className="flex items-center justify-center gap-2 mb-4">
-                <Shield className="w-6 h-6 text-green-600" />
-                <span className="font-semibold text-gray-700">
-                  {language === 'ar' ? 'معتمد ومضمون' : 'Certified & Guaranteed'}
-                </span>
+            <div className="max-w-6xl mx-auto">
+              <div className="text-center mb-8">
+                <div className="flex items-center justify-center gap-2 mb-4">
+                  <Shield className="w-6 h-6 text-green-600" />
+                  <span className="font-semibold text-gray-700">
+                    {language === 'ar' ? 'معتمد ومضمون' : 'Certified & Guaranteed'}
+                  </span>
+                </div>
+                <div className="grid md:grid-cols-3 gap-6 text-sm text-gray-600 mb-8">
+                  <div className="flex items-center justify-center gap-2">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>{language === 'ar' ? 'شريك أودو الرسمي' : 'Official Odoo Partner'}</span>
+                  </div>
+                  <div className="flex items-center justify-center gap-2">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>{language === 'ar' ? 'متوافق مع ZATCA' : 'ZATCA Compliant'}</span>
+                  </div>
+                  <div className="flex items-center justify-center gap-2">
+                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <span>{language === 'ar' ? 'دعم مدى الحياة' : 'Lifetime Support'}</span>
+                  </div>
+                </div>
               </div>
-              <div className="grid md:grid-cols-3 gap-6 text-sm text-gray-600">
-                <div className="flex items-center justify-center gap-2">
-                  <CheckCircle className="w-5 h-5 text-green-500" />
-                  <span>{language === 'ar' ? 'شريك أودو الرسمي' : 'Official Odoo Partner'}</span>
+              
+              {/* Saudi Compliance Visualization */}
+              <div className="bg-white rounded-lg p-6 shadow-lg">
+                <h3 className="text-xl font-bold text-center text-gray-900 mb-6">
+                  {language === 'ar' ? 'امتثال شامل للوائح السعودية' : 'Complete Saudi Regulatory Compliance'}
+                </h3>
+                <div className="flex justify-center">
+                  <img 
+                    src={saudiComplianceSpectrum} 
+                    alt={language === 'ar' ? 'طيف الامتثال التنظيمي السعودي' : 'Saudi Regulatory Compliance Spectrum'} 
+                    className="w-full max-w-2xl h-auto rounded-lg shadow-md"
+                    loading="lazy"
+                  />
                 </div>
-                <div className="flex items-center justify-center gap-2">
-                  <CheckCircle className="w-5 h-5 text-green-500" />
-                  <span>{language === 'ar' ? 'متوافق مع ZATCA' : 'ZATCA Compliant'}</span>
-                </div>
-                <div className="flex items-center justify-center gap-2">
-                  <CheckCircle className="w-5 h-5 text-green-500" />
-                  <span>{language === 'ar' ? 'دعم مدى الحياة' : 'Lifetime Support'}</span>
-                </div>
+                <p className="text-sm text-gray-600 text-center mt-4">
+                  {language === 'ar' 
+                    ? 'حلول أودو متوافقة بالكامل مع جميع اللوائح السعودية بما في ذلك ZATCA والفوترة الإلكترونية'
+                    : 'Odoo solutions are fully compliant with all Saudi regulations including ZATCA and e-invoicing'
+                  }
+                </p>
               </div>
             </div>
           </div>
