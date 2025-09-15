@@ -93,6 +93,9 @@ const Locations = lazy(() => import("@/pages/Locations"));
 // Admin pages - lazy loaded
 const Admin = lazy(() => import("@/pages/Admin"));
 // DatabaseManager and SchemaValidation removed for security - they were publicly accessible
+
+// Landing pages - lazy loaded
+const GoogleAdsLanding = lazy(() => import("@/pages/GoogleAdsLanding"));
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
@@ -155,6 +158,10 @@ function Router() {
           <Route path="/services/odoo-integration" component={OdooIntegration} />
           <Route path="/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/services/zatca-e-invoicing" component={ZatcaInvoicing} />
+          
+          {/* Landing Pages Routes */}
+          <Route path="/google-ads" component={GoogleAdsLanding} />
+          <Route path="/landing/odoo-saudi" component={GoogleAdsLanding} />
           
           {/* Industries Routes */}
           <Route path="/industries" component={Industries} />
@@ -233,6 +240,10 @@ function Router() {
           <Route path="/ar/services/odoo-integration" component={OdooIntegration} />
           <Route path="/ar/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/ar/services/zatca-e-invoicing" component={ZatcaInvoicing} />
+          
+          {/* Arabic Landing Pages Routes */}
+          <Route path="/ar/google-ads" component={GoogleAdsLanding} />
+          <Route path="/ar/landing/odoo-saudi" component={GoogleAdsLanding} />
           
           {/* Arabic Industries Routes */}
           <Route path="/ar/industries" component={Industries} />
