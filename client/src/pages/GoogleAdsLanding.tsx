@@ -34,6 +34,7 @@ import zamilMorrisLogo from "@assets/Zamil Eastern Morris Cranes.png";
 import gulfConsolidatedLogo from "@assets/Gulf Consolidated.png";
 import tanajibHoldingLogo from "@assets/Tanajib holding.png";
 import zamilPromechLogo from "@assets/ZAMIL PROMECH.png";
+import alFarajArtsLogo from "@assets/Al Faraj Arts.png";
 
 // Lead form schema
 const leadFormSchema = z.object({
@@ -317,6 +318,9 @@ export default function GoogleAdsLanding() {
                 <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-zamil-promech">
                   <img src={zamilPromechLogo} alt="Zamil Promech" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
                 </div>
+                <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-al-faraj-arts">
+                  <img src={alFarajArtsLogo} alt="Al Faraj Arts & Glass" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
+                </div>
               </div>
               <p className="text-gray-600 font-medium" data-testid="text-client-caption">
                 Trusted by teams across the Eastern Province — Dammam • Al Khobar • Jubail
@@ -427,7 +431,7 @@ export default function GoogleAdsLanding() {
               
               <div className="text-center mt-12">
                 <p className="text-gray-600 font-medium">
-                  ⏱️ <strong>Timeline:</strong> Most implementations complete in 7-21 days
+                  ⏱️ <strong>Timeline:</strong> Most implementations complete in 3-5 weeks
                 </p>
               </div>
             </div>
