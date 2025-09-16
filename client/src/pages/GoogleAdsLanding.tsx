@@ -343,30 +343,79 @@ export default function GoogleAdsLanding() {
         </section>
 
         {/* 5. Process Section */}
-        <section className="py-16 bg-white">
+        <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-testid="heading-process">
+            <div className="max-w-7xl mx-auto">
+              <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 text-gray-900" data-testid="heading-process">
                 Our Proven Process
               </h2>
-              <div className="space-y-8">
+              <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+                From initial assessment to ongoing support, our streamlined 5-step process ensures successful Odoo implementation
+              </p>
+              
+              <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
                 {[
-                  { step: "1", title: "Assess", description: "Detailed analysis of your current processes, systems, and requirements" },
-                  { step: "2", title: "Configure & Localize", description: "Custom Odoo setup tailored for Saudi market with Arabic localization" },
-                  { step: "3", title: "ZATCA Testing", description: "Thorough testing of e-invoicing, QR codes, and compliance reporting" },
-                  { step: "4", title: "Go Live", description: "Smooth transition with data migration and complete user training" },
-                  { step: "5", title: "Ongoing Support", description: "Regular updates, improvements, and dedicated local support team" }
+                  { 
+                    step: "1", 
+                    title: "Assess", 
+                    description: "Detailed analysis of your current processes, systems, and requirements",
+                    icon: "🔍"
+                  },
+                  { 
+                    step: "2", 
+                    title: "Configure & Localize", 
+                    description: "Custom Odoo setup tailored for Saudi market with Arabic localization",
+                    icon: "⚙️"
+                  },
+                  { 
+                    step: "3", 
+                    title: "ZATCA Testing", 
+                    description: "Thorough testing of e-invoicing, QR codes, and compliance reporting",
+                    icon: "🛡️"
+                  },
+                  { 
+                    step: "4", 
+                    title: "Go Live", 
+                    description: "Smooth transition with data migration and complete user training",
+                    icon: "🚀"
+                  },
+                  { 
+                    step: "5", 
+                    title: "Ongoing Support", 
+                    description: "Regular updates, improvements, and dedicated local support team",
+                    icon: "🤝"
+                  }
                 ].map((item, index) => (
-                  <div key={index} className="flex items-start gap-6" data-testid={`process-step-${index + 1}`}>
-                    <div className="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold text-lg flex-shrink-0">
-                      {item.step}
+                  <div key={index} className="relative" data-testid={`process-step-${index + 1}`}>
+                    <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300 h-full">
+                      <div className="text-center">
+                        <div className="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl mx-auto mb-4 shadow-lg">
+                          {item.step}
+                        </div>
+                        <div className="text-4xl mb-3">{item.icon}</div>
+                        <h3 className="text-lg font-black text-black mb-3">{item.title}</h3>
+                        <p className="text-gray-600 text-sm leading-relaxed">{item.description}</p>
+                      </div>
                     </div>
-                    <div>
-                      <h3 className="text-xl font-bold text-black mb-2">{item.title}</h3>
-                      <p className="text-gray-600">{item.description}</p>
-                    </div>
+                    
+                    {/* Arrow connector (hidden on mobile, shown on desktop) */}
+                    {index < 4 && (
+                      <div className="hidden md:block absolute top-1/2 -right-3 transform -translate-y-1/2 z-10">
+                        <div className="w-6 h-6 bg-primary rounded-full flex items-center justify-center shadow-md">
+                          <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fillRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clipRule="evenodd" />
+                          </svg>
+                        </div>
+                      </div>
+                    )}
                   </div>
                 ))}
+              </div>
+              
+              <div className="text-center mt-12">
+                <p className="text-gray-600 font-medium">
+                  ⏱️ <strong>Timeline:</strong> Most implementations complete in 7-21 days
+                </p>
               </div>
             </div>
           </div>
