@@ -593,7 +593,7 @@ export default function GoogleAdsLanding() {
                   },
                   {
                     question: "What's the typical implementation timeline?",
-                    answer: "Most implementations complete within 7–21 days depending on complexity. Simple setups can go live in a week, while complex multi-module implementations may take up to 3 weeks. We provide detailed timelines during consultation."
+                    answer: "Most implementations complete within 3-5 weeks depending on complexity. Simple setups can go live in 3 weeks, while complex multi-module implementations may take up to 5 weeks. We provide detailed timelines during consultation."
                   },
                   {
                     question: "Can you help migrate from our current system?",
@@ -601,7 +601,7 @@ export default function GoogleAdsLanding() {
                   },
                   {
                     question: "Do you provide on-site support in Eastern Province?",
-                    answer: "Absolutely. Our Dammam office serves the entire Eastern Province including Al Khobar, Dhahran, Jubail, Qatif, and surrounding areas. We provide on-site implementation, training, and ongoing support as needed."
+                    answer: "Absolutely. Our Dammam office serves the entire Eastern Province including Al Khobar, Jubail, and surrounding areas. We provide on-site implementation, training, and ongoing support as needed."
                   },
                   {
                     question: "What's included in your post go-live support?",
