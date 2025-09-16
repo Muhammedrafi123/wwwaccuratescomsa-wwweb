@@ -33,6 +33,7 @@ import petrogistixLogo from "@assets/Petrogistix.png";
 import zamilMorrisLogo from "@assets/Zamil Eastern Morris Cranes.png";
 import gulfConsolidatedLogo from "@assets/Gulf Consolidated.png";
 import tanajibHoldingLogo from "@assets/Tanajib holding.png";
+import zamilPromechLogo from "@assets/ZAMIL PROMECH.png";
 
 // Lead form schema
 const leadFormSchema = z.object({
@@ -294,7 +295,7 @@ export default function GoogleAdsLanding() {
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-testid="heading-clients">
                 100+ Satisfied Clients
               </h2>
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-8 mb-8" data-testid="client-logos">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8" data-testid="client-logos">
                 <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-gulf-marine">
                   <img src={gulfMarineLogo} alt="Gulf Marine" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
                 </div>
@@ -313,9 +314,12 @@ export default function GoogleAdsLanding() {
                 <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-tanajib-holding">
                   <img src={tanajibHoldingLogo} alt="Tanajib Holding" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
                 </div>
+                <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-zamil-promech">
+                  <img src={zamilPromechLogo} alt="Zamil Promech" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
+                </div>
               </div>
               <p className="text-gray-600 font-medium" data-testid="text-client-caption">
-                Trusted by teams across the Eastern Province — Dammam • Al Khobar • Dhahran • Jubail • Qatif
+                Trusted by teams across the Eastern Province — Dammam • Al Khobar • Jubail
               </p>
             </div>
           </div>
