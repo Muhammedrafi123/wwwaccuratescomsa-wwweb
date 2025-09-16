@@ -38,11 +38,19 @@ export const redirects = pgTable("redirects", {
 export const contactSubmissions = pgTable("contact_submissions", {
   id: serial("id").primaryKey(),
   name: text("name").notNull(),
-  email: text("email").notNull(),
+  email: text("email"),
   phone: text("phone"),
   company: text("company"),
   service: text("service"),
-  message: text("message").notNull(),
+  message: text("message"),
+  city: text("city"),
+  // UTM tracking fields for analytics
+  utmSource: text("utm_source"),
+  utmMedium: text("utm_medium"),
+  utmCampaign: text("utm_campaign"),
+  utmTerm: text("utm_term"),
+  utmContent: text("utm_content"),
+  gclid: text("gclid"),
   status: varchar("status", { length: 20 }).default("new"),
   createdAt: timestamp("created_at").defaultNow(),
 });
@@ -78,6 +86,13 @@ export const insertContactSubmissionSchema = createInsertSchema(contactSubmissio
   company: true,
   service: true,
   message: true,
+  city: true,
+  utmSource: true,
+  utmMedium: true,
+  utmCampaign: true,
+  utmTerm: true,
+  utmContent: true,
+  gclid: true,
 });
 
 export type InsertUser = z.infer<typeof insertUserSchema>;

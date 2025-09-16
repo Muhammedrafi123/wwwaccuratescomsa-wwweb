@@ -95,6 +95,8 @@ const Admin = lazy(() => import("@/pages/Admin"));
 // DatabaseManager and SchemaValidation removed for security - they were publicly accessible
 
 // Landing pages - lazy loaded
+const GoogleAdsLanding = lazy(() => import("@/pages/GoogleAdsLanding"));
+
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
@@ -158,7 +160,8 @@ function Router() {
           <Route path="/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/services/zatca-e-invoicing" component={ZatcaInvoicing} />
           
-          {/* Landing Pages Routes removed */}
+          {/* Landing Pages Routes */}
+          <Route path="/ads/odoo-dammam" component={GoogleAdsLanding} />
           
           
           {/* Industries Routes */}

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
@@ -6,129 +6,126 @@ import { useToast } from "@/hooks/use-toast";
 import { Button } from "@/components/ui/button";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Textarea } from "@/components/ui/textarea";
 import { apiRequest } from "@/lib/queryClient";
 import { SEO } from "@/components/shared/SEO";
-import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   CheckCircle, 
   Users, 
   Award, 
   MapPin, 
   Clock, 
-  Phone, 
-  Mail,
   ArrowRight,
-  Star,
+  Building2,
   Shield,
-  Zap,
   Target,
-  TrendingUp,
-  Building2
+  HeadphonesIcon,
+  Zap,
+  ChevronDown,
+  ChevronUp
 } from "lucide-react";
 
-// Import assets for visual enhancement
-import gulfMarineLogo from "@assets/Gulf Marine.png";
-import industrialTechLogo from "@assets/Industrial Technology Co Ltd.png";
-import petrogistixLogo from "@assets/Petrogistix.png";
-import zamilMorrisLogo from "@assets/Zamil Eastern Morris Cranes.png";
-import gulfConsolidatedLogo from "@assets/Gulf Consolidated.png";
-import zamilPromechLogo from "@assets/ZAMIL PROMECH.png";
-import tanajibHoldingLogo from "@assets/Tanajib holding.png";
-import innovationsEquipmentLogo from "@assets/Innovations Equipment Rental Co..png";
-
-import odooOperationsManagement from "@assets/Odoo Manufacturing - Operations Management.png";
-import odooWorkOrdersOverview from "@assets/Odoo Manufacturing - Work Orders Overview.png";
-import odooProductionAnalysis from "@assets/Odoo Manufacturing - Production Analysis Chart.png";
-import odooOeeAnalysis from "@assets/Odoo Manufacturing - Overall Equipment Effectiveness (OEE) Analysis.png";
-import odooWorkCentersOverview from "@assets/Odoo Manufacturing - Work Centers Overview.png";
-
-import saudiComplianceSpectrum from "@assets/saudi-compliance-spectrum.png";
-import odooImplementationChallenges from "@assets/odoo-implementation-challenges-new.png";
-import odooIntegratedOverview from "@assets/odoo-integrated-overview.png";
-
-const getQuoteFormSchema = (language: string) => z.object({
-  name: z.string().min(2, { 
-    message: language === 'ar' ? "الاسم يجب أن يكون على الأقل حرفين." : "Name must be at least 2 characters." 
+// Lead form schema
+const leadFormSchema = z.object({
+  name: z.string().min(2, "Name is required"),
+  phone: z.string().min(10, "Valid phone/WhatsApp number is required"),
+  company: z.string().min(2, "Company name is required"),
+  city: z.string().min(2, "City is required"),
+  service: z.enum(["Implementation", "Migration", "Support", "ZATCA"], {
+    required_error: "Please select a service",
   }),
-  email: z.string().email({ 
-    message: language === 'ar' ? "يرجى إدخال عنوان بريد إلكتروني صحيح." : "Please enter a valid email address." 
-  }),
-  phone: z.string().min(10, { 
-    message: language === 'ar' ? "يرجى إدخال رقم هاتف صحيح." : "Please enter a valid phone number." 
-  }),
-  company: z.string().min(2, { 
-    message: language === 'ar' ? "اسم الشركة مطلوب." : "Company name is required." 
-  }),
-  industry: z.string().min(1, { 
-    message: language === 'ar' ? "يرجى اختيار الصناعة." : "Please select your industry." 
-  }),
-  employees: z.string().min(1, { 
-    message: language === 'ar' ? "يرجى اختيار عدد الموظفين." : "Please select number of employees." 
-  }),
-  currentSystem: z.string().optional(),
-  urgency: z.string().min(1, { 
-    message: language === 'ar' ? "يرجى اختيار الإطار الزمني." : "Please select timeframe." 
-  }),
-  message: z.string().optional(),
+  email: z.string().email("Valid email address").optional().or(z.literal("")),
+  utmSource: z.string().optional(),
+  utmMedium: z.string().optional(),
+  utmCampaign: z.string().optional(),
+  utmTerm: z.string().optional(),
+  utmContent: z.string().optional(),
+  gclid: z.string().optional(),
 });
 
-type QuoteFormValues = z.infer<ReturnType<typeof getQuoteFormSchema>>;
+type LeadFormValues = z.infer<typeof leadFormSchema>;
 
 export default function GoogleAdsLanding() {
   const { toast } = useToast();
-  const { language } = useLanguage();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [expandedFaq, setExpandedFaq] = useState<number | null>(null);
 
-  const quoteFormSchema = getQuoteFormSchema(language);
+  // Capture UTM parameters on page load
+  const [utmParams, setUtmParams] = useState({
+    utmSource: "",
+    utmMedium: "",
+    utmCampaign: "",
+    utmTerm: "",
+    utmContent: "",
+    gclid: "",
+  });
 
-  const form = useForm<QuoteFormValues>({
-    resolver: zodResolver(quoteFormSchema),
+  useEffect(() => {
+    const urlParams = new URLSearchParams(window.location.search);
+    setUtmParams({
+      utmSource: urlParams.get("utm_source") || "",
+      utmMedium: urlParams.get("utm_medium") || "",
+      utmCampaign: urlParams.get("utm_campaign") || "",
+      utmTerm: urlParams.get("utm_term") || "",
+      utmContent: urlParams.get("utm_content") || "",
+      gclid: urlParams.get("gclid") || "",
+    });
+  }, []);
+
+  const form = useForm<LeadFormValues>({
+    resolver: zodResolver(leadFormSchema),
     defaultValues: {
       name: "",
-      email: "",
       phone: "",
       company: "",
-      industry: "",
-      employees: "",
-      currentSystem: "",
-      urgency: "",
-      message: "",
+      city: "",
+      service: undefined,
+      email: "",
+      ...utmParams,
     },
   });
 
-  async function onSubmit(data: QuoteFormValues) {
+  // Update form with UTM params when they're loaded
+  useEffect(() => {
+    form.setValue("utmSource", utmParams.utmSource);
+    form.setValue("utmMedium", utmParams.utmMedium);
+    form.setValue("utmCampaign", utmParams.utmCampaign);
+    form.setValue("utmTerm", utmParams.utmTerm);
+    form.setValue("utmContent", utmParams.utmContent);
+    form.setValue("gclid", utmParams.gclid);
+  }, [utmParams, form]);
+
+  async function onSubmit(data: LeadFormValues) {
     setIsSubmitting(true);
     try {
-      const submissionData = {
+      await apiRequest("POST", "/api/contact-submissions", {
         name: data.name,
-        email: data.email,
         phone: data.phone,
         company: data.company,
-        service: `Odoo ERP Implementation - ${data.industry}`,
-        message: `Industry: ${data.industry}
-Company Size: ${data.employees} employees
-Current System: ${data.currentSystem || 'None specified'}
-Implementation Urgency: ${data.urgency}
-Additional Details: ${data.message || 'None provided'}
-
-Lead Source: Google Ads Landing Page`
-      };
-
-      await apiRequest("POST", "/api/contact-submissions", submissionData);
+        city: data.city,
+        service: `Odoo ${data.service}`,
+        email: data.email || null,
+        message: `Service Needed: ${data.service}\nCity: ${data.city}\n\nLead Source: Google Ads Landing Page`,
+        utmSource: data.utmSource,
+        utmMedium: data.utmMedium,
+        utmCampaign: data.utmCampaign,
+        utmTerm: data.utmTerm,
+        utmContent: data.utmContent,
+        gclid: data.gclid,
+      });
       
       setIsSubmitted(true);
       toast({
-        title: language === 'ar' ? "تم إرسال طلبك بنجاح!" : "Quote Request Sent Successfully!",
-        description: language === 'ar' ? "سنتواصل معك خلال 24 ساعة لمناقشة متطلباتك." : "We'll contact you within 24 hours to discuss your requirements.",
+        title: "Request Sent Successfully!",
+        description: "We'll contact you within 3-5 minutes during business hours.",
         variant: "default",
       });
     } catch (error) {
       toast({
-        title: language === 'ar' ? "خطأ في إرسال الطلب" : "Error Sending Request",
-        description: language === 'ar' ? "يرجى المحاولة مرة أخرى أو الاتصال بنا مباشرة." : "Please try again or contact us directly.",
+        title: "Error Sending Request",
+        description: "Please try again or call us directly at +966 13 811 4102",
         variant: "destructive",
       });
     } finally {
@@ -136,19 +133,21 @@ Lead Source: Google Ads Landing Page`
     }
   }
 
+  const scrollToForm = () => {
+    document.getElementById("lead-form")?.scrollIntoView({ behavior: "smooth" });
+  };
+
+  const toggleFaq = (index: number) => {
+    setExpandedFaq(expandedFaq === index ? null : index);
+  };
+
   if (isSubmitted) {
     return (
       <>
         <SEO 
-          title={language === 'ar' 
-            ? "شكرًا لك - طلب عرض سعر أودو | أكيوريت السعودية" 
-            : "Thank You - Odoo Quote Request | Accurate Saudi Arabia"
-          }
-          description={language === 'ar'
-            ? "تم استلام طلبك بنجاح. سيتواصل معك خبراء أودو لدينا قريباً لمناقشة متطلبات مشروعك."
-            : "Your request has been received successfully. Our Odoo experts will contact you soon to discuss your project requirements."
-          }
-          keywords={["Odoo Quote Confirmation", "ERP Implementation", "Saudi Arabia"]}
+          title="Thank You - Free Consultation Request | Accurate Odoo Partner"
+          description="Your consultation request has been received. Our Odoo experts will contact you shortly to discuss your business requirements."
+          keywords={["Odoo consultation", "thank you", "official partner", "Saudi Arabia"]}
         />
         
         <div className="min-h-screen bg-gradient-to-br from-green-50 to-emerald-100 flex items-center justify-center p-4">
@@ -157,56 +156,26 @@ Lead Source: Google Ads Landing Page`
               <CheckCircle className="w-10 h-10 text-white" />
             </div>
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              {language === 'ar' ? 'شكرًا لطلبك!' : 'Thank You for Your Request!'}
+              Thank You for Your Request!
             </h1>
             <p className="text-lg text-gray-700 mb-8">
-              {language === 'ar' 
-                ? 'تم استلام طلبك بنجاح. سيتواصل معك أحد خبراء أودو المعتمدين لدينا خلال 24 ساعة لمناقشة متطلباتك وتقديم عرض سعر مخصص.'
-                : 'Your request has been received successfully. One of our certified Odoo experts will contact you within 24 hours to discuss your requirements and provide a customized quote.'
-              }
+              Your consultation request has been received successfully. One of our certified Odoo experts will contact you within 3-5 minutes during business hours to discuss your requirements.
             </p>
-            <div className="bg-white rounded-lg p-6 shadow-lg mb-8">
-              <h2 className="text-xl font-semibold text-gray-900 mb-4">
-                {language === 'ar' ? 'ماذا بعد؟' : "What's Next?"}
-              </h2>
+            <div className="bg-white rounded-lg p-6 shadow-lg">
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">What's Next?</h2>
               <div className="space-y-3 text-left">
                 <div className="flex items-start gap-3">
                   <CheckCircle className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-gray-700">
-                    {language === 'ar' 
-                      ? 'تحليل احتياجاتك وتقديم استشارة مجانية'
-                      : 'Analysis of your needs and free consultation'
-                    }
-                  </span>
+                  <span className="text-gray-700">Free consultation and needs assessment</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-gray-700">
-                    {language === 'ar' 
-                      ? 'عرض سعر مفصل وخطة تنفيذ مخصصة'
-                      : 'Detailed quote and customized implementation plan'
-                    }
-                  </span>
+                  <span className="text-gray-700">ZATCA compliance roadmap and timeline</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-gray-700">
-                    {language === 'ar' 
-                      ? 'عرض توضيحي مباشر لحلول أودو المناسبة لعملك'
-                      : 'Live demonstration of Odoo solutions for your business'
-                    }
-                  </span>
+                  <span className="text-gray-700">Live demonstration of Odoo solutions</span>
                 </div>
-              </div>
-            </div>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <div className="flex items-center gap-2 text-primary">
-                <Phone className="w-5 h-5" />
-                <span className="font-semibold">+966 13 811 4102</span>
-              </div>
-              <div className="flex items-center gap-2 text-primary">
-                <Mail className="w-5 h-5" />
-                <span className="font-semibold">info@accurates.com.sa</span>
               </div>
             </div>
           </div>
@@ -218,784 +187,368 @@ Lead Source: Google Ads Landing Page`
   return (
     <>
       <SEO 
-        title={language === 'ar' 
-          ? "أودو السعودية - احصل على عرض سعر مجاني | أكيوريت شريك أودو الرسمي" 
-          : "Odoo Saudi Arabia - Get Free Quote | Accurate Official Odoo Partner"
-        }
-        description={language === 'ar'
-          ? "احصل على عرض سعر مجاني لتنفيذ أودو من أكيوريت، الشريك الرسمي لأودو في السعودية. 100% نسبة احتفاظ بالعملاء، خبرة محلية، ودعم شامل."
-          : "Get a free Odoo implementation quote from Accurate, Official Odoo Partner in Saudi Arabia. 100% client retention, local expertise, and comprehensive support."
-        }
-        keywords={["Odoo Saudi Arabia", "Free Quote", "ERP Implementation", "Official Partner", "Business Software"]}
+        title="Official Odoo Partner in Dammam & Nearby Cities | Accurate"
+        description="Implementation • Migration • Support • ZATCA-ready — fast, reliable delivery with local Saudi presence from official Odoo Partner in Dammam."
+        keywords={["Official Odoo Partner", "Dammam", "ZATCA ready", "Odoo implementation", "local Saudi presence"]}
       />
       
-      <div className="min-h-screen bg-gradient-to-br from-slate-50 to-gray-100">
-        {/* Hero Section - Problem & Agitation */}
-        <section className="bg-gradient-to-br from-red-600 to-red-700 text-white py-16 md:py-20">
+      <div className="min-h-screen bg-white">
+        {/* 1. Hero Section */}
+        <section className="bg-gradient-to-br from-blue-900 to-blue-800 text-white py-16 md:py-20">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <div className="flex justify-center mb-6">
-                <div className="bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
-                  <span className="text-sm font-semibold">
-                    {language === 'ar' ? '🚨 مشكلة شائعة في الشركات السعودية' : '🚨 Common Problem in Saudi Businesses'}
-                  </span>
-                </div>
-              </div>
-              <h1 className="text-3xl md:text-5xl font-black mb-6 tracking-tight">
-                {language === 'ar' 
-                  ? 'هل تعاني شركتك من الفوضى في إدارة العمليات؟'
-                  : 'Is Your Business Struggling with Chaotic Operations Management?'
-                }
+              <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight" data-testid="hero-heading">
+                Official Odoo Partner in Dammam & Nearby Cities
               </h1>
-              <p className="text-xl md:text-2xl mb-8 leading-relaxed">
-                {language === 'ar' 
-                  ? 'الأنظمة المتناثرة، البيانات المفقودة، والوقت المهدور يكلف شركتك آلاف الريالات شهرياً'
-                  : 'Scattered systems, lost data, and wasted time are costing your business thousands of Riyals every month'
-                }
+              <p className="text-xl md:text-2xl mb-8 text-blue-100 leading-relaxed" data-testid="hero-subhead">
+                Implementation • Migration • Support • ZATCA-ready — fast, reliable delivery with local Saudi presence
               </p>
-              
-              {/* Pain Points with Visual Enhancement */}
-              <div className="grid md:grid-cols-3 gap-6 mb-8">
-                <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm">
-                  <div className="flex items-center justify-center w-16 h-16 bg-red-500/20 rounded-full mb-4 mx-auto">
-                    <div className="text-2xl">📊</div>
-                  </div>
-                  <h3 className="font-bold mb-2">
-                    {language === 'ar' ? 'تقارير غير دقيقة' : 'Inaccurate Reports'}
-                  </h3>
-                  <p className="text-sm">
-                    {language === 'ar' 
-                      ? 'لا يمكنك اتخاذ قرارات صحيحة بدون بيانات موثوقة'
-                      : 'You cannot make correct decisions without reliable data'
-                    }
-                  </p>
-                </div>
-                <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm">
-                  <div className="flex items-center justify-center w-16 h-16 bg-red-500/20 rounded-full mb-4 mx-auto">
-                    <div className="text-2xl">⏰</div>
-                  </div>
-                  <h3 className="font-bold mb-2">
-                    {language === 'ar' ? 'هدر في الوقت' : 'Time Wastage'}
-                  </h3>
-                  <p className="text-sm">
-                    {language === 'ar' 
-                      ? 'ساعات يومية مهدورة في المهام اليدوية المتكررة'
-                      : 'Daily hours wasted on repetitive manual tasks'
-                    }
-                  </p>
-                </div>
-                <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm">
-                  <div className="flex items-center justify-center w-16 h-16 bg-red-500/20 rounded-full mb-4 mx-auto">
-                    <div className="text-2xl">💸</div>
-                  </div>
-                  <h3 className="font-bold mb-2">
-                    {language === 'ar' ? 'تكاليف خفية' : 'Hidden Costs'}
-                  </h3>
-                  <p className="text-sm">
-                    {language === 'ar' 
-                      ? 'أخطاء في المخزون والفواتير تكلف الآلاف شهرياً'
-                      : 'Inventory and billing errors cost thousands monthly'
-                    }
-                  </p>
-                </div>
-              </div>
-              
-              {/* Chaos Visualization */}
-              <div className="bg-white/5 rounded-lg p-6 mb-8 backdrop-blur-sm">
-                <div className="flex flex-col md:flex-row items-center gap-6">
-                  <div className="md:w-1/3">
-                    <img 
-                      src={odooImplementationChallenges} 
-                      alt={language === 'ar' ? 'تحديات الأنظمة المتناثرة' : 'Scattered Systems Challenges'} 
-                      className="w-full h-auto rounded-lg shadow-lg"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div className="md:w-2/3 text-center md:text-left">
-                    <h3 className="text-xl font-bold mb-3">
-                      {language === 'ar' ? 'هذا ما يحدث بدون نظام موحد' : 'This is What Happens Without a Unified System'}
-                    </h3>
-                    <p className="text-sm leading-relaxed">
-                      {language === 'ar' 
-                        ? 'أنظمة متناثرة، بيانات مفقودة، تقارير متضاربة، وأخطاء مكلفة تحدث يومياً في شركتك'
-                        : 'Scattered systems, lost data, conflicting reports, and costly errors happening daily in your business'
-                      }
-                    </p>
-                  </div>
-                </div>
-              </div>
-              
-              <div className="bg-yellow-400 text-black p-4 rounded-lg mb-8 font-semibold">
-                ⚠️ {language === 'ar' 
-                  ? 'كل يوم تأخير في الحل يعني خسائر أكبر في الإيرادات والكفاءة'
-                  : 'Every day of delay in solution means bigger losses in revenue and efficiency'
-                }
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Client Logo Strip - Social Proof */}
-        <section className="bg-white py-8 border-b border-gray-100">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-6">
-              <p className="text-sm text-gray-600 font-medium">
-                {language === 'ar' 
-                  ? 'يثق بنا أكثر من 200 شركة في المملكة العربية السعودية'
-                  : 'Trusted by 200+ companies across Saudi Arabia'
-                }
+              <Button 
+                size="lg" 
+                className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 text-lg mb-6"
+                onClick={scrollToForm}
+                data-testid="button-cta-hero"
+              >
+                Get Free Consultation <ArrowRight className="ml-2 w-5 h-5" />
+              </Button>
+              <p className="text-sm text-blue-200" data-testid="text-trust-line">
+                100% client retention • Local Saudi presence (Dammam office)
               </p>
             </div>
-            <div className="flex flex-wrap justify-center items-center gap-8 opacity-70 hover:opacity-100 transition-opacity duration-300">
-              <img 
-                src={gulfMarineLogo} 
-                alt={language === 'ar' ? 'Gulf Marine' : 'Gulf Marine'} 
-                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
-                loading="lazy"
-              />
-              <img 
-                src={industrialTechLogo} 
-                alt={language === 'ar' ? 'Industrial Technology Co Ltd' : 'Industrial Technology Co Ltd'} 
-                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
-                loading="lazy"
-              />
-              <img 
-                src={petrogistixLogo} 
-                alt={language === 'ar' ? 'Petrogistix' : 'Petrogistix'} 
-                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
-                loading="lazy"
-              />
-              <img 
-                src={zamilMorrisLogo} 
-                alt={language === 'ar' ? 'Zamil Eastern Morris Cranes' : 'Zamil Eastern Morris Cranes'} 
-                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
-                loading="lazy"
-              />
-              <img 
-                src={gulfConsolidatedLogo} 
-                alt={language === 'ar' ? 'Gulf Consolidated' : 'Gulf Consolidated'} 
-                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
-                loading="lazy"
-              />
-              <img 
-                src={tanajibHoldingLogo} 
-                alt={language === 'ar' ? 'Tanajib Holding' : 'Tanajib Holding'} 
-                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
-                loading="lazy"
-              />
-            </div>
           </div>
         </section>
 
-        {/* Solution Section */}
-        <section className="bg-gradient-to-br from-primary to-primary/90 text-white py-16 md:py-20">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
-              <div className="flex justify-center mb-6">
-                <div className="bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
-                  <span className="text-sm font-semibold">
-                    {language === 'ar' ? '✅ الحل الأمثل' : '✅ The Perfect Solution'}
-                  </span>
-                </div>
-              </div>
-              <h2 className="text-3xl md:text-5xl font-black mb-6 tracking-tight">
-                {language === 'ar' 
-                  ? 'أودو: النظام الوحيد الذي تحتاجه لإدارة عملك بالكامل'
-                  : 'Odoo: The Only System You Need to Manage Your Entire Business'
-                }
-              </h2>
-              <p className="text-xl mb-8 leading-relaxed">
-                {language === 'ar' 
-                  ? 'احصل على نظام متكامل يربط كل أقسام شركتك في منصة واحدة - من المحاسبة إلى المخازن إلى المبيعات'
-                  : 'Get an integrated system that connects all your company departments in one platform - from accounting to inventory to sales'
-                }
-              </p>
-
-              {/* Benefits */}
-              <div className="grid md:grid-cols-2 gap-6 mb-8">
-                <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm text-left">
-                  <Zap className="w-8 h-8 mb-3 text-yellow-300" />
-                  <h3 className="font-bold text-lg mb-2">
-                    {language === 'ar' ? 'تحسين الكفاءة بنسبة 60%' : '60% Efficiency Improvement'}
-                  </h3>
-                  <p className="text-sm">
-                    {language === 'ar' 
-                      ? 'أتمتة العمليات اليدوية وتقليل الأخطاء البشرية'
-                      : 'Automate manual processes and reduce human errors'
-                    }
-                  </p>
-                </div>
-                <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm text-left">
-                  <TrendingUp className="w-8 h-8 mb-3 text-green-300" />
-                  <h3 className="font-bold text-lg mb-2">
-                    {language === 'ar' ? 'توفير 40% من التكاليف' : '40% Cost Savings'}
-                  </h3>
-                  <p className="text-sm">
-                    {language === 'ar' 
-                      ? 'تقليل الحاجة لأنظمة متعددة ومنع الأخطاء المكلفة'
-                      : 'Reduce need for multiple systems and prevent costly errors'
-                    }
-                  </p>
-                </div>
-                <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm text-left">
-                  <Target className="w-8 h-8 mb-3 text-blue-300" />
-                  <h3 className="font-bold text-lg mb-2">
-                    {language === 'ar' ? 'تقارير في الوقت الفعلي' : 'Real-time Reports'}
-                  </h3>
-                  <p className="text-sm">
-                    {language === 'ar' 
-                      ? 'رؤية واضحة لأداء عملك واتخاذ قرارات مدروسة'
-                      : 'Clear visibility of your business performance and make informed decisions'
-                    }
-                  </p>
-                </div>
-                <div className="bg-white/10 p-6 rounded-lg backdrop-blur-sm text-left">
-                  <Shield className="w-8 h-8 mb-3 text-purple-300" />
-                  <h3 className="font-bold text-lg mb-2">
-                    {language === 'ar' ? 'امتثال كامل للوائح' : 'Full Regulatory Compliance'}
-                  </h3>
-                  <p className="text-small">
-                    {language === 'ar' 
-                      ? 'متوافق مع ZATCA والفوترة الإلكترونية السعودية'
-                      : 'Compliant with ZATCA and Saudi e-invoicing regulations'
-                    }
-                  </p>
-                </div>
-              </div>
-              
-              {/* Product Demonstration with Odoo Screenshots */}
-              <div className="mt-12">
-                <h3 className="text-2xl md:text-3xl font-bold text-center mb-8">
-                  {language === 'ar' ? 'شاهد أودو في العمل' : 'See Odoo in Action'}
-                </h3>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="bg-white/10 rounded-lg p-4 backdrop-blur-sm">
-                    <img 
-                      src={odooOperationsManagement} 
-                      alt={language === 'ar' ? 'إدارة العمليات في أودو' : 'Odoo Operations Management'} 
-                      className="w-full h-auto rounded-lg shadow-lg mb-4"
-                      loading="lazy"
-                    />
-                    <h4 className="font-bold text-lg mb-2">
-                      {language === 'ar' ? 'إدارة العمليات المتكاملة' : 'Integrated Operations Management'}
-                    </h4>
-                    <p className="text-sm">
-                      {language === 'ar' 
-                        ? 'تحكم كامل في جميع عمليات التصنيع والإنتاج من مكان واحد'
-                        : 'Complete control over all manufacturing and production operations from one place'
-                      }
-                    </p>
-                  </div>
-                  
-                  <div className="bg-white/10 rounded-lg p-4 backdrop-blur-sm">
-                    <img 
-                      src={odooProductionAnalysis} 
-                      alt={language === 'ar' ? 'تحليل الإنتاج في أودو' : 'Odoo Production Analysis'} 
-                      className="w-full h-auto rounded-lg shadow-lg mb-4"
-                      loading="lazy"
-                    />
-                    <h4 className="font-bold text-lg mb-2">
-                      {language === 'ar' ? 'تحليلات الإنتاج المتقدمة' : 'Advanced Production Analytics'}
-                    </h4>
-                    <p className="text-sm">
-                      {language === 'ar' 
-                        ? 'تقارير مفصلة وتحليلات في الوقت الفعلي لتحسين الأداء'
-                        : 'Detailed reports and real-time analytics to optimize performance'
-                      }
-                    </p>
-                  </div>
-                  
-                  <div className="bg-white/10 rounded-lg p-4 backdrop-blur-sm">
-                    <img 
-                      src={odooWorkOrdersOverview} 
-                      alt={language === 'ar' ? 'إدارة أوامر العمل' : 'Work Orders Management'} 
-                      className="w-full h-auto rounded-lg shadow-lg mb-4"
-                      loading="lazy"
-                    />
-                    <h4 className="font-bold text-lg mb-2">
-                      {language === 'ar' ? 'إدارة أوامر العمل' : 'Work Orders Management'}
-                    </h4>
-                    <p className="text-sm">
-                      {language === 'ar' 
-                        ? 'تتبع ومراقبة جميع أوامر العمل بكفاءة عالية'
-                        : 'Track and monitor all work orders with high efficiency'
-                      }
-                    </p>
-                  </div>
-                  
-                  <div className="bg-white/10 rounded-lg p-4 backdrop-blur-sm">
-                    <img 
-                      src={odooOeeAnalysis} 
-                      alt={language === 'ar' ? 'تحليل الكفاءة العامة للمعدات' : 'Overall Equipment Effectiveness Analysis'} 
-                      className="w-full h-auto rounded-lg shadow-lg mb-4"
-                      loading="lazy"
-                    />
-                    <h4 className="font-bold text-lg mb-2">
-                      {language === 'ar' ? 'تحليل الكفاءة العامة' : 'Overall Equipment Effectiveness'}
-                    </h4>
-                    <p className="text-sm">
-                      {language === 'ar' 
-                        ? 'قياس وتحليل كفاءة المعدات لتحسين الإنتاجية'
-                        : 'Measure and analyze equipment efficiency to improve productivity'
-                      }
-                    </p>
-                  </div>
-                </div>
-                
-                <div className="text-center mt-8">
-                  <div className="bg-white/10 rounded-lg p-6 backdrop-blur-sm inline-block">
-                    <img 
-                      src={odooIntegratedOverview} 
-                      alt={language === 'ar' ? 'نظرة عامة على أودو المتكامل' : 'Odoo Integrated Overview'} 
-                      className="w-full max-w-md h-auto rounded-lg shadow-lg mb-4"
-                      loading="lazy"
-                    />
-                    <h4 className="font-bold text-lg mb-2">
-                      {language === 'ar' ? 'منصة واحدة لكل شيء' : 'One Platform for Everything'}
-                    </h4>
-                    <p className="text-sm">
-                      {language === 'ar' 
-                        ? 'جميع عمليات عملك في نظام واحد متكامل وسهل الاستخدام'
-                        : 'All your business operations in one integrated and easy-to-use system'
-                      }
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Why Accurate Section */}
-        <section className="py-16 md:py-20">
-          <div className="container mx-auto px-4">
-            <div className="max-w-6xl mx-auto">
-              <div className="text-center mb-12">
-                <h2 className="text-3xl md:text-4xl font-black text-gray-900 mb-4">
-                  {language === 'ar' 
-                    ? 'لماذا أكيوريت هو الخيار الأمثل؟'
-                    : 'Why is Accurate the Best Choice?'
-                  }
-                </h2>
-                <p className="text-lg text-gray-600">
-                  {language === 'ar' 
-                    ? 'أكثر من 10 سنوات من الخبرة المحلية في تنفيذ أنظمة أودو'
-                    : 'Over 10 years of local expertise in Odoo implementation'
-                  }
-                </p>
-              </div>
-              
-              <div className="grid md:grid-cols-3 gap-8 mb-12">
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <Award className="w-8 h-8 text-green-600" />
-                  </div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">
-                    {language === 'ar' ? '100% معدل احتفاظ بالعملاء' : '100% Client Retention Rate'}
-                  </h3>
-                  <p className="text-gray-600">
-                    {language === 'ar' 
-                      ? 'جميع عملائنا يجددون معنا - دليل على جودة خدماتنا'
-                      : 'All our clients renew with us - proof of our service quality'
-                    }
-                  </p>
-                </div>
-                
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <MapPin className="w-8 h-8 text-blue-600" />
-                  </div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">
-                    {language === 'ar' ? 'خبرة محلية سعودية' : 'Saudi Local Expertise'}
-                  </h3>
-                  <p className="text-gray-600">
-                    {language === 'ar' 
-                      ? 'فهم عميق للسوق السعودي والتحديات المحلية'
-                      : 'Deep understanding of Saudi market and local challenges'
-                    }
-                  </p>
-                </div>
-                
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <Users className="w-8 h-8 text-purple-600" />
-                  </div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">
-                    {language === 'ar' ? 'فريق معتمد من أودو' : 'Odoo Certified Team'}
-                  </h3>
-                  <p className="text-gray-600">
-                    {language === 'ar' 
-                      ? 'شريك أودو الرسمي مع فريق من الخبراء المعتمدين'
-                      : 'Official Odoo Partner with certified expert team'
-                    }
-                  </p>
-                </div>
-              </div>
-
-              {/* Success Stats */}
-              <div className="bg-gray-50 rounded-2xl p-8 mb-12">
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                  <div>
-                    <div className="text-3xl font-black text-primary mb-2">200+</div>
-                    <p className="text-sm text-gray-600">
-                      {language === 'ar' ? 'مشروع ناجح' : 'Successful Projects'}
-                    </p>
-                  </div>
-                  <div>
-                    <div className="text-3xl font-black text-primary mb-2">10+</div>
-                    <p className="text-sm text-gray-600">
-                      {language === 'ar' ? 'سنوات خبرة' : 'Years Experience'}
-                    </p>
-                  </div>
-                  <div>
-                    <div className="text-3xl font-black text-primary mb-2">24/7</div>
-                    <p className="text-sm text-gray-600">
-                      {language === 'ar' ? 'دعم فني' : 'Technical Support'}
-                    </p>
-                  </div>
-                  <div>
-                    <div className="text-3xl font-black text-primary mb-2">100%</div>
-                    <p className="text-sm text-gray-600">
-                      {language === 'ar' ? 'رضا العملاء' : 'Client Satisfaction'}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Quote Form Section */}
-        <section className="bg-gradient-to-br from-gray-900 to-black text-white py-16 md:py-20">
+        {/* 2. Why Accurates Section */}
+        <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="text-center mb-12">
-                <h2 className="text-3xl md:text-5xl font-black mb-4 tracking-tight">
-                  {language === 'ar' 
-                    ? 'احصل على عرض سعر مجاني الآن'
-                    : 'Get Your Free Quote Now'
-                  }
-                </h2>
-                <p className="text-xl mb-6">
-                  {language === 'ar' 
-                    ? 'استشارة مجانية وعرض سعر مخصص خلال 24 ساعة'
-                    : 'Free consultation and customized quote within 24 hours'
-                  }
-                </p>
-                <div className="flex items-center justify-center gap-2 text-yellow-300">
-                  <Clock className="w-5 h-5" />
-                  <span className="font-semibold">
-                    {language === 'ar' 
-                      ? 'عرض محدود - وفر 25% على أول مشروع'
-                      : 'Limited Offer - Save 25% on First Project'
-                    }
-                  </span>
+              <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-testid="heading-why-accurates">
+                Why Choose Accurates
+              </h2>
+              <div className="grid md:grid-cols-2 gap-8">
+                <div className="flex items-start gap-4" data-testid="feature-official-partner">
+                  <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <Award className="w-6 h-6 text-blue-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold mb-2">Official Odoo Partner</h3>
+                    <p className="text-gray-600">Proven delivery for Saudi businesses with certified expertise and official partnership status.</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4" data-testid="feature-client-retention">
+                  <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <CheckCircle className="w-6 h-6 text-green-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold mb-2">100% Client Retention</h3>
+                    <p className="text-gray-600">Long-term relationships built on measurable outcomes and exceptional service quality.</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4" data-testid="feature-local-presence">
+                  <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <MapPin className="w-6 h-6 text-purple-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold mb-2">Local Saudi Presence</h3>
+                    <p className="text-gray-600">On-site support from our Dammam office with deep understanding of local business needs.</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4" data-testid="feature-zatca-ready">
+                  <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <Shield className="w-6 h-6 text-orange-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold mb-2">Fast Go-live, ZATCA-ready</h3>
+                    <p className="text-gray-600">Phase-2 controls, QR code generation & comprehensive reporting for full compliance.</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4 md:col-span-2" data-testid="feature-end-to-end">
+                  <div className="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <Target className="w-6 h-6 text-indigo-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-semibold mb-2">End-to-end Services</h3>
+                    <p className="text-gray-600">Complete implementation, migration, training, and ongoing support — everything you need for success.</p>
+                  </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 3. Clients Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto text-center">
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-8 mb-8" data-testid="client-logos">
+                {[1, 2, 3, 4, 5, 6].map((i) => (
+                  <div key={i} className="bg-gray-100 rounded-lg p-8 flex items-center justify-center h-24" data-testid={`logo-placeholder-${i}`}>
+                    <Building2 className="w-8 h-8 text-gray-400" />
+                  </div>
+                ))}
+              </div>
+              <p className="text-gray-600 font-medium" data-testid="text-client-caption">
+                Trusted by teams across the Eastern Province — Dammam • Al Khobar • Dhahran • Jubail • Qatif
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* 4. Testimonials Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-testid="heading-testimonials">
+                What Our Clients Say
+              </h2>
+              <div className="grid md:grid-cols-3 gap-8">
+                <div className="bg-white p-6 rounded-lg shadow-sm" data-testid="testimonial-1">
+                  <p className="text-gray-600 mb-4">"Accurates delivered our Odoo implementation faster than expected with exceptional ZATCA compliance setup. Their local team understood our business perfectly."</p>
+                  <div className="font-semibold text-gray-900">Ahmed Al-Mansouri</div>
+                  <div className="text-sm text-gray-500">Operations Manager — Saudi Manufacturing Co., Dammam</div>
+                </div>
+
+                <div className="bg-white p-6 rounded-lg shadow-sm" data-testid="testimonial-2">
+                  <p className="text-gray-600 mb-4">"The migration from our old system was seamless. No downtime and all our data was preserved perfectly. Outstanding professional service."</p>
+                  <div className="font-semibold text-gray-900">Fatima Al-Zahra</div>
+                  <div className="text-sm text-gray-500">Finance Director — Eastern Trading Ltd., Al Khobar</div>
+                </div>
+
+                <div className="bg-white p-6 rounded-lg shadow-sm" data-testid="testimonial-3">
+                  <p className="text-gray-600 mb-4">"Their ongoing support is unmatched. Any issue gets resolved within hours. True partnership that goes beyond implementation."</p>
+                  <div className="font-semibold text-gray-900">Mohammad Al-Rashid</div>
+                  <div className="text-sm text-gray-500">IT Manager — Gulf Industries, Jubail</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 5. Process Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-testid="heading-process">
+                Our Proven Process
+              </h2>
+              <div className="space-y-8">
+                {[
+                  { step: "1", title: "Assess", description: "Comprehensive analysis of your current processes, systems, and requirements" },
+                  { step: "2", title: "Configure & Localize", description: "Custom Odoo setup tailored for Saudi market with Arabic localization" },
+                  { step: "3", title: "ZATCA Testing", description: "Thorough testing of e-invoicing, QR codes, and compliance reporting" },
+                  { step: "4", title: "Go-Live", description: "Smooth transition with data migration and comprehensive user training" },
+                  { step: "5", title: "Ongoing Support", description: "Continuous optimization, updates, and dedicated local support team" }
+                ].map((item, index) => (
+                  <div key={index} className="flex items-start gap-6" data-testid={`process-step-${index + 1}`}>
+                    <div className="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-lg flex-shrink-0">
+                      {item.step}
+                    </div>
+                    <div>
+                      <h3 className="text-xl font-semibold mb-2">{item.title}</h3>
+                      <p className="text-gray-600">{item.description}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 6. Contact Form Section */}
+        <section id="lead-form" className="py-16 bg-blue-900 text-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-2xl mx-auto">
+              <h2 className="text-3xl md:text-4xl font-bold text-center mb-8" data-testid="heading-contact-form">
+                Get Your Free Consultation
+              </h2>
+              <p className="text-center text-blue-100 mb-8">
+                Fill out the form below and our Odoo experts will contact you to discuss your specific needs.
+              </p>
               
-              <div className="bg-white rounded-2xl p-8 text-gray-900">
-                <Form {...form}>
-                  <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-                    <div className="grid md:grid-cols-2 gap-6">
-                      <FormField
-                        control={form.control}
-                        name="name"
-                        render={({ field }) => (
-                          <FormItem>
-                            <FormLabel className="text-sm font-semibold">
-                              {language === 'ar' ? 'الاسم الكامل *' : 'Full Name *'}
-                            </FormLabel>
-                            <FormControl>
-                              <Input 
-                                placeholder={language === 'ar' ? 'أدخل اسمك الكامل' : 'Enter your full name'} 
-                                {...field} 
-                                data-testid="input-name"
-                                className="border-gray-300 focus:border-primary"
-                              />
-                            </FormControl>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
-                      
-                      <FormField
-                        control={form.control}
-                        name="email"
-                        render={({ field }) => (
-                          <FormItem>
-                            <FormLabel className="text-sm font-semibold">
-                              {language === 'ar' ? 'البريد الإلكتروني *' : 'Email Address *'}
-                            </FormLabel>
-                            <FormControl>
-                              <Input 
-                                type="email" 
-                                placeholder={language === 'ar' ? 'your.email@company.com' : 'your.email@company.com'} 
-                                {...field} 
-                                data-testid="input-email"
-                                className="border-gray-300 focus:border-primary"
-                              />
-                            </FormControl>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
-                    </div>
-                    
-                    <div className="grid md:grid-cols-2 gap-6">
-                      <FormField
-                        control={form.control}
-                        name="phone"
-                        render={({ field }) => (
-                          <FormItem>
-                            <FormLabel className="text-sm font-semibold">
-                              {language === 'ar' ? 'رقم الهاتف *' : 'Phone Number *'}
-                            </FormLabel>
-                            <FormControl>
-                              <Input 
-                                placeholder={language === 'ar' ? '+966 5X XXX XXXX' : '+966 5X XXX XXXX'} 
-                                {...field} 
-                                data-testid="input-phone"
-                                className="border-gray-300 focus:border-primary"
-                              />
-                            </FormControl>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
-                      
-                      <FormField
-                        control={form.control}
-                        name="company"
-                        render={({ field }) => (
-                          <FormItem>
-                            <FormLabel className="text-sm font-semibold">
-                              {language === 'ar' ? 'اسم الشركة *' : 'Company Name *'}
-                            </FormLabel>
-                            <FormControl>
-                              <Input 
-                                placeholder={language === 'ar' ? 'اسم شركتك' : 'Your company name'} 
-                                {...field} 
-                                data-testid="input-company"
-                                className="border-gray-300 focus:border-primary"
-                              />
-                            </FormControl>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
-                    </div>
-                    
-                    <div className="grid md:grid-cols-2 gap-6">
-                      <FormField
-                        control={form.control}
-                        name="industry"
-                        render={({ field }) => (
-                          <FormItem>
-                            <FormLabel className="text-sm font-semibold">
-                              {language === 'ar' ? 'الصناعة *' : 'Industry *'}
-                            </FormLabel>
-                            <Select onValueChange={field.onChange} defaultValue={field.value}>
-                              <FormControl>
-                                <SelectTrigger data-testid="select-industry" className="border-gray-300 focus:border-primary">
-                                  <SelectValue placeholder={language === 'ar' ? 'اختر الصناعة' : 'Select industry'} />
-                                </SelectTrigger>
-                              </FormControl>
-                              <SelectContent>
-                                <SelectItem value="manufacturing">{language === 'ar' ? 'التصنيع' : 'Manufacturing'}</SelectItem>
-                                <SelectItem value="trading">{language === 'ar' ? 'التجارة' : 'Trading'}</SelectItem>
-                                <SelectItem value="services">{language === 'ar' ? 'الخدمات' : 'Services'}</SelectItem>
-                                <SelectItem value="retail">{language === 'ar' ? 'التجزئة' : 'Retail'}</SelectItem>
-                                <SelectItem value="construction">{language === 'ar' ? 'البناء والمقاولات' : 'Construction'}</SelectItem>
-                                <SelectItem value="healthcare">{language === 'ar' ? 'الرعاية الصحية' : 'Healthcare'}</SelectItem>
-                                <SelectItem value="education">{language === 'ar' ? 'التعليم' : 'Education'}</SelectItem>
-                                <SelectItem value="logistics">{language === 'ar' ? 'اللوجستيات' : 'Logistics'}</SelectItem>
-                                <SelectItem value="other">{language === 'ar' ? 'أخرى' : 'Other'}</SelectItem>
-                              </SelectContent>
-                            </Select>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
-                      
-                      <FormField
-                        control={form.control}
-                        name="employees"
-                        render={({ field }) => (
-                          <FormItem>
-                            <FormLabel className="text-sm font-semibold">
-                              {language === 'ar' ? 'عدد الموظفين *' : 'Number of Employees *'}
-                            </FormLabel>
-                            <Select onValueChange={field.onChange} defaultValue={field.value}>
-                              <FormControl>
-                                <SelectTrigger data-testid="select-employees" className="border-gray-300 focus:border-primary">
-                                  <SelectValue placeholder={language === 'ar' ? 'اختر العدد' : 'Select number'} />
-                                </SelectTrigger>
-                              </FormControl>
-                              <SelectContent>
-                                <SelectItem value="1-10">{language === 'ar' ? '1-10 موظفين' : '1-10 employees'}</SelectItem>
-                                <SelectItem value="11-50">{language === 'ar' ? '11-50 موظف' : '11-50 employees'}</SelectItem>
-                                <SelectItem value="51-200">{language === 'ar' ? '51-200 موظف' : '51-200 employees'}</SelectItem>
-                                <SelectItem value="201-500">{language === 'ar' ? '201-500 موظف' : '201-500 employees'}</SelectItem>
-                                <SelectItem value="500+">{language === 'ar' ? 'أكثر من 500 موظف' : '500+ employees'}</SelectItem>
-                              </SelectContent>
-                            </Select>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
-                    </div>
-                    
-                    <div className="grid md:grid-cols-2 gap-6">
-                      <FormField
-                        control={form.control}
-                        name="currentSystem"
-                        render={({ field }) => (
-                          <FormItem>
-                            <FormLabel className="text-sm font-semibold">
-                              {language === 'ar' ? 'النظام الحالي' : 'Current System'}
-                            </FormLabel>
-                            <FormControl>
-                              <Input 
-                                placeholder={language === 'ar' ? 'Excel, SAP, Oracle, أخرى...' : 'Excel, SAP, Oracle, Others...'} 
-                                {...field} 
-                                data-testid="input-current-system"
-                                className="border-gray-300 focus:border-primary"
-                              />
-                            </FormControl>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
-                      
-                      <FormField
-                        control={form.control}
-                        name="urgency"
-                        render={({ field }) => (
-                          <FormItem>
-                            <FormLabel className="text-sm font-semibold">
-                              {language === 'ar' ? 'الإطار الزمني للتنفيذ *' : 'Implementation Timeframe *'}
-                            </FormLabel>
-                            <Select onValueChange={field.onChange} defaultValue={field.value}>
-                              <FormControl>
-                                <SelectTrigger data-testid="select-urgency" className="border-gray-300 focus:border-primary">
-                                  <SelectValue placeholder={language === 'ar' ? 'اختر الإطار الزمني' : 'Select timeframe'} />
-                                </SelectTrigger>
-                              </FormControl>
-                              <SelectContent>
-                                <SelectItem value="immediate">{language === 'ar' ? 'فوري (خلال شهر)' : 'Immediate (within 1 month)'}</SelectItem>
-                                <SelectItem value="3months">{language === 'ar' ? 'خلال 3 شهور' : 'Within 3 months'}</SelectItem>
-                                <SelectItem value="6months">{language === 'ar' ? 'خلال 6 شهور' : 'Within 6 months'}</SelectItem>
-                                <SelectItem value="planning">{language === 'ar' ? 'مرحلة التخطيط' : 'Planning phase'}</SelectItem>
-                              </SelectContent>
-                            </Select>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
-                    </div>
-                    
+              <Form {...form}>
+                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6" data-testid="form-lead">
+                  <div className="grid md:grid-cols-2 gap-6">
                     <FormField
                       control={form.control}
-                      name="message"
+                      name="name"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel className="text-sm font-semibold">
-                            {language === 'ar' ? 'تفاصيل إضافية (اختياري)' : 'Additional Details (Optional)'}
-                          </FormLabel>
+                          <FormLabel className="text-white">Name *</FormLabel>
                           <FormControl>
-                            <Textarea 
-                              placeholder={language === 'ar' ? 'أخبرنا المزيد عن احتياجاتك...' : 'Tell us more about your requirements...'} 
-                              rows={4} 
-                              {...field} 
-                              data-testid="textarea-message"
-                              className="border-gray-300 focus:border-primary"
-                            />
+                            <Input {...field} placeholder="Your full name" className="bg-white text-gray-900" data-testid="input-name" />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
                       )}
                     />
-                    
-                    <div className="text-center pt-6">
-                      <Button 
-                        type="submit" 
-                        disabled={isSubmitting} 
-                        size="lg" 
-                        className="w-full md:w-auto px-12 py-4 text-lg font-bold rounded-full bg-gradient-to-r from-primary to-primary/90 hover:from-primary/90 hover:to-primary text-white shadow-lg hover:shadow-xl transition-all duration-300"
-                        data-testid="button-submit"
-                      >
-                        {isSubmitting ? (
-                          <div className="flex items-center gap-2">
-                            <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
-                            {language === 'ar' ? 'جاري الإرسال...' : 'Sending...'}
-                          </div>
-                        ) : (
-                          <div className="flex items-center gap-2">
-                            {language === 'ar' ? 'احصل على عرض سعر مجاني' : 'Get Free Quote'}
-                            <ArrowRight className="w-5 h-5" />
-                          </div>
-                        )}
-                      </Button>
-                      <p className="text-sm text-gray-500 mt-3">
-                        {language === 'ar' 
-                          ? 'سنتواصل معك خلال 24 ساعة أو أقل'
-                          : "We'll contact you within 24 hours or less"
-                        }
-                      </p>
-                    </div>
-                  </form>
-                </Form>
-              </div>
+
+                    <FormField
+                      control={form.control}
+                      name="phone"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel className="text-white">Phone/WhatsApp *</FormLabel>
+                          <FormControl>
+                            <Input {...field} placeholder="+966 50 123 4567" className="bg-white text-gray-900" data-testid="input-phone" />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                  </div>
+
+                  <div className="grid md:grid-cols-2 gap-6">
+                    <FormField
+                      control={form.control}
+                      name="company"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel className="text-white">Company *</FormLabel>
+                          <FormControl>
+                            <Input {...field} placeholder="Your company name" className="bg-white text-gray-900" data-testid="input-company" />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+
+                    <FormField
+                      control={form.control}
+                      name="city"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel className="text-white">City *</FormLabel>
+                          <FormControl>
+                            <Input {...field} placeholder="Dammam, Al Khobar, etc." className="bg-white text-gray-900" data-testid="input-city" />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                  </div>
+
+                  <FormField
+                    control={form.control}
+                    name="service"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel className="text-white">Service Needed *</FormLabel>
+                        <Select onValueChange={field.onChange} defaultValue={field.value}>
+                          <FormControl>
+                            <SelectTrigger className="bg-white text-gray-900" data-testid="select-service">
+                              <SelectValue placeholder="Select service needed" />
+                            </SelectTrigger>
+                          </FormControl>
+                          <SelectContent>
+                            <SelectItem value="Implementation">Implementation</SelectItem>
+                            <SelectItem value="Migration">Migration</SelectItem>
+                            <SelectItem value="Support">Support</SelectItem>
+                            <SelectItem value="ZATCA">ZATCA</SelectItem>
+                          </SelectContent>
+                        </Select>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+
+                  <FormField
+                    control={form.control}
+                    name="email"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel className="text-white">Email (optional)</FormLabel>
+                        <FormControl>
+                          <Input {...field} type="email" placeholder="your.email@company.com" className="bg-white text-gray-900" data-testid="input-email" />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+
+                  {/* Hidden UTM fields */}
+                  <input type="hidden" {...form.register("utmSource")} />
+                  <input type="hidden" {...form.register("utmMedium")} />
+                  <input type="hidden" {...form.register("utmCampaign")} />
+                  <input type="hidden" {...form.register("utmTerm")} />
+                  <input type="hidden" {...form.register("utmContent")} />
+                  <input type="hidden" {...form.register("gclid")} />
+
+                  <Button 
+                    type="submit" 
+                    size="lg" 
+                    disabled={isSubmitting}
+                    className="w-full bg-orange-500 hover:bg-orange-600 text-white py-4 text-lg"
+                    data-testid="button-submit"
+                  >
+                    {isSubmitting ? "Sending..." : "Get Free Consultation"}
+                  </Button>
+
+                  <p className="text-xs text-blue-200 text-center" data-testid="text-reply-time">
+                    Average reply time during business hours: 3–5 minutes
+                  </p>
+                </form>
+              </Form>
             </div>
           </div>
         </section>
 
-        {/* Trust Section */}
-        <section className="bg-gray-50 py-12">
+        {/* 7. FAQ Section */}
+        <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="max-w-6xl mx-auto">
-              <div className="text-center mb-8">
-                <div className="flex items-center justify-center gap-2 mb-4">
-                  <Shield className="w-6 h-6 text-green-600" />
-                  <span className="font-semibold text-gray-700">
-                    {language === 'ar' ? 'معتمد ومضمون' : 'Certified & Guaranteed'}
-                  </span>
-                </div>
-                <div className="grid md:grid-cols-3 gap-6 text-sm text-gray-600 mb-8">
-                  <div className="flex items-center justify-center gap-2">
-                    <CheckCircle className="w-5 h-5 text-green-500" />
-                    <span>{language === 'ar' ? 'شريك أودو الرسمي' : 'Official Odoo Partner'}</span>
-                  </div>
-                  <div className="flex items-center justify-center gap-2">
-                    <CheckCircle className="w-5 h-5 text-green-500" />
-                    <span>{language === 'ar' ? 'متوافق مع ZATCA' : 'ZATCA Compliant'}</span>
-                  </div>
-                  <div className="flex items-center justify-center gap-2">
-                    <CheckCircle className="w-5 h-5 text-green-500" />
-                    <span>{language === 'ar' ? 'دعم مدى الحياة' : 'Lifetime Support'}</span>
-                  </div>
-                </div>
-              </div>
-              
-              {/* Saudi Compliance Visualization */}
-              <div className="bg-white rounded-lg p-6 shadow-lg">
-                <h3 className="text-xl font-bold text-center text-gray-900 mb-6">
-                  {language === 'ar' ? 'امتثال شامل للوائح السعودية' : 'Complete Saudi Regulatory Compliance'}
-                </h3>
-                <div className="flex justify-center">
-                  <img 
-                    src={saudiComplianceSpectrum} 
-                    alt={language === 'ar' ? 'طيف الامتثال التنظيمي السعودي' : 'Saudi Regulatory Compliance Spectrum'} 
-                    className="w-full max-w-2xl h-auto rounded-lg shadow-md"
-                    loading="lazy"
-                  />
-                </div>
-                <p className="text-sm text-gray-600 text-center mt-4">
-                  {language === 'ar' 
-                    ? 'حلول أودو متوافقة بالكامل مع جميع اللوائح السعودية بما في ذلك ZATCA والفوترة الإلكترونية'
-                    : 'Odoo solutions are fully compliant with all Saudi regulations including ZATCA and e-invoicing'
+            <div className="max-w-4xl mx-auto">
+              <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-testid="heading-faq">
+                Frequently Asked Questions
+              </h2>
+              <div className="space-y-4">
+                {[
+                  {
+                    question: "What does Official Odoo Partner status mean?",
+                    answer: "As an Official Odoo Partner, we have direct access to Odoo's latest updates, specialized training, and technical support. This ensures we deliver certified solutions with the highest quality standards and stay current with all platform developments."
+                  },
+                  {
+                    question: "How does Odoo ensure ZATCA compliance?",
+                    answer: "Odoo includes built-in ZATCA e-invoicing features with QR code generation, Arabic/English invoice templates, and automated tax reporting. We configure everything for Phase-2 compliance including integration with ZATCA's Fatoora system."
+                  },
+                  {
+                    question: "What's the typical implementation timeline?",
+                    answer: "Most implementations complete within 7–21 days depending on complexity. Simple setups can go live in a week, while complex multi-module implementations may take up to 3 weeks. We provide detailed timelines during consultation."
+                  },
+                  {
+                    question: "Can you help migrate from our current system?",
+                    answer: "Yes, we specialize in data migration from legacy systems, Excel files, SAP, QuickBooks, and other ERP systems. Our migration process preserves your historical data while ensuring accuracy and integrity."
+                  },
+                  {
+                    question: "Do you provide on-site support in Eastern Province?",
+                    answer: "Absolutely. Our Dammam office serves the entire Eastern Province including Al Khobar, Dhahran, Jubail, Qatif, and surrounding areas. We provide on-site implementation, training, and ongoing support as needed."
+                  },
+                  {
+                    question: "What's included in your post go-live support?",
+                    answer: "Our support includes bug fixes, user training, system optimization, regular updates, and technical assistance. We also provide ongoing consultation for business process improvements and module additions as your business grows."
                   }
-                </p>
+                ].map((faq, index) => (
+                  <div key={index} className="bg-white rounded-lg shadow-sm" data-testid={`faq-${index + 1}`}>
+                    <button
+                      className="w-full text-left p-6 flex justify-between items-start gap-4 hover:bg-gray-50"
+                      onClick={() => toggleFaq(index)}
+                      data-testid={`button-faq-${index + 1}`}
+                    >
+                      <h3 className="font-semibold text-gray-900">{faq.question}</h3>
+                      {expandedFaq === index ? 
+                        <ChevronUp className="w-5 h-5 text-gray-500 flex-shrink-0 mt-1" /> : 
+                        <ChevronDown className="w-5 h-5 text-gray-500 flex-shrink-0 mt-1" />
+                      }
+                    </button>
+                    {expandedFaq === index && (
+                      <div className="px-6 pb-6" data-testid={`faq-answer-${index + 1}`}>
+                        <p className="text-gray-600">{faq.answer}</p>
+                      </div>
+                    )}
+                  </div>
+                ))}
               </div>
             </div>
           </div>
