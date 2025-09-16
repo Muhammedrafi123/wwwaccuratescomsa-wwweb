@@ -161,9 +161,13 @@ function Router() {
           <Route path="/services/zatca-e-invoicing" component={ZatcaInvoicing} />
           
           {/* Landing Pages Routes */}
-          <Route path="/ads/odoo-saudi-arabia" component={GoogleAdsLanding} />
+          <Route path="/odoo-saudi-arabia" component={GoogleAdsLanding} />
           <Route path="/ads/odoo-dammam" component={() => { 
-            window.location.replace('/ads/odoo-saudi-arabia'); 
+            window.location.replace('/odoo-saudi-arabia'); 
+            return null; 
+          }} />
+          <Route path="/ads/odoo-saudi-arabia" component={() => { 
+            window.location.replace('/odoo-saudi-arabia'); 
             return null; 
           }} />
           
