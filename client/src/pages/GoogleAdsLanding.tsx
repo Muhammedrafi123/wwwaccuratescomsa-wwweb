@@ -127,7 +127,7 @@ export default function GoogleAdsLanding() {
       setIsSubmitted(true);
       toast({
         title: "Request Sent Successfully!",
-        description: "We'll contact you within 3-5 minutes during business hours.",
+        description: "We'll contact you soon during business hours.",
         variant: "default",
       });
     } catch (error) {
@@ -166,9 +166,18 @@ export default function GoogleAdsLanding() {
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
               Thank You for Your Request!
             </h1>
-            <p className="text-lg text-gray-700 mb-8">
-              Your consultation request has been received successfully. One of our certified Odoo experts will contact you within 3-5 minutes during business hours to discuss your requirements.
+            <p className="text-lg text-gray-700 mb-6">
+              Your consultation request has been received successfully. One of our certified Odoo experts will contact you soon during business hours to discuss your requirements.
             </p>
+            <div className="mb-8">
+              <Button 
+                className="bg-primary hover:bg-primary/90 text-white px-6 py-2"
+                onClick={() => window.open('https://accurates.com.sa/', '_blank')}
+                data-testid="button-visit-website"
+              >
+                Visit Our Website
+              </Button>
+            </div>
             <div className="bg-white rounded-lg p-6 shadow-lg">
               <h2 className="text-xl font-semibold text-gray-900 mb-4">What's Next?</h2>
               <div className="space-y-3 text-left">
