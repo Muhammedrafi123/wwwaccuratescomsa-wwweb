@@ -240,7 +240,7 @@ export default function GoogleAdsLanding() {
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold mb-2">Official Odoo Partner</h3>
-                    <p className="text-gray-600">Proven delivery for Saudi businesses with certified expertise and official partnership status.</p>
+                    <p className="text-gray-600">Reliable service for Saudi businesses with certified expertise and official partnership status.</p>
                   </div>
                 </div>
 
@@ -250,7 +250,7 @@ export default function GoogleAdsLanding() {
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold mb-2">100% Client Retention</h3>
-                    <p className="text-gray-600">Long-term relationships built on measurable outcomes and exceptional service quality.</p>
+                    <p className="text-gray-600">Long-term relationships built on real results and excellent service quality.</p>
                   </div>
                 </div>
 
@@ -260,7 +260,7 @@ export default function GoogleAdsLanding() {
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold mb-2">Local Saudi Presence</h3>
-                    <p className="text-gray-600">On-site support from our Dammam office with deep understanding of local business needs.</p>
+                    <p className="text-gray-600">On-site support from our Dammam office with clear understanding of local business needs.</p>
                   </div>
                 </div>
 
@@ -270,7 +270,7 @@ export default function GoogleAdsLanding() {
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold mb-2">Fast Go-live, ZATCA-ready</h3>
-                    <p className="text-gray-600">Phase-2 controls, QR code generation & comprehensive reporting for full compliance.</p>
+                    <p className="text-gray-600">Phase 2 controls, QR code generation and detailed reporting for full compliance.</p>
                   </div>
                 </div>
 
@@ -279,8 +279,8 @@ export default function GoogleAdsLanding() {
                     <Target className="w-6 h-6 text-secondary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold mb-2">End-to-end Services</h3>
-                    <p className="text-gray-600">Complete implementation, migration, training, and ongoing support — everything you need for success.</p>
+                    <h3 className="text-xl font-semibold mb-2">Complete Business Services</h3>
+                    <p className="text-gray-600">Full implementation, migration, training, and ongoing support for your business success.</p>
                   </div>
                 </div>
               </div>
@@ -328,21 +328,21 @@ export default function GoogleAdsLanding() {
               </h2>
               <div className="grid md:grid-cols-3 gap-8">
                 <div className="bg-white p-6 rounded-lg shadow-sm" data-testid="testimonial-1">
-                  <p className="text-gray-600 mb-4">"Accurates delivered our Odoo implementation faster than expected with exceptional ZATCA compliance setup. Their local team understood our business perfectly."</p>
-                  <div className="font-semibold text-gray-900">Ahmed Al-Mansouri</div>
-                  <div className="text-sm text-gray-500">Operations Manager — Saudi Manufacturing Co., Dammam</div>
+                  <p className="text-gray-600 mb-4">"We are extremely satisfied with the after-sales support provided by Accurate Management System. After transitioning from another service provider, we have experienced a significant improvement in the quality of support and service. We highly recommend Accurate Management System to other companies seeking reliable solutions."</p>
+                  <div className="font-semibold text-gray-900">Ahmed Shkoukani</div>
+                  <div className="text-sm text-gray-500">Group Finance Director — Tanajib Group, Saudi Arabia</div>
                 </div>
 
                 <div className="bg-white p-6 rounded-lg shadow-sm" data-testid="testimonial-2">
-                  <p className="text-gray-600 mb-4">"The migration from our old system was seamless. No downtime and all our data was preserved perfectly. Outstanding professional service."</p>
-                  <div className="font-semibold text-gray-900">Fatima Al-Zahra</div>
-                  <div className="text-sm text-gray-500">Finance Director — Eastern Trading Ltd., Al Khobar</div>
+                  <p className="text-gray-600 mb-4">"Accurate Management System has greatly improved our business operations with its ERP solution. Their expertise in multi-company management has streamlined our processes and improved decision-making. The team is professional, supportive, and always available when needed."</p>
+                  <div className="font-semibold text-gray-900">Sirajudheen Thambi</div>
+                  <div className="text-sm text-gray-500">General Manager — Industrial Technology Co. Ltd, Saudi Arabia</div>
                 </div>
 
                 <div className="bg-white p-6 rounded-lg shadow-sm" data-testid="testimonial-3">
-                  <p className="text-gray-600 mb-4">"Their ongoing support is unmatched. Any issue gets resolved within hours. True partnership that goes beyond implementation."</p>
-                  <div className="font-semibold text-gray-900">Mohammad Al-Rashid</div>
-                  <div className="text-sm text-gray-500">IT Manager — Gulf Industries, Jubail</div>
+                  <p className="text-gray-600 mb-4">"I was very pleased with the work and efforts provided. They really have the ground level of understanding of the systems I was working with. I will definitely hire them again."</p>
+                  <div className="font-semibold text-gray-900">Daniel Santiago</div>
+                  <div className="text-sm text-gray-500">Owner — Finally Good IT, USA</div>
                 </div>
               </div>
             </div>
@@ -358,11 +358,11 @@ export default function GoogleAdsLanding() {
               </h2>
               <div className="space-y-8">
                 {[
-                  { step: "1", title: "Assess", description: "Comprehensive analysis of your current processes, systems, and requirements" },
+                  { step: "1", title: "Assess", description: "Detailed analysis of your current processes, systems, and requirements" },
                   { step: "2", title: "Configure & Localize", description: "Custom Odoo setup tailored for Saudi market with Arabic localization" },
                   { step: "3", title: "ZATCA Testing", description: "Thorough testing of e-invoicing, QR codes, and compliance reporting" },
-                  { step: "4", title: "Go-Live", description: "Smooth transition with data migration and comprehensive user training" },
-                  { step: "5", title: "Ongoing Support", description: "Continuous optimization, updates, and dedicated local support team" }
+                  { step: "4", title: "Go Live", description: "Smooth transition with data migration and complete user training" },
+                  { step: "5", title: "Ongoing Support", description: "Regular updates, improvements, and dedicated local support team" }
                 ].map((item, index) => (
                   <div key={index} className="flex items-start gap-6" data-testid={`process-step-${index + 1}`}>
                     <div className="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold text-lg flex-shrink-0">
@@ -548,7 +548,7 @@ export default function GoogleAdsLanding() {
                   },
                   {
                     question: "What's included in your post go-live support?",
-                    answer: "Our support includes bug fixes, user training, system optimization, regular updates, and technical assistance. We also provide ongoing consultation for business process improvements and module additions as your business grows."
+                    answer: "Our support includes bug fixes, user training, system improvements, regular updates, and technical assistance. We also provide ongoing consultation for business process enhancements and module additions as your business grows."
                   }
                 ].map((faq, index) => (
                   <div key={index} className="bg-white rounded-lg shadow-sm" data-testid={`faq-${index + 1}`}>
