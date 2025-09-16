@@ -64,6 +64,37 @@ app.use((req, res, next) => {
 });
 
 (async () => {
+  // Health check endpoint for deployment readiness verification
+  app.get("/health", (req, res) => {
+    const healthCheck = {
+      uptime: process.uptime(),
+      message: 'OK',
+      timestamp: Date.now(),
+      status: 'healthy',
+      version: process.env.npm_package_version || '1.0.0',
+      environment: process.env.NODE_ENV || 'development'
+    };
+    
+    try {
+      res.setHeader('Content-Type', 'application/json');
+      res.status(200).json(healthCheck);
+    } catch (error) {
+      healthCheck.message = error instanceof Error ? error.message : 'Unknown error';
+      healthCheck.status = 'error';
+      res.status(503).json(healthCheck);
+    }
+  });
+
+  // Alternative health endpoint for readiness checks
+  app.get("/api/health", (req, res) => {
+    res.setHeader('Content-Type', 'application/json');
+    res.status(200).json({ 
+      status: 'ready',
+      timestamp: new Date().toISOString(),
+      server: 'running'
+    });
+  });
+
   // Google Search Console verification file (must be before Vite setup)
   app.get("/google70c30ca0cfae315a.html", (req, res) => {
     res.setHeader('Content-Type', 'text/html');
@@ -294,12 +325,52 @@ app.use((req, res, next) => {
   
   const server = await registerRoutes(app);
 
-  app.use((err: any, _req: Request, res: Response, _next: NextFunction) => {
+  // Enhanced error handling middleware with better logging
+  app.use((err: any, req: Request, res: Response, next: NextFunction) => {
     const status = err.status || err.statusCode || 500;
     const message = err.message || "Internal Server Error";
+    
+    // Log the error with context for debugging
+    const errorLog = {
+      timestamp: new Date().toISOString(),
+      method: req.method,
+      url: req.url,
+      status,
+      message,
+      stack: err.stack,
+      userAgent: req.get('User-Agent'),
+      ip: req.ip || req.connection.remoteAddress
+    };
+    
+    // Don't log 4xx client errors as server errors
+    if (status >= 500) {
+      console.error('Server Error:', JSON.stringify(errorLog, null, 2));
+    } else if (status >= 400) {
+      console.warn('Client Error:', JSON.stringify({
+        timestamp: errorLog.timestamp,
+        method: errorLog.method,
+        url: errorLog.url,
+        status: errorLog.status,
+        message: errorLog.message
+      }, null, 2));
+    }
 
-    res.status(status).json({ message });
-    throw err;
+    // Send appropriate response based on error type
+    const isDevelopment = app.get("env") === "development";
+    const responseBody: any = {
+      status: 'error',
+      message,
+      timestamp: new Date().toISOString()
+    };
+
+    // Include stack trace in development for debugging
+    if (isDevelopment && err.stack) {
+      responseBody.stack = err.stack;
+    }
+
+    res.status(status).json(responseBody);
+    
+    // Don't throw the error, just log it
   });
 
   // importantly only setup vite in development and after
@@ -321,5 +392,61 @@ app.use((req, res, next) => {
     reusePort: true,
   }, () => {
     log(`serving on port ${port}`);
+    log(`Server environment: ${process.env.NODE_ENV || 'development'}`);
+    log(`Server uptime: ${process.uptime().toFixed(2)}s`);
+    log(`Health check available at: http://0.0.0.0:${port}/health`);
+    log(`API health check available at: http://0.0.0.0:${port}/api/health`);
+  });
+
+  // Graceful shutdown handling for deployment lifecycle
+  let isShuttingDown = false;
+  const gracefulShutdown = (signal: string) => {
+    if (isShuttingDown) {
+      console.log(`${signal} signal received but shutdown already in progress`);
+      return;
+    }
+    
+    isShuttingDown = true;
+    log(`${signal} signal received: closing HTTP server gracefully`);
+    
+    server.close((err) => {
+      if (err) {
+        console.error('Error during server shutdown:', err);
+        process.exit(1);
+      }
+      
+      log('HTTP server closed gracefully');
+      
+      // Close database connections if any
+      try {
+        // Add any cleanup code here (database connections, etc.)
+        log('Cleanup completed successfully');
+      } catch (error) {
+        console.error('Error during cleanup:', error);
+      }
+      
+      process.exit(0);
+    });
+
+    // Force close server after 30 seconds
+    setTimeout(() => {
+      console.error('Could not close connections in time, forcefully shutting down');
+      process.exit(1);
+    }, 30000);
+  };
+
+  // Listen for shutdown signals
+  process.on('SIGTERM', () => gracefulShutdown('SIGTERM'));
+  process.on('SIGINT', () => gracefulShutdown('SIGINT'));
+
+  // Handle uncaught exceptions and unhandled rejections
+  process.on('uncaughtException', (error) => {
+    console.error('Uncaught Exception:', error);
+    gracefulShutdown('UNCAUGHT_EXCEPTION');
+  });
+
+  process.on('unhandledRejection', (reason, promise) => {
+    console.error('Unhandled Rejection at:', promise, 'reason:', reason);
+    gracefulShutdown('UNHANDLED_REJECTION');
   });
 })();
