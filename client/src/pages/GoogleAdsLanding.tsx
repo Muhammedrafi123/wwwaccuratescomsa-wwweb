@@ -195,9 +195,9 @@ export default function GoogleAdsLanding() {
   return (
     <>
       <SEO 
-        title="Official Odoo Partner in Dammam & Nearby Cities | Accurate"
-        description="Implementation • Migration • Support • ZATCA-ready — fast, reliable delivery with local Saudi presence from official Odoo Partner in Dammam."
-        keywords={["Official Odoo Partner", "Dammam", "ZATCA ready", "Odoo implementation", "local Saudi presence"]}
+        title="Official Odoo Partner in Saudi Arabia | Accurate"
+        description="Implementation • Migration • Support • ZATCA-ready — fast, reliable delivery with local Saudi presence from official Odoo Partner in Saudi Arabia."
+        keywords={["Official Odoo Partner", "Saudi Arabia", "ZATCA ready", "Odoo implementation", "local Saudi presence"]}
       />
       
       <div className="min-h-screen bg-white">
@@ -206,7 +206,7 @@ export default function GoogleAdsLanding() {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight" data-testid="hero-heading">
-                Official Odoo Partner in Dammam & Nearby Cities
+                Official Odoo Partner in Saudi Arabia
               </h1>
               <p className="text-xl md:text-2xl mb-8 text-primary-foreground/90 leading-relaxed" data-testid="hero-subhead">
                 Implementation • Migration • Support • ZATCA-ready — fast, reliable delivery with local Saudi presence
