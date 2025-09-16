@@ -239,7 +239,7 @@ export default function GoogleAdsLanding() {
                     <Award className="w-6 h-6 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold mb-2">Official Odoo Partner</h3>
+                    <h3 className="text-xl font-bold mb-2">Official Odoo Partner</h3>
                     <p className="text-gray-600">Reliable service for Saudi businesses with certified expertise and official partnership status.</p>
                   </div>
                 </div>
@@ -249,7 +249,7 @@ export default function GoogleAdsLanding() {
                     <CheckCircle className="w-6 h-6 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold mb-2">100% Client Retention</h3>
+                    <h3 className="text-xl font-bold mb-2">100% Client Retention</h3>
                     <p className="text-gray-600">Long-term relationships built on real results and excellent service quality.</p>
                   </div>
                 </div>
@@ -259,7 +259,7 @@ export default function GoogleAdsLanding() {
                     <MapPin className="w-6 h-6 text-secondary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold mb-2">Local Saudi Presence</h3>
+                    <h3 className="text-xl font-bold mb-2">Local Saudi Presence</h3>
                     <p className="text-gray-600">On-site support from our Dammam office with clear understanding of local business needs.</p>
                   </div>
                 </div>
@@ -269,7 +269,7 @@ export default function GoogleAdsLanding() {
                     <Shield className="w-6 h-6 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold mb-2">Fast Go-live, ZATCA-ready</h3>
+                    <h3 className="text-xl font-bold mb-2">Fast Go-live, ZATCA-ready</h3>
                     <p className="text-gray-600">Phase 2 controls, QR code generation and detailed reporting for full compliance.</p>
                   </div>
                 </div>
@@ -279,7 +279,7 @@ export default function GoogleAdsLanding() {
                     <Target className="w-6 h-6 text-secondary" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold mb-2">Complete Business Services</h3>
+                    <h3 className="text-xl font-bold mb-2">Complete Business Services</h3>
                     <p className="text-gray-600">Full implementation, migration, training, and ongoing support for your business success.</p>
                   </div>
                 </div>
@@ -369,7 +369,7 @@ export default function GoogleAdsLanding() {
                       {item.step}
                     </div>
                     <div>
-                      <h3 className="text-xl font-semibold mb-2">{item.title}</h3>
+                      <h3 className="text-xl font-bold mb-2">{item.title}</h3>
                       <p className="text-gray-600">{item.description}</p>
                     </div>
                   </div>
@@ -557,7 +557,7 @@ export default function GoogleAdsLanding() {
                       onClick={() => toggleFaq(index)}
                       data-testid={`button-faq-${index + 1}`}
                     >
-                      <h3 className="font-semibold text-gray-900">{faq.question}</h3>
+                      <h3 className="font-bold text-gray-900">{faq.question}</h3>
                       {expandedFaq === index ? 
                         <ChevronUp className="w-5 h-5 text-gray-500 flex-shrink-0 mt-1" /> : 
                         <ChevronDown className="w-5 h-5 text-gray-500 flex-shrink-0 mt-1" />
