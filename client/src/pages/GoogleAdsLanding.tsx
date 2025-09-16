@@ -233,55 +233,45 @@ export default function GoogleAdsLanding() {
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-testid="heading-why-accurates">
                 Why Choose Accurates
               </h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="flex items-start gap-4" data-testid="feature-official-partner">
-                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <Award className="w-6 h-6 text-primary" />
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-trusted-partner">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <Award className="w-6 h-6 text-primary" />
+                    </div>
+                    <h3 className="text-xl font-black text-black">Trusted Partnership</h3>
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black text-black mb-2">Official Odoo Partner</h3>
-                    <p className="text-gray-600">Reliable service for Saudi businesses with certified expertise and official partnership status.</p>
-                  </div>
+                  <p className="text-gray-600">Official Odoo Partner with 100% client retention. Certified expertise and proven track record with long-term relationships built on real results.</p>
                 </div>
 
-                <div className="flex items-start gap-4" data-testid="feature-client-retention">
-                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <CheckCircle className="w-6 h-6 text-primary" />
+                <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-local-presence">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <MapPin className="w-6 h-6 text-secondary" />
+                    </div>
+                    <h3 className="text-xl font-black text-black">Local Saudi Presence</h3>
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black text-black mb-2">100% Client Retention</h3>
-                    <p className="text-gray-600">Long-term relationships built on real results and excellent service quality.</p>
-                  </div>
+                  <p className="text-gray-600">On-site support from our Dammam office with clear understanding of local business needs and cultural requirements.</p>
                 </div>
 
-                <div className="flex items-start gap-4" data-testid="feature-local-presence">
-                  <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <MapPin className="w-6 h-6 text-secondary" />
+                <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-zatca-ready">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <Shield className="w-6 h-6 text-primary" />
+                    </div>
+                    <h3 className="text-xl font-black text-black">ZATCA-Ready Solutions</h3>
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black text-black mb-2">Local Saudi Presence</h3>
-                    <p className="text-gray-600">On-site support from our Dammam office with clear understanding of local business needs.</p>
-                  </div>
+                  <p className="text-gray-600">Fast go-live with Phase 2 controls, QR code generation, and detailed reporting for full Saudi compliance requirements.</p>
                 </div>
 
-                <div className="flex items-start gap-4" data-testid="feature-zatca-ready">
-                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <Shield className="w-6 h-6 text-primary" />
+                <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-complete-services">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <Target className="w-6 h-6 text-secondary" />
+                    </div>
+                    <h3 className="text-xl font-black text-black">Complete Business Services</h3>
                   </div>
-                  <div>
-                    <h3 className="text-xl font-black text-black mb-2">Fast Go-live, ZATCA-ready</h3>
-                    <p className="text-gray-600">Phase 2 controls, QR code generation and detailed reporting for full compliance.</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4 md:col-span-2" data-testid="feature-end-to-end">
-                  <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <Target className="w-6 h-6 text-secondary" />
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-black text-black mb-2">Complete Business Services</h3>
-                    <p className="text-gray-600">Full implementation, migration, training, and ongoing support for your business success.</p>
-                  </div>
+                  <p className="text-gray-600">Full implementation, migration, training, and ongoing support for your business success with dedicated local support team.</p>
                 </div>
               </div>
             </div>
