@@ -1,0 +1,25 @@
+ LP for Google Ads.
+H1: “Official Odoo Partner in Dammam & Nearby Cities”
+Subhead: “Implementation • Migration • Support • ZATCA-ready — fast, reliable delivery with local Saudi presence”
+Do NOT include WhatsApp/Call buttons (the site already has them). Primary CTA scrolls to the form.
+
+Sections (in this order):
+1) Hero (H1, subhead, “Get Free Consultation” button that anchors to #lead-form, micro-trust line: “100% client retention • Local Saudi presence (Dammam office)”).
+2) Why Accurates (bullets):
+   - Official Odoo Partner – proven delivery for Saudi businesses
+   - 100% client retention – long-term relationships, measurable outcomes
+   - Local Saudi presence – on-site support from our Dammam office
+   - Fast go-live, ZATCA-ready – Phase-2 controls, QR & reporting
+   - End-to-end services – implementation, migration, training, support
+3) Clients (6 placeholder logo boxes; caption: “Trusted by teams across the Eastern Province – Dammam • Al Khobar • Dhahran • Jubail • Qatif”).
+4) Testimonials (3 short placeholder quotes; each with Name, Role — Company, City).
+5) Process (5 steps: Assess → Configure & Localize → ZATCA Testing → Go-Live → Ongoing Support).
+6) Contact form (id="lead-form") with fields: Name*, Phone/WhatsApp*, Company*, City*, Service Needed (Implementation/Migration/Support/ZATCA), Email (optional). Hidden inputs for utm_source, utm_medium, utm_campaign, utm_term, utm_content, gclid. Submit button text: “Get Free Consultation”. Tiny note: “Average reply time during business hours: 3–5 minutes.”
+7) FAQ (6 Q&As about partner status, ZATCA, timeline 7–21 days, migration help, on-site support, Enterprise vs Community, post go-live support).
+
+Requirements:
+- Clean, accessible, responsive CSS in a <style> block; simple grid/flex; max-width container; good contrast.
+- Anchor link from CTA to #lead-form.
+- Comment markers like <!-- REPLACE: testimonial 1 --> where content should be swapped later.
+- Basic SEO: <title>Official Odoo Partner in Dammam | Accurates</title>, meta description, OG tags.
+- No external JS/CSS; keep under ~200KB total.
