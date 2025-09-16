@@ -508,9 +508,7 @@ export default function GoogleAdsLanding() {
                     {isSubmitting ? "Sending..." : "Get Free Consultation"}
                   </Button>
 
-                  <p className="text-xs text-secondary-foreground/80 text-center" data-testid="text-reply-time">
-                    Average reply time during business hours: 3–5 minutes
-                  </p>
+                  
                 </form>
               </Form>
             </div>
