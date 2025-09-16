@@ -158,9 +158,9 @@ export default function GoogleAdsLanding() {
           keywords={["Odoo consultation", "thank you", "official partner", "Saudi Arabia"]}
         />
         
-        <div className="min-h-screen bg-gradient-to-br from-green-50 to-emerald-100 flex items-center justify-center p-4">
+        <div className="min-h-screen bg-gradient-to-br from-primary/5 to-primary/10 flex items-center justify-center p-4">
           <div className="max-w-2xl mx-auto text-center">
-            <div className="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-6">
+            <div className="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
               <CheckCircle className="w-10 h-10 text-white" />
             </div>
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
@@ -173,15 +173,15 @@ export default function GoogleAdsLanding() {
               <h2 className="text-xl font-semibold text-gray-900 mb-4">What's Next?</h2>
               <div className="space-y-3 text-left">
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
                   <span className="text-gray-700">Free consultation and needs assessment</span>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
                   <span className="text-gray-700">ZATCA compliance roadmap and timeline</span>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
                   <span className="text-gray-700">Live demonstration of Odoo solutions</span>
                 </div>
               </div>
@@ -202,24 +202,24 @@ export default function GoogleAdsLanding() {
       
       <div className="min-h-screen bg-white">
         {/* 1. Hero Section */}
-        <section className="bg-gradient-to-br from-blue-900 to-blue-800 text-white py-16 md:py-20">
+        <section className="bg-gradient-to-br from-primary to-primary/90 text-white py-16 md:py-20">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight" data-testid="hero-heading">
                 Official Odoo Partner in Dammam & Nearby Cities
               </h1>
-              <p className="text-xl md:text-2xl mb-8 text-blue-100 leading-relaxed" data-testid="hero-subhead">
+              <p className="text-xl md:text-2xl mb-8 text-primary-foreground/90 leading-relaxed" data-testid="hero-subhead">
                 Implementation • Migration • Support • ZATCA-ready — fast, reliable delivery with local Saudi presence
               </p>
               <Button 
                 size="lg" 
-                className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 text-lg mb-6"
+                className="bg-secondary hover:bg-secondary/90 text-white px-8 py-4 text-lg mb-6"
                 onClick={scrollToForm}
                 data-testid="button-cta-hero"
               >
                 Get Free Consultation <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
-              <p className="text-sm text-blue-200" data-testid="text-trust-line">
+              <p className="text-sm text-primary-foreground/80" data-testid="text-trust-line">
                 100% client retention • Local Saudi presence (Dammam office)
               </p>
             </div>
@@ -235,8 +235,8 @@ export default function GoogleAdsLanding() {
               </h2>
               <div className="grid md:grid-cols-2 gap-8">
                 <div className="flex items-start gap-4" data-testid="feature-official-partner">
-                  <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <Award className="w-6 h-6 text-blue-600" />
+                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <Award className="w-6 h-6 text-primary" />
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold mb-2">Official Odoo Partner</h3>
@@ -245,8 +245,8 @@ export default function GoogleAdsLanding() {
                 </div>
 
                 <div className="flex items-start gap-4" data-testid="feature-client-retention">
-                  <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <CheckCircle className="w-6 h-6 text-green-600" />
+                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <CheckCircle className="w-6 h-6 text-primary" />
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold mb-2">100% Client Retention</h3>
@@ -255,8 +255,8 @@ export default function GoogleAdsLanding() {
                 </div>
 
                 <div className="flex items-start gap-4" data-testid="feature-local-presence">
-                  <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <MapPin className="w-6 h-6 text-purple-600" />
+                  <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <MapPin className="w-6 h-6 text-secondary" />
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold mb-2">Local Saudi Presence</h3>
@@ -265,8 +265,8 @@ export default function GoogleAdsLanding() {
                 </div>
 
                 <div className="flex items-start gap-4" data-testid="feature-zatca-ready">
-                  <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <Shield className="w-6 h-6 text-orange-600" />
+                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <Shield className="w-6 h-6 text-primary" />
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold mb-2">Fast Go-live, ZATCA-ready</h3>
@@ -275,8 +275,8 @@ export default function GoogleAdsLanding() {
                 </div>
 
                 <div className="flex items-start gap-4 md:col-span-2" data-testid="feature-end-to-end">
-                  <div className="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <Target className="w-6 h-6 text-indigo-600" />
+                  <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <Target className="w-6 h-6 text-secondary" />
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold mb-2">End-to-end Services</h3>
@@ -365,7 +365,7 @@ export default function GoogleAdsLanding() {
                   { step: "5", title: "Ongoing Support", description: "Continuous optimization, updates, and dedicated local support team" }
                 ].map((item, index) => (
                   <div key={index} className="flex items-start gap-6" data-testid={`process-step-${index + 1}`}>
-                    <div className="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-lg flex-shrink-0">
+                    <div className="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold text-lg flex-shrink-0">
                       {item.step}
                     </div>
                     <div>
@@ -380,13 +380,13 @@ export default function GoogleAdsLanding() {
         </section>
 
         {/* 6. Contact Form Section */}
-        <section id="lead-form" className="py-16 bg-blue-900 text-white">
+        <section id="lead-form" className="py-16 bg-secondary text-white">
           <div className="container mx-auto px-4">
             <div className="max-w-2xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-8" data-testid="heading-contact-form">
                 Get Your Free Consultation
               </h2>
-              <p className="text-center text-blue-100 mb-8">
+              <p className="text-center text-secondary-foreground/80 mb-8">
                 Fill out the form below and our Odoo experts will contact you to discuss your specific needs.
               </p>
               
@@ -502,13 +502,13 @@ export default function GoogleAdsLanding() {
                     type="submit" 
                     size="lg" 
                     disabled={isSubmitting}
-                    className="w-full bg-orange-500 hover:bg-orange-600 text-white py-4 text-lg"
+                    className="w-full bg-primary hover:bg-primary/90 text-white py-4 text-lg"
                     data-testid="button-submit"
                   >
                     {isSubmitting ? "Sending..." : "Get Free Consultation"}
                   </Button>
 
-                  <p className="text-xs text-blue-200 text-center" data-testid="text-reply-time">
+                  <p className="text-xs text-secondary-foreground/80 text-center" data-testid="text-reply-time">
                     Average reply time during business hours: 3–5 minutes
                   </p>
                 </form>
