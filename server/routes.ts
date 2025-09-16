@@ -3,6 +3,8 @@ import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { sendContactFormEmail, sendAutoReply } from "./gmail";
 import { generateSitemap } from "./sitemap";
+import { insertContactSubmissionSchema } from "@shared/schema";
+import { z } from "zod";
 import fs from "fs";
 import path from "path";
 
@@ -374,37 +376,64 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
-  // Create new contact submission
+  // Create new contact submission with validation
   app.post("/api/contact-submissions", async (req, res) => {
     try {
-      const { name, email, phone, company, service, message } = req.body;
+      // Enhanced validation schema for required fields
+      const leadSubmissionSchema = insertContactSubmissionSchema.extend({
+        name: z.string().min(2, "Name must be at least 2 characters").max(100),
+        phone: z.string().min(8, "Phone number must be at least 8 characters").max(20),
+        company: z.string().min(2, "Company name is required").max(100),
+        city: z.string().min(2, "City is required").max(50),
+        service: z.string().min(1, "Service selection is required").max(50),
+      });
+
+      // Validate request body
+      const validationResult = leadSubmissionSchema.safeParse(req.body);
       
-      if (!name || !email || !message) {
-        return res.status(400).json({ error: "Missing required fields" });
+      if (!validationResult.success) {
+        return res.status(400).json({ 
+          error: "Validation failed", 
+          details: validationResult.error.issues.map(issue => ({
+            field: issue.path.join('.'),
+            message: issue.message
+          }))
+        });
       }
+
+      const validatedData = validationResult.data;
 
       // Save to database
       const submission = await storage.createContactSubmission({
-        name,
-        email,
-        phone: phone || null,
-        company: company || null,
-        service: service || "General Inquiry",
-        message
+        name: validatedData.name,
+        email: validatedData.email || null,
+        phone: validatedData.phone,
+        company: validatedData.company,
+        service: validatedData.service,
+        message: validatedData.message || null,
+        city: validatedData.city,
+        utmSource: validatedData.utmSource || null,
+        utmMedium: validatedData.utmMedium || null,
+        utmCampaign: validatedData.utmCampaign || null,
+        utmTerm: validatedData.utmTerm || null,
+        utmContent: validatedData.utmContent || null,
+        gclid: validatedData.gclid || null
       });
 
       // Send email notification
       await sendContactFormEmail({
-        name,
-        email,
-        phone: phone || "Not provided",
-        company: company || "Not provided", 
-        service: service || "General Inquiry",
-        message
+        name: validatedData.name,
+        email: validatedData.email || "Not provided",
+        phone: validatedData.phone,
+        company: validatedData.company, 
+        service: validatedData.service,
+        message: validatedData.message || "No additional message provided"
       });
 
-      // Send auto-reply
-      await sendAutoReply(email, name);
+      // Send auto-reply (only if email is provided)
+      if (validatedData.email) {
+        await sendAutoReply(validatedData.email, validatedData.name);
+      }
 
       res.json({ success: true, id: submission.id });
     } catch (error) {

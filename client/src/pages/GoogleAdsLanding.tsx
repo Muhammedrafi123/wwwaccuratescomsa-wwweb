@@ -26,6 +26,14 @@ import {
   ChevronUp
 } from "lucide-react";
 
+// Import client logos from assets
+import gulfMarineLogo from "@assets/Gulf Marine.png";
+import industrialTechLogo from "@assets/Industrial Technology Co Ltd.png";
+import petrogistixLogo from "@assets/Petrogistix.png";
+import zamilMorrisLogo from "@assets/Zamil Eastern Morris Cranes.png";
+import gulfConsolidatedLogo from "@assets/Gulf Consolidated.png";
+import tanajibHoldingLogo from "@assets/Tanajib holding.png";
+
 // Lead form schema
 const leadFormSchema = z.object({
   name: z.string().min(2, "Name is required"),
@@ -285,11 +293,24 @@ export default function GoogleAdsLanding() {
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto text-center">
               <div className="grid grid-cols-2 md:grid-cols-3 gap-8 mb-8" data-testid="client-logos">
-                {[1, 2, 3, 4, 5, 6].map((i) => (
-                  <div key={i} className="bg-gray-100 rounded-lg p-8 flex items-center justify-center h-24" data-testid={`logo-placeholder-${i}`}>
-                    <Building2 className="w-8 h-8 text-gray-400" />
-                  </div>
-                ))}
+                <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-gulf-marine">
+                  <img src={gulfMarineLogo} alt="Gulf Marine" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
+                </div>
+                <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-industrial-tech">
+                  <img src={industrialTechLogo} alt="Industrial Technology Co Ltd" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
+                </div>
+                <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-petrogistix">
+                  <img src={petrogistixLogo} alt="Petrogistix" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
+                </div>
+                <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-zamil-morris">
+                  <img src={zamilMorrisLogo} alt="Zamil Eastern Morris Cranes" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
+                </div>
+                <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-gulf-consolidated">
+                  <img src={gulfConsolidatedLogo} alt="Gulf Consolidated" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
+                </div>
+                <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-tanajib-holding">
+                  <img src={tanajibHoldingLogo} alt="Tanajib Holding" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
+                </div>
               </div>
               <p className="text-gray-600 font-medium" data-testid="text-client-caption">
                 Trusted by teams across the Eastern Province — Dammam • Al Khobar • Dhahran • Jubail • Qatif
