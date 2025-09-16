@@ -292,6 +292,9 @@ export default function GoogleAdsLanding() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto text-center">
+              <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-testid="heading-clients">
+                100+ Satisfied Clients
+              </h2>
               <div className="grid grid-cols-2 md:grid-cols-3 gap-8 mb-8" data-testid="client-logos">
                 <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-gulf-marine">
                   <img src={gulfMarineLogo} alt="Gulf Marine" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
