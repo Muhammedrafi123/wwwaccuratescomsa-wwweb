@@ -130,6 +130,11 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
       return;
     }
 
+    // Don't show popup on the /odoo-saudi-arabia page
+    if (window.location.pathname === '/odoo-saudi-arabia') {
+      return;
+    }
+
     // Show popup after 10 seconds
     const timer = setTimeout(() => {
       showPopupIfAllowed();
