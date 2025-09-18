@@ -296,7 +296,7 @@ export default function ImplementationCostsBlogPost() {
   const [shareOpen, setShareOpen] = useState(false);
   const { language } = useLanguage();
   
-  const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+  const currentUrl = typeof window !== 'undefined' ? `https://accurates.com.sa${window.location.pathname}` : 'https://accurates.com.sa/blog/odoo-implementation-costs-guide';
   const blogTitle = language === 'ar' 
     ? "تكاليف تنفيذ أودو ERP (2025) - التسعير في KSA"
     : "Odoo ERP Implementation Costs (2025) – Pricing in KSA";

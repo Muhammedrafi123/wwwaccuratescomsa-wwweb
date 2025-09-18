@@ -35,7 +35,7 @@ export default function ImplementationStepsBlogPost() {
   const [shareOpen, setShareOpen] = useState(false);
   const { language } = useLanguage();
   
-  const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+  const currentUrl = typeof window !== 'undefined' ? `https://accurates.com.sa${window.location.pathname}` : 'https://accurates.com.sa/blog/odoo-implementation-steps-guide';
   const blogTitle = language === 'ar' 
     ? "خطوات تطبيق أودو: دليلك الشامل (النسخة السعودية)" 
     : "Odoo Implementation Steps: Your Complete Guide (Saudi Edition)";
@@ -120,15 +120,15 @@ export default function ImplementationStepsBlogPost() {
         alternateLanguages={[
           {
             hrefLang: "en",
-            href: "https://erp.accurates.com.sa/blog/odoo-implementation-steps-guide"
+            href: "https://accurates.com.sa/blog/odoo-implementation-steps-guide"
           },
           {
             hrefLang: "ar",
-            href: "https://erp.accurates.com.sa/ar/blog/odoo-implementation-steps-guide"
+            href: "https://accurates.com.sa/ar/blog/odoo-implementation-steps-guide"
           },
           {
             hrefLang: "x-default",
-            href: "https://erp.accurates.com.sa/blog/odoo-implementation-steps-guide"
+            href: "https://accurates.com.sa/blog/odoo-implementation-steps-guide"
           }
         ]}
       />
@@ -163,14 +163,14 @@ export default function ImplementationStepsBlogPost() {
               "name": language === 'ar' ? "أنظمة الإدارة الدقيقة" : "Accurate Management Systems",
               "logo": {
                 "@type": "ImageObject",
-                "url": "https://erp.accurates.com.sa/logo.png"
+                "url": "https://accurates.com.sa/logo.png"
               }
             },
             "datePublished": "2024-03-10",
             "dateModified": "2024-03-10",
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": "https://erp.accurates.com.sa/blog/odoo-implementation-steps-guide"
+              "@id": "https://accurates.com.sa/blog/odoo-implementation-steps-guide"
             },
             "articleSection": language === 'ar' ? "تطبيق أودو" : "Odoo Implementation",
             "keywords": language === 'ar'
