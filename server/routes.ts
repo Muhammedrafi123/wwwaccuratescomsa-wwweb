@@ -281,6 +281,14 @@ export function registerSeoMiddleware(app: Express): void {
           const safeDescription = metaTags.description.replace(/"/g, '&quot;');
           const safeKeywords = metaTags.keywords.replace(/"/g, '&quot;');
           
+          // CRITICAL SEO FIX: Set HTML lang attribute based on path for proper search engine language detection
+          const isArabicPage = req.path.startsWith('/ar');
+          const langAttribute = isArabicPage ? 'ar' : 'en';
+          data = data.replace(
+            /<html lang="[^"]*">/,
+            `<html lang="${langAttribute}">`
+          );
+          
           // Replace default meta tags with page-specific ones
           data = data.replace(
             /<title>.*?<\/title>/,

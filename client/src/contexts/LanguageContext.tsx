@@ -379,6 +379,8 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     localStorage.setItem('language', language);
     // Set the dir attribute on document for RTL support
     document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
+    // CRITICAL SEO FIX: Set the lang attribute for proper search engine language detection
+    document.documentElement.lang = language === 'ar' ? 'ar' : 'en';
     // Add a class to the html element for specific RTL styling
     if (language === 'ar') {
       document.documentElement.classList.add('rtl');
