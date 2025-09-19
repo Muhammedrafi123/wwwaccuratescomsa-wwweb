@@ -40,6 +40,18 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import tradingBannerPath from "@assets/Complete Guide to Odoo General Trading in saudi arabia_1757879497923.png";
+import crmPipelinesPath from "@assets/Odoo General Trading Creating CRM Pipelines_1756668863418.png";
+import leadsPath from "@assets/Odoo General Trading Creating Leads_1756668863419.png";
+import customersPath from "@assets/Odoo General Trading Customers_1756668863420.png";
+import invoiceAnalysisPath from "@assets/Odoo General Trading Invoice Analysis_1756668863421.png";
+import invoicesPath from "@assets/Odoo General Trading Invoices_1756668863422.png";
+import paymentsPath from "@assets/Odoo General Trading Payments_1756668863422.png";
+import pipelineAnalysisPath from "@assets/Odoo General Trading Pipeline Analysis_1756668863423.png";
+import productsPath from "@assets/Odoo General Trading Products_1756668863423.png";
+import quotationsPath from "@assets/Odoo General Trading Quotations_1756668863423.png";
+import salesAnalysisPath from "@assets/Odoo General Trading Sales Analysis_1756668863424.png";
+import salesOrdersPath from "@assets/Odoo General Trading Sales Orders_1756668863424.png";
+import salesTeamPath from "@assets/Odoo General Trading Sales Team_1756668863424.png";
 
 export default function OdooGeneralTradingBlogPost() {
   const { language } = useLanguage();
@@ -413,9 +425,10 @@ export default function OdooGeneralTradingBlogPost() {
               
               <div className="mb-8">
                 <img 
-                  src="https://accurates.com.sa/assets/Odoo%20General%20Trading%20Creating%20CRM%20Pipelines_1756668863418-zUnaKyVH.png" 
+                  src={crmPipelinesPath}
                   alt={language === 'ar' ? "أنابيب إدارة علاقات العملاء" : "CRM Pipeline Management"} 
                   className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
                 />
               </div>
               
@@ -487,9 +500,10 @@ export default function OdooGeneralTradingBlogPost() {
               
               <div className="mb-8">
                 <img 
-                  src="https://accurates.com.sa/assets/Odoo%20General%20Trading%20Creating%20Leads_1756668863419-DctXsrwK.png" 
+                  src={leadsPath}
                   alt={language === 'ar' ? "إدارة العملاء المحتملين" : "Lead Management System"} 
                   className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
                 />
               </div>
               
@@ -560,9 +574,10 @@ export default function OdooGeneralTradingBlogPost() {
               
               <div className="mb-8">
                 <img 
-                  src="https://accurates.com.sa/assets/Odoo%20General%20Trading%20Customers_1756668863420-9MEfX2La.png" 
+                  src={customersPath}
                   alt={language === 'ar' ? "قاعدة بيانات العملاء" : "Customer Database Management"} 
                   className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
                 />
               </div>
               
@@ -620,6 +635,391 @@ export default function OdooGeneralTradingBlogPost() {
                     </Card>
                   ))}
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Invoice & Revenue Analytics Section */}
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '5. تحليل الفواتير والإيرادات' : '5. Invoice & Revenue Analytics'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={invoiceAnalysisPath}
+                  alt={language === 'ar' ? "تحليل الفواتير والإيرادات" : "Invoice & Revenue Analytics"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تحليلات الفواتير والإيرادات توفر رؤى عميقة حول الأداء المالي للشركة مع تقارير تفصيلية عن الإيرادات، معدلات النمو، وتوزيع المبيعات عبر المنتجات والعملاء.'
+                    : 'Invoice and Revenue Analytics provide deep insights into company financial performance with detailed reports on revenue, growth rates, and sales distribution across products and customers.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مؤشرات الأداء الرئيسية:' : 'Key Performance Indicators:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'تحليل الإيرادات الشهرية والسنوية مع المقارنات' : 'Monthly and annual revenue analysis with comparisons',
+                    language === 'ar' ? 'معدلات نمو المبيعات حسب المنتج والمنطقة' : 'Sales growth rates by product and region',
+                    language === 'ar' ? 'تحليل ربحية العملاء وقيمة العمر الافتراضي' : 'Customer profitability and lifetime value analysis',
+                    language === 'ar' ? 'تقارير المبيعات المتوقعة والتنبؤات' : 'Sales forecasting and prediction reports',
+                    language === 'ar' ? 'تحليل اتجاهات السوق وأداء المنافسين' : 'Market trends and competitive performance analysis'
+                  ].map((kpi, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <BarChart3 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{kpi}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تساعد هذه التحليلات الإدارة في اتخاذ قرارات مدروسة حول الاستراتيجيات التجارية، تخطيط الميزانية، وتحديد الفرص للنمو المستقبلي.'
+                    : 'These analytics help management make informed decisions about business strategies, budget planning, and identifying opportunities for future growth.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Invoice Management System Section */}
+        <section className="py-12 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '6. إدارة الفواتير' : '6. Invoice Management System'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={invoicesPath}
+                  alt={language === 'ar' ? "إدارة الفواتير" : "Invoice Management System"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نظام إدارة الفواتير المتطور يوفر إنشاء وإرسال وتتبع الفواتير بشكل آلي، مع دعم العملات المتعددة والضرائب المختلفة وطرق الدفع المتنوعة لتلبية احتياجات التجارة الدولية.'
+                    : 'The advanced Invoice Management System provides automated invoice creation, sending, and tracking, with multi-currency support, various tax systems, and diverse payment methods to meet international trading needs.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'ميزات إدارة الفواتير:' : 'Invoice Management Features:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'إنشاء فواتير تلقائية من طلبات المبيعات' : 'Automatic invoice generation from sales orders',
+                    language === 'ar' ? 'قوالب فواتير قابلة للتخصيص بشعار الشركة' : 'Customizable invoice templates with company branding',
+                    language === 'ar' ? 'إرسال الفواتير إلكترونياً عبر البريد الإلكتروني' : 'Electronic invoice sending via email',
+                    language === 'ar' ? 'تتبع حالة الفواتير والمدفوعات المستحقة' : 'Invoice status tracking and outstanding payment monitoring',
+                    language === 'ar' ? 'دعم العملات المتعددة وحسابات الضرائب' : 'Multi-currency support and tax calculations'
+                  ].map((feature, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <FileText className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يضمن النظام الامتثال للمعايير المحاسبية المحلية والدولية مع إمكانية التكامل مع أنظمة الدفع الإلكتروني لتسريع عمليات التحصيل.'
+                    : 'The system ensures compliance with local and international accounting standards with the ability to integrate with electronic payment systems to accelerate collection processes.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Payment Tracking System Section */}
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '7. تتبع المدفوعات' : '7. Payment Tracking System'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={paymentsPath}
+                  alt={language === 'ar' ? "تتبع المدفوعات" : "Payment Tracking System"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نظام تتبع المدفوعات يوفر مراقبة شاملة لجميع المعاملات المالية مع العملاء، بما في ذلك المدفوعات المستلمة، المبالغ المستحقة، والتسويات المصرفية التلقائية.'
+                    : 'The Payment Tracking System provides comprehensive monitoring of all financial transactions with customers, including received payments, outstanding amounts, and automatic bank reconciliations.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'طرق الدفع المدعومة:' : 'Supported Payment Methods:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'التحويلات البنكية المحلية والدولية' : 'Local and international bank transfers',
+                    language === 'ar' ? 'الدفع بالبطاقات الائتمانية والخصم' : 'Credit and debit card payments',
+                    language === 'ar' ? 'الشيكات والكمبيالات التجارية' : 'Checks and commercial bills',
+                    language === 'ar' ? 'محافظ الدفع الإلكتروني والعملات الرقمية' : 'Digital wallets and cryptocurrency payments',
+                    language === 'ar' ? 'اعتمادات مستندية للتجارة الدولية' : 'Letters of credit for international trade'
+                  ].map((method, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CreditCard className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{method}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يساعد النظام في تحسين التدفق النقدي من خلال التذكيرات التلقائية للمدفوعات المستحقة وإدارة شروط الائتمان للعملاء المختلفين.'
+                    : 'The system helps improve cash flow through automatic reminders for due payments and credit terms management for different customers.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Pipeline Analytics Section */}
+        <section className="py-12 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '8. تحليل خط الأنابيب' : '8. Pipeline Analytics'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={pipelineAnalysisPath}
+                  alt={language === 'ar' ? "تحليل خط الأنابيب" : "Pipeline Analytics"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تحليلات خط الأنابيب توفر رؤى تفصيلية حول أداء عملية المبيعات من البداية إلى النهاية، مع تحليل معدلات التحويل وأوقات الإغلاق ونقاط الاختناق في العملية.'
+                    : 'Pipeline Analytics provide detailed insights into end-to-end sales process performance, with analysis of conversion rates, closing times, and process bottlenecks.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مقاييس الأداء المتاحة:' : 'Available Performance Metrics:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'معدلات التحويل بين مراحل المبيعات المختلفة' : 'Conversion rates between different sales stages',
+                    language === 'ar' ? 'متوسط الوقت المطلوب لإغلاق الصفقات' : 'Average time required to close deals',
+                    language === 'ar' ? 'تحليل أسباب فقدان الفرص التجارية' : 'Analysis of reasons for lost business opportunities',
+                    language === 'ar' ? 'أداء فرق المبيعات الفردية والجماعية' : 'Individual and team sales performance',
+                    language === 'ar' ? 'توقعات الإيرادات المستقبلية بناءً على البيانات الحالية' : 'Future revenue predictions based on current data'
+                  ].map((metric, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <BarChart3 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{metric}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تساعد هذه التحليلات في تحديد المجالات التي تحتاج إلى تحسين وتطوير استراتيجيات أكثر فعالية لزيادة المبيعات.'
+                    : 'These analytics help identify areas needing improvement and develop more effective strategies to increase sales.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Product Catalog Management Section */}
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '9. كتالوج المنتجات' : '9. Product Catalog Management'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={productsPath}
+                  alt={language === 'ar' ? "كتالوج المنتجات" : "Product Catalog Management"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'إدارة كتالوج المنتجات توفر منصة شاملة لتنظيم وعرض المنتجات مع التصنيفات، المواصفات التقنية، الصور عالية الجودة، وأسعار ديناميكية تتكيف مع السوق.'
+                    : 'Product Catalog Management provides a comprehensive platform for organizing and displaying products with categories, technical specifications, high-quality images, and dynamic pricing that adapts to market conditions.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'ميزات كتالوج المنتجات:' : 'Product Catalog Features:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'تصنيف هرمي للمنتجات مع خصائص قابلة للتخصيص' : 'Hierarchical product categorization with customizable attributes',
+                    language === 'ar' ? 'إدارة متغيرات المنتجات (الحجم، اللون، المواصفات)' : 'Product variant management (size, color, specifications)',
+                    language === 'ar' ? 'معرض صور متعدد مع إمكانية التكبير والعرض ثلاثي الأبعاد' : 'Multi-image gallery with zoom and 3D view capabilities',
+                    language === 'ar' ? 'أوصاف مفصلة مع مواصفات تقنية قابلة للبحث' : 'Detailed descriptions with searchable technical specifications',
+                    language === 'ar' ? 'إدارة المخزون مع تنبيهات النفاد والطلب المسبق' : 'Inventory management with stock alerts and pre-order options'
+                  ].map((feature, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Package className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يمكن تحديث أسعار المنتجات تلقائياً بناءً على تقلبات السوق وتكاليف الموردين، مع إمكانية تطبيق خصومات خاصة للعملاء المختلفين.'
+                    : 'Product prices can be automatically updated based on market fluctuations and supplier costs, with the ability to apply special discounts for different customers.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Quotation Management Section */}
+        <section className="py-12 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '10. إدارة عروض الأسعار' : '10. Quotation Management'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={quotationsPath}
+                  alt={language === 'ar' ? "إدارة عروض الأسعار" : "Quotation Management"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نظام إدارة عروض الأسعار يمكن فرق المبيعات من إنشاء عروض احترافية بسرعة مع حسابات دقيقة للأسعار، الخصومات، والشروط التجارية المختلفة.'
+                    : 'The Quotation Management System enables sales teams to quickly create professional quotes with accurate calculations for prices, discounts, and various commercial terms.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مكونات عرض السعر:' : 'Quote Components:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'حساب تلقائي للأسعار مع ضرائب ورسوم إضافية' : 'Automatic price calculation with taxes and additional fees',
+                    language === 'ar' ? 'خصومات متدرجة حسب الكمية ونوع العميل' : 'Tiered discounts based on quantity and customer type',
+                    language === 'ar' ? 'شروط دفع مرنة وخيارات تمويل متنوعة' : 'Flexible payment terms and various financing options',
+                    language === 'ar' ? 'تواريخ تسليم متوقعة وخيارات شحن' : 'Expected delivery dates and shipping options',
+                    language === 'ar' ? 'بنود وشروط قابلة للتخصيص حسب نوع التجارة' : 'Customizable terms and conditions by trade type'
+                  ].map((component, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <FileText className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{component}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يمكن تحويل عروض الأسعار المقبولة إلى طلبات مبيعات تلقائياً، مما يسرع من عملية معالجة الطلبات ويقلل من الأخطاء اليدوية.'
+                    : 'Accepted quotations can be automatically converted to sales orders, speeding up order processing and reducing manual errors.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Sales Analytics Dashboard Section */}
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '11. تحليلات المبيعات' : '11. Sales Analytics Dashboard'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={salesAnalysisPath}
+                  alt={language === 'ar' ? "تحليلات المبيعات" : "Sales Analytics Dashboard"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'لوحة تحليلات المبيعات توفر عرضاً شاملاً ومرئياً لجميع بيانات المبيعات الحيوية مع مخططات تفاعلية، مؤشرات أداء رئيسية، وتقارير قابلة للتخصيص.'
+                    : 'The Sales Analytics Dashboard provides a comprehensive visual overview of all vital sales data with interactive charts, key performance indicators, and customizable reports.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'عناصر لوحة التحكم:' : 'Dashboard Elements:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'مخططات الإيرادات والمبيعات في الوقت الفعلي' : 'Real-time revenue and sales charts',
+                    language === 'ar' ? 'تحليل أداء المنتجات الأكثر مبيعاً' : 'Top-selling products performance analysis',
+                    language === 'ar' ? 'تتبع أهداف المبيعات وإنجاز الفرق' : 'Sales targets tracking and team achievements',
+                    language === 'ar' ? 'توزيع المبيعات جغرافياً ومقارنات إقليمية' : 'Geographical sales distribution and regional comparisons',
+                    language === 'ar' ? 'تنبؤات مبيعات ذكية بناءً على البيانات التاريخية' : 'Smart sales forecasting based on historical data'
+                  ].map((element, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <TrendingUp className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{element}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يمكن تخصيص لوحة التحكم لتظهر المقاييس الأكثر أهمية لكل مستخدم، مع إمكانية الوصول عبر الأجهزة المحمولة لمتابعة الأداء أثناء التنقل.'
+                    : 'The dashboard can be customized to show the most important metrics for each user, with mobile access capability for performance monitoring on the go.'
+                  }
+                </p>
               </div>
             </div>
           </div>
