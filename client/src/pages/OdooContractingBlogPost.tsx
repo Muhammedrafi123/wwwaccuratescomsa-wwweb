@@ -47,6 +47,18 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import contractingBannerPath from "@assets/Odoo Contracting_1757879800872.png";
+import projectDashboardPath from "@assets/Odoo Contracting Project_1756669084919.png";
+import projectEstimationPath from "@assets/Odoo Contracting Project Estimation_1756669084918.png";
+import costTrackingPath from "@assets/Odoo Contracting Cost_1756669084915.png";
+import costReportsPath from "@assets/Odoo Contracting Project Cost Report_1756669084918.png";
+import comparisonReportsPath from "@assets/Odoo Contracting Project Comparison Report_1756669084917.png";
+import projectMarginPath from "@assets/Odoo Contracting Project Margin_1756669084918.png";
+import laborTimesheetPath from "@assets/Odoo Contracting Labour Timesheet_1756669084917.png";
+import deliveryOrdersPath from "@assets/Odoo Contracting Delivery Orders_1756669084916.png";
+import salesOrdersPath from "@assets/Odoo Contracting Sales Orders_1756669084919.png";
+import invoicesPath from "@assets/Odoo Contracting Invoices_1756669084916.png";
+import vendorBillsPath from "@assets/Odoo Contracting Vendor Bills_1756669084919.png";
+import revenuePath from "@assets/Odoo Contracting Revenue_1756669084919.png";
 
 export default function OdooContractingBlogPost() {
   const { language } = useLanguage();
@@ -420,9 +432,10 @@ export default function OdooContractingBlogPost() {
               
               <div className="mb-8">
                 <img 
-                  src="https://accurates.com.sa/assets/Odoo%20Contracting%20Project_1756669084919-BEjepiQ_.png" 
+                  src={projectDashboardPath}
                   alt={language === 'ar' ? "لوحة معلومات المشروع" : "Project Dashboard Overview"} 
                   className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
                 />
               </div>
               
@@ -489,9 +502,10 @@ export default function OdooContractingBlogPost() {
               
               <div className="mb-8">
                 <img 
-                  src="https://accurates.com.sa/assets/Odoo%20Contracting%20Project%20Estimation_1756669084918-oNsp9gds.png" 
+                  src={projectEstimationPath}
                   alt={language === 'ar' ? "تقدير المشاريع" : "Project Estimation System"} 
                   className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
                 />
               </div>
               
@@ -556,9 +570,10 @@ export default function OdooContractingBlogPost() {
               
               <div className="mb-8">
                 <img 
-                  src="https://accurates.com.sa/assets/Odoo%20Contracting%20Cost_1756669084915-COqt4yY1.png" 
+                  src={costTrackingPath}
                   alt={language === 'ar' ? "تتبع التكاليف" : "Cost Tracking & Monitoring"} 
                   className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
                 />
               </div>
               
@@ -624,6 +639,427 @@ export default function OdooContractingBlogPost() {
                     </Card>
                   ))}
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Project Cost Reports Section */}
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '5. تقارير تكاليف المشروع' : '5. Project Cost Reports'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={costReportsPath}
+                  alt={language === 'ar' ? "تقارير تكاليف المشروع" : "Project Cost Reports"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تقارير تكاليف المشروع توفر تحليلاً شاملاً ومفصلاً لجميع النفقات المرتبطة بكل مشروع، مما يساعد في اتخاذ قرارات مدروسة وتحسين الكفاءة المالية للمشاريع المستقبلية.'
+                    : 'Project Cost Reports provide comprehensive and detailed analysis of all expenses associated with each project, helping make informed decisions and improve financial efficiency for future projects.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'أنواع التقارير المتاحة:' : 'Available Report Types:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'تقرير تفصيلي للتكاليف حسب فئة النفقات' : 'Detailed cost breakdown by expense category',
+                    language === 'ar' ? 'تحليل التكاليف الشهرية والتراكمية' : 'Monthly and cumulative cost analysis',
+                    language === 'ar' ? 'مقارنة التكاليف المقدرة مقابل الفعلية' : 'Estimated vs actual cost comparison',
+                    language === 'ar' ? 'تقارير هامش الربح والخسارة' : 'Profit and loss margin reports',
+                    language === 'ar' ? 'تحليل كفاءة استخدام الموارد' : 'Resource utilization efficiency analysis'
+                  ].map((report, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <FileText className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{report}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تساعد هذه التقارير الإدارة في تحديد مناطق الإسراف، تحسين التخطيط المالي، وضمان الحفاظ على الهوامش الربحية المستهدفة لكل مشروع.'
+                    : 'These reports help management identify areas of waste, improve financial planning, and ensure maintenance of target profit margins for each project.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Estimated vs Actual Analysis Section */}
+        <section className="py-12 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '6. مقارنة المقدر مقابل الفعلي' : '6. Estimated vs Actual Analysis'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={comparisonReportsPath}
+                  alt={language === 'ar' ? "مقارنة المقدر مقابل الفعلي" : "Estimated vs Actual Analysis"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تحليل المقارنة بين المقدر والفعلي يوفر رؤى قيمة حول دقة التخطيط المالي والتشغيلي، مما يساعد في تحسين عمليات التقدير المستقبلية وتحديد الانحرافات قبل أن تؤثر على ربحية المشروع.'
+                    : 'Estimated vs Actual analysis provides valuable insights into financial and operational planning accuracy, helping improve future estimation processes and identify deviations before they impact project profitability.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مجالات المقارنة الرئيسية:' : 'Key Comparison Areas:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'مقارنة تكاليف المواد المقدرة مع المشتراة فعلياً' : 'Compare estimated material costs with actual purchases',
+                    language === 'ar' ? 'تحليل ساعات العمل المخططة مقابل المنجزة' : 'Analyze planned vs completed labor hours',
+                    language === 'ar' ? 'مقارنة مدة المشروع المتوقعة مع الفعلية' : 'Compare expected vs actual project duration',
+                    language === 'ar' ? 'تحليل انحرافات التكاليف وأسبابها' : 'Analyze cost variances and their causes',
+                    language === 'ar' ? 'تقييم دقة توقعات المخاطر والطوارئ' : 'Evaluate accuracy of risk and contingency predictions'
+                  ].map((area, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <PieChart className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{area}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'هذا التحليل المستمر يساعد في بناء قاعدة بيانات تاريخية دقيقة تحسن من جودة التقديرات وتقلل من المخاطر المالية في المشاريع المستقبلية.'
+                    : 'This continuous analysis helps build an accurate historical database that improves estimation quality and reduces financial risks in future projects.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Project Margin Analysis Section */}
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '7. تحليل هامش المشروع' : '7. Project Margin Analysis'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={projectMarginPath}
+                  alt={language === 'ar' ? "تحليل هامش المشروع" : "Project Margin Analysis"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تحليل هامش المشروع يوفر فهماً عميقاً للربحية الحقيقية لكل مشروع، مما يساعد في اتخاذ قرارات استراتيجية مدروسة حول التسعير، الموارد، والنمو المستقبلي.'
+                    : 'Project Margin Analysis provides deep understanding of the true profitability of each project, helping make strategic decisions about pricing, resources, and future growth.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مؤشرات الربحية المحتسبة:' : 'Calculated Profitability Indicators:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'الهامش الإجمالي للمشروع (الإيرادات - التكاليف المباشرة)' : 'Gross project margin (Revenue - Direct costs)',
+                    language === 'ar' ? 'الهامش الصافي بعد احتساب جميع المصاريف' : 'Net margin after accounting for all expenses',
+                    language === 'ar' ? 'معدل العائد على الاستثمار للمشروع' : 'Project return on investment rate',
+                    language === 'ar' ? 'تحليل الربحية لكل مرحلة من مراحل المشروع' : 'Profitability analysis for each project phase',
+                    language === 'ar' ? 'مقارنة الهوامش عبر أنواع المشاريع المختلفة' : 'Margin comparison across different project types'
+                  ].map((indicator, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <TrendingUp className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{indicator}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يساعد هذا التحليل الشركات في تحديد المشاريع الأكثر ربحية وتحسين استراتيجيات التسعير لزيادة الهوامش في المشاريع المستقبلية.'
+                    : 'This analysis helps companies identify the most profitable projects and improve pricing strategies to increase margins in future projects.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Labor Timesheets Section */}
+        <section className="py-12 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '8. جداول العمالة الزمنية' : '8. Labor Timesheets'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={laborTimesheetPath}
+                  alt={language === 'ar' ? "جداول العمالة الزمنية" : "Labor Timesheets"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نظام جداول العمالة الزمنية يوفر تتبعاً دقيقاً لساعات العمل وإنتاجية الفرق، مما يساعد في تحليل كفاءة العمالة وتوزيع التكاليف بدقة على المشاريع المختلفة.'
+                    : 'The Labor Timesheet system provides accurate tracking of working hours and team productivity, helping analyze labor efficiency and accurately distribute costs across different projects.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'ميزات تتبع الوقت:' : 'Time Tracking Features:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'تسجيل الحضور والانصراف الإلكتروني' : 'Electronic attendance and departure recording',
+                    language === 'ar' ? 'تتبع ساعات العمل لكل مهمة ومشروع' : 'Track working hours for each task and project',
+                    language === 'ar' ? 'حساب الساعات الإضافية تلقائياً' : 'Automatic overtime calculation',
+                    language === 'ar' ? 'تقارير الإنتاجية والكفاءة للعمال' : 'Productivity and efficiency reports for workers',
+                    language === 'ar' ? 'تحليل تكاليف العمالة لكل مشروع' : 'Labor cost analysis for each project'
+                  ].map((feature, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ClipboardCheck className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يتكامل النظام مع أنظمة الرواتب والحوافز لضمان دقة حساب الأجور وتوزيع عادل للمكافآت بناءً على الأداء الفعلي.'
+                    : 'The system integrates with payroll and incentive systems to ensure accurate wage calculation and fair distribution of bonuses based on actual performance.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Delivery Orders Section */}
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '9. أوامر التسليم' : '9. Delivery Orders'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={deliveryOrdersPath}
+                  alt={language === 'ar' ? "أوامر التسليم" : "Delivery Orders"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نظام أوامر التسليم ينظم عملية نقل المواد والمعدات إلى مواقع المشاريع، مع تتبع شامل للشحنات وضمان وصول المواد في الوقت المحدد وبالحالة المطلوبة.'
+                    : 'The Delivery Orders system organizes the process of transporting materials and equipment to project sites, with comprehensive shipment tracking and ensuring materials arrive on time and in the required condition.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'عمليات إدارة التسليم:' : 'Delivery Management Operations:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'جدولة التسليمات حسب خطة المشروع' : 'Schedule deliveries according to project plan',
+                    language === 'ar' ? 'تتبع الشحنات في الوقت الفعلي' : 'Real-time shipment tracking',
+                    language === 'ar' ? 'إدارة تخزين المواد في الموقع' : 'Manage on-site material storage',
+                    language === 'ar' ? 'إثباتات الاستلام والتوقيعات الرقمية' : 'Delivery receipts and digital signatures',
+                    language === 'ar' ? 'تنسيق مع موردين ومقاولين فرعيين' : 'Coordination with suppliers and subcontractors'
+                  ].map((operation, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Truck className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{operation}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يساعد النظام في تقليل التأخير في التسليم وتحسين تخطيط المخزون، مما يضمن سير العمل بسلاسة وتجنب توقف الإنتاج بسبب نقص المواد.'
+                    : 'The system helps reduce delivery delays and improve inventory planning, ensuring smooth workflow and avoiding production stoppage due to material shortages.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Sales Orders Management Section */}
+        <section className="py-12 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '10. إدارة أوامر البيع' : '10. Sales Orders Management'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={salesOrdersPath}
+                  alt={language === 'ar' ? "إدارة أوامر البيع" : "Sales Orders Management"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'إدارة أوامر البيع تنظم العملية الكاملة من طلب العميل حتى تسليم المشروع، مع تتبع شامل لحالة كل طلب ومراحل التنفيذ المختلفة.'
+                    : 'Sales Orders Management organizes the complete process from customer request to project delivery, with comprehensive tracking of each order status and different execution phases.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'مراحل دورة حياة الطلب:' : 'Order Lifecycle Stages:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'استلام طلب العميل ومراجعة المتطلبات' : 'Receive customer order and review requirements',
+                    language === 'ar' ? 'إعداد عرض السعر والمواصفات التقنية' : 'Prepare quotation and technical specifications',
+                    language === 'ar' ? 'توقيع العقد وبدء التخطيط للمشروع' : 'Contract signing and project planning initiation',
+                    language === 'ar' ? 'تنفيذ المشروع مع تتبع التقدم' : 'Project execution with progress tracking',
+                    language === 'ar' ? 'التسليم النهائي وإقفال الحساب' : 'Final delivery and account closure'
+                  ].map((stage, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Target className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{stage}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يوفر النظام لوحات تحكم تفاعلية لمتابعة حالة جميع الطلبات ومعدلات الإنجاز، مما يساعد في تحسين خدمة العملاء وإدارة التوقعات.'
+                    : 'The system provides interactive dashboards to monitor the status of all orders and completion rates, helping improve customer service and manage expectations.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Invoice & Revenue Management Section */}
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '11. إدارة الفواتير والإيرادات' : '11. Invoice & Revenue Management'}
+              </h2>
+              
+              <div className="grid md:grid-cols-2 gap-8 mb-8">
+                <div>
+                  <h3 className={`text-lg font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'إدارة الفواتير' : 'Invoice Management'}
+                  </h3>
+                  <img 
+                    src={invoicesPath}
+                    alt={language === 'ar' ? "إدارة الفواتير" : "Invoice Management"} 
+                    className="w-full rounded-lg shadow-lg mb-4"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <h3 className={`text-lg font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'إدارة الإيرادات' : 'Revenue Management'}
+                  </h3>
+                  <img 
+                    src={revenuePath}
+                    alt={language === 'ar' ? "إدارة الإيرادات" : "Revenue Management"} 
+                    className="w-full rounded-lg shadow-lg mb-4"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نظام إدارة الفواتير والإيرادات يوفر أتمتة كاملة لدورة الفوترة من إصدار الفواتير حتى استلام المدفوعات، مع تتبع دقيق للتدفق النقدي وتحليل الإيرادات.'
+                    : 'The Invoice and Revenue Management system provides complete automation of the billing cycle from invoice issuance to payment receipt, with accurate cash flow tracking and revenue analysis.'
+                  }
+                </p>
+                
+                <div className="grid md:grid-cols-2 gap-6 mb-6">
+                  <div>
+                    <h4 className={`text-lg font-bold text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'ميزات الفوترة:' : 'Invoicing Features:'}
+                    </h4>
+                    <ul className={`list-none space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {[
+                        language === 'ar' ? 'فواتير التقدم المرحلية' : 'Milestone progress invoicing',
+                        language === 'ar' ? 'فوترة المواد والعمالة' : 'Material and labor billing',
+                        language === 'ar' ? 'إدارة المدفوعات المقدمة' : 'Advance payment management',
+                        language === 'ar' ? 'فواتير التغييرات والإضافات' : 'Change order billing'
+                      ].map((feature, index) => (
+                        <li key={index} className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          <CreditCard className="h-4 w-4 text-primary mt-1 flex-shrink-0" />
+                          <span className="text-gray-700 text-sm">{feature}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className={`text-lg font-bold text-gray-900 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'تحليل الإيرادات:' : 'Revenue Analysis:'}
+                    </h4>
+                    <ul className={`list-none space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {[
+                        language === 'ar' ? 'تتبع الإيرادات المحققة والمتوقعة' : 'Track realized and expected revenue',
+                        language === 'ar' ? 'تحليل الربحية حسب المشروع' : 'Profitability analysis by project',
+                        language === 'ar' ? 'توقعات التدفق النقدي' : 'Cash flow forecasting',
+                        language === 'ar' ? 'تقارير الأداء المالي' : 'Financial performance reports'
+                      ].map((analysis, index) => (
+                        <li key={index} className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          <DollarSign className="h-4 w-4 text-primary mt-1 flex-shrink-0" />
+                          <span className="text-gray-700 text-sm">{analysis}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يتكامل النظام مع البنوك وأنظمة الدفع الإلكتروني لتسريع عملية التحصيل وتحسين السيولة النقدية للشركة.'
+                    : 'The system integrates with banks and electronic payment systems to accelerate collection process and improve company cash liquidity.'
+                  }
+                </p>
               </div>
             </div>
           </div>
