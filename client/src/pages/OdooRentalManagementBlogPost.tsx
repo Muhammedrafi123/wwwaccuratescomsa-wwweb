@@ -40,6 +40,11 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import rentalBannerPath from "@assets/Complete Guide to Odoo Rental Management in saudi arabia_1757879047069.png";
+import mobilizationPath from "@assets/6. Mobilization and demobilization_1757014717445.png";
+import timesheetPath from "@assets/7. Timesheet_1757014717445.png";
+import invoicePath from "@assets/8. Rental invoice_1757014717446.png";
+import utilizationPath from "@assets/9. Utilization report_1757014717446.png";
+import replacementPath from "@assets/10. Rental equipment replacement_1757014717447.png";
 
 export default function OdooRentalManagementBlogPost() {
   const { language } = useLanguage();
@@ -735,8 +740,280 @@ export default function OdooRentalManagementBlogPost() {
           </div>
         </section>
 
-        {/* Continue with more comprehensive sections... */}
-        {/* For brevity, I'll include the final sections and conclusion */}
+        {/* Mobilization & Demobilization Section */}
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '7. التعبئة والتفكيك' : '7. Mobilization & Demobilization'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={mobilizationPath}
+                  alt={language === 'ar' ? "التعبئة والتفكيك للمعدات" : "Equipment Mobilization & Demobilization"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'إدارة التعبئة والتفكيك هي عملية حاسمة في أعمال تأجير المعدات الثقيلة، حيث تشمل تحضير وتركيب ونقل المعدات الكبيرة والمعقدة. يوفر نظام أودو إدارة شاملة لهذه العمليات مع تتبع التكاليف والوقت المطلوب.'
+                    : 'Mobilization and demobilization management is a critical process in heavy equipment rental operations, involving the preparation, assembly, and transportation of large and complex machinery. Odoo system provides comprehensive management of these operations with cost and time tracking.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'الميزات الرئيسية:' : 'Key Features:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'تخطيط وجدولة عمليات التعبئة والتفكيك' : 'Planning and scheduling of mobilization/demobilization operations',
+                    language === 'ar' ? 'تتبع تكاليف النقل والتركيب والعمالة' : 'Track transportation, assembly, and labor costs',
+                    language === 'ar' ? 'إدارة المتطلبات الخاصة للمعدات الثقيلة' : 'Manage special requirements for heavy equipment',
+                    language === 'ar' ? 'تنسيق مع فرق المشروع والمواقع' : 'Coordinate with project teams and sites',
+                    language === 'ar' ? 'توثيق حالة المعدات قبل وبعد التركيب' : 'Document equipment condition before and after assembly'
+                  ].map((feature, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Check className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يساعد النظام في تحسين تكاليف التعبئة والتفكيك من خلال التخطيط المسبق وتنسيق الموارد، مما يقلل من أوقات التوقف ويزيد من كفاءة استخدام المعدات في المشاريع.'
+                    : 'The system helps optimize mobilization and demobilization costs through advance planning and resource coordination, reducing downtime and increasing equipment utilization efficiency in projects.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Equipment Timesheet Management Section */}
+        <section className="py-12 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '8. إدارة جداول زمنية المعدات' : '8. Equipment Timesheet Management'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={timesheetPath}
+                  alt={language === 'ar' ? "إدارة جداول زمنية المعدات" : "Equipment Timesheet Management"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نظام إدارة الجداول الزمنية للمعدات يوفر تتبعاً دقيقاً لساعات التشغيل، أوقات الصيانة، وفترات التوقف. هذا النظام ضروري لحساب التكاليف الدقيقة وتحسين جدولة الصيانة الوقائية.'
+                    : 'Equipment timesheet management system provides precise tracking of operating hours, maintenance time, and downtime periods. This system is essential for accurate cost calculation and optimizing preventive maintenance scheduling.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'إمكانيات التتبع:' : 'Tracking Capabilities:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'تسجيل ساعات التشغيل الفعلية لكل معدة' : 'Record actual operating hours for each equipment',
+                    language === 'ar' ? 'تتبع أوقات الصيانة والإصلاحات' : 'Track maintenance and repair time',
+                    language === 'ar' ? 'مراقبة فترات التوقف وأسبابها' : 'Monitor downtime periods and reasons',
+                    language === 'ar' ? 'ربط البيانات مع أنظمة الفوترة' : 'Link data with billing systems',
+                    language === 'ar' ? 'تحليل معدلات الاستخدام والكفاءة' : 'Analyze utilization rates and efficiency'
+                  ].map((capability, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Check className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{capability}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تساعد البيانات المجمعة من الجداول الزمنية في اتخاذ قرارات مدروسة حول استبدال المعدات، تحسين جداول الصيانة، وتحديد الأسعار بناءً على الاستخدام الفعلي.'
+                    : 'Data collected from timesheets helps make informed decisions about equipment replacement, maintenance schedule optimization, and pricing based on actual usage.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Rental Invoice System Section */}
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '9. نظام فواتير الإيجار' : '9. Rental Invoice System'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={invoicePath}
+                  alt={language === 'ar' ? "نظام فواتير الإيجار" : "Rental Invoice System"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'نظام الفوترة المتطور في أودو الإيجار يدعم طرق فوترة متعددة ومعقدة تناسب احتياجات أعمال تأجير المعدات. يوفر النظام مرونة كاملة في إعداد دورات الفوترة والحسابات المركبة.'
+                    : 'The advanced billing system in Odoo Rental supports multiple complex billing methods suitable for equipment rental business needs. The system provides complete flexibility in setting up billing cycles and compound calculations.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'أنماط الفوترة المدعومة:' : 'Supported Billing Patterns:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'فوترة دورية شهرية أو أسبوعية أو يومية' : 'Periodic billing monthly, weekly, or daily',
+                    language === 'ar' ? 'فوترة بناءً على ساعات التشغيل الفعلية' : 'Billing based on actual operating hours',
+                    language === 'ar' ? 'فوترة مركبة تشمل الإيجار والصيانة والتأمين' : 'Compound billing including rental, maintenance, and insurance',
+                    language === 'ar' ? 'فواتير تصحيحية للتعديلات اللاحقة' : 'Corrective invoices for subsequent adjustments',
+                    language === 'ar' ? 'ربط تلقائي مع أنظمة المحاسبة' : 'Automatic integration with accounting systems'
+                  ].map((pattern, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Check className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{pattern}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يضمن النظام دقة الفوترة وشفافيتها مع العملاء، كما يوفر تتبعاً كاملاً لحالة المدفوعات والمستحقات المتأخرة مع إشعارات تلقائية للمتابعة.'
+                    : 'The system ensures billing accuracy and transparency with customers, while providing complete tracking of payment status and overdue amounts with automatic follow-up notifications.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Equipment Utilization Reports Section */}
+        <section className="py-12 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '10. تقارير استخدام المعدات' : '10. Equipment Utilization Reports'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={utilizationPath}
+                  alt={language === 'ar' ? "تقارير استخدام المعدات" : "Equipment Utilization Reports"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تقارير استخدام المعدات توفر رؤى عميقة حول أداء الأسطول وكفاءة استخدام الأصول. هذه التقارير ضرورية لاتخاذ قرارات استراتيجية حول التوسع، التجديد، وتحسين العمليات.'
+                    : 'Equipment utilization reports provide deep insights into fleet performance and asset utilization efficiency. These reports are essential for making strategic decisions about expansion, renewal, and operational improvements.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'أنواع التقارير المتاحة:' : 'Available Report Types:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'تقارير معدل الاستخدام لكل معدة' : 'Utilization rate reports per equipment',
+                    language === 'ar' ? 'تحليل الإيرادات حسب نوع المعدة والفترة' : 'Revenue analysis by equipment type and period',
+                    language === 'ar' ? 'تقارير فترات التوقف وتحليل الأسباب' : 'Downtime reports and cause analysis',
+                    language === 'ar' ? 'مقارنة الأداء بين فترات زمنية مختلفة' : 'Performance comparison across different time periods',
+                    language === 'ar' ? 'تنبؤات الصيانة بناءً على أنماط الاستخدام' : 'Maintenance predictions based on usage patterns'
+                  ].map((reportType, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Check className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{reportType}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تساعد هذه التقارير في تحديد المعدات الأكثر ربحية، اكتشاف الفرص لتحسين الاستخدام، وتخطيط استراتيجيات النمو المستقبلية للأسطول.'
+                    : 'These reports help identify the most profitable equipment, discover opportunities for utilization improvement, and plan future fleet growth strategies.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Rental Equipment Replacement Section */}
+        <section className="py-12 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '11. استبدال معدات الإيجار' : '11. Rental Equipment Replacement'}
+              </h2>
+              
+              <div className="mb-8">
+                <img 
+                  src={replacementPath}
+                  alt={language === 'ar' ? "استبدال معدات الإيجار" : "Rental Equipment Replacement"} 
+                  className="w-full rounded-lg shadow-lg"
+                  loading="lazy"
+                />
+              </div>
+              
+              <div className={`prose prose-lg max-w-none mb-8 ${language === 'ar' ? 'prose-rtl' : ''}`}>
+                <p className={`text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'إدارة استبدال المعدات هي جانب حيوي في عمليات الإيجار، يضمن استمرارية الخدمة للعملاء حتى في حالات الأعطال أو الصيانة الطارئة. يوفر النظام آليات سريعة للاستبدال مع تتبع التكاليف والتأثير على العملاء.'
+                    : 'Equipment replacement management is a vital aspect of rental operations, ensuring service continuity for customers even in cases of breakdowns or emergency maintenance. The system provides rapid replacement mechanisms with cost tracking and customer impact assessment.'
+                  }
+                </p>
+                
+                <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'سيناريوهات الاستبدال:' : 'Replacement Scenarios:'}
+                </h3>
+                
+                <ul className={`list-none space-y-3 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {[
+                    language === 'ar' ? 'استبدال طارئ للمعدات المعطلة' : 'Emergency replacement for broken equipment',
+                    language === 'ar' ? 'استبدال مجدول للصيانة الوقائية' : 'Scheduled replacement for preventive maintenance',
+                    language === 'ar' ? 'ترقية المعدات بناءً على طلب العميل' : 'Equipment upgrade based on customer request',
+                    language === 'ar' ? 'استبدال بمعدات أحدث لتحسين الأداء' : 'Replacement with newer equipment for improved performance',
+                    language === 'ar' ? 'إدارة التكاليف الإضافية للاستبدال' : 'Manage additional costs for replacement'
+                  ].map((scenario, index) => (
+                    <li key={index} className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Check className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">{scenario}</span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يحافظ النظام على مستويات رضا العملاء العالية من خلال الاستجابة السريعة لطلبات الاستبدال، مع ضمان الشفافية في التكاليف والتوقيتات.'
+                    : 'The system maintains high customer satisfaction levels through rapid response to replacement requests, while ensuring transparency in costs and timelines.'
+                  }
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* Real Use Cases Section */}
         <section className="py-12 bg-white">
