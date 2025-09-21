@@ -6,6 +6,23 @@
 
   <!-- Blog Posts -->
   <url>
+    <loc>https://accurates.com.sa/blog/odoo-integrations-accurates</loc>
+    <lastmod>2025-09-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accurates.com.sa/blog/odoo-integrations-accurates"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accurates.com.sa/blog/odoo-integrations-accurates?lang=ar"/>
+    <news:news>
+      <news:publication>
+        <news:name>Accurate Management System Blog</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-21</news:publication_date>
+      <news:title>14 Real-World Odoo Integrations That Make Business Smoother | Accurates (Official Odoo Partner)</news:title>
+    </news:news>
+  </url>
+  
+  <url>
     <loc>https://accurates.com.sa/blog/odoo-implementation-steps-guide</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>yearly</changefreq>
