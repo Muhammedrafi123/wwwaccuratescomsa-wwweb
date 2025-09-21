@@ -657,6 +657,264 @@ export default function Odoo19BlogPost() {
             </Alert>
 
             <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'ميزات الاتصالات المحسنة' : 'Enhanced Communication Features'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="grid md:grid-cols-2 gap-6 mb-6">
+                <Card>
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center">
+                        <Settings className="w-5 h-5 text-purple-600" />
+                      </div>
+                      <h3 className="font-black text-lg">
+                        {language === 'ar' ? 'واجهة VOIP الجديدة' : 'New VOIP Interface'}
+                      </h3>
+                    </div>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'إدارة المكالمات بوضوح أكبر' : 'Clearer call management'}</li>
+                      <li>• {language === 'ar' ? 'ميزات التحويل والانتظار والتسجيل' : 'Transfer, hold, and recording features'}</li>
+                      <li>• {language === 'ar' ? 'نسخ الصوت في الوقت الفعلي' : 'Real-time voice transcription'}</li>
+                      <li>• {language === 'ar' ? 'ترجمة وتلخيص المكالمات بالذكاء الاصطناعي' : 'AI call translation and summarization'}</li>
+                    </ul>
+                  </CardContent>
+                </Card>
+
+                <Card>
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center">
+                        <FileText className="w-5 h-5 text-orange-600" />
+                      </div>
+                      <h3 className="font-black text-lg">
+                        {language === 'ar' ? 'واجهة التوقيع الجديدة' : 'New Signing Interface'}
+                      </h3>
+                    </div>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'إضافة موقعين متعددين بسهولة' : 'Easily add multiple signers'}</li>
+                      <li>• {language === 'ar' ? 'نسخ الحقول بنقرة واحدة' : 'Copy fields with one click'}</li>
+                      <li>• {language === 'ar' ? 'إرسال كل شيء في مغلف واحد' : 'Send everything in one envelope'}</li>
+                      <li>• {language === 'ar' ? 'مراجعة وتوقيع متعدد العقود دفعة واحدة' : 'Review and sign multiple contracts at once'}</li>
+                    </ul>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'تحسينات التجارة الإلكترونية والموقع الإلكتروني' : 'eCommerce and Website Enhancements'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="p-6 bg-gradient-to-r from-purple-50 to-pink-50 rounded-lg border mb-6">
+                <h3 className="font-black text-lg mb-4 text-purple-800">
+                  {language === 'ar' ? 'تصميمات جديدة للمتاجر الإلكترونية' : 'Fresh Online Store Designs'}
+                </h3>
+                <div className="grid md:grid-cols-2 gap-6">
+                  <div>
+                    <h4 className="font-semibold mb-3 text-purple-700">
+                      {language === 'ar' ? 'قوالب محدثة' : 'Updated Templates'}
+                    </h4>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'قوالب جديدة للكتالوجات' : 'New catalog templates'}</li>
+                      <li>• {language === 'ar' ? 'صفحات منتجات محسنة' : 'Enhanced product pages'}</li>
+                      <li>• {language === 'ar' ? 'عروض متجر محدثة' : 'Updated shop views'}</li>
+                      <li>• {language === 'ar' ? 'تصميمات تبدو احترافية من اليوم الأول' : 'Professional designs from day one'}</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold mb-3 text-purple-700">
+                      {language === 'ar' ? 'ميزات متقدمة للعملاء' : 'Advanced Customer Features'}
+                    </h4>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'معاينة خصائص المنتج من الكتالوج' : 'Preview product attributes from catalog'}</li>
+                      <li>• {language === 'ar' ? 'صور المتغيرات للوضوح الإضافي' : 'Variant images for extra clarity'}</li>
+                      <li>• {language === 'ar' ? 'تكامل Google Merchant Center' : 'Google Merchant Center integration'}</li>
+                      <li>• {language === 'ar' ? 'اكتشاف المنتجات عبر Google' : 'Product discovery through Google'}</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'تحسينات نقاط البيع للمطاعم والتجزئة' : 'POS Improvements for Restaurants & Retail'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="grid md:grid-cols-2 gap-6 mb-6">
+                <div className="p-6 bg-yellow-50 rounded-lg border border-yellow-200">
+                  <h3 className="font-black text-lg mb-4 text-yellow-800">
+                    {language === 'ar' ? 'ميزات المطاعم' : 'Restaurant Features'}
+                  </h3>
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-3">
+                      <Check className="w-5 h-5 text-yellow-600 mt-0.5 flex-shrink-0" />
+                      <span className="text-sm">
+                        {language === 'ar' 
+                          ? 'خيارات جاهزة: تناول في المكان، تيك أواي، أو توصيل'
+                          : 'Ready-made options: dine-in, takeout, or delivery'
+                        }
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <Check className="w-5 h-5 text-yellow-600 mt-0.5 flex-shrink-0" />
+                      <span className="text-sm">
+                        {language === 'ar' 
+                          ? 'إرسال الدورات إلى المطبخ بالترتيب الصحيح'
+                          : 'Send courses to kitchen in the right order'
+                        }
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <Check className="w-5 h-5 text-yellow-600 mt-0.5 flex-shrink-0" />
+                      <span className="text-sm">
+                        {language === 'ar' 
+                          ? 'طلاب يعملون بحقوق وصول محدودة'
+                          : 'Students work with limited access rights'
+                        }
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <Check className="w-5 h-5 text-yellow-600 mt-0.5 flex-shrink-0" />
+                      <span className="text-sm">
+                        {language === 'ar' 
+                          ? 'العملاء يضعون الطلبات من رموز QR المجانية'
+                          : 'Customers place orders from free QR codes'
+                        }
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div className="p-6 bg-blue-50 rounded-lg border border-blue-200">
+                  <h3 className="font-black text-lg mb-4 text-blue-800">
+                    {language === 'ar' ? 'ميزات التجزئة' : 'Retail Features'}
+                  </h3>
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-3">
+                      <Check className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" />
+                      <span className="text-sm">
+                        {language === 'ar' 
+                          ? 'إعدادات نقاط البيع توفر الوقت'
+                          : 'POS presets save time'
+                        }
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <Check className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" />
+                      <span className="text-sm">
+                        {language === 'ar' 
+                          ? 'تكوينات جاهزة للاستخدام'
+                          : 'Ready-made configurations'
+                        }
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <Check className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" />
+                      <span className="text-sm">
+                        {language === 'ar' 
+                          ? 'إعداد كل شيء بنقرة واحدة'
+                          : 'Set up everything with one click'
+                        }
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <Check className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" />
+                      <span className="text-sm">
+                        {language === 'ar' 
+                          ? 'قوائم هاتف محمول تفتح من رموز QR'
+                          : 'Mobile menus open from QR codes'
+                        }
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'منشئ تقارير المراجعة المخصصة' : 'Customized Audit Report Creator'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="p-6 bg-green-50 rounded-lg border border-green-200 mb-6">
+                <h3 className="font-black text-lg mb-4 text-green-800">
+                  {language === 'ar' ? 'تقديم التقارير السنوية أصبح أسرع' : 'Annual Report Submission Made Faster'}
+                </h3>
+                <div className="grid md:grid-cols-2 gap-6">
+                  <div>
+                    <h4 className="font-semibold mb-3">
+                      {language === 'ar' ? 'ميزات التقارير' : 'Report Features'}
+                    </h4>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'نصوص قانونية جاهزة' : 'Pre-made legal texts'}</li>
+                      <li>• {language === 'ar' ? 'حقول ديناميكية' : 'Dynamic fields'}</li>
+                      <li>• {language === 'ar' ? 'قوالب المرفقات' : 'Annex templates'}</li>
+                      <li>• {language === 'ar' ? 'إعداد تقارير مخصصة في وقت قصير' : 'Prepare custom reports quickly'}</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold mb-3">
+                      {language === 'ar' ? 'ميزات الضرائب' : 'Tax Features'}
+                    </h4>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'نظرة عامة واضحة على المبالغ القابلة للخصم' : 'Clear overview of deductible amounts'}</li>
+                      <li>• {language === 'ar' ? 'قسم مخصص للضرائب غير القابلة للخصم' : 'Dedicated section for non-deductible taxes'}</li>
+                      <li>• {language === 'ar' ? 'إجماليات مقسمة تلقائياً' : 'Automatically broken down totals'}</li>
+                      <li>• {language === 'ar' ? 'مواضع مالية أسهل في التكوين' : 'Easier fiscal position configuration'}</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'إدارة المشاريع المحسنة' : 'Enhanced Project Management'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="grid md:grid-cols-2 gap-6 mb-6">
+                <div className="p-6 bg-purple-50 rounded-lg border border-purple-200">
+                  <h3 className="font-black text-lg mb-3 text-purple-800">
+                    {language === 'ar' ? 'قوالب المشاريع' : 'Project Templates'}
+                  </h3>
+                  <p className="text-gray-700 mb-3">
+                    {language === 'ar' 
+                      ? 'قوالب المشاريع تملأ مسبقاً المراحل والمهام والمعينين، لذا يستغرق الإعداد ثوانٍ.'
+                      : 'Project templates now pre-fill stages, tasks, and assignees, so setup takes seconds.'
+                    }
+                  </p>
+                  <p className="text-gray-700">
+                    {language === 'ar' 
+                      ? 'تحتاج لنقل الأشياء؟ فقط اسحب وأفلت في عرض التقويم.'
+                      : 'Need to move things around? Just drag and drop in the calendar view.'
+                    }
+                  </p>
+                </div>
+
+                <div className="p-6 bg-orange-50 rounded-lg border border-orange-200">
+                  <h3 className="font-black text-lg mb-3 text-orange-800">
+                    {language === 'ar' ? 'أتمتة الذكاء الاصطناعي' : 'AI Automations'}
+                  </h3>
+                  <p className="text-gray-700 mb-3">
+                    {language === 'ar' 
+                      ? 'مع أتمتة الذكاء الاصطناعي، تختفي الأشياء المتكررة.'
+                      : 'With AI automations, the repetitive stuff disappears.'
+                    }
+                  </p>
+                  <p className="text-gray-700">
+                    {language === 'ar' 
+                      ? 'التعيينات والتوجيه وسير العمل: أودو يهتم بذلك.'
+                      : 'Assignments, routing, workflows: Odoo takes care of it.'
+                    }
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
               {language === 'ar' ? 'أودو 18 مقابل أودو 19 - ما الذي تغير؟' : 'Odoo 18 vs Odoo 19 – What\'s Changed?'}
             </h2>
             
