@@ -1311,16 +1311,34 @@ export default function OdooIntegrationsBlogPost() {
                     : "Tell us which systems you use, and which handoffs you want to automate. We will propose a clear plan, a realistic timeline, and a pilot you can test before you commit."
                   }
                 </p>
-                <div className="bg-primary/5 p-6 rounded-lg">
-                  <h3 className="font-black text-xl mb-2">
-                    {language === 'ar' ? 'Accurates' : 'Accurates'}
-                  </h3>
-                  <p className="font-semibold text-lg mb-2">
-                    {language === 'ar' ? 'شريك أودو الرسمي في المملكة العربية السعودية' : 'Official Odoo Partner in Saudi Arabia'}
-                  </p>
-                  <p className="text-gray-700">
-                    {language === 'ar' ? 'تكاملات طرف ثالث تجعل العمل أسهل بصمت' : 'Third-party integrations that quietly make work easier'}
-                  </p>
+                <div className="bg-gradient-to-br from-primary to-primary/80 p-8 rounded-2xl text-white shadow-2xl">
+                  <div className={`text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                    <div className="bg-white/20 text-white px-4 py-1 rounded-full text-sm font-semibold mb-4 inline-block">
+                      {language === 'ar' ? 'شريك أودو الرسمي' : 'OFFICIAL ODOO PARTNER'}
+                    </div>
+                    <h3 className="font-black text-2xl mb-3">
+                      {language === 'ar' ? 'Accurates' : 'Accurates'}
+                    </h3>
+                    <p className="font-semibold text-lg mb-4 opacity-90">
+                      {language === 'ar' ? 'شريك أودو الرسمي في المملكة العربية السعودية' : 'Official Odoo Partner in Saudi Arabia'}
+                    </p>
+                    <p className="text-white/90 mb-6 max-w-lg mx-auto">
+                      {language === 'ar' ? 'تكاملات طرف ثالث تجعل العمل أسهل بصمت. ابدأ رحلتك نحو أتمتة أفضل اليوم.' : 'Third-party integrations that quietly make work easier. Start your journey to better automation today.'}
+                    </p>
+                    <div className={`flex flex-wrap justify-center gap-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100 shadow-lg">
+                        <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                          <ArrowRight className="w-5 h-5 mr-2" />
+                          {language === 'ar' ? 'احصل على استشارة مجانية' : 'Get Free Consultation'}
+                        </Link>
+                      </Button>
+                      <Button asChild size="lg" variant="outline" className="rounded-full border-white text-white hover:bg-white/10 border-2">
+                        <Link href={language === 'ar' ? '/ar/services' : '/services'}>
+                          {language === 'ar' ? 'استكشف خدماتنا' : 'Explore Our Services'}
+                        </Link>
+                      </Button>
+                    </div>
+                  </div>
                 </div>
               </div>
 
