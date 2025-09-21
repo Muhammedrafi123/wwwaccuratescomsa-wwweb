@@ -45,8 +45,22 @@ import odooHrmsThumbnailPath from "@assets/6_1757878716121.png";
 import rentalManagementThumbnailPath from "@assets/7_1757879039107.png";
 import generalTradingThumbnailPath from "@assets/8_1757879520964.png";
 import contractingThumbnailPath from "@assets/9_1757879782316.png";
+import odooIntegrationsThumbnailPath from "@assets/odoo-integrations-accurates.jpg";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-integrations-accurates",
+    title: "14 Real-World Odoo Integrations That Make Business Smoother | Accurates (Official Odoo Partner)",
+    titleAr: "14 تكاملات أودو حقيقية تجعل الأعمال أكثر سلاسة | Accurates (شريك أودو الرسمي)",
+    excerpt: "See 14 practical Odoo integrations delivered by Accurates, an Official Odoo Partner. From WooCommerce and Aramco Ariba to GLS, Tookan, GPS, EDI, PrintNode, and more.",
+    excerptAr: "شاهد 14 تكامل أودو عملي تم تنفيذه بواسطة Accurates، شريك أودو الرسمي. من WooCommerce وAriba إلى GLS وTookan وGPS وEDI وPrintNode والمزيد.",
+    date: "2025-09-21",
+    readTime: "15 min read",
+    readTimeAr: "15 دقيقة قراءة",
+    category: "Odoo Integrations",
+    categoryAr: "تكاملات أودو",
+    thumbnail: <img src={odooIntegrationsThumbnailPath} alt="14 Real-World Odoo Integrations That Make Business Smoother" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-contracting-complete-guide",
     title: "Complete Guide to Odoo Contracting & Project Management: Real Screenshots & Use Cases",
@@ -249,6 +263,7 @@ const BLOG_POSTS: BlogPost[] = [
 // Blog categories for filtering
 const CATEGORIES = [
   { en: "All", ar: "الكل" },
+  { en: "Odoo Integrations", ar: "تكاملات أودو" },
   { en: "Odoo Implementation", ar: "تطبيق أودو" },
   { en: "ERP Comparison", ar: "مقارنة تخطيط موارد المؤسسات" },
   { en: "ERP Strategy", ar: "استراتيجية تخطيط موارد المؤسسات" },
