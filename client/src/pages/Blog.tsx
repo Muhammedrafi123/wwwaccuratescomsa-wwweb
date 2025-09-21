@@ -49,6 +49,26 @@ import odooIntegrationsThumbnailPath from "@assets/14 Real-World Odoo Integratio
 
 const BLOG_POSTS: BlogPost[] = [
   {
+    id: "odoo-19-saudi-arabia",
+    title: "Odoo 19 is Here: What Businesses in Saudi Arabia Should Know",
+    titleAr: "أودو 19 هنا: ما يجب أن تعرفه الشركات في المملكة العربية السعودية",
+    excerpt: "Discover the latest Odoo 19 features and what they mean for businesses in Saudi Arabia. Improvements in VAT compliance, user experience, and industry-specific tools.",
+    excerptAr: "اكتشف أحدث ميزات أودو 19 وما يعنيه للشركات في المملكة العربية السعودية. تحسينات في الامتثال لضريبة القيمة المضافة، تجربة المستخدم، والأدوات الجديدة المخصصة للصناعات.",
+    date: "2025-09-21",
+    readTime: "8 min read", 
+    readTimeAr: "8 دقائق قراءة",
+    category: "New Release",
+    categoryAr: "إصدار جديد",
+    thumbnail: (
+      <div className="w-full h-full bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] flex items-center justify-center">
+        <div className="text-center text-white">
+          <div className="text-2xl font-black mb-1">Odoo 19</div>
+          <div className="text-sm opacity-90">Latest Version</div>
+        </div>
+      </div>
+    )
+  },
+  {
     id: "odoo-integrations-accurates",
     title: "14 Real-World Odoo Integrations That Make Business Smoother",
     titleAr: "14 تكاملات أودو حقيقية تجعل الأعمال أكثر سلاسة | Accurates (شريك أودو الرسمي)",
