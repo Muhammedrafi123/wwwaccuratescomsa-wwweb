@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Alert, AlertDescription } from "@/components/ui/alert";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   Link 
@@ -21,7 +22,14 @@ import {
   Copy,
   X,
   ArrowRight,
-  Check
+  Check,
+  ShoppingCart,
+  Truck,
+  BarChart3,
+  MapPin,
+  FileText,
+  Zap,
+  Package
 } from "lucide-react";
 import {
   Popover,
@@ -513,29 +521,106 @@ export default function OdooIntegrationsBlogPost() {
                 {language === 'ar' ? '14 تكامل أودو حقيقي' : '14 Real-World Odoo Integrations'}
               </h2>
 
+              {/* Integration Overview */}
+              <Card className="mb-8">
+                <CardContent className="p-6">
+                  <h3 className={`font-black text-lg mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'نظرة عامة على الفئات' : 'Categories Overview'}
+                  </h3>
+                  <div className={`grid grid-cols-2 md:grid-cols-4 gap-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    <div className="flex items-center gap-2">
+                      <ShoppingCart className="w-5 h-5 text-blue-600" />
+                      <div>
+                        <Badge variant="outline" className="bg-blue-50 text-blue-700 border-blue-200 mb-1">
+                          {language === 'ar' ? 'التجارة الإلكترونية' : 'E-commerce'}
+                        </Badge>
+                        <p className="text-sm text-gray-600">
+                          {language === 'ar' ? '3 تكاملات' : '3 integrations'}
+                        </p>
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <Truck className="w-5 h-5 text-green-600" />
+                      <div>
+                        <Badge variant="outline" className="bg-green-50 text-green-700 border-green-200 mb-1">
+                          {language === 'ar' ? 'اللوجستيات' : 'Logistics'}
+                        </Badge>
+                        <p className="text-sm text-gray-600">
+                          {language === 'ar' ? '4 تكاملات' : '4 integrations'}
+                        </p>
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <MapPin className="w-5 h-5 text-orange-600" />
+                      <div>
+                        <Badge variant="outline" className="bg-orange-50 text-orange-700 border-orange-200 mb-1">
+                          {language === 'ar' ? 'التتبع' : 'Tracking'}
+                        </Badge>
+                        <p className="text-sm text-gray-600">
+                          {language === 'ar' ? '2 تكاملات' : '2 integrations'}
+                        </p>
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <FileText className="w-5 h-5 text-purple-600" />
+                      <div>
+                        <Badge variant="outline" className="bg-purple-50 text-purple-700 border-purple-200 mb-1">
+                          {language === 'ar' ? 'المستندات' : 'Documents'}
+                        </Badge>
+                        <p className="text-sm text-gray-600">
+                          {language === 'ar' ? '5 تكاملات' : '5 integrations'}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
               {/* 1. Aramco Ariba Integration */}
-              <h3 id="aramco-ariba" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '1. تكامل Aramco Ariba' : '1. Aramco Ariba Integration'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: شراء وفوترة أسرع مع أخطاء أقل.' : 'Headline benefit: Faster procurement and invoicing with fewer mismatches.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'يسحب أوامر الشراء من Ariba إلى أودو مع البنود والأسعار والضرائب.' : 'Pulls purchase orders from Ariba into Odoo with lines, prices, and tax.'}</li>
-                <li>{language === 'ar' ? 'يرسل تأكيدات الطلبات وإشعارات الشحن والفواتير إلى Ariba.' : 'Sends order confirmations, ship notices, and invoices back to Ariba.'}</li>
-                <li>{language === 'ar' ? 'يحافظ على مزامنة المستندات للمراجعة وحل النزاعات.' : 'Keeps documents synchronized for audit and dispute resolution.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'المشتريات ترى أوامر الشراء الجديدة في أودو بالفعل. المالية تنشر الفواتير في أودو، وAriba يستقبلها تلقائياً.'
-                  : 'Procurement sees new POs already in Odoo. Finance posts invoices in Odoo, Ariba receives them automatically.'
-                }
-              </p>
-              
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
+                    <BarChart3 className="w-5 h-5 text-blue-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="aramco-ariba" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '1. تكامل Aramco Ariba' : '1. Aramco Ariba Integration'}
+                      </h3>
+                      <Badge variant="outline" className="bg-blue-50 text-blue-700 border-blue-200">
+                        {language === 'ar' ? 'مؤسسي' : 'Enterprise'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'اتجاهين' : 'Two-way'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'فوري' : 'Real-time'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: شراء وفوترة أسرع مع أخطاء أقل.' : 'Headline benefit: Faster procurement and invoicing with fewer mismatches.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'يسحب أوامر الشراء من Ariba إلى أودو مع البنود والأسعار والضرائب.' : 'Pulls purchase orders from Ariba into Odoo with lines, prices, and tax.'}</li>
+                  <li>{language === 'ar' ? 'يرسل تأكيدات الطلبات وإشعارات الشحن والفواتير إلى Ariba.' : 'Sends order confirmations, ship notices, and invoices back to Ariba.'}</li>
+                  <li>{language === 'ar' ? 'يحافظ على مزامنة المستندات للمراجعة وحل النزاعات.' : 'Keeps documents synchronized for audit and dispute resolution.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'المشتريات ترى أوامر الشراء الجديدة في أودو بالفعل. المالية تنشر الفواتير في أودو، وAriba يستقبلها تلقائياً.'
+                    : 'Procurement sees new POs already in Odoo. Finance posts invoices in Odoo, Ariba receives them automatically.'
+                  }
+                </p>
+              </div>
 
               {/* 2. WooCommerce Integration */}
               <h3 id="woocommerce" className="font-black text-[#000000] text-2xl mt-8 mb-4">
