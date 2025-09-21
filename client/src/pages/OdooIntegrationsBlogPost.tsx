@@ -27,6 +27,21 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 
+// Integration representative images
+import aribaIntegrationImage from "@assets/stock_images/enterprise_software__c0d1fa05.jpg";
+import woocommerceIntegrationImage from "@assets/stock_images/e-commerce_platform,_165972b6.jpg";
+import customEcommerceImage from "@assets/stock_images/e-commerce_platform,_fc706f96.jpg";
+import mobileAppsImage from "@assets/stock_images/mobile_app_developme_f935553f.jpg";
+import timesheetAppsImage from "@assets/stock_images/timesheet_management_fe591ba9.jpg";
+import gpsIntegrationImage from "@assets/stock_images/gps_tracking,_locati_94427435.jpg";
+import afaqiGpsImage from "@assets/stock_images/gps_tracking,_locati_bfa1cddc.jpg";
+import ediIntegrationImage from "@assets/stock_images/edi_electronic_data__229241f3.jpg";
+import courierServiceImage from "@assets/stock_images/courier_delivery_ser_9ca5b584.jpg";
+import barcodeLabelsImage from "@assets/stock_images/barcode_labels,_ship_30be9393.jpg";
+import cloudStorageImage from "@assets/stock_images/cloud_storage,_file__d74d63b0.jpg";
+import freightServiceImage from "@assets/stock_images/courier_delivery_ser_3beba67e.jpg";
+import lastMileDeliveryImage from "@assets/stock_images/courier_delivery_ser_9ca5b584.jpg";
+
 export default function OdooIntegrationsBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
@@ -452,9 +467,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for Ariba */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    Ariba Logo
-                  </div>
+                  <img src={aribaIntegrationImage} alt="Ariba Integration" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -484,9 +497,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for WooCommerce */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    WooCommerce Logo
-                  </div>
+                  <img src={woocommerceIntegrationImage} alt="WooCommerce Integration" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -515,9 +526,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for Custom E-commerce */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    Custom E-commerce Logo
-                  </div>
+                  <img src={customEcommerceImage} alt="Custom E-commerce Platform" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -546,9 +555,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for Custom Mobile Apps */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    Custom Mobile Apps Logo
-                  </div>
+                  <img src={mobileAppsImage} alt="Custom Mobile Applications" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -577,9 +584,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for Timesheet Apps */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    Timesheet App Logo
-                  </div>
+                  <img src={timesheetAppsImage} alt="Timesheet Management" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -608,9 +613,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for Custom GPS */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    GPS Integration Logo
-                  </div>
+                  <img src={gpsIntegrationImage} alt="GPS Tracking Integration" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -639,9 +642,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for Afaqi GPS */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    Afaqi GPS Logo
-                  </div>
+                  <img src={afaqiGpsImage} alt="Afaqi GPS Tracking" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -670,9 +671,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for Babelway EDI */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    Babelway EDI Logo
-                  </div>
+                  <img src={ediIntegrationImage} alt="Babelway EDI Integration" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -701,9 +700,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for GLS */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    GLS Logo
-                  </div>
+                  <img src={courierServiceImage} alt="GLS Courier Service" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -732,9 +729,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for ZPL Labels */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    ZPL Labels Logo
-                  </div>
+                  <img src={barcodeLabelsImage} alt="ZPL Label Generation" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -763,9 +758,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for PrintNode */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    PrintNode Logo
-                  </div>
+                  <img src={barcodeLabelsImage} alt="PrintNode Printing" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -794,9 +787,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for Google Drive */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    Google Drive Logo
-                  </div>
+                  <img src={cloudStorageImage} alt="Google Drive Integration" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -825,9 +816,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for Dachser */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    Dachser Logo
-                  </div>
+                  <img src={freightServiceImage} alt="Dachser Freight Service" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
@@ -856,9 +845,7 @@ export default function OdooIntegrationsBlogPost() {
               {/* Logo row for Tookan */}
               <div className="flex justify-center my-6">
                 <div className="p-4 bg-gray-50 rounded-lg">
-                  <div className="text-center text-gray-600 font-medium px-8 py-4 border-2 border-dashed border-gray-300 rounded">
-                    Tookan Logo
-                  </div>
+                  <img src={lastMileDeliveryImage} alt="Tookan Last-Mile Delivery" className="h-16 w-auto max-w-[160px] object-contain" />
                 </div>
               </div>
 
