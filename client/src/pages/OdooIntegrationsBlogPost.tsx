@@ -37,6 +37,10 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 
+// Import new images
+import odooIntegrationCyclePath from "@assets/Odoo Integration Cycle_1758489950339.png";
+import coreSystemFoundationsPath from "@assets/Odoo Integrations - Core System Foundations_1758489950340.png";
+import odooIntegrationsListPath from "@assets/Odoo Integrations List_1758489990381.png";
 
 export default function OdooIntegrationsBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -301,8 +305,8 @@ export default function OdooIntegrationsBlogPost() {
                   </h3>
                   <p className="text-gray-600 text-sm mb-1">
                     {language === 'ar' 
-                      ? 'مستشار أودو الوظيفي | أنظمة الإدارة الدقيقة'
-                      : 'Odoo Functional Consultant | Accurate Management Systems'
+                      ? 'خبير أودو التقني والوظيفي'
+                      : 'Odoo Techno-Functional Expert'
                     }
                   </p>
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
@@ -515,11 +519,29 @@ export default function OdooIntegrationsBlogPost() {
                     : "How we deliver: Process mapping, field mapping, connector setup and testing, pilot with real data, training, and ongoing support."
                   }
                 </p>
+                
+                {/* Odoo Integration Cycle Image */}
+                <div className="my-8">
+                  <img 
+                    src={odooIntegrationCyclePath} 
+                    alt={language === 'ar' ? 'دورة تكامل أودو' : 'Odoo Integration Cycle'}
+                    className="w-full h-auto rounded-lg shadow-md"
+                  />
+                </div>
               </div>
 
               <h2 id="integrations" className="font-black text-[#000000]">
                 {language === 'ar' ? '14 تكامل أودو حقيقي' : '14 Real-World Odoo Integrations'}
               </h2>
+              
+              {/* Odoo Integrations List Image */}
+              <div className="my-8">
+                <img 
+                  src={odooIntegrationsListPath} 
+                  alt={language === 'ar' ? 'قائمة تكاملات أودو' : 'Odoo Integrations List'}
+                  className="w-full h-auto rounded-lg shadow-md"
+                />
+              </div>
 
               {/* Integration Overview */}
               <Card className="mb-8">
@@ -1224,6 +1246,15 @@ export default function OdooIntegrationsBlogPost() {
               <h2 id="security-reliability" className="font-black text-[#000000]">
                 {language === 'ar' ? 'الأمان والموثوقية والنمو' : 'Security, Reliability, and Growth'}
               </h2>
+              
+              {/* Core System Foundations Image */}
+              <div className="my-8">
+                <img 
+                  src={coreSystemFoundationsPath} 
+                  alt={language === 'ar' ? 'أسس النظام الأساسية' : 'Core System Foundations'}
+                  className="w-full h-auto rounded-lg shadow-md"
+                />
+              </div>
               
               <div className="mb-8">
                 <p className="mb-4">
