@@ -41,6 +41,7 @@ import {
 import odooIntegrationCyclePath from "@assets/Odoo Integration Cycle_1758489950339.png";
 import coreSystemFoundationsPath from "@assets/Odoo Integrations - Core System Foundations_1758489950340.png";
 import odooIntegrationsListPath from "@assets/Odoo Integrations List_1758489990381.png";
+import odooIntegrationsBannerPath from "@assets/14 Real-World Odoo Integrations That Make Business Smoother_1758490519341.png";
 
 export default function OdooIntegrationsBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -198,6 +199,14 @@ export default function OdooIntegrationsBlogPost() {
         {/* Hero Section */}
         {/* Banner */}
         <section className="relative bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white py-20">
+          <div className="absolute inset-0 z-0">
+            <img 
+              src={odooIntegrationsBannerPath} 
+              alt={language === 'ar' ? '14 تكاملات أودو حقيقية' : '14 Real-World Odoo Integrations'}
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-br from-black/30 to-black/10"></div>
+          </div>
           <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-6xl mx-auto">
               <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>

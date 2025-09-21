@@ -45,7 +45,7 @@ import odooHrmsThumbnailPath from "@assets/6_1757878716121.png";
 import rentalManagementThumbnailPath from "@assets/7_1757879039107.png";
 import generalTradingThumbnailPath from "@assets/8_1757879520964.png";
 import contractingThumbnailPath from "@assets/9_1757879782316.png";
-import odooIntegrationsThumbnailPath from "@assets/stock_images/enterprise_software__506bcb0d.jpg";
+import odooIntegrationsThumbnailPath from "@assets/14 Real-World Odoo Integrations That Make Business Smoother Thumbnail_1758490519342.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
