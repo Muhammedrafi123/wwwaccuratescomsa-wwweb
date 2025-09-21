@@ -428,14 +428,9 @@ export default function OdooIntegrationsBlogPost() {
               </h2>
 
               {/* 1. Aramco Ariba Integration */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="aramco-ariba" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '1. تكامل Aramco Ariba' : '1. Aramco Ariba Integration'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="aramco-ariba" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '1. تكامل Aramco Ariba' : '1. Aramco Ariba Integration'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: شراء وفوترة أسرع مع أخطاء أقل.' : 'Headline benefit: Faster procurement and invoicing with fewer mismatches.'}
               </p>
@@ -457,14 +452,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 2. WooCommerce Integration */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="woocommerce" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '2. تكامل WooCommerce' : '2. WooCommerce Integration'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="woocommerce" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '2. تكامل WooCommerce' : '2. WooCommerce Integration'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: الطلبات الإلكترونية تصل إلى أودو فوراً، والمخزون يبقى صحيحاً في كل مكان.' : 'Headline benefit: Online orders arrive in Odoo instantly, and stock stays correct everywhere.'}
               </p>
@@ -486,14 +476,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 3. Custom E-commerce Platforms */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="custom-ecommerce" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '3. منصات التجارة الإلكترونية المخصصة' : '3. Custom E-commerce Platforms'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="custom-ecommerce" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '3. منصات التجارة الإلكترونية المخصصة' : '3. Custom E-commerce Platforms'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: احتفظ بواجهة متجرك الفريدة وأضف أودو كمكتب خلفي قوي.' : 'Headline benefit: Keep your unique storefront and add Odoo as a strong back office.'}
               </p>
@@ -514,14 +499,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 4. Custom Mobile Apps */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="custom-mobile-apps" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '4. تطبيقات الجوال المخصصة' : '4. Custom Mobile Apps'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="custom-mobile-apps" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '4. تطبيقات الجوال المخصصة' : '4. Custom Mobile Apps'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: عمليات ميدانية في الوقت الفعلي مع بيانات نظيفة في أودو.' : 'Headline benefit: Real-time field operations with clean data in Odoo.'}
               </p>
@@ -542,14 +522,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 5. Timesheet Apps */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="timesheet-apps" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '5. تطبيقات الجداول الزمنية' : '5. Timesheet Apps'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="timesheet-apps" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '5. تطبيقات الجداول الزمنية' : '5. Timesheet Apps'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: تكلفة مشروع دقيقة وفوترة أسرع.' : 'Headline benefit: Accurate project costing and faster billing.'}
               </p>
@@ -570,14 +545,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 6. Custom GPS Integration */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="custom-gps" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '6. تكامل GPS مخصص' : '6. Custom GPS Integration'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="custom-gps" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '6. تكامل GPS مخصص' : '6. Custom GPS Integration'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: إرسال أفضل ومكالمات أقل "أين طلبي".' : 'Headline benefit: Better dispatching and fewer "where is my order" calls.'}
               </p>
@@ -598,14 +568,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 7. Afaqi GPS Integration */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="afaqi-gps" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '7. تكامل Afaqi GPS' : '7. Afaqi GPS Integration'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="afaqi-gps" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '7. تكامل Afaqi GPS' : '7. Afaqi GPS Integration'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: رؤية أسطول تربط فعلاً بالطلبات ومستويات الخدمة.' : 'Headline benefit: Fleet visibility that actually ties to orders and SLAs.'}
               </p>
@@ -626,14 +591,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 8. Babelway EDI Integration */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="babelway-edi" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '8. تكامل Babelway EDI' : '8. Babelway EDI Integration'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="babelway-edi" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '8. تكامل Babelway EDI' : '8. Babelway EDI Integration'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: تلبية متطلبات EDI المؤسسية دون ملفات يدوية.' : 'Headline benefit: Meet enterprise EDI requirements without manual files.'}
               </p>
@@ -654,14 +614,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 9. GLS Courier Integration */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="gls-courier" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '9. تكامل GLS Courier' : '9. GLS Courier Integration'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="gls-courier" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '9. تكامل GLS Courier' : '9. GLS Courier Integration'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: تعبئة أسرع وأخطاء عناوين أقل وعملاء أسعد.' : 'Headline benefit: Faster packing, fewer address errors, happier customers.'}
               </p>
@@ -682,14 +637,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 10. Dynamic ZPL Label Generation */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="zpl-labels" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '10. إنتاج ملصقات ZPL الديناميكية' : '10. Dynamic ZPL Label Generation'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="zpl-labels" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '10. إنتاج ملصقات ZPL الديناميكية' : '10. Dynamic ZPL Label Generation'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: ملصقات عالية السرعة غنية بالباركود للخطوط المزدحمة والمسح الدقيق.' : 'Headline benefit: High-speed, barcode-rich labels for busy lines and accurate scans.'}
               </p>
@@ -710,14 +660,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 11. PrintNode Integration */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="printnode" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '11. تكامل PrintNode' : '11. PrintNode Integration'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="printnode" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '11. تكامل PrintNode' : '11. PrintNode Integration'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: المستندات تطبع في المكان الصحيح، في اللحظة الصحيحة.' : 'Headline benefit: Documents print at the right place, at the right moment.'}
               </p>
@@ -738,14 +683,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 12. Google Drive Integration */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="google-drive" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '12. تكامل Google Drive' : '12. Google Drive Integration'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="google-drive" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '12. تكامل Google Drive' : '12. Google Drive Integration'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: مشاركة سهلة مع مستخدمين غير أودو وتخزين أكثر أماناً.' : 'Headline benefit: Easy sharing with non-Odoo users and safer storage.'}
               </p>
@@ -766,14 +706,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 13. Dachser Freight Integration */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="dachser-freight" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '13. تكامل Dachser Freight' : '13. Dachser Freight Integration'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="dachser-freight" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '13. تكامل Dachser Freight' : '13. Dachser Freight Integration'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: تدفقات تصدير سلسة مع تسليمات أقل.' : 'Headline benefit: Smooth export workflows with fewer handoffs.'}
               </p>
@@ -794,14 +729,9 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 14. Tookan Last-Mile Integration */}
-              <div className="flex items-center gap-4 mt-8 mb-4">
-                <h3 id="tookan" className="font-black text-[#000000] text-2xl">
-                  {language === 'ar' ? '14. تكامل Tookan Last-Mile' : '14. Tookan Last-Mile Integration'}
-                </h3>
-                <div className="w-16 h-16 bg-gray-100 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-xs text-gray-500">
-                  Logo
-                </div>
-              </div>
+              <h3 id="tookan" className="font-black text-[#000000] text-2xl mt-8 mb-4">
+                {language === 'ar' ? '14. تكامل Tookan Last-Mile' : '14. Tookan Last-Mile Integration'}
+              </h3>
               <p className="font-semibold text-primary mb-2">
                 {language === 'ar' ? 'الفائدة الرئيسية: رؤية واضحة من الإرسال إلى العتبة.' : 'Headline benefit: Clear visibility from dispatch to doorstep.'}
               </p>
