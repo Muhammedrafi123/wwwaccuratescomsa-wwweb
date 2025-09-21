@@ -45,8 +45,8 @@ export default function OdooIntegrationsBlogPost() {
   
   const currentUrl = typeof window !== 'undefined' ? `https://accurates.com.sa${window.location.pathname}` : 'https://accurates.com.sa/blog/odoo-integrations-accurates';
   const blogTitle = language === 'ar' 
-    ? "14 تكاملات أودو حقيقية تجعل الأعمال أكثر سلاسة (من Accurates، شريك أودو الرسمي)" 
-    : "14 Real-World Odoo Integrations That Make Business Smoother | Accurates (Official Odoo Partner)";
+    ? "14 تكاملات أودو حقيقية تجعل الأعمال أكثر سلاسة" 
+    : "14 Real-World Odoo Integrations That Make Business Smoother";
   
   const handleCopyLink = async () => {
     try {
@@ -91,8 +91,8 @@ export default function OdooIntegrationsBlogPost() {
     <>
       <SEO
         title={language === 'ar' 
-          ? "14 تكاملات أودو حقيقية تجعل الأعمال أكثر سلاسة | Accurates (شريك أودو الرسمي)"
-          : "14 Real-World Odoo Integrations That Make Business Smoother | Accurates (Official Odoo Partner)"
+          ? "14 تكاملات أودو حقيقية تجعل الأعمال أكثر سلاسة"
+          : "14 Real-World Odoo Integrations That Make Business Smoother"
         }
         description={language === 'ar'
           ? "شاهد 14 تكامل أودو عملي تم تنفيذه بواسطة Accurates، شريك أودو الرسمي. من WooCommerce وAriba إلى GLS وTookan وGPS وEDI وPrintNode والمزيد."
@@ -278,8 +278,8 @@ export default function OdooIntegrationsBlogPost() {
               
               <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar' 
-                  ? '14 تكاملات أودو حقيقية تجعل الأعمال أكثر سلاسة (من Accurates، شريك أودو الرسمي)'
-                  : '14 Real-World Odoo Integrations That Make Business Smoother (By Accurates, Official Odoo Partner)'
+                  ? '14 تكاملات أودو حقيقية تجعل الأعمال أكثر سلاسة'
+                  : '14 Real-World Odoo Integrations That Make Business Smoother'
                 }
               </h1>
               
@@ -297,7 +297,7 @@ export default function OdooIntegrationsBlogPost() {
                 </div>
                 <div className={language === 'ar' ? 'text-right' : ''}>
                   <h3 className="font-black text-lg">
-                    {language === 'ar' ? 'محمد روشان' : 'Mohammed Roshan'}
+                    {language === 'ar' ? 'شيهاس سوباير كوتي' : 'Shihas Subairkutty'}
                   </h3>
                   <p className="text-gray-600 text-sm mb-1">
                     {language === 'ar' 
@@ -306,7 +306,7 @@ export default function OdooIntegrationsBlogPost() {
                     }
                   </p>
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                    <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                    <a href="https://www.linkedin.com/in/shihas-subairkutty-a86b2a7b/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <Linkedin className="w-4 h-4" />
                     </a>
                     <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">

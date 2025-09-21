@@ -50,7 +50,7 @@ import odooIntegrationsThumbnailPath from "@assets/stock_images/enterprise_softw
 const BLOG_POSTS: BlogPost[] = [
   {
     id: "odoo-integrations-accurates",
-    title: "14 Real-World Odoo Integrations That Make Business Smoother | Accurates (Official Odoo Partner)",
+    title: "14 Real-World Odoo Integrations That Make Business Smoother",
     titleAr: "14 تكاملات أودو حقيقية تجعل الأعمال أكثر سلاسة | Accurates (شريك أودو الرسمي)",
     excerpt: "See 14 practical Odoo integrations delivered by Accurates, an Official Odoo Partner. From WooCommerce and Aramco Ariba to GLS, Tookan, GPS, EDI, PrintNode, and more.",
     excerptAr: "شاهد 14 تكامل أودو عملي تم تنفيذه بواسطة Accurates، شريك أودو الرسمي. من WooCommerce وAriba إلى GLS وTookan وGPS وEDI وPrintNode والمزيد.",
