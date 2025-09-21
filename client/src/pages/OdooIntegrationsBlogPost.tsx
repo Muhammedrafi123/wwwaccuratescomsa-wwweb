@@ -900,164 +900,325 @@ export default function OdooIntegrationsBlogPost() {
               
 
               {/* 8. Babelway EDI Integration */}
-              <h3 id="babelway-edi" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '8. تكامل Babelway EDI' : '8. Babelway EDI Integration'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: تلبية متطلبات EDI المؤسسية دون ملفات يدوية.' : 'Headline benefit: Meet enterprise EDI requirements without manual files.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'يترجم بين أودو وصيغ EDI مثل EDIFACT أو X12.' : 'Translates between Odoo and EDI formats like EDIFACT or X12.'}</li>
-                <li>{language === 'ar' ? 'يدير الإقرارات وإعادة المحاولة وتنبيهات الأخطاء للاستقرار.' : 'Manages acknowledgments, retries, and error alerts for stability.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'أمر شراء EDI للعميل يصبح أمر مبيعات أودو. لاحقاً، ASN والفاتورة تتدفق إلى Babelway تلقائياً.'
-                  : 'A customer EDI PO becomes an Odoo Sales Order. Later, ASN and Invoice flow back through Babelway automatically.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center">
+                    <FileText className="w-5 h-5 text-purple-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="babelway-edi" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '8. تكامل Babelway EDI' : '8. Babelway EDI Integration'}
+                      </h3>
+                      <Badge variant="outline" className="bg-purple-50 text-purple-700 border-purple-200">
+                        {language === 'ar' ? 'EDI' : 'EDI'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'مؤسسية' : 'Enterprise'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'تلقائي' : 'Automated'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: تلبية متطلبات EDI المؤسسية دون ملفات يدوية.' : 'Headline benefit: Meet enterprise EDI requirements without manual files.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'يترجم بين أودو وصيغ EDI مثل EDIFACT أو X12.' : 'Translates between Odoo and EDI formats like EDIFACT or X12.'}</li>
+                  <li>{language === 'ar' ? 'يدير الإقرارات وإعادة المحاولة وتنبيهات الأخطاء للاستقرار.' : 'Manages acknowledgments, retries, and error alerts for stability.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'أمر شراء EDI للعميل يصبح أمر مبيعات أودو. لاحقاً، ASN والفاتورة تتدفق إلى Babelway تلقائياً.'
+                    : 'A customer EDI PO becomes an Odoo Sales Order. Later, ASN and Invoice flow back through Babelway automatically.'
+                  }
+                </p>
+              </div>
               
 
               {/* 9. GLS Courier Integration */}
-              <h3 id="gls-courier" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '9. تكامل GLS Courier' : '9. GLS Courier Integration'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: تعبئة أسرع وأخطاء عناوين أقل وعملاء أسعد.' : 'Headline benefit: Faster packing, fewer address errors, happier customers.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'ينشئ شحنات GLS من انتقاءات أودو وينتج الملصقات.' : 'Creates GLS shipments from Odoo pickings and generates labels.'}</li>
-                <li>{language === 'ar' ? 'يكتب أرقام التتبع إلى الطلب ويسترجع حالة التسليم.' : 'Writes tracking numbers back to the order and retrieves delivery status.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'المستودع يتحقق من انتقاء. ملصق يطبع. التتبع يشارك مع العميل وفريق الدعم.'
-                  : 'Warehouse validates a picking. A label prints. Tracking is shared with the customer and support team.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center">
+                    <Truck className="w-5 h-5 text-orange-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="gls-courier" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '9. تكامل GLS Courier' : '9. GLS Courier Integration'}
+                      </h3>
+                      <Badge variant="outline" className="bg-orange-50 text-orange-700 border-orange-200">
+                        {language === 'ar' ? 'شحن' : 'Shipping'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'ملصقات' : 'Labels'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'تتبع' : 'Tracking'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: تعبئة أسرع وأخطاء عناوين أقل وعملاء أسعد.' : 'Headline benefit: Faster packing, fewer address errors, happier customers.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'ينشئ شحنات GLS من انتقاءات أودو وينتج الملصقات.' : 'Creates GLS shipments from Odoo pickings and generates labels.'}</li>
+                  <li>{language === 'ar' ? 'يكتب أرقام التتبع إلى الطلب ويسترجع حالة التسليم.' : 'Writes tracking numbers back to the order and retrieves delivery status.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'المستودع يتحقق من انتقاء. ملصق يطبع. التتبع يشارك مع العميل وفريق الدعم.'
+                    : 'Warehouse validates a picking. A label prints. Tracking is shared with the customer and support team.'
+                  }
+                </p>
+              </div>
               
 
               {/* 10. Dynamic ZPL Label Generation */}
-              <h3 id="zpl-labels" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '10. إنتاج ملصقات ZPL الديناميكية' : '10. Dynamic ZPL Label Generation'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: ملصقات عالية السرعة غنية بالباركود للخطوط المزدحمة والمسح الدقيق.' : 'Headline benefit: High-speed, barcode-rich labels for busy lines and accurate scans.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'يبني ملصقات ZPL ببيانات أودو المباشرة مثل SKU والدفعة وSSCC والتواريخ.' : 'Builds ZPL labels with live Odoo data such as SKU, batch, SSCC, and dates.'}</li>
-                <li>{language === 'ar' ? 'يدعم معايير GS1 والتخطيطات المخصصة لكل محطة عمل.' : 'Supports GS1 standards and custom layouts per workstation.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'الفرق تمسح وتتحقق وتطبع في تدفق واحد. لا تصدير أو تعديلات يدوية.'
-                  : 'Teams scan, validate, and print in one flow. No exports or manual edits.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center">
+                    <Package className="w-5 h-5 text-indigo-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="zpl-labels" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '10. إنتاج ملصقات ZPL الديناميكية' : '10. Dynamic ZPL Label Generation'}
+                      </h3>
+                      <Badge variant="outline" className="bg-indigo-50 text-indigo-700 border-indigo-200">
+                        {language === 'ar' ? 'ZPL' : 'ZPL'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'ملصقات' : 'Labels'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'باركود' : 'Barcode'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: ملصقات عالية السرعة غنية بالباركود للخطوط المزدحمة والمسح الدقيق.' : 'Headline benefit: High-speed, barcode-rich labels for busy lines and accurate scans.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'يبني ملصقات ZPL ببيانات أودو المباشرة مثل SKU والدفعة وSSCC والتواريخ.' : 'Builds ZPL labels with live Odoo data such as SKU, batch, SSCC, and dates.'}</li>
+                  <li>{language === 'ar' ? 'يدعم معايير GS1 والتخطيطات المخصصة لكل محطة عمل.' : 'Supports GS1 standards and custom layouts per workstation.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'الفرق تمسح وتتحقق وتطبع في تدفق واحد. لا تصدير أو تعديلات يدوية.'
+                    : 'Teams scan, validate, and print in one flow. No exports or manual edits.'
+                  }
+                </p>
+              </div>
               
 
               {/* 11. PrintNode Integration */}
-              <h3 id="printnode" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '11. تكامل PrintNode' : '11. PrintNode Integration'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: المستندات تطبع في المكان الصحيح، في اللحظة الصحيحة.' : 'Headline benefit: Documents print at the right place, at the right moment.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'يوجه قسائم الانتقاء والملصقات والفواتير إلى طابعات محددة بالقاعدة.' : 'Routes picking slips, labels, and invoices to specific printers by rule.'}</li>
-                <li>{language === 'ar' ? 'يعمل عبر الفروع والمتاجر المظلمة والفرق البعيدة.' : 'Works across branches, dark stores, and remote teams.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'تأكيد تسليم في أودو. قسيمة التعبئة تظهر على طابعة طاولة التعبئة تلقائياً.'
-                  : 'Confirm a delivery in Odoo. The pack slip appears on the packing table printer automatically.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center">
+                    <FileText className="w-5 h-5 text-gray-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="printnode" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '11. تكامل PrintNode' : '11. PrintNode Integration'}
+                      </h3>
+                      <Badge variant="outline" className="bg-gray-50 text-gray-700 border-gray-200">
+                        {language === 'ar' ? 'طباعة' : 'Printing'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'مستندات' : 'Documents'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'تلقائي' : 'Automatic'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: المستندات تطبع في المكان الصحيح، في اللحظة الصحيحة.' : 'Headline benefit: Documents print at the right place, at the right moment.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'يوجه قسائم الانتقاء والملصقات والفواتير إلى طابعات محددة بالقاعدة.' : 'Routes picking slips, labels, and invoices to specific printers by rule.'}</li>
+                  <li>{language === 'ar' ? 'يعمل عبر الفروع والمتاجر المظلمة والفرق البعيدة.' : 'Works across branches, dark stores, and remote teams.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'تأكيد تسليم في أودو. قسيمة التعبئة تظهر على طابعة طاولة التعبئة تلقائياً.'
+                    : 'Confirm a delivery in Odoo. The pack slip appears on the packing table printer automatically.'
+                  }
+                </p>
+              </div>
               
 
               {/* 12. Google Drive Integration */}
-              <h3 id="google-drive" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '12. تكامل Google Drive' : '12. Google Drive Integration'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: مشاركة سهلة مع مستخدمين غير أودو وتخزين أكثر أماناً.' : 'Headline benefit: Easy sharing with non-Odoo users and safer storage.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'يزامن مرفقات أودو إلى مجلدات Drive منظمة مع أذونات.' : 'Syncs Odoo attachments to structured Drive folders with permissions.'}</li>
-                <li>{language === 'ar' ? 'يحتفظ بالروابط داخل أودو للوصول بنقرة واحدة.' : 'Keeps links inside Odoo for one-click access.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'عرض أسعار موقع في أودو متاح بالفعل في مجلد Drive الصحيح للمبيعات والإدارة.'
-                  : 'A signed quotation in Odoo is already available in the correct Drive folder for sales and management.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
+                    <FileText className="w-5 h-5 text-blue-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="google-drive" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '12. تكامل Google Drive' : '12. Google Drive Integration'}
+                      </h3>
+                      <Badge variant="outline" className="bg-blue-50 text-blue-700 border-blue-200">
+                        {language === 'ar' ? 'تخزين' : 'Storage'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'مشاركة' : 'Sharing'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'مزامنة' : 'Sync'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: مشاركة سهلة مع مستخدمين غير أودو وتخزين أكثر أماناً.' : 'Headline benefit: Easy sharing with non-Odoo users and safer storage.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'يزامن مرفقات أودو إلى مجلدات Drive منظمة مع أذونات.' : 'Syncs Odoo attachments to structured Drive folders with permissions.'}</li>
+                  <li>{language === 'ar' ? 'يحتفظ بالروابط داخل أودو للوصول بنقرة واحدة.' : 'Keeps links inside Odoo for one-click access.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'عرض أسعار موقع في أودو متاح بالفعل في مجلد Drive الصحيح للمبيعات والإدارة.'
+                    : 'A signed quotation in Odoo is already available in the correct Drive folder for sales and management.'
+                  }
+                </p>
+              </div>
               
 
               {/* 13. Dachser Freight Integration */}
-              <h3 id="dachser-freight" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '13. تكامل Dachser Freight' : '13. Dachser Freight Integration'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: تدفقات تصدير سلسة مع تسليمات أقل.' : 'Headline benefit: Smooth export workflows with fewer handoffs.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'يحجز شحنات Dachser من أودو ويعيد أرقام AWB أو PRO.' : 'Books Dachser shipments from Odoo and returns AWB or PRO numbers.'}</li>
-                <li>{language === 'ar' ? 'يدفع الأوزان والأبعاد ورموز HS ويسترجع تحديثات التتبع.' : 'Pushes weights, dimensions, HS codes, and retrieves tracking updates.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'التصدير يؤكد تسليماً في أودو. حجز Dachser ينشأ والحالة تتدفق للتواصل مع العملاء.'
-                  : 'Export confirms a delivery in Odoo. Dachser booking is created and status flows back for customer communication.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center">
+                    <Truck className="w-5 h-5 text-red-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="dachser-freight" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '13. تكامل Dachser Freight' : '13. Dachser Freight Integration'}
+                      </h3>
+                      <Badge variant="outline" className="bg-red-50 text-red-700 border-red-200">
+                        {language === 'ar' ? 'شحن' : 'Freight'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'تصدير' : 'Export'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'AWB' : 'AWB'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: تدفقات تصدير سلسة مع تسليمات أقل.' : 'Headline benefit: Smooth export workflows with fewer handoffs.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'يحجز شحنات Dachser من أودو ويعيد أرقام AWB أو PRO.' : 'Books Dachser shipments from Odoo and returns AWB or PRO numbers.'}</li>
+                  <li>{language === 'ar' ? 'يدفع الأوزان والأبعاد ورموز HS ويسترجع تحديثات التتبع.' : 'Pushes weights, dimensions, HS codes, and retrieves tracking updates.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'التصدير يؤكد تسليماً في أودو. حجز Dachser ينشأ والحالة تتدفق للتواصل مع العملاء.'
+                    : 'Export confirms a delivery in Odoo. Dachser booking is created and status flows back for customer communication.'
+                  }
+                </p>
+              </div>
               
 
               {/* 14. Tookan Last-Mile Integration */}
-              <h3 id="tookan" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '14. تكامل Tookan Last-Mile' : '14. Tookan Last-Mile Integration'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: رؤية واضحة من الإرسال إلى العتبة.' : 'Headline benefit: Clear visibility from dispatch to doorstep.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'يرسل وظائف التسليم والخدمة من أودو إلى Tookan تلقائياً.' : 'Sends Odoo delivery and service jobs to Tookan automatically.'}</li>
-                <li>{language === 'ar' ? 'يستقبل الحالة وصور إثبات التسليم والتوقيعات والطوابع الزمنية إلى أودو.' : 'Receives status, proof of delivery photos, signatures, and timestamps back into Odoo.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'الإرسال ينشئ تسليماً في أودو. راكب يستقبل المهمة في Tookan. العملاء وفرق الخدمة ترى التقدم المباشر.'
-                  : 'Dispatch creates a delivery in Odoo. A rider receives the job in Tookan. Customers and service teams see live progress.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-teal-100 rounded-lg flex items-center justify-center">
+                    <MapPin className="w-5 h-5 text-teal-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="tookan" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '14. تكامل Tookan Last-Mile' : '14. Tookan Last-Mile Integration'}
+                      </h3>
+                      <Badge variant="outline" className="bg-teal-50 text-teal-700 border-teal-200">
+                        {language === 'ar' ? 'ميل أخير' : 'Last-Mile'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'تسليم' : 'Delivery'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'تتبع' : 'Tracking'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: رؤية واضحة من الإرسال إلى العتبة.' : 'Headline benefit: Clear visibility from dispatch to doorstep.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'يرسل وظائف التسليم والخدمة من أودو إلى Tookan تلقائياً.' : 'Sends Odoo delivery and service jobs to Tookan automatically.'}</li>
+                  <li>{language === 'ar' ? 'يستقبل الحالة وصور إثبات التسليم والتوقيعات والطوابع الزمنية إلى أودو.' : 'Receives status, proof of delivery photos, signatures, and timestamps back into Odoo.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'الإرسال ينشئ تسليماً في أودو. راكب يستقبل المهمة في Tookan. العملاء وفرق الخدمة ترى التقدم المباشر.'
+                    : 'Dispatch creates a delivery in Odoo. A rider receives the job in Tookan. Customers and service teams see live progress.'
+                  }
+                </p>
+              </div>
               
 
               <h2 id="security-reliability" className="font-black text-[#000000]">
