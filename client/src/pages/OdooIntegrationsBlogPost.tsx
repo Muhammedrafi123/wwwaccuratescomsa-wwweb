@@ -623,142 +623,280 @@ export default function OdooIntegrationsBlogPost() {
               </div>
 
               {/* 2. WooCommerce Integration */}
-              <h3 id="woocommerce" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '2. تكامل WooCommerce' : '2. WooCommerce Integration'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: الطلبات الإلكترونية تصل إلى أودو فوراً، والمخزون يبقى صحيحاً في كل مكان.' : 'Headline benefit: Online orders arrive in Odoo instantly, and stock stays correct everywhere.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'يزامن المنتجات والمخزون، اتجاه واحد أو اتجاهين حسب تفضيلك.' : 'Syncs products and inventory, one way or two way as you prefer.'}</li>
-                <li>{language === 'ar' ? 'يستورد الطلبات مع الضرائب والكوبونات والشحن وبيانات العملاء.' : 'Imports orders with taxes, coupons, shipping, and customer data.'}</li>
-                <li>{language === 'ar' ? 'يدفع حالة التنفيذ والتتبع إلى العملاء.' : 'Pushes fulfillment status and tracking back to customers.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'عميل يشتري منتجين على موقعك. يظهر أمر مبيعات أودو. عندما تشحن، WooCommerce يظهر "تم الشحن" مع التتبع.'
-                  : 'A customer buys two SKUs on your site. An Odoo Sales Order appears. When you ship, WooCommerce shows "Shipped" with tracking.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
+                    <ShoppingCart className="w-5 h-5 text-blue-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="woocommerce" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '2. تكامل WooCommerce' : '2. WooCommerce Integration'}
+                      </h3>
+                      <Badge variant="outline" className="bg-blue-50 text-blue-700 border-blue-200">
+                        {language === 'ar' ? 'التجارة الإلكترونية' : 'E-commerce'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'اتجاهين' : 'Two-way'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'تلقائي' : 'Automated'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: الطلبات الإلكترونية تصل إلى أودو فوراً، والمخزون يبقى صحيحاً في كل مكان.' : 'Headline benefit: Online orders arrive in Odoo instantly, and stock stays correct everywhere.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'يزامن المنتجات والمخزون، اتجاه واحد أو اتجاهين حسب تفضيلك.' : 'Syncs products and inventory, one way or two way as you prefer.'}</li>
+                  <li>{language === 'ar' ? 'يستورد الطلبات مع الضرائب والكوبونات والشحن وبيانات العملاء.' : 'Imports orders with taxes, coupons, shipping, and customer data.'}</li>
+                  <li>{language === 'ar' ? 'يدفع حالة التنفيذ والتتبع إلى العملاء.' : 'Pushes fulfillment status and tracking back to customers.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'عميل يشتري منتجين على موقعك. يظهر أمر مبيعات أودو. عندما تشحن، WooCommerce يظهر "تم الشحن" مع التتبع.'
+                    : 'A customer buys two SKUs on your site. An Odoo Sales Order appears. When you ship, WooCommerce shows "Shipped" with tracking.'
+                  }
+                </p>
+              </div>
               
 
               {/* 3. Custom E-commerce Platforms */}
-              <h3 id="custom-ecommerce" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '3. منصات التجارة الإلكترونية المخصصة' : '3. Custom E-commerce Platforms'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: احتفظ بواجهة متجرك الفريدة وأضف أودو كمكتب خلفي قوي.' : 'Headline benefit: Keep your unique storefront and add Odoo as a strong back office.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'نقاط نهاية مخصصة للمنتجات والتسعير والتوفر والطلبات والإلغاءات والإرجاع.' : 'Tailored endpoints for products, pricing, availability, orders, cancellations, and returns.'}</li>
-                <li>{language === 'ar' ? 'مصادقة قوية وتحكم في السرعة وسجلات الأخطاء للموثوقية.' : 'Robust authentication, throttling, and error logs for reliability.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'موقعك المخصص يبقى دون تغيير. أودو يصبح مصدر الحقيقة للمخزون والطلبات والفوترة.'
-                  : 'Your custom site stays unchanged. Odoo becomes the source of truth for stock, orders, and invoicing.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center">
+                    <Zap className="w-5 h-5 text-purple-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="custom-ecommerce" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '3. منصات التجارة الإلكترونية المخصصة' : '3. Custom E-commerce Platforms'}
+                      </h3>
+                      <Badge variant="outline" className="bg-purple-50 text-purple-700 border-purple-200">
+                        {language === 'ar' ? 'مخصص' : 'Custom'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'API' : 'API'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'مرن' : 'Flexible'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: احتفظ بواجهة متجرك الفريدة وأضف أودو كمكتب خلفي قوي.' : 'Headline benefit: Keep your unique storefront and add Odoo as a strong back office.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'نقاط نهاية مخصصة للمنتجات والتسعير والتوفر والطلبات والإلغاءات والإرجاع.' : 'Tailored endpoints for products, pricing, availability, orders, cancellations, and returns.'}</li>
+                  <li>{language === 'ar' ? 'مصادقة قوية وتحكم في السرعة وسجلات الأخطاء للموثوقية.' : 'Robust authentication, throttling, and error logs for reliability.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'موقعك المخصص يبقى دون تغيير. أودو يصبح مصدر الحقيقة للمخزون والطلبات والفوترة.'
+                    : 'Your custom site stays unchanged. Odoo becomes the source of truth for stock, orders, and invoicing.'
+                  }
+                </p>
+              </div>
               
 
               {/* 4. Custom Mobile Apps */}
-              <h3 id="custom-mobile-apps" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '4. تطبيقات الجوال المخصصة' : '4. Custom Mobile Apps'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: عمليات ميدانية في الوقت الفعلي مع بيانات نظيفة في أودو.' : 'Headline benefit: Real-time field operations with clean data in Odoo.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'واجهات برمجة تطبيقات آمنة للعملاء والعروض والمهام والموافقات والمخزون.' : 'Secure APIs for customers, quotations, tasks, approvals, and inventory.'}</li>
-                <li>{language === 'ar' ? 'مزامنة أونلاين وأوفلاين مع معالجة التعارضات للشبكات الضعيفة.' : 'Online and offline sync with conflict handling for weak networks.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'مهندس ميداني ينهي مهمة في التطبيق. أودو يسجل الجداول الزمنية والقطع المستخدمة ويطلق الفوترة تلقائياً.'
-                  : 'A field engineer closes a job in the app. Odoo records timesheets, parts used, and triggers invoicing automatically.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center">
+                    <Package className="w-5 h-5 text-green-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="custom-mobile-apps" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '4. تطبيقات الجوال المخصصة' : '4. Custom Mobile Apps'}
+                      </h3>
+                      <Badge variant="outline" className="bg-green-50 text-green-700 border-green-200">
+                        {language === 'ar' ? 'ميداني' : 'Field'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'فوري' : 'Real-time'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'أوفلاين' : 'Offline'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: عمليات ميدانية في الوقت الفعلي مع بيانات نظيفة في أودو.' : 'Headline benefit: Real-time field operations with clean data in Odoo.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'واجهات برمجة تطبيقات آمنة للعملاء والعروض والمهام والموافقات والمخزون.' : 'Secure APIs for customers, quotations, tasks, approvals, and inventory.'}</li>
+                  <li>{language === 'ar' ? 'مزامنة أونلاين وأوفلاين مع معالجة التعارضات للشبكات الضعيفة.' : 'Online and offline sync with conflict handling for weak networks.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'مهندس ميداني ينهي مهمة في التطبيق. أودو يسجل الجداول الزمنية والقطع المستخدمة ويطلق الفوترة تلقائياً.'
+                    : 'A field engineer closes a job in the app. Odoo records timesheets, parts used, and triggers invoicing automatically.'
+                  }
+                </p>
+              </div>
               
 
               {/* 5. Timesheet Apps */}
-              <h3 id="timesheet-apps" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '5. تطبيقات الجداول الزمنية' : '5. Timesheet Apps'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: تكلفة مشروع دقيقة وفوترة أسرع.' : 'Headline benefit: Accurate project costing and faster billing.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'يستورد إدخالات الوقت المعتمدة إلى جداول أودو الزمنية والمشاريع.' : 'Imports approved time entries into Odoo Timesheets and Projects.'}</li>
-                <li>{language === 'ar' ? 'يربط بحسابات التحليل لتتبع الهامش ودعم كشوف المرتبات.' : 'Links to Analytic Accounts for margin tracking and payroll support.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'الفرق تسجل الوقت في متتبع مألوف، مديرو المشاريع يرون الميزانيات والربحية في أودو.'
-                  : 'Teams log time in a familiar tracker, project managers see budgets and profitability in Odoo.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
+                    <Clock className="w-5 h-5 text-blue-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="timesheet-apps" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '5. تطبيقات الجداول الزمنية' : '5. Timesheet Apps'}
+                      </h3>
+                      <Badge variant="outline" className="bg-blue-50 text-blue-700 border-blue-200">
+                        {language === 'ar' ? 'الوقت' : 'Time'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'تتبع' : 'Tracking'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'فوترة' : 'Billing'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: تكلفة مشروع دقيقة وفوترة أسرع.' : 'Headline benefit: Accurate project costing and faster billing.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'يستورد إدخالات الوقت المعتمدة إلى جداول أودو الزمنية والمشاريع.' : 'Imports approved time entries into Odoo Timesheets and Projects.'}</li>
+                  <li>{language === 'ar' ? 'يربط بحسابات التحليل لتتبع الهامش ودعم كشوف المرتبات.' : 'Links to Analytic Accounts for margin tracking and payroll support.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'الفرق تسجل الوقت في متتبع مألوف، مديرو المشاريع يرون الميزانيات والربحية في أودو.'
+                    : 'Teams log time in a familiar tracker, project managers see budgets and profitability in Odoo.'
+                  }
+                </p>
+              </div>
               
 
               {/* 6. Custom GPS Integration */}
-              <h3 id="custom-gps" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '6. تكامل GPS مخصص' : '6. Custom GPS Integration'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: إرسال أفضل ومكالمات أقل "أين طلبي".' : 'Headline benefit: Better dispatching and fewer "where is my order" calls.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'يبتلع إشارات GPS وأحداث الأجهزة من مزودك المفضل.' : 'Ingests GPS pings and device events from your provider of choice.'}</li>
-                <li>{language === 'ar' ? 'يحدث أسطول أودو وأوامر التسليم بالمواقع والتوقيتات المتوقعة وحالة المسار.' : 'Updates Odoo Fleet and Delivery Orders with positions, ETAs, and route status.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'الإرسال يراقب المركبات تتحرك على خريطة في أودو. العملاء يحصلون على توقيتات موثوقة.'
-                  : 'Dispatch watches vehicles move on a map in Odoo. Customers get reliable ETAs.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center">
+                    <MapPin className="w-5 h-5 text-orange-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="custom-gps" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '6. تكامل GPS مخصص' : '6. Custom GPS Integration'}
+                      </h3>
+                      <Badge variant="outline" className="bg-orange-50 text-orange-700 border-orange-200">
+                        {language === 'ar' ? 'تتبع' : 'Tracking'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'فوري' : 'Real-time'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'أسطول' : 'Fleet'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: إرسال أفضل ومكالمات أقل "أين طلبي".' : 'Headline benefit: Better dispatching and fewer "where is my order" calls.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'يبتلع إشارات GPS وأحداث الأجهزة من مزودك المفضل.' : 'Ingests GPS pings and device events from your provider of choice.'}</li>
+                  <li>{language === 'ar' ? 'يحدث أسطول أودو وأوامر التسليم بالمواقع والتوقيتات المتوقعة وحالة المسار.' : 'Updates Odoo Fleet and Delivery Orders with positions, ETAs, and route status.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'الإرسال يراقب المركبات تتحرك على خريطة في أودو. العملاء يحصلون على توقيتات موثوقة.'
+                    : 'Dispatch watches vehicles move on a map in Odoo. Customers get reliable ETAs.'
+                  }
+                </p>
+              </div>
               
 
               {/* 7. Afaqi GPS Integration */}
-              <h3 id="afaqi-gps" className="font-black text-[#000000] text-2xl mt-8 mb-4">
-                {language === 'ar' ? '7. تكامل Afaqi GPS' : '7. Afaqi GPS Integration'}
-              </h3>
-              <p className="font-semibold text-primary mb-2">
-                {language === 'ar' ? 'الفائدة الرئيسية: رؤية أسطول تربط فعلاً بالطلبات ومستويات الخدمة.' : 'Headline benefit: Fleet visibility that actually ties to orders and SLAs.'}
-              </p>
-              <p className="mb-2">
-                {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
-              </p>
-              <ul className="mb-4">
-                <li>{language === 'ar' ? 'يسحب موقع المركبة والإشعال والسرعة والتنبيهات من Afaqi.' : 'Pulls vehicle location, ignition, speed, and alerts from Afaqi.'}</li>
-                <li>{language === 'ar' ? 'يربط الرحلات بأوامر التسليم أو مهام الخدمة في أودو للتتبع الكامل.' : 'Links trips to Odoo Delivery Orders or Service Tasks for full traceability.'}</li>
-              </ul>
-              <p>
-                <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
-                {language === 'ar' 
-                  ? 'سائق يبدأ مساراً. أودو يظهر "خارج للتسليم" والتقدم يظهر دون مكالمات أو تحديثات يدوية.'
-                  : 'A driver starts a route. Odoo shows "Out for delivery" and progress appears without calls or manual updates.'
-                }
-              </p>
+              <div className="mb-8 p-6 bg-gray-50 rounded-lg border">
+                <div className={`flex items-center gap-3 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center">
+                    <MapPin className="w-5 h-5 text-green-600" />
+                  </div>
+                  <div className="flex-1">
+                    <div className={`flex items-center gap-2 mb-1 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <h3 id="afaqi-gps" className="font-black text-[#000000] text-xl">
+                        {language === 'ar' ? '7. تكامل Afaqi GPS' : '7. Afaqi GPS Integration'}
+                      </h3>
+                      <Badge variant="outline" className="bg-green-50 text-green-700 border-green-200">
+                        {language === 'ar' ? 'Afaqi' : 'Afaqi'}
+                      </Badge>
+                    </div>
+                    <div className={`flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'مركبات' : 'Vehicles'}
+                      </Badge>
+                      <Badge variant="secondary" className="text-xs">
+                        {language === 'ar' ? 'تنبيهات' : 'Alerts'}
+                      </Badge>
+                    </div>
+                  </div>
+                </div>
+                
+                <p className="font-semibold text-primary mb-2">
+                  {language === 'ar' ? 'الفائدة الرئيسية: رؤية أسطول تربط فعلاً بالطلبات ومستويات الخدمة.' : 'Headline benefit: Fleet visibility that actually ties to orders and SLAs.'}
+                </p>
+                <p className="mb-2">
+                  {language === 'ar' ? 'ما يفعله:' : 'What it does:'}
+                </p>
+                <ul className="mb-4">
+                  <li>{language === 'ar' ? 'يسحب موقع المركبة والإشعال والسرعة والتنبيهات من Afaqi.' : 'Pulls vehicle location, ignition, speed, and alerts from Afaqi.'}</li>
+                  <li>{language === 'ar' ? 'يربط الرحلات بأوامر التسليم أو مهام الخدمة في أودو للتتبع الكامل.' : 'Links trips to Odoo Delivery Orders or Service Tasks for full traceability.'}</li>
+                </ul>
+                <p>
+                  <strong>{language === 'ar' ? 'يومياً: ' : 'Day to day: '}</strong>
+                  {language === 'ar' 
+                    ? 'سائق يبدأ مساراً. أودو يظهر "خارج للتسليم" والتقدم يظهر دون مكالمات أو تحديثات يدوية.'
+                    : 'A driver starts a route. Odoo shows "Out for delivery" and progress appears without calls or manual updates.'
+                  }
+                </p>
+              </div>
               
 
               {/* 8. Babelway EDI Integration */}
