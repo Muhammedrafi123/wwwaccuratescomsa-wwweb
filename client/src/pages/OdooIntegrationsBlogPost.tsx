@@ -1246,15 +1246,6 @@ export default function OdooIntegrationsBlogPost() {
                 {language === 'ar' ? 'الأمان والموثوقية والنمو' : 'Security, Reliability, and Growth'}
               </h2>
               
-              {/* Core System Foundations Image */}
-              <div className="my-8">
-                <img 
-                  src={coreSystemFoundationsPath} 
-                  alt={language === 'ar' ? 'أسس النظام الأساسية' : 'Core System Foundations'}
-                  className="w-full h-auto rounded-lg shadow-md"
-                />
-              </div>
-              
               <div className="mb-8">
                 <p className="mb-4">
                   <strong>{language === 'ar' ? 'الأمان: ' : 'Security: '}</strong>
@@ -1284,6 +1275,15 @@ export default function OdooIntegrationsBlogPost() {
                     : "Arabic names and addresses, local units, and region-specific workflows where required."
                   }
                 </p>
+              </div>
+              
+              {/* Core System Foundations Image */}
+              <div className="my-8">
+                <img 
+                  src={coreSystemFoundationsPath} 
+                  alt={language === 'ar' ? 'أسس النظام الأساسية' : 'Core System Foundations'}
+                  className="w-full h-auto rounded-lg shadow-md"
+                />
               </div>
 
               <h2 id="kpis" className="font-black text-[#000000]">
