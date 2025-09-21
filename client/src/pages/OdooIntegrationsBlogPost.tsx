@@ -533,15 +533,6 @@ export default function OdooIntegrationsBlogPost() {
               <h2 id="integrations" className="font-black text-[#000000]">
                 {language === 'ar' ? '14 تكامل أودو حقيقي' : '14 Real-World Odoo Integrations'}
               </h2>
-              
-              {/* Odoo Integrations List Image */}
-              <div className="my-8">
-                <img 
-                  src={odooIntegrationsListPath} 
-                  alt={language === 'ar' ? 'قائمة تكاملات أودو' : 'Odoo Integrations List'}
-                  className="w-full h-auto rounded-lg shadow-md"
-                />
-              </div>
 
               {/* Integration Overview */}
               <Card className="mb-8">
@@ -1242,6 +1233,14 @@ export default function OdooIntegrationsBlogPost() {
                 </p>
               </div>
               
+              {/* Odoo Integrations List Image */}
+              <div className="my-8">
+                <img 
+                  src={odooIntegrationsListPath} 
+                  alt={language === 'ar' ? 'قائمة تكاملات أودو' : 'Odoo Integrations List'}
+                  className="w-full h-auto rounded-lg shadow-md"
+                />
+              </div>
 
               <h2 id="security-reliability" className="font-black text-[#000000]">
                 {language === 'ar' ? 'الأمان والموثوقية والنمو' : 'Security, Reliability, and Growth'}
