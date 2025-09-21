@@ -401,6 +401,15 @@ export default function Odoo19BlogPost() {
               {language === 'ar' ? 'النقاط البارزة الرئيسية في أودو 19' : 'Key Highlights in Odoo 19'}
             </h2>
             
+            <div className="mb-8">
+              <p className="text-lg text-gray-700 leading-relaxed mb-6">
+                {language === 'ar'
+                  ? "مع الذكاء الاصطناعي في متناول يدك، وعملية تسعير جديدة تماماً لكسب العملاء في دقائق، ومنشئ تقارير المراجعة القوي، وإعدادات نقاط البيع المسبقة، وتصاميم مواقع ويب جديدة، وتحسين SEO، وإدارة مشتريات أكثر سلاسة، وعشرات من خيارات الجداول الجديدة، و100 صناعة جديدة، وحتى تطبيق جديد تماماً... أودو 19 يأخذ الأمور إلى المستوى التالي."
+                  : "With AI at your fingertips, a brand-new quoting process to win clients in minutes, a powerful audit report creator, POS presets, fresh website designs, better SEO, smoother purchase management, dozens of new spreadsheet options, 100 new industries, and even a brand-new app... Odoo 19 takes things to the next level."
+                }
+              </p>
+            </div>
+            
             <div className="grid md:grid-cols-2 gap-6 mb-8">
               <Card>
                 <CardContent className="p-6">
@@ -477,6 +486,175 @@ export default function Odoo19BlogPost() {
                 </CardContent>
               </Card>
             </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'ميزات الذكاء الاصطناعي الجديدة' : 'New AI-Powered Features'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="grid md:grid-cols-2 gap-6 mb-6">
+                <Card>
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
+                        <Users className="w-5 h-5 text-blue-600" />
+                      </div>
+                      <h3 className="font-black text-lg">
+                        {language === 'ar' ? 'إدارة العملاء المحتملين بالذكاء الاصطناعي' : 'AI-Powered Lead Management'}
+                      </h3>
+                    </div>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'مسح بطاقات العمل لإنشاء عملاء محتملين تلقائياً' : 'Scan business cards to create leads automatically'}</li>
+                      <li>• {language === 'ar' ? 'حاسبة الاحتمالية لتحسين فرص الإغلاق' : 'Probability calculator to boost closing chances'}</li>
+                      <li>• {language === 'ar' ? 'تلخيص المحادثات السابقة بالذكاء الاصطناعي' : 'AI summarizes past conversations'}</li>
+                      <li>• {language === 'ar' ? 'مساعدة في صياغة الردود المثالية' : 'Help crafting perfect replies'}</li>
+                    </ul>
+                  </CardContent>
+                </Card>
+
+                <Card>
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center">
+                        <FileText className="w-5 h-5 text-green-600" />
+                      </div>
+                      <h3 className="font-black text-lg">
+                        {language === 'ar' ? 'إدارة المستندات الذكية' : 'Smart Document Management'}
+                      </h3>
+                    </div>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'فرز المستندات تلقائياً بالذكاء الاصطناعي' : 'AI automatically sorts documents'}</li>
+                      <li>• {language === 'ar' ? 'تحويل الفواتير المرسلة بالبريد إلى PDF فوراً' : 'Email invoices instantly converted to PDFs'}</li>
+                      <li>• {language === 'ar' ? 'معاينة أي نوع ملف مباشرة في أودو' : 'Preview any file type directly in Odoo'}</li>
+                      <li>• {language === 'ar' ? 'تعيين الأشخاص المناسبين تلقائياً' : 'Automatically assign right people'}</li>
+                    </ul>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'منشئ عروض الأسعار الجديد' : 'New Quote Creator'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="p-6 bg-blue-50 rounded-lg border border-blue-200 mb-6">
+                <h3 className="font-black text-lg mb-4 text-blue-800">
+                  {language === 'ar' ? 'اربح العملاء في دقائق' : 'Win Clients in Minutes'}
+                </h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" />
+                    <span>
+                      {language === 'ar' 
+                        ? 'تنظيم المقترحات في أقسام وأقسام فرعية'
+                        : 'Organize proposals into sections and subsections'
+                      }
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" />
+                    <span>
+                      {language === 'ar' 
+                        ? 'إخفاء التفاصيل غير الضرورية'
+                        : 'Hide unnecessary details'
+                      }
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" />
+                    <span>
+                      {language === 'ar' 
+                        ? 'حساب تكاليف الشحن تلقائياً'
+                        : 'Automatically calculate shipping costs'
+                      }
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" />
+                    <span>
+                      {language === 'ar' 
+                        ? 'تأكيد العملاء الفوري عبر البوابة مع دفعات مقدمة عبر الإنترنت'
+                        : 'Clients confirm instantly through portal with online down payments'
+                      }
+                    </span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'ميزات جديدة للصناعات المختلفة' : 'New Industry-Specific Features'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="p-6 bg-gradient-to-r from-green-50 to-blue-50 rounded-lg border mb-6">
+                <h3 className="font-black text-lg mb-4">
+                  {language === 'ar' ? 'أكثر من 100 وحدة خاصة بالصناعة' : 'Over 100 Industry-Specific Modules'}
+                </h3>
+                <div className="grid md:grid-cols-3 gap-4">
+                  <div className="p-4 bg-white rounded-lg">
+                    <h4 className="font-semibold mb-2">
+                      {language === 'ar' ? 'المطاعم وتجارة التجزئة' : 'Restaurants & Retail'}
+                    </h4>
+                    <ul className="text-sm text-gray-600 space-y-1">
+                      <li>• {language === 'ar' ? 'إعدادات نقاط البيع المسبقة' : 'POS presets'}</li>
+                      <li>• {language === 'ar' ? 'قوائم QR للهواتف المحمولة' : 'QR mobile menus'}</li>
+                      <li>• {language === 'ar' ? 'إدارة الدورات التدريبية' : 'Course management'}</li>
+                    </ul>
+                  </div>
+                  <div className="p-4 bg-white rounded-lg">
+                    <h4 className="font-semibold mb-2">
+                      {language === 'ar' ? 'العقارات والخدمات' : 'Real Estate & Services'}
+                    </h4>
+                    <ul className="text-sm text-gray-600 space-y-1">
+                      <li>• {language === 'ar' ? 'إدارة وكالات العقارات' : 'Real estate agency management'}</li>
+                      <li>• {language === 'ar' ? 'أندية اللياقة البدنية' : 'Fitness clubs'}</li>
+                      <li>• {language === 'ar' ? 'متاجر الألعاب' : 'Toy shops'}</li>
+                    </ul>
+                  </div>
+                  <div className="p-4 bg-white rounded-lg">
+                    <h4 className="font-semibold mb-2">
+                      {language === 'ar' ? 'البيئة والامتثال' : 'Environment & Compliance'}
+                    </h4>
+                    <ul className="text-sm text-gray-600 space-y-1">
+                      <li>• {language === 'ar' ? 'تطبيق ESG الجديد' : 'New ESG app'}</li>
+                      <li>• {language === 'ar' ? 'تتبع البصمة الكربونية' : 'Carbon footprint tracking'}</li>
+                      <li>• {language === 'ar' ? 'الامتثال للوائح الاتحاد الأوروبي' : 'EU regulation compliance'}</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'تطبيق ESG الجديد: تتبع البصمة الكربونية' : 'New ESG App: Carbon Footprint Tracking'}
+            </h2>
+            
+            <Alert className="mb-8 border-green-200 bg-green-50">
+              <AlertDescription className={`text-base ${language === 'ar' ? 'text-right' : ''}`}>
+                <div className="flex items-start gap-3">
+                  <ShieldCheck className="w-6 h-6 text-green-600 mt-0.5 flex-shrink-0" />
+                  <div>
+                    <h3 className="font-black text-lg mb-2 text-green-800">
+                      {language === 'ar' ? 'الاستعداد للوائح البصمة الكربونية الجديدة' : 'Get Ready for New Carbon Footprint Regulations'}
+                    </h3>
+                    <p className="mb-3">
+                      {language === 'ar' 
+                        ? 'تطبيق ESG الجديد يساعدك على تتبع والإبلاغ عن البصمة الكربونية لشركتك في الوقت الفعلي، باستخدام قواعد البيانات الدولية.'
+                        : 'The brand-new ESG app lets you track and report your company\'s carbon footprint in real time, using international databases.'
+                      }
+                    </p>
+                    <p className="text-sm font-semibold">
+                      {language === 'ar' 
+                        ? 'مهم بشكل خاص للشركات السعودية التي تتطلع للتوسع دولياً أو العمل مع شركاء أوروبيين.'
+                        : 'Especially important for Saudi companies looking to expand internationally or work with European partners.'
+                      }
+                    </p>
+                  </div>
+                </div>
+              </AlertDescription>
+            </Alert>
 
             <h2 className="font-black text-[#000000]">
               {language === 'ar' ? 'أودو 18 مقابل أودو 19 - ما الذي تغير؟' : 'Odoo 18 vs Odoo 19 – What\'s Changed?'}
@@ -707,24 +885,6 @@ export default function Odoo19BlogPost() {
               </div>
             </div>
 
-            {/* Tags */}
-            <div className={`flex flex-wrap gap-2 mt-8 ${language === 'ar' ? 'justify-end' : ''}`}>
-              <Badge variant="secondary">
-                {language === 'ar' ? 'أودو 19 السعودية' : 'Odoo 19 Saudi Arabia'}
-              </Badge>
-              <Badge variant="secondary">
-                {language === 'ar' ? 'أودو ERP KSA' : 'Odoo ERP KSA'}
-              </Badge>
-              <Badge variant="secondary">
-                {language === 'ar' ? 'شريك تطبيق أودو' : 'Odoo implementation partner'}
-              </Badge>
-              <Badge variant="secondary">
-                {language === 'ar' ? 'امتثال ضريبة القيمة المضافة' : 'VAT compliance'}
-              </Badge>
-              <Badge variant="secondary">
-                {language === 'ar' ? 'شريك أودو Accurates' : 'Accurates Odoo Partner'}
-              </Badge>
-            </div>
           </div>
         </div>
       </section>
