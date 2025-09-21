@@ -2,6 +2,8 @@ import { useState } from "react";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Alert, AlertDescription } from "@/components/ui/alert";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { 
   Link 
@@ -311,7 +313,7 @@ export default function OdooIntegrationsBlogPost() {
                 </div>
               </div>
               
-              <div className={`flex mb-4 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
+              <div className={`flex mb-6 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
                   <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
                     {language === 'ar' ? 'شريك أودو' : 'Official Odoo'}
@@ -321,6 +323,90 @@ export default function OdooIntegrationsBlogPost() {
                   </span>
                 </div>
               </div>
+
+              {/* TL;DR Section */}
+              <Alert className="mb-8 border-primary/20 bg-primary/5">
+                <AlertDescription className={`text-base ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-black text-lg mb-4 text-primary">
+                    {language === 'ar' ? 'الملخص السريع' : 'TL;DR'}
+                  </h3>
+                  <ul className={`space-y-2 mb-4 ${language === 'ar' ? 'text-right mr-4' : 'ml-4'}`}>
+                    <li className="flex items-start gap-2">
+                      <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                      <span>
+                        {language === 'ar' 
+                          ? 'أنظمة متعددة (WooCommerce، GPS، EDI، GLS) تتزامن تلقائياً مع أودو'
+                          : 'Multiple systems (WooCommerce, GPS, EDI, GLS) automatically sync with Odoo'
+                        }
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                      <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                      <span>
+                        {language === 'ar' 
+                          ? 'انتقال البيانات المباشر يقضي على النسخ واللصق اليدوي'
+                          : 'Real-time data flow eliminates manual copy-paste work'
+                        }
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                      <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                      <span>
+                        {language === 'ar' 
+                          ? 'الطلبات والمخزون والشحن والفوترة تبقى متزامنة عبر جميع المنصات'
+                          : 'Orders, inventory, shipping, and invoicing stay synchronized across all platforms'
+                        }
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                      <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                      <span>
+                        {language === 'ar' 
+                          ? 'تتبع مباشر وإعداد تقارير شاملة من مكان واحد'
+                          : 'Live tracking and comprehensive reporting from one central location'
+                        }
+                      </span>
+                    </li>
+                  </ul>
+                  
+                  {/* Benefits Badges */}
+                  <div className={`flex flex-wrap gap-2 mb-4 ${language === 'ar' ? 'justify-end' : ''}`}>
+                    <Badge variant="outline" className="bg-green-50 text-green-700 border-green-200">
+                      {language === 'ar' ? 'عمل يدوي أقل' : 'Less Manual Work'}
+                    </Badge>
+                    <Badge variant="outline" className="bg-blue-50 text-blue-700 border-blue-200">
+                      {language === 'ar' ? 'دورة طلبات أسرع' : 'Faster Order Cycle'}
+                    </Badge>
+                    <Badge variant="outline" className="bg-red-50 text-red-700 border-red-200">
+                      {language === 'ar' ? 'أخطاء أقل' : 'Fewer Errors'}
+                    </Badge>
+                    <Badge variant="outline" className="bg-purple-50 text-purple-700 border-purple-200">
+                      {language === 'ar' ? 'رؤية مباشرة' : 'Real-time Visibility'}
+                    </Badge>
+                  </div>
+
+                  {/* Who is this for? */}
+                  <div className={`${language === 'ar' ? 'text-right' : ''}`}>
+                    <p className="font-semibold text-sm mb-2 text-gray-700">
+                      {language === 'ar' ? 'لمن هذا؟' : 'Who is this for?'}
+                    </p>
+                    <div className={`flex flex-wrap gap-2 ${language === 'ar' ? 'justify-end' : ''}`}>
+                      <Badge variant="secondary" className="bg-gray-100 text-gray-700">
+                        {language === 'ar' ? 'العمليات' : 'Operations'}
+                      </Badge>
+                      <Badge variant="secondary" className="bg-gray-100 text-gray-700">
+                        {language === 'ar' ? 'المالية' : 'Finance'}
+                      </Badge>
+                      <Badge variant="secondary" className="bg-gray-100 text-gray-700">
+                        {language === 'ar' ? 'المستودعات' : 'Warehouse'}
+                      </Badge>
+                      <Badge variant="secondary" className="bg-gray-100 text-gray-700">
+                        {language === 'ar' ? 'تكنولوجيا المعلومات' : 'IT Teams'}
+                      </Badge>
+                    </div>
+                  </div>
+                </AlertDescription>
+              </Alert>
               
               {/* Table of Contents */}
               <Card className="mb-8">
