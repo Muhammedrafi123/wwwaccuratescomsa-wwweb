@@ -1,0 +1,262 @@
+Add a new blog post under the existing blog structure on accurates.com.sa and include a logo row under each integration section. Do not change layouts, components, CSS, build, or deployment settings.
+
+Create the blog post
+
+Slug: odoo-integrations-accurates
+
+URL: /blog/odoo-integrations-accurates/
+
+Use the site’s default blog template, styling, and components already in use.
+
+Set page metadata using existing SEO fields
+
+Title: 14 Real-World Odoo Integrations That Make Business Smoother | Accurates (Official Odoo Partner)
+
+Meta description: See 14 practical Odoo integrations delivered by Accurates, an Official Odoo Partner. From WooCommerce and Aramco Ariba to GLS, Tookan, GPS, EDI, PrintNode, and more.
+
+Canonical URL: https://accurates.com.sa/blog/odoo-integrations-accurates/
+
+Social share image: use the site’s standard blog OG pattern and save image as odoo-integrations-accurates.jpg in the same location as other blog OG images.
+
+Insert the blog content exactly as written below
+
+H1: 14 Real-World Odoo Integrations That Make Business Smoother (By Accurates, Official Odoo Partner)
+
+Modern operations run on many tools. E-commerce, couriers, GPS, vendor portals, and cloud files all need to work in sync. The real value arrives when these systems quietly share data, so your team does not copy and paste or chase status updates.
+
+As an Official Odoo Partner, Accurates connects Odoo to the software you already use. Below is a practical guide to the integrations we deliver, why they matter, and what your team experiences once they are live.
+
+H2: What Good Integration Looks Like
+
+Fewer clicks and fewer errors. Orders, invoices, deliveries, and timesheets flow automatically.
+
+Live status in one place. Teams see the truth in Odoo without calling or messaging for updates.
+
+Your process first. We map what happens in your business, then we connect systems to fit that flow.
+
+Clear recovery. Logs and retries help operations keep moving if an API blips.
+How we deliver: Process mapping, field mapping, connector setup and testing, pilot with real data, training, and ongoing support.
+
+H2: Aramco Ariba Integration
+Headline benefit: Faster procurement and invoicing with fewer mismatches.
+What it does:
+
+Pulls purchase orders from Ariba into Odoo with lines, prices, and tax.
+
+Sends order confirmations, ship notices, and invoices back to Ariba.
+
+Keeps documents synchronized for audit and dispute resolution.
+Day to day: Procurement sees new POs already in Odoo. Finance posts invoices in Odoo, Ariba receives them automatically.
+
+H2: WooCommerce Integration
+Headline benefit: Online orders arrive in Odoo instantly, and stock stays correct everywhere.
+What it does:
+
+Syncs products and inventory, one way or two way as you prefer.
+
+Imports orders with taxes, coupons, shipping, and customer data.
+
+Pushes fulfillment status and tracking back to customers.
+Day to day: A customer buys two SKUs on your site. An Odoo Sales Order appears. When you ship, WooCommerce shows “Shipped” with tracking.
+
+H2: Custom E-commerce Platforms
+Headline benefit: Keep your unique storefront and add Odoo as a strong back office.
+What it does:
+
+Tailored endpoints for products, pricing, availability, orders, cancellations, and returns.
+
+Robust authentication, throttling, and error logs for reliability.
+Day to day: Your custom site stays unchanged. Odoo becomes the source of truth for stock, orders, and invoicing.
+
+H2: Custom Mobile Apps
+Headline benefit: Real-time field operations with clean data in Odoo.
+What it does:
+
+Secure APIs for customers, quotations, tasks, approvals, and inventory.
+
+Online and offline sync with conflict handling for weak networks.
+Day to day: A field engineer closes a job in the app. Odoo records timesheets, parts used, and triggers invoicing automatically.
+
+H2: Timesheet Apps
+Headline benefit: Accurate project costing and faster billing.
+What it does:
+
+Imports approved time entries into Odoo Timesheets and Projects.
+
+Links to Analytic Accounts for margin tracking and payroll support.
+Day to day: Teams log time in a familiar tracker, project managers see budgets and profitability in Odoo.
+
+H2: Custom GPS Integration
+Headline benefit: Better dispatching and fewer “where is my order” calls.
+What it does:
+
+Ingests GPS pings and device events from your provider of choice.
+
+Updates Odoo Fleet and Delivery Orders with positions, ETAs, and route status.
+Day to day: Dispatch watches vehicles move on a map in Odoo. Customers get reliable ETAs.
+
+H2: Afaqi GPS Integration
+Headline benefit: Fleet visibility that actually ties to orders and SLAs.
+What it does:
+
+Pulls vehicle location, ignition, speed, and alerts from Afaqi.
+
+Links trips to Odoo Delivery Orders or Service Tasks for full traceability.
+Day to day: A driver starts a route. Odoo shows “Out for delivery” and progress appears without calls or manual updates.
+
+H2: Babelway EDI Integration
+Headline benefit: Meet enterprise EDI requirements without manual files.
+What it does:
+
+Translates between Odoo and EDI formats like EDIFACT or X12.
+
+Manages acknowledgments, retries, and error alerts for stability.
+Day to day: A customer EDI PO becomes an Odoo Sales Order. Later, ASN and Invoice flow back through Babelway automatically.
+
+H2: GLS Courier Integration
+Headline benefit: Faster packing, fewer address errors, happier customers.
+What it does:
+
+Creates GLS shipments from Odoo pickings and generates labels.
+
+Writes tracking numbers back to the order and retrieves delivery status.
+Day to day: Warehouse validates a picking. A label prints. Tracking is shared with the customer and support team.
+
+H2: Dynamic ZPL Label Generation
+Headline benefit: High-speed, barcode-rich labels for busy lines and accurate scans.
+What it does:
+
+Builds ZPL labels with live Odoo data such as SKU, batch, SSCC, and dates.
+
+Supports GS1 standards and custom layouts per workstation.
+Day to day: Teams scan, validate, and print in one flow. No exports or manual edits.
+
+H2: PrintNode Integration
+Headline benefit: Documents print at the right place, at the right moment.
+What it does:
+
+Routes picking slips, labels, and invoices to specific printers by rule.
+
+Works across branches, dark stores, and remote teams.
+Day to day: Confirm a delivery in Odoo. The pack slip appears on the packing table printer automatically.
+
+H2: Google Drive Integration
+Headline benefit: Easy sharing with non-Odoo users and safer storage.
+What it does:
+
+Syncs Odoo attachments to structured Drive folders with permissions.
+
+Keeps links inside Odoo for one-click access.
+Day to day: A signed quotation in Odoo is already available in the correct Drive folder for sales and management.
+
+H2: Dachser Freight Integration
+Headline benefit: Smooth export workflows with fewer handoffs.
+What it does:
+
+Books Dachser shipments from Odoo and returns AWB or PRO numbers.
+
+Pushes weights, dimensions, HS codes, and retrieves tracking updates.
+Day to day: Export confirms a delivery in Odoo. Dachser booking is created and status flows back for customer communication.
+
+H2: Tookan Last-Mile Integration
+Headline benefit: Clear visibility from dispatch to doorstep.
+What it does:
+
+Sends Odoo delivery and service jobs to Tookan automatically.
+
+Receives status, proof of delivery photos, signatures, and timestamps back into Odoo.
+Day to day: Dispatch creates a delivery in Odoo. A rider receives the job in Tookan. Customers and service teams see live progress.
+
+H2: Security, Reliability, and Growth
+
+Security: Role-based credentials, HTTPS, least-privilege access, and audited secrets.
+
+Error handling: Retries, backoff, readable logs, and alerts so issues are fixed quickly.
+
+Scalability: Queues, batching, and profiling for peak loads.
+
+KSA alignment: Arabic names and addresses, local units, and region-specific workflows where required.
+
+H2: The KPIs Our Clients Track
+
+Order to invoice time goes from days to hours.
+
+Pick and pack rate per user increases.
+
+Data entry errors and order exceptions decrease.
+
+On-time delivery and first-attempt success increase.
+
+“Where is my order” tickets decrease.
+
+H2: Ready To Connect Your Stack To Odoo
+Tell us which systems you use, and which handoffs you want to automate. We will propose a clear plan, a realistic timeline, and a pilot you can test before you commit.
+Accurates
+Official Odoo Partner in Saudi Arabia
+Third-party integrations that quietly make work easier
+
+Add partner logos under each integration section
+
+Insert a single logo row directly under the first paragraph or bullet list of each H2 integration section.
+
+Use the site’s existing partner or brand logo styling. If there is no dedicated style, cap width at 120 to 160 px with auto height and comfortable padding.
+
+Place files where other partner or blog images live. Use exactly these filenames and alt text:
+
+logo-ariba.png — Alt: “Ariba”
+
+logo-woocommerce.png — Alt: “WooCommerce”
+
+logo-custom-ecommerce.png — Alt: “Custom E-commerce”
+
+logo-custom-mobile-apps.png — Alt: “Custom Mobile Apps”
+
+logo-timesheet.png — Alt: “Timesheet App”
+
+logo-gps-generic.png — Alt: “GPS Integration”
+
+logo-afaqi.png — Alt: “Afaqi GPS”
+
+logo-babelway.png — Alt: “Babelway EDI”
+
+logo-gls.png — Alt: “GLS”
+
+logo-zpl.png — Alt: “ZPL Labels”
+
+logo-printnode.png — Alt: “PrintNode”
+
+logo-google-drive.png — Alt: “Google Drive”
+
+logo-dachser.png — Alt: “Dachser”
+
+logo-tookan.png — Alt: “Tookan”
+
+If any logo is unavailable, insert a text placeholder with the integration name, styled exactly like existing placeholders, and mark it for replacement.
+
+Respect existing light and dark appearances. If the site uses monochrome partner logos, convert these logos to the same monochrome style.
+
+Update navigation and listings
+
+Add the post to the existing Blog listing and main navigation where other blog posts appear, following the same naming and order rules already used.
+
+Update sitemap and feed
+
+Add the new URL to the site sitemap and any RSS or feed file. Use the same format as other posts. Set lastmod to today.
+
+Do not modify theme or build
+
+Do not change theme files, components, CSS, analytics, or deployment settings.
+
+Publish using the site’s existing process.
+
+QA checklist before publish
+
+The post is live at /blog/odoo-integrations-accurates/.
+
+All 14 integration sections display a single, consistent logo row.
+
+Logos do not distort or overflow on small screens.
+
+Blog index card and navigation entry appear correctly and match existing style.
+
+Deliverable: A live blog post at /blog/odoo-integrations-accurates/ with consistent partner logos under every integration, fully aligned with the current site design.
