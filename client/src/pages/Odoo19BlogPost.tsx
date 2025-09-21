@@ -1,0 +1,733 @@
+import { useState } from "react";
+import { SEO } from "@/components/shared/SEO";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Alert, AlertDescription } from "@/components/ui/alert";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { useLanguage } from "@/contexts/LanguageContext";
+import { 
+  Link 
+} from "wouter";
+import { 
+  ArrowLeft, 
+  Calendar, 
+  Clock, 
+  Share2, 
+  Mail, 
+  Linkedin, 
+  Twitter,
+  ChevronRight,
+  User,
+  Copy,
+  X,
+  ArrowRight,
+  Check,
+  Smartphone,
+  Zap,
+  ShieldCheck,
+  TrendingUp,
+  Settings,
+  FileText,
+  Users
+} from "lucide-react";
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
+
+export default function Odoo19BlogPost() {
+  const [copied, setCopied] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
+  const { language } = useLanguage();
+  
+  const currentUrl = typeof window !== 'undefined' ? `https://accurates.com.sa${window.location.pathname}` : 'https://accurates.com.sa/blog/odoo-19-saudi-arabia';
+  const blogTitle = language === 'ar' 
+    ? "أودو 19 هنا: ما يجب أن تعرفه الشركات في المملكة العربية السعودية" 
+    : "Odoo 19 is Here: What Businesses in Saudi Arabia Should Know";
+  
+  const handleCopyLink = async () => {
+    try {
+      await navigator.clipboard.writeText(currentUrl);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch (error) {
+      console.error('Failed to copy link:', error);
+      try {
+        const textArea = document.createElement('textarea');
+        textArea.value = currentUrl;
+        document.body.appendChild(textArea);
+        textArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textArea);
+        setCopied(true);
+        setTimeout(() => setCopied(false), 2000);
+      } catch (fallbackError) {
+        console.error('Fallback copy also failed:', fallbackError);
+        alert('Unable to copy link. Please copy manually from the address bar.');
+      }
+    }
+  };
+  
+  const shareViaEmail = () => {
+    window.location.href = `mailto:?subject=${encodeURIComponent(blogTitle)}&body=${encodeURIComponent(`Check out this article: ${currentUrl}`)}`;
+  };
+  
+  const shareViaTwitter = () => {
+    window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(currentUrl)}&text=${encodeURIComponent(blogTitle)}`, '_blank');
+  };
+  
+  const shareViaLinkedIn = () => {
+    window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(currentUrl)}`, '_blank');
+  };
+  
+  const shareViaWhatsApp = () => {
+    window.open(`https://wa.me/966536263303?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
+  };
+  
+  return (
+    <>
+      <SEO
+        title={language === 'ar' 
+          ? "أودو 19 هنا: ما يجب أن تعرفه الشركات في المملكة العربية السعودية"
+          : "Odoo 19 is Here: What Businesses in Saudi Arabia Should Know"
+        }
+        description={language === 'ar'
+          ? "اكتشف أحدث ميزات أودو 19 وما يعنيه للشركات في المملكة العربية السعودية. تحسينات في الامتثال لضريبة القيمة المضافة، تجربة المستخدم، والأدوات الجديدة المخصصة للصناعات."
+          : "Discover the latest Odoo 19 features and what they mean for businesses in Saudi Arabia. Improvements in VAT compliance, user experience, and industry-specific tools."
+        }
+        keywords={language === 'ar'
+          ? [
+              "أودو 19",
+              "أودو السعودية",
+              "نظام إدارة الموارد المؤسسية",
+              "ضريبة القيمة المضافة",
+              "أودو KSA",
+              "شريك أودو الرسمي",
+              "أنظمة الإدارة الدقيقة",
+              "تحديث أودو",
+              "امتثال ضريبي",
+              "إدارة الشركات"
+            ]
+          : [
+              "Odoo 19", 
+              "Odoo Saudi Arabia", 
+              "ERP system KSA", 
+              "VAT compliance", 
+              "Odoo KSA", 
+              "Official Odoo Partner", 
+              "Accurate Management Systems", 
+              "Odoo upgrade",
+              "Tax compliance",
+              "Business management",
+              "Odoo Experience 2025",
+              "Odoo latest version"
+            ]
+        }
+        ogType="article"
+        alternateLanguages={[
+          {
+            hrefLang: "en",
+            href: "https://accurates.com.sa/blog/odoo-19-saudi-arabia"
+          },
+          {
+            hrefLang: "ar",
+            href: "https://accurates.com.sa/ar/blog/odoo-19-saudi-arabia"
+          },
+          {
+            hrefLang: "x-default",
+            href: "https://accurates.com.sa/blog/odoo-19-saudi-arabia"
+          }
+        ]}
+      />
+      
+      {/* Article Structured Data */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": language === 'ar' 
+              ? "أودو 19 هنا: ما يجب أن تعرفه الشركات في المملكة العربية السعودية"
+              : "Odoo 19 is Here: What Businesses in Saudi Arabia Should Know",
+            "description": language === 'ar'
+              ? "اكتشف أحدث ميزات أودو 19 وما يعنيه للشركات في المملكة العربية السعودية. تحسينات في الامتثال لضريبة القيمة المضافة، تجربة المستخدم، والأدوات الجديدة المخصصة للصناعات."
+              : "Discover the latest Odoo 19 features and what they mean for businesses in Saudi Arabia. Improvements in VAT compliance, user experience, and industry-specific tools.",
+            "image": "/attached_assets/odoo-19-saudi-arabia.jpg",
+            "author": {
+              "@type": "Person",
+              "name": language === 'ar' ? "شيهاس سوباير كوتي" : "Shihas Subairkutty",
+              "jobTitle": language === 'ar' 
+                ? "خبير أودو التقني والوظيفي" 
+                : "Odoo Techno-Functional Expert",
+              "worksFor": {
+                "@type": "Organization",
+                "name": language === 'ar' ? "أنظمة الإدارة الدقيقة" : "Accurate Management Systems"
+              }
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": language === 'ar' ? "أنظمة الإدارة الدقيقة" : "Accurate Management Systems",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://accurates.com.sa/logo.png"
+              }
+            },
+            "datePublished": "2025-09-21",
+            "dateModified": "2025-09-21",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": currentUrl
+            }
+          })
+        }}
+      />
+      
+      {/* Banner */}
+      <section className="relative">
+        <div className="w-full h-auto">
+          <div className="w-full h-64 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] flex items-center justify-center">
+            <div className="text-center text-white">
+              <h1 className="text-4xl font-black mb-2">Odoo 19</h1>
+              <p className="text-xl opacity-90">
+                {language === 'ar' ? 'الإصدار الجديد متوفر الآن' : 'Latest Version Now Available'}
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
+          <div className="max-w-6xl mx-auto">
+            <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
+              <Button variant="secondary" className="mb-4 rounded-full" size="sm">
+                {language === 'ar' ? (
+                  <>العودة إلى المدونة <ArrowLeft className="h-4 w-4 ml-2 rotate-180" /></>
+                ) : (
+                  <><ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog</>
+                )}
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+      
+      {/* Blog Header */}
+      <section className="py-8 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-5xl mx-auto">
+            <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
+                {language === 'ar' ? 'إصدار جديد' : 'New Release'}
+              </span>
+              <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                <span>{language === 'ar' ? '21 سبتمبر 2025' : 'September 21, 2025'}</span>
+              </div>
+              <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                <span>{language === 'ar' ? '8 دقائق قراءة' : '8 min read'}</span>
+              </div>
+              <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
+                <Popover open={shareOpen} onOpenChange={setShareOpen}>
+                  <PopoverTrigger asChild>
+                    <Button variant="outline" className="rounded-full" size="sm">
+                      <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                      {language === 'ar' ? 'شارك' : 'Share'}
+                    </Button>
+                  </PopoverTrigger>
+                  <PopoverContent className="w-auto p-2" side="bottom" align="end">
+                    <div className="grid gap-2">
+                      <div className="flex items-center justify-between p-2">
+                        <h4 className="font-semibold text-sm">
+                          {language === 'ar' ? 'شارك هذا المقال' : 'Share this article'}
+                        </h4>
+                        <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
+                          <X className="h-4 w-4" />
+                        </Button>
+                      </div>
+                      <div className="flex gap-2 p-2">
+                        <Button onClick={shareViaTwitter} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#1DA1F2] hover:bg-[#1DA1F2]/90 text-white">
+                          <Twitter className="h-4 w-4" />
+                        </Button>
+                        <Button onClick={shareViaLinkedIn} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#0A66C2] hover:bg-[#0A66C2]/90 text-white">
+                          <Linkedin className="h-4 w-4" />
+                        </Button>
+                        <Button onClick={shareViaEmail} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-gray-700 hover:bg-gray-700/90 text-white">
+                          <Mail className="h-4 w-4" />
+                        </Button>
+                        <Button onClick={shareViaWhatsApp} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#25D366] hover:bg-[#25D366]/90 text-white">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                          </svg>
+                        </Button>
+                      </div>
+                      <div className="flex items-center rounded-md border p-2">
+                        <input
+                          className="w-full flex-1 bg-transparent text-sm outline-none"
+                          type="text"
+                          value={currentUrl}
+                          readOnly
+                        />
+                        <Button onClick={handleCopyLink} variant="ghost" size="icon" className="h-6 w-6">
+                          {copied ? <span className="text-xs text-green-600">Copied!</span> : <Copy className="h-3 w-3" />}
+                        </Button>
+                      </div>
+                    </div>
+                  </PopoverContent>
+                </Popover>
+              </div>
+            </div>
+            
+            <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' 
+                ? 'أودو 19 هنا: ما يجب أن تعرفه الشركات في المملكة العربية السعودية'
+                : 'Odoo 19 is Here: What Businesses in Saudi Arabia Should Know'
+              }
+            </h1>
+            
+            <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar'
+                ? "أصدرت أودو أحدث إصداراتها، أودو 19، خلال فعالية Odoo Experience 2025 في بروكسل. يركز هذا الإصدار على جعل العمليات اليومية أبسط وأسرع وأكثر موثوقية."
+                : "Odoo has released its newest version, Odoo 19, during the Odoo Experience 2025 event in Brussels. This release focuses on making daily operations simpler, faster, and more reliable."
+              }
+            </p>
+            
+            {/* Author Info */}
+            <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
+                <User className="w-8 h-8 text-gray-500" />
+              </div>
+              <div className={language === 'ar' ? 'text-right' : ''}>
+                <h3 className="font-black text-lg">
+                  {language === 'ar' ? 'شيهاس سوباير كوتي' : 'Shihas Subairkutty'}
+                </h3>
+                <p className="text-gray-600 text-sm mb-1">
+                  {language === 'ar' 
+                    ? 'خبير أودو التقني والوظيفي'
+                    : 'Odoo Techno-Functional Expert'
+                  }
+                </p>
+                <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <a href="https://www.linkedin.com/in/shihas-subairkutty-a86b2a7b/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                    <Linkedin className="w-4 h-4" />
+                  </a>
+                  <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
+                    <Mail className="w-4 h-4" />
+                  </a>
+                  <a href="https://wa.me/966536326303" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            
+            <div className={`flex mb-6 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
+              <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
+                <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                  {language === 'ar' ? 'شريك أودو' : 'Official Odoo'}
+                </span>
+                <span className="font-black text-xl mx-1">
+                  {language === 'ar' ? 'رسمي' : 'Partner'}
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Blog Content */}
+      <section className="py-8">
+        <div className="container mx-auto px-4">
+          <div className={`max-w-5xl mx-auto prose prose-lg prose-h2:mt-8 prose-h2:mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+            
+            <div className="mb-8">
+              <p className="text-lg text-gray-700 leading-relaxed">
+                {language === 'ar'
+                  ? "كشريك أودو رسمي، أنظمة الإدارة الدقيقة هنا لتوضيح ما يعنيه هذا التحديث لعملك وكيف يمكن أن يساعدك في إدارة العمل بشكل أكثر فعالية."
+                  : "As an official Odoo partner, Accurates is here to explain what this upgrade means for your business and how it can help you manage work more effectively."
+                }
+              </p>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'لماذا أودو 19 مهم للشركات السعودية' : 'Why Odoo 19 Matters for Saudi Companies'}
+            </h2>
+            
+            <div className="mb-8">
+              <ul className="space-y-3 mb-6">
+                <li className="flex items-start gap-3">
+                  <Check className="w-5 h-5 text-green-600 mt-0.5 flex-shrink-0" />
+                  <span>
+                    {language === 'ar' 
+                      ? 'امتثال أفضل لضريبة القيمة المضافة وضريبة الإنتاج وغيرها من اللوائح السعودية'
+                      : 'Better compliance with VAT, excise tax, and other Saudi regulations'
+                    }
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <Check className="w-5 h-5 text-green-600 mt-0.5 flex-shrink-0" />
+                  <span>
+                    {language === 'ar' 
+                      ? 'تجربة مستخدم أكثر سلاسة مع نماذج وتنقل أسرع'
+                      : 'Smoother user experience with faster forms and navigation'
+                    }
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <Check className="w-5 h-5 text-green-600 mt-0.5 flex-shrink-0" />
+                  <span>
+                    {language === 'ar' 
+                      ? 'وصول محسن للهاتف المحمول للفرق التي تعمل أثناء التنقل'
+                      : 'Improved mobile access for teams working on the go'
+                    }
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <Check className="w-5 h-5 text-green-600 mt-0.5 flex-shrink-0" />
+                  <span>
+                    {language === 'ar' 
+                      ? 'المزيد من الأدوات الجاهزة للاستخدام للصناعات مثل التجزئة والتصنيع والخدمات'
+                      : 'More ready-made tools for industries like retail, manufacturing, and services'
+                    }
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'النقاط البارزة الرئيسية في أودو 19' : 'Key Highlights in Odoo 19'}
+            </h2>
+            
+            <div className="grid md:grid-cols-2 gap-6 mb-8">
+              <Card>
+                <CardContent className="p-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
+                      <Smartphone className="w-5 h-5 text-blue-600" />
+                    </div>
+                    <h3 className="font-black text-lg">
+                      {language === 'ar' ? 'أسهل في الاستخدام' : 'Easier to Use'}
+                    </h3>
+                  </div>
+                  <ul className="space-y-2 text-sm text-gray-600">
+                    <li>• {language === 'ar' ? 'إكمال العناوين التلقائي' : 'Address autocomplete'}</li>
+                    <li>• {language === 'ar' ? 'لوحات كانبان السحب والإفلات' : 'Drag-and-drop Kanban boards'}</li>
+                    <li>• {language === 'ar' ? 'تغيير حجم الأعمدة السريع في عرض القائمة' : 'Quick column resizing in list views'}</li>
+                    <li>• {language === 'ar' ? 'اسحب للتحديث على الهاتف المحمول' : 'Pull-to-refresh on mobile'}</li>
+                  </ul>
+                </CardContent>
+              </Card>
+
+              <Card>
+                <CardContent className="p-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center">
+                      <TrendingUp className="w-5 h-5 text-green-600" />
+                    </div>
+                    <h3 className="font-black text-lg">
+                      {language === 'ar' ? 'المبيعات ونقاط البيع والمخزون' : 'Sales, POS and Inventory'}
+                    </h3>
+                  </div>
+                  <ul className="space-y-2 text-sm text-gray-600">
+                    <li>• {language === 'ar' ? 'الوضع المظلم لنقاط البيع' : 'Dark mode for POS'}</li>
+                    <li>• {language === 'ar' ? 'مؤشرات توفر المخزون أكثر وضوحاً' : 'Clearer stock availability indicators'}</li>
+                    <li>• {language === 'ar' ? 'أرقام دفعة وتسلسل مخصصة' : 'Custom lot and serial numbers'}</li>
+                    <li>• {language === 'ar' ? 'تعبئة موحدة ووحدة قياس' : 'Unified packaging and UoM'}</li>
+                  </ul>
+                </CardContent>
+              </Card>
+
+              <Card>
+                <CardContent className="p-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center">
+                      <FileText className="w-5 h-5 text-purple-600" />
+                    </div>
+                    <h3 className="font-black text-lg">
+                      {language === 'ar' ? 'المحاسبة والمالية' : 'Accounting and Finance'}
+                    </h3>
+                  </div>
+                  <ul className="space-y-2 text-sm text-gray-600">
+                    <li>• {language === 'ar' ? 'تسوية مصرفية أسرع' : 'Faster bank reconciliation'}</li>
+                    <li>• {language === 'ar' ? 'تدفقات فواتير وتقارير أكثر وضوحاً' : 'Clearer invoice and reporting flows'}</li>
+                    <li>• {language === 'ar' ? 'المزيد من قوالب التصدير' : 'More export templates'}</li>
+                    <li>• {language === 'ar' ? 'دعم ضريبة الإنتاج' : 'Support for excise tax'}</li>
+                  </ul>
+                </CardContent>
+              </Card>
+
+              <Card>
+                <CardContent className="p-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center">
+                      <Settings className="w-5 h-5 text-orange-600" />
+                    </div>
+                    <h3 className="font-black text-lg">
+                      {language === 'ar' ? 'أدوات خاصة بالصناعة' : 'Industry-Specific Tools'}
+                    </h3>
+                  </div>
+                  <ul className="space-y-2 text-sm text-gray-600">
+                    <li>• {language === 'ar' ? 'إدارة العضوية والضمان' : 'Membership and warranty management'}</li>
+                    <li>• {language === 'ar' ? 'إعدادات مُعدة مسبقاً للتشغيل السريع' : 'Pre-configured setups for faster go-live'}</li>
+                    <li>• {language === 'ar' ? 'أدوات جديدة لمنتجات الإنتاج' : 'New tools for excise products'}</li>
+                  </ul>
+                </CardContent>
+              </Card>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'أودو 18 مقابل أودو 19 - ما الذي تغير؟' : 'Odoo 18 vs Odoo 19 – What\'s Changed?'}
+            </h2>
+            
+            <div className="overflow-x-auto mb-8">
+              <table className="w-full border-collapse border border-gray-300">
+                <thead>
+                  <tr className="bg-gray-50">
+                    <th className="border border-gray-300 p-3 text-left font-black">
+                      {language === 'ar' ? 'منطقة الميزة' : 'Feature Area'}
+                    </th>
+                    <th className="border border-gray-300 p-3 text-left font-black">
+                      {language === 'ar' ? 'أودو 18' : 'Odoo 18'}
+                    </th>
+                    <th className="border border-gray-300 p-3 text-left font-black">
+                      {language === 'ar' ? 'أودو 19' : 'Odoo 19'}
+                    </th>
+                    <th className="border border-gray-300 p-3 text-left font-black">
+                      {language === 'ar' ? 'الفائدة' : 'Benefit'}
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'واجهة المستخدم' : 'User Interface'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'عروض قياسية' : 'Standard views'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'السحب والإفلات، اسحب للتحديث' : 'Drag-and-drop, pull-to-refresh'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'أسهل في إدارة السجلات' : 'Easier to manage records'}
+                    </td>
+                  </tr>
+                  <tr className="bg-gray-50">
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'إدخال العنوان' : 'Address Entry'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'إدخال يدوي' : 'Manual input'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'إكمال تلقائي مع Google Places' : 'Autocomplete with Google Places'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'أخطاء أقل' : 'Fewer errors'}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'نقاط البيع' : 'POS'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'الوضع الفاتح' : 'Light mode'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'خيار الوضع المظلم' : 'Dark mode option'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'تجربة دفع أفضل' : 'Better checkout experience'}
+                    </td>
+                  </tr>
+                  <tr className="bg-gray-50">
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'المحاسبة' : 'Accounting'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'دعم ضريبة القيمة المضافة' : 'VAT support'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'تسوية أسرع، دعم ضريبة الإنتاج' : 'Faster reconciliation, excise tax support'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'امتثال أقوى' : 'Stronger compliance'}
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'أشياء يجب مراعاتها قبل الترقية' : 'Things to Consider Before Upgrading'}
+            </h2>
+            
+            <Alert className="mb-8 border-orange-200 bg-orange-50">
+              <AlertDescription className={`text-base ${language === 'ar' ? 'text-right' : ''}`}>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-2">
+                    <span className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></span>
+                    <span>
+                      {language === 'ar' 
+                        ? 'تحقق من توافق الوحدات المخصصة'
+                        : 'Check compatibility of custom modules'
+                      }
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></span>
+                    <span>
+                      {language === 'ar' 
+                        ? 'اختبر الترحيل في بيئة التدريج'
+                        : 'Test migration in a staging environment'
+                      }
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></span>
+                    <span>
+                      {language === 'ar' 
+                        ? 'احتفظ بنسخة احتياطية من البيانات قبل الترحيل'
+                        : 'Back up data before migrating'
+                      }
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></span>
+                    <span>
+                      {language === 'ar' 
+                        ? 'درب المستخدمين على الميزات الجديدة'
+                        : 'Train users on new features'
+                      }
+                    </span>
+                  </li>
+                </ul>
+              </AlertDescription>
+            </Alert>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'كيف يمكن لـ Accurates المساعدة' : 'How Accurates Can Help'}
+            </h2>
+            
+            <div className="grid md:grid-cols-2 gap-6 mb-8">
+              <div className="p-6 bg-blue-50 rounded-lg border border-blue-200">
+                <div className="flex items-center gap-3 mb-3">
+                  <ShieldCheck className="w-6 h-6 text-blue-600" />
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? 'تقييم' : 'Assessment'}
+                  </h3>
+                </div>
+                <p className="text-gray-700">
+                  {language === 'ar' 
+                    ? 'مراجعة ما إذا كان أودو 19 مناسب لعملك الآن'
+                    : 'Review if Odoo 19 is right for your business now'
+                  }
+                </p>
+              </div>
+
+              <div className="p-6 bg-green-50 rounded-lg border border-green-200">
+                <div className="flex items-center gap-3 mb-3">
+                  <Zap className="w-6 h-6 text-green-600" />
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? 'الترحيل' : 'Migration'}
+                  </h3>
+                </div>
+                <p className="text-gray-700">
+                  {language === 'ar' 
+                    ? 'التعامل مع الترحيل مع الحد الأدنى من وقت التوقف'
+                    : 'Handle migration with minimal downtime'
+                  }
+                </p>
+              </div>
+
+              <div className="p-6 bg-purple-50 rounded-lg border border-purple-200">
+                <div className="flex items-center gap-3 mb-3">
+                  <Settings className="w-6 h-6 text-purple-600" />
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? 'التوطين' : 'Localization'}
+                  </h3>
+                </div>
+                <p className="text-gray-700">
+                  {language === 'ar' 
+                    ? 'توطين أودو لضريبة القيمة المضافة والعربية'
+                    : 'Localize Odoo for VAT and Arabic'
+                  }
+                </p>
+              </div>
+
+              <div className="p-6 bg-orange-50 rounded-lg border border-orange-200">
+                <div className="flex items-center gap-3 mb-3">
+                  <Users className="w-6 h-6 text-orange-600" />
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? 'التدريب' : 'Training'}
+                  </h3>
+                </div>
+                <p className="text-gray-700">
+                  {language === 'ar' 
+                    ? 'تدريب موظفيك للاعتماد السلس'
+                    : 'Train your staff for smooth adoption'
+                  }
+                </p>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'جاهز لاستكشاف أودو 19؟' : 'Ready to Explore Odoo 19?'}
+            </h2>
+            
+            <div className="mb-8">
+              <p className="text-lg text-gray-700 leading-relaxed mb-4">
+                {language === 'ar'
+                  ? "أودو 19 مبني لمساعدة الشركات على النمو مع عقبات أقل. إذا كنت تستخدم أودو بالفعل، فإن هذا الإصدار يجلب تحسينات قيمة. إذا كنت جديداً على أودو، فإن البدء بالإصدار 19 يمنحك أحدث الأدوات من اليوم الأول."
+                  : "Odoo 19 is built to help businesses grow with fewer obstacles. If you are already using Odoo, this version brings valuable improvements. If you are new to Odoo, starting with version 19 gives you the most advanced tools from day one."
+                }
+              </p>
+              
+              <div className="p-6 bg-primary/5 border border-primary/20 rounded-lg">
+                <div className="text-center">
+                  <h3 className="font-black text-xl mb-3 text-primary">
+                    {language === 'ar' ? 'تواصل مع Accurates اليوم' : 'Contact Accurates Today'}
+                  </h3>
+                  <p className="mb-4 text-gray-700">
+                    {language === 'ar' 
+                      ? 'وانظر كيف يمكننا مساعدتك في الحصول على أفضل ما في أودو 19'
+                      : 'and see how we can help you get the best out of Odoo 19'
+                    }
+                  </p>
+                  <Link href="/contact">
+                    <Button size="lg" className="rounded-full">
+                      {language === 'ar' ? 'تواصل معنا' : 'Contact Us'}
+                      <ArrowRight className={`w-4 h-4 ${language === 'ar' ? 'mr-2 rotate-180' : 'ml-2'}`} />
+                    </Button>
+                  </Link>
+                </div>
+              </div>
+            </div>
+
+            {/* Tags */}
+            <div className={`flex flex-wrap gap-2 mt-8 ${language === 'ar' ? 'justify-end' : ''}`}>
+              <Badge variant="secondary">
+                {language === 'ar' ? 'أودو 19 السعودية' : 'Odoo 19 Saudi Arabia'}
+              </Badge>
+              <Badge variant="secondary">
+                {language === 'ar' ? 'أودو ERP KSA' : 'Odoo ERP KSA'}
+              </Badge>
+              <Badge variant="secondary">
+                {language === 'ar' ? 'شريك تطبيق أودو' : 'Odoo implementation partner'}
+              </Badge>
+              <Badge variant="secondary">
+                {language === 'ar' ? 'امتثال ضريبة القيمة المضافة' : 'VAT compliance'}
+              </Badge>
+              <Badge variant="secondary">
+                {language === 'ar' ? 'شريك أودو Accurates' : 'Accurates Odoo Partner'}
+              </Badge>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
