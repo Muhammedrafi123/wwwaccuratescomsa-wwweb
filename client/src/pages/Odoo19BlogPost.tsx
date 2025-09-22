@@ -987,10 +987,136 @@ export default function Odoo19BlogPost() {
                       {language === 'ar' ? 'دعم ضريبة القيمة المضافة' : 'VAT support'}
                     </td>
                     <td className="border border-gray-300 p-3">
-                      {language === 'ar' ? 'تسوية أسرع، دعم ضريبة الإنتاج' : 'Faster reconciliation, excise tax support'}
+                      {language === 'ar' ? 'تسوية أسرع، دعم ضريبة الإنتاج، منشئ تقارير المراجعة' : 'Faster reconciliation, excise tax support, audit report creator'}
                     </td>
                     <td className="border border-gray-300 p-3">
-                      {language === 'ar' ? 'امتثال أقوى' : 'Stronger compliance'}
+                      {language === 'ar' ? 'امتثال أقوى وتقارير أسرع' : 'Stronger compliance and faster reporting'}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'الذكاء الاصطناعي' : 'Artificial Intelligence'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'ميزات ذكية محدودة' : 'Limited smart features'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'مسح بطاقات العمل، تلخيص المحادثات، فرز المستندات، صياغة الردود' : 'Business card scanning, conversation summaries, document sorting, reply crafting'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'أتمتة المهام وتوفير الوقت' : 'Task automation and time savings'}
+                    </td>
+                  </tr>
+                  <tr className="bg-gray-50">
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'منشئ عروض الأسعار' : 'Quote Creator'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'عروض أسعار أساسية' : 'Basic quotations'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'أقسام وأقسام فرعية، حساب الشحن التلقائي، تأكيد فوري' : 'Sections & subsections, automatic shipping calculation, instant confirmation'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'كسب العملاء في دقائق' : 'Win clients in minutes'}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'التجارة الإلكترونية' : 'eCommerce'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'قوالب أساسية' : 'Basic templates'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'قوالب جديدة، معاينة المنتجات، تكامل Google Merchant، ترجمة بالذكاء الاصطناعي' : 'New templates, product preview, Google Merchant integration, AI translation'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'متاجر أكثر احترافية وعالمية' : 'More professional and global stores'}
+                    </td>
+                  </tr>
+                  <tr className="bg-gray-50">
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'الاتصالات' : 'Communications'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'مكالمات أساسية' : 'Basic calls'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'واجهة VOIP جديدة، تسجيل المكالمات، نسخ الصوت، ترجمة فورية' : 'New VOIP interface, call recording, voice transcription, real-time translation'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'اتصالات أكثر ذكاءً وشمولية' : 'Smarter and more comprehensive communications'}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'إدارة المستندات' : 'Document Management'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'تخزين أساسي' : 'Basic storage'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'فرز ذكي بالذكاء الاصطناعي، تحويل PDF تلقائي، معاينة أي نوع ملف' : 'AI smart sorting, automatic PDF conversion, preview any file type'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'تنظيم تلقائي وكفاءة أكبر' : 'Automatic organization and greater efficiency'}
+                    </td>
+                  </tr>
+                  <tr className="bg-gray-50">
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'إدارة المشاريع' : 'Project Management'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'إعداد يدوي' : 'Manual setup'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'قوالب جاهزة، سحب وإفلات في التقويم، أتمتة ذكية' : 'Ready templates, calendar drag-and-drop, smart automation'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'إعداد في ثوانٍ وأتمتة المهام' : 'Setup in seconds and task automation'}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'واجهة التوقيع' : 'Signing Interface'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'توقيع أساسي' : 'Basic signing'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'موقعين متعددين، نسخ الحقول، مغلف واحد، مراجعة مجمعة' : 'Multiple signers, field copying, single envelope, batch review'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'إغلاق الصفقات أسرع' : 'Faster deal closing'}
+                    </td>
+                  </tr>
+                  <tr className="bg-gray-50">
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'الامتثال البيئي' : 'Environmental Compliance'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'غير متوفر' : 'Not available'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'تطبيق ESG جديد، تتبع البصمة الكربونية، امتثال الاتحاد الأوروبي' : 'New ESG app, carbon footprint tracking, EU compliance'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'الاستعداد للوائح الجديدة' : 'Preparation for new regulations'}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-semibold">
+                      {language === 'ar' ? 'الوحدات الصناعية' : 'Industry Modules'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'وحدات محدودة' : 'Limited modules'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'أكثر من 100 وحدة جديدة للمطاعم والعقارات وأندية اللياقة وغيرها' : '100+ new modules for restaurants, real estate, fitness clubs, and more'}
+                    </td>
+                    <td className="border border-gray-300 p-3">
+                      {language === 'ar' ? 'حلول مخصصة لكل صناعة' : 'Tailored solutions for every industry'}
                     </td>
                   </tr>
                 </tbody>
