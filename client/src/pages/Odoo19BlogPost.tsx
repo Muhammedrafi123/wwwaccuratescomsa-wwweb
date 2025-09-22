@@ -1171,6 +1171,190 @@ export default function Odoo19BlogPost() {
             </Alert>
 
             <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'تحسينات الأداء والموثوقية' : 'Performance and Reliability Improvements'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="grid md:grid-cols-3 gap-6 mb-6">
+                <Card>
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center">
+                        <Zap className="w-5 h-5 text-red-600" />
+                      </div>
+                      <h3 className="font-black text-lg">
+                        {language === 'ar' ? 'بيانات مخزنة مؤقتاً' : 'Cached Data'}
+                      </h3>
+                    </div>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar' 
+                        ? 'البيانات المجلبة أثناء التصفح تُخزن في ذاكرة التخزين المؤقت للتحميل الأسرع في الزيارات اللاحقة'
+                        : 'Data fetched during browsing is stored in cache for faster loading on subsequent visits'
+                      }
+                    </p>
+                  </CardContent>
+                </Card>
+
+                <Card>
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center">
+                        <Globe className="w-5 h-5 text-green-600" />
+                      </div>
+                      <h3 className="font-black text-lg">
+                        {language === 'ar' ? 'إكمال العناوين التلقائي' : 'Address Autocomplete'}
+                      </h3>
+                    </div>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar' 
+                        ? 'فحص وملء العناوين باستخدام Google Places API للدقة الأعلى'
+                        : 'Check and fill addresses using Google Places API for greater accuracy'
+                      }
+                    </p>
+                  </CardContent>
+                </Card>
+
+                <Card>
+                  <CardContent className="p-6">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
+                        <Smartphone className="w-5 h-5 text-blue-600" />
+                      </div>
+                      <h3 className="font-black text-lg">
+                        {language === 'ar' ? 'تحسينات الهاتف المحمول' : 'Mobile Enhancements'}
+                      </h3>
+                    </div>
+                    <p className="text-sm text-gray-600">
+                      {language === 'ar' 
+                        ? 'تطبيق PWA محسن مع ميزة السحب للتحديث وتحديد جميع السجلات'
+                        : 'Enhanced PWA with pull-to-refresh and select all records functionality'
+                      }
+                    </p>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'تحسينات مستندات العملاء' : 'Customer Document Enhancements'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="p-6 bg-indigo-50 rounded-lg border border-indigo-200 mb-6">
+                <h3 className="font-black text-lg mb-4 text-indigo-800">
+                  {language === 'ar' ? 'أقسام وأقسام فرعية جديدة' : 'New Sections and Sub-sections'}
+                </h3>
+                <div className="grid md:grid-cols-2 gap-6">
+                  <div>
+                    <h4 className="font-semibold mb-3">
+                      {language === 'ar' ? 'ميزات التنظيم' : 'Organization Features'}
+                    </h4>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'إعادة تنظيم الأقسام بسهولة' : 'Easily reorganize sections'}</li>
+                      <li>• {language === 'ar' ? 'حذف أو تكرار الأقسام' : 'Delete or duplicate sections'}</li>
+                      <li>• {language === 'ar' ? 'إخفاء الأسعار والضرائب' : 'Hide prices and taxes'}</li>
+                      <li>• {language === 'ar' ? 'إخفاء محتوى القسم بالكامل' : 'Completely hide section content'}</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold mb-3">
+                      {language === 'ar' ? 'المستندات المدعومة' : 'Supported Documents'}
+                    </h4>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'عروض الأسعار' : 'Quotations'}</li>
+                      <li>• {language === 'ar' ? 'أوامر البيع' : 'Sale orders'}</li>
+                      <li>• {language === 'ar' ? 'الفواتير' : 'Invoices'}</li>
+                      <li>• {language === 'ar' ? 'جميع مستندات العملاء' : 'All customer documents'}</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'حزم صناعية جديدة' : 'New Industry Packages'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="grid md:grid-cols-3 gap-6 mb-6">
+                <div className="p-6 bg-yellow-50 rounded-lg border border-yellow-200">
+                  <h3 className="font-black text-lg mb-3 text-yellow-800">
+                    {language === 'ar' ? 'شركات المحاسبة' : 'Accounting Firms'}
+                  </h3>
+                  <ul className="space-y-2 text-sm text-gray-600">
+                    <li>• {language === 'ar' ? 'إدارة العملاء المحتملين' : 'Prospective client management'}</li>
+                    <li>• {language === 'ar' ? 'إدارة المستندات' : 'Document management'}</li>
+                    <li>• {language === 'ar' ? 'حسابات العملاء' : 'Client accounts'}</li>
+                    <li>• {language === 'ar' ? 'نظام الفوترة' : 'Billing system'}</li>
+                  </ul>
+                </div>
+
+                <div className="p-6 bg-pink-50 rounded-lg border border-pink-200">
+                  <h3 className="font-black text-lg mb-3 text-pink-800">
+                    {language === 'ar' ? 'المخابز' : 'Bakeries'}
+                  </h3>
+                  <p className="text-sm text-gray-600 mb-3">
+                    {language === 'ar' 
+                      ? 'حزمة صناعية جديدة للمخابز التي تقدم مجموعة متنوعة من المخبوزات'
+                      : 'New industry package for bakeries offering a variety of baked goods'
+                    }
+                  </p>
+                  <p className="text-xs text-gray-500">
+                    {language === 'ar' ? 'متوفر من أودو 18.0' : 'Available from Odoo 18.0'}
+                  </p>
+                </div>
+
+                <div className="p-6 bg-green-50 rounded-lg border border-green-200">
+                  <h3 className="font-black text-lg mb-3 text-green-800">
+                    {language === 'ar' ? 'موزعو المشروبات' : 'Beverage Distributors'}
+                  </h3>
+                  <p className="text-sm text-gray-600">
+                    {language === 'ar' 
+                      ? 'حلول مخصصة لشركات توزيع المشروبات وإدارة سلسلة التوريد'
+                      : 'Specialized solutions for beverage distribution companies and supply chain management'
+                    }
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
+              {language === 'ar' ? 'تحسينات تقنية متقدمة' : 'Advanced Technical Improvements'}
+            </h2>
+            
+            <div className="mb-8">
+              <div className="p-6 bg-gray-50 rounded-lg border mb-6">
+                <h3 className="font-black text-lg mb-4">
+                  {language === 'ar' ? 'تحسينات الواجهة والاستخدام' : 'Interface and Usability Improvements'}
+                </h3>
+                <div className="grid md:grid-cols-2 gap-6">
+                  <div>
+                    <h4 className="font-semibold mb-3">
+                      {language === 'ar' ? 'تحسينات عرض Gantt' : 'Gantt View Improvements'}
+                    </h4>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'تراجع عن التغييرات عند إعادة الجدولة' : 'Undo changes when rescheduling'}</li>
+                      <li>• {language === 'ar' ? 'تكبير ذكي على أساس المقياس' : 'Smart zoom based on scale'}</li>
+                      <li>• {language === 'ar' ? 'تواريخ البداية والنهاية المرئية أثناء السحب والإفلات' : 'Visible start and end dates during drag-and-drop'}</li>
+                      <li>• {language === 'ar' ? 'طي الساعات خارج العمل لتوسيع المساحة القابلة للاستخدام' : 'Fold off-hours to maximize usable space'}</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold mb-3">
+                      {language === 'ar' ? 'تحسينات عرض القائمة' : 'List View Improvements'}
+                    </h4>
+                    <ul className="space-y-2 text-sm text-gray-600">
+                      <li>• {language === 'ar' ? 'سحب وإفلات السجلات بين المجموعات' : 'Drag and drop records between groups'}</li>
+                      <li>• {language === 'ar' ? 'النقر المزدوج لإعادة حساب عرض الأعمدة' : 'Double-click to recompute column width'}</li>
+                      <li>• {language === 'ar' ? 'تحديد جميع السجلات على الأجهزة المحمولة' : 'Select all records on mobile devices'}</li>
+                      <li>• {language === 'ar' ? 'تحرير مجمع للحقول الرقمية' : 'Incremental mass edit for numeric fields'}</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h2 className="font-black text-[#000000]">
               {language === 'ar' ? 'كيف يمكن لـ Accurates المساعدة' : 'How Accurates Can Help'}
             </h2>
             
