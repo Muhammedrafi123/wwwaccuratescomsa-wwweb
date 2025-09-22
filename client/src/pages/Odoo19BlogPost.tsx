@@ -29,7 +29,8 @@ import {
   TrendingUp,
   Settings,
   FileText,
-  Users
+  Users,
+  Globe
 } from "lucide-react";
 import {
   Popover,
