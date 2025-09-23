@@ -37,6 +37,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
+import odoo19BannerPath from "@assets/Odoo 19 is Here What Businesses in Saudi Arabia Should Know Banner_1758628494863.png";
 
 export default function Odoo19BlogPost() {
   const [copied, setCopied] = useState(false);
@@ -156,7 +157,7 @@ export default function Odoo19BlogPost() {
             "description": language === 'ar'
               ? "اكتشف أحدث ميزات أودو 19 وما يعنيه للشركات في المملكة العربية السعودية. تحسينات في الامتثال لضريبة القيمة المضافة، تجربة المستخدم، والأدوات الجديدة المخصصة للصناعات."
               : "Discover the latest Odoo 19 features and what they mean for businesses in Saudi Arabia. Improvements in VAT compliance, user experience, and industry-specific tools.",
-            "image": "/attached_assets/odoo-19-saudi-arabia.jpg",
+            "image": odoo19BannerPath,
             "author": {
               "@type": "Person",
               "name": language === 'ar' ? "شيهاس سوباير كوتي" : "Shihas Subairkutty",
@@ -189,14 +190,11 @@ export default function Odoo19BlogPost() {
       {/* Banner */}
       <section className="relative">
         <div className="w-full h-auto">
-          <div className="w-full h-64 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] flex items-center justify-center">
-            <div className="text-center text-white">
-              <h1 className="text-4xl font-black mb-2">Odoo 19</h1>
-              <p className="text-xl opacity-90">
-                {language === 'ar' ? 'الإصدار الجديد متوفر الآن' : 'Latest Version Now Available'}
-              </p>
-            </div>
-          </div>
+          <img 
+            src={odoo19BannerPath} 
+            alt={language === 'ar' ? 'أودو 19 هنا: ما يجب أن تعرفه الشركات في المملكة العربية السعودية' : 'Odoo 19 is Here: What Businesses in Saudi Arabia Should Know'} 
+            className="w-full h-64 object-cover"
+          />
         </div>
         <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
           <div className="max-w-6xl mx-auto">

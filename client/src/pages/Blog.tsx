@@ -46,6 +46,7 @@ import rentalManagementThumbnailPath from "@assets/7_1757879039107.png";
 import generalTradingThumbnailPath from "@assets/8_1757879520964.png";
 import contractingThumbnailPath from "@assets/9_1757879782316.png";
 import odooIntegrationsThumbnailPath from "@assets/14 Real-World Odoo Integrations That Make Business Smoother Thumbnail_1758490519342.png";
+import odoo19ThumbnailPath from "@assets/Odoo 19 is Here What Businesses in Saudi Arabia Should Know Thumbnail_1758628494863.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
@@ -59,14 +60,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "8 دقائق قراءة",
     category: "New Release",
     categoryAr: "إصدار جديد",
-    thumbnail: (
-      <div className="w-full h-full bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] flex items-center justify-center">
-        <div className="text-center text-white">
-          <div className="text-2xl font-black mb-1">Odoo 19</div>
-          <div className="text-sm opacity-90">Latest Version</div>
-        </div>
-      </div>
-    )
+    thumbnail: <img src={odoo19ThumbnailPath} alt="Odoo 19 is Here: What Businesses in Saudi Arabia Should Know" className="w-full h-full object-cover" />
   },
   {
     id: "odoo-integrations-accurates",
