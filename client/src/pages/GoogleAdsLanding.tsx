@@ -303,60 +303,50 @@ export default function GoogleAdsLanding() {
               <h2 className={`text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`} data-testid="heading-why-accurates">
                 {language === 'ar' ? 'لماذا تختار أنظمة الإدارة الدقيقة' : 'Why Choose Accurates'}
               </h2>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-trusted-partner">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <Award className="w-6 h-6 text-primary" />
-                    </div>
-                    <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar' ? 'شراكة موثوقة' : 'Official Odoo Partner'}
-                    </h3>
+              <div className="flex flex-wrap justify-center gap-8 max-w-5xl mx-auto">
+                <div className="bg-white rounded-xl p-8 shadow-lg border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-center min-w-[280px] flex-1 max-w-[320px]" data-testid="card-trusted-partner">
+                  <div className="w-16 h-16 bg-primary/15 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <Award className="w-8 h-8 text-primary" />
                   </div>
+                  <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-center' : ''}`}>
+                    {language === 'ar' ? 'شراكة موثوقة' : 'Official Odoo Partner'}
+                  </h3>
                 </div>
 
-                <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-client-retention">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <Users className="w-6 h-6 text-secondary" />
-                    </div>
-                    <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar' ? '🏆 احتفاظ 100% بالعملاء' : '🏆 100% Client Retention'}
-                    </h3>
+                <div className="bg-white rounded-xl p-8 shadow-lg border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-center min-w-[280px] flex-1 max-w-[320px]" data-testid="card-client-retention">
+                  <div className="w-16 h-16 bg-secondary/15 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <Users className="w-8 h-8 text-secondary" />
                   </div>
+                  <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-center' : ''}`}>
+                    {language === 'ar' ? '🏆 احتفاظ 100% بالعملاء' : '🏆 100% Client Retention'}
+                  </h3>
                 </div>
 
-                <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-local-presence">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <MapPin className="w-6 h-6 text-secondary" />
-                    </div>
-                    <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar' ? 'حضور سعودي محلي' : 'Local Saudi Presence'}
-                    </h3>
+                <div className="bg-white rounded-xl p-8 shadow-lg border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-center min-w-[280px] flex-1 max-w-[320px]" data-testid="card-local-presence">
+                  <div className="w-16 h-16 bg-primary/15 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <MapPin className="w-8 h-8 text-primary" />
                   </div>
+                  <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-center' : ''}`}>
+                    {language === 'ar' ? 'حضور سعودي محلي' : 'Local Saudi Presence'}
+                  </h3>
                 </div>
 
-                <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-zatca-ready">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <Shield className="w-6 h-6 text-primary" />
-                    </div>
-                    <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar' ? 'حلول جاهزة لزاتكا' : 'ZATCA-Ready Solutions'}
-                    </h3>
+                <div className="bg-white rounded-xl p-8 shadow-lg border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-center min-w-[280px] flex-1 max-w-[320px]" data-testid="card-zatca-ready">
+                  <div className="w-16 h-16 bg-secondary/15 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <Shield className="w-8 h-8 text-secondary" />
                   </div>
+                  <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-center' : ''}`}>
+                    {language === 'ar' ? 'حلول جاهزة لزاتكا' : 'ZATCA-Ready Solutions'}
+                  </h3>
                 </div>
 
-                <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-complete-services">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <Target className="w-6 h-6 text-secondary" />
-                    </div>
-                    <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar' ? 'خدمات عمل متكاملة' : 'Complete Business Services'}
-                    </h3>
+                <div className="bg-white rounded-xl p-8 shadow-lg border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 text-center min-w-[280px] flex-1 max-w-[320px]" data-testid="card-complete-services">
+                  <div className="w-16 h-16 bg-primary/15 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <Target className="w-8 h-8 text-secondary" />
                   </div>
+                  <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-center' : ''}`}>
+                    {language === 'ar' ? 'خدمات عمل متكاملة' : 'Complete Business Services'}
+                  </h3>
                 </div>
               </div>
             </div>
