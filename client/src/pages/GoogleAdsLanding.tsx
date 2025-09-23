@@ -368,8 +368,8 @@ export default function GoogleAdsLanding() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto text-center">
-              <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-testid="heading-clients">
-                100+ Satisfied Clients
+              <h2 className={`text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`} data-testid="heading-clients">
+                {language === 'ar' ? '100+ عميل راض' : '100+ Satisfied Clients'}
               </h2>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8" data-testid="client-logos">
                 <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-gulf-marine">
@@ -397,8 +397,8 @@ export default function GoogleAdsLanding() {
                   <img src={alFarajArtsLogo} alt="Al Faraj Arts & Glass" className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity" />
                 </div>
               </div>
-              <p className="text-gray-600 font-medium" data-testid="text-client-caption">
-                Trusted by teams across the Eastern Province — Dammam • Al Khobar • Jubail
+              <p className={`text-gray-600 font-medium ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-client-caption">
+                {language === 'ar' ? 'موثوق به من الفرق في جميع أنحاء المنطقة الشرقية — الدمام • الخبر • الجبيل' : 'Trusted by teams across the Eastern Province — Dammam • Al Khobar • Jubail'}
               </p>
             </div>
           </div>
@@ -408,8 +408,8 @@ export default function GoogleAdsLanding() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
-              <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-testid="heading-testimonials">
-                What Our Clients Say
+              <h2 className={`text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`} data-testid="heading-testimonials">
+                {language === 'ar' ? 'ماذا يقول عملاؤنا' : 'What Our Clients Say'}
               </h2>
               <div className="grid md:grid-cols-3 gap-8">
                 <div className="bg-white p-6 rounded-lg shadow-sm" data-testid="testimonial-1">
@@ -524,8 +524,8 @@ export default function GoogleAdsLanding() {
                 </div>
                 <p className="text-white/90">Don't miss out on your FREE business package worth over 8,000 SAR</p>
               </div>
-              <h2 className="text-3xl md:text-4xl font-bold text-center mb-8" data-testid="heading-contact-form">
-                🔓 Claim Your FREE Business Package
+              <h2 className={`text-3xl md:text-4xl font-bold text-center mb-8 ${language === 'ar' ? 'text-right' : ''}`} data-testid="heading-contact-form">
+                {language === 'ar' ? '🔓 احصل على حزمتك المجانية' : '🔓 Claim Your FREE Business Package'}
               </h2>
               <div className="grid md:grid-cols-3 gap-4 mb-8 text-center">
                 <div className="bg-white/10 rounded-lg p-4">
@@ -544,8 +544,8 @@ export default function GoogleAdsLanding() {
                   <p className="text-white/80 text-sm">First year savings</p>
                 </div>
               </div>
-              <p className="text-center text-secondary-foreground/80 mb-8">
-                📞 Get contacted by our ZATCA expert within 2 hours (business days)
+              <p className={`text-center text-secondary-foreground/80 mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? '📞 سيتواصل معك خبير زاتكا خلال ساعتين (أيام العمل)' : '📞 Get contacted by our ZATCA expert within 2 hours (business days)'}
               </p>
               
               <Form {...form}>
@@ -556,9 +556,9 @@ export default function GoogleAdsLanding() {
                       name="name"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel className="text-white">Name *</FormLabel>
+                          <FormLabel className="text-white">{language === 'ar' ? 'الاسم *' : 'Name *'}</FormLabel>
                           <FormControl>
-                            <Input {...field} placeholder="Your full name" className="bg-white text-gray-900" data-testid="input-name" />
+                            <Input {...field} placeholder={language === 'ar' ? 'اسمك الكامل' : 'Your full name'} className="bg-white text-gray-900" data-testid="input-name" />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -570,9 +570,9 @@ export default function GoogleAdsLanding() {
                       name="phone"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel className="text-white">Phone/WhatsApp *</FormLabel>
+                          <FormLabel className="text-white">{language === 'ar' ? 'هاتف/واتسآب *' : 'Phone/WhatsApp *'}</FormLabel>
                           <FormControl>
-                            <Input {...field} placeholder="+966 50 123 4567" className="bg-white text-gray-900" data-testid="input-phone" />
+                            <Input {...field} placeholder="+966 50 123 4567" className="bg-white text-gray-900" data-testid="input-phone" dir="ltr" />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -586,9 +586,9 @@ export default function GoogleAdsLanding() {
                       name="company"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel className="text-white">Company *</FormLabel>
+                          <FormLabel className="text-white">{language === 'ar' ? 'الشركة *' : 'Company *'}</FormLabel>
                           <FormControl>
-                            <Input {...field} placeholder="Your company name" className="bg-white text-gray-900" data-testid="input-company" />
+                            <Input {...field} placeholder={language === 'ar' ? 'اسم شركتك' : 'Your company name'} className="bg-white text-gray-900" data-testid="input-company" />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -600,9 +600,9 @@ export default function GoogleAdsLanding() {
                       name="city"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel className="text-white">City *</FormLabel>
+                          <FormLabel className="text-white">{language === 'ar' ? 'المدينة *' : 'City *'}</FormLabel>
                           <FormControl>
-                            <Input {...field} placeholder="Dammam, Al Khobar, etc." className="bg-white text-gray-900" data-testid="input-city" />
+                            <Input {...field} placeholder={language === 'ar' ? 'الدمام، الخبر، وغيرها' : 'Dammam, Al Khobar, etc.'} className="bg-white text-gray-900" data-testid="input-city" />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -615,7 +615,7 @@ export default function GoogleAdsLanding() {
                     name="service"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel className="text-white">Service Needed *</FormLabel>
+                        <FormLabel className="text-white">{language === 'ar' ? 'الخدمة المطلوبة *' : 'Service Needed *'}</FormLabel>
                         <Select onValueChange={field.onChange} defaultValue={field.value}>
                           <FormControl>
                             <SelectTrigger className="bg-white text-gray-900" data-testid="select-service">
@@ -639,7 +639,7 @@ export default function GoogleAdsLanding() {
                     name="email"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel className="text-white">Email (optional)</FormLabel>
+                        <FormLabel className="text-white">{language === 'ar' ? 'البريد الإلكتروني (اختياري)' : 'Email (optional)'}</FormLabel>
                         <FormControl>
                           <Input {...field} type="email" placeholder="your.email@company.com" className="bg-white text-gray-900" data-testid="input-email" />
                         </FormControl>
@@ -657,8 +657,12 @@ export default function GoogleAdsLanding() {
                   <input type="hidden" {...form.register("gclid")} />
 
                   <div className="bg-white/10 rounded-lg p-4 mb-6 text-center border border-white/20">
-                    <p className="text-white font-bold mb-2">🚨 URGENT: Only 8 consultation slots remaining</p>
-                    <p className="text-white/90 text-sm">Join 100+ satisfied clients who chose Accurates</p>
+                    <p className={`text-white font-bold mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? '🚨 عاجل: فقط 8 مواعيد استشارة متبقية' : '🚨 URGENT: Only 8 consultation slots remaining'}
+                    </p>
+                    <p className={`text-white/90 text-sm ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'انضم إلى 100+ عميل راض اختاروا أنظمة الإدارة الدقيقة' : 'Join 100+ satisfied clients who chose Accurates'}
+                    </p>
                   </div>
                   <Button 
                     type="submit" 
@@ -667,7 +671,10 @@ export default function GoogleAdsLanding() {
                     className="w-full bg-primary hover:bg-primary/90 text-white py-4 text-lg font-bold shadow-lg transform hover:scale-105 transition-all duration-200"
                     data-testid="button-submit"
                   >
-                    {isSubmitting ? "🚀 Securing Your Package..." : "🔓 Claim My FREE Package Now (Worth 8,000 SAR)"}
+                    {isSubmitting ? 
+                      (language === 'ar' ? '🚀 جاري حجز حزمتك...' : '🚀 Securing Your Package...') : 
+                      (language === 'ar' ? '🔓 احصل على حزمتي المجانية الآن (قيمتها 8,000 ريال)' : '🔓 Claim My FREE Package Now (Worth 8,000 SAR)')
+                    }
                   </Button>
                   <div className="mt-4 text-center">
                     <p className="text-white/80 text-sm mb-2">✅ No spam, no sales pressure • ✅ Response within 2 hours</p>
