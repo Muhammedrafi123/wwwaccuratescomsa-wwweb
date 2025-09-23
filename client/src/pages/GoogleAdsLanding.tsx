@@ -686,14 +686,6 @@ export default function GoogleAdsLanding() {
 
                   
                   <div className="mt-6 text-center">
-                    <div className="flex items-center justify-center gap-4 mb-3 flex-wrap">
-                      <div className="flex items-center gap-1">
-                        <span className="text-yellow-400">⭐⭐⭐⭐⭐</span>
-                        <span className="text-white/90 text-sm ml-2">4.9/5 Client Rating</span>
-                      </div>
-                      <span className="text-white/60">|</span>
-                      <span className="text-white/90 text-sm">🏆 100% Client Retention</span>
-                    </div>
                     <p className="text-white/70 text-sm">🔒 Your information is 100% secure and never shared with third parties.</p>
                   </div>
                 </form>
