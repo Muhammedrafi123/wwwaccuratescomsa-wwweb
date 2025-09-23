@@ -313,9 +313,6 @@ export default function GoogleAdsLanding() {
                       {language === 'ar' ? 'شراكة موثوقة' : 'Official Odoo Partner'}
                     </h3>
                   </div>
-                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                    {language === 'ar' ? 'شريك أودو رسمي معتمد مع خبرة موثقة وسجل حافل في تطبيق الحلول الرقمية للشركات.' : 'Certified Official Odoo Partner with proven expertise and track record in delivering digital solutions for businesses.'}
-                  </p>
                 </div>
 
                 <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-client-retention">
@@ -327,9 +324,6 @@ export default function GoogleAdsLanding() {
                       {language === 'ar' ? '🏆 احتفاظ 100% بالعملاء' : '🏆 100% Client Retention'}
                     </h3>
                   </div>
-                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                    {language === 'ar' ? 'جميع عملائنا راضون ومستمرون معنا. نحن نبني علاقات طويلة الأمد من خلال النتائج الحقيقية والدعم المتميز.' : 'All our clients are satisfied and continue working with us. We build long-term relationships through real results and exceptional support.'}
-                  </p>
                 </div>
 
                 <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-local-presence">
@@ -341,9 +335,6 @@ export default function GoogleAdsLanding() {
                       {language === 'ar' ? 'حضور سعودي محلي' : 'Local Saudi Presence'}
                     </h3>
                   </div>
-                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                    {language === 'ar' ? 'دعم في الموقع من مكتبنا في الدمام مع فهم واضح لاحتياجات العمل المحلية والمتطلبات الثقافية.' : 'On-site support from our Dammam office with clear understanding of local business needs and cultural requirements.'}
-                  </p>
                 </div>
 
                 <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-zatca-ready">
@@ -355,9 +346,6 @@ export default function GoogleAdsLanding() {
                       {language === 'ar' ? 'حلول جاهزة لزاتكا' : 'ZATCA-Ready Solutions'}
                     </h3>
                   </div>
-                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                    {language === 'ar' ? 'بدء التشغيل بسرعة مع ضوابط المرحلة 2، وإنشاء رمز الاستجابة السريعة، والتقارير المفصلة للامتثال الكامل لمتطلبات السعودية.' : 'Fast go-live with Phase 2 controls, QR code generation, and detailed reporting for full Saudi compliance requirements.'}
-                  </p>
                 </div>
 
                 <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-complete-services">
@@ -369,9 +357,6 @@ export default function GoogleAdsLanding() {
                       {language === 'ar' ? 'خدمات عمل متكاملة' : 'Complete Business Services'}
                     </h3>
                   </div>
-                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                    {language === 'ar' ? 'تطبيق كامل، وترحيل البيانات، والتدريب، والدعم المستمر لنجاح عملك مع فريق دعم محلي مخصص.' : 'Full implementation, migration, training, and ongoing support for your business success with dedicated local support team.'}
-                  </p>
                 </div>
               </div>
             </div>
