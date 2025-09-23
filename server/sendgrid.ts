@@ -43,11 +43,12 @@ export async function sendContactFormEmail(data: {
   name: string;
   email: string;
   phone?: string;
+  whatsapp?: string;
   company?: string;
   service?: string;
   message: string;
 }) {
-  const { name, email, phone, company, service, message } = data;
+  const { name, email, phone, whatsapp, company, service, message } = data;
   
   const emailHtml = `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
@@ -60,6 +61,7 @@ export async function sendContactFormEmail(data: {
         <p><strong>Name:</strong> ${name}</p>
         <p><strong>Email:</strong> ${email}</p>
         ${phone ? `<p><strong>Phone:</strong> ${phone}</p>` : ''}
+        ${whatsapp ? `<p><strong>WhatsApp:</strong> ${whatsapp}</p>` : ''}
         ${company ? `<p><strong>Company:</strong> ${company}</p>` : ''}
         ${service ? `<p><strong>Service Interested:</strong> ${service}</p>` : ''}
       </div>
@@ -87,6 +89,7 @@ Contact Details:
 Name: ${name}
 Email: ${email}
 ${phone ? `Phone: ${phone}` : ''}
+${whatsapp ? `WhatsApp: ${whatsapp}` : ''}
 ${company ? `Company: ${company}` : ''}
 ${service ? `Service Interested: ${service}` : ''}
 
