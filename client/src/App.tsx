@@ -255,7 +255,16 @@ function Router() {
           <Route path="/ar/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/ar/services/zatca-e-invoicing" component={ZatcaInvoicing} />
           
-          {/* Arabic Landing Pages Routes removed */}
+          {/* Arabic Landing Pages Routes */}
+          <Route path="/ar/odoo-saudi-arabia" component={GoogleAdsLanding} />
+          <Route path="/ar/ads/odoo-dammam" component={() => { 
+            window.location.replace('/ar/odoo-saudi-arabia'); 
+            return null; 
+          }} />
+          <Route path="/ar/ads/odoo-saudi-arabia" component={() => { 
+            window.location.replace('/ar/odoo-saudi-arabia'); 
+            return null; 
+          }} />
           
           
           {/* Arabic Industries Routes */}
