@@ -665,14 +665,6 @@ export default function GoogleAdsLanding() {
                       (language === 'ar' ? '🔓 احصل على عرضك الترويجي الآن' : '🔓 Get My Promo Offer Now')
                     }
                   </Button>
-                  <div className="mt-4 text-center">
-                    <p className="text-white/80 text-sm mb-2">✅ No spam, no sales pressure • ✅ 100% client retention</p>
-                    <div className="flex items-center justify-center gap-4 text-white/70 text-xs">
-                      <span>🛡️ Privacy Protected</span>
-                      <span>📞 +966 13 811 4102</span>
-                      <span>🏢 Dammam Office</span>
-                    </div>
-                  </div>
 
                   
                   <div className="mt-6 text-center">
