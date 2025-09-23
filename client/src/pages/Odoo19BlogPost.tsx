@@ -37,7 +37,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import odoo19BannerPath from "@assets/Odoo 19 is Here What Businesses in Saudi Arabia Should Know Banner_1758628494863.png";
+import odoo19BannerPath from "@assets/Odoo 19 is Here What Businesses in Saudi Arabia Should Know Banner_1758628785732.png";
 
 export default function Odoo19BlogPost() {
   const [copied, setCopied] = useState(false);
@@ -193,7 +193,7 @@ export default function Odoo19BlogPost() {
           <img 
             src={odoo19BannerPath} 
             alt={language === 'ar' ? 'أودو 19 هنا: ما يجب أن تعرفه الشركات في المملكة العربية السعودية' : 'Odoo 19 is Here: What Businesses in Saudi Arabia Should Know'} 
-            className="w-full h-64 object-cover"
+            className="w-full h-auto object-contain"
           />
         </div>
         <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
