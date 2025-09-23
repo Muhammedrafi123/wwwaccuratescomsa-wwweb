@@ -234,33 +234,47 @@ export default function GoogleAdsLanding() {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <div className="bg-secondary/20 rounded-lg p-4 mb-6 border border-secondary/30">
-                <p className="text-lg font-bold text-white mb-2">🎯 LIMITED TIME OFFER</p>
-                <p className="text-secondary-foreground/90">Only 8 consultation slots available this month</p>
+                <p className={`text-lg font-bold text-white mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '🎯 عرض محدود الوقت' : '🎯 LIMITED TIME OFFER'}
+                </p>
+                <p className={`text-secondary-foreground/90 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'فقط 8 مواعيد استشارة متاحة هذا الشهر' : 'Only 8 consultation slots available this month'}
+                </p>
               </div>
-              <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight" data-testid="hero-heading">
-                Official Odoo Partner in Saudi Arabia
+              <h1 className={`text-4xl md:text-6xl font-bold mb-6 leading-tight ${language === 'ar' ? 'text-right' : ''}`} data-testid="hero-heading">
+                {language === 'ar' ? 'شريك أودو الرسمي في السعودية' : 'Official Odoo Partner in Saudi Arabia'}
               </h1>
-              <p className="text-xl md:text-2xl mb-8 text-primary-foreground/90 leading-relaxed" data-testid="hero-subhead">
-                ZATCA-ready — fast, reliable delivery with local Saudi presence
+              <p className={`text-xl md:text-2xl mb-8 text-primary-foreground/90 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`} data-testid="hero-subhead">
+                {language === 'ar' ? 'جاهز لزاتكا - تسليم سريع وموثوق مع حضور محلي سعودي' : 'ZATCA-ready — fast, reliable delivery with local Saudi presence'}
               </p>
               <div className="bg-white/10 rounded-lg p-6 mb-8 backdrop-blur-sm">
-                <h3 className="text-2xl font-bold text-white mb-4">🎁 Unlock Your FREE Business Package</h3>
-                <div className="grid md:grid-cols-2 gap-4 text-left">
-                  <div className="flex items-center gap-3">
+                <h3 className={`text-2xl font-bold text-white mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '🎁 احصل على حزمة عملك المجانية' : '🎁 Unlock Your FREE Business Package'}
+                </h3>
+                <div className={`grid md:grid-cols-2 gap-4 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
-                    <span className="text-white">Free ZATCA Compliance Audit (Worth 5,000 SAR)</span>
+                    <span className="text-white">
+                      {language === 'ar' ? 'تدقيق مجاني لامتثال زاتكا (قيمته 5000 ريال)' : 'Free ZATCA Compliance Audit (Worth 5,000 SAR)'}
+                    </span>
                   </div>
-                  <div className="flex items-center gap-3">
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
-                    <span className="text-white">Custom Implementation Quote</span>
+                    <span className="text-white">
+                      {language === 'ar' ? 'عرض سعر تطبيق مخصص' : 'Custom Implementation Quote'}
+                    </span>
                   </div>
-                  <div className="flex items-center gap-3">
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
-                    <span className="text-white">Live Odoo Demo Session</span>
+                    <span className="text-white">
+                      {language === 'ar' ? 'جلسة عرض مباشرة لأودو' : 'Live Odoo Demo Session'}
+                    </span>
                   </div>
-                  <div className="flex items-center gap-3">
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
-                    <span className="text-white">30% Discount on First Year</span>
+                    <span className="text-white">
+                      {language === 'ar' ? 'خصم 30% على العام الأول' : '30% Discount on First Year'}
+                    </span>
                   </div>
                 </div>
               </div>
@@ -270,10 +284,13 @@ export default function GoogleAdsLanding() {
                 onClick={scrollToForm}
                 data-testid="button-cta-hero"
               >
-                🔓 Claim Your Free Package Now <ArrowRight className="ml-2 w-5 h-5" />
+                {language === 'ar' ? '🔓 احصل على حزمتك المجانية الآن' : '🔓 Claim Your Free Package Now'} <ArrowRight className={`w-5 h-5 ${language === 'ar' ? 'mr-2' : 'ml-2'}`} />
               </Button>
-              <p className="text-sm text-primary-foreground/80" data-testid="text-trust-line">
-                ⭐ 100% client retention • 🏢 Local Saudi presence (Dammam office) • ⏰ Response within 2 hours
+              <p className={`text-sm text-primary-foreground/80 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-trust-line">
+                {language === 'ar' ? 
+                  '⭐ احتفاظ 100% بالعملاء • 🏢 حضور محلي سعودي (مكتب الدمام) • ⏰ استجابة خلال ساعتين' 
+                  : '⭐ 100% client retention • 🏢 Local Saudi presence (Dammam office) • ⏰ Response within 2 hours'
+                }
               </p>
             </div>
           </div>
@@ -283,8 +300,8 @@ export default function GoogleAdsLanding() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900" data-testid="heading-why-accurates">
-                Why Choose Accurates
+              <h2 className={`text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`} data-testid="heading-why-accurates">
+                {language === 'ar' ? 'لماذا تختار أنظمة الإدارة الدقيقة' : 'Why Choose Accurates'}
               </h2>
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-trusted-partner">
@@ -292,9 +309,13 @@ export default function GoogleAdsLanding() {
                     <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
                       <Award className="w-6 h-6 text-primary" />
                     </div>
-                    <h3 className="text-xl font-black text-black">Trusted Partnership</h3>
+                    <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'شراكة موثوقة' : 'Trusted Partnership'}
+                    </h3>
                   </div>
-                  <p className="text-gray-600">Official Odoo Partner with 100% client retention. Certified expertise and proven track record with long-term relationships built on real results.</p>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'شريك أودو رسمي مع احتفاظ 100% بالعملاء. خبرة معتمدة وسجل موثق مع علاقات طويلة الأمد مبنية على نتائج حقيقية.' : 'Official Odoo Partner with 100% client retention. Certified expertise and proven track record with long-term relationships built on real results.'}
+                  </p>
                 </div>
 
                 <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-local-presence">
@@ -302,9 +323,13 @@ export default function GoogleAdsLanding() {
                     <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
                       <MapPin className="w-6 h-6 text-secondary" />
                     </div>
-                    <h3 className="text-xl font-black text-black">Local Saudi Presence</h3>
+                    <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'حضور سعودي محلي' : 'Local Saudi Presence'}
+                    </h3>
                   </div>
-                  <p className="text-gray-600">On-site support from our Dammam office with clear understanding of local business needs and cultural requirements.</p>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'دعم في الموقع من مكتبنا في الدمام مع فهم واضح لاحتياجات العمل المحلية والمتطلبات الثقافية.' : 'On-site support from our Dammam office with clear understanding of local business needs and cultural requirements.'}
+                  </p>
                 </div>
 
                 <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-zatca-ready">
@@ -312,9 +337,13 @@ export default function GoogleAdsLanding() {
                     <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
                       <Shield className="w-6 h-6 text-primary" />
                     </div>
-                    <h3 className="text-xl font-black text-black">ZATCA-Ready Solutions</h3>
+                    <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'حلول جاهزة لزاتكا' : 'ZATCA-Ready Solutions'}
+                    </h3>
                   </div>
-                  <p className="text-gray-600">Fast go-live with Phase 2 controls, QR code generation, and detailed reporting for full Saudi compliance requirements.</p>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'بدء التشغيل بسرعة مع ضوابط المرحلة 2، وإنشاء رمز الاستجابة السريعة، والتقارير المفصلة للامتثال الكامل لمتطلبات السعودية.' : 'Fast go-live with Phase 2 controls, QR code generation, and detailed reporting for full Saudi compliance requirements.'}
+                  </p>
                 </div>
 
                 <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-complete-services">
@@ -322,9 +351,13 @@ export default function GoogleAdsLanding() {
                     <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
                       <Target className="w-6 h-6 text-secondary" />
                     </div>
-                    <h3 className="text-xl font-black text-black">Complete Business Services</h3>
+                    <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'خدمات عمل متكاملة' : 'Complete Business Services'}
+                    </h3>
                   </div>
-                  <p className="text-gray-600">Full implementation, migration, training, and ongoing support for your business success with dedicated local support team.</p>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'تطبيق كامل، وترحيل البيانات، والتدريب، والدعم المستمر لنجاح عملك مع فريق دعم محلي مخصص.' : 'Full implementation, migration, training, and ongoing support for your business success with dedicated local support team.'}
+                  </p>
                 </div>
               </div>
             </div>
