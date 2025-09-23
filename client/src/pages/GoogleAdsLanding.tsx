@@ -159,9 +159,10 @@ export default function GoogleAdsLanding() {
     return (
       <>
         <SEO 
-          title="Thank You - Free Consultation Request | Accurate Odoo Partner"
-          description="Your consultation request has been received. Our Odoo experts will contact you shortly to discuss your business requirements."
-          keywords={["Odoo consultation", "thank you", "official partner", "Saudi Arabia"]}
+          title={language === 'ar' ? "شكراً لك - طلب استشارة مجانية | شريك أودو الرسمي" : "Thank You - Free Consultation Request | Accurate Odoo Partner"}
+          description={language === 'ar' ? "تم استلام طلب الاستشارة الخاص بك. سيتواصل معك خبراء أودو قريباً لمناقشة متطلبات عملك." : "Your consultation request has been received. Our Odoo experts will contact you shortly to discuss your business requirements."}
+          keywords={language === 'ar' ? ["استشارة أودو", "شكراً لك", "شريك رسمي", "السعودية"] : ["Odoo consultation", "thank you", "official partner", "Saudi Arabia"]}
+          alternateLanguages={hreflangLinks.map(link => ({ hrefLang: link.lang, href: link.url }))}
         />
         
         <div className="min-h-screen bg-gradient-to-br from-primary/5 to-primary/10 flex items-center justify-center p-4">
@@ -169,11 +170,14 @@ export default function GoogleAdsLanding() {
             <div className="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
               <CheckCircle className="w-10 h-10 text-white" />
             </div>
-            <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Thank You for Your Request!
+            <h1 className={`text-3xl md:text-4xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' ? 'شكراً لك على طلبك!' : 'Thank You for Your Request!'}
             </h1>
-            <p className="text-lg text-gray-700 mb-6">
-              Your consultation request has been received successfully. One of our certified Odoo experts will contact you soon during business hours to discuss your requirements.
+            <p className={`text-lg text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+              {language === 'ar' ? 
+                'تم استلام طلب الاستشارة الخاص بك بنجاح. سيتواصل معك أحد خبرائنا المعتمدين في أودو قريباً خلال ساعات العمل لمناقشة متطلباتك.' 
+                : 'Your consultation request has been received successfully. One of our certified Odoo experts will contact you soon during business hours to discuss your requirements.'
+              }
             </p>
             <div className="mb-8">
               <Button 
@@ -181,23 +185,31 @@ export default function GoogleAdsLanding() {
                 onClick={() => window.open('https://accurates.com.sa/', '_blank')}
                 data-testid="button-visit-website"
               >
-                Visit Our Website
+                {language === 'ar' ? 'زر موقعنا' : 'Visit Our Website'}
               </Button>
             </div>
             <div className="bg-white rounded-lg p-6 shadow-lg">
-              <h2 className="text-xl font-semibold text-gray-900 mb-4">What's Next?</h2>
-              <div className="space-y-3 text-left">
-                <div className="flex items-start gap-3">
+              <h2 className={`text-xl font-semibold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? 'ما هي الخطوة التالية؟' : "What's Next?"}
+              </h2>
+              <div className={`space-y-3 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                <div className={`flex items-start gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <CheckCircle className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                  <span className="text-gray-700">Free consultation and needs assessment</span>
+                  <span className="text-gray-700">
+                    {language === 'ar' ? 'استشارة مجانية وتقييم الاحتياجات' : 'Free consultation and needs assessment'}
+                  </span>
                 </div>
-                <div className="flex items-start gap-3">
+                <div className={`flex items-start gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <CheckCircle className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                  <span className="text-gray-700">ZATCA compliance roadmap and timeline</span>
+                  <span className="text-gray-700">
+                    {language === 'ar' ? 'خارطة طريق الامتثال لزاتكا والجدول الزمني' : 'ZATCA compliance roadmap and timeline'}
+                  </span>
                 </div>
-                <div className="flex items-start gap-3">
+                <div className={`flex items-start gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <CheckCircle className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                  <span className="text-gray-700">Live demonstration of Odoo solutions</span>
+                  <span className="text-gray-700">
+                    {language === 'ar' ? 'عرض مباشر لحلول أودو' : 'Live demonstration of Odoo solutions'}
+                  </span>
                 </div>
               </div>
             </div>
@@ -210,12 +222,13 @@ export default function GoogleAdsLanding() {
   return (
     <>
       <SEO 
-        title="Official Odoo Partner in Saudi Arabia | Accurate"
-        description="ZATCA-ready — fast, reliable delivery with local Saudi presence from official Odoo Partner in Saudi Arabia."
-        keywords={["Official Odoo Partner", "Saudi Arabia", "ZATCA ready", "Odoo implementation", "local Saudi presence"]}
+        title={language === 'ar' ? "شريك أودو الرسمي في السعودية | أنظمة الإدارة الدقيقة" : "Official Odoo Partner in Saudi Arabia | Accurate"}
+        description={language === 'ar' ? "جاهز للامتثال لزاتكا - تسليم سريع وموثوق مع حضور محلي سعودي من شريك أودو الرسمي في المملكة العربية السعودية." : "ZATCA-ready — fast, reliable delivery with local Saudi presence from official Odoo Partner in Saudi Arabia."}
+        keywords={language === 'ar' ? ["شريك أودو الرسمي", "السعودية", "جاهز لزاتكا", "تطبيق أودو", "حضور سعودي محلي"] : ["Official Odoo Partner", "Saudi Arabia", "ZATCA ready", "Odoo implementation", "local Saudi presence"]}
+        alternateLanguages={hreflangLinks.map(link => ({ hrefLang: link.lang, href: link.url }))}
       />
       
-      <div className="min-h-screen bg-white">
+      <div className="min-h-screen bg-white" dir={language === 'ar' ? 'rtl' : 'ltr'}>
         {/* 1. Hero Section */}
         <section className="bg-gradient-to-br from-primary to-primary/90 text-white py-16 md:py-20">
           <div className="container mx-auto px-4">
