@@ -160,7 +160,7 @@ export default function Odoo19BlogPost() {
             "image": odoo19BannerPath,
             "author": {
               "@type": "Person",
-              "name": language === 'ar' ? "شيهاس سوباير كوتي" : "Shihas Subairkutty",
+              "name": language === 'ar' ? "أبين سي آي" : "Abin C I",
               "jobTitle": language === 'ar' 
                 ? "خبير أودو التقني والوظيفي" 
                 : "Odoo Techno-Functional Expert",
@@ -299,7 +299,7 @@ export default function Odoo19BlogPost() {
               </div>
               <div className={language === 'ar' ? 'text-right' : ''}>
                 <h3 className="font-black text-lg">
-                  {language === 'ar' ? 'شيهاس سوباير كوتي' : 'Shihas Subairkutty'}
+                  {language === 'ar' ? 'أبين سي آي' : 'Abin C I'}
                 </h3>
                 <p className="text-gray-600 text-sm mb-1">
                   {language === 'ar' 
@@ -308,7 +308,7 @@ export default function Odoo19BlogPost() {
                   }
                 </p>
                 <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <a href="https://www.linkedin.com/in/shihas-subairkutty-a86b2a7b/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                  <a href="https://www.linkedin.com/in/abinc/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                     <Linkedin className="w-4 h-4" />
                   </a>
                   <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
