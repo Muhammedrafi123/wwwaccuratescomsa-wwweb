@@ -235,10 +235,10 @@ export default function GoogleAdsLanding() {
             <div className="max-w-4xl mx-auto text-center">
               <div className="bg-secondary/20 rounded-lg p-4 mb-6 border border-secondary/30">
                 <p className={`text-lg font-bold text-white mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? '🎯 عرض محدود الوقت' : '🎯 LIMITED TIME OFFER'}
+                  {language === 'ar' ? '🎯 عرض ترويجي خاص' : '🎯 SPECIAL PROMO OFFER'}
                 </p>
                 <p className={`text-secondary-foreground/90 ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? 'فقط 8 مواعيد استشارة متاحة هذا الشهر' : 'Only 8 consultation slots available this month'}
+                  {language === 'ar' ? 'وفر حتى 5000 ريال على التطبيق' : 'Save up to 5,000 SAR on implementation'}
                 </p>
               </div>
               <h1 className={`text-4xl md:text-6xl font-bold mb-6 leading-tight ${language === 'ar' ? 'text-right' : ''}`} data-testid="hero-heading">
@@ -249,7 +249,7 @@ export default function GoogleAdsLanding() {
               </p>
               <div className="bg-white/10 rounded-lg p-6 mb-8 backdrop-blur-sm">
                 <h3 className={`text-2xl font-bold text-white mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? '🎁 احصل على حزمة عملك المجانية' : '🎁 Unlock Your FREE Business Package'}
+                  {language === 'ar' ? '🎁 احصل على عرضك الترويجي حتى 5000 ريال' : '🎁 Get Your Promo Offer Up To 5,000 SAR'}
                 </h3>
                 <div className={`grid md:grid-cols-2 gap-4 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
@@ -273,7 +273,7 @@ export default function GoogleAdsLanding() {
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
                     <span className="text-white">
-                      {language === 'ar' ? 'خصم 30% على العام الأول' : '30% Discount on First Year'}
+                      {language === 'ar' ? 'وفر حتى 5000 ريال على التطبيق' : 'Save up to 5,000 SAR on implementation'}
                     </span>
                   </div>
                 </div>
@@ -284,12 +284,12 @@ export default function GoogleAdsLanding() {
                 onClick={scrollToForm}
                 data-testid="button-cta-hero"
               >
-                {language === 'ar' ? '🔓 احصل على حزمتك المجانية الآن' : '🔓 Claim Your Free Package Now'} <ArrowRight className={`w-5 h-5 ${language === 'ar' ? 'mr-2' : 'ml-2'}`} />
+                {language === 'ar' ? '🔓 احصل على عرضك الترويجي الآن' : '🔓 Get Your Promo Offer Now'} <ArrowRight className={`w-5 h-5 ${language === 'ar' ? 'mr-2' : 'ml-2'}`} />
               </Button>
               <p className={`text-sm text-primary-foreground/80 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-trust-line">
                 {language === 'ar' ? 
-                  '⭐ احتفاظ 100% بالعملاء • 🏢 حضور محلي سعودي (مكتب الدمام) • ⏰ استجابة خلال ساعتين' 
-                  : '⭐ 100% client retention • 🏢 Local Saudi presence (Dammam office) • ⏰ Response within 2 hours'
+                  '⭐ احتفاظ 100% بالعملاء • 🏢 حضور محلي سعودي (مكتب الدمام)' 
+                  : '⭐ 100% client retention • 🏢 Local Saudi presence (Dammam office)'
                 }
               </p>
             </div>
@@ -519,13 +519,13 @@ export default function GoogleAdsLanding() {
             <div className="max-w-2xl mx-auto">
               <div className="bg-white/10 rounded-lg p-6 mb-8 text-center">
                 <div className="flex items-center justify-center gap-3 mb-4">
-                  <Clock className="w-6 h-6 text-white" />
-                  <span className="text-lg font-bold text-white">⚡ URGENT: Only 6 spots left this month!</span>
+                  <Zap className="w-6 h-6 text-white" />
+                  <span className="text-lg font-bold text-white">🎯 Special Promo Offer Available</span>
                 </div>
-                <p className="text-white/90">Don't miss out on your FREE business package worth over 8,000 SAR</p>
+                <p className="text-white/90">Get up to 5,000 SAR savings on your Odoo implementation</p>
               </div>
               <h2 className={`text-3xl md:text-4xl font-bold text-center mb-8 ${language === 'ar' ? 'text-right' : ''}`} data-testid="heading-contact-form">
-                {language === 'ar' ? '🔓 احصل على حزمتك المجانية' : '🔓 Claim Your FREE Business Package'}
+                {language === 'ar' ? '🔓 احصل على عرضك الترويجي' : '🔓 Get Your Promo Offer'}
               </h2>
               <div className="grid md:grid-cols-3 gap-4 mb-8 text-center">
                 <div className="bg-white/10 rounded-lg p-4">
@@ -540,12 +540,12 @@ export default function GoogleAdsLanding() {
                 </div>
                 <div className="bg-white/10 rounded-lg p-4">
                   <Zap className="w-8 h-8 text-white mx-auto mb-2" />
-                  <p className="text-white font-semibold">30% Discount</p>
-                  <p className="text-white/80 text-sm">First year savings</p>
+                  <p className="text-white font-semibold">Up to 5,000 SAR</p>
+                  <p className="text-white/80 text-sm">Implementation savings</p>
                 </div>
               </div>
               <p className={`text-center text-secondary-foreground/80 mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
-                {language === 'ar' ? '📞 سيتواصل معك خبير زاتكا خلال ساعتين (أيام العمل)' : '📞 Get contacted by our ZATCA expert within 2 hours (business days)'}
+                {language === 'ar' ? '📞 سيتواصل معك خبير زاتكا قريباً (أيام العمل)' : '📞 Get contacted by our ZATCA expert soon (business days)'}
               </p>
               
               <Form {...form}>
@@ -658,7 +658,7 @@ export default function GoogleAdsLanding() {
 
                   <div className="bg-white/10 rounded-lg p-4 mb-6 text-center border border-white/20">
                     <p className={`text-white font-bold mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar' ? '🚨 عاجل: فقط 8 مواعيد استشارة متبقية' : '🚨 URGENT: Only 8 consultation slots remaining'}
+                      {language === 'ar' ? '🎯 عرض ترويجي خاص متاح الآن' : '🎯 Special Promo Offer Available Now'}
                     </p>
                     <p className={`text-white/90 text-sm ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? 'انضم إلى 100+ عميل راض اختاروا أنظمة الإدارة الدقيقة' : 'Join 100+ satisfied clients who chose Accurates'}
@@ -672,12 +672,12 @@ export default function GoogleAdsLanding() {
                     data-testid="button-submit"
                   >
                     {isSubmitting ? 
-                      (language === 'ar' ? '🚀 جاري حجز حزمتك...' : '🚀 Securing Your Package...') : 
-                      (language === 'ar' ? '🔓 احصل على حزمتي المجانية الآن (قيمتها 8,000 ريال)' : '🔓 Claim My FREE Package Now (Worth 8,000 SAR)')
+                      (language === 'ar' ? '🚀 جاري حجز عرضك...' : '🚀 Securing Your Offer...') : 
+                      (language === 'ar' ? '🔓 احصل على عرضك الترويجي الآن' : '🔓 Get My Promo Offer Now')
                     }
                   </Button>
                   <div className="mt-4 text-center">
-                    <p className="text-white/80 text-sm mb-2">✅ No spam, no sales pressure • ✅ Response within 2 hours</p>
+                    <p className="text-white/80 text-sm mb-2">✅ No spam, no sales pressure • ✅ 100% client retention</p>
                     <div className="flex items-center justify-center gap-4 text-white/70 text-xs">
                       <span>🛡️ Privacy Protected</span>
                       <span>📞 +966 13 811 4102</span>
