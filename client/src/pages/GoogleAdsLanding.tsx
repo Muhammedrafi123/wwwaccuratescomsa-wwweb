@@ -238,7 +238,7 @@ export default function GoogleAdsLanding() {
                   {language === 'ar' ? '🎯 عرض ترويجي خاص' : '🎯 SPECIAL PROMO OFFER'}
                 </p>
                 <p className={`text-secondary-foreground/90 ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? 'وفر حتى 5000 ريال على التطبيق' : 'Save up to 5,000 SAR on implementation'}
+                  {language === 'ar' ? 'وفر على التطبيق' : 'Special implementation savings'}
                 </p>
               </div>
               <h1 className={`text-4xl md:text-6xl font-bold mb-6 leading-tight ${language === 'ar' ? 'text-right' : ''}`} data-testid="hero-heading">
@@ -249,13 +249,13 @@ export default function GoogleAdsLanding() {
               </p>
               <div className="bg-white/10 rounded-lg p-6 mb-8 backdrop-blur-sm">
                 <h3 className={`text-2xl font-bold text-white mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? '🎁 احصل على عرضك الترويجي حتى 5000 ريال' : '🎁 Get Your Promo Offer Up To 5,000 SAR'}
+                  {language === 'ar' ? '🎁 احصل على عرضك الترويجي' : '🎁 Get Your Special Promo Offer'}
                 </h3>
                 <div className={`grid md:grid-cols-2 gap-4 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
                     <span className="text-white">
-                      {language === 'ar' ? 'تدقيق مجاني لامتثال زاتكا (قيمته 5000 ريال)' : 'Free ZATCA Compliance Audit (Worth 5,000 SAR)'}
+                      {language === 'ar' ? 'تدقيق مجاني لامتثال زاتكا' : 'Free ZATCA Compliance Audit'}
                     </span>
                   </div>
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
@@ -273,7 +273,7 @@ export default function GoogleAdsLanding() {
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
                     <span className="text-white">
-                      {language === 'ar' ? 'وفر حتى 5000 ريال على التطبيق' : 'Save up to 5,000 SAR on implementation'}
+                      {language === 'ar' ? 'وفر على التطبيق' : 'Special implementation savings'}
                     </span>
                   </div>
                 </div>
@@ -521,7 +521,7 @@ export default function GoogleAdsLanding() {
                   <Zap className="w-6 h-6 text-white" />
                   <span className="text-lg font-bold text-white">🎯 Special Promo Offer Available</span>
                 </div>
-                <p className="text-white/90">Get up to 5,000 SAR savings on your Odoo implementation</p>
+                <p className="text-white/90">Special savings on your Odoo implementation</p>
               </div>
               <h2 className={`text-3xl md:text-4xl font-bold text-center mb-8 ${language === 'ar' ? 'text-right' : ''}`} data-testid="heading-contact-form">
                 {language === 'ar' ? '🔓 احصل على عرضك الترويجي' : '🔓 Get Your Promo Offer'}
@@ -530,7 +530,7 @@ export default function GoogleAdsLanding() {
                 <div className="bg-white/10 rounded-lg p-4">
                   <Shield className="w-8 h-8 text-white mx-auto mb-2" />
                   <p className="text-white font-semibold">Free ZATCA Audit</p>
-                  <p className="text-white/80 text-sm">Worth 5,000 SAR</p>
+                  <p className="text-white/80 text-sm">Compliance Assessment</p>
                 </div>
                 <div className="bg-white/10 rounded-lg p-4">
                   <Target className="w-8 h-8 text-white mx-auto mb-2" />
@@ -539,8 +539,8 @@ export default function GoogleAdsLanding() {
                 </div>
                 <div className="bg-white/10 rounded-lg p-4">
                   <Zap className="w-8 h-8 text-white mx-auto mb-2" />
-                  <p className="text-white font-semibold">Up to 5,000 SAR</p>
-                  <p className="text-white/80 text-sm">Implementation savings</p>
+                  <p className="text-white font-semibold">Implementation Discount</p>
+                  <p className="text-white/80 text-sm">Special savings</p>
                 </div>
               </div>
               <p className={`text-center text-secondary-foreground/80 mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
