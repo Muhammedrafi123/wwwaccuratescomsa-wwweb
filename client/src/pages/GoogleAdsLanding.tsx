@@ -216,22 +216,47 @@ export default function GoogleAdsLanding() {
         <section className="bg-gradient-to-br from-primary to-primary/90 text-white py-16 md:py-20">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
+              <div className="bg-secondary/20 rounded-lg p-4 mb-6 border border-secondary/30">
+                <p className="text-lg font-bold text-white mb-2">🎯 LIMITED TIME OFFER</p>
+                <p className="text-secondary-foreground/90">Only 8 consultation slots available this month</p>
+              </div>
               <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight" data-testid="hero-heading">
                 Official Odoo Partner in Saudi Arabia
               </h1>
               <p className="text-xl md:text-2xl mb-8 text-primary-foreground/90 leading-relaxed" data-testid="hero-subhead">
                 ZATCA-ready — fast, reliable delivery with local Saudi presence
               </p>
+              <div className="bg-white/10 rounded-lg p-6 mb-8 backdrop-blur-sm">
+                <h3 className="text-2xl font-bold text-white mb-4">🎁 Unlock Your FREE Business Package</h3>
+                <div className="grid md:grid-cols-2 gap-4 text-left">
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
+                    <span className="text-white">Free ZATCA Compliance Audit (Worth 5,000 SAR)</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
+                    <span className="text-white">Custom Implementation Quote</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
+                    <span className="text-white">Live Odoo Demo Session</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
+                    <span className="text-white">30% Discount on First Year</span>
+                  </div>
+                </div>
+              </div>
               <Button 
                 size="lg" 
-                className="bg-secondary hover:bg-secondary/90 text-white px-8 py-4 text-lg mb-6"
+                className="bg-secondary hover:bg-secondary/90 text-white px-8 py-4 text-lg mb-6 shadow-lg transform hover:scale-105 transition-all duration-200"
                 onClick={scrollToForm}
                 data-testid="button-cta-hero"
               >
-                Get Free Consultation <ArrowRight className="ml-2 w-5 h-5" />
+                🔓 Claim Your Free Package Now <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
               <p className="text-sm text-primary-foreground/80" data-testid="text-trust-line">
-                100% client retention • Local Saudi presence (Dammam office)
+                ⭐ 100% client retention • 🏢 Local Saudi presence (Dammam office) • ⏰ Response within 2 hours
               </p>
             </div>
           </div>
@@ -442,11 +467,35 @@ export default function GoogleAdsLanding() {
         <section id="lead-form" className="py-16 bg-secondary text-white">
           <div className="container mx-auto px-4">
             <div className="max-w-2xl mx-auto">
+              <div className="bg-white/10 rounded-lg p-6 mb-8 text-center">
+                <div className="flex items-center justify-center gap-3 mb-4">
+                  <Clock className="w-6 h-6 text-white" />
+                  <span className="text-lg font-bold text-white">⚡ URGENT: Only 6 spots left this month!</span>
+                </div>
+                <p className="text-white/90">Don't miss out on your FREE business package worth over 8,000 SAR</p>
+              </div>
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-8" data-testid="heading-contact-form">
-                Get Your Free Consultation
+                🔓 Claim Your FREE Business Package
               </h2>
+              <div className="grid md:grid-cols-3 gap-4 mb-8 text-center">
+                <div className="bg-white/10 rounded-lg p-4">
+                  <Shield className="w-8 h-8 text-white mx-auto mb-2" />
+                  <p className="text-white font-semibold">Free ZATCA Audit</p>
+                  <p className="text-white/80 text-sm">Worth 5,000 SAR</p>
+                </div>
+                <div className="bg-white/10 rounded-lg p-4">
+                  <Target className="w-8 h-8 text-white mx-auto mb-2" />
+                  <p className="text-white font-semibold">Custom Quote</p>
+                  <p className="text-white/80 text-sm">Tailored pricing</p>
+                </div>
+                <div className="bg-white/10 rounded-lg p-4">
+                  <Zap className="w-8 h-8 text-white mx-auto mb-2" />
+                  <p className="text-white font-semibold">30% Discount</p>
+                  <p className="text-white/80 text-sm">First year savings</p>
+                </div>
+              </div>
               <p className="text-center text-secondary-foreground/80 mb-8">
-                Fill out the form below and our Odoo experts will contact you to discuss your specific needs.
+                📞 Get contacted by our ZATCA expert within 2 hours (business days)
               </p>
               
               <Form {...form}>
@@ -557,17 +606,40 @@ export default function GoogleAdsLanding() {
                   <input type="hidden" {...form.register("utmContent")} />
                   <input type="hidden" {...form.register("gclid")} />
 
+                  <div className="bg-white/10 rounded-lg p-4 mb-6 text-center border border-white/20">
+                    <p className="text-white font-bold mb-2">🚨 URGENT: Only 8 consultation slots remaining</p>
+                    <p className="text-white/90 text-sm">Join 100+ satisfied clients who chose Accurates</p>
+                  </div>
                   <Button 
                     type="submit" 
                     size="lg" 
                     disabled={isSubmitting}
-                    className="w-full bg-primary hover:bg-primary/90 text-white py-4 text-lg"
+                    className="w-full bg-primary hover:bg-primary/90 text-white py-4 text-lg font-bold shadow-lg transform hover:scale-105 transition-all duration-200"
                     data-testid="button-submit"
                   >
-                    {isSubmitting ? "Sending..." : "Get Free Consultation"}
+                    {isSubmitting ? "🚀 Securing Your Package..." : "🔓 Claim My FREE Package Now (Worth 8,000 SAR)"}
                   </Button>
+                  <div className="mt-4 text-center">
+                    <p className="text-white/80 text-sm mb-2">✅ No spam, no sales pressure • ✅ Response within 2 hours</p>
+                    <div className="flex items-center justify-center gap-4 text-white/70 text-xs">
+                      <span>🛡️ Privacy Protected</span>
+                      <span>📞 +966 13 811 4102</span>
+                      <span>🏢 Dammam Office</span>
+                    </div>
+                  </div>
 
                   
+                  <div className="mt-6 text-center">
+                    <div className="flex items-center justify-center gap-4 mb-3 flex-wrap">
+                      <div className="flex items-center gap-1">
+                        <span className="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                        <span className="text-white/90 text-sm ml-2">4.9/5 Client Rating</span>
+                      </div>
+                      <span className="text-white/60">|</span>
+                      <span className="text-white/90 text-sm">🏆 100% Client Retention</span>
+                    </div>
+                    <p className="text-white/70 text-sm">🔒 Your information is 100% secure and never shared with third parties.</p>
+                  </div>
                 </form>
               </Form>
             </div>
