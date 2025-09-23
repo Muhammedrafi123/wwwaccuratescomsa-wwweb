@@ -255,7 +255,7 @@ export default function GoogleAdsLanding() {
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <CheckCircle className="w-5 h-5 text-secondary flex-shrink-0" />
                     <span className="text-white">
-                      {language === 'ar' ? 'تدقيق مجاني لامتثال زاتكا' : 'Free ZATCA Compliance Audit'}
+                      {language === 'ar' ? 'وفر حتى 5000 ريال على التطبيق' : 'Up to 5,000 SAR savings on implementation'}
                     </span>
                   </div>
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
@@ -528,9 +528,9 @@ export default function GoogleAdsLanding() {
               </h2>
               <div className="grid md:grid-cols-3 gap-4 mb-8 text-center">
                 <div className="bg-white/10 rounded-lg p-4">
-                  <Shield className="w-8 h-8 text-white mx-auto mb-2" />
-                  <p className="text-white font-semibold">Free ZATCA Audit</p>
-                  <p className="text-white/80 text-sm">Compliance Assessment</p>
+                  <Zap className="w-8 h-8 text-white mx-auto mb-2" />
+                  <p className="text-white font-semibold">Up to 5,000 SAR</p>
+                  <p className="text-white/80 text-sm">Implementation savings</p>
                 </div>
                 <div className="bg-white/10 rounded-lg p-4">
                   <Target className="w-8 h-8 text-white mx-auto mb-2" />
