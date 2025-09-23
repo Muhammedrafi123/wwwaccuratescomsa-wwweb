@@ -115,16 +115,30 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
   // Removed complex mobile/desktop detection - using simple 10-second timer
 
   const showPopupIfAllowed = () => {
-    // Force show popup for testing - bypass localStorage checks
+    // Don't show popup if user has already interacted with it or it's been shown
+    if (hasShown || localStorage.getItem('odoo-activity-popup-interacted') || localStorage.getItem('odoo-activity-popup-seen')) {
+      return;
+    }
+
     setIsOpen(true);
     setHasShown(true);
   };
 
   useEffect(() => {
-    // Force show popup after 3 seconds for testing - bypass all checks
+    // Skip if user has already interacted with popup
+    if (localStorage.getItem('odoo-activity-popup-interacted') || localStorage.getItem('odoo-activity-popup-seen')) {
+      return;
+    }
+
+    // Don't show popup on the /odoo-saudi-arabia page
+    if (window.location.pathname === '/odoo-saudi-arabia') {
+      return;
+    }
+
+    // Show popup after 10 seconds
     const timer = setTimeout(() => {
       showPopupIfAllowed();
-    }, 3000); // 3 seconds for faster testing
+    }, 10000); // 10 seconds
 
     return () => {
       clearTimeout(timer);
