@@ -299,22 +299,36 @@ export default function GoogleAdsLanding() {
         {/* 2. Why Accurates Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
+            <div className="max-w-6xl mx-auto">
               <h2 className={`text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`} data-testid="heading-why-accurates">
                 {language === 'ar' ? 'لماذا تختار أنظمة الإدارة الدقيقة' : 'Why Choose Accurates'}
               </h2>
-              <div className="grid md:grid-cols-2 gap-6">
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-trusted-partner">
                   <div className="flex items-center gap-3 mb-4">
                     <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
                       <Award className="w-6 h-6 text-primary" />
                     </div>
                     <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar' ? 'شراكة موثوقة' : 'Trusted Partnership'}
+                      {language === 'ar' ? 'شراكة موثوقة' : 'Official Odoo Partner'}
                     </h3>
                   </div>
                   <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                    {language === 'ar' ? 'شريك أودو رسمي مع احتفاظ 100% بالعملاء. خبرة معتمدة وسجل موثق مع علاقات طويلة الأمد مبنية على نتائج حقيقية.' : 'Official Odoo Partner with 100% client retention. Certified expertise and proven track record with long-term relationships built on real results.'}
+                    {language === 'ar' ? 'شريك أودو رسمي معتمد مع خبرة موثقة وسجل حافل في تطبيق الحلول الرقمية للشركات.' : 'Certified Official Odoo Partner with proven expertise and track record in delivering digital solutions for businesses.'}
+                  </p>
+                </div>
+
+                <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="card-client-retention">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <Users className="w-6 h-6 text-secondary" />
+                    </div>
+                    <h3 className={`text-xl font-black text-black ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? '🏆 احتفاظ 100% بالعملاء' : '🏆 100% Client Retention'}
+                    </h3>
+                  </div>
+                  <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'جميع عملائنا راضون ومستمرون معنا. نحن نبني علاقات طويلة الأمد من خلال النتائج الحقيقية والدعم المتميز.' : 'All our clients are satisfied and continue working with us. We build long-term relationships through real results and exceptional support.'}
                   </p>
                 </div>
 
