@@ -12,13 +12,13 @@ import { useToast } from '@/hooks/use-toast';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { apiRequest } from '@/lib/queryClient';
 import { X, CheckCircle } from 'lucide-react';
+import { insertContactSubmissionSchema } from '@shared/schema';
 
-const quoteRequestSchema = z.object({
+// Use the same schema as contact form, but extend with additional validation for required fields
+const quoteRequestSchema = insertContactSubmissionSchema.extend({
   name: z.string().min(2, 'Name must be at least 2 characters'),
   email: z.string().email('Please enter a valid email address'),
-  phone: z.string().min(10, 'Please enter a valid phone number'),
-  company: z.string().optional(),
-  message: z.string().optional(),
+  whatsapp: z.string().min(10, 'Please enter a valid WhatsApp number'),
 });
 
 type QuoteRequestData = z.infer<typeof quoteRequestSchema>;
@@ -181,7 +181,7 @@ export default function QuoteRequestModal({
           {/* Phone Field */}
           <div className="space-y-2">
             <Label htmlFor="phone">
-              {language === 'ar' ? 'رقم الهاتف' : 'Phone Number'} *
+              {language === 'ar' ? 'رقم الهاتف (اختياري)' : 'Phone Number (Optional)'}
             </Label>
             <Input
               id="phone"
@@ -192,6 +192,24 @@ export default function QuoteRequestModal({
             />
             {errors.phone && (
               <p className="text-sm text-red-500">{errors.phone.message}</p>
+            )}
+          </div>
+
+          {/* WhatsApp Field */}
+          <div className="space-y-2">
+            <Label htmlFor="whatsapp">
+              {language === 'ar' ? 'رقم الواتساب' : 'WhatsApp Number'} *
+            </Label>
+            <Input
+              id="whatsapp"
+              type="tel"
+              {...register('whatsapp')}
+              placeholder={language === 'ar' ? '+966 50 123 4567' : '+966 50 123 4567'}
+              className={errors.whatsapp ? 'border-red-500' : ''}
+              data-testid="input-whatsapp"
+            />
+            {errors.whatsapp && (
+              <p className="text-sm text-red-500">{errors.whatsapp.message}</p>
             )}
           </div>
 
