@@ -47,8 +47,22 @@ import generalTradingThumbnailPath from "@assets/8_1757879520964.png";
 import contractingThumbnailPath from "@assets/9_1757879782316.png";
 import odooIntegrationsThumbnailPath from "@assets/14 Real-World Odoo Integrations That Make Business Smoother Thumbnail_1758490519342.png";
 import odoo19ThumbnailPath from "@assets/Odoo 19 is Here What Businesses in Saudi Arabia Should Know Thumbnail_1758628494863.png";
+import plmOverviewThumbnailPath from "@assets/Odoo PLM (Product Lifecycle Management) - PLM Overview_1759080147539.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-plm-complete-guide",
+    title: "Complete Guide to Odoo PLM (Product Lifecycle Management): Streamlining Development & Manufacturing",
+    titleAr: "دليل شامل لنظام أودو PLM (إدارة دورة حياة المنتج): تبسيط التطوير والتصنيع",
+    excerpt: "Discover how to use Odoo PLM for product lifecycle management, engineering change orders (ECO), bills of materials (BOM), and work centers. Comprehensive guide with real screenshots.",
+    excerptAr: "اكتشف كيفية استخدام نظام أودو PLM لإدارة دورة حياة المنتج، أوامر التغيير الهندسية (ECO)، قوائم المواد (BOM)، ومراكز العمل. دليل شامل مع لقطات شاشة حقيقية.",
+    date: "2025-09-28",
+    readTime: "12 min read",
+    readTimeAr: "12 دقيقة قراءة",
+    category: "Product Lifecycle Management",
+    categoryAr: "إدارة دورة حياة المنتج",
+    thumbnail: <img src={plmOverviewThumbnailPath} alt="Complete Guide to Odoo PLM" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-19-saudi-arabia",
     title: "Odoo 19 is Here: What Businesses in Saudi Arabia Should Know",
@@ -277,6 +291,7 @@ const BLOG_POSTS: BlogPost[] = [
 // Blog categories for filtering
 const CATEGORIES = [
   { en: "All", ar: "الكل" },
+  { en: "Product Lifecycle Management", ar: "إدارة دورة حياة المنتج" },
   { en: "Odoo Integrations", ar: "تكاملات أودو" },
   { en: "Odoo Implementation", ar: "تطبيق أودو" },
   { en: "ERP Comparison", ar: "مقارنة تخطيط موارد المؤسسات" },
