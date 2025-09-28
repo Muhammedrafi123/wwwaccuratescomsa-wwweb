@@ -33,7 +33,8 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 
-// Import the CRM screenshots
+// Import the CRM banner and screenshots
+import crmBannerPath from "@assets/15_1759085055940.png";
 import leadsAnalysisPath from "@assets/Odoo CRM – Leads Analysis Chart by Month and Sales Team_1759080800595.png";
 import pipelineAnalysisPath from "@assets/Odoo CRM – Pipeline Analysis Chart_1759080800596.png";
 import salesForecastPath from "@assets/Odoo CRM – Sales Forecast by Expected Closing Month_1759080800597.png";
@@ -112,59 +113,78 @@ export default function OdooCrmBlogPost() {
         }
         ogType="article"
       />
+      
+      {/* Banner */}
+      <section className="relative">
+        <div className="w-full h-auto">
+          <img 
+            src={crmBannerPath} 
+            alt={language === 'ar' ? 'دليل شامل لنظام أودو CRM (إدارة علاقات العملاء)' : 'Complete Guide to Odoo CRM (Customer Relationship Management)'} 
+            className="w-full h-auto object-contain"
+          />
+        </div>
+        <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
+          <div className="max-w-6xl mx-auto">
+            <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
+              <Button variant="secondary" className="mb-4 rounded-full" size="sm">
+                {language === 'ar' ? (
+                  <>العودة إلى المدونة <ArrowLeft className="h-4 w-4 ml-2 rotate-180" /></>
+                ) : (
+                  <><ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog</>
+                )}
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+      
       <main className={`pb-8 ${language === 'ar' ? 'rtl' : 'ltr'}`}>
-        {/* Hero Section */}
-        <section className="relative bg-gradient-to-br from-green-600 to-teal-700 text-white py-20">
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="max-w-6xl mx-auto">
-              <Link href={`${language === 'ar' ? '/ar' : ''}/blog`}>
-                <Button variant="secondary" className={`mb-6 rounded-full ${language === 'ar' ? 'flex-row-reverse' : ''}`} size="sm" data-testid="button-back-to-blog">
-                  <ArrowLeft className={`h-4 w-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} /> 
-                  {language === 'ar' ? 'العودة إلى المدونة' : 'Back to Blog'}
-                </Button>
-              </Link>
-              
-              <div className={`flex flex-wrap items-center gap-3 mb-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                <span className="inline-block bg-white/20 text-white text-sm px-3 py-1 rounded-full font-black" data-testid="text-category">
+        
+        {/* Blog Header */}
+        <section className="py-8 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
                   {language === 'ar' ? 'إدارة علاقات العملاء' : 'Customer Relationship Management'}
                 </span>
-                <div className={`flex items-center text-white/80 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
-                  <span data-testid="text-date">{language === 'ar' ? '28 سبتمبر 2025' : 'September 28, 2025'}</span>
+                  <span>{language === 'ar' ? '28 سبتمبر 2025' : 'September 28, 2025'}</span>
                 </div>
-                <div className={`flex items-center text-white/80 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
-                  <span data-testid="text-read-time">{language === 'ar' ? '14 دقيقة قراءة' : '14 min read'}</span>
+                  <span>{language === 'ar' ? '15 دقيقة قراءة' : '15 min read'}</span>
                 </div>
                 <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
                     <PopoverTrigger asChild>
-                      <Button variant="outline" className={`rounded-full bg-white/10 border-white/20 text-white hover:bg-white/20 ${language === 'ar' ? 'flex-row-reverse' : ''}`} size="sm" data-testid="button-share">
+                      <Button variant="outline" className="rounded-full" size="sm">
                         <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
-                        {language === 'ar' ? 'مشاركة' : 'Share'}
+                        {language === 'ar' ? 'شارك' : 'Share'}
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-2" side="bottom" align="end">
                       <div className="grid gap-2">
                         <div className="flex items-center justify-between p-2">
                           <h4 className="font-semibold text-sm">
-                            {language === 'ar' ? 'مشاركة هذا المقال' : 'Share this article'}
+                            {language === 'ar' ? 'شارك هذا المقال' : 'Share this article'}
                           </h4>
-                          <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)} data-testid="button-close-share">
+                          <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
                             <X className="h-4 w-4" />
                           </Button>
                         </div>
                         <div className="flex gap-2 p-2">
-                          <Button onClick={shareViaTwitter} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#1DA1F2] hover:bg-[#1DA1F2]/90 text-white" data-testid="button-share-twitter">
+                          <Button onClick={shareViaTwitter} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#1DA1F2] hover:bg-[#1DA1F2]/90 text-white">
                             <Twitter className="h-4 w-4" />
                           </Button>
-                          <Button onClick={shareViaLinkedIn} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#0A66C2] hover:bg-[#0A66C2]/90 text-white" data-testid="button-share-linkedin">
-                            <Linkedin className="h-4 w-4" />
+                          <Button onClick={shareViaLinkedIn} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#0A66C2] hover:bg-[#0A66C2]/90 text-white">
+                            <Linkedin className="w-4 h-4" />
                           </Button>
-                          <Button onClick={shareViaEmail} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-gray-700 hover:bg-gray-700/90 text-white" data-testid="button-share-email">
+                          <Button onClick={shareViaEmail} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-gray-700 hover:bg-gray-700/90 text-white">
                             <Mail className="h-4 w-4" />
                           </Button>
-                          <Button onClick={shareViaWhatsApp} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#25D366] hover:bg-[#25D366]/90 text-white" data-testid="button-share-whatsapp">
+                          <Button onClick={shareViaWhatsApp} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#25D366] hover:bg-[#25D366]/90 text-white">
                             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                               <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                             </svg>
@@ -176,9 +196,8 @@ export default function OdooCrmBlogPost() {
                             type="text"
                             value={currentUrl}
                             readOnly
-                            data-testid="input-share-url"
                           />
-                          <Button onClick={handleCopyLink} variant="ghost" size="icon" className="h-6 w-6" data-testid="button-copy-link">
+                          <Button onClick={handleCopyLink} variant="ghost" size="icon" className="h-6 w-6">
                             {copied ? <span className="text-xs text-green-600">Copied!</span> : <Copy className="h-3 w-3" />}
                           </Button>
                         </div>
@@ -188,48 +207,43 @@ export default function OdooCrmBlogPost() {
                 </div>
               </div>
               
-              <h1 className="text-4xl lg:text-6xl font-black mb-6" data-testid="text-title">
+              <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar' 
                   ? 'دليل شامل لنظام أودو CRM (إدارة علاقات العملاء): تعزيز المبيعات ونمو الأعمال'
                   : 'Complete Guide to Odoo CRM (Customer Relationship Management): Boosting Sales & Business Growth'
                 }
               </h1>
               
-              <p className="text-xl mb-6 max-w-4xl" data-testid="text-description">
+              <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? 'اكتشف كيفية استخدام نظام أودو CRM لإدارة العملاء المحتملين، تحليل المبيعات، توقع الإيرادات، وإدارة فرق المبيعات. دليل شامل مع لقطات شاشة حقيقية وتوضيحات عملية لتعزيز نمو أعمالك.'
                   : 'Discover how to use Odoo CRM for lead management, sales analytics, revenue forecasting, and sales team management. Comprehensive guide with real screenshots and practical insights to boost your business growth.'
                 }
               </p>
-            </div>
-          </div>
-        </section>
-        
-        {/* Blog Header */}
-        <section className="py-8 bg-white">
-          <div className="container mx-auto px-4">
-            <div className={`max-w-5xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
+              
               {/* Author Info */}
-              <div className={`flex items-center gap-4 mb-8 p-6 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center" data-testid="img-author">
+              <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
-                <div className={`${language === 'ar' ? 'text-right' : ''}`}>
-                  <h3 className="font-black text-lg" data-testid="text-author-name">{language === 'ar' ? 'محمد روشان' : 'Mohammed Roshan'}</h3>
-                  <p className="text-gray-600 text-sm mb-1" data-testid="text-author-title">
+                <div className={language === 'ar' ? 'text-right' : ''}>
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? 'أبين سي آي' : 'Abin C I'}
+                  </h3>
+                  <p className="text-gray-600 text-sm mb-1">
                     {language === 'ar' 
-                      ? 'استشاري أودو الوظيفي | شركة أكيوريت لأنظمة الإدارة'
-                      : 'Odoo Functional Consultant | Accurate Management Systems'
+                      ? 'خبير أودو التقني والوظيفي'
+                      : 'Odoo Techno-Functional Expert'
                     }
                   </p>
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                    <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary" data-testid="link-author-linkedin">
+                    <a href="https://www.linkedin.com/in/abinc/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <Linkedin className="w-4 h-4" />
                     </a>
-                    <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary" data-testid="link-author-email">
+                    <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
                       <Mail className="w-4 h-4" />
                     </a>
-                    <a href="https://wa.me/966536326303" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary" data-testid="link-author-whatsapp">
+                    <a href="https://wa.me/966536326303" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                       <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
                         <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                       </svg>
