@@ -32,7 +32,7 @@ import {
 } from "@/components/ui/popover";
 
 // Import the PLM banner and screenshots
-import plmBannerPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia_1759083740184.png";
+import plmBannerPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia_1759084082677.png";
 import plmOverviewPath from "@assets/Odoo PLM (Product Lifecycle Management) - PLM Overview_1759080147539.png";
 import ecoTypesPath from "@assets/Odoo PLM (Product Lifecycle Management) - ECO (Engineering Change Order) Types_1759080147538.png";
 import ecoStagesPath from "@assets/Odoo PLM (Product Lifecycle Management) - ECO (Engineering Change Order) Stages_1759080147542.png";
@@ -110,7 +110,15 @@ export default function OdooPlmBlogPost() {
       />
       <main className={`pb-8 ${language === 'ar' ? 'rtl' : 'ltr'}`}>
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-br from-blue-600 to-blue-800 text-white py-20">
+        <section 
+          className="relative text-white py-20"
+          style={{
+            backgroundImage: `linear-gradient(rgba(37, 99, 235, 0.8), rgba(29, 78, 216, 0.8)), url(${plmBannerPath})`,
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            backgroundRepeat: 'no-repeat'
+          }}
+        >
           <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-6xl mx-auto">
               <Link href={`${language === 'ar' ? '/ar' : ''}/blog`}>
@@ -197,25 +205,6 @@ export default function OdooPlmBlogPost() {
                   : 'Discover how to use Odoo PLM for product lifecycle management, engineering change orders (ECO), bills of materials (BOM), and work centers. Comprehensive guide with real screenshots and practical explanations.'
                 }
               </p>
-            </div>
-          </div>
-        </section>
-        
-        {/* Banner Section */}
-        <section className="py-8 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="max-w-5xl mx-auto">
-              <figure className="mb-8">
-                <img 
-                  src={plmBannerPath} 
-                  alt={language === 'ar' 
-                    ? 'دليل شامل لنظام أودو PLM (إدارة دورة حياة المنتج)'
-                    : 'Complete Guide to Odoo PLM (Product Lifecycle Management)'
-                  }
-                  className="w-full h-auto rounded-lg shadow-lg"
-                  data-testid="img-plm-banner"
-                />
-              </figure>
             </div>
           </div>
         </section>
