@@ -110,15 +110,7 @@ export default function OdooPlmBlogPost() {
       />
       <main className={`pb-8 ${language === 'ar' ? 'rtl' : 'ltr'}`}>
         {/* Hero Section */}
-        <section 
-          className="relative text-white py-20"
-          style={{
-            backgroundImage: `linear-gradient(rgba(37, 99, 235, 0.8), rgba(29, 78, 216, 0.8)), url(${plmBannerPath})`,
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-            backgroundRepeat: 'no-repeat'
-          }}
-        >
+        <section className="relative bg-gradient-to-br from-blue-600 to-indigo-700 text-white py-20">
           <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-6xl mx-auto">
               <Link href={`${language === 'ar' ? '/ar' : ''}/blog`}>
@@ -206,6 +198,21 @@ export default function OdooPlmBlogPost() {
                 }
               </p>
             </div>
+          </div>
+        </section>
+        
+        {/* Banner Section */}
+        <section className="bg-white py-6">
+          <div className="container mx-auto px-4">
+            <img 
+              src={plmBannerPath} 
+              alt={language === 'ar' 
+                ? 'لافتة مقال أودو PLM'
+                : 'Odoo PLM article banner'
+              }
+              className="w-full h-auto rounded-xl shadow-lg border object-contain max-h-[480px]" 
+              loading="lazy" 
+            />
           </div>
         </section>
         
