@@ -221,12 +221,12 @@ export default function OdooPlmBlogPost() {
                 </div>
                 <div className={language === 'ar' ? 'text-right' : ''}>
                   <h3 className="font-black text-lg">
-                    {language === 'ar' ? 'محمد روشان' : 'Mohammed Roshan'}
+                    {language === 'ar' ? 'أبين سي آي' : 'Abin C I'}
                   </h3>
                   <p className="text-gray-600 text-sm mb-1">
                     {language === 'ar' 
-                      ? 'استشاري أودو الوظيفي | شركة أكيوريت لأنظمة الإدارة'
-                      : 'Odoo Functional Consultant | Accurate Management Systems'
+                      ? 'خبير أودو التقني والوظيفي'
+                      : 'Odoo Techno-Functional Expert'
                     }
                   </p>
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
