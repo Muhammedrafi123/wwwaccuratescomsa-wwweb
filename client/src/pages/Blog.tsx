@@ -48,8 +48,22 @@ import contractingThumbnailPath from "@assets/9_1757879782316.png";
 import odooIntegrationsThumbnailPath from "@assets/14 Real-World Odoo Integrations That Make Business Smoother Thumbnail_1758490519342.png";
 import odoo19ThumbnailPath from "@assets/Odoo 19 is Here What Businesses in Saudi Arabia Should Know Thumbnail_1758628494863.png";
 import plmOverviewThumbnailPath from "@assets/Odoo PLM (Product Lifecycle Management) - PLM Overview_1759080147539.png";
+import crmLeadsAnalysisThumbnailPath from "@assets/Odoo CRM – Leads Analysis Chart by Month and Sales Team_1759080800595.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-crm-complete-guide",
+    title: "Complete Guide to Odoo CRM (Customer Relationship Management): Boosting Sales & Business Growth",
+    titleAr: "دليل شامل لنظام أودو CRM (إدارة علاقات العملاء): تعزيز المبيعات ونمو الأعمال",
+    excerpt: "Discover how to use Odoo CRM for lead management, sales analytics, revenue forecasting, and sales team management. Comprehensive guide with real screenshots and practical insights.",
+    excerptAr: "اكتشف كيفية استخدام نظام أودو CRM لإدارة العملاء المحتملين، تحليل المبيعات، توقع الإيرادات، وإدارة فرق المبيعات. دليل شامل مع لقطات شاشة حقيقية.",
+    date: "2025-09-28",
+    readTime: "14 min read",
+    readTimeAr: "14 دقيقة قراءة",
+    category: "Customer Relationship Management",
+    categoryAr: "إدارة علاقات العملاء",
+    thumbnail: <img src={crmLeadsAnalysisThumbnailPath} alt="Complete Guide to Odoo CRM" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-plm-complete-guide",
     title: "Complete Guide to Odoo PLM (Product Lifecycle Management): Streamlining Development & Manufacturing",
@@ -291,6 +305,7 @@ const BLOG_POSTS: BlogPost[] = [
 // Blog categories for filtering
 const CATEGORIES = [
   { en: "All", ar: "الكل" },
+  { en: "Customer Relationship Management", ar: "إدارة علاقات العملاء" },
   { en: "Product Lifecycle Management", ar: "إدارة دورة حياة المنتج" },
   { en: "Odoo Integrations", ar: "تكاملات أودو" },
   { en: "Odoo Implementation", ar: "تطبيق أودو" },

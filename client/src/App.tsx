@@ -46,6 +46,7 @@ const OdooContractingBlogPost = lazy(() => import("@/pages/OdooContractingBlogPo
 const OdooIntegrationsBlogPost = lazy(() => import("@/pages/OdooIntegrationsBlogPost"));
 const Odoo19BlogPost = lazy(() => import("@/pages/Odoo19BlogPost"));
 const OdooPlmBlogPost = lazy(() => import("@/pages/OdooPlmBlogPost"));
+const OdooCrmBlogPost = lazy(() => import("@/pages/OdooCrmBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -220,6 +221,7 @@ function Router() {
           <Route path="/blog/odoo-general-trading-complete-guide" component={OdooGeneralTradingBlogPost} />
           <Route path="/blog/odoo-contracting-complete-guide" component={OdooContractingBlogPost} />
           <Route path="/blog/odoo-19-saudi-arabia" component={Odoo19BlogPost} />
+          <Route path="/blog/odoo-crm-complete-guide" component={OdooCrmBlogPost} />
           <Route path="/blog/odoo-plm-complete-guide" component={OdooPlmBlogPost} />
           <Route path="/blog/odoo-integrations-accurates" component={OdooIntegrationsBlogPost} />
           <Route path="/blog/14-real-world-odoo-integrations" component={OdooIntegrationsBlogPost} />
@@ -314,6 +316,7 @@ function Router() {
           <Route path="/ar/blog/odoo-general-trading-complete-guide" component={OdooGeneralTradingBlogPost} />
           <Route path="/ar/blog/odoo-contracting-complete-guide" component={OdooContractingBlogPost} />
           <Route path="/ar/blog/odoo-integrations-accurates" component={OdooIntegrationsBlogPost} />
+          <Route path="/ar/blog/odoo-crm-complete-guide" component={OdooCrmBlogPost} />
           <Route path="/ar/blog/odoo-plm-complete-guide" component={OdooPlmBlogPost} />
           <Route path="/ar/blog/14-real-world-odoo-integrations" component={OdooIntegrationsBlogPost} />
           <Route path="/ar/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
