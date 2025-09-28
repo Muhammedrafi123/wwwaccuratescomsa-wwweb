@@ -47,6 +47,7 @@ const OdooIntegrationsBlogPost = lazy(() => import("@/pages/OdooIntegrationsBlog
 const Odoo19BlogPost = lazy(() => import("@/pages/Odoo19BlogPost"));
 const OdooPlmBlogPost = lazy(() => import("@/pages/OdooPlmBlogPost"));
 const OdooCrmBlogPost = lazy(() => import("@/pages/OdooCrmBlogPost"));
+const OdooFleetBlogPost = lazy(() => import("@/pages/OdooFleetBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -221,6 +222,7 @@ function Router() {
           <Route path="/blog/odoo-general-trading-complete-guide" component={OdooGeneralTradingBlogPost} />
           <Route path="/blog/odoo-contracting-complete-guide" component={OdooContractingBlogPost} />
           <Route path="/blog/odoo-19-saudi-arabia" component={Odoo19BlogPost} />
+          <Route path="/blog/odoo-fleet-complete-guide" component={OdooFleetBlogPost} />
           <Route path="/blog/odoo-crm-complete-guide" component={OdooCrmBlogPost} />
           <Route path="/blog/odoo-plm-complete-guide" component={OdooPlmBlogPost} />
           <Route path="/blog/odoo-integrations-accurates" component={OdooIntegrationsBlogPost} />
@@ -316,6 +318,7 @@ function Router() {
           <Route path="/ar/blog/odoo-general-trading-complete-guide" component={OdooGeneralTradingBlogPost} />
           <Route path="/ar/blog/odoo-contracting-complete-guide" component={OdooContractingBlogPost} />
           <Route path="/ar/blog/odoo-integrations-accurates" component={OdooIntegrationsBlogPost} />
+          <Route path="/ar/blog/odoo-fleet-complete-guide" component={OdooFleetBlogPost} />
           <Route path="/ar/blog/odoo-crm-complete-guide" component={OdooCrmBlogPost} />
           <Route path="/ar/blog/odoo-plm-complete-guide" component={OdooPlmBlogPost} />
           <Route path="/ar/blog/14-real-world-odoo-integrations" component={OdooIntegrationsBlogPost} />

@@ -49,8 +49,22 @@ import odooIntegrationsThumbnailPath from "@assets/14 Real-World Odoo Integratio
 import odoo19ThumbnailPath from "@assets/Odoo 19 is Here What Businesses in Saudi Arabia Should Know Thumbnail_1758628494863.png";
 import plmOverviewThumbnailPath from "@assets/Odoo PLM (Product Lifecycle Management) - PLM Overview_1759080147539.png";
 import crmLeadsAnalysisThumbnailPath from "@assets/Odoo CRM – Leads Analysis Chart by Month and Sales Team_1759080800595.png";
+import fleetVehiclesOverviewThumbnailPath from "@assets/Odoo Fleet Management - Vehicles Overview_1759081378727.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-fleet-complete-guide",
+    title: "Complete Guide to Odoo Fleet Management: Optimizing Transportation Operations & Vehicle Management",
+    titleAr: "دليل شامل لنظام أودو إدارة الأسطول: تحسين عمليات النقل وإدارة المركبات",
+    excerpt: "Discover how to use Odoo Fleet Management for vehicle tracking, contract management, fleet maintenance, and cost analysis. Comprehensive guide with real screenshots and practical insights.",
+    excerptAr: "اكتشف كيفية استخدام نظام أودو إدارة الأسطول لتتبع المركبات، إدارة العقود، صيانة الأسطول، وتحليل التكاليف. دليل شامل مع لقطات شاشة حقيقية.",
+    date: "2025-09-28",
+    readTime: "15 min read",
+    readTimeAr: "15 دقيقة قراءة",
+    category: "Fleet Management",
+    categoryAr: "إدارة الأسطول",
+    thumbnail: <img src={fleetVehiclesOverviewThumbnailPath} alt="Complete Guide to Odoo Fleet Management" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-crm-complete-guide",
     title: "Complete Guide to Odoo CRM (Customer Relationship Management): Boosting Sales & Business Growth",
@@ -305,6 +319,7 @@ const BLOG_POSTS: BlogPost[] = [
 // Blog categories for filtering
 const CATEGORIES = [
   { en: "All", ar: "الكل" },
+  { en: "Fleet Management", ar: "إدارة الأسطول" },
   { en: "Customer Relationship Management", ar: "إدارة علاقات العملاء" },
   { en: "Product Lifecycle Management", ar: "إدارة دورة حياة المنتج" },
   { en: "Odoo Integrations", ar: "تكاملات أودو" },
