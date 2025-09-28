@@ -317,7 +317,7 @@ export default function Industries() {
                       Real screenshots & practical use cases for production planning, work centers, and OEE analysis.
                     </p>
                     <Button variant="outline" size="sm" className="w-full" asChild>
-                      <Link href="/blog/odoo-manufacturing-guide" data-testid="link-manufacturing-guide">
+                      <Link href="/blog/odoo-manufacturing-complete-guide" data-testid="link-manufacturing-guide">
                         <ArrowRight className="h-4 w-4 ml-1" />
                         Read Guide
                       </Link>
@@ -339,7 +339,7 @@ export default function Industries() {
                       Real screenshots & practical use cases for attendance, recruitment, and employee management.
                     </p>
                     <Button variant="outline" size="sm" className="w-full" asChild>
-                      <Link href="/blog/odoo-hrms-guide" data-testid="link-hrms-guide">
+                      <Link href="/blog/odoo-hrms-complete-guide" data-testid="link-hrms-guide">
                         <ArrowRight className="h-4 w-4 ml-1" />
                         Read Guide
                       </Link>
@@ -361,7 +361,7 @@ export default function Industries() {
                       Real screenshots & practical use cases for equipment tracking and rental operations.
                     </p>
                     <Button variant="outline" size="sm" className="w-full" asChild>
-                      <Link href="/blog/odoo-rental-management-guide" data-testid="link-rental-guide">
+                      <Link href="/blog/odoo-rental-management-complete-guide" data-testid="link-rental-guide">
                         <ArrowRight className="h-4 w-4 ml-1" />
                         Read Guide
                       </Link>
@@ -383,7 +383,7 @@ export default function Industries() {
                       Real screenshots & practical use cases for CRM pipelines and sales management.
                     </p>
                     <Button variant="outline" size="sm" className="w-full" asChild>
-                      <Link href="/blog/odoo-general-trading-guide" data-testid="link-trading-guide">
+                      <Link href="/blog/odoo-general-trading-complete-guide" data-testid="link-trading-guide">
                         <ArrowRight className="h-4 w-4 ml-1" />
                         Read Guide
                       </Link>
@@ -405,7 +405,7 @@ export default function Industries() {
                       Real screenshots & practical use cases for project management and cost control.
                     </p>
                     <Button variant="outline" size="sm" className="w-full" asChild>
-                      <Link href="/blog/odoo-contracting-guide" data-testid="link-contracting-guide">
+                      <Link href="/blog/odoo-contracting-complete-guide" data-testid="link-contracting-guide">
                         <ArrowRight className="h-4 w-4 ml-1" />
                         Read Guide
                       </Link>
