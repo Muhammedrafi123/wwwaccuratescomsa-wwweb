@@ -32,7 +32,7 @@ import {
 } from "@/components/ui/popover";
 
 // Import the PLM banner and screenshots
-import plmBannerPath from "@assets/12_1759083630085.png";
+import plmBannerPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia_1759083740184.png";
 import plmOverviewPath from "@assets/Odoo PLM (Product Lifecycle Management) - PLM Overview_1759080147539.png";
 import ecoTypesPath from "@assets/Odoo PLM (Product Lifecycle Management) - ECO (Engineering Change Order) Types_1759080147538.png";
 import ecoStagesPath from "@assets/Odoo PLM (Product Lifecycle Management) - ECO (Engineering Change Order) Stages_1759080147542.png";

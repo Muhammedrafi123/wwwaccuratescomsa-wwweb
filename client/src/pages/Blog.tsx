@@ -49,7 +49,7 @@ import odooIntegrationsThumbnailPath from "@assets/14 Real-World Odoo Integratio
 import odoo19ThumbnailPath from "@assets/Odoo 19 is Here What Businesses in Saudi Arabia Should Know Thumbnail_1758628494863.png";
 import crmLeadsAnalysisThumbnailPath from "@assets/Odoo CRM – Leads Analysis Chart by Month and Sales Team_1759080800595.png";
 import fleetVehiclesOverviewThumbnailPath from "@assets/Odoo Fleet Management - Vehicles Overview_1759081378727.png";
-import plmBannerThumbnailPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia_1759083740184.png";
+import plmThumbnailPath from "@assets/12_1759083630085.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
@@ -89,7 +89,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "12 دقيقة قراءة",
     category: "Product Lifecycle Management",
     categoryAr: "إدارة دورة حياة المنتج",
-    thumbnail: <img src={plmBannerThumbnailPath} alt="Complete Guide to Odoo PLM" className="w-full h-full object-cover" />
+    thumbnail: <img src={plmThumbnailPath} alt="Complete Guide to Odoo PLM" className="w-full h-full object-cover" />
   },
   {
     id: "odoo-19-saudi-arabia",
