@@ -31,7 +31,8 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 
-// Import the PLM screenshots
+// Import the PLM banner and screenshots
+import plmBannerPath from "@assets/12_1759083630085.png";
 import plmOverviewPath from "@assets/Odoo PLM (Product Lifecycle Management) - PLM Overview_1759080147539.png";
 import ecoTypesPath from "@assets/Odoo PLM (Product Lifecycle Management) - ECO (Engineering Change Order) Types_1759080147538.png";
 import ecoStagesPath from "@assets/Odoo PLM (Product Lifecycle Management) - ECO (Engineering Change Order) Stages_1759080147542.png";
@@ -196,6 +197,25 @@ export default function OdooPlmBlogPost() {
                   : 'Discover how to use Odoo PLM for product lifecycle management, engineering change orders (ECO), bills of materials (BOM), and work centers. Comprehensive guide with real screenshots and practical explanations.'
                 }
               </p>
+            </div>
+          </div>
+        </section>
+        
+        {/* Banner Section */}
+        <section className="py-8 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <figure className="mb-8">
+                <img 
+                  src={plmBannerPath} 
+                  alt={language === 'ar' 
+                    ? 'دليل شامل لنظام أودو PLM (إدارة دورة حياة المنتج)'
+                    : 'Complete Guide to Odoo PLM (Product Lifecycle Management)'
+                  }
+                  className="w-full h-auto rounded-lg shadow-lg"
+                  data-testid="img-plm-banner"
+                />
+              </figure>
             </div>
           </div>
         </section>
