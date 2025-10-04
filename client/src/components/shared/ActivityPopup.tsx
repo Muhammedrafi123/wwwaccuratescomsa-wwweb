@@ -57,6 +57,8 @@ export default function ActivityPopup({}: ExitIntentPopupProps = {}) {
           name: data.name,
           phone: data.phone,
           email: data.email || undefined,
+          company: 'Website Lead',
+          city: 'Saudi Arabia',
           service: 'WhatsApp Quote Request - Activity Popup',
           message: 'User requested free quote through WhatsApp popup',
         }),
