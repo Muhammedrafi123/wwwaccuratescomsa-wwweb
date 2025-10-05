@@ -41,6 +41,15 @@ const testimonialData: TestimonialData[] = [
     titleAr: "المالك، فاينالي جود آي تي، الولايات المتحدة الأمريكية",
     bottomText: "Providing deep technical expertise and reliable international Odoo consulting services",
     bottomTextAr: "توفير خبرة تقنية عميقة وخدمات استشارية موثوقة لأودو على المستوى الدولي"
+  },
+  {
+    quote: "Our rental process was previously managed manually, which created a lot of inefficiencies. With the Accurate Management System, we now have a fully customized rental module that has streamlined our operations. We are successfully running around 13 companies in a multi-company setup, and the Accurates team has made our processes much smoother.",
+    quoteAr: "كانت عملية التأجير لدينا تُدار يدويًا سابقًا، مما أدى إلى الكثير من عدم الكفاءة. مع نظام أكيوريت للإدارة، أصبح لدينا الآن وحدة تأجير مخصصة بالكامل تبسط عملياتنا. نحن ننجح في إدارة حوالي 13 شركة في إعداد متعدد الشركات، وقد جعل فريق أكيوريت عملياتنا أكثر سلاسة.",
+    name: "Firozkhan",
+    title: "Advanced Lines Group",
+    titleAr: "مجموعة أدفانسد لاينز",
+    bottomText: "Transforming rental operations with customized solutions for multi-company management",
+    bottomTextAr: "تحويل عمليات التأجير بحلول مخصصة لإدارة الشركات المتعددة"
   }
 ];
 
