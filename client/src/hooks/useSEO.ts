@@ -70,6 +70,12 @@ const seoData: { [key: string]: SEOData } = {
     keywords: "Odoo training videos, ERP tutorials, Odoo documentation, learning resources",
     canonical: "https://accurates.com.sa/resources/training-videos"
   },
+  "/muneer-burhan-riyadh": {
+    title: "Muneer Burhan - ERP Expert Riyadh | Odoo & Microsoft Dynamics Consultant",
+    description: "Muneer Burhan - 27+ years of ERP expertise in Odoo, Microsoft Dynamics 365, and D365 F&O. Regional Odoo Representative for Riyadh, Saudi Arabia.",
+    keywords: "Muneer Burhan, ERP Expert Riyadh, Odoo Consultant, Microsoft Dynamics 365, D365 Consultant Saudi Arabia, Odoo Riyadh",
+    canonical: "https://accurates.com.sa/muneer-burhan-riyadh"
+  },
   "/blog": {
     title: "Odoo Blog | ERP Insights & Best Practices",
     description: "Latest insights, tips and best practices for Odoo ERP implementation and business management from our expert consultants.",

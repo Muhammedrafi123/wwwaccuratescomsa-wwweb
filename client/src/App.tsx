@@ -102,6 +102,9 @@ const Admin = lazy(() => import("@/pages/Admin"));
 // Landing pages - lazy loaded
 const GoogleAdsLanding = lazy(() => import("@/pages/GoogleAdsLanding"));
 
+// Profile pages - lazy loaded
+const MuneerBurhanProfile = lazy(() => import("@/pages/MuneerBurhanProfile"));
+
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
@@ -206,6 +209,7 @@ function Router() {
           <Route path="/odoo-implementation-in-dharan" component={OdooImplementationDharan} />
           <Route path="/odoo-implementation-in-dammam" component={OdooImplementationDammam} />
           <Route path="/contact" component={Contact} />
+          <Route path="/muneer-burhan-riyadh" component={MuneerBurhanProfile} />
           <Route path="/admin" component={Admin} />
           <Route path="/blog" component={Blog} />
           <Route path="/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
