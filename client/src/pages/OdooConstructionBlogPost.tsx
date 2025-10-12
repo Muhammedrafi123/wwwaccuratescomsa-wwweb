@@ -334,13 +334,13 @@ export default function OdooConstructionBlogPost() {
                 <p data-testid="text-introduction-content">
                   {language === 'ar'
                     ? 'صناعة البناء في المملكة العربية السعودية مزدهرة - من المشاريع الضخمة الأيقونية مثل نيوم والخط وقدية، إلى تطوير البنية التحتية والعقارات واسعة النطاق في جميع أنحاء المملكة. ومع ذلك، لا يزال العديد من المقاولين يعتمدون على جداول البيانات وسير العمل اليدوي والأنظمة المنفصلة التي تبطئ التقدم وتؤثر على الربحية.'
-                    : 'The construction industry in Saudi Arabia is booming — from iconic giga-projects like NEOM, The Line, and Qiddiya, to large-scale infrastructure and real estate developments across the Kingdom. Yet many contractors still rely on spreadsheets, manual workflows, and disconnected systems that slow down progress and affect profitability.'
+                    : 'The construction industry in Saudi Arabia is booming. From iconic giga-projects like NEOM, The Line, and Qiddiya, to large-scale infrastructure and real estate developments across the Kingdom. Yet many contractors still rely on spreadsheets, manual workflows, and disconnected systems that slow down progress and affect profitability.'
                   }
                 </p>
                 <p>
                   {language === 'ar'
                     ? 'يوفر أودو البناء منصة ERP موحدة مصممة لمساعدة شركات البناء السعودية على رقمنة العمليات وإدارة مشاريع متعددة بسلاسة والحفاظ على الرؤية الكاملة - من المواد والقوى العاملة إلى الفواتير وفواتير العملاء.'
-                    : 'Odoo Construction provides a unified ERP platform designed to help Saudi construction firms digitize operations, manage multiple projects seamlessly, and maintain complete visibility — from materials and workforce to invoicing and client billing.'
+                    : 'Odoo Construction provides a unified ERP platform designed to help Saudi construction firms digitize operations, manage multiple projects, and maintain complete visibility from materials and workforce to invoicing and client billing.'
                   }
                 </p>
 
@@ -371,7 +371,7 @@ export default function OdooConstructionBlogPost() {
                 <p data-testid="text-project-content">
                   {language === 'ar'
                     ? 'مع تطبيق إدارة المشاريع في أودو، يمكن للمقاولين الإشراف على كل مرحلة من دورة حياة البناء الخاصة بهم - من إعداد الموقع إلى اللمسات النهائية - كل ذلك في مكان واحد.'
-                    : 'With Odoo\'s Project Management app, contractors can oversee every stage of their construction lifecycle — from site preparation to finishing touches — all in one place.'
+                    : 'With Odoo\'s Project Management app, contractors can oversee every stage of their construction lifecycle, from site preparation to finishing touches, all in one place.'
                   }
                 </p>
                 <p>
@@ -387,7 +387,7 @@ export default function OdooConstructionBlogPost() {
                 <ul className={language === 'ar' ? 'text-right' : ''}>
                   <li>{language === 'ar' ? 'رؤية واضحة في مشاريع متعددة جارية.' : 'Clear visibility into multiple ongoing projects.'}</li>
                   <li>{language === 'ar' ? 'تتبع التقدم في الوقت الفعلي لمديري المشاريع والعملاء.' : 'Real-time progress tracking for project managers and clients.'}</li>
-                  <li>{language === 'ar' ? 'تعاون سلس بين فرق الموقع والمكتب الخلفي.' : 'Seamless collaboration between on-site and back-office teams.'}</li>
+                  <li>{language === 'ar' ? 'تعاون سلس بين فرق الموقع والمكتب الخلفي.' : 'Better collaboration between on-site and back-office teams.'}</li>
                   <li>{language === 'ar' ? 'الوصول عبر الهاتف المحمول للمهندسين والمشرفين الذين يعملون عن بُعد.' : 'Mobile access for engineers and supervisors working remotely.'}</li>
                 </ul>
 
@@ -418,7 +418,7 @@ export default function OdooConstructionBlogPost() {
                 <p data-testid="text-inventory-content">
                   {language === 'ar'
                     ? 'التأخير في المواد وسوء الإدارة من الأسباب الشائعة لتجاوز التكاليف. تحل وحدات المخزون والشراء في أودو هذه المشكلة من خلال تتبع كل عنصر - من الأسمنت والبلاط إلى قطع الآلات - مما يضمن التنبؤ الدقيق والشراء في الوقت المناسب.'
-                    : 'Material delays and mismanagement are common causes of cost overruns. Odoo\'s Inventory and Purchase modules solve this by tracking every item — from cement and tiles to machinery parts — ensuring accurate forecasting and timely procurement.'
+                    : 'Material delays and mismanagement are common causes of cost overruns. Odoo\'s Inventory and Purchase modules solve this by tracking every item, from cement and tiles to machinery parts, ensuring accurate forecasting and timely procurement.'
                   }
                 </p>
                 
@@ -435,7 +435,7 @@ export default function OdooConstructionBlogPost() {
                 <p>
                   {language === 'ar'
                     ? 'بالنسبة للمقاولين السعوديين، الذين غالباً ما يتعاملون مع مشاريع عبر الرياض وجدة والدمام، يعني هذا دورات شراء أسرع وتقليل الهدر وميزانية أفضل - كلها محلية مع ضريبة القيمة المضافة والامتثال لفواتير هيئة الزكاة والضريبة والجمارك الإلكترونية.'
-                    : 'For Saudi Contractors, who often handle projects across Riyadh, Jeddah, and Dammam, this means faster procurement cycles, reduced waste, and better budgeting — all localized with VAT and ZATCA e-invoicing compliance.'
+                    : 'For Saudi Contractors, who often handle projects across Riyadh, Jeddah, and Dammam, this means faster procurement cycles, reduced waste, and better budgeting. All localized with VAT and ZATCA e-invoicing compliance.'
                   }
                 </p>
 
@@ -524,7 +524,7 @@ export default function OdooConstructionBlogPost() {
                 <p>
                   {language === 'ar'
                     ? 'تخيل موقع بناء في الرياض - يمكن للمشرفين التحقق من جداول الفريق وتعيين الكهربائيين والسباكين أو مفتشي السلامة ومشاهدة التحديثات على الفور. يمكن للإدارة في جدة في الوقت نفسه تتبع تقدم نفس الموقع من خلال لوحات المعلومات.'
-                    : 'Imagine a construction site in Riyadh — supervisors can check team schedules, assign electricians, plumbers, or safety inspectors, and view updates instantly. Management in Jeddah can simultaneously track the same site\'s progress through dashboards.'
+                    : 'Imagine a construction site in Riyadh. Supervisors can check team schedules, assign electricians, plumbers, or safety inspectors, and view updates instantly. Management in Jeddah can track the same site\'s progress through dashboards.'
                   }
                 </p>
                 
@@ -565,7 +565,7 @@ export default function OdooConstructionBlogPost() {
                 <p data-testid="text-why-content">
                   {language === 'ar'
                     ? 'يتطلب نظام البناء البيئي في المملكة العربية السعودية المرونة وقابلية التوسع والامتثال - ثلاثة مجالات يتفوق فيها أودو.'
-                    : 'Saudi Arabia\'s construction ecosystem requires flexibility, scalability, and compliance — three areas where Odoo excels.'
+                    : 'Saudi Arabia\'s construction ecosystem requires flexibility, scalability, and compliance. Three areas where Odoo excels.'
                   }
                 </p>
                 
@@ -601,10 +601,10 @@ export default function OdooConstructionBlogPost() {
                 <ul className={language === 'ar' ? 'text-right' : ''}>
                   <li>{language === 'ar' ? 'ابدأ بمشروع تجريبي قبل النشر الكامل.' : 'Start with a pilot project before full deployment.'}</li>
                   <li>{language === 'ar' ? 'اعمل مع شركاء أودو السعوديين المعتمدين المطلعين على سير عمل البناء والامتثال لهيئة الزكاة والضريبة والجمارك.' : 'Work with certified Saudi Odoo partners familiar with construction workflows and ZATCA compliance.'}</li>
-                  <li>{language === 'ar' ? 'تدريب الموظفين باللغتين العربية والإنجليزية لاعتماد سلس.' : 'Train staff in Arabic and English for seamless adoption.'}</li>
+                  <li>{language === 'ar' ? 'تدريب الموظفين باللغتين العربية والإنجليزية لاعتماد سلس.' : 'Train staff in Arabic and English for smooth adoption.'}</li>
                   <li>{language === 'ar' ? 'تمكين الوصول عبر الهاتف المحمول للمهندسين ومديري الموقع.' : 'Enable mobile access for engineers and site managers.'}</li>
                   <li>{language === 'ar' ? 'تعيين مؤشرات الأداء الرئيسية القابلة للقياس مثل أيام تأخير المشروع والتكلفة لكل متر مربع ونسبة هدر المواد.' : 'Set measurable KPIs such as project delay days, cost per square meter, and material waste percentage.'}</li>
-                  <li>{language === 'ar' ? 'التكرار باستمرار - أودو مرن، لذا قم بالتحسين بناءً على تعليقات الميدان.' : 'Iterate continuously — Odoo is flexible, so optimize based on field feedback.'}</li>
+                  <li>{language === 'ar' ? 'التكرار باستمرار - أودو مرن، لذا قم بالتحسين بناءً على تعليقات الميدان.' : 'Keep improving. Odoo is flexible, so optimize based on field feedback.'}</li>
                 </ul>
 
                 {/* Section 7: ROI */}
@@ -615,12 +615,12 @@ export default function OdooConstructionBlogPost() {
                 <p data-testid="text-roi-content">
                   {language === 'ar'
                     ? 'بعد تطبيق أودو البناء، عادة ما ترى الشركات:'
-                    : 'After implementing Odoo Construction, companies typically see:'
+                    : 'After implementing Odoo Construction, companies usually see:'
                   }
                 </p>
                 
                 <ul className={language === 'ar' ? 'text-right' : ''}>
-                  <li>{language === 'ar' ? 'تحسين بنسبة 20-30٪ في كفاءة المشروع.' : '20–30% improvement in project efficiency.'}</li>
+                  <li>{language === 'ar' ? 'تحسين بنسبة 20-30٪ في كفاءة المشروع.' : '20 to 30% improvement in project efficiency.'}</li>
                   <li>{language === 'ar' ? 'انخفاض هدر المواد وتأخيرات الشراء.' : 'Reduced material waste and procurement delays.'}</li>
                   <li>{language === 'ar' ? 'اتخاذ قرارات أسرع مع لوحات معلومات مباشرة.' : 'Faster decision-making with live dashboards.'}</li>
                   <li>{language === 'ar' ? 'رؤية مالية دقيقة عبر الأقسام.' : 'Accurate financial visibility across departments.'}</li>
@@ -641,7 +641,7 @@ export default function OdooConstructionBlogPost() {
                 <p data-testid="text-conclusion-content">
                   {language === 'ar'
                     ? 'مع تقدم المملكة العربية السعودية بأهدافها الطموحة في البنية التحتية والعقارات، لم يعد التحول الرقمي اختيارياً. يمكّن أودو البناء المقاولين من إدارة كل مرحلة من مراحل المشروع - من التخطيط والتحكم في المواد إلى الفواتير والعمليات الميدانية - في منصة متكاملة واحدة.'
-                    : 'As Saudi Arabia pushes forward with its ambitious infrastructure and real-estate goals, digital transformation is no longer optional. Odoo Construction empowers contractors to manage every project stage — from planning and material control to billing and field operations — in one integrated platform.'
+                    : 'As Saudi Arabia pushes forward with its ambitious infrastructure and real-estate goals, digital transformation is no longer optional. Odoo Construction helps contractors manage every project stage, from planning and material control to billing and field operations, in one integrated platform.'
                   }
                 </p>
                 
