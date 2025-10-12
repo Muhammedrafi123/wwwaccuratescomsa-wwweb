@@ -52,8 +52,22 @@ import fleetVehiclesOverviewThumbnailPath from "@assets/14_1759085547671.png";
 import plmThumbnailPath from "@assets/12_1759083630085.png";
 import constructionThumbnailPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia thumb_1760297996829.png";
 import accountingThumbnailPath from "@assets/Simplify Your Business Finances with Odoo Accounting and Finance_1760298449557.png";
+import salesThumbnailPath from "@assets/Improve Your Sales Operations in Saudi Arabia with Odoo Sales_1760299236367.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-sales-complete-guide",
+    title: "Improve Your Sales Operations in Saudi Arabia with Odoo Sales",
+    titleAr: "تحسين عمليات المبيعات في المملكة العربية السعودية مع أودو المبيعات",
+    excerpt: "Learn how Odoo Sales helps Saudi businesses manage quotations, pricing, and invoicing in one system. Designed for local VAT and ZATCA compliance.",
+    excerptAr: "تعلم كيف يساعد أودو المبيعات الشركات السعودية في إدارة عروض الأسعار والتسعير والفواتير في نظام واحد. مصمم للامتثال لضريبة القيمة المضافة وهيئة الزكاة والضريبة والجمارك المحلية.",
+    date: "2025-10-13",
+    readTime: "8 min read",
+    readTimeAr: "8 دقائق قراءة",
+    category: "Sales",
+    categoryAr: "المبيعات",
+    thumbnail: <img src={salesThumbnailPath} alt="Improve Your Sales Operations in Saudi Arabia with Odoo Sales" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-accounting-complete-guide",
     title: "Simplify Your Business Finances with Odoo Accounting and Finance",
@@ -347,6 +361,7 @@ const BLOG_POSTS: BlogPost[] = [
 // Blog categories for filtering
 const CATEGORIES = [
   { en: "All", ar: "الكل" },
+  { en: "Sales", ar: "المبيعات" },
   { en: "Accounting & Finance", ar: "المحاسبة والمالية" },
   { en: "Construction", ar: "البناء والتشييد" },
   { en: "Fleet Management", ar: "إدارة الأسطول" },
