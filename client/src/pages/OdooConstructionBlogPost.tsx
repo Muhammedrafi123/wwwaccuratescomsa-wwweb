@@ -31,8 +31,13 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 
-// TODO: Import banner and screenshots when provided
-// import constructionBannerPath from "@assets/construction-banner.png";
+// Import banner and screenshots
+import constructionBannerPath from "@assets/Odoo Construction Building Smarter Projects in Saudi Arabia_1760297481244.png";
+import projectManagementPath from "@assets/project-management_1760297322627.webp";
+import inventoryMaterialsPath from "@assets/inventory-materials-tracking_1760297334335.webp";
+import invoicePath from "@assets/invoice_1760297341349.webp";
+import fieldServicePath from "@assets/field-service-hero-image_1760297347053.webp";
+import fieldServiceMobilePath from "@assets/field-service-hero-image-mobile_1760297355705.webp";
 
 export default function OdooConstructionBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -97,10 +102,14 @@ export default function OdooConstructionBlogPost() {
         ogType="article"
       />
       
-      {/* Banner - TODO: Add banner image */}
+      {/* Banner */}
       <section className="relative">
-        <div className="w-full h-64 bg-gradient-to-r from-primary/20 to-secondary/20 flex items-center justify-center">
-          <p className="text-gray-500">[Banner Image Placeholder - Construction themed illustration]</p>
+        <div className="w-full h-auto">
+          <img 
+            src={constructionBannerPath} 
+            alt={language === 'ar' ? 'أودو البناء: بناء مشاريع أذكى في المملكة العربية السعودية' : 'Odoo Construction: Building Smarter Projects in Saudi Arabia'} 
+            className="w-full h-auto object-contain"
+          />
         </div>
         <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
           <div className="max-w-6xl mx-auto">
@@ -340,15 +349,21 @@ export default function OdooConstructionBlogPost() {
                   {language === 'ar' ? '1. إدارة المشاريع من البداية إلى النهاية مع أودو' : '1. Manage Projects End-to-End with Odoo'}
                 </h2>
                 
-                {/* Image Placeholder */}
+                {/* Project Management Image */}
                 <figure className="my-8">
-                  <div className="w-full h-96 bg-gray-100 rounded-lg border-2 border-dashed border-gray-300 flex items-center justify-center">
-                    <p className="text-gray-400">[Image Placeholder: Project Management Screenshot]</p>
-                  </div>
-                  <figcaption className="text-center text-sm text-gray-500 mt-2" data-testid="text-project-caption">
-                    {language === 'ar'
+                  <img 
+                    src={projectManagementPath} 
+                    alt={language === 'ar' 
                       ? 'نظرة عامة على إدارة المشاريع في أودو'
                       : 'Odoo Project Management Overview'
+                    }
+                    className="w-full h-auto rounded-lg shadow-lg border"
+                    data-testid="img-project-management"
+                  />
+                  <figcaption className="text-center text-sm text-gray-500 mt-2" data-testid="text-project-caption">
+                    {language === 'ar'
+                      ? 'نظرة عامة على إدارة المشاريع في أودو - عرض كانبان للمشاريع'
+                      : 'Odoo Project Management Overview - Kanban View'
                     }
                   </figcaption>
                 </figure>
@@ -381,15 +396,21 @@ export default function OdooConstructionBlogPost() {
                   {language === 'ar' ? '2. التحكم في المواد والمخزون بدقة' : '2. Control Material and Inventory with Accuracy'}
                 </h2>
                 
-                {/* Image Placeholder */}
+                {/* Inventory Management Image */}
                 <figure className="my-8">
-                  <div className="w-full h-96 bg-gray-100 rounded-lg border-2 border-dashed border-gray-300 flex items-center justify-center">
-                    <p className="text-gray-400">[Image Placeholder: Inventory Management Screenshot]</p>
-                  </div>
-                  <figcaption className="text-center text-sm text-gray-500 mt-2" data-testid="text-inventory-caption">
-                    {language === 'ar'
+                  <img 
+                    src={inventoryMaterialsPath} 
+                    alt={language === 'ar' 
                       ? 'نظام إدارة المخزون والمواد'
                       : 'Inventory and Material Management System'
+                    }
+                    className="w-full h-auto rounded-lg shadow-lg border"
+                    data-testid="img-inventory-management"
+                  />
+                  <figcaption className="text-center text-sm text-gray-500 mt-2" data-testid="text-inventory-caption">
+                    {language === 'ar'
+                      ? 'نظام إدارة المخزون والمواد - أوامر الشراء'
+                      : 'Inventory and Material Management - Purchase Orders'
                     }
                   </figcaption>
                 </figure>
@@ -423,15 +444,21 @@ export default function OdooConstructionBlogPost() {
                   {language === 'ar' ? '3. تبسيط الفواتير والفوترة وتتبع التكاليف' : '3. Streamline Billing, Invoicing, and Cost Tracking'}
                 </h2>
                 
-                {/* Image Placeholder */}
+                {/* Billing & Invoicing Image */}
                 <figure className="my-8">
-                  <div className="w-full h-96 bg-gray-100 rounded-lg border-2 border-dashed border-gray-300 flex items-center justify-center">
-                    <p className="text-gray-400">[Image Placeholder: Billing & Invoicing Screenshot]</p>
-                  </div>
-                  <figcaption className="text-center text-sm text-gray-500 mt-2" data-testid="text-billing-caption">
-                    {language === 'ar'
+                  <img 
+                    src={invoicePath} 
+                    alt={language === 'ar' 
                       ? 'نظام الفواتير والفوترة المتكامل'
                       : 'Integrated Billing and Invoicing System'
+                    }
+                    className="w-full h-auto rounded-lg shadow-lg border"
+                    data-testid="img-billing-invoice"
+                  />
+                  <figcaption className="text-center text-sm text-gray-500 mt-2" data-testid="text-billing-caption">
+                    {language === 'ar'
+                      ? 'نظام الفواتير والفوترة المتكامل - فاتورة أولية'
+                      : 'Integrated Billing and Invoicing - Proforma Invoice'
                     }
                   </figcaption>
                 </figure>
@@ -465,15 +492,21 @@ export default function OdooConstructionBlogPost() {
                   {language === 'ar' ? '4. خدمة الميدان والتنسيق في الموقع' : '4. Field Service and On-Site Coordination'}
                 </h2>
                 
-                {/* Image Placeholder */}
+                {/* Field Service Image */}
                 <figure className="my-8">
-                  <div className="w-full h-96 bg-gray-100 rounded-lg border-2 border-dashed border-gray-300 flex items-center justify-center">
-                    <p className="text-gray-400">[Image Placeholder: Field Service Screenshot]</p>
-                  </div>
-                  <figcaption className="text-center text-sm text-gray-500 mt-2" data-testid="text-field-caption">
-                    {language === 'ar'
+                  <img 
+                    src={fieldServicePath} 
+                    alt={language === 'ar' 
                       ? 'إدارة الخدمة الميدانية والتنسيق'
                       : 'Field Service Management and Coordination'
+                    }
+                    className="w-full h-auto rounded-lg shadow-lg border"
+                    data-testid="img-field-service"
+                  />
+                  <figcaption className="text-center text-sm text-gray-500 mt-2" data-testid="text-field-caption">
+                    {language === 'ar'
+                      ? 'إدارة الخدمة الميدانية والتنسيق - جدولة المهام'
+                      : 'Field Service Management - Task Scheduling'
                     }
                   </figcaption>
                 </figure>
@@ -510,15 +543,21 @@ export default function OdooConstructionBlogPost() {
                   {language === 'ar' ? '5. لماذا أودو البناء مثالي للمملكة العربية السعودية' : '5. Why Odoo Construction Is Perfect for Saudi Arabia'}
                 </h2>
                 
-                {/* Image Placeholder */}
+                {/* Field Service Mobile Image */}
                 <figure className="my-8">
-                  <div className="w-full h-96 bg-gray-100 rounded-lg border-2 border-dashed border-gray-300 flex items-center justify-center">
-                    <p className="text-gray-400">[Image Placeholder: Saudi Arabia Features Screenshot]</p>
-                  </div>
+                  <img 
+                    src={fieldServiceMobilePath} 
+                    alt={language === 'ar' 
+                      ? 'ميزات محلية للمملكة العربية السعودية'
+                      : 'Mobile Field Service Access'
+                    }
+                    className="w-full h-auto rounded-lg shadow-lg border"
+                    data-testid="img-field-service-mobile"
+                  />
                   <figcaption className="text-center text-sm text-gray-500 mt-2" data-testid="text-why-caption">
                     {language === 'ar'
-                      ? 'ميزات محلية للمملكة العربية السعودية'
-                      : 'Localized Features for Saudi Arabia'
+                      ? 'الوصول الميداني عبر الهاتف المحمول - إدارة المهام في الموقع'
+                      : 'Mobile Field Service Access - On-Site Task Management'
                     }
                   </figcaption>
                 </figure>

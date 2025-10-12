@@ -50,6 +50,7 @@ import odoo19ThumbnailPath from "@assets/Odoo 19 is Here What Businesses in Saud
 import crmLeadsAnalysisThumbnailPath from "@assets/13_1759085403733.png";
 import fleetVehiclesOverviewThumbnailPath from "@assets/14_1759085547671.png";
 import plmThumbnailPath from "@assets/12_1759083630085.png";
+import constructionThumbnailPath from "@assets/Odoo Construction Building Smarter Projects in Saudi Arabia_1760297481244.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
@@ -63,7 +64,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "12 دقيقة قراءة",
     category: "Construction",
     categoryAr: "البناء والتشييد",
-    thumbnail: <div className="w-full h-full bg-gradient-to-r from-primary/20 to-secondary/20 flex items-center justify-center"><span className="text-gray-400">[Thumbnail Placeholder]</span></div>
+    thumbnail: <img src={constructionThumbnailPath} alt="Odoo Construction: Building Smarter Projects in Saudi Arabia" className="w-full h-full object-cover" />
   },
   {
     id: "odoo-fleet-complete-guide",
