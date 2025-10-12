@@ -1,5 +1,32 @@
 import { storage } from "./storage";
 
+// Hardcoded blog posts that are not in the database
+const BLOG_POSTS = [
+  { slug: '/blog/odoo-sales-complete-guide', date: '2025-10-13' },
+  { slug: '/blog/odoo-accounting-complete-guide', date: '2025-10-13' },
+  { slug: '/blog/odoo-construction-complete-guide', date: '2025-10-12' },
+  { slug: '/blog/odoo-fleet-complete-guide', date: '2025-09-28' },
+  { slug: '/blog/odoo-crm-complete-guide', date: '2025-09-28' },
+  { slug: '/blog/odoo-plm-complete-guide', date: '2025-09-28' },
+  { slug: '/blog/odoo-integrations-accurates', date: '2025-09-21' },
+  { slug: '/blog/odoo-19-saudi-arabia', date: '2025-09-21' },
+  { slug: '/blog/odoo-contracting-complete-guide', date: '2025-09-08' },
+  { slug: '/blog/odoo-general-trading-complete-guide', date: '2025-09-08' },
+  { slug: '/blog/odoo-rental-management-complete-guide', date: '2025-09-08' },
+  { slug: '/blog/odoo-hrms-complete-guide', date: '2025-09-08' },
+  { slug: '/blog/odoo-manufacturing-complete-guide', date: '2025-01-07' },
+  { slug: '/blog/odoo-project-example-guide', date: '2025-05-17' },
+  { slug: '/blog/odoo-vs-erpnext-comparison', date: '2025-05-15' },
+  { slug: '/blog/erp-implementation-approaches', date: '2025-05-10' },
+  { slug: '/blog/odoo-erp-implementation-costs', date: '2025-05-08' },
+  { slug: '/blog/inventory-valuation-odoo-14', date: '2025-05-05' },
+  { slug: '/blog/odoo-implementation-steps-guide', date: '2025-05-03' },
+  { slug: '/blog/choosing-odoo-partner-saudi-arabia', date: '2025-04-30' },
+  { slug: '/blog/odoo-implementation-services-saudi-arabia', date: '2025-04-28' },
+  { slug: '/blog/benefits-odoo-implementation-saudi-arabia', date: '2025-04-25' },
+  { slug: '/blog/odoo-implementation-guide', date: '2025-04-20' },
+];
+
 export async function generateSitemap(): Promise<string> {
   const baseUrl = 'https://accurates.com.sa';
   const currentDate = new Date().toISOString();
@@ -15,7 +42,7 @@ export async function generateSitemap(): Promise<string> {
     );
 
     // Convert database pages to sitemap format with dynamic priorities
-    const routes = activePages.map(page => {
+    const dbRoutes = activePages.map(page => {
       let priority = '0.5'; // default priority
       let changefreq = 'monthly'; // default change frequency
 
@@ -48,6 +75,25 @@ export async function generateSitemap(): Promise<string> {
       };
     });
 
+    // Add hardcoded blog posts (not in database)
+    const blogRoutes = BLOG_POSTS.flatMap(post => [
+      {
+        url: post.slug,
+        priority: '0.7',
+        changefreq: 'weekly',
+        lastmod: post.date
+      },
+      {
+        url: `/ar${post.slug}`,
+        priority: '0.7',
+        changefreq: 'weekly',
+        lastmod: post.date
+      }
+    ]);
+
+    // Combine database routes and blog routes
+    const routes = [...dbRoutes, ...blogRoutes];
+
     // Sort routes by priority (highest first) and then by URL
     routes.sort((a, b) => {
       if (a.priority !== b.priority) {
@@ -67,6 +113,16 @@ export async function generateSitemap(): Promise<string> {
     <xhtml:link rel="alternate" hreflang="en" href="${baseUrl}/" />
     <xhtml:link rel="alternate" hreflang="ar" href="${baseUrl}/ar" />
     <xhtml:link rel="alternate" hreflang="x-default" href="${baseUrl}/" />`;
+      } else if (route.url.includes('/blog/')) {
+        // Blog posts have English/Arabic versions
+        const isArabic = route.url.startsWith('/ar');
+        const englishUrl = isArabic ? route.url.replace('/ar', '') : route.url;
+        const arabicUrl = isArabic ? route.url : `/ar${route.url}`;
+        
+        hreflangLinks = `
+    <xhtml:link rel="alternate" hreflang="en" href="${baseUrl}${englishUrl}" />
+    <xhtml:link rel="alternate" hreflang="ar" href="${baseUrl}${arabicUrl}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="${baseUrl}${englishUrl}" />`;
       } else {
         // Find alternate page in database
         const currentPage = activePages.find(p => p.slug === route.url);
