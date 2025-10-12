@@ -50,7 +50,7 @@ import odoo19ThumbnailPath from "@assets/Odoo 19 is Here What Businesses in Saud
 import crmLeadsAnalysisThumbnailPath from "@assets/13_1759085403733.png";
 import fleetVehiclesOverviewThumbnailPath from "@assets/14_1759085547671.png";
 import plmThumbnailPath from "@assets/12_1759083630085.png";
-import constructionThumbnailPath from "@assets/Odoo Construction Building Smarter Projects in Saudi Arabia_1760297481244.png";
+import constructionThumbnailPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia thumb_1760297996829.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
