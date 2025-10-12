@@ -26,7 +26,7 @@ import {
 } from "@/components/ui/popover";
 
 // Import banner
-import salesBannerPath from "@assets/Improve Your Sales Operations in Saudi Arabia with Odoo Sales - 1_1760299238657.png";
+import salesBannerPath from "@assets/Improve Your Sales Operations in Saudi Arabia with Odoo Sales_1760299236367.png";
 
 export default function OdooSalesBlogPost() {
   const [copied, setCopied] = useState(false);

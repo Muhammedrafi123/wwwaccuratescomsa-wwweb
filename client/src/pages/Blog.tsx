@@ -52,7 +52,7 @@ import fleetVehiclesOverviewThumbnailPath from "@assets/14_1759085547671.png";
 import plmThumbnailPath from "@assets/12_1759083630085.png";
 import constructionThumbnailPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia thumb_1760297996829.png";
 import accountingThumbnailPath from "@assets/Simplify Your Business Finances with Odoo Accounting and Finance_1760298449557.png";
-import salesThumbnailPath from "@assets/Improve Your Sales Operations in Saudi Arabia with Odoo Sales_1760299236367.png";
+import salesThumbnailPath from "@assets/Improve Your Sales Operations in Saudi Arabia with Odoo Sales - 1_1760299238657.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
