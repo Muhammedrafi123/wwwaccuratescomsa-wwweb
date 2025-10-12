@@ -51,8 +51,22 @@ import crmLeadsAnalysisThumbnailPath from "@assets/13_1759085403733.png";
 import fleetVehiclesOverviewThumbnailPath from "@assets/14_1759085547671.png";
 import plmThumbnailPath from "@assets/12_1759083630085.png";
 import constructionThumbnailPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia thumb_1760297996829.png";
+import accountingThumbnailPath from "@assets/Simplify Your Business Finances with Odoo Accounting and Finance_1760298449557.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-accounting-complete-guide",
+    title: "Simplify Your Business Finances with Odoo Accounting and Finance",
+    titleAr: "تبسيط أموال عملك مع أودو المحاسبة والمالية",
+    excerpt: "Discover how Odoo Accounting helps Saudi companies handle invoicing, bank reconciliation, and VAT compliance with one simple system.",
+    excerptAr: "اكتشف كيف تساعد أودو المحاسبة الشركات السعودية في التعامل مع الفواتير والتسوية المصرفية والامتثال لضريبة القيمة المضافة بنظام بسيط واحد.",
+    date: "2025-10-13",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "Accounting & Finance",
+    categoryAr: "المحاسبة والمالية",
+    thumbnail: <img src={accountingThumbnailPath} alt="Simplify Your Business Finances with Odoo Accounting and Finance" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-construction-complete-guide",
     title: "Odoo Construction: Building Smarter Projects in Saudi Arabia",
@@ -333,6 +347,8 @@ const BLOG_POSTS: BlogPost[] = [
 // Blog categories for filtering
 const CATEGORIES = [
   { en: "All", ar: "الكل" },
+  { en: "Accounting & Finance", ar: "المحاسبة والمالية" },
+  { en: "Construction", ar: "البناء والتشييد" },
   { en: "Fleet Management", ar: "إدارة الأسطول" },
   { en: "Customer Relationship Management", ar: "إدارة علاقات العملاء" },
   { en: "Product Lifecycle Management", ar: "إدارة دورة حياة المنتج" },
