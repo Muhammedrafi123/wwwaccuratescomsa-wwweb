@@ -53,6 +53,19 @@ import plmThumbnailPath from "@assets/12_1759083630085.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
+    id: "odoo-construction-complete-guide",
+    title: "Odoo Construction: Building Smarter Projects in Saudi Arabia",
+    titleAr: "أودو البناء: بناء مشاريع أذكى في المملكة العربية السعودية",
+    excerpt: "Discover how Odoo Construction helps Saudi contractors manage projects, materials, invoicing, and fieldwork — all in one system. Localized for VAT & ZATCA compliance.",
+    excerptAr: "اكتشف كيف يساعد أودو البناء المقاولين السعوديين على إدارة المشاريع والمواد والفواتير والعمل الميداني - كل ذلك في نظام واحد. محلي لضريبة القيمة المضافة والامتثال لهيئة الزكاة والضريبة والجمارك.",
+    date: "2025-10-12",
+    readTime: "12 min read",
+    readTimeAr: "12 دقيقة قراءة",
+    category: "Construction",
+    categoryAr: "البناء والتشييد",
+    thumbnail: <div className="w-full h-full bg-gradient-to-r from-primary/20 to-secondary/20 flex items-center justify-center"><span className="text-gray-400">[Thumbnail Placeholder]</span></div>
+  },
+  {
     id: "odoo-fleet-complete-guide",
     title: "Complete Guide to Odoo Fleet Management: Optimizing Transportation Operations & Vehicle Management",
     titleAr: "دليل شامل لنظام أودو إدارة الأسطول: تحسين عمليات النقل وإدارة المركبات",
