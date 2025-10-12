@@ -1,27 +1,66 @@
-import { useLanguage } from '@/contexts/LanguageContext';
-import { SEO } from '@/components/shared/SEO';
-import { Card } from '@/components/ui/card';
-import { Separator } from '@/components/ui/separator';
-import { Link } from 'wouter';
-import { Home, ChevronRight } from 'lucide-react';
+import { useState } from "react";
+import { SEO } from "@/components/shared/SEO";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { useLanguage } from "@/contexts/LanguageContext";
+import { 
+  Link 
+} from "wouter";
+import { 
+  ArrowLeft, 
+  Calendar, 
+  Clock, 
+  Share2, 
+  Mail, 
+  Linkedin, 
+  Twitter,
+  ChevronRight,
+  User,
+  Copy,
+  X
+} from "lucide-react";
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
+
+// Import banner
 import accountingBannerPath from "@assets/Simplify Your Business Finances with Odoo Accounting and Finance 1_1760298444353.png";
 
 export default function OdooAccountingBlogPost() {
+  const [copied, setCopied] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
   const { language } = useLanguage();
-
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      const offset = 80;
-      const elementPosition = element.getBoundingClientRect().top;
-      const offsetPosition = elementPosition + window.pageYOffset - offset;
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: 'smooth'
-      });
-    }
+  
+  const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+  const blogTitle = language === 'ar' 
+    ? "تبسيط أموال عملك مع أودو المحاسبة والمالية"
+    : "Simplify Your Business Finances with Odoo Accounting and Finance";
+  
+  const handleCopyLink = () => {
+    navigator.clipboard.writeText(currentUrl).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    });
   };
-
+  
+  const shareViaEmail = () => {
+    window.location.href = `mailto:?subject=${encodeURIComponent(blogTitle)}&body=${encodeURIComponent(`Check out this article: ${currentUrl}`)}`;
+  };
+  
+  const shareViaTwitter = () => {
+    window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(currentUrl)}&text=${encodeURIComponent(blogTitle)}`, '_blank');
+  };
+  
+  const shareViaLinkedIn = () => {
+    window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(currentUrl)}`, '_blank');
+  };
+  
+  const shareViaWhatsApp = () => {
+    window.open(`https://wa.me/966536263303?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
+  };
+  
   return (
     <>
       <SEO
@@ -57,129 +96,231 @@ export default function OdooAccountingBlogPost() {
         }
         ogType="article"
       />
-
-      <main className="min-h-screen bg-white">
-        {/* Banner Section */}
-        <div className="relative w-full h-[300px] md:h-[400px] overflow-hidden bg-gradient-to-br from-[#1ea18c] to-[#0d8d78]">
+      
+      {/* Banner */}
+      <section className="relative">
+        <div className="w-full h-auto">
           <img 
             src={accountingBannerPath} 
             alt={language === 'ar' ? 'تبسيط أموال عملك مع أودو المحاسبة والمالية' : 'Simplify Your Business Finances with Odoo Accounting and Finance'} 
-            className="w-full h-full object-cover"
-            data-testid="img-banner"
+            className="w-full h-auto object-contain"
           />
-          
-          {/* Breadcrumb */}
-          <div className="absolute bottom-6 left-0 right-0">
-            <div className="container mx-auto px-4">
-              <nav className={`flex items-center space-x-2 text-white text-sm ${language === 'ar' ? 'flex-row-reverse space-x-reverse' : ''}`} data-testid="nav-breadcrumb">
-                <Link href={language === 'ar' ? '/ar' : '/'} className="hover:text-white/80 transition-colors flex items-center" data-testid="link-home">
-                  <Home className="h-4 w-4" />
-                </Link>
-                <ChevronRight className={`h-4 w-4 ${language === 'ar' ? 'rotate-180' : ''}`} />
-                <Link href={language === 'ar' ? '/ar/blog' : '/blog'} className="hover:text-white/80 transition-colors" data-testid="link-blog">
-                  {language === 'ar' ? 'المدونة' : 'Blog'}
-                </Link>
-                <ChevronRight className={`h-4 w-4 ${language === 'ar' ? 'rotate-180' : ''}`} />
-                <span className="text-white/90" data-testid="text-current-page">
-                  {language === 'ar' ? 'أودو المحاسبة والمالية' : 'Odoo Accounting & Finance'}
-                </span>
-              </nav>
-            </div>
+        </div>
+        <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
+          <div className="max-w-6xl mx-auto">
+            <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
+              <Button variant="secondary" className="mb-4 rounded-full" size="sm" data-testid="button-back-to-blog">
+                {language === 'ar' ? (
+                  <>العودة إلى المدونة <ArrowLeft className="h-4 w-4 ml-2 rotate-180" /></>
+                ) : (
+                  <><ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog</>
+                )}
+              </Button>
+            </Link>
           </div>
         </div>
-
-        {/* Main Content */}
-        <article className="container mx-auto px-4 py-12 max-w-5xl">
-          <div className={`grid grid-cols-1 lg:grid-cols-4 gap-8 ${language === 'ar' ? 'rtl' : ''}`}>
-            
-            {/* Sidebar - Table of Contents */}
-            <aside className="lg:col-span-1">
-              <div className="lg:sticky lg:top-24">
-                <Card className="p-6 border-l-4 border-l-primary">
-                  <h3 className={`font-black text-lg mb-4 text-[#000000] ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-toc-title">
-                    {language === 'ar' ? 'المحتويات' : 'Table of Contents'}
-                  </h3>
-                  <nav className={`space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
-                    <button onClick={() => scrollToSection('introduction')} className="block text-sm text-primary hover:underline transition-colors w-full text-left" data-testid="button-toc-introduction">
-                      {language === 'ar' ? 'مقدمة' : 'Introduction'}
-                    </button>
-                    <button onClick={() => scrollToSection('all-in-one')} className="block text-sm text-primary hover:underline transition-colors w-full text-left" data-testid="button-toc-all-in-one">
-                      {language === 'ar' ? 'إدارة مالية شاملة' : 'All-in-One Financial Management'}
-                    </button>
-                    <button onClick={() => scrollToSection('invoicing')} className="block text-sm text-primary hover:underline transition-colors w-full text-left" data-testid="button-toc-invoicing">
-                      {language === 'ar' ? 'الفواتير والمدفوعات الآلية' : 'Automated Invoicing and Payments'}
-                    </button>
-                    <button onClick={() => scrollToSection('bank-sync')} className="block text-sm text-primary hover:underline transition-colors w-full text-left" data-testid="button-toc-bank">
-                      {language === 'ar' ? 'التزامن والتسوية المصرفية' : 'Bank Synchronization and Reconciliation'}
-                    </button>
-                    <button onClick={() => scrollToSection('vat-compliance')} className="block text-sm text-primary hover:underline transition-colors w-full text-left" data-testid="button-toc-vat">
-                      {language === 'ar' ? 'امتثال ضريبة القيمة المضافة وهيئة الزكاة والضريبة والجمارك' : 'VAT and ZATCA Compliance'}
-                    </button>
-                    <button onClick={() => scrollToSection('reporting')} className="block text-sm text-primary hover:underline transition-colors w-full text-left" data-testid="button-toc-reporting">
-                      {language === 'ar' ? 'التقارير المالية الفورية' : 'Real-Time Financial Reporting'}
-                    </button>
-                    <button onClick={() => scrollToSection('integration')} className="block text-sm text-primary hover:underline transition-colors w-full text-left" data-testid="button-toc-integration">
-                      {language === 'ar' ? 'التكامل مع وحدات أودو الأخرى' : 'Integration with Other Odoo Modules'}
-                    </button>
-                    <button onClick={() => scrollToSection('why-choose')} className="block text-sm text-primary hover:underline transition-colors w-full text-left" data-testid="button-toc-why">
-                      {language === 'ar' ? 'لماذا تختار أودو المحاسبة' : 'Why Choose Odoo Accounting'}
-                    </button>
-                    <button onClick={() => scrollToSection('conclusion')} className="block text-sm text-primary hover:underline transition-colors w-full text-left" data-testid="button-toc-conclusion">
-                      {language === 'ar' ? 'الخاتمة' : 'Conclusion'}
-                    </button>
-                  </nav>
-                </Card>
-
-                {/* Author Card */}
-                <Card className="p-6 mt-6 bg-gradient-to-br from-primary/5 to-[#714B67]/5">
-                  <div className={`flex items-start space-x-4 ${language === 'ar' ? 'flex-row-reverse space-x-reverse' : ''}`}>
-                    <div className="flex-shrink-0">
-                      <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center">
-                        <span className="text-2xl font-black text-primary">AC</span>
+      </section>
+      
+      <main className={`pb-8 ${language === 'ar' ? 'rtl' : 'ltr'}`}>
+        
+        {/* Blog Header */}
+        <section className="py-8 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black" data-testid="text-category">
+                  {language === 'ar' ? 'المحاسبة والمالية' : 'Accounting & Finance'}
+                </span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span data-testid="text-date">{language === 'ar' ? '13 أكتوبر 2025' : 'October 13, 2025'}</span>
+                </div>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span data-testid="text-read-time">{language === 'ar' ? '10 دقائق قراءة' : '10 min read'}</span>
+                </div>
+                <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
+                  <Popover open={shareOpen} onOpenChange={setShareOpen}>
+                    <PopoverTrigger asChild>
+                      <Button variant="outline" className="rounded-full" size="sm" data-testid="button-share">
+                        <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                        {language === 'ar' ? 'شارك' : 'Share'}
+                      </Button>
+                    </PopoverTrigger>
+                    <PopoverContent className="w-auto p-2" side="bottom" align="end">
+                      <div className="grid gap-2">
+                        <div className="flex items-center justify-between p-2">
+                          <h4 className="font-semibold text-sm">
+                            {language === 'ar' ? 'شارك هذا المقال' : 'Share this article'}
+                          </h4>
+                          <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
+                            <X className="h-4 w-4" />
+                          </Button>
+                        </div>
+                        <div className="flex gap-2 p-2">
+                          <Button onClick={shareViaTwitter} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#1DA1F2] hover:bg-[#1DA1F2]/90 text-white" data-testid="button-share-twitter">
+                            <Twitter className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaLinkedIn} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#0A66C2] hover:bg-[#0A66C2]/90 text-white" data-testid="button-share-linkedin">
+                            <Linkedin className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaEmail} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-gray-700 hover:bg-gray-700/90 text-white" data-testid="button-share-email">
+                            <Mail className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaWhatsApp} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#25D366] hover:bg-[#25D366]/90 text-white" data-testid="button-share-whatsapp">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                              <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                            </svg>
+                          </Button>
+                        </div>
+                        <div className="flex items-center rounded-md border p-2">
+                          <input
+                            className="w-full flex-1 bg-transparent text-sm outline-none"
+                            type="text"
+                            value={currentUrl}
+                            readOnly
+                            data-testid="input-share-url"
+                          />
+                          <Button onClick={handleCopyLink} variant="ghost" size="icon" className="h-6 w-6" data-testid="button-copy-link">
+                            {copied ? <span className="text-xs text-green-600">Copied!</span> : <Copy className="h-3 w-3" />}
+                          </Button>
+                        </div>
                       </div>
-                    </div>
-                    <div className={`flex-1 ${language === 'ar' ? 'text-right' : ''}`}>
-                      <h4 className="font-black text-[#000000]" data-testid="text-author-name">Abin C I</h4>
-                      <p className="text-sm text-gray-600" data-testid="text-author-title">
-                        {language === 'ar' ? 'خبير أودو التقني والوظيفي' : 'Odoo Techno-Functional Expert'}
-                      </p>
-                      <p className="text-xs text-gray-500 mt-2" data-testid="text-author-company">
-                        {language === 'ar' ? 'Accurates - شريك أودو الفضي' : 'Accurates - Odoo Silver Partner'}
-                      </p>
-                    </div>
-                  </div>
-                </Card>
-
-                {/* Odoo Silver Partner Badge */}
-                <Card className="p-6 mt-6 bg-gradient-to-br from-[#714B67]/10 to-primary/10 border-2 border-[#714B67]/20">
-                  <div className={`text-center ${language === 'ar' ? 'rtl' : ''}`}>
-                    <div className="text-3xl mb-2">🏆</div>
-                    <h4 className="font-black text-[#714B67] mb-1" data-testid="text-badge-title">
-                      {language === 'ar' ? 'شريك أودو الفضي المعتمد' : 'Certified Odoo Silver Partner'}
-                    </h4>
-                    <p className="text-xs text-gray-600" data-testid="text-badge-description">
-                      {language === 'ar' 
-                        ? 'متخصصون في حلول أودو للأعمال السعودية'
-                        : 'Specialized in Odoo Solutions for Saudi Businesses'
-                      }
-                    </p>
-                  </div>
-                </Card>
+                    </PopoverContent>
+                  </Popover>
+                </div>
               </div>
-            </aside>
+              
+              <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-title">
+                {language === 'ar' 
+                  ? 'تبسيط أموال عملك مع أودو المحاسبة والمالية'
+                  : 'Simplify Your Business Finances with Odoo Accounting and Finance'
+                }
+              </h1>
+              
+              <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-description">
+                {language === 'ar'
+                  ? 'اكتشف كيف تساعد أودو المحاسبة الشركات السعودية في التعامل مع الفواتير والتسوية المصرفية والامتثال لضريبة القيمة المضافة بنظام بسيط واحد.'
+                  : 'Discover how Odoo Accounting helps Saudi companies handle invoicing, bank reconciliation, and VAT compliance with one simple system.'
+                }
+              </p>
+              
+              {/* Author Info */}
+              <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
+                  <User className="w-8 h-8 text-gray-500" />
+                </div>
+                <div className={language === 'ar' ? 'text-right' : ''}>
+                  <h3 className="font-black text-lg" data-testid="text-author-name">
+                    {language === 'ar' ? 'أبين سي آي' : 'Abin C I'}
+                  </h3>
+                  <p className="text-gray-600 text-sm mb-1" data-testid="text-author-title">
+                    {language === 'ar' 
+                      ? 'خبير أودو التقني والوظيفي'
+                      : 'Odoo Techno-Functional Expert'
+                    }
+                  </p>
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <a href="https://www.linkedin.com/in/abinc/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary" data-testid="link-author-linkedin">
+                      <Linkedin className="w-4 h-4" />
+                    </a>
+                    <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary" data-testid="link-author-email">
+                      <Mail className="w-4 h-4" />
+                    </a>
+                    <a href="https://wa.me/966536326303" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary" data-testid="link-author-whatsapp">
+                      <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              
+              <div className={`flex mb-6 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
+                <div className={`bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`} data-testid="text-partner-badge">
+                  <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                    {language === 'ar' ? 'معتمد' : 'Certified'}
+                  </span>
+                  <span className="font-black text-xl mx-1">Odoo</span>
+                  <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
+                    {language === 'ar' ? 'شريك فضي' : 'Silver Partner'}
+                  </span>
+                </div>
+              </div>
+              
+              {/* Table of Contents */}
+              <Card className="mb-8">
+                <CardContent className={`p-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <h3 className="font-black text-lg mb-4" data-testid="text-toc-title">
+                    {language === 'ar' ? 'جدول المحتويات' : 'Table of Contents'}
+                  </h3>
+                  <ul className="space-y-2 text-gray-700">
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#introduction" className="hover:text-primary transition-colors" data-testid="link-toc-introduction">
+                        {language === 'ar' ? 'مقدمة' : 'Introduction'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#all-in-one" className="hover:text-primary transition-colors" data-testid="link-toc-all-in-one">
+                        {language === 'ar' ? 'إدارة مالية شاملة' : 'All-in-One Financial Management'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#invoicing" className="hover:text-primary transition-colors" data-testid="link-toc-invoicing">
+                        {language === 'ar' ? 'الفواتير والمدفوعات الآلية' : 'Automated Invoicing and Payments'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#bank-sync" className="hover:text-primary transition-colors" data-testid="link-toc-bank">
+                        {language === 'ar' ? 'التزامن والتسوية المصرفية' : 'Bank Synchronization and Reconciliation'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#vat-compliance" className="hover:text-primary transition-colors" data-testid="link-toc-vat">
+                        {language === 'ar' ? 'امتثال ضريبة القيمة المضافة وهيئة الزكاة والضريبة والجمارك' : 'VAT and ZATCA Compliance'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#reporting" className="hover:text-primary transition-colors" data-testid="link-toc-reporting">
+                        {language === 'ar' ? 'التقارير المالية الفورية' : 'Real-Time Financial Reporting'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#integration" className="hover:text-primary transition-colors" data-testid="link-toc-integration">
+                        {language === 'ar' ? 'التكامل مع وحدات أودو الأخرى' : 'Integration with Other Odoo Modules'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#why-choose" className="hover:text-primary transition-colors" data-testid="link-toc-why">
+                        {language === 'ar' ? 'لماذا تختار أودو المحاسبة' : 'Why Choose Odoo Accounting'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
+                      <a href="#conclusion" className="hover:text-primary transition-colors" data-testid="link-toc-conclusion">
+                        {language === 'ar' ? 'الخاتمة' : 'Conclusion'}
+                      </a>
+                    </li>
+                  </ul>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
 
-            {/* Main Article Content */}
-            <div className="lg:col-span-3">
-              <div className={`prose prose-lg max-w-none ${language === 'ar' ? 'text-right' : ''}`}>
-                
-                <h1 className={`text-3xl md:text-4xl font-black text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-main-title">
-                  {language === 'ar' 
-                    ? 'تبسيط أموال عملك مع أودو المحاسبة والمالية'
-                    : 'Simplify Your Business Finances with Odoo Accounting and Finance'
-                  }
-                </h1>
-
-                <Separator className="my-8" />
+        {/* Article Content */}
+        <section className="py-8 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <article className={`prose prose-lg max-w-none ${language === 'ar' ? 'text-right' : ''}`}>
 
                 {/* Introduction */}
                 <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]" data-testid="text-introduction-title">
@@ -393,37 +534,10 @@ export default function OdooAccountingBlogPost() {
                   }
                 </p>
 
-                <Separator className="my-8" />
-
-                {/* CTA Section */}
-                <Card className="p-8 bg-gradient-to-br from-primary/5 to-[#714B67]/5 border-primary/20">
-                  <div className={`text-center ${language === 'ar' ? 'rtl' : ''}`}>
-                    <h3 className="text-2xl font-black text-[#000000] mb-4" data-testid="text-cta-title">
-                      {language === 'ar' 
-                        ? 'هل أنت مستعد لتحويل أموال عملك؟'
-                        : 'Ready to Transform Your Business Finances?'
-                      }
-                    </h3>
-                    <p className="text-gray-600 mb-6" data-testid="text-cta-description">
-                      {language === 'ar'
-                        ? 'تواصل مع Accurates، شريك أودو الفضي المعتمد في المملكة العربية السعودية، لبدء رحلتك مع أودو المحاسبة والمالية.'
-                        : 'Connect with Accurates, your certified Odoo Silver Partner in Saudi Arabia, to start your journey with Odoo Accounting and Finance.'
-                      }
-                    </p>
-                    <Link 
-                      href={language === 'ar' ? '/ar#contact' : '/#contact'}
-                      className="inline-block bg-primary text-white px-8 py-3 rounded-full font-bold hover:bg-primary/90 transition-colors"
-                      data-testid="link-contact"
-                    >
-                      {language === 'ar' ? 'اتصل بنا اليوم' : 'Contact Us Today'}
-                    </Link>
-                  </div>
-                </Card>
-
-              </div>
+              </article>
             </div>
           </div>
-        </article>
+        </section>
       </main>
     </>
   );
