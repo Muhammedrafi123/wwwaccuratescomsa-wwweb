@@ -62,8 +62,8 @@ export default function MuneerBurhanProfile() {
                     <img 
                       src={muneerPhoto} 
                       alt="Muneer Burhan" 
-                      className="w-40 h-40 rounded-full border-4 border-white shadow-xl object-cover object-center"
-                      style={{ objectPosition: 'center 30%' }}
+                      className="w-40 h-40 rounded-full border-4 border-white shadow-xl object-cover"
+                      style={{ objectPosition: 'center 25%' }}
                       data-testid="img-profile-photo"
                     />
                   </div>
