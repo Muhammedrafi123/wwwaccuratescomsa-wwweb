@@ -5,7 +5,7 @@ import { Mail, Phone, MapPin, Globe, ArrowLeft, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import muneerPhoto from "@assets/Muneer Burhan_1759818062698.jpg";
+import muneerPhoto from "@assets/WhatsApp Image 2025-10-20 at 14.10.44_42c7377f_1760953315029.jpg";
 
 export default function MuneerBurhanProfile() {
   const profileUrl = `${window.location.origin}/muneer-burhan-riyadh`;
