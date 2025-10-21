@@ -96,6 +96,7 @@ const Implementations = lazy(() => import("@/pages/Implementations"));
 const AramcoAribaIntegration = lazy(() => import("@/pages/AramcoAribaIntegration"));
 const ZatcaInvoicing = lazy(() => import("@/pages/ZatcaInvoicing"));
 const CustomWebApps = lazy(() => import("@/pages/CustomWebApps"));
+const SafetyComplianceSystem = lazy(() => import("@/pages/SafetyComplianceSystem"));
 const Clients = lazy(() => import("@/pages/Clients"));
 const Locations = lazy(() => import("@/pages/Locations"));
 
@@ -172,6 +173,7 @@ function Router() {
           <Route path="/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/services/zatca-e-invoicing" component={ZatcaInvoicing} />
           <Route path="/custom-web-apps" component={CustomWebApps} />
+          <Route path="/safety-compliance-system" component={SafetyComplianceSystem} />
           
           {/* Landing Pages Routes */}
           <Route path="/odoo-saudi-arabia" component={GoogleAdsLanding} />
@@ -273,6 +275,7 @@ function Router() {
           <Route path="/ar/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/ar/services/zatca-e-invoicing" component={ZatcaInvoicing} />
           <Route path="/ar/custom-web-apps" component={CustomWebApps} />
+          <Route path="/ar/safety-compliance-system" component={SafetyComplianceSystem} />
           
           {/* Arabic Landing Pages Routes */}
           <Route path="/ar/odoo-saudi-arabia" component={GoogleAdsLanding} />

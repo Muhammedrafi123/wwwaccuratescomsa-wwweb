@@ -1,0 +1,48 @@
+ AI-powered workplace safety monitoring system for oil & gas manufacturing facilities. This is a comprehensive safety compliance platform with some really impressive features. Here are my suggestions for your marketing webpage:
+Key Features to Highlight
+1. AI-Powered Real-Time Monitoring (Hero Feature)
+24/7 automated camera detection of safety violations
+Real-time alerts with confidence scoring
+PPE compliance, zone access control, equipment usage monitoring
+2. Complete Compliance Management
+Permit-to-Work system for hazardous activities
+Training certification tracking with expiry alerts
+GOSI incident reporting integration
+Equipment inspection scheduling
+3. Intelligent Workflow Automation
+Automated violation detection and assignment
+Approval workflows for permits
+Role-based access (operators, supervisors, admins)
+4. Comprehensive Reporting & Analytics
+Safety performance dashboards
+Trend analysis and compliance audits
+Contractor safety ratings
+Scheduled report generation
+5. Enterprise-Grade Security
+Role-based access control
+Audit trails for all activities
+Secure data management
+Screenshot Recommendations
+Must-Have Screenshots:
+Dashboard Overview - Show the main analytics dashboard with key metrics, violation trends, and safety scores
+Live Violation Detection - Screenshot showing an AI-detected violation with the camera feed, confidence score, and image evidence
+Violation Management - The violations list/table showing status workflow (new, reviewing, confirmed)
+Permit-to-Work System - The permit approval interface with hazard documentation
+Analytics/Reports - Charts showing safety trends, compliance metrics over time
+
+
+Nice-to-Have Screenshots:
+Training Management - Certification tracking with expiry warnings
+Equipment Inspection - Scheduled maintenance calendar
+Contractor Management - Safety ratings dashboard
+Emergency Plans - Evacuation routes and assembly points
+Settings/Configuration - Camera zone setup or violation type configuration
+Marketing Page Structure Suggestion:
+Hero Section - Bold headline about AI-powered safety, key benefit, CTA
+Problem/Solution - Pain points in oil & gas safety vs. your automated solution
+Features Grid - 4-6 key features with icons
+Screenshots/Demo - Rotating carousel or tabbed interface
+Use Cases - Specific scenarios (CNC workshops, welding areas, etc.)
+ROI/Benefits - Reduced incidents, compliance confidence, time savings
+Trust Signals - Industry compliance (GOSI), security features
+CTA Section - Demo request or contact form
