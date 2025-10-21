@@ -97,33 +97,45 @@ export default function CustomWebApps() {
 
   const webApps = [
     {
-      title: "Workplace Safety Management System",
-      features: ["Incident reporting and tracking", "Safety compliance monitoring", "Risk assessment management"],
+      title: language === 'ar' ? "نظام إدارة السلامة في مكان العمل" : "Workplace Safety Management System",
+      features: language === 'ar' 
+        ? ["الإبلاغ عن الحوادث وتتبعها", "مراقبة الامتثال للسلامة", "إدارة تقييم المخاطر"]
+        : ["Incident reporting and tracking", "Safety compliance monitoring", "Risk assessment management"],
       icon: AlertTriangle,
     },
     {
-      title: "Transportation Management System",
-      features: ["Fleet tracking and monitoring", "Route optimization", "Driver performance analytics"],
+      title: language === 'ar' ? "نظام إدارة النقل" : "Transportation Management System",
+      features: language === 'ar'
+        ? ["تتبع ومراقبة الأسطول", "تحسين المسار", "تحليلات أداء السائق"]
+        : ["Fleet tracking and monitoring", "Route optimization", "Driver performance analytics"],
       icon: Truck,
     },
     {
-      title: "WhatsApp Ticket Management System",
-      features: ["Automated ticket creation", "Multi-channel support", "Real-time notifications"],
+      title: language === 'ar' ? "نظام إدارة تذاكر الواتساب" : "WhatsApp Ticket Management System",
+      features: language === 'ar'
+        ? ["إنشاء تذاكر آلي", "دعم متعدد القنوات", "إشعارات في الوقت الفعلي"]
+        : ["Automated ticket creation", "Multi-channel support", "Real-time notifications"],
       icon: MessageSquare,
     },
     {
-      title: "Enterprise Service Desk Platform",
-      features: ["IT service management", "Asset tracking", "Knowledge base integration"],
+      title: language === 'ar' ? "منصة مكتب خدمة المؤسسات" : "Enterprise Service Desk Platform",
+      features: language === 'ar'
+        ? ["إدارة خدمات تكنولوجيا المعلومات", "تتبع الأصول", "تكامل قاعدة المعرفة"]
+        : ["IT service management", "Asset tracking", "Knowledge base integration"],
       icon: HeadphonesIcon,
     },
     {
-      title: "Calibration Certificate Management System",
-      features: ["Certificate tracking", "Calibration scheduling", "Compliance reporting"],
+      title: language === 'ar' ? "نظام إدارة شهادات المعايرة" : "Calibration Certificate Management System",
+      features: language === 'ar'
+        ? ["تتبع الشهادات", "جدولة المعايرة", "تقارير الامتثال"]
+        : ["Certificate tracking", "Calibration scheduling", "Compliance reporting"],
       icon: FileCheck,
     },
     {
-      title: "Rig Management System",
-      features: ["Equipment monitoring", "Maintenance scheduling", "Performance analytics"],
+      title: language === 'ar' ? "نظام إدارة المنصات" : "Rig Management System",
+      features: language === 'ar'
+        ? ["مراقبة المعدات", "جدولة الصيانة", "تحليلات الأداء"]
+        : ["Equipment monitoring", "Maintenance scheduling", "Performance analytics"],
       icon: Drill,
     },
   ];
@@ -163,24 +175,24 @@ export default function CustomWebApps() {
 
   const faqs = [
     {
-      question: "How long does it take to develop a custom web application?",
-      answer: "Development time varies based on complexity. Typically, projects range from 4–12 weeks.",
+      question: language === 'ar' ? "كم من الوقت يستغرق تطوير تطبيق ويب مخصص؟" : "How long does it take to develop a custom web application?",
+      answer: language === 'ar' ? "يختلف وقت التطوير بناءً على التعقيد. عادة، تتراوح المشاريع من 4 إلى 12 أسبوعاً." : "Development time varies based on complexity. Typically, projects range from 4–12 weeks.",
     },
     {
-      question: "Do you support multilingual applications?",
-      answer: "Yes, we support both English and Arabic (RTL).",
+      question: language === 'ar' ? "هل تدعمون التطبيقات متعددة اللغات؟" : "Do you support multilingual applications?",
+      answer: language === 'ar' ? "نعم، ندعم كلاً من الإنجليزية والعربية (RTL)." : "Yes, we support both English and Arabic (RTL).",
     },
     {
-      question: "What technologies do you use?",
-      answer: "We use modern, enterprise-grade frameworks for security and scalability.",
+      question: language === 'ar' ? "ما التقنيات التي تستخدمونها؟" : "What technologies do you use?",
+      answer: language === 'ar' ? "نستخدم أطر عمل حديثة على مستوى المؤسسات للأمان وقابلية التوسع." : "We use modern, enterprise-grade frameworks for security and scalability.",
     },
     {
-      question: "Do you provide maintenance services after delivery?",
-      answer: "Yes, we provide continuous maintenance, updates, and support.",
+      question: language === 'ar' ? "هل تقدمون خدمات الصيانة بعد التسليم؟" : "Do you provide maintenance services after delivery?",
+      answer: language === 'ar' ? "نعم، نقدم الصيانة والتحديثات والدعم المستمر." : "Yes, we provide continuous maintenance, updates, and support.",
     },
     {
-      question: "How do you ensure application security?",
-      answer: "We follow best practices in encryption, access control, and PDPL compliance.",
+      question: language === 'ar' ? "كيف تضمنون أمان التطبيق؟" : "How do you ensure application security?",
+      answer: language === 'ar' ? "نتبع أفضل الممارسات في التشفير والتحكم في الوصول والامتثال لقانون حماية البيانات الشخصية." : "We follow best practices in encryption, access control, and PDPL compliance.",
     },
   ];
 
@@ -208,14 +220,16 @@ export default function CustomWebApps() {
             <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
               <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
                 <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                  Custom Web Apps from Accurates
+                  {language === 'ar' ? 'تطبيقات ويب مخصصة من أكيوريت' : 'Custom Web Apps from Accurates'}
                 </h1>
                 <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>
-                  Enterprise-grade custom solutions tailored for Saudi businesses and beyond.
+                  {language === 'ar' 
+                    ? 'حلول مخصصة على مستوى المؤسسات مصممة للشركات السعودية وما بعدها.'
+                    : 'Enterprise-grade custom solutions tailored for Saudi businesses and beyond.'}
                 </p>
                 <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100" data-testid="button-hero-request-quote">
                   <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                    Request Quote
+                    {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
                   </Link>
                 </Button>
               </div>
@@ -244,11 +258,11 @@ export default function CustomWebApps() {
                   <div className="flex gap-2 flex-wrap">
                     <Button asChild size="sm" className="rounded-full" data-testid={`button-request-quote-${index}`}>
                       <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                        Request Quote
+                        {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
                       </Link>
                     </Button>
                     <Button variant="outline" size="sm" className="rounded-full" disabled data-testid={`button-learn-more-${index}`}>
-                      Learn More (Coming Soon)
+                      {language === 'ar' ? 'معرفة المزيد (قريباً)' : 'Learn More (Coming Soon)'}
                     </Button>
                   </div>
                 </div>
@@ -261,11 +275,13 @@ export default function CustomWebApps() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className={`max-w-4xl mx-auto text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
-              <h2 className="text-3xl font-black text-[#000000] mb-4">
-                Why Choose Our Custom Web Applications?
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? 'لماذا تختار تطبيقات الويب المخصصة لدينا؟' : 'Why Choose Our Custom Web Applications?'}
               </h2>
-              <p className="text-lg text-gray-700">
-                Experience the advantages of working with Saudi Arabia's leading custom web development team.
+              <p className={`text-lg text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'استمتع بمزايا العمل مع فريق تطوير الويب المخصص الرائد في المملكة العربية السعودية.'
+                  : "Experience the advantages of working with Saudi Arabia's leading custom web development team."}
               </p>
             </div>
 
@@ -290,10 +306,12 @@ export default function CustomWebApps() {
           <div className="container mx-auto px-4">
             <div className={`max-w-4xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
               <h2 className={`text-3xl font-black text-[#000000] text-center mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
-                Government-Supported Solutions
+                {language === 'ar' ? 'حلول مدعومة من الحكومة' : 'Government-Supported Solutions'}
               </h2>
               <p className={`text-lg text-gray-700 mb-8 text-center ${language === 'ar' ? 'text-right' : ''}`}>
-                Accurates is a registered service provider on the Industry.sa platform, offering government-supported solutions for your business.
+                {language === 'ar'
+                  ? 'أكيوريت هي مزود خدمة مسجل على منصة Industry.sa، تقدم حلولاً مدعومة من الحكومة لعملك.'
+                  : 'Accurates is a registered service provider on the Industry.sa platform, offering government-supported solutions for your business.'}
               </p>
 
               <div className="flex justify-center mb-8">
@@ -301,17 +319,21 @@ export default function CustomWebApps() {
                   <Building2 className="h-8 w-8" />
                   <div>
                     <div className="font-black text-xl">Industry.sa</div>
-                    <div className="text-sm">Ministry of Industry & Mineral Resources</div>
+                    <div className="text-sm">
+                      {language === 'ar' ? 'وزارة الصناعة والثروة المعدنية' : 'Ministry of Industry & Mineral Resources'}
+                    </div>
                   </div>
                 </div>
               </div>
 
               <div className="bg-gray-50 rounded-lg p-8 mb-8">
                 <h3 className={`text-xl font-black text-[#000000] mb-6 text-center ${language === 'ar' ? 'text-right' : ''}`}>
-                  Government Registration Benefits
+                  {language === 'ar' ? 'فوائد التسجيل الحكومي' : 'Government Registration Benefits'}
                 </h3>
                 <p className={`text-gray-700 mb-6 text-center ${language === 'ar' ? 'text-right' : ''}`}>
-                  This registration is beneficial because it means clients won't have to pay the full amount to us; they will get some government support/subsidy.
+                  {language === 'ar'
+                    ? 'هذا التسجيل مفيد لأنه يعني أن العملاء لن يضطروا إلى دفع المبلغ الكامل لنا؛ سيحصلون على دعم / إعانة حكومية.'
+                    : "This registration is beneficial because it means clients won't have to pay the full amount to us; they will get some government support/subsidy."}
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -319,32 +341,40 @@ export default function CustomWebApps() {
                     <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
                       <CheckCircle2 className="h-8 w-8 text-primary" />
                     </div>
-                    <h4 className="font-black text-[#000000] mb-2">Officially Registered</h4>
+                    <h4 className="font-black text-[#000000] mb-2">
+                      {language === 'ar' ? 'مسجل رسمياً' : 'Officially Registered'}
+                    </h4>
                   </div>
                   <div className="text-center">
                     <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
                       <Shield className="h-8 w-8 text-primary" />
                     </div>
-                    <h4 className="font-black text-[#000000] mb-2">Government Support</h4>
+                    <h4 className="font-black text-[#000000] mb-2">
+                      {language === 'ar' ? 'دعم حكومي' : 'Government Support'}
+                    </h4>
                   </div>
                   <div className="text-center">
                     <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
                       <TrendingUp className="h-8 w-8 text-primary" />
                     </div>
-                    <h4 className="font-black text-[#000000] mb-2">Subsidies Available</h4>
+                    <h4 className="font-black text-[#000000] mb-2">
+                      {language === 'ar' ? 'إعانات متاحة' : 'Subsidies Available'}
+                    </h4>
                   </div>
                 </div>
               </div>
 
               <p className={`text-gray-700 mb-8 text-center ${language === 'ar' ? 'text-right' : ''}`}>
-                We are proud to be part of the official Industry.sa platform, enabling us to provide government-supported solutions to our clients in Saudi Arabia.
+                {language === 'ar'
+                  ? 'نحن فخورون بأن نكون جزءاً من منصة Industry.sa الرسمية، مما يتيح لنا تقديم حلول مدعومة من الحكومة لعملائنا في المملكة العربية السعودية.'
+                  : 'We are proud to be part of the official Industry.sa platform, enabling us to provide government-supported solutions to our clients in Saudi Arabia.'}
               </p>
 
               <div className="text-center">
                 <Button asChild variant="outline" size="lg" className="rounded-full" data-testid="button-visit-industry-sa">
                   <a href="https://www.industry.gov.sa" target="_blank" rel="noopener noreferrer">
-                    Visit Industry.sa Platform
-                    <ExternalLink className="ml-2 h-4 w-4" />
+                    {language === 'ar' ? 'زيارة منصة Industry.sa' : 'Visit Industry.sa Platform'}
+                    <ExternalLink className={`${language === 'ar' ? 'mr-2' : 'ml-2'} h-4 w-4`} />
                   </a>
                 </Button>
               </div>
@@ -357,10 +387,12 @@ export default function CustomWebApps() {
           <div className="container mx-auto px-4">
             <div className={`max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
               <h2 className={`text-3xl font-black text-[#000000] text-center mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                Frequently Asked Questions
+                {language === 'ar' ? 'الأسئلة الشائعة' : 'Frequently Asked Questions'}
               </h2>
               <p className={`text-lg text-gray-700 mb-12 text-center ${language === 'ar' ? 'text-right' : ''}`}>
-                Get answers to common questions about our custom web application development services.
+                {language === 'ar'
+                  ? 'احصل على إجابات للأسئلة الشائعة حول خدمات تطوير تطبيقات الويب المخصصة لدينا.'
+                  : 'Get answers to common questions about our custom web application development services.'}
               </p>
 
               <Accordion type="single" collapsible className="w-full">
@@ -383,14 +415,14 @@ export default function CustomWebApps() {
         <section className="py-16 bg-primary text-white">
           <div className={`container mx-auto px-4 text-center ${language === 'ar' ? 'rtl' : ''}`}>
             <h2 className={`text-3xl font-black mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-              Need a bespoke web app for your enterprise?
+              {language === 'ar' ? 'هل تحتاج إلى تطبيق ويب مخصص لمؤسستك؟' : 'Need a bespoke web app for your enterprise?'}
             </h2>
             <p className={`text-lg mb-8 max-w-3xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
-              Let's build the perfect solution for your business needs.
+              {language === 'ar' ? 'دعنا نبني الحل المثالي لاحتياجات عملك.' : "Let's build the perfect solution for your business needs."}
             </p>
             <Button asChild variant="secondary" className="rounded-full" size="lg" data-testid="button-cta-request-quote">
               <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                Request Quote
+                {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
               </Link>
             </Button>
           </div>
@@ -400,19 +432,21 @@ export default function CustomWebApps() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <div className={`max-w-4xl mx-auto text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
-              <h2 className="text-3xl font-black text-[#000000] mb-4">
-                Let's Build Your Solution
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? 'دعنا نبني حلك' : "Let's Build Your Solution"}
               </h2>
-              <p className="text-lg text-gray-700">
-                Get in touch with our experts to discuss your custom web application needs.
+              <p className={`text-lg text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'تواصل مع خبرائنا لمناقشة احتياجات تطبيق الويب المخصص الخاص بك.'
+                  : 'Get in touch with our experts to discuss your custom web application needs.'}
               </p>
             </div>
 
             <div className="flex flex-col lg:flex-row gap-12">
               {/* Contact Information */}
               <div className="lg:w-1/2">
-                <h3 className="text-2xl font-black text-[#000000] mb-6">
-                  Contact Information
+                <h3 className={`text-2xl font-black text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'معلومات الاتصال' : 'Contact Information'}
                 </h3>
                 <div className="space-y-6">
                   <div className="flex items-start">
@@ -420,7 +454,9 @@ export default function CustomWebApps() {
                       <Mail className="h-5 w-5 text-primary" />
                     </div>
                     <div>
-                      <h4 className="font-medium text-lg">Email</h4>
+                      <h4 className="font-medium text-lg">
+                        {language === 'ar' ? 'البريد الإلكتروني' : 'Email'}
+                      </h4>
                       <a href="mailto:info@accurates.com.sa" className="text-neutral-700 hover:text-primary transition-colors">
                         info@accurates.com.sa
                       </a>
@@ -432,7 +468,9 @@ export default function CustomWebApps() {
                       <Phone className="h-5 w-5 text-primary" />
                     </div>
                     <div>
-                      <h4 className="font-medium text-lg">Phone</h4>
+                      <h4 className="font-medium text-lg">
+                        {language === 'ar' ? 'الهاتف' : 'Phone'}
+                      </h4>
                       <a href="tel:+966536326303" className="text-neutral-700 hover:text-primary transition-colors" dir="ltr">
                         +966 53 632 6303
                       </a>
@@ -444,11 +482,13 @@ export default function CustomWebApps() {
                       <MapPin className="h-5 w-5 text-primary" />
                     </div>
                     <div>
-                      <h4 className="font-medium text-lg">Address</h4>
+                      <h4 className="font-medium text-lg">
+                        {language === 'ar' ? 'العنوان' : 'Address'}
+                      </h4>
                       <div className="text-neutral-700">
-                        <p>3rd Floor, Bldg No 2869</p>
-                        <p>King Faisal St, At Tubayshi</p>
-                        <p>Ad Dammam, Saudi Arabia</p>
+                        <p>{language === 'ar' ? 'الطابق الثالث، مبنى رقم 2869' : '3rd Floor, Bldg No 2869'}</p>
+                        <p>{language === 'ar' ? 'شارع الملك فيصل، الطبيشي' : 'King Faisal St, At Tubayshi'}</p>
+                        <p>{language === 'ar' ? 'الدمام، المملكة العربية السعودية' : 'Ad Dammam, Saudi Arabia'}</p>
                       </div>
                     </div>
                   </div>
@@ -458,8 +498,8 @@ export default function CustomWebApps() {
               {/* Contact Form */}
               <div className="lg:w-1/2">
                 <div className="bg-gray-50 rounded-xl p-8">
-                  <h3 className="text-2xl font-black text-[#000000] mb-4">
-                    Send us a Message
+                  <h3 className={`text-2xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'أرسل لنا رسالة' : 'Send us a Message'}
                   </h3>
                   
                   <Form {...form}>
@@ -469,9 +509,13 @@ export default function CustomWebApps() {
                         name="name"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Your Name</FormLabel>
+                            <FormLabel>{language === 'ar' ? 'الاسم' : 'Your Name'}</FormLabel>
                             <FormControl>
-                              <Input placeholder="Your name" {...field} data-testid="input-name" />
+                              <Input 
+                                placeholder={language === 'ar' ? 'اسمك' : 'Your name'} 
+                                {...field} 
+                                data-testid="input-name" 
+                              />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -483,9 +527,13 @@ export default function CustomWebApps() {
                         name="company"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Company</FormLabel>
+                            <FormLabel>{language === 'ar' ? 'الشركة' : 'Company'}</FormLabel>
                             <FormControl>
-                              <Input placeholder="Your company" {...field} data-testid="input-company" />
+                              <Input 
+                                placeholder={language === 'ar' ? 'شركتك' : 'Your company'} 
+                                {...field} 
+                                data-testid="input-company" 
+                              />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -497,9 +545,13 @@ export default function CustomWebApps() {
                         name="email"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Email</FormLabel>
+                            <FormLabel>{language === 'ar' ? 'البريد الإلكتروني' : 'Email'}</FormLabel>
                             <FormControl>
-                              <Input placeholder="your.email@example.com" {...field} data-testid="input-email" />
+                              <Input 
+                                placeholder={language === 'ar' ? 'بريدك.الإلكتروني@مثال.com' : 'your.email@example.com'} 
+                                {...field} 
+                                data-testid="input-email" 
+                              />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -511,9 +563,13 @@ export default function CustomWebApps() {
                         name="phone"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Phone</FormLabel>
+                            <FormLabel>{language === 'ar' ? 'الهاتف' : 'Phone'}</FormLabel>
                             <FormControl>
-                              <Input placeholder="Your phone number" {...field} data-testid="input-phone" />
+                              <Input 
+                                placeholder={language === 'ar' ? 'رقم هاتفك' : 'Your phone number'} 
+                                {...field} 
+                                data-testid="input-phone" 
+                              />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -525,10 +581,16 @@ export default function CustomWebApps() {
                         name="message"
                         render={({ field }) => (
                           <FormItem>
-                            <FormLabel>Tell us about your project requirements...</FormLabel>
+                            <FormLabel>
+                              {language === 'ar' 
+                                ? 'أخبرنا عن متطلبات مشروعك...' 
+                                : 'Tell us about your project requirements...'}
+                            </FormLabel>
                             <FormControl>
                               <Textarea 
-                                placeholder="Describe your custom web app needs..." 
+                                placeholder={language === 'ar' 
+                                  ? 'صف احتياجات تطبيق الويب المخصص الخاص بك...' 
+                                  : 'Describe your custom web app needs...'} 
                                 className="min-h-[120px]"
                                 {...field} 
                                 data-testid="textarea-message"
@@ -545,7 +607,9 @@ export default function CustomWebApps() {
                         disabled={isSubmitting}
                         data-testid="button-send-message"
                       >
-                        {isSubmitting ? "Sending..." : "Send Message"}
+                        {isSubmitting 
+                          ? (language === 'ar' ? 'جارٍ الإرسال...' : 'Sending...') 
+                          : (language === 'ar' ? 'إرسال الرسالة' : 'Send Message')}
                       </Button>
                     </form>
                   </Form>
