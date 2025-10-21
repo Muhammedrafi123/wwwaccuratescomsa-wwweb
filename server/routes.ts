@@ -174,6 +174,36 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "Custom Web Apps | Enterprise Solutions for Saudi Businesses",
       description: "Enterprise-grade custom web applications tailored for Saudi businesses. Industry.sa government-supported solutions for workplace safety, transportation, service desk, and more.",
       keywords: "custom web applications Saudi Arabia, enterprise web development, Industry.sa solutions, business web apps, government-supported software"
+    },
+    "/custom-web-apps/workplace-safety": {
+      title: "Workplace Safety Management System | Custom Web App",
+      description: "Comprehensive workplace safety management system for Saudi businesses. Track incidents, monitor compliance, manage risk assessments, and ensure regulatory adherence.",
+      keywords: "workplace safety management, incident tracking, safety compliance, risk assessment, workplace safety Saudi Arabia"
+    },
+    "/custom-web-apps/transportation-management": {
+      title: "Transportation Management System | Fleet & Logistics Solution",
+      description: "Advanced transportation management system with real-time fleet tracking, route optimization, driver performance analytics, and comprehensive logistics management.",
+      keywords: "transportation management system, fleet tracking, route optimization, logistics software, fleet management Saudi Arabia"
+    },
+    "/custom-web-apps/whatsapp-ticket-system": {
+      title: "WhatsApp Ticket Management System | Automated Customer Support",
+      description: "Intelligent WhatsApp ticket management system with automated ticket creation, multi-channel support, real-time notifications, and seamless customer communication.",
+      keywords: "WhatsApp ticket system, customer support automation, ticket management, WhatsApp integration, helpdesk software"
+    },
+    "/custom-web-apps/enterprise-service-desk": {
+      title: "Enterprise Service Desk Platform | IT Service Management",
+      description: "Comprehensive enterprise service desk platform with IT service management, asset tracking, knowledge base integration, and incident management capabilities.",
+      keywords: "enterprise service desk, IT service management, ITSM, asset tracking, IT helpdesk, incident management"
+    },
+    "/custom-web-apps/calibration-certificate-system": {
+      title: "Calibration Certificate Management | Compliance & Tracking System",
+      description: "Professional calibration certificate management system with automated tracking, calibration scheduling, compliance reporting, and certification workflows.",
+      keywords: "calibration certificate management, calibration tracking, compliance management, certificate system, quality management"
+    },
+    "/custom-web-apps/rig-management-system": {
+      title: "Rig Management System | Oil & Gas Equipment Management",
+      description: "Comprehensive rig management system for oil and gas operations with equipment monitoring, maintenance scheduling, performance analytics, and operational oversight.",
+      keywords: "rig management system, oil and gas software, equipment management, maintenance scheduling, rig monitoring"
     }
   };
 
@@ -213,6 +243,36 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "تطبيقات ويب مخصصة | حلول مؤسسية للشركات السعودية",
       description: "تطبيقات ويب مخصصة على مستوى المؤسسات مصممة للشركات السعودية. حلول مدعومة من Industry.sa للسلامة المهنية والنقل ومكتب الخدمة والمزيد.",
       keywords: "تطبيقات ويب مخصصة السعودية, تطوير ويب للمؤسسات, حلول Industry.sa, تطبيقات أعمال, برمجيات مدعومة حكومياً"
+    },
+    "/ar/custom-web-apps/workplace-safety": {
+      title: "نظام إدارة السلامة في مكان العمل | تطبيق ويب مخصص",
+      description: "نظام شامل لإدارة السلامة في مكان العمل للشركات السعودية. تتبع الحوادث ومراقبة الامتثال وإدارة تقييم المخاطر وضمان الالتزام التنظيمي.",
+      keywords: "إدارة السلامة المهنية, تتبع الحوادث, الامتثال للسلامة, تقييم المخاطر, السلامة المهنية السعودية"
+    },
+    "/ar/custom-web-apps/transportation-management": {
+      title: "نظام إدارة النقل | حل الأسطول والخدمات اللوجستية",
+      description: "نظام متقدم لإدارة النقل مع تتبع الأسطول في الوقت الفعلي وتحسين المسار وتحليلات أداء السائق وإدارة لوجستية شاملة.",
+      keywords: "نظام إدارة النقل, تتبع الأسطول, تحسين المسار, برمجيات اللوجستيات, إدارة الأسطول السعودية"
+    },
+    "/ar/custom-web-apps/whatsapp-ticket-system": {
+      title: "نظام إدارة تذاكر الواتساب | دعم العملاء الآلي",
+      description: "نظام ذكي لإدارة تذاكر الواتساب مع إنشاء تذاكر آلي ودعم متعدد القنوات وإشعارات في الوقت الفعلي وتواصل سلس مع العملاء.",
+      keywords: "نظام تذاكر واتساب, أتمتة دعم العملاء, إدارة التذاكر, تكامل واتساب, برنامج مكتب المساعدة"
+    },
+    "/ar/custom-web-apps/enterprise-service-desk": {
+      title: "منصة مكتب خدمة المؤسسات | إدارة خدمات تكنولوجيا المعلومات",
+      description: "منصة شاملة لمكتب خدمة المؤسسات مع إدارة خدمات تكنولوجيا المعلومات وتتبع الأصول وتكامل قاعدة المعرفة وإمكانيات إدارة الحوادث.",
+      keywords: "مكتب خدمة المؤسسات, إدارة خدمات تكنولوجيا المعلومات, ITSM, تتبع الأصول, مكتب مساعدة تكنولوجيا المعلومات"
+    },
+    "/ar/custom-web-apps/calibration-certificate-system": {
+      title: "إدارة شهادات المعايرة | نظام الامتثال والتتبع",
+      description: "نظام احترافي لإدارة شهادات المعايرة مع التتبع الآلي وجدولة المعايرة وتقارير الامتثال وسير عمل الشهادات.",
+      keywords: "إدارة شهادات المعايرة, تتبع المعايرة, إدارة الامتثال, نظام الشهادات, إدارة الجودة"
+    },
+    "/ar/custom-web-apps/rig-management-system": {
+      title: "نظام إدارة المنصات | إدارة معدات النفط والغاز",
+      description: "نظام شامل لإدارة المنصات لعمليات النفط والغاز مع مراقبة المعدات وجدولة الصيانة وتحليلات الأداء والإشراف التشغيلي.",
+      keywords: "نظام إدارة المنصات, برمجيات النفط والغاز, إدارة المعدات, جدولة الصيانة, مراقبة المنصات"
     }
   };
 
