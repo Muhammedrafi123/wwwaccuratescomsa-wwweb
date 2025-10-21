@@ -95,6 +95,7 @@ const Implementations = lazy(() => import("@/pages/Implementations"));
 // Service pages - lazy loaded
 const AramcoAribaIntegration = lazy(() => import("@/pages/AramcoAribaIntegration"));
 const ZatcaInvoicing = lazy(() => import("@/pages/ZatcaInvoicing"));
+const CustomWebApps = lazy(() => import("@/pages/CustomWebApps"));
 const Clients = lazy(() => import("@/pages/Clients"));
 const Locations = lazy(() => import("@/pages/Locations"));
 
@@ -170,6 +171,7 @@ function Router() {
           <Route path="/services/odoo-integration" component={OdooIntegration} />
           <Route path="/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/services/zatca-e-invoicing" component={ZatcaInvoicing} />
+          <Route path="/custom-web-apps" component={CustomWebApps} />
           
           {/* Landing Pages Routes */}
           <Route path="/odoo-saudi-arabia" component={GoogleAdsLanding} />
@@ -270,6 +272,7 @@ function Router() {
           <Route path="/ar/services/odoo-integration" component={OdooIntegration} />
           <Route path="/ar/services/aramco-ariba-integration" component={AramcoAribaIntegration} />
           <Route path="/ar/services/zatca-e-invoicing" component={ZatcaInvoicing} />
+          <Route path="/ar/custom-web-apps" component={CustomWebApps} />
           
           {/* Arabic Landing Pages Routes */}
           <Route path="/ar/odoo-saudi-arabia" component={GoogleAdsLanding} />

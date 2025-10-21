@@ -1,0 +1,560 @@
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { SEO } from "@/components/shared/SEO";
+import {
+  Shield,
+  Users,
+  Lock,
+  RefreshCw,
+  HeadphonesIcon,
+  TrendingUp,
+  CheckCircle2,
+  AlertTriangle,
+  Truck,
+  MessageSquare,
+  Wrench,
+  FileCheck,
+  Drill,
+  Mail,
+  Phone,
+  MapPin,
+  ExternalLink,
+  Building2
+} from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
+import { useState } from "react";
+import { z } from "zod";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { useForm } from "react-hook-form";
+import { useToast } from "@/hooks/use-toast";
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { apiRequest } from "@/lib/queryClient";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+
+const getContactFormSchema = (language: string) => z.object({
+  name: z.string().min(2, { 
+    message: language === 'ar' ? "الاسم يجب أن يكون على الأقل حرفين." : "Name must be at least 2 characters." 
+  }),
+  email: z.string().email({ 
+    message: language === 'ar' ? "يرجى إدخال عنوان بريد إلكتروني صحيح." : "Please enter a valid email address." 
+  }),
+  phone: z.string().min(7, { 
+    message: language === 'ar' ? "يرجى إدخال رقم هاتف صحيح." : "Please enter a valid phone number." 
+  }),
+  company: z.string().optional(),
+  message: z.string().min(10, { 
+    message: language === 'ar' ? "الرسالة يجب أن تكون على الأقل 10 أحرف." : "Message must be at least 10 characters." 
+  }),
+});
+
+type ContactFormValues = z.infer<ReturnType<typeof getContactFormSchema>>;
+
+export default function CustomWebApps() {
+  const { language } = useLanguage();
+  const { toast } = useToast();
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  const contactFormSchema = getContactFormSchema(language);
+
+  const form = useForm<ContactFormValues>({
+    resolver: zodResolver(contactFormSchema),
+    defaultValues: {
+      name: "",
+      email: "",
+      phone: "",
+      company: "",
+      message: "",
+    },
+  });
+
+  async function onSubmit(data: ContactFormValues) {
+    setIsSubmitting(true);
+    try {
+      await apiRequest("POST", "/api/contact", data);
+      toast({
+        title: language === 'ar' ? "تم إرسال الرسالة بنجاح!" : "Message sent successfully!",
+        description: language === 'ar' ? "سنتواصل معك في أقرب وقت ممكن." : "We'll get back to you as soon as possible.",
+        variant: "default",
+      });
+      form.reset();
+    } catch (error) {
+      toast({
+        title: language === 'ar' ? "خطأ في إرسال الرسالة" : "Error sending message",
+        description: language === 'ar' ? "يرجى المحاولة مرة أخرى لاحقاً أو التواصل معنا مباشرة." : "Please try again later or contact us directly.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+  }
+
+  const webApps = [
+    {
+      title: "Workplace Safety Management System",
+      features: ["Incident reporting and tracking", "Safety compliance monitoring", "Risk assessment management"],
+      icon: AlertTriangle,
+    },
+    {
+      title: "Transportation Management System",
+      features: ["Fleet tracking and monitoring", "Route optimization", "Driver performance analytics"],
+      icon: Truck,
+    },
+    {
+      title: "WhatsApp Ticket Management System",
+      features: ["Automated ticket creation", "Multi-channel support", "Real-time notifications"],
+      icon: MessageSquare,
+    },
+    {
+      title: "Enterprise Service Desk Platform",
+      features: ["IT service management", "Asset tracking", "Knowledge base integration"],
+      icon: HeadphonesIcon,
+    },
+    {
+      title: "Calibration Certificate Management System",
+      features: ["Certificate tracking", "Calibration scheduling", "Compliance reporting"],
+      icon: FileCheck,
+    },
+    {
+      title: "Rig Management System",
+      features: ["Equipment monitoring", "Maintenance scheduling", "Performance analytics"],
+      icon: Drill,
+    },
+  ];
+
+  const benefits = [
+    {
+      title: language === 'ar' ? "حلول مخصصة 100%" : "100% Custom Solutions",
+      description: language === 'ar' ? "تطبيقات مصممة خصيصاً لاحتياجات عملك الفريدة." : "Applications designed specifically for your unique business needs.",
+      icon: Wrench,
+    },
+    {
+      title: language === 'ar' ? "دعم سعودي محلي" : "Local Saudi Support",
+      description: language === 'ar' ? "فريق خبراء محلي يفهم السوق السعودي." : "Local expert team that understands the Saudi market.",
+      icon: Users,
+    },
+    {
+      title: language === 'ar' ? "أمان متقدم" : "Advanced Security",
+      description: language === 'ar' ? "حماية عالية المستوى لبياناتك الحساسة." : "High-level protection for your sensitive data.",
+      icon: Lock,
+    },
+    {
+      title: language === 'ar' ? "تكامل سلس" : "Seamless Integration",
+      description: language === 'ar' ? "تكامل سهل مع أنظمتك الحالية." : "Easy integration with your existing systems.",
+      icon: RefreshCw,
+    },
+    {
+      title: language === 'ar' ? "دعم مستمر" : "Ongoing Support",
+      description: language === 'ar' ? "صيانة وتحديثات مستمرة لتطبيقك." : "Continuous maintenance and updates for your application.",
+      icon: Shield,
+    },
+    {
+      title: language === 'ar' ? "حلول قابلة للتوسع" : "Scalable Solutions",
+      description: language === 'ar' ? "حلول تنمو مع عملك." : "Solutions that grow with your business.",
+      icon: TrendingUp,
+    },
+  ];
+
+  const faqs = [
+    {
+      question: "How long does it take to develop a custom web application?",
+      answer: "Development time varies based on complexity. Typically, projects range from 4–12 weeks.",
+    },
+    {
+      question: "Do you support multilingual applications?",
+      answer: "Yes, we support both English and Arabic (RTL).",
+    },
+    {
+      question: "What technologies do you use?",
+      answer: "We use modern, enterprise-grade frameworks for security and scalability.",
+    },
+    {
+      question: "Do you provide maintenance services after delivery?",
+      answer: "Yes, we provide continuous maintenance, updates, and support.",
+    },
+    {
+      question: "How do you ensure application security?",
+      answer: "We follow best practices in encryption, access control, and PDPL compliance.",
+    },
+  ];
+
+  return (
+    <>
+      <SEO
+        title="Custom Web Apps from Accurates | Enterprise Solutions Saudi Arabia"
+        description="Enterprise-grade custom web applications tailored for Saudi businesses. From workplace safety to fleet management - we build solutions that grow with your business."
+        keywords={[
+          "custom web applications Saudi Arabia",
+          "enterprise web development",
+          "workplace safety management system",
+          "fleet management software",
+          "custom ERP solutions",
+          "Saudi business software",
+          "Industry.sa registered provider"
+        ]}
+        ogType="website"
+      />
+
+      <main className="overflow-hidden">
+        {/* Hero Section */}
+        <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
+          <div className="container mx-auto px-4 py-16 md:py-24">
+            <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
+              <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
+                  Custom Web Apps from Accurates
+                </h1>
+                <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>
+                  Enterprise-grade custom solutions tailored for Saudi businesses and beyond.
+                </p>
+                <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100" data-testid="button-hero-request-quote">
+                  <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                    Request Quote
+                  </Link>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Custom Web Apps Grid */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {webApps.map((app, index) => (
+                <div key={index} className="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-lg transition-shadow">
+                  <div className="bg-primary/10 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                    <app.icon className="h-8 w-8 text-primary" />
+                  </div>
+                  <h3 className="text-xl font-black text-[#000000] mb-4">{app.title}</h3>
+                  <ul className="space-y-2 mb-6">
+                    {app.features.map((feature, idx) => (
+                      <li key={idx} className="flex items-start gap-2">
+                        <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="flex gap-2 flex-wrap">
+                    <Button asChild size="sm" className="rounded-full" data-testid={`button-request-quote-${index}`}>
+                      <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                        Request Quote
+                      </Link>
+                    </Button>
+                    <Button variant="outline" size="sm" className="rounded-full" disabled data-testid={`button-learn-more-${index}`}>
+                      Learn More (Coming Soon)
+                    </Button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Why Choose Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className={`max-w-4xl mx-auto text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className="text-3xl font-black text-[#000000] mb-4">
+                Why Choose Our Custom Web Applications?
+              </h2>
+              <p className="text-lg text-gray-700">
+                Experience the advantages of working with Saudi Arabia's leading custom web development team.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {benefits.map((benefit, index) => (
+                <div key={index} className={`flex gap-4 items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="bg-primary/10 p-3 rounded-full flex-shrink-0">
+                    <benefit.icon className="h-6 w-6 text-primary" />
+                  </div>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="font-black text-lg mb-2 text-[#000000]">{benefit.title}</h3>
+                    <p className="text-gray-700 text-sm">{benefit.description}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Government Support Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className={`max-w-4xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] text-center mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                Government-Supported Solutions
+              </h2>
+              <p className={`text-lg text-gray-700 mb-8 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                Accurates is a registered service provider on the Industry.sa platform, offering government-supported solutions for your business.
+              </p>
+
+              <div className="flex justify-center mb-8">
+                <div className="bg-gradient-to-r from-green-600 to-green-800 text-white px-6 py-3 rounded-lg inline-flex items-center gap-3">
+                  <Building2 className="h-8 w-8" />
+                  <div>
+                    <div className="font-black text-xl">Industry.sa</div>
+                    <div className="text-sm">Ministry of Industry & Mineral Resources</div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-gray-50 rounded-lg p-8 mb-8">
+                <h3 className={`text-xl font-black text-[#000000] mb-6 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                  Government Registration Benefits
+                </h3>
+                <p className={`text-gray-700 mb-6 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                  This registration is beneficial because it means clients won't have to pay the full amount to us; they will get some government support/subsidy.
+                </p>
+                
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  <div className="text-center">
+                    <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                      <CheckCircle2 className="h-8 w-8 text-primary" />
+                    </div>
+                    <h4 className="font-black text-[#000000] mb-2">Officially Registered</h4>
+                  </div>
+                  <div className="text-center">
+                    <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                      <Shield className="h-8 w-8 text-primary" />
+                    </div>
+                    <h4 className="font-black text-[#000000] mb-2">Government Support</h4>
+                  </div>
+                  <div className="text-center">
+                    <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                      <TrendingUp className="h-8 w-8 text-primary" />
+                    </div>
+                    <h4 className="font-black text-[#000000] mb-2">Subsidies Available</h4>
+                  </div>
+                </div>
+              </div>
+
+              <p className={`text-gray-700 mb-8 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                We are proud to be part of the official Industry.sa platform, enabling us to provide government-supported solutions to our clients in Saudi Arabia.
+              </p>
+
+              <div className="text-center">
+                <Button asChild variant="outline" size="lg" className="rounded-full" data-testid="button-visit-industry-sa">
+                  <a href="https://www.industry.gov.sa" target="_blank" rel="noopener noreferrer">
+                    Visit Industry.sa Platform
+                    <ExternalLink className="ml-2 h-4 w-4" />
+                  </a>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className={`max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] text-center mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                Frequently Asked Questions
+              </h2>
+              <p className={`text-lg text-gray-700 mb-12 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                Get answers to common questions about our custom web application development services.
+              </p>
+
+              <Accordion type="single" collapsible className="w-full">
+                {faqs.map((faq, index) => (
+                  <AccordionItem key={index} value={`item-${index}`}>
+                    <AccordionTrigger className="text-left font-bold" data-testid={`faq-question-${index}`}>
+                      {faq.question}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-gray-700" data-testid={`faq-answer-${index}`}>
+                      {faq.answer}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </div>
+          </div>
+        </section>
+
+        {/* CTA Section */}
+        <section className="py-16 bg-primary text-white">
+          <div className={`container mx-auto px-4 text-center ${language === 'ar' ? 'rtl' : ''}`}>
+            <h2 className={`text-3xl font-black mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+              Need a bespoke web app for your enterprise?
+            </h2>
+            <p className={`text-lg mb-8 max-w-3xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
+              Let's build the perfect solution for your business needs.
+            </p>
+            <Button asChild variant="secondary" className="rounded-full" size="lg" data-testid="button-cta-request-quote">
+              <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                Request Quote
+              </Link>
+            </Button>
+          </div>
+        </section>
+
+        {/* Contact Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className={`max-w-4xl mx-auto text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className="text-3xl font-black text-[#000000] mb-4">
+                Let's Build Your Solution
+              </h2>
+              <p className="text-lg text-gray-700">
+                Get in touch with our experts to discuss your custom web application needs.
+              </p>
+            </div>
+
+            <div className="flex flex-col lg:flex-row gap-12">
+              {/* Contact Information */}
+              <div className="lg:w-1/2">
+                <h3 className="text-2xl font-black text-[#000000] mb-6">
+                  Contact Information
+                </h3>
+                <div className="space-y-6">
+                  <div className="flex items-start">
+                    <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-4 flex-shrink-0">
+                      <Mail className="h-5 w-5 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-medium text-lg">Email</h4>
+                      <a href="mailto:info@accurates.com.sa" className="text-neutral-700 hover:text-primary transition-colors">
+                        info@accurates.com.sa
+                      </a>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start">
+                    <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-4 flex-shrink-0">
+                      <Phone className="h-5 w-5 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-medium text-lg">Phone</h4>
+                      <a href="tel:+966536326303" className="text-neutral-700 hover:text-primary transition-colors" dir="ltr">
+                        +966 53 632 6303
+                      </a>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start">
+                    <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mr-4 flex-shrink-0">
+                      <MapPin className="h-5 w-5 text-primary" />
+                    </div>
+                    <div>
+                      <h4 className="font-medium text-lg">Address</h4>
+                      <div className="text-neutral-700">
+                        <p>3rd Floor, Bldg No 2869</p>
+                        <p>King Faisal St, At Tubayshi</p>
+                        <p>Ad Dammam, Saudi Arabia</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Contact Form */}
+              <div className="lg:w-1/2">
+                <div className="bg-gray-50 rounded-xl p-8">
+                  <h3 className="text-2xl font-black text-[#000000] mb-4">
+                    Send us a Message
+                  </h3>
+                  
+                  <Form {...form}>
+                    <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+                      <FormField
+                        control={form.control}
+                        name="name"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>Your Name</FormLabel>
+                            <FormControl>
+                              <Input placeholder="Your name" {...field} data-testid="input-name" />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+
+                      <FormField
+                        control={form.control}
+                        name="company"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>Company</FormLabel>
+                            <FormControl>
+                              <Input placeholder="Your company" {...field} data-testid="input-company" />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+
+                      <FormField
+                        control={form.control}
+                        name="email"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>Email</FormLabel>
+                            <FormControl>
+                              <Input placeholder="your.email@example.com" {...field} data-testid="input-email" />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+
+                      <FormField
+                        control={form.control}
+                        name="phone"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>Phone</FormLabel>
+                            <FormControl>
+                              <Input placeholder="Your phone number" {...field} data-testid="input-phone" />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+
+                      <FormField
+                        control={form.control}
+                        name="message"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>Tell us about your project requirements...</FormLabel>
+                            <FormControl>
+                              <Textarea 
+                                placeholder="Describe your custom web app needs..." 
+                                className="min-h-[120px]"
+                                {...field} 
+                                data-testid="textarea-message"
+                              />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+
+                      <Button 
+                        type="submit" 
+                        className="w-full rounded-full" 
+                        disabled={isSubmitting}
+                        data-testid="button-send-message"
+                      >
+                        {isSubmitting ? "Sending..." : "Send Message"}
+                      </Button>
+                    </form>
+                  </Form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}
