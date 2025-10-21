@@ -1,0 +1,81 @@
+What This App Does
+This is the AF Contracting Transportation Management System (TMS) - an enterprise-grade fleet management platform designed for Abdulla Fouad Contracting Company in Saudi Arabia. It's a comprehensive solution for managing logistics operations with these key capabilities:
+Core Features:
+Fleet Management - Track 245+ vehicles with real-time GPS, maintenance scheduling, fuel analytics, tire management, and document renewal tracking
+Driver Management - Monitor 180+ drivers with KPI tracking, scheduling, safety records, and performance analytics
+Transport Orders - AI-powered trip planning, route optimization, dispatch management, and proof-of-delivery tracking
+Financial Management - Purchase bill tracking, expense management, customer billing with flexible invoicing, and AR/AP oversight
+Workshop & Maintenance - Maintenance job scheduling, accident reporting, and repair tracking
+Inventory Management - Spare parts tracking, fuel logs, and automated reorder alerts
+Real-Time Analytics - Live dashboard with KPIs, fleet utilization charts, revenue vs cost analysis, and profitability metrics
+Bilingual Support - Full Arabic/English support with RTL layout for Arabic
+Integration Ready - Designed to integrate with SAP, GPS providers, and fuel management systems
+
+Suggested Screenshots for Marketing Webpage (accurates.com.sa)
+Here are the key screenshots you should capture to showcase the system:
+1. Hero Section Screenshot
+Dashboard Overview with the premium gradient header showing:
+Active Vehicles: 87
+On-Time Delivery: 96.5%
+Monthly Revenue: SAR 590K
+Profit Margin: 33.9%
+Shows the modern glassmorphism design and professional enterprise aesthetic
+2. Live Fleet Tracking
+Interactive Map View showing:
+Real-time GPS tracking of vehicles
+Color-coded vehicle status (Active/Idle/Maintenance)
+Route visualization
+"Live" pulsing indicator
+3. Financial Dashboard
+Finance Overview page displaying:
+Transportation Gross Profit with margin %
+Pending Invoices summary
+Expense tracking
+Revenue vs Cost charts
+SAP integration status
+4. AI Trip Planner
+AI-Powered Planning Interface showing:
+Smart vehicle/driver assignment recommendations
+Route optimization
+Load matching algorithms
+Trip profitability predictions
+5. Fleet Management Module
+Vehicle List View with:
+Comprehensive vehicle inventory
+Status indicators
+Quick filters and search
+Vehicle health monitoring
+6. Driver KPI Dashboard
+Driver Performance Metrics displaying:
+Top performer rankings
+Trip completion rates
+Safety ratings
+Efficiency scores
+7. Bilingual Interface
+Side-by-side comparison showing:
+English interface (LTR)
+Arabic interface (RTL) with Arabic numerals
+Demonstrates full localization
+8. Mobile Preview
+Responsive Design on tablet/mobile showing:
+Mobile-optimized dashboard
+Touch-friendly controls
+Full feature access on any device
+9. Analytics & Charts
+Data Visualization featuring:
+Fleet utilization trends
+Revenue forecasting
+Maintenance breakdown pie charts
+Cost analysis graphs
+10. Customer Billing
+Invoice Management showing:
+Professional invoice generation
+Multiple billing frequencies
+Tax calculations
+Payment status tracking
+
+Marketing Message Suggestions:
+English:
+"Enterprise Fleet Management for Saudi Arabia's Leading Contractors"
+"Real-Time Tracking • AI-Powered Planning • SAP Integration"
+"Manage 245+ Vehicles, 180+ Drivers, and Maximize Profitability"
