@@ -40,6 +40,11 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import {
+  Dialog,
+  DialogContent,
+  DialogTrigger,
+} from "@/components/ui/dialog";
 
 import dashboardOverview1 from "@assets/Dashboard Overview - 1_1761069876963.jpg";
 import dashboardOverview2 from "@assets/Dashboard Overview - 2_1761069876964.jpg";
@@ -73,6 +78,7 @@ export default function SafetyComplianceSystem() {
   const { language } = useLanguage();
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   const contactFormSchema = getContactFormSchema(language);
 
@@ -464,11 +470,22 @@ export default function SafetyComplianceSystem() {
 
               <div className="grid md:grid-cols-2 gap-8 mb-8">
                 <div className="bg-white rounded-lg overflow-hidden shadow-md">
-                  <img 
-                    src={dashboardOverview1} 
-                    alt="Safety Dashboard with Analytics" 
-                    className="w-full h-auto"
-                  />
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={dashboardOverview1} 
+                        alt="Safety compliance dashboard showing total violations, pending reviews, confirmed incidents, and compliance rate with trend charts for violation tracking and types" 
+                        className="w-full h-auto cursor-pointer hover:opacity-90 transition-opacity"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img 
+                        src={dashboardOverview1} 
+                        alt="Safety compliance dashboard showing total violations, pending reviews, confirmed incidents, and compliance rate with trend charts for violation tracking and types" 
+                        className="w-full h-auto"
+                      />
+                    </DialogContent>
+                  </Dialog>
                   <div className="p-4">
                     <h3 className={`font-black text-lg mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? 'لوحة معلومات التحليلات' : 'Analytics Dashboard'}
@@ -482,11 +499,22 @@ export default function SafetyComplianceSystem() {
                 </div>
 
                 <div className="bg-white rounded-lg overflow-hidden shadow-md">
-                  <img 
-                    src={violationManagement} 
-                    alt="Violation Management Grid" 
-                    className="w-full h-auto"
-                  />
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={violationManagement} 
+                        alt="Grid view of all detected safety violations showing worker without helmet, missing safety gloves, and no safety shoes with camera locations and timestamps" 
+                        className="w-full h-auto cursor-pointer hover:opacity-90 transition-opacity"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img 
+                        src={violationManagement} 
+                        alt="Grid view of all detected safety violations showing worker without helmet, missing safety gloves, and no safety shoes with camera locations and timestamps" 
+                        className="w-full h-auto"
+                      />
+                    </DialogContent>
+                  </Dialog>
                   <div className="p-4">
                     <h3 className={`font-black text-lg mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? 'إدارة الانتهاكات' : 'Violation Management'}
@@ -501,11 +529,22 @@ export default function SafetyComplianceSystem() {
               </div>
 
               <div className="bg-white rounded-lg overflow-hidden shadow-md">
-                <img 
-                  src={liveViolationDetection} 
-                  alt="Live Violation Detection Modal" 
-                  className="w-full h-auto"
-                />
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <img 
+                      src={liveViolationDetection} 
+                      alt="Live violation detection modal showing worker in CNC workshop without helmet, with 86% confidence score, camera ID, location, and timestamp for immediate action" 
+                      className="w-full h-auto cursor-pointer hover:opacity-90 transition-opacity"
+                    />
+                  </DialogTrigger>
+                  <DialogContent className="max-w-5xl">
+                    <img 
+                      src={liveViolationDetection} 
+                      alt="Live violation detection modal showing worker in CNC workshop without helmet, with 86% confidence score, camera ID, location, and timestamp for immediate action" 
+                      className="w-full h-auto"
+                    />
+                  </DialogContent>
+                </Dialog>
                 <div className="p-6">
                   <h3 className={`font-black text-xl mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                     {language === 'ar' ? 'كشف مباشر للانتهاكات' : 'Live Violation Detection'}
@@ -538,11 +577,22 @@ export default function SafetyComplianceSystem() {
 
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="bg-white rounded-lg overflow-hidden shadow-md">
-                  <img 
-                    src={permitToWork} 
-                    alt="Permit-to-Work System" 
-                    className="w-full h-auto"
-                  />
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={permitToWork} 
+                        alt="Digital permit-to-work system showing hot work permits, confined space permits, and height work permits with approval/reject workflow and location details" 
+                        className="w-full h-auto cursor-pointer hover:opacity-90 transition-opacity"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img 
+                        src={permitToWork} 
+                        alt="Digital permit-to-work system showing hot work permits, confined space permits, and height work permits with approval/reject workflow and location details" 
+                        className="w-full h-auto"
+                      />
+                    </DialogContent>
+                  </Dialog>
                   <div className="p-4">
                     <h3 className={`font-black text-lg mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? 'نظام تصاريح العمل' : 'Permit-to-Work System'}
@@ -556,11 +606,22 @@ export default function SafetyComplianceSystem() {
                 </div>
 
                 <div className="bg-white rounded-lg overflow-hidden shadow-md">
-                  <img 
-                    src={trainingManagement} 
-                    alt="Training & Certifications" 
-                    className="w-full h-auto"
-                  />
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={trainingManagement} 
+                        alt="Employee training and certifications tracking showing H2S safety, forklift operation, API equipment certification, and confined space entry with issue and expiry dates" 
+                        className="w-full h-auto cursor-pointer hover:opacity-90 transition-opacity"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img 
+                        src={trainingManagement} 
+                        alt="Employee training and certifications tracking showing H2S safety, forklift operation, API equipment certification, and confined space entry with issue and expiry dates" 
+                        className="w-full h-auto"
+                      />
+                    </DialogContent>
+                  </Dialog>
                   <div className="p-4">
                     <h3 className={`font-black text-lg mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? 'التدريب والشهادات' : 'Training & Certifications'}
@@ -574,11 +635,22 @@ export default function SafetyComplianceSystem() {
                 </div>
 
                 <div className="bg-white rounded-lg overflow-hidden shadow-md">
-                  <img 
-                    src={equipmentInspection} 
-                    alt="Equipment Inspection Schedule" 
-                    className="w-full h-auto"
-                  />
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={equipmentInspection} 
+                        alt="Equipment inspection schedule showing forklift, overhead crane, welding system, and gas detector with serial numbers, locations, and next inspection dates" 
+                        className="w-full h-auto cursor-pointer hover:opacity-90 transition-opacity"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img 
+                        src={equipmentInspection} 
+                        alt="Equipment inspection schedule showing forklift, overhead crane, welding system, and gas detector with serial numbers, locations, and next inspection dates" 
+                        className="w-full h-auto"
+                      />
+                    </DialogContent>
+                  </Dialog>
                   <div className="p-4">
                     <h3 className={`font-black text-lg mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? 'فحص المعدات' : 'Equipment Inspection'}
@@ -612,11 +684,22 @@ export default function SafetyComplianceSystem() {
 
               <div className="grid md:grid-cols-3 gap-6 mb-8">
                 <div className="bg-white rounded-lg overflow-hidden shadow-md">
-                  <img 
-                    src={dashboardOverview2} 
-                    alt="Top Cameras and Locations" 
-                    className="w-full h-auto"
-                  />
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={dashboardOverview2} 
+                        alt="Top cameras and locations analysis showing CNC machining workshop, welding areas, and pressure control zones with violation counts and response time metrics" 
+                        className="w-full h-auto cursor-pointer hover:opacity-90 transition-opacity"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img 
+                        src={dashboardOverview2} 
+                        alt="Top cameras and locations analysis showing CNC machining workshop, welding areas, and pressure control zones with violation counts and response time metrics" 
+                        className="w-full h-auto"
+                      />
+                    </DialogContent>
+                  </Dialog>
                   <div className="p-4">
                     <h3 className={`font-black text-lg mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? 'تحليل المواقع والكاميرات' : 'Location & Camera Analysis'}
@@ -630,11 +713,22 @@ export default function SafetyComplianceSystem() {
                 </div>
 
                 <div className="bg-white rounded-lg overflow-hidden shadow-md">
-                  <img 
-                    src={safetyReports} 
-                    alt="Safety Reports" 
-                    className="w-full h-auto"
-                  />
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={safetyReports} 
+                        alt="Safety reports dashboard showing monthly, quarterly, and custom safety compliance reports with violation counts and download options" 
+                        className="w-full h-auto cursor-pointer hover:opacity-90 transition-opacity"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img 
+                        src={safetyReports} 
+                        alt="Safety reports dashboard showing monthly, quarterly, and custom safety compliance reports with violation counts and download options" 
+                        className="w-full h-auto"
+                      />
+                    </DialogContent>
+                  </Dialog>
                   <div className="p-4">
                     <h3 className={`font-black text-lg mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? 'تقارير السلامة' : 'Safety Reports'}
@@ -648,11 +742,22 @@ export default function SafetyComplianceSystem() {
                 </div>
 
                 <div className="bg-white rounded-lg overflow-hidden shadow-md">
-                  <img 
-                    src={scheduledReports} 
-                    alt="Scheduled Reports" 
-                    className="w-full h-auto"
-                  />
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={scheduledReports} 
+                        alt="Automated scheduled reports showing daily safety summaries, weekly violation reports, and monthly compliance reports with email distribution settings" 
+                        className="w-full h-auto cursor-pointer hover:opacity-90 transition-opacity"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img 
+                        src={scheduledReports} 
+                        alt="Automated scheduled reports showing daily safety summaries, weekly violation reports, and monthly compliance reports with email distribution settings" 
+                        className="w-full h-auto"
+                      />
+                    </DialogContent>
+                  </Dialog>
                   <div className="p-4">
                     <h3 className={`font-black text-lg mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? 'التقارير المجدولة' : 'Scheduled Reports'}

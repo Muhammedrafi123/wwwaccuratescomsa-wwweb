@@ -259,9 +259,17 @@ export default function CustomWebApps() {
                         {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
                       </Link>
                     </Button>
-                    <Button variant="outline" size="sm" className="rounded-full" disabled data-testid={`button-learn-more-${index}`}>
-                      {language === 'ar' ? 'معرفة المزيد (قريباً)' : 'Learn More (Coming Soon)'}
-                    </Button>
+                    {index === 0 ? (
+                      <Button asChild variant="outline" size="sm" className="rounded-full" data-testid={`button-learn-more-${index}`}>
+                        <Link href={language === 'ar' ? '/ar/custom-web-apps/workplace-safety' : '/custom-web-apps/workplace-safety'}>
+                          {language === 'ar' ? 'معرفة المزيد' : 'Learn More'}
+                        </Link>
+                      </Button>
+                    ) : (
+                      <Button variant="outline" size="sm" className="rounded-full" disabled data-testid={`button-learn-more-${index}`}>
+                        {language === 'ar' ? 'معرفة المزيد (قريباً)' : 'Learn More (Coming Soon)'}
+                      </Button>
+                    )}
                   </div>
                 </div>
               ))}
