@@ -37,6 +37,23 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import {
+  Dialog,
+  DialogContent,
+  DialogTrigger,
+} from "@/components/ui/dialog";
+
+const getDemoRequestSchema = (language: string) => z.object({
+  name: z.string().min(2, { 
+    message: language === 'ar' ? "الاسم يجب أن يكون على الأقل حرفين." : "Name must be at least 2 characters." 
+  }),
+  email: z.string().email({ 
+    message: language === 'ar' ? "يرجى إدخال عنوان بريد إلكتروني صحيح." : "Please enter a valid email address." 
+  }),
+  phone: z.string().min(7, { 
+    message: language === 'ar' ? "يرجى إدخال رقم هاتف صحيح." : "Please enter a valid phone number." 
+  }),
+});
 
 const getContactFormSchema = (language: string) => z.object({
   name: z.string().min(2, { 
@@ -54,14 +71,26 @@ const getContactFormSchema = (language: string) => z.object({
   }),
 });
 
+type DemoRequestValues = z.infer<ReturnType<typeof getDemoRequestSchema>>;
 type ContactFormValues = z.infer<ReturnType<typeof getContactFormSchema>>;
 
 export default function CustomWebApps() {
   const { language } = useLanguage();
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isDemoDialogOpen, setIsDemoDialogOpen] = useState(false);
 
+  const demoRequestSchema = getDemoRequestSchema(language);
   const contactFormSchema = getContactFormSchema(language);
+
+  const demoForm = useForm<DemoRequestValues>({
+    resolver: zodResolver(demoRequestSchema),
+    defaultValues: {
+      name: "",
+      email: "",
+      phone: "",
+    },
+  });
 
   const form = useForm<ContactFormValues>({
     resolver: zodResolver(contactFormSchema),
@@ -73,6 +102,33 @@ export default function CustomWebApps() {
       message: "",
     },
   });
+
+  async function onDemoSubmit(data: DemoRequestValues) {
+    setIsSubmitting(true);
+    try {
+      await apiRequest("POST", "/api/contact", {
+        ...data,
+        message: language === 'ar' 
+          ? 'طلب عرض سعر لتطبيق ويب مخصص'
+          : 'Request quote for custom web application'
+      });
+      toast({
+        title: language === 'ar' ? "تم إرسال الطلب بنجاح!" : "Request sent successfully!",
+        description: language === 'ar' ? "سنتواصل معك قريباً مع عرض سعر مخصص." : "We'll contact you soon with a custom quote.",
+        variant: "default",
+      });
+      demoForm.reset();
+      setIsDemoDialogOpen(false);
+    } catch (error) {
+      toast({
+        title: language === 'ar' ? "خطأ في إرسال الطلب" : "Error sending request",
+        description: language === 'ar' ? "يرجى المحاولة مرة أخرى لاحقاً." : "Please try again later.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+  }
 
   async function onSubmit(data: ContactFormValues) {
     setIsSubmitting(true);
@@ -226,11 +282,90 @@ export default function CustomWebApps() {
                   ? 'حلول مخصصة على مستوى المؤسسات مصممة للشركات السعودية وما بعدها.'
                   : 'Enterprise-grade custom solutions tailored for Saudi businesses and beyond.'}
               </p>
-              <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100" data-testid="button-hero-request-quote">
-                <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                  {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
-                </Link>
-              </Button>
+              <Dialog open={isDemoDialogOpen} onOpenChange={setIsDemoDialogOpen}>
+                <DialogTrigger asChild>
+                  <Button size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100" data-testid="button-hero-request-quote">
+                    {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
+                  </Button>
+                </DialogTrigger>
+                <DialogContent className="max-w-md">
+                  <div className="p-4">
+                    <h3 className={`text-2xl font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'طلب عرض سعر' : 'Request a Quote'}
+                    </h3>
+                    <p className={`text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' 
+                        ? 'املأ النموذج أدناه وسنتواصل معك قريباً مع عرض سعر مخصص'
+                        : 'Fill out the form below and we\'ll contact you soon with a custom quote'}
+                    </p>
+                    <Form {...demoForm}>
+                      <form onSubmit={demoForm.handleSubmit(onDemoSubmit)} className="space-y-4">
+                        <FormField
+                          control={demoForm.control}
+                          name="name"
+                          render={({ field }) => (
+                            <FormItem>
+                              <FormLabel>{language === 'ar' ? 'الاسم' : 'Name'}</FormLabel>
+                              <FormControl>
+                                <Input 
+                                  placeholder={language === 'ar' ? 'اسمك الكامل' : 'Your full name'} 
+                                  {...field} 
+                                  data-testid="input-quote-name" 
+                                />
+                              </FormControl>
+                              <FormMessage />
+                            </FormItem>
+                          )}
+                        />
+                        <FormField
+                          control={demoForm.control}
+                          name="email"
+                          render={({ field }) => (
+                            <FormItem>
+                              <FormLabel>{language === 'ar' ? 'البريد الإلكتروني' : 'Email'}</FormLabel>
+                              <FormControl>
+                                <Input 
+                                  placeholder={language === 'ar' ? 'بريدك.الإلكتروني@مثال.com' : 'your.email@example.com'} 
+                                  {...field} 
+                                  data-testid="input-quote-email" 
+                                />
+                              </FormControl>
+                              <FormMessage />
+                            </FormItem>
+                          )}
+                        />
+                        <FormField
+                          control={demoForm.control}
+                          name="phone"
+                          render={({ field }) => (
+                            <FormItem>
+                              <FormLabel>{language === 'ar' ? 'رقم الجوال' : 'Mobile Number'}</FormLabel>
+                              <FormControl>
+                                <Input 
+                                  placeholder={language === 'ar' ? 'رقم جوالك' : 'Your mobile number'} 
+                                  {...field} 
+                                  data-testid="input-quote-phone" 
+                                />
+                              </FormControl>
+                              <FormMessage />
+                            </FormItem>
+                          )}
+                        />
+                        <Button 
+                          type="submit" 
+                          className="w-full rounded-full" 
+                          disabled={isSubmitting}
+                          data-testid="button-submit-quote"
+                        >
+                          {isSubmitting 
+                            ? (language === 'ar' ? 'جارٍ الإرسال...' : 'Submitting...') 
+                            : (language === 'ar' ? 'إرسال الطلب' : 'Submit Request')}
+                        </Button>
+                      </form>
+                    </Form>
+                  </div>
+                </DialogContent>
+              </Dialog>
             </div>
           </div>
         </section>
