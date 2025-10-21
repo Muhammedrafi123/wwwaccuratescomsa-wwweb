@@ -567,7 +567,12 @@ export default function CustomWebApps() {
               <div className={`flex flex-col lg:flex-row gap-8 items-center ${language === 'ar' ? 'lg:flex-row-reverse' : ''}`}>
                 {/* Logo Card */}
                 <div className="lg:w-1/3">
-                  <div className="bg-white p-6 rounded-lg inline-flex flex-col items-center gap-4 shadow-md border border-gray-200 w-full">
+                  <a 
+                    href="https://www.industry.gov.sa" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="bg-white p-6 rounded-lg inline-flex flex-col items-center gap-4 shadow-md border border-gray-200 w-full hover:shadow-xl transition-shadow cursor-pointer"
+                  >
                     <img 
                       src={industrySALogo} 
                       alt="Industry.sa Logo" 
@@ -579,7 +584,7 @@ export default function CustomWebApps() {
                         {language === 'ar' ? 'وزارة الصناعة والثروة المعدنية' : 'Ministry of Industry & Mineral Resources'}
                       </div>
                     </div>
-                  </div>
+                  </a>
                 </div>
 
                 {/* Benefits */}
