@@ -1,0 +1,112 @@
+I'll help you understand what this application does and suggest screenshots for a marketing webpage. Let me first explore the codebase to understand the application's functionality.
+Searched for "What is the main purpose and functionality of this application? What features does it have?"
+Decided on app's core features (8 seconds)
+What This App Does
+ProMech is a comprehensive Enterprise Ticketing System (Professional Service Management System) designed for customer support and service management. It's tailored for Saudi Arabian and GCC enterprises, providing a complete solution for managing customer service operations.
+Core Features:
+Ticket Management - Create, track, assign, and resolve support tickets with priorities, statuses, and SLA tracking
+Analytics Dashboard - Real-time KPIs showing ticket volumes, resolution times, SLA compliance, and team performance
+Knowledge Base - Organized help articles and documentation for self-service support
+Workflow Automation - Automated rules for ticket assignment, SLA alerts, and follow-up reminders
+Team Inbox - Shared email conversations for collaborative customer support
+Customer Relationship Management - Customer profiles with tier levels, lifetime value tracking, and health scores
+Reports & Analytics - Comprehensive charts and metrics for data-driven decision making
+Integrations Hub - Connect with Slack, Salesforce, Jira, GitHub, and other tools
+Security & Compliance - Two-factor authentication, audit logs, session management, IP whitelisting
+API Management - Webhooks, API keys, and developer documentation for custom integrations
+
+Suggested Screenshots for Marketing Webpage on accurates.com.sa
+Here are the strategic screenshots you should create for maximum impact:
+1. Hero Section Screenshot
+Page: Dashboard
+Why: Shows immediate value with real-time metrics, professional interface, and Arabic-friendly names
+Key Elements to Highlight:
+KPI cards (Open tickets, Response time, SLA compliance)
+Ticket trend charts
+Recent activity feed
+Agent performance metrics
+2. Ticket Management Screenshot
+Page: Ticket List View
+Why: Core functionality - shows how teams manage customer requests
+Key Elements to Highlight:
+Multiple view options (All Tickets, My Tickets, Urgent)
+Advanced filtering and search
+Bulk actions capability
+Priority and status indicators
+Clean, information-dense layout
+3. Ticket Detail/Conversation Screenshot
+Page: Ticket View (individual ticket)
+Why: Demonstrates the communication workflow
+Key Elements to Highlight:
+Conversation thread between customer and agent
+Ticket properties panel (status, priority, assignee)
+Internal notes capability
+Timeline of actions
+Rich text editing options
+4. Knowledge Base Screenshot
+Page: Knowledge Base
+Why: Shows self-service capabilities that reduce ticket volume
+Key Elements to Highlight:
+Organized categories
+Search functionality
+Article metrics (views)
+Clean navigation
+5. Automation Workflows Screenshot
+Page: Automations
+Why: Demonstrates efficiency and smart automation
+Key Elements to Highlight:
+Pre-configured automation rules
+Trigger and action descriptions
+Active/inactive toggles
+Examples like "Auto-assign VIP tickets" and "SLA breach notifications"
+6. Reports & Analytics Screenshot
+Page: Reports
+Why: Shows data-driven insights for management
+Key Elements to Highlight:
+Ticket volume trends
+Status distribution pie chart
+Category breakdown
+SLA compliance metrics
+CSAT scores
+7. Customer Management Screenshot
+Page: Customers (CRM)
+Why: Demonstrates relationship management capabilities
+Key Elements to Highlight:
+Customer list with tier badges (Premium, Enterprise, Standard)
+Health scores
+Lifetime value
+Ticket history
+VIP indicators
+8. Team Collaboration Screenshot
+Page: Team Inbox
+Why: Shows teamwork and shared responsibility features
+Key Elements to Highlight:
+Shared conversations
+Assignment indicators
+Priority flags
+Starred messages
+9. Integration Ecosystem Screenshot
+Page: Integrations
+Why: Shows extensibility and connection to existing tools
+Key Elements to Highlight:
+Popular integrations (Slack, Salesforce, GitHub, Jira)
+Connection status
+Custom webhooks
+API documentation access
+10. Mobile Responsive View (Optional but Recommended)
+Page: Any main page on mobile viewport
+Why: Shows the platform works on all devices
+Key Elements to Highlight:
+Responsive design
+Touch-friendly interface
+Full functionality on mobile
+
+Marketing Webpage Structure Recommendation
+For accurates.com.sa, organize these screenshots in this flow:
+Hero Section - Dashboard screenshot with headline like "Manage Customer Support with Confidence"
+Problem/Solution Section - Ticket List screenshot showing organization
+Features Grid - 3-4 smaller screenshots (Automation, Knowledge Base, Analytics, CRM)
+Detailed Workflow Section - Ticket Detail screenshot with annotation callouts
+Integration Section - Integrations screenshot
+Social Proof/Stats - Reports screenshot showing metrics
+CTA Section - Clean interface screenshot
