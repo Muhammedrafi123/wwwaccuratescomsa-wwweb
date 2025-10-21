@@ -389,11 +389,90 @@ export default function CustomWebApps() {
                     ))}
                   </ul>
                   <div className="flex gap-2 flex-wrap">
-                    <Button asChild size="sm" className="rounded-full" data-testid={`button-request-quote-${index}`}>
-                      <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                        {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
-                      </Link>
-                    </Button>
+                    <Dialog open={isDemoDialogOpen} onOpenChange={setIsDemoDialogOpen}>
+                      <DialogTrigger asChild>
+                        <Button size="sm" className="rounded-full" data-testid={`button-request-quote-${index}`}>
+                          {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
+                        </Button>
+                      </DialogTrigger>
+                      <DialogContent className="max-w-md">
+                        <div className="p-4">
+                          <h3 className={`text-2xl font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                            {language === 'ar' ? 'طلب عرض سعر' : 'Request a Quote'}
+                          </h3>
+                          <p className={`text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                            {language === 'ar' 
+                              ? 'املأ النموذج أدناه وسنتواصل معك قريباً مع عرض سعر مخصص'
+                              : 'Fill out the form below and we\'ll contact you soon with a custom quote'}
+                          </p>
+                          <Form {...demoForm}>
+                            <form onSubmit={demoForm.handleSubmit(onDemoSubmit)} className="space-y-4">
+                              <FormField
+                                control={demoForm.control}
+                                name="name"
+                                render={({ field }) => (
+                                  <FormItem>
+                                    <FormLabel>{language === 'ar' ? 'الاسم' : 'Name'}</FormLabel>
+                                    <FormControl>
+                                      <Input 
+                                        placeholder={language === 'ar' ? 'اسمك الكامل' : 'Your full name'} 
+                                        {...field} 
+                                        data-testid="input-quote-name" 
+                                      />
+                                    </FormControl>
+                                    <FormMessage />
+                                  </FormItem>
+                                )}
+                              />
+                              <FormField
+                                control={demoForm.control}
+                                name="email"
+                                render={({ field }) => (
+                                  <FormItem>
+                                    <FormLabel>{language === 'ar' ? 'البريد الإلكتروني' : 'Email'}</FormLabel>
+                                    <FormControl>
+                                      <Input 
+                                        placeholder={language === 'ar' ? 'بريدك.الإلكتروني@مثال.com' : 'your.email@example.com'} 
+                                        {...field} 
+                                        data-testid="input-quote-email" 
+                                      />
+                                    </FormControl>
+                                    <FormMessage />
+                                  </FormItem>
+                                )}
+                              />
+                              <FormField
+                                control={demoForm.control}
+                                name="phone"
+                                render={({ field }) => (
+                                  <FormItem>
+                                    <FormLabel>{language === 'ar' ? 'رقم الجوال' : 'Mobile Number'}</FormLabel>
+                                    <FormControl>
+                                      <Input 
+                                        placeholder={language === 'ar' ? 'رقم جوالك' : 'Your mobile number'} 
+                                        {...field} 
+                                        data-testid="input-quote-phone" 
+                                      />
+                                    </FormControl>
+                                    <FormMessage />
+                                  </FormItem>
+                                )}
+                              />
+                              <Button 
+                                type="submit" 
+                                className="w-full rounded-full" 
+                                disabled={isSubmitting}
+                                data-testid="button-submit-quote"
+                              >
+                                {isSubmitting 
+                                  ? (language === 'ar' ? 'جارٍ الإرسال...' : 'Submitting...') 
+                                  : (language === 'ar' ? 'إرسال الطلب' : 'Submit Request')}
+                              </Button>
+                            </form>
+                          </Form>
+                        </div>
+                      </DialogContent>
+                    </Dialog>
                     {index === 0 ? (
                       <Button asChild variant="outline" size="sm" className="rounded-full" data-testid={`button-learn-more-${index}`}>
                         <Link href={language === 'ar' ? '/ar/custom-web-apps/workplace-safety' : '/custom-web-apps/workplace-safety'}>
@@ -595,11 +674,90 @@ export default function CustomWebApps() {
             <p className={`text-lg mb-8 max-w-3xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
               {language === 'ar' ? 'دعنا نبني الحل المثالي لاحتياجات عملك.' : "Let's build the perfect solution for your business needs."}
             </p>
-            <Button asChild variant="secondary" className="rounded-full" size="lg" data-testid="button-cta-request-quote">
-              <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
-              </Link>
-            </Button>
+            <Dialog open={isDemoDialogOpen} onOpenChange={setIsDemoDialogOpen}>
+              <DialogTrigger asChild>
+                <Button variant="secondary" className="rounded-full" size="lg" data-testid="button-cta-request-quote">
+                  {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
+                </Button>
+              </DialogTrigger>
+              <DialogContent className="max-w-md">
+                <div className="p-4">
+                  <h3 className={`text-2xl font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'طلب عرض سعر' : 'Request a Quote'}
+                  </h3>
+                  <p className={`text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' 
+                      ? 'املأ النموذج أدناه وسنتواصل معك قريباً مع عرض سعر مخصص'
+                      : 'Fill out the form below and we\'ll contact you soon with a custom quote'}
+                  </p>
+                  <Form {...demoForm}>
+                    <form onSubmit={demoForm.handleSubmit(onDemoSubmit)} className="space-y-4">
+                      <FormField
+                        control={demoForm.control}
+                        name="name"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>{language === 'ar' ? 'الاسم' : 'Name'}</FormLabel>
+                            <FormControl>
+                              <Input 
+                                placeholder={language === 'ar' ? 'اسمك الكامل' : 'Your full name'} 
+                                {...field} 
+                                data-testid="input-quote-name" 
+                              />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+                      <FormField
+                        control={demoForm.control}
+                        name="email"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>{language === 'ar' ? 'البريد الإلكتروني' : 'Email'}</FormLabel>
+                            <FormControl>
+                              <Input 
+                                placeholder={language === 'ar' ? 'بريدك.الإلكتروني@مثال.com' : 'your.email@example.com'} 
+                                {...field} 
+                                data-testid="input-quote-email" 
+                              />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+                      <FormField
+                        control={demoForm.control}
+                        name="phone"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>{language === 'ar' ? 'رقم الجوال' : 'Mobile Number'}</FormLabel>
+                            <FormControl>
+                              <Input 
+                                placeholder={language === 'ar' ? 'رقم جوالك' : 'Your mobile number'} 
+                                {...field} 
+                                data-testid="input-quote-phone" 
+                              />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+                      <Button 
+                        type="submit" 
+                        className="w-full rounded-full" 
+                        disabled={isSubmitting}
+                        data-testid="button-submit-quote"
+                      >
+                        {isSubmitting 
+                          ? (language === 'ar' ? 'جارٍ الإرسال...' : 'Submitting...') 
+                          : (language === 'ar' ? 'إرسال الطلب' : 'Submit Request')}
+                      </Button>
+                    </form>
+                  </Form>
+                </div>
+              </DialogContent>
+            </Dialog>
           </div>
         </section>
 
