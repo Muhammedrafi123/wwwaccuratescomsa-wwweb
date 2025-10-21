@@ -100,6 +100,7 @@ const SafetyComplianceSystem = lazy(() => import("@/pages/SafetyComplianceSystem
 const TransportationManagementSystem = lazy(() => import("@/pages/TransportationManagementSystem"));
 const WhatsAppTicketSystem = lazy(() => import("@/pages/WhatsAppTicketSystem"));
 const EnterpriseServiceDesk = lazy(() => import("@/pages/EnterpriseServiceDesk"));
+const CalibrationCertificateSystem = lazy(() => import("@/pages/CalibrationCertificateSystem"));
 const Clients = lazy(() => import("@/pages/Clients"));
 const Locations = lazy(() => import("@/pages/Locations"));
 
@@ -180,6 +181,7 @@ function Router() {
           <Route path="/custom-web-apps/transportation-management" component={TransportationManagementSystem} />
           <Route path="/custom-web-apps/whatsapp-ticket-system" component={WhatsAppTicketSystem} />
           <Route path="/custom-web-apps/enterprise-service-desk" component={EnterpriseServiceDesk} />
+          <Route path="/custom-web-apps/calibration-certificate-system" component={CalibrationCertificateSystem} />
           
           {/* Landing Pages Routes */}
           <Route path="/odoo-saudi-arabia" component={GoogleAdsLanding} />
@@ -285,6 +287,7 @@ function Router() {
           <Route path="/ar/custom-web-apps/transportation-management" component={TransportationManagementSystem} />
           <Route path="/ar/custom-web-apps/whatsapp-ticket-system" component={WhatsAppTicketSystem} />
           <Route path="/ar/custom-web-apps/enterprise-service-desk" component={EnterpriseServiceDesk} />
+          <Route path="/ar/custom-web-apps/calibration-certificate-system" component={CalibrationCertificateSystem} />
           
           {/* Arabic Landing Pages Routes */}
           <Route path="/ar/odoo-saudi-arabia" component={GoogleAdsLanding} />

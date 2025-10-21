@@ -1,0 +1,65 @@
+What CalibrateX Does
+CalibrateX is a comprehensive calibration certificate management system designed for businesses that need to create, manage, and issue professional calibration certificates. Here's what it offers:
+Core Features:
+Certificate Generation - Create three types of certificates:
+Test Certificates (equipment validation & testing)
+Inspection Certificates (compliance & safety assessments)
+Calibration Certificates (precision measurement equipment)
+Customer & Equipment Management - Track customers and their machinery/equipment
+Template-Based System - Consistent, professional certificates using pre-defined templates
+PDF Export & Printing - Download certificates as PDFs or print directly
+QR Code Integration - Each certificate gets a QR code for public verification
+User & Permission Management - Role-based access control (Admin, Staff, Client users)
+Advanced Dashboard - Analytics, trends, and activity tracking
+Master Data Management - Manage machines, manufacturers, and other reference data
+
+Suggested Screenshots for Marketing Webpage on accurates.com.sa
+Screenshot 1: Hero/Landing View
+What to capture: The certificate selection page showing the three colorful certificate type cards (Test, Inspection, Calibration)
+Purpose: First impression - shows the clean, modern interface and main service offerings
+Marketing message: "Professional Calibration Certificate Management - All Types in One Platform"
+Screenshot 2: Certificate Creation Form
+What to capture: The certificate generation form with all fields filled in
+Purpose: Shows the comprehensive data capture capabilities
+Marketing message: "Streamlined Data Entry with Smart Auto-Fill Features"
+Screenshot 3: Live Certificate Preview
+What to capture: The professional certificate preview with company header, details, and QR code
+Purpose: Demonstrates the professional output quality
+Marketing message: "Professional, Compliant Certificates Every Time"
+Screenshot 4: Admin Dashboard
+What to capture: The dashboard with charts, metrics, and statistics
+Purpose: Shows business intelligence and analytics capabilities
+Marketing message: "Real-Time Analytics & Performance Tracking"
+Screenshot 5: Customer Management
+What to capture: The customers list page with search and filter options
+Purpose: Demonstrates CRM-like capabilities
+Marketing message: "Complete Customer & Equipment Database Management"
+Screenshot 6: User & Permission Management
+What to capture: The users management page showing role-based access control
+Purpose: Highlights security and multi-user capabilities
+Marketing message: "Secure, Role-Based Access Control for Your Team"
+Screenshot 7: Documents/Certificates List
+What to capture: The certificates archive with search, filter, and export options
+Purpose: Shows document management and organization
+Marketing message: "Searchable Certificate Archive - Never Lose a Record"
+Screenshot 8: Mobile/Responsive View
+What to capture: Certificate preview or dashboard on mobile device
+Purpose: Emphasizes accessibility from any device
+Marketing message: "Access Anywhere - Desktop, Tablet, or Mobile"
+Screenshot 9: PDF Export Example
+What to capture: A downloaded PDF certificate ready for printing
+Purpose: Shows the final deliverable quality
+Marketing message: "Print-Ready Professional Certificates in Seconds"
+Screenshot 10: Public Certificate Verification
+What to capture: The public certificate view accessed via QR code
+Purpose: Demonstrates transparency and verification features
+Marketing message: "QR Code Verification for Instant Certificate Authentication"
+
+Recommended Marketing Page Structure for accurates.com.sa:
+Hero Section - Screenshot #1 + headline: "Streamline Your Calibration Certificate Management"
+Key Benefits - 3-4 benefits with icons
+Feature Showcase - Screenshots #2-#7 with descriptions
+Industry Applications - Who benefits (testing labs, calibration companies, manufacturers)
+Technical Specs - Modern tech stack, security, compliance
+Integration - Can integrate with Odoo ERP systems (your specialty!)
+Pricing/Demo CTA - "Request a Demo" or "Get Started"
