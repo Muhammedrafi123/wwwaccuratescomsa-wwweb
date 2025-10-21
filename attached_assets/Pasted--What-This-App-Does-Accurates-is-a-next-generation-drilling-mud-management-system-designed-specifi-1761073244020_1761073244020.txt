@@ -1,0 +1,114 @@
+
+What This App Does
+Accurates is a next-generation drilling mud management system designed specifically for the Saudi Arabian market. It replaces legacy MudPro software with a modern, comprehensive platform that manages multi-rig drilling operations.
+Core Capabilities:
+📊 Real-Time Operations Monitoring
+Live tracking of 12 drilling rigs across major Saudi oil fields (Ghawar, Safaniya, Shaybah, etc.)
+Real-time mud properties monitoring (density, viscosity, pH, gel strength)
+Interactive map with live rig status indicators
+Instant alerts and notifications for critical parameters
+📦 Comprehensive Management
+Inventory tracking for 15 types of drilling materials
+Employee database and shift scheduling
+Cost analysis and budget optimization
+Safety inspection and incident reporting
+Equipment performance logging
+📈 Analytics & Reporting
+30+ report types across operational, financial, safety, and compliance categories
+Advanced data visualization with interactive charts
+Performance trends and predictive insights
+Executive dashboards with KPIs
+🌍 Saudi Arabia Optimized
+Bilingual interface (English/Arabic) with RTL support
+Currency in Saudi Riyals (SAR)
+Localized for Saudi oil field operations
+Compliant with local regulations
+👥 Team Collaboration
+Role-based access control (Admin, Manager, Supervisor, Engineer, Operator)
+Team chat with real-time messaging
+Voice/video calls and screen sharing
+Activity audit logs for compliance
+
+Suggested Screenshots for Marketing Webpage
+1. Hero Screenshot - Dashboard Overview
+The first thing visitors should see
+Capture the main dashboard with animated welcome section
+Show KPI cards (active rigs, alerts, cost metrics)
+Include live operations chart
+Highlight the modern purple/blue gradient design
+Why: Demonstrates the "WOW factor" and modern interface immediately
+2. Live Map View
+Show geographical intelligence
+Interactive map with all 12 rig markers across Saudi Arabia
+Status indicators (active, maintenance, offline)
+Click on a rig to show quick stats popup
+Why: Visualizes multi-rig operations at a glance - unique differentiator
+3. Multi-Rig Operations View
+Enterprise-scale capability
+Grid of all 12 rigs with real-time status cards
+Show diversity of locations and operational statuses
+Color-coded health indicators
+Why: Proves the system handles complex multi-rig operations
+4. Rig Detail Page - Mud Properties
+Technical depth and precision
+Complete mud properties dashboard for one rig
+Show target ranges vs actual values with progress bars
+Color-coded warnings (OK/Warning/Critical)
+Professional drilling terminology (ppg, sec/qt, ECD)
+Why: Demonstrates technical sophistication and industry expertise
+5. Analytics Dashboard
+Data-driven decision making
+Multiple interactive charts (line, bar, pie, radar)
+Trend analysis over time
+Performance metrics and comparisons
+Why: Shows business intelligence capabilities
+6. Cost Analysis Page
+Financial control
+Budget tracking and variance analysis
+Cost breakdown by category
+Spending trends over time
+SAR currency display
+Why: Addresses executive concerns about ROI and cost management
+7. Inventory Management
+Material control
+15 materials with visual stock indicators
+Low stock warnings
+Material categories and pricing in SAR
+Why: Shows operational efficiency and supply chain management
+8. Mobile/Bilingual View (Split Screen)
+Accessibility and localization
+Side-by-side: English interface on left, Arabic (RTL) on right
+Show same page in both languages
+Why: Highlights Saudi Arabia localization and accessibility
+9. User Management & Permissions
+Security and governance
+User administration interface
+Role-based access control matrix
+Activity audit log
+Why: Demonstrates enterprise-grade security and compliance
+10. Data Entry Forms
+Ease of use
+Show one of the clean, modern forms (e.g., Daily Drilling Report)
+Modern UI with validation
+Touch-friendly design
+Why: Proves the system is user-friendly for field personnel
+11. Team Chat & Collaboration
+Modern teamwork
+Real-time messaging interface
+@mentions, reactions, channels
+Online status indicators
+Why: Shows it's more than just data - it's a collaboration platform
+12. Before & After Comparison
+Transformation story
+Side-by-side: Legacy MudPro interface vs Accurates
+Highlight the dramatic UX improvement
+Why: Most powerful marketing tool - shows the transformation
+
+Recommended Screenshot Organization for Marketing Page
+Section 1: Hero → Dashboard screenshot with tagline
+Section 2: Features Grid → 4-6 key feature screenshots
+Section 3: Deep Dive → 2-3 detailed capability screenshots
+Section 4: Localization → Bilingual showcase
+Section 5: Security → User management screenshot
+Section 6: Testimonial/Social Proof → Before/after comparison
+Each screenshot should be high-quality, show real-looking data (using the 12 Saudi rigs dummy data), and emphasize the modern purple/blue aesthetic with smooth animations captured.

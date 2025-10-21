@@ -289,6 +289,12 @@ export default function CustomWebApps() {
                           {language === 'ar' ? 'معرفة المزيد' : 'Learn More'}
                         </Link>
                       </Button>
+                    ) : index === 5 ? (
+                      <Button asChild variant="outline" size="sm" className="rounded-full" data-testid={`button-learn-more-${index}`}>
+                        <Link href={language === 'ar' ? '/ar/custom-web-apps/rig-management-system' : '/custom-web-apps/rig-management-system'}>
+                          {language === 'ar' ? 'معرفة المزيد' : 'Learn More'}
+                        </Link>
+                      </Button>
                     ) : (
                       <Button variant="outline" size="sm" className="rounded-full" disabled data-testid={`button-learn-more-${index}`}>
                         {language === 'ar' ? 'معرفة المزيد (قريباً)' : 'Learn More (Coming Soon)'}
