@@ -18,10 +18,10 @@ import {
   Mail,
   Phone,
   MapPin,
-  ExternalLink,
-  Building2
+  ExternalLink
 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import industrySALogo from "@assets/Industry SA Logo_1761069181920.jpg";
 import { useState } from "react";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -315,11 +315,15 @@ export default function CustomWebApps() {
               </p>
 
               <div className="flex justify-center mb-8">
-                <div className="bg-gradient-to-r from-green-600 to-green-800 text-white px-6 py-3 rounded-lg inline-flex items-center gap-3">
-                  <Building2 className="h-8 w-8" />
+                <div className="bg-white px-8 py-6 rounded-lg inline-flex items-center gap-4 shadow-md border border-gray-200">
+                  <img 
+                    src={industrySALogo} 
+                    alt="Industry.sa Logo" 
+                    className="h-16 w-auto object-contain"
+                  />
                   <div>
-                    <div className="font-black text-xl">Industry.sa</div>
-                    <div className="text-sm">
+                    <div className="font-black text-xl text-gray-900">Industry.sa</div>
+                    <div className="text-sm text-gray-600">
                       {language === 'ar' ? 'وزارة الصناعة والثروة المعدنية' : 'Ministry of Industry & Mineral Resources'}
                     </div>
                   </div>
