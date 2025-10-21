@@ -300,79 +300,79 @@ export default function CustomWebApps() {
         </section>
 
         {/* Government Support Section */}
-        <section className="py-16 bg-white">
+        <section className="py-12 bg-white">
           <div className="container mx-auto px-4">
-            <div className={`max-w-4xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
-              <h2 className={`text-3xl font-black text-[#000000] text-center mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
+            <div className="max-w-6xl mx-auto">
+              <h2 className="text-3xl font-black text-[#000000] text-center mb-3">
                 {language === 'ar' ? 'حلول مدعومة من الحكومة' : 'Government-Supported Solutions'}
               </h2>
-              <p className={`text-lg text-gray-700 mb-8 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+              <p className="text-lg text-gray-700 mb-8 text-center max-w-3xl mx-auto">
                 {language === 'ar'
                   ? 'أكيوريت هي مزود خدمة مسجل على منصة Industry.sa، تقدم حلولاً مدعومة من الحكومة لعملك.'
                   : 'Accurates is a registered service provider on the Industry.sa platform, offering government-supported solutions for your business.'}
               </p>
 
-              <div className="flex justify-center mb-8">
-                <div className="bg-white px-8 py-6 rounded-lg inline-flex items-center gap-4 shadow-md border border-gray-200">
-                  <img 
-                    src={industrySALogo} 
-                    alt="Industry.sa Logo" 
-                    className="h-16 w-auto object-contain"
-                  />
-                  <div>
-                    <div className="font-black text-xl text-gray-900">Industry.sa</div>
-                    <div className="text-sm text-gray-600">
-                      {language === 'ar' ? 'وزارة الصناعة والثروة المعدنية' : 'Ministry of Industry & Mineral Resources'}
+              <div className={`flex flex-col lg:flex-row gap-8 items-center ${language === 'ar' ? 'lg:flex-row-reverse' : ''}`}>
+                {/* Logo Card */}
+                <div className="lg:w-1/3">
+                  <div className="bg-white p-6 rounded-lg inline-flex flex-col items-center gap-4 shadow-md border border-gray-200 w-full">
+                    <img 
+                      src={industrySALogo} 
+                      alt="Industry.sa Logo" 
+                      className="h-20 w-auto object-contain"
+                    />
+                    <div className="text-center">
+                      <div className="font-black text-xl text-gray-900">Industry.sa</div>
+                      <div className="text-sm text-gray-600">
+                        {language === 'ar' ? 'وزارة الصناعة والثروة المعدنية' : 'Ministry of Industry & Mineral Resources'}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Benefits */}
+                <div className="lg:w-2/3">
+                  <div className="bg-gray-50 rounded-lg p-6">
+                    <h3 className={`text-lg font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar' ? 'فوائد التسجيل الحكومي' : 'Government Registration Benefits'}
+                    </h3>
+                    <p className={`text-gray-700 text-sm mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                      {language === 'ar'
+                        ? 'هذا التسجيل مفيد لأنه يعني أن العملاء لن يضطروا إلى دفع المبلغ الكامل لنا؛ سيحصلون على دعم / إعانة حكومية.'
+                        : "This registration is beneficial because it means clients won't have to pay the full amount to us; they will get some government support/subsidy."}
+                    </p>
+                    
+                    <div className="grid grid-cols-3 gap-4">
+                      <div className="text-center">
+                        <div className="bg-primary/10 w-12 h-12 mx-auto rounded-full flex items-center justify-center mb-2">
+                          <CheckCircle2 className="h-6 w-6 text-primary" />
+                        </div>
+                        <h4 className="font-bold text-sm text-[#000000]">
+                          {language === 'ar' ? 'مسجل رسمياً' : 'Officially Registered'}
+                        </h4>
+                      </div>
+                      <div className="text-center">
+                        <div className="bg-primary/10 w-12 h-12 mx-auto rounded-full flex items-center justify-center mb-2">
+                          <Shield className="h-6 w-6 text-primary" />
+                        </div>
+                        <h4 className="font-bold text-sm text-[#000000]">
+                          {language === 'ar' ? 'دعم حكومي' : 'Government Support'}
+                        </h4>
+                      </div>
+                      <div className="text-center">
+                        <div className="bg-primary/10 w-12 h-12 mx-auto rounded-full flex items-center justify-center mb-2">
+                          <TrendingUp className="h-6 w-6 text-primary" />
+                        </div>
+                        <h4 className="font-bold text-sm text-[#000000]">
+                          {language === 'ar' ? 'إعانات متاحة' : 'Subsidies Available'}
+                        </h4>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <div className="bg-gray-50 rounded-lg p-8 mb-8">
-                <h3 className={`text-xl font-black text-[#000000] mb-6 text-center ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? 'فوائد التسجيل الحكومي' : 'Government Registration Benefits'}
-                </h3>
-                <p className={`text-gray-700 mb-6 text-center ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar'
-                    ? 'هذا التسجيل مفيد لأنه يعني أن العملاء لن يضطروا إلى دفع المبلغ الكامل لنا؛ سيحصلون على دعم / إعانة حكومية.'
-                    : "This registration is beneficial because it means clients won't have to pay the full amount to us; they will get some government support/subsidy."}
-                </p>
-                
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  <div className="text-center">
-                    <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
-                      <CheckCircle2 className="h-8 w-8 text-primary" />
-                    </div>
-                    <h4 className="font-black text-[#000000] mb-2">
-                      {language === 'ar' ? 'مسجل رسمياً' : 'Officially Registered'}
-                    </h4>
-                  </div>
-                  <div className="text-center">
-                    <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
-                      <Shield className="h-8 w-8 text-primary" />
-                    </div>
-                    <h4 className="font-black text-[#000000] mb-2">
-                      {language === 'ar' ? 'دعم حكومي' : 'Government Support'}
-                    </h4>
-                  </div>
-                  <div className="text-center">
-                    <div className="bg-primary/10 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
-                      <TrendingUp className="h-8 w-8 text-primary" />
-                    </div>
-                    <h4 className="font-black text-[#000000] mb-2">
-                      {language === 'ar' ? 'إعانات متاحة' : 'Subsidies Available'}
-                    </h4>
-                  </div>
-                </div>
-              </div>
-
-              <p className={`text-gray-700 mb-8 text-center ${language === 'ar' ? 'text-right' : ''}`}>
-                {language === 'ar'
-                  ? 'نحن فخورون بأن نكون جزءاً من منصة Industry.sa الرسمية، مما يتيح لنا تقديم حلول مدعومة من الحكومة لعملائنا في المملكة العربية السعودية.'
-                  : 'We are proud to be part of the official Industry.sa platform, enabling us to provide government-supported solutions to our clients in Saudi Arabia.'}
-              </p>
-
-              <div className="text-center">
+              <div className="text-center mt-6">
                 <Button asChild variant="outline" size="lg" className="rounded-full" data-testid="button-visit-industry-sa">
                   <a href="https://www.industry.gov.sa" target="_blank" rel="noopener noreferrer">
                     {language === 'ar' ? 'زيارة منصة Industry.sa' : 'Visit Industry.sa Platform'}
