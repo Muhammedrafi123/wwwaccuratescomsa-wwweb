@@ -62,6 +62,18 @@ import dataEntry from "@assets/Data Entry_1761073216604.jpg";
 import fileManager from "@assets/File Manager_1761073216605.jpg";
 import userManagement from "@assets/User Management_1761073216606.jpg";
 
+const getDemoRequestSchema = (language: string) => z.object({
+  name: z.string().min(2, { 
+    message: language === 'ar' ? "الاسم يجب أن يكون على الأقل حرفين." : "Name must be at least 2 characters." 
+  }),
+  email: z.string().email({ 
+    message: language === 'ar' ? "يرجى إدخال عنوان بريد إلكتروني صحيح." : "Please enter a valid email address." 
+  }),
+  phone: z.string().min(7, { 
+    message: language === 'ar' ? "يرجى إدخال رقم هاتف صحيح." : "Please enter a valid phone number." 
+  }),
+});
+
 const getContactFormSchema = (language: string) => z.object({
   name: z.string().min(2, { 
     message: language === 'ar' ? "الاسم يجب أن يكون على الأقل حرفين." : "Name must be at least 2 characters." 
@@ -78,14 +90,26 @@ const getContactFormSchema = (language: string) => z.object({
   }),
 });
 
+type DemoRequestValues = z.infer<ReturnType<typeof getDemoRequestSchema>>;
 type ContactFormValues = z.infer<ReturnType<typeof getContactFormSchema>>;
 
 export default function RigManagementSystem() {
   const { language } = useLanguage();
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isDemoDialogOpen, setIsDemoDialogOpen] = useState(false);
 
+  const demoRequestSchema = getDemoRequestSchema(language);
   const contactFormSchema = getContactFormSchema(language);
+
+  const demoForm = useForm<DemoRequestValues>({
+    resolver: zodResolver(demoRequestSchema),
+    defaultValues: {
+      name: "",
+      email: "",
+      phone: "",
+    },
+  });
 
   const form = useForm<ContactFormValues>({
     resolver: zodResolver(contactFormSchema),
@@ -97,6 +121,33 @@ export default function RigManagementSystem() {
       message: "",
     },
   });
+
+  async function onDemoSubmit(data: DemoRequestValues) {
+    setIsSubmitting(true);
+    try {
+      await apiRequest("POST", "/api/contact", {
+        ...data,
+        message: language === 'ar' 
+          ? 'طلب عرض توضيحي لنظام إدارة منصات الحفر'
+          : 'Request demo for Rig Management System'
+      });
+      toast({
+        title: language === 'ar' ? "تم إرسال الطلب بنجاح!" : "Request sent successfully!",
+        description: language === 'ar' ? "سنتواصل معك قريباً لجدولة العرض التوضيحي." : "We'll contact you soon to schedule your demo.",
+        variant: "default",
+      });
+      demoForm.reset();
+      setIsDemoDialogOpen(false);
+    } catch (error) {
+      toast({
+        title: language === 'ar' ? "خطأ في إرسال الطلب" : "Error sending request",
+        description: language === 'ar' ? "يرجى المحاولة مرة أخرى لاحقاً." : "Please try again later.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+  }
 
   async function onSubmit(data: ContactFormValues) {
     setIsSubmitting(true);
@@ -367,11 +418,90 @@ export default function RigManagementSystem() {
                   : 'Comprehensive drilling mud management system for multi-rig operations in Saudi Arabia with real-time monitoring, advanced analytics, and full Arabic support'}
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100" data-testid="button-hero-request-demo">
-                  <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                    {language === 'ar' ? 'طلب عرض توضيحي' : 'Request Demo'}
-                  </Link>
-                </Button>
+                <Dialog open={isDemoDialogOpen} onOpenChange={setIsDemoDialogOpen}>
+                  <DialogTrigger asChild>
+                    <Button size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100" data-testid="button-hero-request-demo">
+                      {language === 'ar' ? 'طلب عرض توضيحي' : 'Request Demo'}
+                    </Button>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-md">
+                    <div className="p-4">
+                      <h3 className={`text-2xl font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'طلب عرض توضيحي' : 'Request a Demo'}
+                      </h3>
+                      <p className={`text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' 
+                          ? 'املأ النموذج أدناه وسنتواصل معك قريباً'
+                          : 'Fill out the form below and we\'ll contact you soon'}
+                      </p>
+                      <Form {...demoForm}>
+                        <form onSubmit={demoForm.handleSubmit(onDemoSubmit)} className="space-y-4">
+                          <FormField
+                            control={demoForm.control}
+                            name="name"
+                            render={({ field }) => (
+                              <FormItem>
+                                <FormLabel>{language === 'ar' ? 'الاسم' : 'Name'}</FormLabel>
+                                <FormControl>
+                                  <Input 
+                                    placeholder={language === 'ar' ? 'اسمك الكامل' : 'Your full name'} 
+                                    {...field} 
+                                    data-testid="input-demo-name" 
+                                  />
+                                </FormControl>
+                                <FormMessage />
+                              </FormItem>
+                            )}
+                          />
+                          <FormField
+                            control={demoForm.control}
+                            name="email"
+                            render={({ field }) => (
+                              <FormItem>
+                                <FormLabel>{language === 'ar' ? 'البريد الإلكتروني' : 'Email'}</FormLabel>
+                                <FormControl>
+                                  <Input 
+                                    placeholder={language === 'ar' ? 'بريدك.الإلكتروني@مثال.com' : 'your.email@example.com'} 
+                                    {...field} 
+                                    data-testid="input-demo-email" 
+                                  />
+                                </FormControl>
+                                <FormMessage />
+                              </FormItem>
+                            )}
+                          />
+                          <FormField
+                            control={demoForm.control}
+                            name="phone"
+                            render={({ field }) => (
+                              <FormItem>
+                                <FormLabel>{language === 'ar' ? 'رقم الجوال' : 'Mobile Number'}</FormLabel>
+                                <FormControl>
+                                  <Input 
+                                    placeholder={language === 'ar' ? 'رقم جوالك' : 'Your mobile number'} 
+                                    {...field} 
+                                    data-testid="input-demo-phone" 
+                                  />
+                                </FormControl>
+                                <FormMessage />
+                              </FormItem>
+                            )}
+                          />
+                          <Button 
+                            type="submit" 
+                            className="w-full rounded-full" 
+                            disabled={isSubmitting}
+                            data-testid="button-submit-demo"
+                          >
+                            {isSubmitting 
+                              ? (language === 'ar' ? 'جارٍ الإرسال...' : 'Submitting...') 
+                              : (language === 'ar' ? 'إرسال الطلب' : 'Submit Request')}
+                          </Button>
+                        </form>
+                      </Form>
+                    </div>
+                  </DialogContent>
+                </Dialog>
                 <Button asChild size="lg" variant="outline" className="rounded-full bg-transparent border-2 border-white text-white hover:bg-white/10" data-testid="button-hero-learn-more">
                   <a href="#features">
                     {language === 'ar' ? 'معرفة المزيد' : 'Learn More'}
@@ -1057,11 +1187,90 @@ export default function RigManagementSystem() {
             <p className={`text-lg mb-8 max-w-3xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
               {language === 'ar' ? 'احصل على عرض توضيحي شخصي واكتشف كيف يمكن لنظامنا تحسين كفاءة الحفر' : 'Get a personalized demo and discover how our system can improve drilling efficiency'}
             </p>
-            <Button asChild variant="secondary" className="rounded-full" size="lg" data-testid="button-cta-request-demo">
-              <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                {language === 'ar' ? 'طلب عرض توضيحي' : 'Request a Demo'}
-              </Link>
-            </Button>
+            <Dialog open={isDemoDialogOpen} onOpenChange={setIsDemoDialogOpen}>
+              <DialogTrigger asChild>
+                <Button variant="secondary" className="rounded-full" size="lg" data-testid="button-cta-request-demo">
+                  {language === 'ar' ? 'طلب عرض توضيحي' : 'Request a Demo'}
+                </Button>
+              </DialogTrigger>
+              <DialogContent className="max-w-md">
+                <div className="p-4">
+                  <h3 className={`text-2xl font-black text-[#000000] mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'طلب عرض توضيحي' : 'Request a Demo'}
+                  </h3>
+                  <p className={`text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' 
+                      ? 'املأ النموذج أدناه وسنتواصل معك قريباً'
+                      : 'Fill out the form below and we\'ll contact you soon'}
+                  </p>
+                  <Form {...demoForm}>
+                    <form onSubmit={demoForm.handleSubmit(onDemoSubmit)} className="space-y-4">
+                      <FormField
+                        control={demoForm.control}
+                        name="name"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>{language === 'ar' ? 'الاسم' : 'Name'}</FormLabel>
+                            <FormControl>
+                              <Input 
+                                placeholder={language === 'ar' ? 'اسمك الكامل' : 'Your full name'} 
+                                {...field} 
+                                data-testid="input-demo-name" 
+                              />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+                      <FormField
+                        control={demoForm.control}
+                        name="email"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>{language === 'ar' ? 'البريد الإلكتروني' : 'Email'}</FormLabel>
+                            <FormControl>
+                              <Input 
+                                placeholder={language === 'ar' ? 'بريدك.الإلكتروني@مثال.com' : 'your.email@example.com'} 
+                                {...field} 
+                                data-testid="input-demo-email" 
+                              />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+                      <FormField
+                        control={demoForm.control}
+                        name="phone"
+                        render={({ field }) => (
+                          <FormItem>
+                            <FormLabel>{language === 'ar' ? 'رقم الجوال' : 'Mobile Number'}</FormLabel>
+                            <FormControl>
+                              <Input 
+                                placeholder={language === 'ar' ? 'رقم جوالك' : 'Your mobile number'} 
+                                {...field} 
+                                data-testid="input-demo-phone" 
+                              />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+                      <Button 
+                        type="submit" 
+                        className="w-full rounded-full" 
+                        disabled={isSubmitting}
+                        data-testid="button-submit-demo"
+                      >
+                        {isSubmitting 
+                          ? (language === 'ar' ? 'جارٍ الإرسال...' : 'Submitting...') 
+                          : (language === 'ar' ? 'إرسال الطلب' : 'Submit Request')}
+                      </Button>
+                    </form>
+                  </Form>
+                </div>
+              </DialogContent>
+            </Dialog>
           </div>
         </section>
 
