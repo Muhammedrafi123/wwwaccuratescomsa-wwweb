@@ -1,0 +1,75 @@
+What This Application Does
+This is a WhatsApp-Based Ticket Management System specifically designed for battery manufacturing operations in Saudi Arabia. It's a comprehensive solution that combines mobile-first WhatsApp interactions with powerful web-based monitoring and analytics.
+Core Functionality:
+For Field Workers (via WhatsApp):
+Report safety incidents, breakdowns, quality issues, and other problems directly through WhatsApp
+Accept and close tickets without leaving the production floor
+Receive real-time notifications and updates
+No training required - uses familiar WhatsApp interface
+For Management (Web Dashboard):
+Real-time monitoring of all tickets across departments
+Automatic SLA-based escalation system (15min → 30min → 1hr → 2hrs)
+Advanced analytics and performance metrics
+Team performance tracking
+Comprehensive reporting and data export
+Full configuration of departments, users, equipment, and escalation rules
+Smart Features:
+Automatic ticket routing to relevant departments
+Multi-level escalation notifications to supervisors and managers
+SLA compliance tracking
+Equipment and plant area management
+Integration with manufacturing operations (electrode coating, cell assembly, electrolyte filling, etc.)
+
+Suggested Screenshots for Marketing Webpage (accurates.com.sa)
+Here are the key screenshots you should capture to showcase this system:
+1. Hero Section Screenshot
+Page: Dashboard (/)
+What to show: The main dashboard with animated metrics cards showing Open, Accepted, Escalated, and Closed tickets, along with the charts (department distribution and status breakdown)
+Why: This shows the power and professional design at first glance
+2. WhatsApp Integration Screenshot
+What to capture: A mobile phone mockup showing WhatsApp conversations with:
+Ticket creation flow
+Acceptance/closure commands
+Escalation notifications
+Why: This demonstrates the unique mobile-first approach
+3. Real-Time Ticket Monitoring
+Page: Alerts (/alerts)
+What to show: The ticket list with filters, search, and status badges
+Why: Shows comprehensive ticket management capabilities
+4. Advanced Analytics Dashboard
+Page: Analytics (/analytics)
+What to show: The metrics cards and charts showing 7-day and 30-day trends, issue type breakdown, and resolution times
+Why: Demonstrates data-driven decision making
+5. SLA Compliance Tracking
+Page: SLA Compliance (/sla-compliance)
+What to show: SLA metrics, compliance rates, at-risk tickets table
+Why: Highlights the automated escalation system and compliance monitoring
+6. Team Performance
+Page: Team Performance (/team-performance)
+What to show: Leaderboard with technician rankings, performance metrics, and department statistics
+Why: Shows how it drives accountability and productivity
+7. Configuration Management
+Pages: Departments, Plant Areas, Machines, Escalation Rules
+What to show: Split-screen or grid showing the different configuration modules
+Why: Demonstrates flexibility and customization
+8. Reports & Export
+Page: Export Center (/export-center)
+What to show: Report templates, export options, and scheduled reports
+Why: Shows enterprise-level reporting capabilities
+9. Mobile-Responsive View
+What to show: The dashboard on a tablet or mobile device
+Why: Demonstrates cross-platform accessibility
+10. Dark Mode Toggle
+What to show: Side-by-side comparison of light and dark modes
+Why: Shows modern UI/UX design considerations
+
+Recommended Marketing Page Structure
+Hero Section - Dashboard screenshot + "Manage Your Manufacturing Operations Through WhatsApp"
+Problem/Solution - Show before/after scenario
+WhatsApp Integration - Phone mockup with WhatsApp conversations
+Key Features Grid - 4-6 feature highlights with mini screenshots
+Analytics Power - Large analytics dashboard screenshot
+Industry-Specific - Battery manufacturing context with plant areas/machines
+Social Proof - (If applicable)
+CTA - Contact/Demo request form
+Would you like me to help you capture these screenshots or create any specific content for the marketing page?
