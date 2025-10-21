@@ -169,6 +169,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "Odoo Project Example | Step-by-Step Implementation Guide",
       description: "Real-world Odoo project implementation example with detailed steps, timeline, and best practices for successful ERP deployment.",
       keywords: "Odoo project example, implementation case study, ERP project management, implementation timeline"
+    },
+    "/custom-web-apps": {
+      title: "Custom Web Apps | Enterprise Solutions for Saudi Businesses",
+      description: "Enterprise-grade custom web applications tailored for Saudi businesses. Industry.sa government-supported solutions for workplace safety, transportation, service desk, and more.",
+      keywords: "custom web applications Saudi Arabia, enterprise web development, Industry.sa solutions, business web apps, government-supported software"
     }
   };
 
@@ -203,6 +208,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "أسعار تنفيذ أودو | تكاليف ERP الشفافة في السعودية",
       description: "احصل على أسعار تنفيذ أودو الشفافة مع حاسبة التكلفة التفاعلية. وحدات أساسية من 7,000 ريال مع خصومات متدرجة. حلول ERP احترافية مصممة لعملك.",
       keywords: "أسعار تنفيذ أودو, تكاليف ERP السعودية, حاسبة أسعار أودو, تكاليف التنفيذ, أسعار وحدات أودو"
+    },
+    "/ar/custom-web-apps": {
+      title: "تطبيقات ويب مخصصة | حلول مؤسسية للشركات السعودية",
+      description: "تطبيقات ويب مخصصة على مستوى المؤسسات مصممة للشركات السعودية. حلول مدعومة من Industry.sa للسلامة المهنية والنقل ومكتب الخدمة والمزيد.",
+      keywords: "تطبيقات ويب مخصصة السعودية, تطوير ويب للمؤسسات, حلول Industry.sa, تطبيقات أعمال, برمجيات مدعومة حكومياً"
     }
   };
 

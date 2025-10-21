@@ -84,6 +84,7 @@ Preferred communication style: Simple, everyday language.
 - **Hreflang Implementation:** Complete multilingual SEO with proper Arabic/English language detection and hreflang tags. Arabic pages correctly served with lang="ar" attribute and proper alternate language links (August 2025).
 - **SEO Validation Success:** Ubersuggest and search engines now successfully indexing unique, optimized content for all pages, confirming resolution of the meta tag duplication crisis.
 - **Company Name Correction:** Fixed all references from "Accurates Management System" to correct "Accurate Management System" across database entries, server-side content, email templates, and client components. Search engines now display the correct company name consistently (August 2025).
+- **Custom Web Apps Section SEO:** Added proper server-side meta tag injection for /custom-web-apps and /ar/custom-web-apps pages to ensure correct title and description when shared on social media platforms. Implemented bilingual SEO with unique titles highlighting "Enterprise Solutions for Saudi Businesses" and Industry.sa government-supported solutions (October 2025).
 
 ## External Dependencies
 
