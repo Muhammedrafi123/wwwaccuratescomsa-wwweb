@@ -217,22 +217,20 @@ export default function CustomWebApps() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4 py-16 md:py-24">
-            <div className={`flex flex-col md:flex-row md:justify-between md:items-center ${language === 'ar' ? 'md:flex-row-reverse' : ''}`}>
-              <div className={`md:w-1/2 mb-10 md:mb-0 ${language === 'ar' ? 'text-right' : ''}`}>
-                <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
-                  {language === 'ar' ? 'تطبيقات ويب مخصصة من أكيوريت' : 'Custom Web Apps from Accurates'}
-                </h1>
-                <p className={`text-lg mb-6 max-w-xl ${language === 'ar' ? 'mr-0 ml-auto' : ''}`}>
-                  {language === 'ar' 
-                    ? 'حلول مخصصة على مستوى المؤسسات مصممة للشركات السعودية وما بعدها.'
-                    : 'Enterprise-grade custom solutions tailored for Saudi businesses and beyond.'}
-                </p>
-                <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100" data-testid="button-hero-request-quote">
-                  <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                    {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
-                  </Link>
-                </Button>
-              </div>
+            <div className="max-w-3xl mx-auto text-center">
+              <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
+                {language === 'ar' ? 'تطبيقات ويب مخصصة من أكيوريت' : 'Custom Web Apps from Accurates'}
+              </h1>
+              <p className="text-lg mb-6 mx-auto">
+                {language === 'ar' 
+                  ? 'حلول مخصصة على مستوى المؤسسات مصممة للشركات السعودية وما بعدها.'
+                  : 'Enterprise-grade custom solutions tailored for Saudi businesses and beyond.'}
+              </p>
+              <Button asChild size="lg" className="rounded-full bg-white text-primary hover:bg-gray-100" data-testid="button-hero-request-quote">
+                <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                  {language === 'ar' ? 'طلب عرض سعر' : 'Request Quote'}
+                </Link>
+              </Button>
             </div>
           </div>
         </section>
