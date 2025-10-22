@@ -135,7 +135,7 @@ export default function Solutions() {
             <div className="bg-gradient-to-r from-orange-500 to-red-500 text-white p-6">
               <div className="flex items-center mb-3">
                 <OrderTrackerIcon className="h-8 w-8 mr-3" />
-                <h3 className="text-xl font-black">
+                <h3 className="text-2xl font-black">
                   {language === 'en' 
                     ? "Light and Heavy Equipment Rental" 
                     : "تأجير المعدات الخفيفة والثقيلة"}
@@ -177,7 +177,7 @@ export default function Solutions() {
             <div className="bg-gradient-to-r from-yellow-500 to-orange-500 text-white p-6">
               <div className="flex items-center mb-3">
                 <QualityControlIcon className="h-8 w-8 mr-3" />
-                <h3 className="text-xl font-black">
+                <h3 className="text-2xl font-black">
                   {language === 'en' 
                     ? "Construction / Contracting" 
                     : "البناء / المقاولات"}
@@ -219,7 +219,7 @@ export default function Solutions() {
             <div className="bg-gradient-to-r from-green-500 to-teal-500 text-white p-6">
               <div className="flex items-center mb-3">
                 <MRPIcon className="h-8 w-8 mr-3" />
-                <h3 className="text-xl font-black">
+                <h3 className="text-2xl font-black">
                   {language === 'en' 
                     ? "Aramco API Shop Floor Management" 
                     : "إدارة ورشة العمل أرامكو API"}
@@ -261,7 +261,7 @@ export default function Solutions() {
             <div className="bg-gradient-to-r from-indigo-500 to-purple-500 text-white p-6">
               <div className="flex items-center mb-3">
                 <ManufactureIcon className="h-8 w-8 mr-3" />
-                <h3 className="text-xl font-black">
+                <h3 className="text-2xl font-black">
                   {language === 'en' 
                     ? "Fabrication" 
                     : "التصنيع"}
