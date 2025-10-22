@@ -33,7 +33,7 @@ export default function Solutions() {
                   ? "ZATCA E-Invoicing" 
                   : "الفوترة الإلكترونية"}
               </h3>
-              <p className="opacity-90 text-base">
+              <p className="opacity-90 text-sm">
                 {language === 'en'
                   ? "Phase II compliant Odoo implementation"
                   : "تنفيذ أودو متوافق مع المرحلة الثانية"
@@ -85,7 +85,7 @@ export default function Solutions() {
                   ? "Aramco Ariba Integration" 
                   : "تكامل أرامكو أريبا"}
               </h3>
-              <p className="opacity-90 text-base">
+              <p className="opacity-90 text-sm">
                 {language === 'en'
                   ? "Efficient vendor operations with Aramco"
                   : "عمليات فعالة للموردين مع أرامكو"
