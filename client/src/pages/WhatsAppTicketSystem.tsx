@@ -335,94 +335,6 @@ export default function WhatsAppTicketSystem() {
           </div>
         </section>
 
-        {/* Problem/Solution Section */}
-        <section className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <div className="grid md:grid-cols-2 gap-12">
-                <div className={language === 'ar' ? 'text-right' : ''}>
-                  <h2 className="text-2xl font-black text-red-600 mb-4">
-                    {language === 'ar' ? 'التحديات' : 'The Challenge'}
-                  </h2>
-                  <ul className="space-y-3">
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar' 
-                          ? 'تأخير في الإبلاغ عن المشكلات من أرض المصنع'
-                          : 'Delayed issue reporting from factory floor'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'عدم وجود مساءلة لفريق الصيانة'
-                          : 'Lack of accountability for maintenance teams'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'صعوبة في تتبع حالة التذكرة وأوقات الحل'
-                          : 'Difficulty tracking ticket status and resolution times'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'عدم كفاية البيانات لتحسين العمليات'
-                          : 'Insufficient data for process improvement'}
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-                <div className={language === 'ar' ? 'text-right' : ''}>
-                  <h2 className="text-2xl font-black text-primary mb-4">
-                    {language === 'ar' ? 'الحل' : 'The Solution'}
-                  </h2>
-                  <ul className="space-y-3">
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'إبلاغ فوري عبر واتساب من أرض الإنتاج'
-                          : 'Instant WhatsApp reporting from production floor'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'نظام تصعيد تلقائي بناءً على SLA'
-                          : 'Automatic SLA-based escalation system'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'مراقبة في الوقت الفعلي مع تحديثات الحالة'
-                          : 'Real-time monitoring with status updates'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'تحليلات شاملة ورؤى قابلة للتنفيذ'
-                          : 'Comprehensive analytics and actionable insights'}
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* Dashboard Overview Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
@@ -497,36 +409,6 @@ export default function WhatsAppTicketSystem() {
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Key Features Section */}
-        <section id="features" className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className={`max-w-4xl mx-auto text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
-              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                {language === 'ar' ? 'ميزات رئيسية قوية' : 'Powerful Key Features'}
-              </h2>
-              <p className={`text-lg text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
-                {language === 'ar' 
-                  ? 'كل ما تحتاجه لإدارة التذاكر والصيانة بكفاءة'
-                  : 'Everything you need for efficient ticket and maintenance management'}
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {keyFeatures.map((feature, index) => (
-                <div key={index} className={`flex gap-4 items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <div className="bg-primary/10 p-3 rounded-full flex-shrink-0">
-                    <feature.icon className="h-6 w-6 text-primary" />
-                  </div>
-                  <div className={language === 'ar' ? 'text-right' : ''}>
-                    <h3 className="font-black text-lg mb-2 text-[#000000]">{feature.title}</h3>
-                    <p className="text-gray-700 text-sm">{feature.description}</p>
-                  </div>
-                </div>
-              ))}
             </div>
           </div>
         </section>
@@ -815,6 +697,124 @@ export default function WhatsAppTicketSystem() {
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Problem/Solution Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <div className="grid md:grid-cols-2 gap-12">
+                <div className={language === 'ar' ? 'text-right' : ''}>
+                  <h2 className="text-2xl font-black text-red-600 mb-4">
+                    {language === 'ar' ? 'التحديات' : 'The Challenge'}
+                  </h2>
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar' 
+                          ? 'تأخير في الإبلاغ عن المشكلات من أرض المصنع'
+                          : 'Delayed issue reporting from factory floor'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'عدم وجود مساءلة لفريق الصيانة'
+                          : 'Lack of accountability for maintenance teams'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'صعوبة في تتبع حالة التذكرة وأوقات الحل'
+                          : 'Difficulty tracking ticket status and resolution times'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'عدم كفاية البيانات لتحسين العمليات'
+                          : 'Insufficient data for process improvement'}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+                <div className={language === 'ar' ? 'text-right' : ''}>
+                  <h2 className="text-2xl font-black text-primary mb-4">
+                    {language === 'ar' ? 'الحل' : 'The Solution'}
+                  </h2>
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'إبلاغ فوري عبر واتساب من أرض الإنتاج'
+                          : 'Instant WhatsApp reporting from production floor'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'نظام تصعيد تلقائي بناءً على SLA'
+                          : 'Automatic SLA-based escalation system'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'مراقبة في الوقت الفعلي مع تحديثات الحالة'
+                          : 'Real-time monitoring with status updates'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'تحليلات شاملة ورؤى قابلة للتنفيذ'
+                          : 'Comprehensive analytics and actionable insights'}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Key Features Section */}
+        <section id="features" className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className={`max-w-4xl mx-auto text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? 'ميزات رئيسية قوية' : 'Powerful Key Features'}
+              </h2>
+              <p className={`text-lg text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'كل ما تحتاجه لإدارة التذاكر والصيانة بكفاءة'
+                  : 'Everything you need for efficient ticket and maintenance management'}
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {keyFeatures.map((feature, index) => (
+                <div key={index} className={`flex gap-4 items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="bg-primary/10 p-3 rounded-full flex-shrink-0">
+                    <feature.icon className="h-6 w-6 text-primary" />
+                  </div>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="font-black text-lg mb-2 text-[#000000]">{feature.title}</h3>
+                    <p className="text-gray-700 text-sm">{feature.description}</p>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </section>
