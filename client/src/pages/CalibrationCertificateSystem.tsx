@@ -340,6 +340,8 @@ export default function CalibrationCertificateSystem() {
           ? "نظام شامل لإنشاء وإدارة وإصدار شهادات المعايرة الاحترافية. شهادات الاختبار والتفتيش والمعايرة مع رموز QR والتحقق."
           : "Comprehensive system for creating, managing, and issuing professional calibration certificates. Test, inspection, and calibration certificates with QR codes and verification."}
         keywords={["Calibration Certificates", "Certificate Management", "Testing Laboratory", "Inspection Services", "Saudi Arabia", "Quality Assurance", "QR Code Verification", "Equipment Calibration", "Compliance Management"]}
+        canonicalUrl={`https://accurates.com.sa${language === 'ar' ? '/ar' : ''}/custom-web-apps/calibration-certificate-system`}
+        enableAutoHreflang={true}
       />
 
       <main className="overflow-hidden">

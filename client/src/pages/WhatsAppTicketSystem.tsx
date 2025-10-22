@@ -296,6 +296,8 @@ export default function WhatsAppTicketSystem() {
           ? "نظام شامل لإدارة التذاكر عبر واتساب لعمليات التصنيع في السعودية. تصعيد تلقائي، وتحليلات في الوقت الفعلي، وتكامل سهل مع واتساب."
           : "Comprehensive WhatsApp-based ticket management system for manufacturing operations in Saudi Arabia. Auto escalation, real-time analytics, and seamless WhatsApp integration."}
         keywords={["WhatsApp Ticket System", "Manufacturing Management", "SLA Compliance", "Saudi Arabia", "Ticket Management", "Auto Escalation", "Real-time Analytics", "Mobile-First", "Battery Manufacturing", "Production Management"]}
+        canonicalUrl={`https://accurates.com.sa${language === 'ar' ? '/ar' : ''}/custom-web-apps/whatsapp-ticket-system`}
+        enableAutoHreflang={true}
       />
 
       <main className="overflow-hidden">

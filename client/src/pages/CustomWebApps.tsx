@@ -266,6 +266,8 @@ export default function CustomWebApps() {
           "Saudi business software",
           "Industry.sa registered provider"
         ]}
+        canonicalUrl={`https://accurates.com.sa${language === 'ar' ? '/ar' : ''}/custom-web-apps`}
+        enableAutoHreflang={true}
         ogType="website"
       />
 

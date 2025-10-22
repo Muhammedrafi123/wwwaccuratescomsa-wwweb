@@ -295,6 +295,8 @@ export default function TransportationManagementSystem() {
           ? "نظام شامل لإدارة الأسطول والنقل للمقاولين وشركات اللوجستيات في السعودية. تتبع في الوقت الفعلي، وتخطيط مدعوم بالذكاء الاصطناعي، وتكامل SAP."
           : "Comprehensive fleet and transportation management system for contractors and logistics companies in Saudi Arabia. Real-time tracking, AI-powered planning, and SAP integration."}
         keywords={["Transportation Management System", "Fleet Management", "GPS Tracking", "Saudi Arabia", "AI Trip Planning", "Driver Management", "SAP Integration", "Logistics", "Route Optimization", "TMS"]}
+        canonicalUrl={`https://accurates.com.sa${language === 'ar' ? '/ar' : ''}/custom-web-apps/transportation-management`}
+        enableAutoHreflang={true}
       />
 
       <main className="overflow-hidden">

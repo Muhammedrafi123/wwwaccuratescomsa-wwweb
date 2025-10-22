@@ -288,6 +288,8 @@ export default function SafetyComplianceSystem() {
           ? "نظام شامل لمراقبة السلامة في مكان العمل لمرافق النفط والغاز والتصنيع في السعودية. كشف في الوقت الفعلي، وإدارة الامتثال."
           : "Comprehensive workplace safety monitoring system for oil & gas and manufacturing facilities in Saudi Arabia. Real-time detection and compliance management."}
         keywords={["AI safety monitoring", "workplace safety", "Saudi Arabia", "oil and gas safety", "manufacturing safety", "PPE detection", "permit management", "safety analytics"]}
+        canonicalUrl={`https://accurates.com.sa${language === 'ar' ? '/ar' : ''}/custom-web-apps/workplace-safety`}
+        enableAutoHreflang={true}
       />
 
       <main className="overflow-hidden">

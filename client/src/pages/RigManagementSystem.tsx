@@ -394,6 +394,8 @@ export default function RigManagementSystem() {
           ? "نظام شامل لإدارة طين الحفر للمنصات المتعددة في المملكة العربية السعودية. مراقبة في الوقت الفعلي، تحليلات، إدارة المخزون، ودعم كامل للغة العربية."
           : "Comprehensive drilling mud management system for multi-rig operations in Saudi Arabia. Real-time monitoring, analytics, inventory management, and full Arabic support."}
         keywords={["Drilling Mud Management", "Rig Management", "Oil Field Operations", "Saudi Arabia", "MudPro Alternative", "Real-time Monitoring", "Multi-Rig Operations", "IADC Reports", "Drilling Analytics"]}
+        canonicalUrl={`https://accurates.com.sa${language === 'ar' ? '/ar' : ''}/custom-web-apps/rig-management-system`}
+        enableAutoHreflang={true}
       />
 
       <main className="overflow-hidden">

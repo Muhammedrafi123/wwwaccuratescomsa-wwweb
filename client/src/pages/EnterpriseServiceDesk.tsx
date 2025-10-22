@@ -317,6 +317,8 @@ export default function EnterpriseServiceDesk() {
           ? "نظام شامل لإدارة التذاكر وخدمة العملاء للمؤسسات السعودية. إدارة التذاكر، الأتمتة، التحليلات، قاعدة المعرفة، والتكاملات."
           : "Comprehensive ticketing and customer service management system for Saudi Arabian enterprises. Ticket management, automation, analytics, knowledge base, and integrations."}
         keywords={["Enterprise Service Desk", "Ticketing System", "Customer Support", "Saudi Arabia", "Help Desk", "IT Support", "SLA Management", "Workflow Automation", "Knowledge Base", "CRM"]}
+        canonicalUrl={`https://accurates.com.sa${language === 'ar' ? '/ar' : ''}/custom-web-apps/enterprise-service-desk`}
+        enableAutoHreflang={true}
       />
 
       <main className="overflow-hidden">
