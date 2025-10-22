@@ -34,6 +34,7 @@ export default function Header() {
     { label: t('nav.about'), href: `${language === 'ar' ? '/ar' : ''}/about` },
     { label: t('nav.services'), href: `${language === 'ar' ? '/ar' : ''}/services` },
     { label: language === 'ar' ? 'الصناعات' : 'Industries', href: `${language === 'ar' ? '/ar' : ''}/industries` },
+    { label: language === 'ar' ? 'تطبيقات الويب المخصصة' : 'Custom Web Apps', href: `${language === 'ar' ? '/ar' : ''}/custom-web-apps` },
     { label: t('nav.clients'), href: `${language === 'ar' ? '/ar' : ''}/clients` },
     { label: language === 'ar' ? 'الموارد' : 'Resources', href: `${language === 'ar' ? '/ar' : ''}/resources` },
     { label: t('nav.contact'), href: `${language === 'ar' ? '/ar' : ''}/contact` }
@@ -106,6 +107,54 @@ export default function Header() {
                         <DropdownMenuItem asChild>
                           <Link href={`${language === 'ar' ? '/ar' : ''}/industries/contracting`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'المقاولات' : 'Contracting'}
+                          </Link>
+                        </DropdownMenuItem>
+                      </DropdownMenuContent>
+                    </DropdownMenu>
+                  );
+                } else if (item.href.includes('/custom-web-apps')) {
+                  return (
+                    <DropdownMenu key={item.href}>
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                        isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
+                      }`}>
+                        {item.label}
+                        <ChevronDown className="ml-1 h-3 w-3" />
+                      </DropdownMenuTrigger>
+                      <DropdownMenuContent className={language === 'ar' ? 'text-right' : ''}>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'جميع التطبيقات' : 'All Apps'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/workplace-safety`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'نظام السلامة في مكان العمل' : 'Workplace Safety System'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/transportation-management`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'نظام إدارة النقل' : 'Transportation Management'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/whatsapp-ticket-system`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'نظام تذاكر واتساب' : 'WhatsApp Ticket System'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/enterprise-service-desk`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'مكتب خدمة المؤسسات' : 'Enterprise Service Desk'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/calibration-certificate-system`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'نظام شهادات المعايرة' : 'Calibration Certificate System'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/rig-management-system`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'نظام إدارة الحفارات' : 'Rig Management System'}
                           </Link>
                         </DropdownMenuItem>
                       </DropdownMenuContent>
@@ -330,6 +379,89 @@ export default function Header() {
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             {language === 'ar' ? 'المقاولات' : 'Contracting'}
+                          </Link>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  } else if (item.href.includes('/custom-web-apps')) {
+                    return (
+                      <div key={item.href} className="space-y-3">
+                        <div className="flex items-center justify-between">
+                          <Link
+                            href={item.href}
+                            className={`text-lg font-black transition-colors ${
+                              isActive(item.href)
+                                ? "text-primary"
+                                : "text-neutral-800 hover:text-primary"
+                            }`}
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {item.label}
+                          </Link>
+                          <button
+                            onClick={() => setExpandedMobileSection(
+                              expandedMobileSection === 'custom-web-apps' ? null : 'custom-web-apps'
+                            )}
+                            className="p-2 text-neutral-600 hover:text-primary transition-colors"
+                          >
+                            <ChevronDown 
+                              className={`w-4 h-4 transition-transform ${
+                                expandedMobileSection === 'custom-web-apps' ? 'rotate-180' : ''
+                              }`} 
+                            />
+                          </button>
+                        </div>
+                        {expandedMobileSection === 'custom-web-apps' && (
+                          <div className={`pl-4 space-y-3 border-l-2 border-gray-200 ${language === 'ar' ? 'text-right' : ''}`}>
+                            <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'جميع التطبيقات' : 'All Apps'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/workplace-safety`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'نظام السلامة في مكان العمل' : 'Workplace Safety System'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/transportation-management`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'نظام إدارة النقل' : 'Transportation Management'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/whatsapp-ticket-system`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'نظام تذاكر واتساب' : 'WhatsApp Ticket System'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/enterprise-service-desk`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'مكتب خدمة المؤسسات' : 'Enterprise Service Desk'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/calibration-certificate-system`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'نظام شهادات المعايرة' : 'Calibration Certificate System'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/rig-management-system`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'نظام إدارة الحفارات' : 'Rig Management System'}
                           </Link>
                           </div>
                         )}
