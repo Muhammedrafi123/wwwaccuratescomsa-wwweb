@@ -61,9 +61,6 @@ export default function Header() {
                 decoding="sync"
               />
             </Link>
-            <div className="hidden lg:flex ml-6 bg-gradient-to-r from-[#714B67] to-[#714B67]/90 text-white text-xs font-bold px-4 py-2 rounded-full items-center shadow-md">
-              <span className="mr-1">Official Odoo Silver Partner in Saudi Arabia</span>
-            </div>
           </div>
           
           <div className="hidden md:flex items-center">
