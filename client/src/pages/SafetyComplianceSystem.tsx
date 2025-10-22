@@ -171,7 +171,7 @@ export default function SafetyComplianceSystem() {
       title: language === 'ar' ? "ضمان الامتثال" : "Ensure Compliance",
       description: language === 'ar'
         ? "الوفاء بمتطلبات السلامة والأمن المهني في السعودية تلقائياً"
-        : "Automatically meet GOSI and KSA safety requirements",
+        : "Automatically meet KSA safety requirements",
       icon: CheckCircle2,
     },
     {
@@ -246,14 +246,6 @@ export default function SafetyComplianceSystem() {
     },
     {
       question: language === 'ar'
-        ? "هل النظام متوافق مع لوائح الأمن المهني (GOSI) السعودية؟"
-        : "Is the system compliant with Saudi GOSI regulations?",
-      answer: language === 'ar'
-        ? "نعم، تم تصميم نظامنا لتلبية متطلبات الأمن المهني السعودية. يتضمن الإبلاغ عن الحوادث، وتتبع التدريب، وتوثيق الامتثال، وإدارة التصاريح - كلها مطلوبة من قبل GOSI."
-        : "Yes, our system is designed to meet Saudi GOSI safety requirements. It includes incident reporting, training tracking, compliance documentation, and permit management - all required by GOSI.",
-    },
-    {
-      question: language === 'ar'
         ? "ما أنواع انتهاكات السلامة التي يمكن اكتشافها؟"
         : "What types of safety violations can be detected?",
       answer: language === 'ar'
@@ -293,9 +285,9 @@ export default function SafetyComplianceSystem() {
           ? "نظام مراقبة السلامة المدعوم بالذكاء الاصطناعي | أكيوريت"
           : "AI-Powered Safety Monitoring System | Accurates"}
         description={language === 'ar'
-          ? "نظام شامل لمراقبة السلامة في مكان العمل لمرافق النفط والغاز والتصنيع في السعودية. كشف في الوقت الفعلي، وإدارة الامتثال، ومتوافق مع GOSI."
-          : "Comprehensive workplace safety monitoring system for oil & gas and manufacturing facilities in Saudi Arabia. Real-time detection, compliance management, and GOSI compliant."}
-        keywords={["AI safety monitoring", "workplace safety", "GOSI compliance", "Saudi Arabia", "oil and gas safety", "manufacturing safety", "PPE detection", "permit management", "safety analytics"]}
+          ? "نظام شامل لمراقبة السلامة في مكان العمل لمرافق النفط والغاز والتصنيع في السعودية. كشف في الوقت الفعلي، وإدارة الامتثال."
+          : "Comprehensive workplace safety monitoring system for oil & gas and manufacturing facilities in Saudi Arabia. Real-time detection and compliance management."}
+        keywords={["AI safety monitoring", "workplace safety", "Saudi Arabia", "oil and gas safety", "manufacturing safety", "PPE detection", "permit management", "safety analytics"]}
       />
 
       <main className="overflow-hidden">
@@ -850,7 +842,7 @@ export default function SafetyComplianceSystem() {
                 <div>
                   <div className="text-4xl font-black text-primary mb-2">90%</div>
                   <p className="text-gray-700 text-sm">
-                    {language === 'ar' ? 'معدل امتثال GOSI' : 'GOSI compliance rate'}
+                    {language === 'ar' ? 'معدل الامتثال' : 'Compliance rate'}
                   </p>
                 </div>
               </div>
@@ -871,12 +863,12 @@ export default function SafetyComplianceSystem() {
                   <Shield className="h-12 w-12 text-primary flex-shrink-0" />
                   <div className={language === 'ar' ? 'text-right' : ''}>
                     <h3 className="font-black text-xl mb-2">
-                      {language === 'ar' ? 'متوافق مع GOSI' : 'GOSI Compliant'}
+                      {language === 'ar' ? 'متوافق مع المعايير السعودية' : 'KSA Safety Compliant'}
                     </h3>
                     <p className="text-gray-700">
                       {language === 'ar'
                         ? 'يلبي جميع متطلبات الأمن المهني السعودية للإبلاغ عن الحوادث والسلامة'
-                        : 'Meets all Saudi GOSI requirements for incident reporting and safety'}
+                        : 'Meets all Saudi safety requirements for incident reporting and workplace safety'}
                     </p>
                   </div>
                 </div>
