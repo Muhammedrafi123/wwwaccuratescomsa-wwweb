@@ -332,45 +332,10 @@ export default function FreightForwardingSystem() {
       />
 
       <main className="overflow-hidden">
-        {/* Hero Section with Custom SVG Banner */}
+        {/* Hero Section */}
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4 py-16 md:py-24">
-            {/* Custom SVG Banner */}
-            <div className="max-w-5xl mx-auto mb-8">
-              <svg viewBox="0 0 800 200" className="w-full h-auto">
-                {/* Shipping containers */}
-                <rect x="50" y="80" width="80" height="60" fill="#2563eb" opacity="0.8" rx="4"/>
-                <rect x="140" y="80" width="80" height="60" fill="#0891b2" opacity="0.8" rx="4"/>
-                <rect x="230" y="80" width="80" height="60" fill="#2563eb" opacity="0.8" rx="4"/>
-                
-                {/* Ship */}
-                <path d="M 400 100 L 500 100 L 520 140 L 380 140 Z" fill="#1e40af" opacity="0.9"/>
-                <rect x="420" y="70" width="60" height="30" fill="#3b82f6" opacity="0.8"/>
-                
-                {/* Plane */}
-                <path d="M 600 80 L 650 90 L 670 85 L 680 90 L 670 95 L 650 110 L 600 100 Z" fill="#0891b2" opacity="0.9"/>
-                <circle cx="620" cy="95" r="8" fill="#06b6d4" opacity="0.8"/>
-                
-                {/* Truck */}
-                <rect x="50" y="160" width="100" height="30" fill="#0d9488" opacity="0.8" rx="4"/>
-                <circle cx="70" cy="195" r="8" fill="#1e293b"/>
-                <circle cx="130" cy="195" r="8" fill="#1e293b"/>
-                
-                {/* Globe/Network */}
-                <circle cx="720" cy="100" r="50" fill="none" stroke="#06b6d4" strokeWidth="3" opacity="0.6"/>
-                <circle cx="720" cy="100" r="35" fill="none" stroke="#0891b2" strokeWidth="2" opacity="0.6"/>
-                <line x1="670" y1="100" x2="770" y2="100" stroke="#06b6d4" strokeWidth="2" opacity="0.6"/>
-                <line x1="720" y1="50" x2="720" y2="150" stroke="#06b6d4" strokeWidth="2" opacity="0.6"/>
-              </svg>
-            </div>
-
             <div className="max-w-4xl mx-auto text-center">
-              <div className="inline-flex items-center gap-2 bg-white/20 px-4 py-2 rounded-full mb-6">
-                <Ship className="h-5 w-5" />
-                <span className="text-sm font-bold">
-                  {language === 'ar' ? 'حلول متعددة الوسائط' : 'Multimodal Solutions'}
-                </span>
-              </div>
               <h1 className="text-4xl md:text-5xl font-black mb-6 tracking-tight">
                 {language === 'ar' 
                   ? 'نظام إدارة الشحن والخدمات اللوجستية'
