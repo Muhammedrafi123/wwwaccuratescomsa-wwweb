@@ -154,6 +154,11 @@ export default function Header() {
                             {language === 'ar' ? 'نظام إدارة الحفارات' : 'Rig Management System'}
                           </Link>
                         </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/freight-forwarding`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'نظام الشحن والخدمات اللوجستية' : 'Freight Forwarding & Logistics'}
+                          </Link>
+                        </DropdownMenuItem>
                       </DropdownMenuContent>
                     </DropdownMenu>
                   );
@@ -459,6 +464,13 @@ export default function Header() {
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             {language === 'ar' ? 'نظام إدارة الحفارات' : 'Rig Management System'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/freight-forwarding`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'نظام الشحن والخدمات اللوجستية' : 'Freight Forwarding & Logistics'}
                           </Link>
                           </div>
                         )}

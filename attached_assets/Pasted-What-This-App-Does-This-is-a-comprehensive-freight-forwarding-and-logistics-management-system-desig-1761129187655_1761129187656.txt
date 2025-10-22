@@ -1,0 +1,86 @@
+What This App Does
+This is a comprehensive freight forwarding and logistics management system designed for enterprise use, with specific focus on the Saudi Arabian/KSA markets. It's an all-in-one platform that manages the complete lifecycle of shipments across multiple transportation modes (sea, air, road, and rail).
+
+Key Features for Marketing Page
+1. Smart Shipment Management
+Track shipments from booking to delivery across all transport modes
+Real-time status updates (draft, booked, pickup, in-transit, customs, cleared, delivered)
+Automated status tracking with detailed timeline views
+Multi-party coordination (shipper, consignee, carrier, agent)
+2. Container & Cargo Tracking
+Real-time container location monitoring
+Support for standard and refrigerated containers (20ft, 40ft, 40ft HC, 45ft HC, Reefer)
+Temperature monitoring for cold chain logistics
+Seal number tracking and verification
+3. Digital Document Management
+Bills of Lading (Master/House B/L) generation and management
+Commercial invoices, packing lists, customs declarations
+Document upload, verification, and storage
+Electronic signature support
+4. Vendor & Carrier Network
+Comprehensive agent and carrier directory
+Performance ratings and contract management
+Multi-modal carrier support (sea, air, road, rail)
+Contract expiry tracking and alerts
+5. Financial Management
+Automated invoicing with ZATCA e-invoicing compliance
+Payment tracking and reconciliation
+Expense management and job costing
+Commission tracking for agents
+Multi-currency support (SAR primary)
+6. Compliance & Regulatory
+ZATCA e-invoicing compliance for Saudi Arabia
+SABER certificate management
+Customs documentation automation
+Vehicle maintenance logs
+Audit trail for all transactions
+7. CRM & Customer Portal
+Lead management and sales pipeline
+Quote generation and tracking
+Customer self-service portal
+Follow-up reminders and notifications
+8. Analytics & Reporting
+Real-time KPI dashboards
+Operational performance metrics
+Financial reporting
+Compliance reports
+Custom report builder
+9. Multi-Role Access Control
+Role-based permissions (Admin, Agent, Client, Warehouse)
+Secure authentication with JWT
+Activity logging and audit trails
+User management and permissions
+10. Modern User Experience
+Professional Carbon Design System-inspired UI
+Full dark mode support
+Bilingual capabilities (English/Arabic with RTL support)
+Mobile-responsive design
+Real-time notifications and alerts
+
+Screenshot Ideas for Marketing Page
+Hero Section
+Dashboard Overview - Show the main analytics dashboard with KPI cards (Total Shipments, In Transit, Pending Pickup, Delivered) and charts
+Feature Showcases
+Shipment Tracking Table - Display the clean, modern shipment list with filters, status badges, and transport mode icons (sea, air, road, rail)
+Container Tracking View - Show real-time container locations with status indicators, temperature monitoring for reefers, and ETA information
+Bills of Lading Management - Demonstrate the B/L interface showing Master/House relationships, document upload, and verification status
+Agent/Carrier Directory - Display the vendor management screen with ratings, active shipments count, contract status, and contact details
+Financial Dashboard - Show invoice management with payment status, overdue alerts, and financial KPIs
+Real-Time Notifications - Screenshot of the notification center with alerts for customs clearance, delivery updates, and payment reminders
+Dark Mode Comparison - Side-by-side comparison showing the same screen in light and dark modes
+Mobile Responsive Views - Show how key features look on tablet and mobile devices
+Analytics Charts - Display freight mode distribution charts, shipment status breakdowns, and performance metrics
+Document Upload Interface - Show the clean, drag-and-drop document management system
+Compliance Module - Screenshot of ZATCA e-invoicing or SABER certificate tracking
+Customer Portal - Show the client-facing view where customers can track their shipments
+Role-Based Dashboard - Show how the interface adapts for different user roles (Admin vs Client view)
+Timeline View - Display a shipment timeline showing all events from booking to delivery
+
+Marketing Page Structure Suggestion
+Hero: Dashboard with main KPIs
+Features Grid: 3-4 screenshots per row showing key features
+Use Cases: Show specific workflows (e.g., "From Shanghai to Jeddah in 5 clicks")
+Compliance Badge Section: Highlight ZATCA, SABER certifications
+Integration Section: API/webhook capabilities
+Testimonials: (with blurred/mockup company names)
+CTA: Free trial or demo request
