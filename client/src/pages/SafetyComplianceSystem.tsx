@@ -335,124 +335,6 @@ export default function SafetyComplianceSystem() {
           </div>
         </section>
 
-        {/* Problem/Solution Section */}
-        <section className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <div className="grid md:grid-cols-2 gap-12">
-                <div className={language === 'ar' ? 'text-right' : ''}>
-                  <h2 className="text-2xl font-black text-red-600 mb-4">
-                    {language === 'ar' ? 'التحديات' : 'The Challenge'}
-                  </h2>
-                  <ul className="space-y-3">
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar' 
-                          ? 'مراقبة السلامة يدوياً تفوت العديد من الانتهاكات'
-                          : 'Manual safety monitoring misses many violations'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'عمليات التصريح الورقية بطيئة وعرضة للأخطاء'
-                          : 'Paper-based permit processes are slow and error-prone'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'شهادات منتهية الصلاحية غير ملحوظة'
-                          : 'Expired certifications go unnoticed'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'استهلاك وقت كبير في إعداد تقارير الامتثال'
-                          : 'Time-consuming compliance reporting'}
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-                <div className={language === 'ar' ? 'text-right' : ''}>
-                  <h2 className="text-2xl font-black text-primary mb-4">
-                    {language === 'ar' ? 'الحل' : 'The Solution'}
-                  </h2>
-                  <ul className="space-y-3">
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'كشف الانتهاكات في الوقت الفعلي بدقة عالية'
-                          : 'Real-time violation detection with high accuracy'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'سير عمل رقمي للتصاريح مع موافقات فورية'
-                          : 'Digital permit workflow with instant approvals'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'تنبيهات تلقائية لانتهاء صلاحية الشهادات'
-                          : 'Automatic alerts for certification expiry'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'إنشاء تقارير امتثال بنقرة واحدة'
-                          : 'One-click compliance report generation'}
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Key Features Section */}
-        <section id="features" className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className={`max-w-4xl mx-auto text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
-              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                {language === 'ar' ? 'ميزات رئيسية شاملة' : 'Comprehensive Key Features'}
-              </h2>
-              <p className={`text-lg text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
-                {language === 'ar' 
-                  ? 'كل ما تحتاجه لإدارة السلامة في مكان العمل في نظام واحد متكامل'
-                  : 'Everything you need to manage workplace safety in one integrated system'}
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {keyFeatures.map((feature, index) => (
-                <div key={index} className={`flex gap-4 items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <div className="bg-primary/10 p-3 rounded-full flex-shrink-0">
-                    <feature.icon className="h-6 w-6 text-primary" />
-                  </div>
-                  <div className={language === 'ar' ? 'text-right' : ''}>
-                    <h3 className="font-black text-lg mb-2 text-[#000000]">{feature.title}</h3>
-                    <p className="text-gray-700 text-sm">{feature.description}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
         {/* AI-Powered Real-Time Monitoring Section */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
@@ -770,6 +652,124 @@ export default function SafetyComplianceSystem() {
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Problem/Solution Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <div className="grid md:grid-cols-2 gap-12">
+                <div className={language === 'ar' ? 'text-right' : ''}>
+                  <h2 className="text-2xl font-black text-red-600 mb-4">
+                    {language === 'ar' ? 'التحديات' : 'The Challenge'}
+                  </h2>
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar' 
+                          ? 'مراقبة السلامة يدوياً تفوت العديد من الانتهاكات'
+                          : 'Manual safety monitoring misses many violations'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'عمليات التصريح الورقية بطيئة وعرضة للأخطاء'
+                          : 'Paper-based permit processes are slow and error-prone'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'شهادات منتهية الصلاحية غير ملحوظة'
+                          : 'Expired certifications go unnoticed'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'استهلاك وقت كبير في إعداد تقارير الامتثال'
+                          : 'Time-consuming compliance reporting'}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+                <div className={language === 'ar' ? 'text-right' : ''}>
+                  <h2 className="text-2xl font-black text-primary mb-4">
+                    {language === 'ar' ? 'الحل' : 'The Solution'}
+                  </h2>
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'كشف الانتهاكات في الوقت الفعلي بدقة عالية'
+                          : 'Real-time violation detection with high accuracy'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'سير عمل رقمي للتصاريح مع موافقات فورية'
+                          : 'Digital permit workflow with instant approvals'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'تنبيهات تلقائية لانتهاء صلاحية الشهادات'
+                          : 'Automatic alerts for certification expiry'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'إنشاء تقارير امتثال بنقرة واحدة'
+                          : 'One-click compliance report generation'}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Key Features Section */}
+        <section id="features" className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className={`max-w-4xl mx-auto text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? 'ميزات رئيسية شاملة' : 'Comprehensive Key Features'}
+              </h2>
+              <p className={`text-lg text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'كل ما تحتاجه لإدارة السلامة في مكان العمل في نظام واحد متكامل'
+                  : 'Everything you need to manage workplace safety in one integrated system'}
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {keyFeatures.map((feature, index) => (
+                <div key={index} className={`flex gap-4 items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="bg-primary/10 p-3 rounded-full flex-shrink-0">
+                    <feature.icon className="h-6 w-6 text-primary" />
+                  </div>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="font-black text-lg mb-2 text-[#000000]">{feature.title}</h3>
+                    <p className="text-gray-700 text-sm">{feature.description}</p>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </section>
