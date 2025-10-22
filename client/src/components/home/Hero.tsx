@@ -8,7 +8,7 @@ import { X } from "lucide-react";
 
 export default function Hero() {
   const { t, language } = useLanguage();
-  const [isVideoPlaying, setIsVideoPlaying] = useState(false);
+  const [isVideoPlaying, setIsVideoPlaying] = useState(true);
   
   return (
     <section className="relative overflow-hidden bg-gradient-to-r from-[#eef1ff] to-[#e8f9ee]">
