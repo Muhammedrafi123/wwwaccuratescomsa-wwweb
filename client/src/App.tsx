@@ -116,6 +116,9 @@ const GoogleAdsLanding = lazy(() => import("@/pages/GoogleAdsLanding"));
 // Profile pages - lazy loaded
 const MuneerBurhanProfile = lazy(() => import("@/pages/MuneerBurhanProfile"));
 
+// AI Solutions page - lazy loaded
+const AISolutions = lazy(() => import("@/pages/AISolutions"));
+
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/shared/WhatsAppFloat";
@@ -228,6 +231,7 @@ function Router() {
           <Route path="/odoo-implementation-in-dharan" component={OdooImplementationDharan} />
           <Route path="/odoo-implementation-in-dammam" component={OdooImplementationDammam} />
           <Route path="/contact" component={Contact} />
+          <Route path="/ai-solutions" component={AISolutions} />
           <Route path="/muneer-burhan-riyadh" component={MuneerBurhanProfile} />
           <Route path="/admin" component={Admin} />
           <Route path="/blog" component={Blog} />
@@ -336,6 +340,7 @@ function Router() {
           <Route path="/ar/odoo-implementation-in-dharan" component={OdooImplementationDharan} />
           <Route path="/ar/odoo-implementation-in-dammam" component={OdooImplementationDammam} />
           <Route path="/ar/contact" component={Contact} />
+          <Route path="/ar/ai-solutions" component={AISolutions} />
           <Route path="/ar/blog" component={Blog} />
           <Route path="/ar/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
           <Route path="/ar/blog/inventory-valuation-odoo-14" component={InventoryValuationBlogPost} />
