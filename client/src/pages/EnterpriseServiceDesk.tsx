@@ -358,94 +358,6 @@ export default function EnterpriseServiceDesk() {
           </div>
         </section>
 
-        {/* Problem/Solution Section */}
-        <section className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <div className="grid md:grid-cols-2 gap-12">
-                <div className={language === 'ar' ? 'text-right' : ''}>
-                  <h2 className="text-2xl font-black text-red-600 mb-4">
-                    {language === 'ar' ? 'التحديات' : 'The Challenge'}
-                  </h2>
-                  <ul className="space-y-3">
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar' 
-                          ? 'التذاكر المبعثرة عبر قنوات متعددة'
-                          : 'Tickets scattered across multiple channels'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'بطء أوقات الاستجابة وانتهاكات SLA'
-                          : 'Slow response times and SLA breaches'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'عدم وجود رؤية في أداء الفريق'
-                          : 'Lack of visibility into team performance'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'صعوبة في تتبع رضا العملاء'
-                          : 'Difficulty tracking customer satisfaction'}
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-                <div className={language === 'ar' ? 'text-right' : ''}>
-                  <h2 className="text-2xl font-black text-primary mb-4">
-                    {language === 'ar' ? 'الحل' : 'The Solution'}
-                  </h2>
-                  <ul className="space-y-3">
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'منصة موحدة لجميع قنوات الدعم'
-                          : 'Unified platform for all support channels'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'تتبع SLA تلقائي وتنبيهات التصعيد'
-                          : 'Automated SLA tracking and escalation alerts'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'تحليلات شاملة ولوحات معلومات الأداء'
-                          : 'Comprehensive analytics and performance dashboards'}
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-gray-700">
-                        {language === 'ar'
-                          ? 'استطلاعات CSAT ومقاييس رضا العملاء'
-                          : 'CSAT surveys and customer satisfaction metrics'}
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* Dashboard Overview Section */}
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
@@ -489,36 +401,6 @@ export default function EnterpriseServiceDesk() {
                   </p>
                 </div>
               </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Key Features Section */}
-        <section id="features" className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className={`max-w-4xl mx-auto text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
-              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                {language === 'ar' ? 'ميزات قوية على مستوى المؤسسة' : 'Powerful Enterprise Features'}
-              </h2>
-              <p className={`text-lg text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
-                {language === 'ar' 
-                  ? 'كل ما تحتاجه لإدارة دعم العملاء على مستوى المؤسسة'
-                  : 'Everything you need for enterprise-level customer support management'}
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {keyFeatures.map((feature, index) => (
-                <div key={index} className={`flex gap-4 items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <div className="bg-primary/10 p-3 rounded-full flex-shrink-0">
-                    <feature.icon className="h-6 w-6 text-primary" />
-                  </div>
-                  <div className={language === 'ar' ? 'text-right' : ''}>
-                    <h3 className="font-black text-lg mb-2 text-[#000000]">{feature.title}</h3>
-                    <p className="text-gray-700 text-sm">{feature.description}</p>
-                  </div>
-                </div>
-              ))}
             </div>
           </div>
         </section>
@@ -909,6 +791,124 @@ export default function EnterpriseServiceDesk() {
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Problem/Solution Section */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <div className="grid md:grid-cols-2 gap-12">
+                <div className={language === 'ar' ? 'text-right' : ''}>
+                  <h2 className="text-2xl font-black text-red-600 mb-4">
+                    {language === 'ar' ? 'التحديات' : 'The Challenge'}
+                  </h2>
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar' 
+                          ? 'التذاكر المبعثرة عبر قنوات متعددة'
+                          : 'Tickets scattered across multiple channels'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'بطء أوقات الاستجابة وانتهاكات SLA'
+                          : 'Slow response times and SLA breaches'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'عدم وجود رؤية في أداء الفريق'
+                          : 'Lack of visibility into team performance'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <AlertTriangle className="h-5 w-5 text-red-600 mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'صعوبة في تتبع رضا العملاء'
+                          : 'Difficulty tracking customer satisfaction'}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+                <div className={language === 'ar' ? 'text-right' : ''}>
+                  <h2 className="text-2xl font-black text-primary mb-4">
+                    {language === 'ar' ? 'الحل' : 'The Solution'}
+                  </h2>
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'منصة موحدة لجميع قنوات الدعم'
+                          : 'Unified platform for all support channels'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'تتبع SLA تلقائي وتنبيهات التصعيد'
+                          : 'Automated SLA tracking and escalation alerts'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'تحليلات شاملة ولوحات معلومات الأداء'
+                          : 'Comprehensive analytics and performance dashboards'}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-gray-700">
+                        {language === 'ar'
+                          ? 'استطلاعات CSAT ومقاييس رضا العملاء'
+                          : 'CSAT surveys and customer satisfaction metrics'}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Key Features Section */}
+        <section id="features" className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className={`max-w-4xl mx-auto text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-3xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? 'ميزات قوية على مستوى المؤسسة' : 'Powerful Enterprise Features'}
+              </h2>
+              <p className={`text-lg text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' 
+                  ? 'كل ما تحتاجه لإدارة دعم العملاء على مستوى المؤسسة'
+                  : 'Everything you need for enterprise-level customer support management'}
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {keyFeatures.map((feature, index) => (
+                <div key={index} className={`flex gap-4 items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className="bg-primary/10 p-3 rounded-full flex-shrink-0">
+                    <feature.icon className="h-6 w-6 text-primary" />
+                  </div>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="font-black text-lg mb-2 text-[#000000]">{feature.title}</h3>
+                    <p className="text-gray-700 text-sm">{feature.description}</p>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </section>
