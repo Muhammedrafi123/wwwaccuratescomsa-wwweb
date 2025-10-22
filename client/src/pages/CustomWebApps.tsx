@@ -15,6 +15,7 @@ import {
   Wrench,
   FileCheck,
   Drill,
+  Ship,
   Mail,
   Phone,
   MapPin,
@@ -193,6 +194,13 @@ export default function CustomWebApps() {
         ? ["مراقبة المعدات", "جدولة الصيانة", "تحليلات الأداء"]
         : ["Equipment monitoring", "Maintenance scheduling", "Performance analytics"],
       icon: Drill,
+    },
+    {
+      title: language === 'ar' ? "نظام إدارة الشحن والخدمات اللوجستية" : "Freight Forwarding & Logistics",
+      features: language === 'ar'
+        ? ["تتبع متعدد الوسائط", "امتثال الزاتكا", "إدارة الحاويات"]
+        : ["Multimodal tracking", "ZATCA compliance", "Container management"],
+      icon: Ship,
     },
   ];
 
@@ -508,6 +516,12 @@ export default function CustomWebApps() {
                     ) : index === 5 ? (
                       <Button asChild variant="outline" size="sm" className="rounded-full" data-testid={`button-learn-more-${index}`}>
                         <Link href={language === 'ar' ? '/ar/custom-web-apps/rig-management-system' : '/custom-web-apps/rig-management-system'}>
+                          {language === 'ar' ? 'معرفة المزيد' : 'Learn More'}
+                        </Link>
+                      </Button>
+                    ) : index === 6 ? (
+                      <Button asChild variant="outline" size="sm" className="rounded-full" data-testid={`button-learn-more-${index}`}>
+                        <Link href={language === 'ar' ? '/ar/custom-web-apps/freight-forwarding' : '/custom-web-apps/freight-forwarding'}>
                           {language === 'ar' ? 'معرفة المزيد' : 'Learn More'}
                         </Link>
                       </Button>
