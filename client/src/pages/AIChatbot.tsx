@@ -75,16 +75,7 @@ export default function AIChatbot() {
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4 py-16 md:py-24">
-            <div className="max-w-4xl mx-auto">
-              <Link href="/ai-solutions">
-                <Button variant="ghost" className="text-white hover:bg-white/10 mb-6" data-testid="button-back">
-                  <ArrowLeft className={`${language === 'ar' ? 'ml-2' : 'mr-2'} h-4 w-4`} />
-                  {language === 'ar' ? 'العودة إلى حلول الذكاء الاصطناعي' : 'Back to AI Solutions'}
-                </Button>
-              </Link>
-              <div className="mb-6">
-                <div className="text-6xl">💬</div>
-              </div>
+            <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                 {language === 'ar' ? 'روبوت المحادثة الذكي' : 'AI Chatbot'}
               </h1>
