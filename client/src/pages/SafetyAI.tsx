@@ -4,7 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Shield, Eye, HardHat, AlertTriangle, Truck, Wind, ArrowRight, CheckCircle2 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Link } from "wouter";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 import redZoneImg from "@assets/Ellipse 62_1749847686161-CDRZKT_W_1761249503444.png";
 import workHeightImg from "@assets/Ellipse 64_1749847686162-Da4SlngC_1761249509837.png";
@@ -15,9 +15,37 @@ import confinedSpaceImg from "@assets/Ellipse 72_1749847686163-D1SLgR-0_17612495
 import heroHandImg from "@assets/hand_1749847730361-DR1eyoGB_1761251248030.png";
 import mobileVideo from "@assets/desktop_1749847825128_1761252131545.mp4";
 import demoVideo from "@assets/video1_1749847862969_1761252464441.mp4";
+import beforeImage from "@assets/Jux_Before_1750672402451_1761252675871.png";
+import afterImage from "@assets/Jux_After_1750672247327_1761252685770.png";
 
 export default function SafetyAI() {
   const { language } = useLanguage();
+  const [sliderPosition, setSliderPosition] = useState(50);
+  const [isDragging, setIsDragging] = useState(false);
+
+  // Mouse event handlers
+  const handleMouseMove = (e: React.MouseEvent) => {
+    if (!isDragging) return;
+    const rect = e.currentTarget.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const percentage = (x / rect.width) * 100;
+    setSliderPosition(Math.max(0, Math.min(100, percentage)));
+  };
+
+  const handleMouseDown = () => setIsDragging(true);
+  const handleMouseUp = () => setIsDragging(false);
+
+  // Touch event handlers
+  const handleTouchMove = (e: React.TouchEvent) => {
+    if (!isDragging) return;
+    const rect = e.currentTarget.getBoundingClientRect();
+    const x = e.touches[0].clientX - rect.left;
+    const percentage = (x / rect.width) * 100;
+    setSliderPosition(Math.max(0, Math.min(100, percentage)));
+  };
+
+  const handleTouchStart = () => setIsDragging(true);
+  const handleTouchEnd = () => setIsDragging(false);
 
   useEffect(() => {
     let currentVideoIndex = 0;
@@ -291,30 +319,195 @@ export default function SafetyAI() {
           </section>
         ))}
 
-        {/* See AI Safety in Action */}
-        <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="max-w-6xl mx-auto">
-              <div className="text-center mb-12">
-                <h2 className="text-3xl md:text-4xl font-bold mb-4 text-black">See AI Safety in Action</h2>
-                <p className="text-lg text-gray-600">
-                  Experience how our AI-powered safety solutions work in real-world industrial environments
-                </p>
-              </div>
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-gradient-to-br from-primary/10 to-primary/5 aspect-video flex items-center justify-center">
-                <div className="text-center p-12">
-                  <Shield className="w-24 h-24 text-primary mx-auto mb-6" />
-                  <h3 className="text-2xl font-bold mb-4">Interactive Demo Available</h3>
-                  <p className="text-gray-600 mb-6">Contact us to schedule a live demonstration of our safety solutions</p>
-                  <Link href="/contact">
-                    <Button size="lg" className="rounded-full" data-testid="button-demo">
-                      Request Demo
-                      <ArrowRight className="ml-2 h-5 w-5" />
-                    </Button>
-                  </Link>
-                </div>
-              </div>
+        {/* See AI Safety in Action Section with Before/After Slider */}
+        <section style={{
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          textAlign: 'center',
+          padding: '3rem 1rem',
+          width: '100%',
+          maxWidth: '1400px',
+          margin: '0 auto',
+          backgroundColor: 'white'
+        }}>
+          {/* Before/After Slider */}
+          <div 
+            className="before-after-slider"
+            style={{
+              position: 'relative',
+              marginBottom: '3rem',
+              overflow: 'hidden',
+              borderRadius: '20px',
+              boxShadow: '0 8px 32px rgba(0,0,0,0.2)',
+              cursor: isDragging ? 'grabbing' : 'grab',
+              userSelect: 'none',
+              width: '100%',
+              maxWidth: '1200px'
+            }}
+            onMouseMove={handleMouseMove}
+            onMouseDown={handleMouseDown}
+            onMouseUp={handleMouseUp}
+            onMouseLeave={handleMouseUp}
+            onTouchMove={handleTouchMove}
+            onTouchStart={handleTouchStart}
+            onTouchEnd={handleTouchEnd}
+          >
+            {/* Before Image (Base Layer - Always Visible) */}
+            <img
+              src={beforeImage}
+              alt="Before AI Monitoring"
+              style={{
+                width: '100%',
+                height: 'auto',
+                display: 'block',
+                userSelect: 'none',
+                imageRendering: 'high-quality'
+              }}
+              draggable={false}
+            />
+            
+            {/* After Image (Overlay - Revealed by Dragging) */}
+            <div style={{
+              position: 'absolute',
+              top: 0,
+              left: 0,
+              width: '100%',
+              height: '100%',
+              clipPath: `inset(0 ${100 - sliderPosition}% 0 0)`
+            }}>
+              <img 
+                src={afterImage} 
+                alt="After AI Monitoring" 
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  objectFit: 'cover',
+                  objectPosition: 'center',
+                  userSelect: 'none',
+                  imageRendering: 'high-quality',
+                  display: 'block'
+                }}
+                draggable={false}
+              />
             </div>
+            
+            {/* Vertical Divider Line */}
+            <div style={{
+              position: 'absolute',
+              top: 0,
+              left: `${sliderPosition}%`,
+              width: '2px',
+              height: '100%',
+              backgroundColor: 'white',
+              transform: 'translateX(-50%)',
+              cursor: 'ew-resize',
+              boxShadow: '0 0 6px rgba(0,0,0,0.3)',
+              zIndex: 5
+            }} />
+            
+            {/* Draggable Handle */}
+            <div style={{
+              position: 'absolute',
+              top: '50%',
+              left: `${sliderPosition}%`,
+              transform: 'translate(-50%, -50%)',
+              width: '40px',
+              height: '40px',
+              backgroundColor: 'white',
+              borderRadius: '50%',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              boxShadow: '0 2px 8px rgba(0,0,0,0.2)',
+              border: '2px solid white',
+              cursor: 'ew-resize',
+              zIndex: 10
+            }}>
+              <div style={{
+                width: '12px',
+                height: '12px',
+                backgroundColor: '#1ea18c',
+                borderRadius: '50%'
+              }} />
+            </div>
+            
+            {/* Bottom Center Labels */}
+            <div 
+              className="slider-labels"
+              style={{
+                position: 'absolute',
+                bottom: '20px',
+                left: '50%',
+                transform: 'translateX(-50%)',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '12px',
+                backgroundColor: 'rgba(0,0,0,0.7)',
+                padding: '10px 20px',
+                borderRadius: '20px',
+                backdropFilter: 'blur(8px)',
+                whiteSpace: 'nowrap'
+              }}
+            >
+              <span style={{
+                color: 'white',
+                fontSize: '0.9rem',
+                fontWeight: 'bold'
+              }}>
+                &lt; BEFORE
+              </span>
+              <div 
+                className="label-circle"
+                style={{
+                  width: '30px',
+                  height: '30px',
+                  backgroundColor: 'white',
+                  borderRadius: '50%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  flexShrink: 0
+                }}
+              >
+                <div 
+                  className="label-dot"
+                  style={{
+                    width: '8px',
+                    height: '8px',
+                    backgroundColor: '#1ea18c',
+                    borderRadius: '50%'
+                  }} 
+                />
+              </div>
+              <span style={{
+                color: 'white',
+                fontSize: '0.9rem',
+                fontWeight: 'bold'
+              }}>
+                AFTER AI &gt;
+              </span>
+            </div>
+          </div>
+          
+          {/* Section Heading and Description */}
+          <div className="content" style={{ maxWidth: '600px', textAlign: 'center' }}>
+            <h2 style={{ 
+              fontSize: '2.5rem', 
+              fontWeight: 'bold',
+              marginBottom: '1.5rem',
+              color: '#1a202c'
+            }}>
+              See AI Safety in Action
+            </h2>
+            <p style={{
+              fontSize: '1.2rem',
+              lineHeight: '1.8',
+              color: '#64748b',
+              marginBottom: '1rem'
+            }}>
+              Experience how our AI technology transforms workplace safety monitoring with real-time detection and intelligent zone management.
+            </p>
           </div>
         </section>
 
