@@ -131,7 +131,7 @@ export default function SafetyAI() {
           <div className="container mx-auto px-4">
             <div className="grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
               <div>
-                <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+                <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight text-black">
                   Providing the Best Industrial Safety Culture
                 </h1>
                 <p className="text-lg text-gray-600 mb-8">
@@ -192,7 +192,7 @@ export default function SafetyAI() {
             <div className="container mx-auto px-4">
               <div className={`grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto ${index % 2 === 1 ? 'md:flex-row-reverse' : ''}`}>
                 <div className={index % 2 === 1 ? 'md:order-2' : ''}>
-                  <h2 className="text-3xl md:text-4xl font-bold mb-6">{solution.title}</h2>
+                  <h2 className="text-3xl md:text-4xl font-bold mb-6 text-black">{solution.title}</h2>
                   <p className={`text-lg mb-6 ${solution.bgColor === 'bg-[#1ea18c]' ? 'text-white/90' : 'text-gray-600'}`}>
                     {solution.description}
                   </p>
@@ -224,7 +224,7 @@ export default function SafetyAI() {
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
               <div className="text-center mb-12">
-                <h2 className="text-3xl md:text-4xl font-bold mb-4">See AI Safety in Action</h2>
+                <h2 className="text-3xl md:text-4xl font-bold mb-4 text-black">See AI Safety in Action</h2>
                 <p className="text-lg text-gray-600">
                   Experience how our AI-powered safety solutions work in real-world industrial environments
                 </p>
@@ -250,7 +250,7 @@ export default function SafetyAI() {
         <section className="py-16 bg-gradient-to-br from-gray-50 to-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-3xl md:text-4xl font-bold mb-6">
+              <h2 className="text-3xl md:text-4xl font-bold mb-6 text-black">
                 Looking for Better Operational Efficiency with Faster Implementation?
               </h2>
               <p className="text-lg text-gray-600 mb-8">
