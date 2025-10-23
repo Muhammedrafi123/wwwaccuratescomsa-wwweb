@@ -111,6 +111,7 @@ const EmailParser = lazy(() => import("@/pages/EmailParser"));
 const VoiceToText = lazy(() => import("@/pages/VoiceToText"));
 const DocAI = lazy(() => import("@/pages/DocAI"));
 const TextExtract = lazy(() => import("@/pages/TextExtract"));
+const SafetyAI = lazy(() => import("@/pages/SafetyAI"));
 const Clients = lazy(() => import("@/pages/Clients"));
 const Locations = lazy(() => import("@/pages/Locations"));
 
@@ -202,6 +203,7 @@ function Router() {
           <Route path="/ai-solutions/voice-to-text" component={VoiceToText} />
           <Route path="/ai-solutions/doc-ai" component={DocAI} />
           <Route path="/ai-solutions/text-extract" component={TextExtract} />
+          <Route path="/ai-solutions/safety-ai" component={SafetyAI} />
           
           {/* Landing Pages Routes */}
           <Route path="/odoo-saudi-arabia" component={GoogleAdsLanding} />
@@ -318,6 +320,7 @@ function Router() {
           <Route path="/ar/ai-solutions/voice-to-text" component={VoiceToText} />
           <Route path="/ar/ai-solutions/doc-ai" component={DocAI} />
           <Route path="/ar/ai-solutions/text-extract" component={TextExtract} />
+          <Route path="/ar/ai-solutions/safety-ai" component={SafetyAI} />
           
           {/* Arabic Landing Pages Routes */}
           <Route path="/ar/odoo-saudi-arabia" component={GoogleAdsLanding} />
