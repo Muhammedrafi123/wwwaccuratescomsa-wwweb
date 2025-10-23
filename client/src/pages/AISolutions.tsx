@@ -93,6 +93,16 @@ export default function AISolutions() {
   const aiSolutions = [
     {
       icon: Phone,
+      emoji: "🛡️",
+      title: language === 'ar' ? "ذكاء السلامة الاصطناعي" : "Safety AI",
+      subtitle: language === 'ar' ? "مراقبة السلامة المدعومة بالذكاء الاصطناعي في الوقت الفعلي" : "AI-powered real-time safety monitoring",
+      description: language === 'ar'
+        ? "تحويل سلامة مكان العمل من خلال المراقبة المدعومة بالذكاء الاصطناعي وأنظمة الامتثال. حلولنا الذكية تساعدك على منع الحوادث، وضمان الامتثال التنظيمي، وإنشاء ثقافة السلامة عبر مؤسستك."
+        : "Transform your workplace safety with AI-powered monitoring and compliance systems. Our intelligent solutions help you prevent accidents, ensure regulatory compliance, and create a culture of safety across your organization.",
+      link: "/ai-solutions/safety-ai",
+    },
+    {
+      icon: Phone,
       emoji: "📞",
       title: language === 'ar' ? "وكيل الصوت الذكي" : "AI Voice Agent",
       subtitle: language === 'ar' ? "روبوت صوتي ذكي يحول التفاعلات" : "Smart voice bot that transforms interactions",

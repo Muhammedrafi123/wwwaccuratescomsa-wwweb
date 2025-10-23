@@ -361,8 +361,7 @@ export default function SafetyAI() {
                 width: '100%',
                 height: 'auto',
                 display: 'block',
-                userSelect: 'none',
-                imageRendering: 'high-quality'
+                userSelect: 'none'
               }}
               draggable={false}
             />
@@ -385,7 +384,6 @@ export default function SafetyAI() {
                   objectFit: 'cover',
                   objectPosition: 'center',
                   userSelect: 'none',
-                  imageRendering: 'high-quality',
                   display: 'block'
                 }}
                 draggable={false}
