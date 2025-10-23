@@ -11,6 +11,7 @@ import ppeComplianceImg from "@assets/image_1749877432121-Dm1_HHMP_1761249515284
 import dangerZoneImg from "@assets/Ellipse 68_1749847686163-CffqQlXR_1761249520926.png";
 import fleetManagementImg from "@assets/Ellipse 71_1749847686163-4tCs4NA3_1761249525154.png";
 import confinedSpaceImg from "@assets/Ellipse 72_1749847686163-D1SLgR-0_1761249530264.png";
+import safetyDemoVideo from "@assets/desktop_1749847825128_1761250381358.mp4";
 
 export default function SafetyAI() {
   const { language } = useLanguage();
@@ -152,6 +153,27 @@ export default function SafetyAI() {
                     <Shield className="w-32 h-32 text-primary" />
                   </div>
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Video Section */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+                <video 
+                  autoPlay 
+                  loop 
+                  muted 
+                  playsInline
+                  className="w-full h-auto"
+                  data-testid="video-safety-demo"
+                >
+                  <source src={safetyDemoVideo} type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
               </div>
             </div>
           </div>
