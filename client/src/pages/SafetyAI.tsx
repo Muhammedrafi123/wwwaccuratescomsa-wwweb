@@ -226,13 +226,11 @@ export default function SafetyAI() {
                   </div>
                 </div>
                 <div className={`flex justify-center ${index % 2 === 1 ? 'md:order-1' : ''}`}>
-                  <div className="relative w-64 h-64 md:w-80 md:h-80">
-                    <img 
-                      src={solution.image} 
-                      alt={solution.title}
-                      className="w-full h-full object-cover rounded-full shadow-2xl"
-                    />
-                  </div>
+                  <img 
+                    src={solution.image} 
+                    alt={solution.title}
+                    className="w-48 h-48 md:w-56 md:h-56 object-cover rounded-full"
+                  />
                 </div>
               </div>
             </div>
