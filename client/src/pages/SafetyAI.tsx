@@ -5,6 +5,13 @@ import { Shield, Eye, HardHat, AlertTriangle, Truck, Wind, ArrowRight, CheckCirc
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Link } from "wouter";
 
+import redZoneImg from "@assets/Ellipse 62_1749847686161-CDRZKT_W_1761249503444.png";
+import workHeightImg from "@assets/Ellipse 64_1749847686162-Da4SlngC_1761249509837.png";
+import ppeComplianceImg from "@assets/image_1749877432121-Dm1_HHMP_1761249515284.png";
+import dangerZoneImg from "@assets/Ellipse 68_1749847686163-CffqQlXR_1761249520926.png";
+import fleetManagementImg from "@assets/Ellipse 71_1749847686163-4tCs4NA3_1761249525154.png";
+import confinedSpaceImg from "@assets/Ellipse 72_1749847686163-D1SLgR-0_1761249530264.png";
+
 export default function SafetyAI() {
   const { language } = useLanguage();
 
@@ -50,7 +57,8 @@ export default function SafetyAI() {
         "Instant alert notifications",
         "Comprehensive activity logs"
       ],
-      bgColor: "bg-white"
+      bgColor: "bg-white",
+      image: redZoneImg
     },
     {
       title: "Work at Height Safety",
@@ -60,7 +68,8 @@ export default function SafetyAI() {
         "Safety harness verification",
         "Automated incident reporting"
       ],
-      bgColor: "bg-[#1ea18c]"
+      bgColor: "bg-[#1ea18c]",
+      image: workHeightImg
     },
     {
       title: "PPE Compliance",
@@ -70,7 +79,8 @@ export default function SafetyAI() {
         "Compliance reporting",
         "Multi-equipment tracking"
       ],
-      bgColor: "bg-white"
+      bgColor: "bg-white",
+      image: ppeComplianceImg
     },
     {
       title: "Danger Zone Point",
@@ -80,7 +90,8 @@ export default function SafetyAI() {
         "Proactive risk alerts",
         "Safety zone mapping"
       ],
-      bgColor: "bg-[#1ea18c]"
+      bgColor: "bg-[#1ea18c]",
+      image: dangerZoneImg
     },
     {
       title: "Fleet Management",
@@ -90,7 +101,8 @@ export default function SafetyAI() {
         "Vehicle condition tracking",
         "Safety compliance reports"
       ],
-      bgColor: "bg-white"
+      bgColor: "bg-white",
+      image: fleetManagementImg
     },
     {
       title: "Confined Space",
@@ -100,7 +112,8 @@ export default function SafetyAI() {
         "Air quality tracking",
         "Emergency alert system"
       ],
-      bgColor: "bg-[#1ea18c]"
+      bgColor: "bg-[#1ea18c]",
+      image: confinedSpaceImg
     }
   ];
 
@@ -191,16 +204,12 @@ export default function SafetyAI() {
                   </div>
                 </div>
                 <div className={`flex justify-center ${index % 2 === 1 ? 'md:order-1' : ''}`}>
-                  <div className="relative w-64 h-64">
-                    <div className={`absolute inset-0 rounded-full ${solution.bgColor === 'bg-[#1ea18c]' ? 'bg-white/20' : 'bg-primary/10'}`}></div>
-                    <div className={`absolute inset-4 rounded-full shadow-xl flex items-center justify-center ${solution.bgColor === 'bg-[#1ea18c]' ? 'bg-white' : 'bg-gradient-to-br from-primary/20 to-primary/10'}`}>
-                      {index === 0 && <Shield className="w-24 h-24 text-primary" />}
-                      {index === 1 && <Eye className="w-24 h-24 text-primary" />}
-                      {index === 2 && <HardHat className="w-24 h-24 text-primary" />}
-                      {index === 3 && <AlertTriangle className="w-24 h-24 text-primary" />}
-                      {index === 4 && <Truck className="w-24 h-24 text-primary" />}
-                      {index === 5 && <Wind className="w-24 h-24 text-primary" />}
-                    </div>
+                  <div className="relative w-64 h-64 md:w-80 md:h-80">
+                    <img 
+                      src={solution.image} 
+                      alt={solution.title}
+                      className="w-full h-full object-cover rounded-full shadow-2xl"
+                    />
                   </div>
                 </div>
               </div>
