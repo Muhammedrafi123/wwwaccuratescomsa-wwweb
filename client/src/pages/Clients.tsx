@@ -223,7 +223,7 @@ export default function Clients() {
               </p>
               <div className={`flex justify-center items-center ${language === 'ar' ? 'space-x-reverse space-x-6' : 'space-x-6'} mb-8`}>
                 <div className="flex flex-col items-center">
-                  <span className="text-3xl font-bold text-primary mb-1">100+</span>
+                  <span className="text-3xl font-bold text-primary mb-1">130+</span>
                   <span className="text-sm text-gray-600">
                     {language === 'ar' ? 'عميل سعيد' : 'Happy Clients'}
                   </span>
@@ -237,9 +237,9 @@ export default function Clients() {
                 </div>
                 <div className="h-12 w-px bg-gray-300"></div>
                 <div className="flex flex-col items-center">
-                  <span className="text-3xl font-bold text-primary mb-1">6</span>
+                  <span className="text-3xl font-bold text-primary mb-1">15+</span>
                   <span className="text-sm text-gray-600">
-                    {language === 'ar' ? 'صناعات نخدمها' : 'Industries Served'}
+                    {language === 'ar' ? 'الدول المخدومة' : 'Countries Served'}
                   </span>
                 </div>
               </div>
