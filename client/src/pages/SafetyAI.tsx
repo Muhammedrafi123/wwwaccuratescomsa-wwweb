@@ -171,7 +171,7 @@ export default function SafetyAI() {
                         <feature.icon className="w-6 h-6 text-primary" />
                       </div>
                       <div>
-                        <h3 className="font-bold text-lg mb-2">{feature.title}</h3>
+                        <h3 className="font-bold text-lg mb-2 text-black">{feature.title}</h3>
                         <p className="text-gray-600 text-sm">{feature.description}</p>
                       </div>
                     </div>
