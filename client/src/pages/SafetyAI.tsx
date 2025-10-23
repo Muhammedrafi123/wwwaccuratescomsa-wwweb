@@ -178,39 +178,6 @@ export default function SafetyAI() {
       </Helmet>
 
       <div className="min-h-screen">
-        {/* Hero Section */}
-        <section className="py-16 md:py-24 bg-gradient-to-br from-gray-50 to-white">
-          <div className="container mx-auto px-4">
-            <div className="grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
-              <div>
-                <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight text-black">
-                  Providing the Best Industrial Safety Culture
-                </h1>
-                <p className="text-lg text-gray-600 mb-8">
-                  Transform your workplace safety with AI-powered monitoring and compliance systems. 
-                  Our intelligent solutions help you prevent accidents, ensure regulatory compliance, 
-                  and create a culture of safety across your organization.
-                </p>
-                <Link href="/contact">
-                  <Button size="lg" className="rounded-full" data-testid="button-contact-hero">
-                    Get Started
-                    <ArrowRight className="ml-2 h-5 w-5" />
-                  </Button>
-                </Link>
-              </div>
-              <div className="flex justify-center">
-                <div className="relative w-64 h-64 md:w-80 md:h-80">
-                  <img 
-                    src={heroHandImg} 
-                    alt="Industrial Safety Excellence"
-                    className="w-full h-full object-cover rounded-full shadow-2xl"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* Video Hero Section */}
         <section id="hero" className="fade fade-right max-w-[1000px] mx-auto pt-20 relative flex items-center justify-start flex-col">
           <div className="hero-text-container flex flex-col items-center gap-6">
