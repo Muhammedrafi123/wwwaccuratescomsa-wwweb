@@ -104,6 +104,13 @@ const CalibrationCertificateSystem = lazy(() => import("@/pages/CalibrationCerti
 const RigManagementSystem = lazy(() => import("@/pages/RigManagementSystem"));
 const FreightForwardingSystem = lazy(() => import("@/pages/FreightForwardingSystem"));
 const AISolutions = lazy(() => import("@/pages/AISolutions"));
+const AIVoiceAgent = lazy(() => import("@/pages/AIVoiceAgent"));
+const AIChatbot = lazy(() => import("@/pages/AIChatbot"));
+const AIAutomations = lazy(() => import("@/pages/AIAutomations"));
+const EmailParser = lazy(() => import("@/pages/EmailParser"));
+const VoiceToText = lazy(() => import("@/pages/VoiceToText"));
+const DocAI = lazy(() => import("@/pages/DocAI"));
+const TextExtract = lazy(() => import("@/pages/TextExtract"));
 const Clients = lazy(() => import("@/pages/Clients"));
 const Locations = lazy(() => import("@/pages/Locations"));
 
@@ -188,6 +195,13 @@ function Router() {
           <Route path="/custom-web-apps/rig-management-system" component={RigManagementSystem} />
           <Route path="/custom-web-apps/freight-forwarding" component={FreightForwardingSystem} />
           <Route path="/ai-solutions" component={AISolutions} />
+          <Route path="/ai-solutions/ai-voice-agent" component={AIVoiceAgent} />
+          <Route path="/ai-solutions/chatbot" component={AIChatbot} />
+          <Route path="/ai-solutions/ai-automations" component={AIAutomations} />
+          <Route path="/ai-solutions/email-parser" component={EmailParser} />
+          <Route path="/ai-solutions/voice-to-text" component={VoiceToText} />
+          <Route path="/ai-solutions/doc-ai" component={DocAI} />
+          <Route path="/ai-solutions/text-extract" component={TextExtract} />
           
           {/* Landing Pages Routes */}
           <Route path="/odoo-saudi-arabia" component={GoogleAdsLanding} />
@@ -297,6 +311,13 @@ function Router() {
           <Route path="/ar/custom-web-apps/rig-management-system" component={RigManagementSystem} />
           <Route path="/ar/custom-web-apps/freight-forwarding" component={FreightForwardingSystem} />
           <Route path="/ar/ai-solutions" component={AISolutions} />
+          <Route path="/ar/ai-solutions/ai-voice-agent" component={AIVoiceAgent} />
+          <Route path="/ar/ai-solutions/chatbot" component={AIChatbot} />
+          <Route path="/ar/ai-solutions/ai-automations" component={AIAutomations} />
+          <Route path="/ar/ai-solutions/email-parser" component={EmailParser} />
+          <Route path="/ar/ai-solutions/voice-to-text" component={VoiceToText} />
+          <Route path="/ar/ai-solutions/doc-ai" component={DocAI} />
+          <Route path="/ar/ai-solutions/text-extract" component={TextExtract} />
           
           {/* Arabic Landing Pages Routes */}
           <Route path="/ar/odoo-saudi-arabia" component={GoogleAdsLanding} />

@@ -99,6 +99,7 @@ export default function AISolutions() {
       description: language === 'ar' 
         ? "أتمتة المكالمات الباردة، وتعزيز دعم العملاء، وتقديم خدمات الاستقبال الافتراضي بسهولة. يضمن وكيل الصوت الذكي لدينا محادثات واضحة وشبيهة بالبشر، مما يزيد من التفاعل والكفاءة التشغيلية."
         : "Automate cold calling, enhance customer support, and provide virtual receptionist services effortlessly. Our AI Voice Agent ensures clear, human-like conversations, maximizing engagement and operational efficiency.",
+      link: "/ai-solutions/ai-voice-agent",
     },
     {
       icon: MessageSquare,
@@ -108,6 +109,7 @@ export default function AISolutions() {
       description: language === 'ar'
         ? "تفاعل مع الزوار فورًا باستخدام مساعد الدردشة المدعوم بالذكاء الاصطناعي المتكامل بسلاسة في موقعك الإلكتروني أو تطبيقاتك. عزز رضا العملاء، واحصل على العملاء المحتملين في الوقت الفعلي، وقدم دعمًا على مدار الساعة مع فهم متقدم للغة الطبيعية."
         : "Engage visitors instantly with our AI-powered chat assistant integrated seamlessly into your website or apps. Boost customer satisfaction, capture leads in real-time, and provide round-the-clock support with advanced natural language understanding.",
+      link: "/ai-solutions/chatbot",
     },
     {
       icon: Settings,
@@ -117,6 +119,7 @@ export default function AISolutions() {
       description: language === 'ar'
         ? "نصنع حلول أتمتة مخصصة للذكاء الاصطناعي باستخدام تقنيات متطورة مثل معالجة اللغة الطبيعية (NLP)، ونماذج اللغة الكبيرة (LLMs)، وأطر عمل OpenAI، والذكاء الاصطناعي التوليدي، والرؤية الحاسوبية المتقدمة. قم بتبسيط سير العمل المعقد بالأتمتة الذكية."
         : "We craft customized AI automation solutions leveraging cutting-edge technologies such as natural language processing (NLP), Large Language Models (LLMs), OpenAI frameworks, Generative AI, and advanced Computer Vision. Streamline complex workflows with intelligent automation.",
+      link: "/ai-solutions/ai-automations",
     },
     {
       icon: Mail,
@@ -126,6 +129,7 @@ export default function AISolutions() {
       description: language === 'ar'
         ? "حدد وخزن التفاصيل المهمة من رسائل البريد الإلكتروني تلقائيًا، بما في ذلك معلومات المرسل وتفاصيل الطلب وبيانات الاتصال. حافظ على قواعد بياناتك دقيقة ومنظمة ومحدثة دون تدخل يدوي."
         : "Automatically identify and store critical details from your emails, including sender information, order specifics, and contact data. Keep your databases accurate, organized, and up-to-date without manual intervention.",
+      link: "/ai-solutions/email-parser",
     },
     {
       icon: Mic,
@@ -135,6 +139,7 @@ export default function AISolutions() {
       description: language === 'ar'
         ? "قم بتحويل المكالمات الصوتية والرسائل الصوتية بدقة إلى تنسيقات نصية واضحة وقابلة للقراءة. عزز دقة التوثيق وإمكانية الوصول، مما يضمن عدم فقدان أي معلومات مهمة."
         : "Accurately transcribe audio calls and voice messages into clear, readable text formats. Enhance documentation accuracy and accessibility, ensuring no critical information is missed.",
+      link: "/ai-solutions/voice-to-text",
     },
     {
       icon: FileText,
@@ -144,6 +149,7 @@ export default function AISolutions() {
       description: language === 'ar'
         ? "استخدم تقنية OCR القوية لتحويل المستندات الممسوحة ضوئيًا وملفات PDF والصور إلى بيانات منظمة وقابلة للبحث. قم بتبسيط مهام إدخال البيانات وجعل إدارة المستندات فعالة وخالية من الأخطاء."
         : "Utilize powerful OCR technology to transform scanned documents, PDFs, and images into structured, searchable data. Simplify data entry tasks and make document management efficient and error-free.",
+      link: "/ai-solutions/doc-ai",
     },
     {
       icon: Search,
@@ -153,6 +159,7 @@ export default function AISolutions() {
       description: language === 'ar'
         ? "استخرج رؤى قيمة مثل الملخصات والكلمات الرئيسية والكيانات الأساسية من النص الرقمي. عزز قدرات تحليل المحتوى الخاص بك واتخذ قرارات مستنيرة قائمة على البيانات بسرعة وسهولة."
         : "Extract valuable insights such as summaries, keywords, and essential entities from digital text. Boost your content analysis capabilities and make informed, data-driven decisions quickly and easily.",
+      link: "/ai-solutions/text-extract",
     },
   ];
 
@@ -344,18 +351,17 @@ export default function AISolutions() {
                   <h3 className="text-xl font-black text-[#000000] mb-2">{solution.title}</h3>
                   <p className="text-sm font-semibold text-primary mb-3">{solution.subtitle}</p>
                   <p className="text-gray-700 text-sm mb-6 leading-relaxed">{solution.description}</p>
-                  <Dialog open={isContactDialogOpen} onOpenChange={setIsContactDialogOpen}>
-                    <DialogTrigger asChild>
-                      <Button 
-                        variant="link" 
-                        className="p-0 h-auto text-primary font-semibold group" 
-                        data-testid={`button-know-more-${index}`}
-                      >
-                        {language === 'ar' ? 'اعرف المزيد' : 'Know More'}
-                        <ArrowRight className={`${language === 'ar' ? 'mr-1' : 'ml-1'} h-4 w-4 group-hover:translate-x-1 transition-transform`} />
-                      </Button>
-                    </DialogTrigger>
-                  </Dialog>
+                  <Button 
+                    variant="link" 
+                    className="p-0 h-auto text-primary font-semibold group" 
+                    data-testid={`button-know-more-${index}`}
+                    asChild
+                  >
+                    <Link href={solution.link}>
+                      {language === 'ar' ? 'اعرف المزيد' : 'Know More'}
+                      <ArrowRight className={`${language === 'ar' ? 'mr-1' : 'ml-1'} h-4 w-4 group-hover:translate-x-1 transition-transform`} />
+                    </Link>
+                  </Button>
                 </div>
               ))}
             </div>
