@@ -82,11 +82,8 @@ export default function EmailParser() {
                   {language === 'ar' ? 'العودة إلى حلول الذكاء الاصطناعي' : 'Back to AI Solutions'}
                 </Button>
               </Link>
-              <div className="flex items-center gap-4 mb-6">
+              <div className="mb-6">
                 <div className="text-6xl">📧</div>
-                <div className="bg-white/20 p-4 rounded-full">
-                  <Mail className="h-8 w-8" />
-                </div>
               </div>
               <h1 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">
                 {language === 'ar' ? 'محلل البريد الإلكتروني' : 'Email Parser'}
