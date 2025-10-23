@@ -103,6 +103,7 @@ const EnterpriseServiceDesk = lazy(() => import("@/pages/EnterpriseServiceDesk")
 const CalibrationCertificateSystem = lazy(() => import("@/pages/CalibrationCertificateSystem"));
 const RigManagementSystem = lazy(() => import("@/pages/RigManagementSystem"));
 const FreightForwardingSystem = lazy(() => import("@/pages/FreightForwardingSystem"));
+const AISolutions = lazy(() => import("@/pages/AISolutions"));
 const Clients = lazy(() => import("@/pages/Clients"));
 const Locations = lazy(() => import("@/pages/Locations"));
 
@@ -186,6 +187,7 @@ function Router() {
           <Route path="/custom-web-apps/calibration-certificate-system" component={CalibrationCertificateSystem} />
           <Route path="/custom-web-apps/rig-management-system" component={RigManagementSystem} />
           <Route path="/custom-web-apps/freight-forwarding" component={FreightForwardingSystem} />
+          <Route path="/ai-solutions" component={AISolutions} />
           
           {/* Landing Pages Routes */}
           <Route path="/odoo-saudi-arabia" component={GoogleAdsLanding} />
@@ -294,6 +296,7 @@ function Router() {
           <Route path="/ar/custom-web-apps/calibration-certificate-system" component={CalibrationCertificateSystem} />
           <Route path="/ar/custom-web-apps/rig-management-system" component={RigManagementSystem} />
           <Route path="/ar/custom-web-apps/freight-forwarding" component={FreightForwardingSystem} />
+          <Route path="/ar/ai-solutions" component={AISolutions} />
           
           {/* Arabic Landing Pages Routes */}
           <Route path="/ar/odoo-saudi-arabia" component={GoogleAdsLanding} />
