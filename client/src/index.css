@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -455,4 +457,64 @@ html[dir="rtl"] .mr-4 {
 
 .animate-loading-progress {
   animation: loading-progress 2s ease-in-out infinite;
+}
+
+/* Fade Effect (Desktop Only) */
+@media (min-width: 769px) {
+  .fade {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .fade::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100px;
+    background: transparent;
+    pointer-events: none;
+    z-index: 1;
+  }
+  
+  .fade-right::before {
+    right: 0;
+    box-shadow: inset -100px 0 80px -80px rgba(255, 255, 255, 0.8);
+  }
+}
+
+/* Mobile Responsive for Video Hero */
+@media (max-width: 700px) {
+  #hero {
+    padding-top: 2rem !important;
+  }
+  
+  .hero-text-container {
+    padding: 0 2rem !important;
+    gap: 1rem !important;
+  }
+  
+  .hero-content-p {
+    font-size: 0.9rem !important;
+  }
+  
+  .btn-hero {
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+  }
+  
+  .imageHeroSec {
+    margin-top: -4rem !important;
+  }
+  
+  .button-style1,
+  .button-style2 {
+    height: 45px !important;
+    padding: 0 2rem !important;
+    margin-left: 0 !important;
+  }
+  
+  .headText {
+    font-size: 3rem !important;
+  }
 }

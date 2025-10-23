@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Shield, Eye, HardHat, AlertTriangle, Truck, Wind, ArrowRight, CheckCircle2 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Link } from "wouter";
+import { useEffect } from "react";
 
 import redZoneImg from "@assets/Ellipse 62_1749847686161-CDRZKT_W_1761249503444.png";
 import workHeightImg from "@assets/Ellipse 64_1749847686162-Da4SlngC_1761249509837.png";
@@ -12,9 +13,59 @@ import dangerZoneImg from "@assets/Ellipse 68_1749847686163-CffqQlXR_17612495209
 import fleetManagementImg from "@assets/Ellipse 71_1749847686163-4tCs4NA3_1761249525154.png";
 import confinedSpaceImg from "@assets/Ellipse 72_1749847686163-D1SLgR-0_1761249530264.png";
 import heroHandImg from "@assets/hand_1749847730361-DR1eyoGB_1761251248030.png";
+import mobileVideo from "@assets/desktop_1749847825128_1761252131545.mp4";
 
 export default function SafetyAI() {
   const { language } = useLanguage();
+
+  useEffect(() => {
+    let currentVideoIndex = 0;
+    let videos: NodeListOf<HTMLVideoElement>;
+    
+    (window as any).openModal = () => {
+      const modal = document.getElementById('videoModal');
+      if (modal) {
+        modal.style.display = 'block';
+        videos = document.querySelectorAll('.demo-video');
+        currentVideoIndex = 0;
+        playVideo(currentVideoIndex);
+      }
+    };
+    
+    (window as any).closeModal = () => {
+      const modal = document.getElementById('videoModal');
+      if (modal) {
+        modal.style.display = 'none';
+        videos?.forEach(video => {
+          video.pause();
+          video.currentTime = 0;
+        });
+      }
+    };
+    
+    const playVideo = (index: number) => {
+      videos?.forEach((video, i) => {
+        video.classList.add('hidden');
+        video.pause();
+        if (i === index) {
+          video.classList.remove('hidden');
+          video.play();
+        }
+      });
+    };
+    
+    (window as any).nextVideo = () => {
+      if (!videos || videos.length === 0) return;
+      currentVideoIndex = (currentVideoIndex + 1) % videos.length;
+      playVideo(currentVideoIndex);
+    };
+    
+    (window as any).prevVideo = () => {
+      if (!videos || videos.length === 0) return;
+      currentVideoIndex = (currentVideoIndex - 1 + videos.length) % videos.length;
+      playVideo(currentVideoIndex);
+    };
+  }, []);
 
   const features = [
     {
@@ -123,6 +174,7 @@ export default function SafetyAI() {
       <Helmet>
         <title>AI Safety Solutions | Industrial Workplace Safety | Odoo & AI Experts</title>
         <meta name="description" content="Advanced AI-powered safety solutions for industrial workplaces. Red zone management, PPE compliance, work at height safety, and more. Ensure workplace safety with cutting-edge AI technology." />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
       </Helmet>
 
       <div className="min-h-screen">
@@ -154,6 +206,58 @@ export default function SafetyAI() {
                     className="w-full h-full object-cover rounded-full shadow-2xl"
                   />
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Video Hero Section */}
+        <section id="hero" className="fade fade-right max-w-[1000px] mx-auto pt-20 relative flex items-center justify-start flex-col">
+          <div className="hero-text-container flex flex-col items-center gap-6">
+            <h1 className="headText mb-[2px] text-center text-black" style={{ fontFamily: '"Inter", sans-serif', fontSize: '61.04px', fontWeight: 'bold' }}>
+              Transforming Workplace Safety with AI Solutions
+            </h1>
+            <p className="hero-content-p text-center text-black text-base font-light tracking-wide max-w-[500px]" style={{ fontFamily: '"Inter", sans-serif', lineHeight: '25px' }}>
+              Transforming Workplace Safety with AI Solutions. At Accurates AI,
+              we redefine safety with intelligent tools that monitor, detect,
+              and enhance compliance in real time.
+            </p>
+            <div className="btn-hero flex gap-4 justify-center flex-wrap">
+              <button 
+                className="button-style1 h-[55px] px-10 flex flex-row items-center gap-3 text-sm rounded-[50px] font-normal tracking-wide cursor-pointer transition-all duration-300 bg-[#237d98] border-2 border-[#237d98] text-white hover:bg-[#1c6478] hover:border-[#1c6478]"
+                onClick={() => window.location.href = '/ai-solutions/safety-ai'}
+              >
+                Know More
+                <i className="fa-solid fa-arrow-right"></i>
+              </button>
+              <button
+                className="button-style2 h-[55px] px-10 flex flex-row items-center gap-3 text-sm rounded-[50px] font-normal tracking-wide cursor-pointer transition-all duration-300 bg-transparent border-2 border-[#237d98] text-[#237d98] hover:bg-[#237d98] hover:text-white ml-2.5"
+                onClick={() => (window as any).openModal()}
+              >
+                Watch Demo
+              </button>
+            </div>
+          </div>
+          <video
+            id="hero-video-mobile"
+            className="imageHeroSec -mt-40 w-full h-auto object-cover relative overflow-hidden -z-10"
+            autoPlay
+            muted
+            loop
+            playsInline
+          >
+            <source src={mobileVideo} type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          
+          {/* Modal Popup */}
+          <div id="videoModal" className="modal-video-player hidden fixed z-[1000] left-0 top-0 w-full h-full bg-black/80">
+            <div className="modal-content-video relative mx-auto my-[5%] w-4/5 max-w-[800px] bg-white rounded-xl p-8">
+              <span className="close-modal absolute right-5 top-2.5 text-3xl font-bold cursor-pointer text-gray-800 hover:text-[#237d98]" onClick={() => (window as any).closeModal()}>&times;</span>
+              <div className="slider-container relative w-full h-[400px]">
+                <video controls className="demo-video w-full h-full object-cover rounded-lg" id="video1">
+                  <source src={mobileVideo} type="video/mp4" />
+                </video>
               </div>
             </div>
           </div>
