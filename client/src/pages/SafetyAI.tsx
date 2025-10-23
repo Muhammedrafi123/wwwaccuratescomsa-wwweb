@@ -229,7 +229,7 @@ export default function SafetyAI() {
                   <img 
                     src={solution.image} 
                     alt={solution.title}
-                    className="w-48 h-48 md:w-56 md:h-56 object-cover rounded-full"
+                    className="w-full max-w-md h-48 md:h-56 object-cover"
                   />
                 </div>
               </div>
