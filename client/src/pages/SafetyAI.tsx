@@ -11,6 +11,7 @@ import ppeComplianceImg from "@assets/image_1749877432121-Dm1_HHMP_1761249515284
 import dangerZoneImg from "@assets/Ellipse 68_1749847686163-CffqQlXR_1761249520926.png";
 import fleetManagementImg from "@assets/Ellipse 71_1749847686163-4tCs4NA3_1761249525154.png";
 import confinedSpaceImg from "@assets/Ellipse 72_1749847686163-D1SLgR-0_1761249530264.png";
+import heroHandImg from "@assets/hand_1749847730361-DR1eyoGB_1761251248030.png";
 
 export default function SafetyAI() {
   const { language } = useLanguage();
@@ -147,10 +148,11 @@ export default function SafetyAI() {
               </div>
               <div className="flex justify-center">
                 <div className="relative w-64 h-64 md:w-80 md:h-80">
-                  <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-primary/10 rounded-full"></div>
-                  <div className="absolute inset-4 bg-white rounded-full shadow-xl flex items-center justify-center">
-                    <Shield className="w-32 h-32 text-primary" />
-                  </div>
+                  <img 
+                    src={heroHandImg} 
+                    alt="Industrial Safety Excellence"
+                    className="w-full h-full object-cover rounded-full shadow-2xl"
+                  />
                 </div>
               </div>
             </div>
