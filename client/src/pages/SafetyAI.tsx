@@ -192,7 +192,7 @@ export default function SafetyAI() {
             <div className="container mx-auto px-4">
               <div className={`grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto ${index % 2 === 1 ? 'md:flex-row-reverse' : ''}`}>
                 <div className={index % 2 === 1 ? 'md:order-2' : ''}>
-                  <h2 className="text-3xl md:text-4xl font-bold mb-6 text-black">{solution.title}</h2>
+                  <h2 className={`text-3xl md:text-4xl font-bold mb-6 ${solution.bgColor === 'bg-[#1ea18c]' ? 'text-white' : 'text-black'}`}>{solution.title}</h2>
                   <p className={`text-lg mb-6 ${solution.bgColor === 'bg-[#1ea18c]' ? 'text-white/90' : 'text-gray-600'}`}>
                     {solution.description}
                   </p>
