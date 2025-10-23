@@ -14,6 +14,7 @@ import fleetManagementImg from "@assets/Ellipse 71_1749847686163-4tCs4NA3_176124
 import confinedSpaceImg from "@assets/Ellipse 72_1749847686163-D1SLgR-0_1761249530264.png";
 import heroHandImg from "@assets/hand_1749847730361-DR1eyoGB_1761251248030.png";
 import mobileVideo from "@assets/desktop_1749847825128_1761252131545.mp4";
+import demoVideo from "@assets/video1_1749847862969_1761252464441.mp4";
 
 export default function SafetyAI() {
   const { language } = useLanguage();
@@ -191,14 +192,14 @@ export default function SafetyAI() {
             </p>
             <div className="btn-hero flex gap-4 justify-center flex-wrap">
               <button 
-                className="button-style1 h-[55px] px-10 flex flex-row items-center gap-3 text-sm rounded-[50px] font-normal tracking-wide cursor-pointer transition-all duration-300 bg-[#237d98] border-2 border-[#237d98] text-white hover:bg-[#1c6478] hover:border-[#1c6478]"
+                className="button-style1 h-[55px] px-10 flex flex-row items-center gap-3 text-sm rounded-[50px] font-normal tracking-wide cursor-pointer transition-all duration-300 bg-[#1ea18c] border-2 border-[#1ea18c] text-white hover:bg-[#178c77] hover:border-[#178c77]"
                 onClick={() => window.location.href = '/ai-solutions/safety-ai'}
               >
                 Know More
                 <i className="fa-solid fa-arrow-right"></i>
               </button>
               <button
-                className="button-style2 h-[55px] px-10 flex flex-row items-center gap-3 text-sm rounded-[50px] font-normal tracking-wide cursor-pointer transition-all duration-300 bg-transparent border-2 border-[#237d98] text-[#237d98] hover:bg-[#237d98] hover:text-white ml-2.5"
+                className="button-style2 h-[55px] px-10 flex flex-row items-center gap-3 text-sm rounded-[50px] font-normal tracking-wide cursor-pointer transition-all duration-300 bg-transparent border-2 border-[#1ea18c] text-[#1ea18c] hover:bg-[#1ea18c] hover:text-white ml-2.5"
                 onClick={() => (window as any).openModal()}
               >
                 Watch Demo
@@ -220,10 +221,10 @@ export default function SafetyAI() {
           {/* Modal Popup */}
           <div id="videoModal" className="modal-video-player hidden fixed z-[1000] left-0 top-0 w-full h-full bg-black/80">
             <div className="modal-content-video relative mx-auto my-[5%] w-4/5 max-w-[800px] bg-white rounded-xl p-8">
-              <span className="close-modal absolute right-5 top-2.5 text-3xl font-bold cursor-pointer text-gray-800 hover:text-[#237d98]" onClick={() => (window as any).closeModal()}>&times;</span>
+              <span className="close-modal absolute right-5 top-2.5 text-3xl font-bold cursor-pointer text-gray-800 hover:text-[#1ea18c]" onClick={() => (window as any).closeModal()}>&times;</span>
               <div className="slider-container relative w-full h-[400px]">
                 <video controls className="demo-video w-full h-full object-cover rounded-lg" id="video1">
-                  <source src={mobileVideo} type="video/mp4" />
+                  <source src={demoVideo} type="video/mp4" />
                 </video>
               </div>
             </div>
