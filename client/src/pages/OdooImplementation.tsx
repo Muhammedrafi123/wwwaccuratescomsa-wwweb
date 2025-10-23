@@ -582,7 +582,7 @@ export default function OdooImplementation() {
               <div className="bg-white/20 rounded-full p-2 mr-3">
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>100+ Happy Clients</span>
+              <span>130+ Happy Clients</span>
             </div>
             <div className="flex items-center">
               <div className="bg-white/20 rounded-full p-2 mr-3">

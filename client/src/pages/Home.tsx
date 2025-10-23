@@ -151,8 +151,8 @@ export default function Home() {
           : "Accurate Management System - Official Odoo Partner"
         }
         description={language === 'ar'
-          ? "شريك أودو الرسمي في المملكة العربية السعودية مع خبرة تزيد عن 10 سنوات. نتخصص في تنفيذ تخطيط موارد المؤسسات لقطاعات البناء والتجارة والتصنيع والخدمات. أكثر من 100 عميل سعيد."
-          : "Official Odoo Partner in Saudi Arabia with 10+ years of expertise. Specializing in ERP implementation for Construction, Trading, Manufacturing, and Service industries. 100+ Happy Clients."
+          ? "شريك أودو الرسمي في المملكة العربية السعودية مع خبرة تزيد عن 10 سنوات. نتخصص في تنفيذ تخطيط موارد المؤسسات لقطاعات البناء والتجارة والتصنيع والخدمات. أكثر من 130 عميل سعيد."
+          : "Official Odoo Partner in Saudi Arabia with 10+ years of expertise. Specializing in ERP implementation for Construction, Trading, Manufacturing, and Service industries. 130+ Happy Clients."
         }
         keywords={language === 'ar'
           ? [

@@ -736,7 +736,7 @@ export default function OdooImplementationPricing() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
                 <span className="font-medium">
-                  {language === 'ar' ? '100+ عميل راضٍ' : '100+ Happy Clients'}
+                  {language === 'ar' ? '130+ عميل راضٍ' : '130+ Happy Clients'}
                 </span>
               </div>
               

@@ -358,7 +358,7 @@ export default function GoogleAdsLanding() {
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto text-center">
               <h2 className={`text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900 ${language === 'ar' ? 'text-right' : ''}`} data-testid="heading-clients">
-                {language === 'ar' ? '100+ عميل راض' : '100+ Satisfied Clients'}
+                {language === 'ar' ? '130+ عميل راض' : '130+ Satisfied Clients'}
               </h2>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8" data-testid="client-logos">
                 <div className="bg-gray-100 rounded-lg p-6 flex items-center justify-center h-24" data-testid="logo-gulf-marine">
@@ -650,7 +650,7 @@ export default function GoogleAdsLanding() {
                       {language === 'ar' ? '🎯 عرض ترويجي خاص متاح الآن' : '🎯 Special Promo Offer Available Now'}
                     </p>
                     <p className={`text-white/90 text-sm ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar' ? 'انضم إلى 100+ عميل راض اختاروا أنظمة الإدارة الدقيقة' : 'Join 100+ satisfied clients who chose Accurates'}
+                      {language === 'ar' ? 'انضم إلى 130+ عميل راض اختاروا أنظمة الإدارة الدقيقة' : 'Join 130+ satisfied clients who chose Accurates'}
                     </p>
                   </div>
                   <Button 

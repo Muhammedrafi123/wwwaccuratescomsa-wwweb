@@ -16,7 +16,7 @@ export default function Stats() {
       color: "text-secondary"
     },
     { 
-      value: "100+", 
+      value: "130+", 
       text: language === 'en' ? "Happy Clients" : "عميل سعيد", 
       color: "text-primary"
     },

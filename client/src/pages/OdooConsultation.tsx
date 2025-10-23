@@ -377,7 +377,7 @@ export default function OdooConsultation() {
               <div className={`bg-white/20 rounded-full p-2 ${language === 'ar' ? 'ml-3' : 'mr-3'}`}>
                 <CheckIcon className="w-5 h-5" />
               </div>
-              <span>{language === 'ar' ? 'أكثر من 100 عميل سعيد' : '100+ Happy Clients'}</span>
+              <span>{language === 'ar' ? 'أكثر من 130 عميل سعيد' : '130+ Happy Clients'}</span>
             </div>
           </div>
         </div>
