@@ -336,12 +336,9 @@ export default function AISolutions() {
                   key={index} 
                   className="bg-white border border-gray-200 rounded-lg p-6 hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
                 >
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="text-4xl" role="img" aria-label={solution.title}>
+                  <div className="mb-4">
+                    <div className="text-5xl" role="img" aria-label={solution.title}>
                       {solution.emoji}
-                    </div>
-                    <div className="bg-primary/10 w-12 h-12 rounded-full flex items-center justify-center">
-                      <solution.icon className="h-6 w-6 text-primary" />
                     </div>
                   </div>
                   <h3 className="text-xl font-black text-[#000000] mb-2">{solution.title}</h3>
