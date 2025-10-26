@@ -65,12 +65,12 @@ export default function Header() {
           </div>
           
           <div className="hidden md:flex items-center">
-            <div className="flex space-x-2 items-center mr-2">
+            <div className="flex md:space-x-0.5 lg:space-x-2 items-center mr-2">
               {navItems.map((item) => {
                 if (item.href.includes('/industries')) {
                   return (
                     <DropdownMenu key={item.href}>
-                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors focus-visible:outline-none ${
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide md:px-1 lg:px-1.5 py-1 transition-colors focus-visible:outline-none whitespace-nowrap ${
                         isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
                       }`}>
                         {item.label}
@@ -113,7 +113,7 @@ export default function Header() {
                 } else if (item.href.includes('/custom-web-apps')) {
                   return (
                     <DropdownMenu key={item.href}>
-                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors focus-visible:outline-none ${
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide md:px-1 lg:px-1.5 py-1 transition-colors focus-visible:outline-none whitespace-nowrap ${
                         isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
                       }`}>
                         {item.label}
@@ -166,7 +166,7 @@ export default function Header() {
                 } else if (item.href.includes('/ai-solutions')) {
                   return (
                     <DropdownMenu key={item.href}>
-                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors focus-visible:outline-none ${
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide md:px-1 lg:px-1.5 py-1 transition-colors focus-visible:outline-none whitespace-nowrap ${
                         isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
                       }`}>
                         {item.label}
@@ -224,7 +224,7 @@ export default function Header() {
                 } else if (item.href === "/services") {
                   return (
                     <DropdownMenu key={item.href}>
-                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors focus-visible:outline-none ${
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide md:px-1 lg:px-1.5 py-1 transition-colors focus-visible:outline-none whitespace-nowrap ${
                         isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
                       }`}>
                         {item.label}
@@ -293,7 +293,7 @@ export default function Header() {
                 } else if (item.href.includes('/resources')) {
                   return (
                     <DropdownMenu key={item.href}>
-                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors focus-visible:outline-none ${
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide md:px-1 lg:px-1.5 py-1 transition-colors focus-visible:outline-none whitespace-nowrap ${
                         isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
                       }`}>
                         {item.label}
@@ -323,7 +323,7 @@ export default function Header() {
                     <Link 
                       key={item.href} 
                       href={item.href}
-                      className={`text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors ${
+                      className={`text-xs font-black uppercase tracking-wide md:px-1 lg:px-1.5 py-1 transition-colors whitespace-nowrap ${
                         isActive(item.href)
                           ? "text-primary"
                           : "text-neutral-800 hover:text-primary"
