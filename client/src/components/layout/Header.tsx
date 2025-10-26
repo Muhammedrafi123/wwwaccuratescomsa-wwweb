@@ -183,6 +183,41 @@ export default function Header() {
                             {language === 'ar' ? 'ذكاء السلامة الاصطناعي' : 'Safety AI'}
                           </Link>
                         </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/ai-voice-agent`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'وكيل الصوت الذكي' : 'AI Voice Agent'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/chatbot`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'روبوت المحادثة' : 'Chatbot'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/ai-automations`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'أتمتة الذكاء الاصطناعي' : 'AI Automations'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/email-parser`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'محلل البريد الإلكتروني' : 'Email Parser'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/voice-to-text`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'تحويل الصوت إلى نص' : 'Voice to Text'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/doc-ai`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'ذكاء المستندات' : 'Doc AI'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/text-extract`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'استخراج النص' : 'Text Extract'}
+                          </Link>
+                        </DropdownMenuItem>
                       </DropdownMenuContent>
                     </DropdownMenu>
                   );
@@ -543,6 +578,55 @@ export default function Header() {
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             {language === 'ar' ? 'ذكاء السلامة الاصطناعي' : 'Safety AI'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/ai-voice-agent`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'وكيل الصوت الذكي' : 'AI Voice Agent'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/chatbot`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'روبوت المحادثة' : 'Chatbot'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/ai-automations`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'أتمتة الذكاء الاصطناعي' : 'AI Automations'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/email-parser`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'محلل البريد الإلكتروني' : 'Email Parser'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/voice-to-text`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'تحويل الصوت إلى نص' : 'Voice to Text'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/doc-ai`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'ذكاء المستندات' : 'Doc AI'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/text-extract`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'استخراج النص' : 'Text Extract'}
                           </Link>
                           </div>
                         )}
