@@ -26,7 +26,6 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import odooVsSapBannerPath from "@assets/Odoo vs SAP – Which ERP Makes Sense for Saudi Businesses in 2025 Banner_1761511709251.png";
-import odooVsSapComparisonPath from "@assets/Odoo vs SAP Comparion_1761511715257.png";
 
 export default function OdooVsSapBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -512,14 +511,6 @@ export default function OdooVsSapBlogPost() {
                 <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? "6. متى تختار SAP ومتى تختار أودو" : "6. When to Choose SAP and When to Choose Odoo"}
                 </h2>
-                
-                <div className="mb-8">
-                  <img 
-                    src={odooVsSapComparisonPath} 
-                    alt={language === 'ar' ? "مقارنة SAP مقابل أودو" : "SAP vs. Odoo Comparison"}
-                    className="w-full h-auto rounded-lg shadow-md"
-                  />
-                </div>
 
                 <div className="overflow-x-auto">
                   <table className="w-full border-collapse border border-gray-300">
