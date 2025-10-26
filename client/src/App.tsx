@@ -30,6 +30,7 @@ const Blog = lazy(() => import("@/pages/Blog"));
 const BlogPost = lazy(() => import("@/pages/BlogPost"));
 const BenefitsOfOdooBlogPost = lazy(() => import("@/pages/BenefitsOfOdooBlogPost"));
 const ZatcaBlogPost = lazy(() => import("@/pages/ZatcaBlogPost"));
+const ZatcaEInvoicingBlogPost = lazy(() => import("@/pages/ZatcaEInvoicingBlogPost"));
 const OdooImplementationServicesBlogPost = lazy(() => import("@/pages/OdooImplementationServicesBlogPost"));
 const OdooPartnerBlogPost = lazy(() => import("@/pages/OdooPartnerBlogPost"));
 const ImplementationStepsBlogPost = lazy(() => import("@/pages/ImplementationStepsBlogPost"));
@@ -276,6 +277,7 @@ function Router() {
           <Route path="/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
           <Route path="/blog/odoo-implementation-guide" component={BlogPost} />
           <Route path="/blog/zatca-compliance-odoo" component={BlogPost} />
+          <Route path="/blog/zatca-e-invoicing-fatoorah-guide-2025" component={ZatcaEInvoicingBlogPost} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />

@@ -53,8 +53,22 @@ import plmThumbnailPath from "@assets/12_1759083630085.png";
 import constructionThumbnailPath from "@assets/Complete Guide to Successful Odoo ERP Implementation in Saudi Arabia thumb_1760297996829.png";
 import accountingThumbnailPath from "@assets/Simplify Your Business Finances with Odoo Accounting and Finance_1760298449557.png";
 import salesThumbnailPath from "@assets/Improve Your Sales Operations in Saudi Arabia with Odoo Sales - 1_1760299238657.png";
+import zatcaThumbnailPath from "@assets/ZATCA E-Invoicing (FATOORAH) Guide 2025 for Saudi Arabia Thumbnail_1761510035139.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "zatca-e-invoicing-fatoorah-guide-2025",
+    title: "ZATCA E-Invoicing (FATOORAH) Guide 2025 for Saudi Arabia",
+    titleAr: "دليل فاتورة الزكاة والضريبة والجمارك 2025 للمملكة العربية السعودية",
+    excerpt: "ZATCA's e-invoicing mandate, known as FATOORAH, continues in 2025 with ongoing Phase Two integration waves. Complete guide to XML UBL 2.1, PDF/A-3, QR codes, and API integration.",
+    excerptAr: "تستمر لائحة الفوترة الإلكترونية من هيئة الزكاة والضريبة والجمارك، والمعروفة باسم فاتورة، في عام 2025 مع موجات التكامل المستمرة للمرحلة الثانية. دليل كامل لـ XML UBL 2.1 و PDF/A-3 ورموز QR وتكامل API.",
+    date: "2025-10-26",
+    readTime: "12 min read",
+    readTimeAr: "12 دقيقة قراءة",
+    category: "Accounting & Finance",
+    categoryAr: "المحاسبة والمالية",
+    thumbnail: <img src={zatcaThumbnailPath} alt="ZATCA E-Invoicing (FATOORAH) Guide 2025 for Saudi Arabia" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-sales-complete-guide",
     title: "Improve Your Sales Operations in Saudi Arabia with Odoo Sales",
