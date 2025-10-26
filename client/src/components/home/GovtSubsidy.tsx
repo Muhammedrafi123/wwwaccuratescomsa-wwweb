@@ -2,6 +2,7 @@ import { CheckCircle, Shield, TrendingUp, ExternalLink } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import industrySALogo from "@assets/Industry SA Logo_1761069181920.jpg";
 
 export default function GovtSubsidy() {
   const { language } = useLanguage();
@@ -59,9 +60,11 @@ export default function GovtSubsidy() {
           {/* Industry.sa Card */}
           <Card className="p-8 bg-white shadow-lg hover:shadow-xl transition-shadow">
             <div className="flex flex-col items-center text-center space-y-4">
-              <div className="w-24 h-24 bg-gray-100 rounded-lg flex items-center justify-center">
-                <Shield className="w-12 h-12 text-[#1ea18c]" />
-              </div>
+              <img 
+                src={industrySALogo} 
+                alt="Industry.sa Logo" 
+                className="h-20 w-auto object-contain"
+              />
               <div>
                 <h3 className="text-2xl font-bold mb-2 text-black">{t.platformTitle}</h3>
                 <p className="text-gray-600">{t.platformSubtitle}</p>
