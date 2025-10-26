@@ -8,6 +8,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 const Services = lazy(() => import("@/components/home/Services"));
 const WhyChooseUs = lazy(() => import("@/components/home/WhyChooseUs"));
 const Solutions = lazy(() => import("@/components/home/Solutions"));
+const GovtSubsidy = lazy(() => import("@/components/home/GovtSubsidy"));
 const ClientsSlider = lazy(() => import("@/components/home/ClientsSlider"));
 const Stats = lazy(() => import("@/components/home/Stats"));
 const Strengths = lazy(() => import("@/components/home/Strengths"));
@@ -200,6 +201,9 @@ export default function Home() {
         </Suspense>
         <Suspense fallback={<SectionSkeleton height="h-80" />}>
           <Solutions />
+        </Suspense>
+        <Suspense fallback={<SectionSkeleton height="h-96" />}>
+          <GovtSubsidy />
         </Suspense>
         <Suspense fallback={<SectionSkeleton height="h-64" />}>
           <ClientsSlider />
