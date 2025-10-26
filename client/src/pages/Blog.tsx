@@ -55,7 +55,7 @@ import accountingThumbnailPath from "@assets/Simplify Your Business Finances wit
 import salesThumbnailPath from "@assets/Improve Your Sales Operations in Saudi Arabia with Odoo Sales - 1_1760299238657.png";
 import zatcaThumbnailPath from "@assets/ZATCA E-Invoicing (FATOORAH) Guide 2025 for Saudi Arabia Thumbnail_1761510035139.png";
 import odooVsSapThumbnailPath from "@assets/Odoo vs SAP – Which ERP Makes Sense for Saudi Businesses in 2025 Thumbnail_1761511712797.png";
-import odooVsOracleThumbnailPath from "@assets/Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises Thumbnail_1761512438699.png";
+import odooVsOracleThumbnailPath from "@assets/Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises Banner_1761512444476.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {

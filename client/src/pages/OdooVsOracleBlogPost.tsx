@@ -25,8 +25,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import odooVsOracleBannerPath from "@assets/Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises Banner_1761512444476.png";
-import odooVsOracleComparisonPath from "@assets/Odoo vs Oracle Comparison_1761512448504.png";
+import odooVsOracleBannerPath from "@assets/Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises Thumbnail_1761512438699.png";
 
 export default function OdooVsOracleBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -502,14 +501,6 @@ export default function OdooVsOracleBlogPost() {
                 <h2 className={`text-3xl font-black text-gray-900 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? "6. جدول المقارنة: أودو مقابل Oracle" : "6. Comparative Table: Odoo vs Oracle"}
                 </h2>
-                
-                <div className="mb-8">
-                  <img 
-                    src={odooVsOracleComparisonPath} 
-                    alt={language === 'ar' ? "مقارنة Oracle مقابل أودو" : "Oracle vs. Odoo Comparison"}
-                    className="w-full h-auto rounded-lg shadow-md"
-                  />
-                </div>
 
                 <div className="overflow-x-auto">
                   <table className="w-full border-collapse border border-gray-300">
