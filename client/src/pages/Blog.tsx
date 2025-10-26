@@ -55,8 +55,22 @@ import accountingThumbnailPath from "@assets/Simplify Your Business Finances wit
 import salesThumbnailPath from "@assets/Improve Your Sales Operations in Saudi Arabia with Odoo Sales - 1_1760299238657.png";
 import zatcaThumbnailPath from "@assets/ZATCA E-Invoicing (FATOORAH) Guide 2025 for Saudi Arabia Thumbnail_1761510035139.png";
 import odooVsSapThumbnailPath from "@assets/Odoo vs SAP – Which ERP Makes Sense for Saudi Businesses in 2025 Thumbnail_1761511712797.png";
+import odooVsOracleThumbnailPath from "@assets/Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises Thumbnail_1761512438699.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-vs-oracle-2025",
+    title: "Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises",
+    titleAr: "أودو مقابل Oracle - إيجاد التوازن الصحيح لنظام تخطيط موارد المؤسسات للشركات السعودية",
+    excerpt: "Detailed comparison of Odoo vs Oracle ERP for Saudi enterprises. Discover differences in cost, speed, flexibility, and local compliance with a 90% savings case study.",
+    excerptAr: "مقارنة تفصيلية بين أودو و Oracle ERP للمؤسسات السعودية. اكتشف الفروقات في التكلفة، السرعة، المرونة، والامتثال المحلي مع دراسة حالة توفير 90%.",
+    date: "2025-10-26",
+    readTime: "9 min read",
+    readTimeAr: "9 دقائق قراءة",
+    category: "ERP Comparison",
+    categoryAr: "مقارنة ERP",
+    thumbnail: <img src={odooVsOracleThumbnailPath} alt="Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-vs-sap-2025",
     title: "Odoo vs SAP – Which ERP Makes Sense for Saudi Businesses in 2025?",
