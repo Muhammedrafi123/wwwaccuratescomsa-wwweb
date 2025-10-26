@@ -391,6 +391,7 @@ function Router() {
           <Route path="/ar/blog/benefits-odoo-implementation-saudi-arabia" component={BenefitsOfOdooBlogPost} />
           <Route path="/ar/blog/odoo-implementation-guide" component={BlogPost} />
           <Route path="/ar/blog/zatca-compliance-odoo" component={ZatcaBlogPost} />
+          <Route path="/ar/blog/zatca-e-invoicing-fatoorah-guide-2025" component={ZatcaEInvoicingBlogPost} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>
