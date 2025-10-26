@@ -38,6 +38,7 @@ const InventoryValuationBlogPost = lazy(() => import("@/pages/InventoryValuation
 const ImplementationCostsBlogPost = lazy(() => import("@/pages/ImplementationCostsBlogPost"));
 const ImplementationApproachesBlogPost = lazy(() => import("@/pages/ImplementationApproachesBlogPost"));
 const OdooVsErpnextBlogPost = lazy(() => import("@/pages/OdooVsErpnextBlogPost"));
+const OdooVsSapBlogPost = lazy(() => import("@/pages/OdooVsSapBlogPost"));
 const OdooProjectGuideBlogPost = lazy(() => import("@/pages/OdooProjectGuideBlogPost"));
 const OdooManufacturingBlogPost = lazy(() => import("@/pages/OdooManufacturingBlogPost"));
 const OdooHrmsBlogPost = lazy(() => import("@/pages/OdooHrmsBlogPost"));
@@ -256,6 +257,7 @@ function Router() {
           <Route path="/blog/odoo-implementation-costs" component={ImplementationCostsBlogPost} />
           <Route path="/blog/erp-implementation-approaches" component={ImplementationApproachesBlogPost} />
           <Route path="/blog/odoo-vs-erpnext-comparison" component={OdooVsErpnextBlogPost} />
+          <Route path="/blog/odoo-vs-sap-2025" component={OdooVsSapBlogPost} />
           <Route path="/blog/odoo-project-example-guide" component={OdooProjectGuideBlogPost} />
           <Route path="/blog/odoo-project-guide" component={OdooProjectGuideBlogPost} />
           <Route path="/blog/odoo-manufacturing-complete-guide" component={OdooManufacturingBlogPost} />
@@ -372,6 +374,7 @@ function Router() {
           <Route path="/ar/blog/odoo-implementation-costs" component={ImplementationCostsBlogPost} />
           <Route path="/ar/blog/erp-implementation-approaches" component={ImplementationApproachesBlogPost} />
           <Route path="/ar/blog/odoo-vs-erpnext-comparison" component={OdooVsErpnextBlogPost} />
+          <Route path="/ar/blog/odoo-vs-sap-2025" component={OdooVsSapBlogPost} />
           <Route path="/ar/blog/odoo-project-example-guide" component={OdooProjectGuideBlogPost} />
           <Route path="/ar/blog/odoo-project-guide" component={OdooProjectGuideBlogPost} />
           <Route path="/ar/blog/odoo-manufacturing-complete-guide" component={OdooManufacturingBlogPost} />

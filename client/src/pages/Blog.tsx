@@ -54,8 +54,22 @@ import constructionThumbnailPath from "@assets/Complete Guide to Successful Odoo
 import accountingThumbnailPath from "@assets/Simplify Your Business Finances with Odoo Accounting and Finance_1760298449557.png";
 import salesThumbnailPath from "@assets/Improve Your Sales Operations in Saudi Arabia with Odoo Sales - 1_1760299238657.png";
 import zatcaThumbnailPath from "@assets/ZATCA E-Invoicing (FATOORAH) Guide 2025 for Saudi Arabia Thumbnail_1761510035139.png";
+import odooVsSapThumbnailPath from "@assets/Odoo vs SAP – Which ERP Makes Sense for Saudi Businesses in 2025 Thumbnail_1761511712797.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-vs-sap-2025",
+    title: "Odoo vs SAP – Which ERP Makes Sense for Saudi Businesses in 2025?",
+    titleAr: "أودو مقابل SAP - أي نظام تخطيط موارد المؤسسات يناسب الشركات السعودية في 2025؟",
+    excerpt: "Comprehensive comparison of Odoo vs SAP for Saudi businesses. Discover differences in cost, implementation, flexibility, and local compliance with a real case study.",
+    excerptAr: "مقارنة شاملة بين أودو و SAP للشركات السعودية. اكتشف الفروقات في التكلفة، التنفيذ، المرونة، والامتثال المحلي مع دراسة حالة حقيقية.",
+    date: "2025-10-26",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "ERP Comparison",
+    categoryAr: "مقارنة ERP",
+    thumbnail: <img src={odooVsSapThumbnailPath} alt="Odoo vs SAP – Which ERP Makes Sense for Saudi Businesses in 2025?" className="w-full h-full object-cover" />
+  },
   {
     id: "zatca-e-invoicing-fatoorah-guide-2025",
     title: "ZATCA E-Invoicing (FATOORAH) Guide 2025 for Saudi Arabia",
