@@ -1,0 +1,125 @@
+ZATCA E-Invoicing (FATOORAH) Guide 2025 for Saudi Arabia
+Last updated: 26 October 2025
+ZATCA’s e-invoicing mandate, known as FATOORAH, continues in 2025 with ongoing Phase Two integration “waves” that progressively include smaller turnover brackets. If you sell in the Kingdom, you must generate invoices in a compliant electronic format and, for Phase Two, integrate your system with ZATCA for clearance and reporting.
+Quick Overview: What ZATCA Requires
+Two phases: Phase One (Generation) and Phase Two (Integration with ZATCA via APIs). Phase Two started Jan 1, 2023 and is being rolled out in waves.
+
+
+Formats: XML based on UBL 2.1 and/or PDF/A-3 with embedded XML.
+
+
+QR Code: Mandatory on simplified tax invoices and, in Phase Two, must include the 9-tag TLV payload as per ZATCA rules.
+
+
+Security & Anti-Tampering: UUID, invoice hash, cryptographic stamp, and other controls are enforced.
+
+
+Clearance vs Reporting: Standard tax invoices are cleared in real time; simplified invoices must be reported within the required time window.
+
+
+2025 Wave Updates: Who Must Integrate This Year
+ ZATCA is announcing new waves through 2025. Notable recent waves include:
+Wave 23 announced 27 June 2025: residents with taxable turnover > SAR 750,000 in 2022, 2023, or 2024 are included.
+
+
+Wave 24 announced 26 September 2025: additional criteria announced by ZATCA for the next group of taxpayers.
+
+
+ZATCA’s official e-invoicing portal is the source of truth for which wave you’re in and your go-live. Check the “Roll-out phases” and announcements regularly.
+Invoice Content & File Formats
+ Standard vs Simplified Tax Invoices
+Standard Tax Invoice (B2B): used for business customers and typically requires ZATCA clearance in Phase Two.
+
+
+Simplified Tax Invoice (B2C): must include a QR code; reported to ZATCA as per Phase requirements.
+
+
+XML UBL 2.1 and PDF/A-3
+ Electronic invoices must be generated in XML (UBL 2.1). If you also produce a human-readable document, generate a PDF/A-3 and embed the XML.
+QR Code Requirements in 2025
+ ZATCA prescribes a TLV (Tag-Length-Value) payload that is base64-encoded inside the QR. For simplified invoices, the QR must include prescribed fields; Phase Two adds more tags up to nine.
+ Typical core fields documented by ZATCA include: seller name, seller VAT number, time stamp, total amount with VAT, VAT amount; in Phase Two the QR is linked to cryptographic controls. Always follow the latest ZATCA guide for the exact tag list.
+Security, Signatures, and Anti-Tampering
+UUID, invoice hash, and invoice counter are required elements.
+
+
+Phase Two requires cryptographic stamping using the ZATCA-issued CSID.
+
+
+Prohibited functions include altering timestamps or deleting issued invoices; your EGS must preserve integrity.
+
+
+Clearance and Reporting: How It Works
+ In Phase Two, systems integrate with ZATCA via APIs for clearance of standard tax invoices and reporting of simplified invoices within the set timeframe. ZATCA maintains a developer community with current API updates and issue threads that are useful to solution teams.
+Step-by-Step Implementation Plan
+Identify your wave and deadline using ZATCA announcements.
+
+
+Choose or upgrade your EGS to support XML UBL 2.1, PDF/A-3 embedding, QR code rules, UUID/hash, and cryptographic stamping.
+
+
+Onboard with ZATCA: obtain the required certificates/CSIDs for signing and stamping.
+
+
+Integrate Clearance & Reporting APIs: test in the sandbox, then move to production. Monitor 4xx/5xx and functional errors.
+
+
+Generate compliant QR codes using the TLV base64 format and the latest nine-tag specification where applicable. Validate with ZATCA SDK.
+
+
+Harden security: disable prohibited functions, implement audit logs, preserve hashes, and lock invoice counters.
+
+
+Train finance & IT teams on exception handling: clearance rejections, sequence issues, and resubmissions.
+
+
+Monitor announcements for waves, penalties, and technical updates throughout 2025.
+
+
+Practical Compliance Checklist for 2025
+Confirm your wave inclusion and go-live date.
+
+
+EGS supports XML UBL 2.1 and PDF/A-3 with embedded XML.
+
+
+TLV QR code generation and validation aligned with Phase Two tags.
+
+
+UUID, invoice hash, cryptographic stamp applied correctly.
+
+
+Real-time clearance for standard invoices and on-time reporting for simplified invoices.
+
+
+Anti-tampering controls and audit logs in place.
+
+
+Team SOPs for error handling, re-submissions, and version updates.
+
+
+Common Pitfalls We See
+Using non-compliant PDF only without embedded XML.
+
+
+Outdated QR payload not meeting Phase Two nine-tag requirement for simplified invoices.
+
+
+Hash or counter gaps that cause clearance rejection.
+
+
+Missing security onboarding or CSID configuration errors.
+
+
+FAQs
+ Do I still need QR codes in 2025?
+ Yes. QR codes remain mandatory for simplified tax invoices and must follow ZATCA’s TLV base64 encoding. The latest guidance references up to nine tags for Phase Two.
+Which file format does ZATCA accept?
+ XML based on UBL 2.1 is the core. If you send a PDF to customers, it should be PDF/A-3 with the XML embedded.
+What changed in 2025?
+ ZATCA continues to add waves to Phase Two, expanding the population that must integrate. 2025 saw Wave 23 in June and Wave 24 in late September. Always verify the current thresholds and dates on the ZATCA site.
+How do clearance and reporting differ?
+ Standard tax invoices are cleared in real time through ZATCA APIs before you share them. Simplified invoices are reported within a set period. Your EGS must handle both flows.
+How Accurates Helps
+ Accurates implements ZATCA-compliant e-invoicing in Odoo and other ERPs, covering XML/UBL 2.1, PDF/A-3, TLV QR generation, cryptographic stamping, and robust API integration for clearance and reporting. We also train finance and IT teams and set up monitoring dashboards for error handling.
+ Book a consultation to verify your 2025 wave, assess gaps, and launch a fully compliant e-invoicing setup.
