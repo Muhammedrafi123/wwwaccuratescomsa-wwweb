@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { SEO } from "@/components/shared/SEO";
+import GovtSubsidy from "@/components/home/GovtSubsidy";
 import {
   Shield,
   Users,
@@ -22,7 +23,6 @@ import {
   ExternalLink
 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
-import industrySALogo from "@assets/Industry SA Logo_1761069181920.jpg";
 import { useState } from "react";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -568,121 +568,7 @@ export default function CustomWebApps() {
         </section>
 
         {/* Government Support Section */}
-        <section className="py-20 bg-gradient-to-b from-white to-gray-50">
-          <div className="container mx-auto px-6">
-            {/* Header */}
-            <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                {language === 'ar' ? 'حلول مدعومة من الحكومة' : 'Government-Supported Solutions'}
-              </h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                {language === 'ar'
-                  ? 'شركة أكيوريتس هي مزود خدمة مسجل على منصة Industry.sa، وتقدم حلولاً مدعومة من الحكومة لأعمالك.'
-                  : 'Accurates is a registered service provider on the Industry.sa platform, offering government-supported solutions for your business.'}
-              </p>
-            </div>
-
-            {/* Main Content Grid */}
-            <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
-              {/* Industry.sa Card */}
-              <div className="p-8 bg-white shadow-lg hover:shadow-xl transition-shadow rounded-lg">
-                <div className="flex flex-col items-center text-center space-y-4">
-                  <div className="w-24 h-24 bg-gray-100 rounded-lg flex items-center justify-center">
-                    <Shield className="w-12 h-12 text-[#1ea18c]" />
-                  </div>
-                  <div>
-                    <h3 className="text-2xl font-bold mb-2">Industry.sa</h3>
-                    <p className="text-gray-600">
-                      {language === 'ar' ? 'وزارة الصناعة والثروة المعدنية' : 'Ministry of Industry & Mineral Resources'}
-                    </p>
-                  </div>
-                  <Button
-                    asChild
-                    variant="outline"
-                    className="mt-4"
-                    data-testid="button-visit-industry-platform"
-                  >
-                    <a
-                      href="https://industry.sa"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-2"
-                    >
-                      {language === 'ar' ? 'زيارة منصة Industry.sa' : 'Visit Industry.sa Platform'}
-                      <ExternalLink className="w-4 h-4" />
-                    </a>
-                  </Button>
-                </div>
-              </div>
-
-              {/* Benefits Card */}
-              <div className="p-8 bg-white shadow-lg hover:shadow-xl transition-shadow rounded-lg">
-                <h3 className="text-xl font-bold mb-4">
-                  {language === 'ar' ? 'فوائد التسجيل الحكومي' : 'Government Registration Benefits'}
-                </h3>
-                <p className="text-gray-600 mb-6 text-sm">
-                  {language === 'ar'
-                    ? 'هذا التسجيل مفيد لأنه يعني أن العملاء لن يضطروا إلى دفع المبلغ الكامل لنا؛ سيحصلون على بعض الدعم/الإعانة الحكومية.'
-                    : "This registration is beneficial because it means clients won't have to pay the full amount to us; they will get some government support/subsidy."}
-                </p>
-                <div className="grid grid-cols-3 gap-4">
-                  <div className="flex flex-col items-center text-center space-y-2">
-                    <div className="w-12 h-12 bg-green-50 rounded-full flex items-center justify-center">
-                      <CheckCircle2 className="w-6 h-6 text-green-600" />
-                    </div>
-                    <p className="text-sm font-semibold">
-                      {language === 'ar' ? 'مسجل رسميًا' : 'Officially Registered'}
-                    </p>
-                  </div>
-                  <div className="flex flex-col items-center text-center space-y-2">
-                    <div className="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center">
-                      <Shield className="w-6 h-6 text-blue-600" />
-                    </div>
-                    <p className="text-sm font-semibold">
-                      {language === 'ar' ? 'دعم حكومي' : 'Government Support'}
-                    </p>
-                  </div>
-                  <div className="flex flex-col items-center text-center space-y-2">
-                    <div className="w-12 h-12 bg-cyan-50 rounded-full flex items-center justify-center">
-                      <TrendingUp className="w-6 h-6 text-cyan-600" />
-                    </div>
-                    <p className="text-sm font-semibold">
-                      {language === 'ar' ? 'إعانات متاحة' : 'Subsidies Available'}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* 80% Subsidy Highlight */}
-            <div className="mt-12 max-w-4xl mx-auto">
-              <div className="p-8 bg-gradient-to-r from-[#1ea18c] to-[#178c77] text-white shadow-xl rounded-lg">
-                <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-                  <div className="flex-1 text-center md:text-left">
-                    <h3 className="text-2xl md:text-3xl font-bold mb-3">
-                      {language === 'ar' ? 'دعم حكومي بنسبة 80%' : '80% Government Subsidy'}
-                    </h3>
-                    <p className="text-white/90 text-lg">
-                      {language === 'ar'
-                        ? 'احصل على دعم حكومي يصل إلى 80% على مشاريع تطوير الويب المخصصة من خلال منصة Industry.sa.'
-                        : 'Get up to 80% government subsidy on custom web development projects through the Industry.sa platform.'}
-                    </p>
-                  </div>
-                  <Button
-                    asChild
-                    size="lg"
-                    className="bg-white text-[#1ea18c] hover:bg-gray-100 font-bold whitespace-nowrap"
-                    data-testid="button-learn-subsidy"
-                  >
-                    <a href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                      {language === 'ar' ? 'اتصل بنا للمزيد من المعلومات' : 'Contact Us to Learn More'}
-                    </a>
-                  </Button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        <GovtSubsidy />
 
         {/* FAQ Section */}
         <section className="py-16 bg-gray-50">
