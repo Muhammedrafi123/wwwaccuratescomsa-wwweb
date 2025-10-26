@@ -35,6 +35,7 @@ export default function Header() {
     { label: t('nav.services'), href: `${language === 'ar' ? '/ar' : ''}/services` },
     { label: language === 'ar' ? 'الصناعات' : 'Industries', href: `${language === 'ar' ? '/ar' : ''}/industries` },
     { label: language === 'ar' ? 'تطبيقات الويب المخصصة' : 'Custom Web Apps', href: `${language === 'ar' ? '/ar' : ''}/custom-web-apps` },
+    { label: language === 'ar' ? 'حلول الذكاء الاصطناعي' : 'AI Solutions', href: `${language === 'ar' ? '/ar' : ''}/ai-solutions` },
     { label: t('nav.clients'), href: `${language === 'ar' ? '/ar' : ''}/clients` },
     { label: language === 'ar' ? 'الموارد' : 'Resources', href: `${language === 'ar' ? '/ar' : ''}/resources` },
     { label: t('nav.contact'), href: `${language === 'ar' ? '/ar' : ''}/contact` }
@@ -157,6 +158,29 @@ export default function Header() {
                         <DropdownMenuItem asChild>
                           <Link href={`${language === 'ar' ? '/ar' : ''}/custom-web-apps/freight-forwarding`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'نظام الشحن والخدمات اللوجستية' : 'Freight Forwarding & Logistics'}
+                          </Link>
+                        </DropdownMenuItem>
+                      </DropdownMenuContent>
+                    </DropdownMenu>
+                  );
+                } else if (item.href.includes('/ai-solutions')) {
+                  return (
+                    <DropdownMenu key={item.href}>
+                      <DropdownMenuTrigger className={`flex items-center text-xs font-black uppercase tracking-wide px-1.5 py-1 transition-colors focus-visible:outline-none ${
+                        isActive(item.href) ? "text-primary" : "text-neutral-800 hover:text-primary"
+                      }`}>
+                        {item.label}
+                        <ChevronDown className="ml-1 h-3 w-3" />
+                      </DropdownMenuTrigger>
+                      <DropdownMenuContent className={language === 'ar' ? 'text-right' : ''}>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/ai-solutions`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'جميع الحلول' : 'All Solutions'}
+                          </Link>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem asChild>
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/safety-ai`} className="w-full cursor-pointer font-bold">
+                            {language === 'ar' ? 'ذكاء السلامة الاصطناعي' : 'Safety AI'}
                           </Link>
                         </DropdownMenuItem>
                       </DropdownMenuContent>
@@ -471,6 +495,54 @@ export default function Header() {
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             {language === 'ar' ? 'نظام الشحن والخدمات اللوجستية' : 'Freight Forwarding & Logistics'}
+                          </Link>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  } else if (item.href.includes('/ai-solutions')) {
+                    return (
+                      <div key={item.href} className="space-y-3">
+                        <div className="flex items-center justify-between">
+                          <Link
+                            href={item.href}
+                            className={`text-lg font-black transition-colors ${
+                              isActive(item.href)
+                                ? "text-primary"
+                                : "text-neutral-800 hover:text-primary"
+                            }`}
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {item.label}
+                          </Link>
+                          <button
+                            onClick={() => setExpandedMobileSection(
+                              expandedMobileSection === 'ai-solutions' ? null : 'ai-solutions'
+                            )}
+                            className="p-2 text-neutral-600 hover:text-primary transition-colors"
+                          >
+                            <ChevronDown 
+                              className={`w-4 h-4 transition-transform ${
+                                expandedMobileSection === 'ai-solutions' ? 'rotate-180' : ''
+                              }`} 
+                            />
+                          </button>
+                        </div>
+                        {expandedMobileSection === 'ai-solutions' && (
+                          <div className={`pl-4 space-y-3 border-l-2 border-gray-200 ${language === 'ar' ? 'text-right' : ''}`}>
+                            <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/ai-solutions`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'جميع الحلول' : 'All Solutions'}
+                          </Link>
+                          <Link
+                            href={`${language === 'ar' ? '/ar' : ''}/ai-solutions/safety-ai`}
+                            className="block text-base font-bold text-neutral-600 hover:text-primary"
+                            onClick={() => setMobileMenuOpen(false)}
+                          >
+                            {language === 'ar' ? 'ذكاء السلامة الاصطناعي' : 'Safety AI'}
                           </Link>
                           </div>
                         )}
