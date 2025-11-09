@@ -1,0 +1,62 @@
+7 Custom Web Applications Transforming Saudi Businesses
+Accurates creates Saudi-focused, Odoo-integrated web applications that solve real-world operational challenges. Each product is designed to match local regulations, bilingual (Arabic/English) needs, and Vision 2030 goals.
+Here are seven custom apps redefining efficiency for Saudi companies.
+
+1. Workplace Safety Management System
+This system digitizes and centralizes all your Health, Safety, and Environment (HSE) processes.
+Best for: Industrial plants, warehouses, construction, logistics, & oil & gas.
+Key features: Incident reporting and tracking, safety compliance monitoring, and risk assessment management.
+Impact: Simplifies HSE compliance and reporting, reduces paperwork, and gives management real-time dashboards for audit readiness.
+
+2. Transportation Management System (TMS)
+A complete solution to manage your fleet, optimize routes, and monitor driver performance from a single dashboard.
+Best for: Fleet operators, logistics companies, and supply-chain teams.
+Key features: Fleet tracking and monitoring, route optimization, and driver performance analytics.
+Impact: Cuts fuel and maintenance costs while boosting on-time delivery performance and route visibility.
+
+3. WhatsApp Ticket Management System
+This tool turns the chaos of customer WhatsApp messages into an organized, trackable support system.
+Best for: Customer service, support centers, IT helpdesks, and facility management.
+Key features: Automated ticket creation from WhatsApp, multi-channel support (WhatsApp, email, web), and real-time notifications.
+Impact: Ensures no queries are lost, reduces response time, and provides clear tracking for all customer interactions.
+
+4. Enterprise Service Desk Platform
+Centralizes internal support requests for IT, HR, and operations, ending the confusion of email and manual follow-ups.
+Best for: Internal IT teams, HR, and operations departments.
+Key features: IT service management (incidents & requests), asset tracking, and a knowledge base for self-service.
+Impact: Provides a single source of truth for all internal requests, improves response times, and gives visibility across departments.
+
+5. Calibration Certificate Management System
+An automated system to track, manage, and schedule equipment calibrations, ensuring you are always compliant and audit-ready.
+Best for: Labs, QA/QC departments, oil & gas services, and manufacturing.
+Key features: Certificate tracking, automated calibration scheduling and alerts, and compliance reporting for audits.
+Impact: Ensures no missed calibration deadlines, simplifies ISO and ZATCA audits, and maintains a fully traceable certificate history.
+
+6. Rig Management System
+A specialized platform for the oil and gas industry to monitor assets, manage maintenance, and track performance in real-time.
+Best for: Drilling contractors and oilfield service companies.
+Key features: Equipment monitoring and status logs, preventive & corrective maintenance scheduling, and performance analytics (including NPT tracking).
+Impact: Improves asset uptime and safety compliance while reducing maintenance downtime and operational risk.
+
+7. Freight Forwarding & Logistics System
+This app consolidates multimodal shipping, customs documentation, and ZATCA-compliant billing into one integrated system.
+Best for: Freight forwarders, customs brokers, and shipping companies.
+Key features: Multimodal tracking (air, sea, land), ZATCA-compliant billing and documentation, and container/job management.
+Impact: Cuts data entry errors, consolidates all job information, and improves profit margins by tracking all costs and revenues in one place.
+
+🔗 What Ties All Seven Apps Together
+Saudi-first design: Built to be bilingual (Arabic/English) and to comply with local regulations like ZATCA.
+Deep Odoo integration: Each app works seamlessly with Odoo ERP or can be integrated with your existing business systems.
+Configurable, not rigid: These apps are foundations that can be customized to your unique workflow.
+Operational clarity: They replace spreadsheets and manual logs with dashboards, reminders, and analytics.
+
+✅ Why Choose Accurates
+Local Expertise: A Saudi-based team that understands local domain challenges.
+Certified Partner: An official Odoo Silver Partner.
+Government Registered: A registered service provider on Industry.sa.
+Proven Experience: Deep experience across manufacturing, logistics, oil & gas, and SMEs.
+End-to-End Service: Full support from consulting and building to integration and long-term support.
+
+Conclusion
+These seven custom web applications are not generic templates—they are battle-tested solutions designed for Saudi businesses.
+Whether you’re optimizing logistics, ensuring safety compliance, or streamlining internal services, Accurates provides solutions ready to adapt to your unique workflow and help achieve Vision 2030 efficiency.
