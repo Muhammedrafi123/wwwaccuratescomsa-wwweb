@@ -58,8 +58,22 @@ import odooVsSapThumbnailPath from "@assets/Odoo vs SAP – Which ERP Makes Sens
 import odooVsOracleThumbnailPath from "@assets/Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises Banner_1761512444476.png";
 import customWebAppThumbnailPath from "@assets/How Custom Web Application Development Solves Key Challenges for Saudi Businesses_1762730251623.png";
 import sapOracleToOdooThumbnailPath from "@assets/Why Saudi Companies Are Replacing SAP and Oracle with the Odoo ERP System Thumbnail_1762730631744.png";
+import customWebAppsThumbnailPath from "@assets/7 Custom Web Applications Transforming Saudi Businesses Thumbnail_1762732208290.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "7-custom-web-applications-transforming-saudi-businesses",
+    title: "7 Custom Web Applications Transforming Saudi Businesses",
+    titleAr: "7 تطبيقات ويب مخصصة تحول الشركات السعودية",
+    excerpt: "Discover 7 Odoo-integrated custom web applications transforming Saudi business operations. Solutions for safety, transportation, customer support, and logistics designed for KSA.",
+    excerptAr: "اكتشف 7 تطبيقات ويب مخصصة متكاملة مع Odoo تحول العمليات التجارية السعودية. حلول للسلامة، النقل، دعم العملاء، والخدمات اللوجستية مصممة للمملكة.",
+    date: "2025-11-09",
+    readTime: "12 min read",
+    readTimeAr: "١٢ دقيقة قراءة",
+    category: "Custom Apps",
+    categoryAr: "تطبيقات مخصصة",
+    thumbnail: <img src={customWebAppsThumbnailPath} alt="7 Custom Web Applications Transforming Saudi Businesses" className="w-full h-full object-cover" />
+  },
   {
     id: "saudi-companies-migrating-sap-oracle-to-odoo",
     title: "Why Saudi Companies are Migrating from SAP & Oracle to Odoo ERP System",

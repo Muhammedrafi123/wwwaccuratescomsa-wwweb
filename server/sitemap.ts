@@ -2,6 +2,7 @@ import { storage } from "./storage";
 
 // Hardcoded blog posts that are not in the database
 const BLOG_POSTS = [
+  { slug: '/blog/7-custom-web-applications-transforming-saudi-businesses', date: '2025-11-09' },
   { slug: '/blog/saudi-companies-migrating-sap-oracle-to-odoo', date: '2025-11-09' },
   { slug: '/blog/custom-web-app-development-saudi-arabia', date: '2025-11-09' },
   { slug: '/blog/odoo-sales-complete-guide', date: '2025-10-13' },
