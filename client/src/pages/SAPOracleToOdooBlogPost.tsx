@@ -66,7 +66,7 @@ export default function SAPOracleToOdooBlogPost() {
       />
 
       <div className={`min-h-screen bg-gradient-to-b from-gray-50 to-white ${language === 'ar' ? 'rtl' : 'ltr'}`} dir={language === 'ar' ? 'rtl' : 'ltr'}>
-        {/* Hero Section */}
+        {/* Hero Section with Banner */}
         <section className="relative bg-white border-b">
           <div className="container mx-auto px-4 py-12">
             <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
@@ -76,22 +76,19 @@ export default function SAPOracleToOdooBlogPost() {
               </Button>
             </Link>
 
-            <div className="max-w-4xl mx-auto">
-              <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-title">
-                {language === 'ar'
-                  ? 'لماذا تنتقل الشركات السعودية من SAP و Oracle إلى نظام Odoo ERP'
-                  : 'Why Saudi Companies are Migrating from SAP & Oracle to Odoo ERP System'
-                }
-              </h1>
-              
-              <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-subtitle">
-                {language === 'ar'
-                  ? 'اكتشف لماذا تتخلى الشركات السعودية عن أنظمة SAP و Oracle القديمة لصالح Odoo ERP مع وفورات تصل إلى 90٪ في التكاليف.'
-                  : 'Discover why Saudi companies are leaving legacy SAP & Oracle systems for Odoo ERP with up to 90% cost savings.'
-                }
-              </p>
-              
-              <div className={`flex flex-wrap items-center gap-4 text-sm text-gray-600 mb-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+            <div className="mb-8">
+              <img 
+                src={bannerPath} 
+                alt={language === 'ar' 
+                  ? "لماذا تنتقل الشركات السعودية من SAP و Oracle إلى Odoo ERP"
+                  : "Why Saudi Companies are Migrating from SAP & Oracle to Odoo ERP"
+                } 
+                className="w-full h-auto rounded-lg shadow-lg"
+              />
+            </div>
+
+            <div className="max-w-4xl">
+              <div className={`flex flex-wrap items-center gap-4 text-sm text-gray-600 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                 <div className={`flex items-center gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <Calendar className="h-4 w-4" />
                   <time dateTime="2025-11-09">
@@ -119,54 +116,56 @@ export default function SAPOracleToOdooBlogPost() {
                   </PopoverContent>
                 </Popover>
               </div>
-              
-              {/* Author Info */}
-              <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
-                  <User className="w-8 h-8 text-gray-500" />
-                </div>
-                <div className={language === 'ar' ? 'text-right' : ''}>
-                  <h3 className="font-black text-lg">
-                    {language === 'ar' ? 'أبين سي آي' : 'Abin C I'}
-                  </h3>
-                  <p className="text-gray-600 text-sm mb-1">
-                    {language === 'ar' 
-                      ? 'خبير أودو التقني والوظيفي'
-                      : 'Odoo Techno-Functional Expert'
-                    }
-                  </p>
-                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                    <a href="https://www.linkedin.com/in/abinc/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
-                      <Linkedin className="w-4 h-4" />
-                    </a>
-                    <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
-                      <Mail className="w-4 h-4" />
-                    </a>
-                  </div>
+            </div>
+            
+            <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-title">
+              {language === 'ar'
+                ? 'لماذا تنتقل الشركات السعودية من SAP و Oracle إلى نظام Odoo ERP'
+                : 'Why Saudi Companies are Migrating from SAP & Oracle to Odoo ERP System'
+              }
+            </h1>
+            
+            <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-subtitle">
+              {language === 'ar'
+                ? 'اكتشف لماذا تتخلى الشركات السعودية عن أنظمة SAP و Oracle القديمة لصالح Odoo ERP مع وفورات تصل إلى 90٪ في التكاليف.'
+                : 'Discover why Saudi companies are leaving legacy SAP & Oracle systems for Odoo ERP with up to 90% cost savings.'
+              }
+            </p>
+            
+            {/* Author Info */}
+            <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
+                <User className="w-8 h-8 text-gray-500" />
+              </div>
+              <div className={language === 'ar' ? 'text-right' : ''}>
+                <h3 className="font-black text-lg">
+                  {language === 'ar' ? 'أبين سي آي' : 'Abin C I'}
+                </h3>
+                <p className="text-gray-600 text-sm mb-1">
+                  {language === 'ar' 
+                    ? 'خبير أودو التقني والوظيفي'
+                    : 'Odoo Techno-Functional Expert'
+                  }
+                </p>
+                <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <a href="https://www.linkedin.com/in/abinc/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                    <Linkedin className="w-4 h-4" />
+                  </a>
+                  <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
+                    <Mail className="w-4 h-4" />
+                  </a>
                 </div>
               </div>
-              
-              <div className={`flex mb-8 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
-                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center" data-testid="text-badge-partner">
-                  <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
-                    {language === 'ar' ? 'شريك أودو' : 'Official Odoo'}
-                  </span>
-                  <span className="font-black text-xl mx-1">
-                    {language === 'ar' ? 'ذهبي' : 'Gold Partner'}
-                  </span>
-                </div>
-              </div>
-              
-              {/* Banner Image */}
-              <div className="mb-8">
-                <img 
-                  src={bannerPath} 
-                  alt={language === 'ar' 
-                    ? "لماذا تنتقل الشركات السعودية من SAP و Oracle إلى Odoo ERP"
-                    : "Why Saudi Companies are Migrating from SAP & Oracle to Odoo ERP"
-                  } 
-                  className="w-full h-auto rounded-lg shadow-lg"
-                />
+            </div>
+            
+            <div className={`flex mb-6 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
+              <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center" data-testid="text-badge-partner">
+                <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                  {language === 'ar' ? 'شريك أودو' : 'Official Odoo'}
+                </span>
+                <span className="font-black text-xl mx-1">
+                  {language === 'ar' ? 'ذهبي' : 'Gold Partner'}
+                </span>
               </div>
             </div>
           </div>
