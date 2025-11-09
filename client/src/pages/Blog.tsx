@@ -56,8 +56,22 @@ import salesThumbnailPath from "@assets/Improve Your Sales Operations in Saudi A
 import zatcaThumbnailPath from "@assets/ZATCA E-Invoicing (FATOORAH) Guide 2025 for Saudi Arabia Thumbnail_1761510035139.png";
 import odooVsSapThumbnailPath from "@assets/Odoo vs SAP – Which ERP Makes Sense for Saudi Businesses in 2025 Thumbnail_1761511712797.png";
 import odooVsOracleThumbnailPath from "@assets/Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises Banner_1761512444476.png";
+import customWebAppThumbnailPath from "@assets/How Custom Web Application Development Solves Key Challenges for Saudi Businesses_1762730251623.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "custom-web-app-development-saudi-arabia",
+    title: "How Custom Web Application Development Solves Key Challenges for Saudi Businesses",
+    titleAr: "كيف يحل تطوير تطبيقات الويب المخصصة التحديات الرئيسية للشركات السعودية",
+    excerpt: "A guide to achieving tailored workflows, ZATCA compliance, and true operational efficiency beyond generic software.",
+    excerptAr: "دليل لتحقيق سير العمل المخصص، والامتثال لـ ZATCA، والكفاءة التشغيلية الحقيقية بما يتجاوز البرامج العامة.",
+    date: "2025-11-09",
+    readTime: "12 min read",
+    readTimeAr: "12 دقيقة قراءة",
+    category: "Custom Development",
+    categoryAr: "التطوير المخصص",
+    thumbnail: <img src={customWebAppThumbnailPath} alt="How Custom Web Application Development Solves Key Challenges for Saudi Businesses" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-vs-oracle-2025",
     title: "Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises",
