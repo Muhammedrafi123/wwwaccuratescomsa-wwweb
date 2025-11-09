@@ -41,7 +41,9 @@ export default function CustomWebAppBlogPost() {
   const { language } = useLanguage();
   
   const currentUrl = typeof window !== 'undefined' ? `https://accurates.com.sa${window.location.pathname}` : 'https://accurates.com.sa/blog/custom-web-app-development-saudi-arabia';
-  const blogTitle = "How Custom Web Application Development Solves Key Challenges for Saudi Businesses";
+  const blogTitle = language === 'ar'
+    ? "كيف يحل تطوير تطبيقات الويب المخصصة التحديات الرئيسية للشركات السعودية"
+    : "How Custom Web Application Development Solves Key Challenges for Saudi Businesses";
   
   const handleCopyLink = async () => {
     try {
@@ -85,20 +87,40 @@ export default function CustomWebAppBlogPost() {
   return (
     <>
       <SEO
-        title="How Custom Web Application Development Solves Key Challenges for Saudi Businesses"
-        description="A guide to achieving tailored workflows, ZATCA compliance, and true operational efficiency beyond generic software."
-        keywords={[
-          "Custom Web Development Saudi Arabia",
-          "Web Application Development KSA",
-          "ZATCA Compliance",
-          "Custom Software Saudi Arabia",
-          "ERP Development",
-          "Odoo Customization",
-          "Digital Transformation Saudi Arabia",
-          "Vision 2030",
-          "Business Software KSA",
-          "Arabic Web Applications"
-        ]}
+        title={language === 'ar'
+          ? "كيف يحل تطوير تطبيقات الويب المخصصة التحديات الرئيسية للشركات السعودية"
+          : "How Custom Web Application Development Solves Key Challenges for Saudi Businesses"
+        }
+        description={language === 'ar'
+          ? "دليل لتحقيق سير العمل المخصص، والامتثال لـ ZATCA، والكفاءة التشغيلية الحقيقية بما يتجاوز البرامج العامة."
+          : "A guide to achieving tailored workflows, ZATCA compliance, and true operational efficiency beyond generic software."
+        }
+        keywords={language === 'ar'
+          ? [
+              "تطوير الويب المخصص السعودية",
+              "تطوير تطبيقات الويب السعودية",
+              "امتثال ZATCA",
+              "البرمجيات المخصصة السعودية",
+              "تطوير ERP",
+              "تخصيص أودو",
+              "التحول الرقمي السعودية",
+              "رؤية 2030",
+              "برامج الأعمال السعودية",
+              "تطبيقات ويب عربية"
+            ]
+          : [
+              "Custom Web Development Saudi Arabia",
+              "Web Application Development KSA",
+              "ZATCA Compliance",
+              "Custom Software Saudi Arabia",
+              "ERP Development",
+              "Odoo Customization",
+              "Digital Transformation Saudi Arabia",
+              "Vision 2030",
+              "Business Software KSA",
+              "Arabic Web Applications"
+            ]
+        }
         ogType="article"
         alternateLanguages={[
           {
@@ -123,16 +145,27 @@ export default function CustomWebAppBlogPost() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Article",
-            "headline": "How Custom Web Application Development Solves Key Challenges for Saudi Businesses",
-            "description": "A guide to achieving tailored workflows, ZATCA compliance, and true operational efficiency beyond generic software.",
+            "headline": language === 'ar'
+              ? "كيف يحل تطوير تطبيقات الويب المخصصة التحديات الرئيسية للشركات السعودية"
+              : "How Custom Web Application Development Solves Key Challenges for Saudi Businesses",
+            "description": language === 'ar'
+              ? "دليل لتحقيق سير العمل المخصص، والامتثال لـ ZATCA، والكفاءة التشغيلية الحقيقية بما يتجاوز البرامج العامة."
+              : "A guide to achieving tailored workflows, ZATCA compliance, and true operational efficiency beyond generic software.",
             "image": bannerPath,
             "author": {
-              "@type": "Organization",
-              "name": "Accurate Management Systems"
+              "@type": "Person",
+              "name": language === 'ar' ? "محمد روشان" : "Mohammed Roshan",
+              "jobTitle": language === 'ar'
+                ? "مستشار وظيفي أودو | أنظمة الإدارة الدقيقة"
+                : "Odoo Functional Consultant | Accurate Management Systems",
+              "worksFor": {
+                "@type": "Organization",
+                "name": language === 'ar' ? "أنظمة الإدارة الدقيقة" : "Accurate Management Systems"
+              }
             },
             "publisher": {
               "@type": "Organization",
-              "name": "Accurate Management Systems",
+              "name": language === 'ar' ? "أنظمة الإدارة الدقيقة" : "Accurate Management Systems",
               "logo": {
                 "@type": "ImageObject",
                 "url": "https://accurates.com.sa/logo.png"
@@ -153,15 +186,19 @@ export default function CustomWebAppBlogPost() {
         <div className="w-full h-auto">
           <img 
             src={bannerPath} 
-            alt="How Custom Web Application Development Solves Key Challenges for Saudi Businesses" 
+            alt={language === 'ar' ? 'كيف يحل تطوير تطبيقات الويب المخصصة التحديات الرئيسية للشركات السعودية' : 'How Custom Web Application Development Solves Key Challenges for Saudi Businesses'} 
             className="w-full h-auto object-contain"
           />
         </div>
         <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
           <div className="max-w-6xl mx-auto">
-            <Link href="/blog" data-testid="link-back-blog">
+            <Link href={language === 'ar' ? "/ar/blog" : "/blog"} data-testid="link-back-blog">
               <Button variant="secondary" className="mb-4 rounded-full" size="sm" data-testid="button-back-blog">
-                <ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog
+                {language === 'ar' ? (
+                  <>العودة إلى المدونة <ArrowLeft className="h-4 w-4 ml-2 rotate-180" /></>
+                ) : (
+                  <><ArrowLeft className="h-4 w-4 mr-2" /> Back to Blog</>
+                )}
               </Button>
             </Link>
           </div>
@@ -172,31 +209,31 @@ export default function CustomWebAppBlogPost() {
       <section className="py-8 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">
-            <div className="flex flex-wrap items-center gap-3 mb-3">
+            <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
               <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black" data-testid="text-category">
-                Digital Transformation
+                {language === 'ar' ? 'التحول الرقمي' : 'Digital Transformation'}
               </span>
-              <div className="flex items-center text-gray-500 text-sm">
-                <Calendar className="h-4 w-4 mr-1" />
-                <span data-testid="text-date">November 09, 2025</span>
+              <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                <span data-testid="text-date">{language === 'ar' ? '٠٩ نوفمبر ٢٠٢٥' : 'November 09, 2025'}</span>
               </div>
-              <div className="flex items-center text-gray-500 text-sm">
-                <Clock className="h-4 w-4 mr-1" />
-                <span data-testid="text-reading-time">6 min read</span>
+              <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                <span data-testid="text-reading-time">{language === 'ar' ? '٦ دقائق قراءة' : '6 min read'}</span>
               </div>
-              <div className="flex items-center ml-auto">
+              <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                 <Popover open={shareOpen} onOpenChange={setShareOpen}>
                   <PopoverTrigger asChild>
                     <Button variant="outline" className="rounded-full" size="sm" data-testid="button-share">
-                      <Share2 className="h-4 w-4 mr-2" /> 
-                      Share
+                      <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                      {language === 'ar' ? 'شارك' : 'Share'}
                     </Button>
                   </PopoverTrigger>
                   <PopoverContent className="w-auto p-2" side="bottom" align="end">
                     <div className="grid gap-2">
                       <div className="flex items-center justify-between p-2">
                         <h4 className="font-semibold text-sm">
-                          Share this article
+                          {language === 'ar' ? 'شارك هذا المقال' : 'Share this article'}
                         </h4>
                         <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)} data-testid="button-close-share">
                           <X className="h-4 w-4" />
@@ -236,21 +273,53 @@ export default function CustomWebAppBlogPost() {
               </div>
             </div>
             
-            <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4" data-testid="text-title">
-              How Custom Web Application Development Solves Key Challenges for Saudi Businesses
+            <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-title">
+              {language === 'ar'
+                ? 'كيف يحل تطوير تطبيقات الويب المخصصة التحديات الرئيسية للشركات السعودية'
+                : 'How Custom Web Application Development Solves Key Challenges for Saudi Businesses'
+              }
             </h1>
             
-            <p className="text-xl text-gray-700 mb-6" data-testid="text-subtitle">
-              A guide to achieving tailored workflows, ZATCA compliance, and true operational efficiency beyond generic software.
+            <p className={`text-xl text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-subtitle">
+              {language === 'ar'
+                ? 'دليل لتحقيق سير العمل المخصص، والامتثال لـ ZATCA، والكفاءة التشغيلية الحقيقية بما يتجاوز البرامج العامة.'
+                : 'A guide to achieving tailored workflows, ZATCA compliance, and true operational efficiency beyond generic software.'
+              }
             </p>
             
-            <div className="flex mb-6 justify-start">
+            {/* Author Info */}
+            <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+              <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
+                <User className="w-8 h-8 text-gray-500" />
+              </div>
+              <div className={language === 'ar' ? 'text-right' : ''}>
+                <h3 className="font-black text-lg">
+                  {language === 'ar' ? 'محمد روشان' : 'Mohammed Roshan'}
+                </h3>
+                <p className="text-gray-600 text-sm mb-1">
+                  {language === 'ar' 
+                    ? 'مستشار وظيفي أودو | أنظمة الإدارة الدقيقة'
+                    : 'Odoo Functional Consultant | Accurate Management Systems'
+                  }
+                </p>
+                <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                    <Linkedin className="w-4 h-4" />
+                  </a>
+                  <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
+                    <Mail className="w-4 h-4" />
+                  </a>
+                </div>
+              </div>
+            </div>
+            
+            <div className={`flex mb-6 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
               <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center" data-testid="text-badge-partner">
-                <span className="font-black mr-1">
-                  Official Odoo
+                <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                  {language === 'ar' ? 'شريك أودو' : 'Official Odoo'}
                 </span>
                 <span className="font-black text-xl mx-1">
-                  Partner
+                  {language === 'ar' ? 'رسمي' : 'Partner'}
                 </span>
               </div>
             </div>
@@ -570,15 +639,27 @@ export default function CustomWebAppBlogPost() {
 
             {/* CTA Section */}
             <div className="my-12 p-8 bg-gradient-to-r from-primary to-primary/80 rounded-lg text-white">
-              <h3 className="text-2xl font-black mb-4">Ready to Build Your Custom Solution?</h3>
-              <p className="text-lg mb-6">
-                Let's discuss how custom web applications can transform your business operations and drive growth in Saudi Arabia.
+              <h3 className={`text-2xl font-black mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? 'هل أنت مستعد لبناء حلك المخصص؟' : 'Ready to Build Your Custom Solution?'}
+              </h3>
+              <p className={`text-lg mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'دعنا نناقش كيف يمكن لتطبيقات الويب المخصصة تحويل عمليات عملك ودفع النمو في المملكة العربية السعودية.'
+                  : 'Let\'s discuss how custom web applications can transform your business operations and drive growth in Saudi Arabia.'
+                }
               </p>
-              <Link href="/contact">
-                <Button variant="secondary" size="lg" className="font-bold" data-testid="button-contact">
-                  Contact Us Today
-                </Button>
-              </Link>
+              <div className={`flex gap-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <Link href={language === 'ar' ? "/ar/custom-web-apps" : "/custom-web-apps"}>
+                  <Button variant="secondary" size="lg" className="font-bold" data-testid="button-custom-apps">
+                    {language === 'ar' ? 'تطبيقات الويب المخصصة' : 'Custom Web Apps'}
+                  </Button>
+                </Link>
+                <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
+                  <Button variant="secondary" size="lg" className="font-bold" data-testid="button-contact">
+                    {language === 'ar' ? 'اتصل بنا اليوم' : 'Contact Us Today'}
+                  </Button>
+                </Link>
+              </div>
             </div>
             
           </div>
