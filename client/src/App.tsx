@@ -55,6 +55,7 @@ const OdooConstructionBlogPost = lazy(() => import("@/pages/OdooConstructionBlog
 const OdooAccountingBlogPost = lazy(() => import("@/pages/OdooAccountingBlogPost"));
 const OdooSalesBlogPost = lazy(() => import("@/pages/OdooSalesBlogPost"));
 const CustomWebAppBlogPost = lazy(() => import("@/pages/CustomWebAppBlogPost"));
+const SAPOracleToOdooBlogPost = lazy(() => import("@/pages/SAPOracleToOdooBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -284,6 +285,7 @@ function Router() {
           <Route path="/blog/zatca-compliance-odoo" component={BlogPost} />
           <Route path="/blog/zatca-e-invoicing-fatoorah-guide-2025" component={ZatcaEInvoicingBlogPost} />
           <Route path="/blog/custom-web-app-development-saudi-arabia" component={CustomWebAppBlogPost} />
+          <Route path="/blog/saudi-companies-migrating-sap-oracle-to-odoo" component={SAPOracleToOdooBlogPost} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />
@@ -401,6 +403,7 @@ function Router() {
           <Route path="/ar/blog/zatca-compliance-odoo" component={ZatcaBlogPost} />
           <Route path="/ar/blog/zatca-e-invoicing-fatoorah-guide-2025" component={ZatcaEInvoicingBlogPost} />
           <Route path="/ar/blog/custom-web-app-development-saudi-arabia" component={CustomWebAppBlogPost} />
+          <Route path="/ar/blog/saudi-companies-migrating-sap-oracle-to-odoo" component={SAPOracleToOdooBlogPost} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>

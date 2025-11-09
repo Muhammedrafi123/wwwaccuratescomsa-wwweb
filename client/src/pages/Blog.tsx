@@ -57,8 +57,22 @@ import zatcaThumbnailPath from "@assets/ZATCA E-Invoicing (FATOORAH) Guide 2025 
 import odooVsSapThumbnailPath from "@assets/Odoo vs SAP – Which ERP Makes Sense for Saudi Businesses in 2025 Thumbnail_1761511712797.png";
 import odooVsOracleThumbnailPath from "@assets/Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises Banner_1761512444476.png";
 import customWebAppThumbnailPath from "@assets/How Custom Web Application Development Solves Key Challenges for Saudi Businesses_1762730251623.png";
+import sapOracleToOdooThumbnailPath from "@assets/Why Saudi Companies Are Replacing SAP and Oracle with the Odoo ERP System Thumbnail_1762730631744.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "saudi-companies-migrating-sap-oracle-to-odoo",
+    title: "Why Saudi Companies are Migrating from SAP & Oracle to Odoo ERP System",
+    titleAr: "لماذا تنتقل الشركات السعودية من SAP و Oracle إلى نظام Odoo ERP",
+    excerpt: "Discover why Saudi companies are leaving legacy SAP & Oracle systems for Odoo ERP. Up to 90% cost savings, faster deployment, and full local compliance with real case studies.",
+    excerptAr: "اكتشف لماذا تتخلى الشركات السعودية عن أنظمة SAP و Oracle القديمة لصالح Odoo ERP. وفورات تصل إلى 90٪، نشر أسرع، وامتثال محلي كامل.",
+    date: "2025-11-09",
+    readTime: "15 min read",
+    readTimeAr: "15 دقيقة قراءة",
+    category: "ERP Migration",
+    categoryAr: "ترحيل ERP",
+    thumbnail: <img src={sapOracleToOdooThumbnailPath} alt="Why Saudi Companies are Migrating from SAP & Oracle to Odoo ERP System" className="w-full h-full object-cover" />
+  },
   {
     id: "custom-web-app-development-saudi-arabia",
     title: "How Custom Web Application Development Solves Key Challenges for Saudi Businesses",
