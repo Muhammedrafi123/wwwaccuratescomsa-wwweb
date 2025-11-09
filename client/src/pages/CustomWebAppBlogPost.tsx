@@ -154,10 +154,10 @@ export default function CustomWebAppBlogPost() {
             "image": bannerPath,
             "author": {
               "@type": "Person",
-              "name": language === 'ar' ? "محمد روشان" : "Mohammed Roshan",
+              "name": language === 'ar' ? "أبين سي آي" : "Abin C I",
               "jobTitle": language === 'ar'
-                ? "مستشار وظيفي أودو | أنظمة الإدارة الدقيقة"
-                : "Odoo Functional Consultant | Accurate Management Systems",
+                ? "خبير أودو التقني والوظيفي"
+                : "Odoo Techno-Functional Expert",
               "worksFor": {
                 "@type": "Organization",
                 "name": language === 'ar' ? "أنظمة الإدارة الدقيقة" : "Accurate Management Systems"
@@ -294,16 +294,16 @@ export default function CustomWebAppBlogPost() {
               </div>
               <div className={language === 'ar' ? 'text-right' : ''}>
                 <h3 className="font-black text-lg">
-                  {language === 'ar' ? 'محمد روشان' : 'Mohammed Roshan'}
+                  {language === 'ar' ? 'أبين سي آي' : 'Abin C I'}
                 </h3>
                 <p className="text-gray-600 text-sm mb-1">
                   {language === 'ar' 
-                    ? 'مستشار وظيفي أودو | أنظمة الإدارة الدقيقة'
-                    : 'Odoo Functional Consultant | Accurate Management Systems'
+                    ? 'خبير أودو التقني والوظيفي'
+                    : 'Odoo Techno-Functional Expert'
                   }
                 </p>
                 <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <a href="https://www.linkedin.com/in/mohammed-roshan-056b2bb4/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                  <a href="https://www.linkedin.com/in/abinc/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
                     <Linkedin className="w-4 h-4" />
                   </a>
                   <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
