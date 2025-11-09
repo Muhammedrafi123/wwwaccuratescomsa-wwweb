@@ -1,7 +1,8 @@
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Link, useRoute } from "wouter";
-import { ArrowLeft, Calendar, Clock, User, Linkedin, Mail, Check, TrendingDown, DollarSign, Zap, Users, Globe, CheckCircle2, Building2, Wrench, BarChart3 } from "lucide-react";
+import { Calendar, Clock, User, Linkedin, Mail, Check, TrendingDown, DollarSign, Zap, Users, Globe, CheckCircle2, Building2, Wrench, BarChart3, Share2, ChevronRight, Copy, X, Phone, Twitter } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { SEO } from "@/components/shared/SEO";
 import {
@@ -15,8 +16,42 @@ import odooAdvantagesPath from "@assets/Odoo's Advantages over SAP and Oracle_17
 import legacyChallengesPath from "@assets/SAP and Oracle ERP Challenges_1762730649829.png";
 
 export default function SAPOracleToOdooBlogPost() {
+  const [copied, setCopied] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
   const { language } = useLanguage();
   const [match] = useRoute(language === 'ar' ? '/ar/blog/saudi-companies-migrating-sap-oracle-to-odoo' : '/blog/saudi-companies-migrating-sap-oracle-to-odoo');
+  
+  const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+  const blogTitle = language === 'ar' 
+    ? "لماذا تنتقل الشركات السعودية من SAP و Oracle إلى نظام Odoo ERP"
+    : "Why Saudi Companies are Migrating from SAP & Oracle to Odoo ERP System";
+  
+  const handleCopyLink = () => {
+    navigator.clipboard.writeText(currentUrl).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    });
+  };
+  
+  const shareViaEmail = () => {
+    window.location.href = `mailto:?subject=${encodeURIComponent(blogTitle)}&body=${encodeURIComponent(`Check out this article: ${currentUrl}`)}`;
+  };
+  
+  const shareViaTwitter = () => {
+    window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(currentUrl)}&text=${encodeURIComponent(blogTitle)}`, '_blank');
+  };
+  
+  const shareViaLinkedIn = () => {
+    window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(currentUrl)}`, '_blank');
+  };
+  
+  const shareViaWhatsApp = () => {
+    window.open(`https://wa.me/966536263303?text=${encodeURIComponent(`${blogTitle}: ${currentUrl}`)}`, '_blank');
+  };
+  
+  const handleCall = () => {
+    window.open('tel:+966536326303', '_self');
+  };
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -65,58 +100,90 @@ export default function SAPOracleToOdooBlogPost() {
         structuredData={structuredData}
       />
 
-      <div className={`min-h-screen bg-gradient-to-b from-gray-50 to-white ${language === 'ar' ? 'rtl' : 'ltr'}`} dir={language === 'ar' ? 'rtl' : 'ltr'}>
-        {/* Hero Section with Banner */}
-        <section className="relative bg-white border-b">
-          <div className="container mx-auto px-4 py-12">
-            <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
-              <Button variant="ghost" className={`mb-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`} data-testid="button-back-to-blog">
-                <ArrowLeft className={`h-4 w-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} />
-                {language === 'ar' ? 'العودة إلى المدونة' : 'Back to Blog'}
-              </Button>
-            </Link>
-
-            <div className="mb-8">
-              <img 
-                src={bannerPath} 
-                alt={language === 'ar' 
-                  ? "لماذا تنتقل الشركات السعودية من SAP و Oracle إلى Odoo ERP"
-                  : "Why Saudi Companies are Migrating from SAP & Oracle to Odoo ERP"
-                } 
-                className="w-full h-auto rounded-lg shadow-lg"
-              />
-            </div>
-
-            <div className="max-w-4xl">
-              <div className={`flex flex-wrap items-center gap-4 text-sm text-gray-600 mb-4 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                <div className={`flex items-center gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <Calendar className="h-4 w-4" />
-                  <time dateTime="2025-11-09">
-                    {language === 'ar' ? '٩ نوفمبر ٢٠٢٥' : 'November 9, 2025'}
-                  </time>
+      <main className="pb-8" dir={language === 'ar' ? 'rtl' : 'ltr'}>
+        {/* Banner */}
+        <section className="relative">
+          <div className="w-full h-auto">
+            <img 
+              src={bannerPath} 
+              alt={language === 'ar' 
+                ? "لماذا تنتقل الشركات السعودية من SAP و Oracle إلى Odoo ERP"
+                : "Why Saudi Companies are Migrating from SAP & Oracle to Odoo ERP"
+              }
+              className="w-full h-auto object-contain"
+            />
+          </div>
+        </section>
+        
+        {/* Blog Header */}
+        <section className="py-8 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
+                  {language === 'ar' ? "هجرة ERP" : "ERP Migration"}
+                </span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Calendar className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? "٩ نوفمبر ٢٠٢٥" : "November 9, 2025"}</span>
                 </div>
-                <div className={`flex items-center gap-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                  <Clock className="h-4 w-4" />
-                  <span>{language === 'ar' ? '١٥ دقيقة قراءة' : '15 min read'}</span>
+                <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
+                  <span>{language === 'ar' ? "١٥ دقيقة قراءة" : "15 min read"}</span>
                 </div>
-                <Popover>
-                  <PopoverTrigger asChild>
-                    <Button variant="ghost" size="sm" className="text-primary hover:text-primary/80">
-                      {language === 'ar' ? 'مشاركة' : 'Share'}
-                    </Button>
-                  </PopoverTrigger>
-                  <PopoverContent className="w-48">
-                    <div className="space-y-2">
-                      <p className="text-sm font-medium">{language === 'ar' ? 'مشاركة هذا المقال' : 'Share this article'}</p>
-                      <div className="flex gap-2">
-                        <Button variant="outline" size="sm" className="flex-1">LinkedIn</Button>
-                        <Button variant="outline" size="sm" className="flex-1">Twitter</Button>
+                <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
+                  <Popover open={shareOpen} onOpenChange={setShareOpen}>
+                    <PopoverTrigger asChild>
+                      <Button variant="outline" className="rounded-full" size="sm">
+                        <Share2 className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} /> 
+                        {language === 'ar' ? "شارك" : "Share"}
+                      </Button>
+                    </PopoverTrigger>
+                    <PopoverContent className="w-auto p-2" side="bottom" align="end">
+                      <div className="grid gap-2">
+                        <div className={`flex items-center justify-between p-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          <h4 className="font-semibold text-sm">
+                            {language === 'ar' ? "شارك هذا المقال" : "Share this article"}
+                          </h4>
+                          <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
+                            <X className="h-4 w-4" />
+                          </Button>
+                        </div>
+                        <div className={`flex gap-2 p-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          <Button onClick={shareViaTwitter} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#1DA1F2] hover:bg-[#1DA1F2]/90 text-white">
+                            <Twitter className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaLinkedIn} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#0A66C2] hover:bg-[#0A66C2]/90 text-white">
+                            <Linkedin className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaEmail} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-gray-700 hover:bg-gray-700/90 text-white">
+                            <Mail className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaWhatsApp} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#25D366] hover:bg-[#25D366]/90 text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                              <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                            </svg>
+                          </Button>
+                          <Button onClick={handleCall} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-blue-600 hover:bg-blue-600/90 text-white">
+                            <Phone className="h-4 w-4" />
+                          </Button>
+                        </div>
+                        <div className={`flex items-center rounded-md border p-2 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                          <input
+                            className={`w-full flex-1 bg-transparent text-sm outline-none ${language === 'ar' ? 'text-right' : ''}`}
+                            type="text"
+                            value={currentUrl}
+                            readOnly
+                          />
+                          <Button onClick={handleCopyLink} variant="ghost" size="icon" className="h-6 w-6">
+                            {copied ? <span className="text-xs text-green-600">{language === 'ar' ? 'تم النسخ!' : 'Copied!'}</span> : <Copy className="h-3 w-3" />}
+                          </Button>
+                        </div>
                       </div>
-                    </div>
-                  </PopoverContent>
-                </Popover>
+                    </PopoverContent>
+                  </Popover>
+                </div>
               </div>
-            </div>
             
             <h1 className={`text-4xl lg:text-5xl font-black text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`} data-testid="text-title">
               {language === 'ar'
@@ -133,18 +200,18 @@ export default function SAPOracleToOdooBlogPost() {
             </p>
             
             {/* Author Info */}
-            <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+            <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
               <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
                 <User className="w-8 h-8 text-gray-500" />
               </div>
-              <div className={language === 'ar' ? 'text-right' : ''}>
+              <div>
                 <h3 className="font-black text-lg">
                   {language === 'ar' ? 'أبين سي آي' : 'Abin C I'}
                 </h3>
                 <p className="text-gray-600 text-sm mb-1">
                   {language === 'ar' 
-                    ? 'خبير أودو التقني والوظيفي'
-                    : 'Odoo Techno-Functional Expert'
+                    ? 'خبير أودو التقني والوظيفي | أنظمة الإدارة الدقيقة'
+                    : 'Odoo Techno-Functional Expert | Accurate Management Systems'
                   }
                 </p>
                 <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
@@ -154,20 +221,68 @@ export default function SAPOracleToOdooBlogPost() {
                   <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
                     <Mail className="w-4 h-4" />
                   </a>
+                  <a href="https://wa.me/966536326303" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </a>
                 </div>
               </div>
             </div>
             
-            <div className={`flex mb-6 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
-              <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center" data-testid="text-badge-partner">
+            <div className={`flex mb-4 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
+              <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
                 <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
-                  {language === 'ar' ? 'شريك أودو' : 'Official Odoo'}
+                  {language === 'ar' ? "معتمد" : "Certified"}
                 </span>
-                <span className="font-black text-xl mx-1">
-                  {language === 'ar' ? 'ذهبي' : 'Gold Partner'}
+                <span className="font-black text-xl mx-1">Odoo</span>
+                <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
+                  {language === 'ar' ? "شريك فضي" : "Silver Partner"}
                 </span>
               </div>
             </div>
+            
+            {/* Table of Contents */}
+            <Card className="mb-8">
+              <CardContent className="p-6">
+                <h2 className={`font-black text-lg mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? "جدول المحتويات" : "Table of Contents"}
+                </h2>
+                <ul className={`space-y-2 text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <a href="#legacy-problems" className="hover:text-primary transition-colors">
+                      {language === 'ar' ? "مشكلة الأنظمة القديمة" : "The Legacy Problem"}
+                    </a>
+                  </li>
+                  <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <a href="#odoo-advantages" className="hover:text-primary transition-colors">
+                      {language === 'ar' ? "لماذا يتفوق Odoo" : "Why Odoo Wins"}
+                    </a>
+                  </li>
+                  <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <a href="#case-studies" className="hover:text-primary transition-colors">
+                      {language === 'ar' ? "دراسات الحالة السعودية" : "Saudi Case Studies"}
+                    </a>
+                  </li>
+                  <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <a href="#vision-2030" className="hover:text-primary transition-colors">
+                      {language === 'ar' ? "Odoo ورؤية 2030" : "Odoo and Vision 2030"}
+                    </a>
+                  </li>
+                  <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <a href="#conclusion" className="hover:text-primary transition-colors">
+                      {language === 'ar' ? "الخلاصة" : "Conclusion"}
+                    </a>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+          </div>
           </div>
         </section>
       
@@ -218,7 +333,7 @@ export default function SAPOracleToOdooBlogPost() {
             </div>
 
             {/* Section 1: Legacy Problems */}
-            <h2 className={`font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+            <h2 id="legacy-problems" className={`font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
               {language === 'ar' 
                 ? 'مشكلة الأنظمة القديمة: نقاط الألم الرئيسية لـ SAP و Oracle'
                 : 'The Legacy Problem: Key Pain Points of SAP & Oracle'
@@ -319,7 +434,7 @@ export default function SAPOracleToOdooBlogPost() {
             </div>
 
             {/* Section 2: Odoo Advantage */}
-            <h2 className={`font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+            <h2 id="odoo-advantages" className={`font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
               {language === 'ar' 
                 ? 'ميزة Odoo: مرن، ميسور التكلفة ومتكامل'
                 : 'The Odoo Advantage: Agile, Affordable & Integrated'
@@ -409,7 +524,7 @@ export default function SAPOracleToOdooBlogPost() {
             </div>
 
             {/* Section 3: Case Studies */}
-            <h2 className={`font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+            <h2 id="case-studies" className={`font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
               {language === 'ar' 
                 ? 'دراسات حالة سعودية: هجرات في العالم الحقيقي'
                 : 'Saudi Case Studies: Real-World Migrations'
@@ -556,7 +671,7 @@ export default function SAPOracleToOdooBlogPost() {
             </div>
 
             {/* Section 4: Vision 2030 Alignment */}
-            <h2 className={`font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+            <h2 id="vision-2030" className={`font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
               {language === 'ar' 
                 ? 'متوافق مع رؤية 2030'
                 : 'Aligned with Vision 2030'
@@ -651,7 +766,7 @@ export default function SAPOracleToOdooBlogPost() {
             </div>
 
             {/* Conclusion */}
-            <h2 className={`font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
+            <h2 id="conclusion" className={`font-black text-[#000000] ${language === 'ar' ? 'text-right' : ''}`}>
               {language === 'ar' ? 'الخلاصة: خيار ذكي وقابل للتوسع للمستقبل' : 'Conclusion: A Smart, Scalable Choice for the Future'}
             </h2>
             
@@ -699,7 +814,7 @@ export default function SAPOracleToOdooBlogPost() {
           </div>
         </div>
       </section>
-      </div>
+      </main>
     </>
   );
 }
