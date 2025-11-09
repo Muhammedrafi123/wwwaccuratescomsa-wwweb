@@ -190,6 +190,31 @@ export default function SAPOracleToOdooBlogPost() {
                   : "This trend isn't just about hype; it's driven by tangible outcomes - drastic cost savings, faster deployments, and better user adoption. In this analysis, we'll explore why Saudi companies are moving to Odoo, supported by real case studies and the strategic context of Vision 2030."
                 }
               </p>
+              
+              {/* Related Reading Links */}
+              <div className={`p-6 bg-blue-50 border-l-4 border-l-blue-500 rounded-lg mb-6 ${language === 'ar' ? 'border-l-0 border-r-4 border-r-blue-500' : ''}`}>
+                <h3 className={`font-black text-lg mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? '📚 قراءات ذات صلة' : '📚 Related Reading'}
+                </h3>
+                <ul className={`space-y-2 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <li>
+                    <Link href={language === 'ar' ? '/ar/blog/odoo-vs-sap-2025' : '/blog/odoo-vs-sap-2025'} className="text-primary hover:text-primary/80 font-semibold underline">
+                      {language === 'ar' 
+                        ? '→ أودو مقابل SAP - أي نظام تخطيط موارد المؤسسات يناسب الشركات السعودية في 2025؟'
+                        : '→ Odoo vs SAP – Which ERP Makes Sense for Saudi Businesses in 2025?'
+                      }
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href={language === 'ar' ? '/ar/blog/odoo-vs-oracle-2025' : '/blog/odoo-vs-oracle-2025'} className="text-primary hover:text-primary/80 font-semibold underline">
+                      {language === 'ar' 
+                        ? '→ أودو مقابل Oracle - إيجاد التوازن الصحيح لنظام تخطيط موارد المؤسسات للشركات السعودية'
+                        : '→ Odoo vs Oracle – Finding the Right ERP Balance for Saudi Enterprises'
+                      }
+                    </Link>
+                  </li>
+                </ul>
+              </div>
             </div>
 
             {/* Section 1: Legacy Problems */}
@@ -417,10 +442,21 @@ export default function SAPOracleToOdooBlogPost() {
                         {language === 'ar' ? 'التحدي:' : 'The Challenge:'}
                       </h4>
                       <p className="text-gray-700">
-                        {language === 'ar'
-                          ? 'كان NITI يدير نظام تخطيط موارد المؤسسات قائم على Oracle مكلف وغير مرن. كان النظام يحتوي على رسوم ترخيص عالية، وتحديثات بطيئة، وأعطى الإدارة رؤية محدودة.'
-                          : 'NITI was running a costly and inflexible Oracle-based ERP. The system had high license fees, slow updates, and gave management limited visibility.'
-                        }
+                        {language === 'ar' ? (
+                          <>
+                            كان NITI يدير نظام تخطيط موارد المؤسسات قائم على Oracle مكلف وغير مرن. كان النظام يحتوي على رسوم ترخيص عالية، وتحديثات بطيئة، وأعطى الإدارة رؤية محدودة.{' '}
+                            <Link href="/ar/blog/odoo-vs-oracle-2025" className="text-primary hover:text-primary/80 underline font-semibold">
+                              (اقرأ مقارنتنا التفصيلية: Odoo مقابل Oracle)
+                            </Link>
+                          </>
+                        ) : (
+                          <>
+                            NITI was running a costly and inflexible Oracle-based ERP. The system had high license fees, slow updates, and gave management limited visibility.{' '}
+                            <Link href="/blog/odoo-vs-oracle-2025" className="text-primary hover:text-primary/80 underline font-semibold">
+                              (Read our detailed comparison: Odoo vs Oracle)
+                            </Link>
+                          </>
+                        )}
                       </p>
                     </div>
                     
@@ -471,10 +507,21 @@ export default function SAPOracleToOdooBlogPost() {
                         {language === 'ar' ? 'التحدي:' : 'The Challenge:'}
                       </h4>
                       <p className="text-gray-700">
-                        {language === 'ar'
-                          ? 'كانت GCC، شركة بناء كبيرة، تستخدم SAP Business One. أدى تعقيد النظام إلى انخفاض تبني المستخدمين، وعانت الإدارة من بطء اتخاذ القرارات بسبب محدودية رؤية المشروع في الوقت الفعلي.'
-                          : "GCC, a large construction firm, was using SAP Business One. The system's complexity led to low user adoption, and management suffered from slow decision-making due to limited real-time project visibility."
-                        }
+                        {language === 'ar' ? (
+                          <>
+                            كانت GCC، شركة بناء كبيرة، تستخدم SAP Business One. أدى تعقيد النظام إلى انخفاض تبني المستخدمين، وعانت الإدارة من بطء اتخاذ القرارات بسبب محدودية رؤية المشروع في الوقت الفعلي.{' '}
+                            <Link href="/ar/blog/odoo-vs-sap-2025" className="text-primary hover:text-primary/80 underline font-semibold">
+                              (اقرأ مقارنتنا التفصيلية: Odoo مقابل SAP)
+                            </Link>
+                          </>
+                        ) : (
+                          <>
+                            GCC, a large construction firm, was using SAP Business One. The system's complexity led to low user adoption, and management suffered from slow decision-making due to limited real-time project visibility.{' '}
+                            <Link href="/blog/odoo-vs-sap-2025" className="text-primary hover:text-primary/80 underline font-semibold">
+                              (Read our detailed comparison: Odoo vs SAP)
+                            </Link>
+                          </>
+                        )}
                       </p>
                     </div>
                     
