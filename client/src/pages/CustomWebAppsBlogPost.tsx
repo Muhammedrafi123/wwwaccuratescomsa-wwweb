@@ -354,7 +354,7 @@ export default function CustomWebAppsBlogPost() {
                     <h3 className={`font-black text-2xl ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? '1. نظام إدارة السلامة في مكان العمل' : '1. Workplace Safety Management System'}
                     </h3>
-                    <Link href={language === 'ar' ? '/ar/custom-web-apps' : '/custom-web-apps'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
+                    <Link href={language === 'ar' ? '/ar/custom-web-apps/workplace-safety' : '/custom-web-apps/workplace-safety'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
                       {language === 'ar' ? 'عرض التطبيق →' : 'View Application →'}
                     </Link>
                   </div>
@@ -406,7 +406,7 @@ export default function CustomWebAppsBlogPost() {
                     <h3 className={`font-black text-2xl ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? '2. نظام إدارة النقل (TMS)' : '2. Transportation Management System (TMS)'}
                     </h3>
-                    <Link href={language === 'ar' ? '/ar/custom-web-apps' : '/custom-web-apps'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
+                    <Link href={language === 'ar' ? '/ar/custom-web-apps/transportation-management' : '/custom-web-apps/transportation-management'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
                       {language === 'ar' ? 'عرض التطبيق →' : 'View Application →'}
                     </Link>
                   </div>
@@ -458,7 +458,7 @@ export default function CustomWebAppsBlogPost() {
                     <h3 className={`font-black text-2xl ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? '3. نظام إدارة تذاكر WhatsApp' : '3. WhatsApp Ticket Management System'}
                     </h3>
-                    <Link href={language === 'ar' ? '/ar/custom-web-apps' : '/custom-web-apps'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
+                    <Link href={language === 'ar' ? '/ar/custom-web-apps/whatsapp-ticket-system' : '/custom-web-apps/whatsapp-ticket-system'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
                       {language === 'ar' ? 'عرض التطبيق →' : 'View Application →'}
                     </Link>
                   </div>
@@ -510,7 +510,7 @@ export default function CustomWebAppsBlogPost() {
                     <h3 className={`font-black text-2xl ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? '4. منصة مكتب خدمة المؤسسات' : '4. Enterprise Service Desk Platform'}
                     </h3>
-                    <Link href={language === 'ar' ? '/ar/custom-web-apps' : '/custom-web-apps'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
+                    <Link href={language === 'ar' ? '/ar/custom-web-apps/enterprise-service-desk' : '/custom-web-apps/enterprise-service-desk'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
                       {language === 'ar' ? 'عرض التطبيق →' : 'View Application →'}
                     </Link>
                   </div>
@@ -562,7 +562,7 @@ export default function CustomWebAppsBlogPost() {
                     <h3 className={`font-black text-2xl ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? '5. نظام إدارة شهادات المعايرة' : '5. Calibration Certificate Management System'}
                     </h3>
-                    <Link href={language === 'ar' ? '/ar/custom-web-apps' : '/custom-web-apps'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
+                    <Link href={language === 'ar' ? '/ar/custom-web-apps/calibration-certificate-system' : '/custom-web-apps/calibration-certificate-system'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
                       {language === 'ar' ? 'عرض التطبيق →' : 'View Application →'}
                     </Link>
                   </div>
@@ -614,7 +614,7 @@ export default function CustomWebAppsBlogPost() {
                     <h3 className={`font-black text-2xl ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? '6. نظام إدارة المنصات' : '6. Rig Management System'}
                     </h3>
-                    <Link href={language === 'ar' ? '/ar/custom-web-apps' : '/custom-web-apps'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
+                    <Link href={language === 'ar' ? '/ar/custom-web-apps/rig-management-system' : '/custom-web-apps/rig-management-system'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
                       {language === 'ar' ? 'عرض التطبيق →' : 'View Application →'}
                     </Link>
                   </div>
@@ -666,7 +666,7 @@ export default function CustomWebAppsBlogPost() {
                     <h3 className={`font-black text-2xl ${language === 'ar' ? 'text-right' : ''}`}>
                       {language === 'ar' ? '7. نظام الشحن الجوي والخدمات اللوجستية' : '7. Freight Forwarding & Logistics System'}
                     </h3>
-                    <Link href={language === 'ar' ? '/ar/custom-web-apps' : '/custom-web-apps'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
+                    <Link href={language === 'ar' ? '/ar/custom-web-apps/freight-forwarding' : '/custom-web-apps/freight-forwarding'} className="text-primary hover:text-primary/80 text-sm font-semibold underline">
                       {language === 'ar' ? 'عرض التطبيق →' : 'View Application →'}
                     </Link>
                   </div>
