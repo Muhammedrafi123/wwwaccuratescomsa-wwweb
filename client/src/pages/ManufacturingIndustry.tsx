@@ -1,11 +1,12 @@
 import { SEO } from "@/components/shared/SEO";
 import { useHreflang } from "@/hooks/useHreflang";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useState, useEffect } from "react";
-import { ExternalLink, Factory, Cog, Gauge, BarChart3 } from "lucide-react";
+import { ExternalLink, Factory, Cog, Gauge, BarChart3, CheckCircle2 } from "lucide-react";
 import { Link } from "wouter";
 import operationsManagementImg from "@assets/Odoo Manufacturing - Operations Management_1756666424413.png";
 import workCentersConfigImg from "@assets/Odoo Manufacturing - Work Centers Configuration_1756666424414.png";
@@ -19,6 +20,7 @@ import workOrdersImg from "@assets/Odoo Manufacturing - Work Orders Overview_175
 
 export default function ManufacturingIndustry() {
   const hreflangLinks = useHreflang();
+  const { language } = useLanguage();
   const [showLightbox, setShowLightbox] = useState(false);
   const [lightboxImage, setLightboxImage] = useState('');
 
@@ -125,34 +127,79 @@ export default function ManufacturingIndustry() {
     window.open(`https://wa.me/966920003229?text=${message}`, '_blank');
   };
 
+  // Manufacturing clients data
+  const manufacturingClients = [
+    { name: "Zamil Eastern Morris Cranes", location: "Dammam" },
+    { name: "Zamil Promech", location: "Dammam" },
+    { name: "Dammam Wire Mesh Coating and Wires Co.", location: "Dammam" },
+    { name: "Reliance Steel Industries Co.", location: "Dammam" },
+    { name: "Industrial Technology Co. Ltd.", location: "Jeddah" },
+    { name: "Transform Line Trading Est.", location: "Al Khobar" }
+  ];
+
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": language === 'ar' 
+      ? "تطبيق نظام Odoo التصنيعي (MRP)"
+      : "Odoo Manufacturing ERP Implementation",
+    "provider": {
+      "@type": "Organization",
+      "name": language === 'ar' ? "أنظمة الإدارة الدقيقة" : "Accurate Management Systems",
+      "url": "https://accurates.com.sa"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": language === 'ar' ? "المملكة العربية السعودية" : "Saudi Arabia"
+    },
+    "client": manufacturingClients.map(client => ({
+      "@type": "Organization",
+      "name": client.name
+    }))
+  };
 
   return (
     <>
       <SEO
-        title="Odoo Manufacturing (MRP) for Saudi Arabia | Screenshot Tour | Accurates"
-        description="Explore Odoo Manufacturing with real screens—Work Centers, Work Orders, OEE, Analysis, and Scrap/Unbuild—built and supported in KSA."
+        title={language === 'ar'
+          ? "نظام Odoo التصنيعي (MRP) للمملكة العربية السعودية | Accurates"
+          : "Odoo Manufacturing Saudi Arabia | Accurate Management Systems KSA"
+        }
+        description={language === 'ar'
+          ? "نظام Odoo التصنيعي (MRP) للصناعات السعودية. موثوق به من قبل Zamil، Reliance Steel، والمصانع الرائدة في الدمام، جدة، والخبر. حلول جاهزة لرؤية 2030."
+          : "Odoo Manufacturing ERP for Saudi industries. Trusted by Zamil, Reliance Steel, and leading factories in Dammam, Jeddah, and Al Khobar. Vision 2030-ready solutions."
+        }
         keywords={[
           "Odoo Manufacturing Saudi Arabia",
-          "MRP Screenshots",
-          "Work Centers KSA", 
-          "Manufacturing Software",
-          "Production Management"
+          "Odoo Manufacturing KSA",
+          "ERP Manufacturing Saudi Arabia",
+          "Odoo ERP for Saudi factories",
+          "Manufacturing Software Dammam",
+          "Production Management Jeddah",
+          "Work Centers Saudi Arabia"
         ]}
+        structuredData={structuredData}
         ogType="website"
         alternateLanguages={hreflangLinks.map(link => ({ hrefLang: link.lang, href: link.url }))}
       />
 
-      <main className="overflow-hidden">
+      <main className="overflow-hidden" dir={language === 'ar' ? 'rtl' : 'ltr'}>
         {/* Hero Section */}
         <section className="bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white py-12 md:py-16">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-black mb-6 tracking-tight">
-                Odoo Manufacturing
+            <div className={`text-center mb-12 ${language === 'ar' ? 'rtl' : ''}`}>
+              <h1 className={`text-4xl md:text-5xl lg:text-6xl font-black mb-6 tracking-tight ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'حلول نظام Odoo التصنيعي (MRP) للمملكة العربية السعودية'
+                  : 'Odoo Manufacturing ERP Solutions for Saudi Arabia'
+                }
               </h1>
               
-              <p className="text-xl md:text-2xl mb-8 font-medium text-teal-50 max-w-4xl mx-auto">
-                Plan, produce, and trace manufacturing orders using these production screens.
+              <p className={`text-xl md:text-2xl mb-8 font-medium text-teal-50 max-w-4xl mx-auto ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'تقدم أنظمة الإدارة الدقيقة حلول نظام Odoo التصنيعي (MRP) المصممة خصيصاً للقطاع الصناعي السعودي. من الدمام والخبر إلى جدة والرياض، نساعد المصنّعين على إدارة تخطيط الإنتاج ومراكز العمل ومراقبة الجودة مع الرؤية الكاملة والامتثال وفقاً لرؤية السعودية 2030.'
+                  : 'Accurate Management Systems delivers Odoo Manufacturing ERP solutions tailored to the Saudi industrial sector. From Dammam and Al Khobar to Jeddah and Riyadh, we help manufacturers manage production planning, work centers, and quality control with full visibility and compliance under Saudi Vision 2030.'
+                }
               </p>
               
               <div className="flex flex-wrap justify-center gap-3 mb-8">
@@ -228,6 +275,119 @@ export default function ManufacturingIndustry() {
                   <h3 className="font-bold mb-2">Analytics</h3>
                   <p className="text-sm text-gray-600">Real-time production insights and reporting</p>
                 </Card>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Manufacturing Clients in Focus */}
+        <section className="py-16 bg-gradient-to-br from-gray-50 to-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <h2 className={`text-3xl font-black text-center mb-4 text-gray-900 ${language === 'ar' ? 'rtl' : ''}`}>
+                {language === 'ar' ? 'العملاء المميزون في التصنيع' : 'Clients in Focus'}
+              </h2>
+              <p className={`text-center text-gray-600 mb-12 max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+                {language === 'ar'
+                  ? 'تمثل هذه الشركات الشركات المصنعة السعودية الرائدة التي تعتمد على وحدات Odoo للتحكم الفعال في الإنتاج وإدارة التكاليف والتتبع الكامل.'
+                  : 'These companies represent long-standing Saudi manufacturers relying on Odoo modules for efficient production control, cost management, and traceability.'
+                }
+              </p>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {manufacturingClients.map((client, index) => (
+                  <Card key={index} className="p-6 hover:shadow-lg transition-shadow">
+                    <div className="flex items-start gap-3">
+                      <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <CheckCircle2 className="h-5 w-5 text-primary" />
+                      </div>
+                      <div className="flex-1">
+                        <h3 className={`font-bold text-gray-900 mb-1 ${language === 'ar' ? 'text-right' : ''}`}>
+                          {client.name}
+                        </h3>
+                        <p className={`text-sm text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
+                          {client.location}
+                        </p>
+                      </div>
+                    </div>
+                  </Card>
+                ))}
+              </div>
+
+              <div className={`text-center mt-8 ${language === 'ar' ? 'rtl' : ''}`}>
+                <Link href={language === 'ar' ? '/ar/clients' : '/clients'}>
+                  <Button variant="outline" className="rounded-full">
+                    {language === 'ar' ? 'عرض جميع العملاء' : 'View All Clients'}
+                  </Button>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Manufacturing in Saudi Arabia Context */}
+        <section className="py-16 bg-white border-t border-gray-200">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <h2 className={`text-3xl font-black text-center mb-8 text-gray-900 ${language === 'ar' ? 'rtl' : ''}`}>
+                {language === 'ar' ? 'التصنيع في المملكة العربية السعودية' : 'Manufacturing in Saudi Arabia'}
+              </h2>
+              
+              <div className="prose prose-lg max-w-none">
+                <p className={`text-gray-700 mb-6 text-lg ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                  {language === 'ar'
+                    ? 'تتبنى المصانع السعودية التحول الرقمي كجزء من رؤية 2030. يتيح نظام Odoo التصنيعي تخطيط الإنتاج المركزي ودعم الواجهة العربية وتتبع التكاليف المتوافق مع ضريبة القيمة المضافة - مما يساعد الصناعات المحلية على توحيد العمليات مع الحفاظ على المرونة.'
+                    : 'Saudi factories are embracing digital transformation as part of Vision 2030. Odoo Manufacturing enables centralized production planning, Arabic interface support, and VAT-compliant cost tracking — helping local industries standardize processes while maintaining flexibility.'
+                  }
+                </p>
+                
+                <div className="bg-primary/5 border-l-4 border-primary p-6 rounded-r-lg mb-6">
+                  <p className={`text-gray-800 font-semibold mb-3 ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'الميزات الرئيسية للمصنعين السعوديين:'
+                      : 'Key Features for Saudi Manufacturers:'
+                    }
+                  </p>
+                  <ul className={`space-y-2 ${language === 'ar' ? 'text-right rtl list-inside' : 'list-disc ml-6'}`}>
+                    <li className="text-gray-700">
+                      {language === 'ar'
+                        ? '✅ واجهة عربية كاملة مع دعم من اليمين إلى اليسار'
+                        : 'Arabic interface with full RTL support'
+                      }
+                    </li>
+                    <li className="text-gray-700">
+                      {language === 'ar'
+                        ? '✅ امتثال ضريبة القيمة المضافة وتكامل ZATCA'
+                        : 'VAT compliance and ZATCA integration'
+                      }
+                    </li>
+                    <li className="text-gray-700">
+                      {language === 'ar'
+                        ? '✅ دعم محلي بالعربية والإنجليزية'
+                        : 'Local support in Arabic and English'
+                      }
+                    </li>
+                    <li className="text-gray-700">
+                      {language === 'ar'
+                        ? '✅ مواءمة رؤية 2030 والتحول الرقمي'
+                        : 'Vision 2030 alignment and digital transformation'
+                      }
+                    </li>
+                  </ul>
+                </div>
+
+                <p className={`text-gray-700 text-lg ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                  {language === 'ar'
+                    ? 'لمعرفة المزيد حول استخدام الوحدات التفصيلية، اقرأ'
+                    : 'Learn detailed module usage in our'
+                  }{' '}
+                  <Link href={language === 'ar' ? '/ar/blog/odoo-manufacturing-complete-guide' : '/blog/odoo-manufacturing-complete-guide'}>
+                    <span className="text-primary hover:text-primary/80 underline font-semibold">
+                      {language === 'ar' ? 'دليل Odoo التصنيعي الكامل' : 'Odoo Manufacturing Complete Guide'}
+                    </span>
+                  </Link>
+                  {language === 'ar' ? '.' : '.'}
+                </p>
               </div>
             </div>
           </div>
@@ -431,15 +591,29 @@ export default function ManufacturingIndustry() {
         {/* Final CTA */}
         <section id="book-demo" className="py-12 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-3xl font-black mb-8">
-                Ready to see your data on these screens?
+            <div className={`max-w-4xl mx-auto text-center ${language === 'ar' ? 'rtl' : ''}`}>
+              <h2 className={`text-3xl font-black mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'هل أنت مستعد لاستكشاف Odoo Manufacturing في منشأتك السعودية؟'
+                  : 'Ready to Explore Odoo Manufacturing in Your Saudi Facility?'
+                }
               </h2>
+              <p className={`text-lg mb-8 text-teal-50 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'اتصل بـ Accurate Management Systems للحصول على استشارة مجانية أو عرض توضيحي في الموقع.'
+                  : 'Contact Accurate Management Systems for a free consultation or on-site demo.'
+                }
+              </p>
               
-              <div className="flex justify-center">
-                <Link href="/contact">
+              <div className={`flex gap-4 ${language === 'ar' ? 'justify-end flex-row-reverse' : 'justify-center'}`}>
+                <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
                   <Button size="lg" variant="secondary" className="rounded-full px-8 shadow-lg">
-                    Request a demo
+                    {language === 'ar' ? 'طلب عرض توضيحي' : 'Request a Demo'}
+                  </Button>
+                </Link>
+                <Link href={language === 'ar' ? '/ar/services/odoo-implementation' : '/services/odoo-implementation'}>
+                  <Button size="lg" variant="outline" className="rounded-full px-8 shadow-lg bg-white/10 hover:bg-white/20 border-white text-white">
+                    {language === 'ar' ? 'خدمات التنفيذ' : 'Implementation Services'}
                   </Button>
                 </Link>
               </div>
