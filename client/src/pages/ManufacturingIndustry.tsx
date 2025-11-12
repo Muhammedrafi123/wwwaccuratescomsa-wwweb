@@ -8,6 +8,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { useState, useEffect } from "react";
 import { ExternalLink, Factory, Cog, Gauge, BarChart3, CheckCircle2 } from "lucide-react";
 import { Link } from "wouter";
+import { clientsByCategory } from "@/data/clients";
 import operationsManagementImg from "@assets/Odoo Manufacturing - Operations Management_1756666424413.png";
 import workCentersConfigImg from "@assets/Odoo Manufacturing - Work Centers Configuration_1756666424414.png";
 import manufacturingOrdersImg from "@assets/Odoo Manufacturing - Manufacturing Orders Overview_1756666424415.png";
@@ -127,15 +128,8 @@ export default function ManufacturingIndustry() {
     window.open(`https://wa.me/966920003229?text=${message}`, '_blank');
   };
 
-  // Manufacturing clients data
-  const manufacturingClients = [
-    { name: "Zamil Eastern Morris Cranes", location: "Dammam" },
-    { name: "Zamil Promech", location: "Dammam" },
-    { name: "Dammam Wire Mesh Coating and Wires Co.", location: "Dammam" },
-    { name: "Reliance Steel Industries Co.", location: "Dammam" },
-    { name: "Industrial Technology Co. Ltd.", location: "Jeddah" },
-    { name: "Transform Line Trading Est.", location: "Al Khobar" }
-  ];
+  // Use manufacturing clients from shared data
+  const manufacturingClients = clientsByCategory.manufacturing;
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -297,18 +291,20 @@ export default function ManufacturingIndustry() {
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {manufacturingClients.map((client, index) => (
                   <Card key={index} className="p-6 hover:shadow-lg transition-shadow">
-                    <div className="flex items-start gap-3">
-                      <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
-                        <CheckCircle2 className="h-5 w-5 text-primary" />
+                    <div className="flex flex-col items-center">
+                      <div className="h-24 w-full flex items-center justify-center mb-4">
+                        <img 
+                          src={client.logo} 
+                          alt={`${client.name} logo`}
+                          className="h-20 object-contain"
+                        />
                       </div>
-                      <div className="flex-1">
-                        <h3 className={`font-bold text-gray-900 mb-1 ${language === 'ar' ? 'text-right' : ''}`}>
-                          {client.name}
-                        </h3>
-                        <p className={`text-sm text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                          {client.location}
-                        </p>
-                      </div>
+                      <h3 className="font-bold text-gray-900 mb-1 text-center">
+                        {client.name}
+                      </h3>
+                      <p className="text-sm text-gray-600 text-center">
+                        {client.location}
+                      </p>
                     </div>
                   </Card>
                 ))}
