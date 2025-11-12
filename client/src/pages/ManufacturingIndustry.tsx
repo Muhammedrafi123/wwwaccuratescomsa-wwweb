@@ -393,29 +393,120 @@ export default function ManufacturingIndustry() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
-              <h2 className="text-3xl font-black text-center mb-12 text-gray-900">
-                Manufacturing Benefits
+              <h2 className={`text-3xl font-black text-center mb-4 text-gray-900 ${language === 'ar' ? 'rtl' : ''}`}>
+                {language === 'ar' 
+                  ? 'فوائد تحويلية لشركات التصنيع السعودية'
+                  : 'Transformative Benefits for Saudi Manufacturing Companies'
+                }
               </h2>
+              <p className={`text-center text-gray-600 mb-12 max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+                {language === 'ar'
+                  ? 'نظام Odoo التصنيعي (MRP) يعيد تشكيل عمليات الإنتاج للمصنّعين في الدمام وجدة والرياض من خلال الأتمتة الذكية والتحكم في الوقت الفعلي'
+                  : 'Odoo Manufacturing ERP reshapes production operations for manufacturers in Dammam, Jeddah, and Riyadh through intelligent automation and real-time control'
+                }
+              </p>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-                <Card className="p-6 border-l-4 border-l-primary">
-                  <h4 className="font-semibold text-gray-900 mb-2">Reduce Production Time</h4>
-                  <p className="text-gray-600">Streamlined workflows cut lead times by 30-40%</p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <div className="flex items-start gap-3 mb-3">
+                    <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <Factory className="h-5 w-5 text-primary" />
+                    </div>
+                    <h4 className="font-bold text-gray-900 text-lg">
+                      {language === 'ar' ? 'تقليل وقت الإنتاج بنسبة 30-40%' : 'Reduce Production Lead Time by 30-40%'}
+                    </h4>
+                  </div>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'القضاء على الاختناقات في الإنتاج من خلال الجدولة الذكية للعمل، وتخطيط القدرات التلقائي، وتخصيص الموارد المحسّن. تتبع التقدم في الوقت الفعلي عبر مراكز العمل المتعددة ومراحل الإنتاج، مما يمكّن المصانع السعودية من تحقيق أوقات تسليم أسرع وزيادة الإنتاجية.'
+                      : 'Eliminate production bottlenecks through intelligent work order scheduling, automatic capacity planning, and optimized resource allocation. Real-time progress tracking across multiple work centers and production stages enables Saudi factories to achieve faster delivery times and increased throughput.'
+                    }
+                  </p>
                 </Card>
                 
-                <Card className="p-6 border-l-4 border-l-primary">
-                  <h4 className="font-semibold text-gray-900 mb-2">Real-Time Visibility</h4>
-                  <p className="text-gray-600">See exactly where every order stands right now</p>
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <div className="flex items-start gap-3 mb-3">
+                    <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <Gauge className="h-5 w-5 text-primary" />
+                    </div>
+                    <h4 className="font-bold text-gray-900 text-lg">
+                      {language === 'ar' ? 'رؤية شاملة للإنتاج في الوقت الفعلي' : 'Complete Real-Time Production Visibility'}
+                    </h4>
+                  </div>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'مراقبة كل أمر تصنيع وعملية عمل وحركة مخزون من لوحات معلومات مركزية. تتبع الحالة الحالية والتكاليف المتراكمة واستهلاك المواد وأداء مركز العمل عبر جميع خطوط الإنتاج. تمكّن الرؤية الكاملة المديرين من اتخاذ قرارات مستنيرة بسرعة.'
+                      : 'Monitor every manufacturing order, work operation, and inventory movement from centralized dashboards. Track current status, accumulated costs, material consumption, and work center performance across all production lines. Complete visibility empowers managers to make informed decisions rapidly.'
+                    }
+                  </p>
                 </Card>
                 
-                <Card className="p-6 border-l-4 border-l-primary">
-                  <h4 className="font-semibold text-gray-900 mb-2">Quality Control</h4>
-                  <p className="text-gray-600">Quality checks and traceability at every step</p>
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <div className="flex items-start gap-3 mb-3">
+                    <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <CheckCircle2 className="h-5 w-5 text-primary" />
+                    </div>
+                    <h4 className="font-bold text-gray-900 text-lg">
+                      {language === 'ar' ? 'مراقبة الجودة والتتبع الشامل' : 'Quality Control & Complete Traceability'}
+                    </h4>
+                  </div>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'نقاط فحص جودة مدمجة في كل مرحلة إنتاج مع تتبع الدُفعات والأرقام التسلسلية الكاملة من المواد الخام إلى المنتج النهائي. سجلات تدقيق تفصيلية تدعم الامتثال لمعايير ISO، وGMP، ولوائح الصناعة السعودية. تقليل العيوب وتحسين جودة المنتج باستمرار.'
+                      : 'Built-in quality checkpoints at every production stage with full batch and serial number traceability from raw materials to finished goods. Detailed audit trails support ISO, GMP, and Saudi industry regulation compliance. Reduce defects and continuously improve product quality.'
+                    }
+                  </p>
                 </Card>
                 
-                <Card className="p-6 border-l-4 border-l-primary">
-                  <h4 className="font-semibold text-gray-900 mb-2">Cost Optimization</h4>
-                  <p className="text-gray-600">Track true costs per product and work center</p>
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <div className="flex items-start gap-3 mb-3">
+                    <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <BarChart3 className="h-5 w-5 text-primary" />
+                    </div>
+                    <h4 className="font-bold text-gray-900 text-lg">
+                      {language === 'ar' ? 'تحسين التكلفة وتتبع الربحية' : 'Cost Optimization & Profitability Tracking'}
+                    </h4>
+                  </div>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'احسب التكاليف الحقيقية تلقائيًا لكل منتج بما في ذلك المواد والعمالة ونفقات مركز العمل والتكاليف العامة. تحليل هوامش الربح حسب خط الإنتاج أو أمر العمل أو العميل. تحديد مجالات توفير التكاليف وتحسين استراتيجيات التسعير مع متطلبات امتثال ضريبة القيمة المضافة السعودية.'
+                      : 'Automatically calculate true costs per product including materials, labor, work center expenses, and overhead. Analyze profit margins by production line, work order, or customer. Identify cost-saving opportunities and optimize pricing strategies with Saudi VAT compliance requirements built-in.'
+                    }
+                  </p>
+                </Card>
+
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <div className="flex items-start gap-3 mb-3">
+                    <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <Cog className="h-5 w-5 text-primary" />
+                    </div>
+                    <h4 className="font-bold text-gray-900 text-lg">
+                      {language === 'ar' ? 'تحليل فعالية المعدات الشاملة (OEE)' : 'Overall Equipment Effectiveness (OEE) Analysis'}
+                    </h4>
+                  </div>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'قياس ومراقبة التوفر والأداء والجودة لكل مركز عمل. تحديد وقت التوقف والخسائر والهدر. استخدام رؤى OEE لتحسين استخدام الآلات وجداول الصيانة وتخطيط القدرات الإنتاجية، بما يتماشى مع أهداف التحول الرقمي في رؤية 2030.'
+                      : 'Measure and monitor availability, performance, and quality for each work center. Identify downtime, losses, and waste. Use OEE insights to optimize machine utilization, maintenance schedules, and production capacity planning, aligning with Vision 2030 digital transformation goals.'
+                    }
+                  </p>
+                </Card>
+
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <div className="flex items-start gap-3 mb-3">
+                    <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <Factory className="h-5 w-5 text-primary" />
+                    </div>
+                    <h4 className="font-bold text-gray-900 text-lg">
+                      {language === 'ar' ? 'التكامل السلس مع المخزون والمشتريات' : 'Seamless Inventory & Procurement Integration'}
+                    </h4>
+                  </div>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'قواعد إعادة الطلب التلقائية تضمن توفر المواد دائمًا لأوامر الإنتاج. التنبؤ بالطلب المدفوع بالذكاء الاصطناعي يحسّن مستويات المخزون. التتبع في الوقت الفعلي لاستهلاك المواد والمنتجات النهائية وعمليات العمل قيد التنفيذ عبر مواقع متعددة في المملكة.'
+                      : 'Automatic reordering rules ensure material availability for production orders. AI-driven demand forecasting optimizes inventory levels. Real-time tracking of raw material consumption, finished goods, and work-in-progress across multiple Saudi locations.'
+                    }
+                  </p>
                 </Card>
               </div>
             </div>
@@ -426,29 +517,126 @@ export default function ManufacturingIndustry() {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
-              <h2 className="text-3xl font-black text-center mb-12 text-gray-900">
-                Key Features
+              <h2 className={`text-3xl font-black text-center mb-4 text-gray-900 ${language === 'ar' ? 'rtl' : ''}`}>
+                {language === 'ar' 
+                  ? 'الميزات الرئيسية لنظام Odoo التصنيعي (MRP)'
+                  : 'Core Odoo Manufacturing ERP Features'
+                }
               </h2>
+              <p className={`text-center text-gray-600 mb-12 max-w-3xl mx-auto ${language === 'ar' ? 'rtl' : ''}`}>
+                {language === 'ar'
+                  ? 'إمكانيات إنتاج قوية مصممة للمصانع السعودية الحديثة'
+                  : 'Powerful production capabilities designed for modern Saudi factories'
+                }
+              </p>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-                <Card className="p-6 border-l-4 border-l-primary">
-                  <h4 className="font-semibold text-gray-900 mb-2">Bill of Materials (BOM)</h4>
-                  <p className="text-gray-600">Multi-level BOMs with automatic costing</p>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <h4 className={`font-bold text-gray-900 mb-3 text-lg ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar' ? 'قائمة مواد متعددة المستويات (BOM)' : 'Multi-Level Bill of Materials (BOM)'}
+                  </h4>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'إنشاء هياكل منتجات معقدة مع قوائم مواد متداخلة وطرق تصنيع بديلة وحساب تكلفة تلقائي. دعم تكوينات المنتجات والمتغيرات والمجموعات. التكامل الكامل مع إدارة المخزون والمشتريات.'
+                      : 'Create complex product structures with nested BOMs, alternative manufacturing routes, and automatic cost calculation. Support product configurations, variants, and kitting. Full integration with inventory management and procurement for seamless material planning.'
+                    }
+                  </p>
                 </Card>
                 
-                <Card className="p-6 border-l-4 border-l-primary">
-                  <h4 className="font-semibold text-gray-900 mb-2">Work Order Routing</h4>
-                  <p className="text-gray-600">Define step-by-step production processes</p>
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <h4 className={`font-bold text-gray-900 mb-3 text-lg ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar' ? 'توجيه أوامر العمل وعمليات الإنتاج' : 'Work Order Routing & Operations'}
+                  </h4>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'تحديد عمليات إنتاج خطوة بخطوة مع مراكز عمل محددة ومتطلبات وقت وتعليمات عمل. إدارة عمليات متوازية ومتسلسلة. تتبع تقدم العمل وأوقات الدورات الفعلية ومعدلات الإكمال في الوقت الفعلي.'
+                      : 'Define step-by-step production operations with assigned work centers, time requirements, and work instructions. Manage parallel and sequential operations. Track work progress, actual cycle times, and completion rates in real-time across your Saudi manufacturing facility.'
+                    }
+                  </p>
                 </Card>
                 
-                <Card className="p-6 border-l-4 border-l-primary">
-                  <h4 className="font-semibold text-gray-900 mb-2">Capacity Planning</h4>
-                  <p className="text-gray-600">Schedule based on actual work center capacity</p>
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <h4 className={`font-bold text-gray-900 mb-3 text-lg ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar' ? 'تخطيط السعة وجدولة الموارد' : 'Capacity Planning & Resource Scheduling'}
+                  </h4>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'جدولة أوامر العمل بناءً على القدرة الفعلية لمركز العمل وتوفر الموارد وتواريخ التسليم. تصور استخدام مركز العمل والاختناقات وتحميل الطاقة. تحسين تخصيص الموارد لزيادة الإنتاجية وتقليل أوقات التوقف.'
+                      : 'Schedule work orders based on actual work center capacity, resource availability, and delivery dates. Visualize work center utilization, bottlenecks, and capacity loading. Optimize resource allocation to maximize throughput and minimize idle time across production lines.'
+                    }
+                  </p>
                 </Card>
-                
-                <Card className="p-6 border-l-4 border-l-primary">
-                  <h4 className="font-semibold text-gray-900 mb-2">Mobile Work Orders</h4>
-                  <p className="text-gray-600">Tablet-friendly interface for shop floor workers</p>
+
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <h4 className={`font-bold text-gray-900 mb-3 text-lg ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar' ? 'أوامر عمل متنقلة وواجهة ورشة العمل' : 'Mobile Work Orders & Shop Floor Interface'}
+                  </h4>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'واجهة صديقة للأجهزة اللوحية لعمال ورشة العمل لبدء وإيقاف وإكمال أوامر العمل. تسجيل الوقت والكميات المنتجة والعيوب مباشرة من أرض الإنتاج. دعم مسح الباركود والأرقام التسلسلية لتتبع دقيق.'
+                      : 'Tablet-friendly interface for shop floor workers to start, pause, and complete work orders. Record time, quantities produced, and defects directly from the production floor. Barcode scanning and serial number support for accurate tracking and traceability.'
+                    }
+                  </p>
+                </Card>
+
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <h4 className={`font-bold text-gray-900 mb-3 text-lg ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar' ? 'إدارة الدُفعات والأرقام التسلسلية' : 'Batch & Serial Number Management'}
+                  </h4>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'التتبع الكامل من المواد الخام إلى المنتجات النهائية باستخدام أرقام الدُفعات أو الأرقام التسلسلية. إدارة تواريخ انتهاء الصلاحية ومعايير FEFO/FIFO. تتبع السلالة للأمام والخلف للامتثال للوائح وسحب المنتجات وتحليل الجذور.'
+                      : 'Complete traceability from raw materials to finished products using batch or serial numbers. Manage expiration dates and FEFO/FIFO policies. Forward and backward genealogy tracking for regulatory compliance, product recalls, and root cause analysis.'
+                    }
+                  </p>
+                </Card>
+
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <h4 className={`font-bold text-gray-900 mb-3 text-lg ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar' ? 'إدارة الفضلات والإنتاج الفرعي' : 'Scrap & By-Product Management'}
+                  </h4>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'تسجيل وتتبع المواد المهدرة في كل مرحلة إنتاج مع تحليل الأسباب وتحديد التكلفة. إدارة المنتجات الفرعية والمنتجات المشتركة. أوامر الفك والمنتجات العكسية لإعادة التدوير أو إعادة العمل. تقليل الهدر وتحسين الاستفادة من المواد.'
+                      : 'Record and track scrap materials at each production stage with reason analysis and cost allocation. Manage by-products and co-products. Unbuild orders and reverse manufacturing for recycling or rework. Reduce waste and improve material utilization rates.'
+                    }
+                  </p>
+                </Card>
+
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <h4 className={`font-bold text-gray-900 mb-3 text-lg ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar' ? 'صيانة الأصول وإدارة مراكز العمل' : 'Asset Maintenance & Work Center Management'}
+                  </h4>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'تكوين مراكز عمل متعددة مع تكاليف التشغيل والقدرة وكفاءة OEE. جدولة الصيانة الوقائية والتنبيهات. تتبع أداء الآلات ووقت التوقف والإنتاجية. التكامل مع وحدة صيانة Odoo لإدارة كاملة لدورة حياة الأصول.'
+                      : 'Configure multiple work centers with operating costs, capacity, and OEE efficiency. Schedule preventive maintenance and alerts. Track machine performance, downtime, and productivity. Integration with Odoo Maintenance module for complete asset lifecycle management.'
+                    }
+                  </p>
+                </Card>
+
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <h4 className={`font-bold text-gray-900 mb-3 text-lg ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar' ? 'مراقبة الجودة وإدارة عدم المطابقة' : 'Quality Control & Non-Conformance Management'}
+                  </h4>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'نقاط فحص جودة مدمجة في عمليات الإنتاج مع معايير مخصصة ونماذج فحص. إدارة تقارير عدم المطابقة والإجراءات التصحيحية وطلبات الإعادة للعمل. دعم معايير ISO 9001 وGMP وممارسات التحسين المستمر.'
+                      : 'Built-in quality checkpoints in production operations with custom criteria and inspection forms. Manage non-conformance reports, corrective actions, and rework requests. Support for ISO 9001, GMP standards, and continuous improvement practices.'
+                    }
+                  </p>
+                </Card>
+
+                <Card className="p-6 border-l-4 border-l-primary hover:shadow-lg transition-shadow">
+                  <h4 className={`font-bold text-gray-900 mb-3 text-lg ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar' ? 'التقارير والتحليلات المتقدمة' : 'Advanced Reporting & Analytics'}
+                  </h4>
+                  <p className={`text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right rtl' : ''}`}>
+                    {language === 'ar'
+                      ? 'لوحات معلومات شاملة لأداء الإنتاج والتكاليف والجودة و OEE. تقارير قابلة للتخصيص حسب الفترة الزمنية ومركز العمل وخط الإنتاج والمنتج. تصدير البيانات لتحليل BI والتكامل مع أدوات مثل Power BI أو Tableau.'
+                      : 'Comprehensive dashboards for production performance, costs, quality, and OEE metrics. Customizable reports by time period, work center, production line, and product. Export data for BI analysis and integration with tools like Power BI or Tableau.'
+                    }
+                  </p>
                 </Card>
               </div>
             </div>
