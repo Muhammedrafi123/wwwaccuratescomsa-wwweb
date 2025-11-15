@@ -1,0 +1,242 @@
+A. Fix Core Headings & Intro
+1. Replace H1
+
+English:
+Odoo HRMS Solutions for Modern HR Teams in Saudi Arabia
+Arabic:
+حلول Odoo HRMS للفرق الإدارية الحديثة في المملكة العربية السعودية
+
+2. Rewrite Opening Paragraph
+
+English (80–100 words):
+Odoo HRMS is a complete human resource management system that centralizes recruitment, attendance, payroll, leave management, and performance tracking in one platform. At Accurates, we implement and customize Odoo HRMS for Saudi businesses, aligning HR workflows with local labor regulations and your internal policies. Our HRMS solutions help HR teams reduce manual work, streamline processes, and gain real-time visibility into employee operations.
+
+Arabic:
+يُعد Odoo HRMS نظامًا متكاملاً لإدارة الموارد البشرية يجمع بين التوظيف والحضور والرواتب وإدارة الإجازات وتقييم الأداء في منصة واحدة. نحن في Accurates نقوم بتنفيذ وتخصيص نظام Odoo HRMS للشركات السعودية مع مراعاة لوائح العمل المحلية وسياساتكم الداخلية. تساعد حلولنا فرق الموارد البشرية على تقليل العمل اليدوي وتحسين سير العمل والحصول على رؤية دقيقة وفورية لعمليات الموظفين.
+
+B. Create Clear Feature Sections
+3. Add H2: What is Odoo HRMS?
+
+English:
+Add a 120–150 word section explaining Odoo HRMS, its benefits, and its use cases.
+Arabic:
+إضافة فقرة 120–150 كلمة تشرح نظام Odoo HRMS، فوائده، وحالات استخدامه للشركات السعودية.
+
+4. Add H2: Key Odoo HRMS Modules We Implement
+
+Include the following H3 blocks (40–60 words each):
+
+H3 – Recruitment & Onboarding
+
+English:
+Automate job postings, applicant tracking, interview pipeline, and onboarding tasks using Odoo HRMS.
+Arabic:
+أتمتة نشر الوظائف، وتتبع المتقدمين، وجدولة المقابلات، ومهام الانضمام باستخدام Odoo HRMS.
+
+H3 – Employee Database & Self-Service
+
+English:
+Centralize employee records with self-service access for documents, requests, and profile updates.
+Arabic:
+مركزية سجلات الموظفين مع إتاحة الوصول الذاتي للوثائق والطلبات وتحديثات الملف الشخصي.
+
+H3 – Attendance, Time Off & Timesheets
+
+English:
+Track attendance, integrate biometric devices, manage leaves, and streamline timesheets.
+Arabic:
+تتبع الحضور، ربط الأجهزة البيومترية، إدارة الإجازات، وتسهيل جداول الساعات.
+
+H3 – Payroll & Compliance
+
+English:
+Automate payroll, allowances, deductions, and comply with Saudi labor regulations.
+Arabic:
+أتمتة الرواتب والبدلات والخصومات مع الالتزام بلوائح العمل السعودية.
+
+H3 – Performance & Appraisals
+
+English:
+Set goals, KPIs, and performance cycles with structured reviews and feedback.
+Arabic:
+تحديد الأهداف ومؤشرات الأداء ودورات التقييم مع مراجعات منظمة وآليات للتغذية الراجعة.
+
+H3 – Training, Learning & Skill Development
+
+English:
+Track employee skills, run internal training, and support continuous development.
+Arabic:
+تتبع مهارات الموظفين وتنفيذ التدريب الداخلي ودعم التطوير المستمر.
+
+C. Saudi-Specific Localization
+5. Add H2: Built for Saudi HR Teams (100–120 words)
+
+English:
+Explain Saudi labor law alignment, Arabic/English interface, local calendars, workweeks.
+Arabic:
+شرح توافق النظام مع قوانين العمل السعودية، والواجهة العربية/الإنجليزية، والتقويم المحلي، وأيام العمل.
+
+6. Add H3 Mini Use Cases (2–3 cases)
+
+Example English:
+A manufacturing company automated shift attendance and payroll using Odoo HRMS.
+Arabic:
+شركة تصنيع قامت بأتمتة حضور المناوبات والرواتب باستخدام Odoo HRMS.
+
+D. Business Value & Outcomes
+7. Add H2: Business Outcomes with Odoo HRMS
+
+Short bullets:
+
+English:
+
+Reduced HR manual work
+
+Faster payroll cycles
+
+Better attendance tracking
+
+Faster recruitment
+
+Improved employee engagement
+
+Centralized HR reporting
+
+Arabic:
+
+تقليل العمل اليدوي في الموارد البشرية
+
+تسريع عمليات الرواتب
+
+تحسين تتبع الحضور
+
+تسريع عملية التوظيف
+
+رفع تفاعل الموظفين
+
+تقارير موارد بشرية مركزية
+
+E. Add Trusted Clients Section
+8. Add H2: Trusted Clients & Success Stories
+
+English:
+
+Pull 3–5 clients from /clients page.
+
+Add a small line for each:
+
+Implemented Odoo HRMS to streamline onboarding and payroll.
+
+Arabic:
+
+إضافة 3–5 عملاء من صفحة /clients.
+
+لكل عميل سطر قصير:
+
+قمنا بتنفيذ Odoo HRMS لتسهيل عمليات الانضمام والرواتب.
+
+F. Add Implementation Process Section
+9. Add H2: Our Odoo HRMS Implementation Process
+
+Include 6 steps:
+
+English:
+
+HR process discovery
+
+Odoo HRMS configuration
+
+Data migration
+
+Training sessions
+
+Go-live support
+
+Continuous improvement
+
+Arabic:
+
+تحليل عمليات الموارد البشرية
+
+إعداد نظام Odoo HRMS
+
+نقل البيانات
+
+جلسات تدريب
+
+دعم الإطلاق
+
+التحسين المستمر
+
+G. Add FAQ Section
+10. Add H2: Odoo HRMS – Frequently Asked Questions
+
+Include 4–6 FAQs.
+
+Example:
+
+Q1. What is Odoo HRMS?
+
+English: Explanation
+Arabic: الشرح
+
+Q2. Can Odoo HRMS handle payroll & attendance?
+
+English: Yes…
+Arabic: نعم…
+
+Q3. Why choose Accurates?
+
+English: Because…
+Arabic: لأن…
+
+H. Add Strong CTAs
+11. Add CTA Block (2 locations)
+
+English:
+Ready to modernize your HR operations? Book a free Odoo HRMS consultation.
+
+Arabic:
+هل أنت مستعد لتطوير إدارة الموارد البشرية؟ احجز استشارة مجانية لنظام Odoo HRMS.
+
+I. Add Closing Paragraph
+12. Final Closing Summary
+
+English:
+Odoo HRMS helps HR teams manage employees, attendance, payroll, and performance in one integrated system. Accurates brings 12+ years of Odoo expertise to deliver optimized HR solutions for Saudi businesses.
+
+Arabic:
+يساعد Odoo HRMS فرق الموارد البشرية على إدارة الموظفين والحضور والرواتب والأداء في نظام واحد متكامل. تقدم Accurates خبرة تزيد عن 12 عامًا في Odoo لتوفير حلول موارد بشرية محسّنة للشركات السعودية.
+
+J. Add Image Alt Text Updates
+13. Image Alt Text
+
+Update all images with bilingual alt text:
+
+English Example: Odoo HRMS dashboard for Saudi companies
+Arabic Example: لوحة معلومات Odoo HRMS للشركات السعودية
+
+K. SEO Keyword Distribution
+14. Use these keywords across content
+
+English:
+
+Odoo HRMS
+
+Odoo HRMS Saudi Arabia
+
+Odoo HRMS implementation
+
+HR management software Saudi Arabia
+
+Odoo HR modules
+
+Arabic:
+
+نظام Odoo للموارد البشرية
+
+Odoo HRMS السعودية
+
+تنفيذ نظام Odoo HRMS
+
+برنامج إدارة الموارد البشرية
