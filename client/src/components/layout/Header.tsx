@@ -88,7 +88,7 @@ export default function Header() {
                           </Link>
                         </DropdownMenuItem>
                         <DropdownMenuItem asChild>
-                          <Link href={`${language === 'ar' ? '/ar' : ''}/industries/hrms`} className="w-full cursor-pointer font-bold">
+                          <Link href={`${language === 'ar' ? '/ar' : ''}/industries/odoo-hrms`} className="w-full cursor-pointer font-bold">
                             {language === 'ar' ? 'إدارة الموارد البشرية' : 'HRMS'}
                           </Link>
                         </DropdownMenuItem>
@@ -414,7 +414,7 @@ export default function Header() {
                             {language === 'ar' ? 'التصنيع' : 'Manufacturing'}
                           </Link>
                           <Link
-                            href={`${language === 'ar' ? '/ar' : ''}/industries/hrms`}
+                            href={`${language === 'ar' ? '/ar' : ''}/industries/odoo-hrms`}
                             className="block text-base font-bold text-neutral-600 hover:text-primary"
                             onClick={() => setMobileMenuOpen(false)}
                           >

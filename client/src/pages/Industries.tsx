@@ -31,7 +31,7 @@ export default function Industries() {
       description: "Complete human resource management with recruitment, attendance, and employee lifecycle.",
       icon: Users,
       features: ["Recruitment Pipeline", "Attendance Tracking", "Employee Management", "Payroll Integration"],
-      link: "/industries/hrms",
+      link: "/industries/odoo-hrms",
       color: "bg-green-500"
     },
     {

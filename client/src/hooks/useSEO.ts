@@ -107,11 +107,11 @@ const seoData: { [key: string]: SEOData } = {
     keywords: "Odoo Manufacturing, production planning Saudi Arabia, work centers management, quality control ERP, manufacturing analytics, OEE analysis",
     canonical: "https://accurates.com.sa/industries/odoo-manufacturing"
   },
-  "/industries/hrms": {
+  "/industries/odoo-hrms": {
     title: "Odoo HRMS for Saudi Arabia | Screenshot Tour | Accurate Management System",
     description: "Complete Odoo HRMS implementation with real screenshots: attendance tracking, recruitment pipeline, employee management, and payroll integration for Saudi companies.",
     keywords: "Odoo HRMS, human resources Saudi Arabia, attendance tracking, recruitment software, employee management ERP, payroll integration",
-    canonical: "https://accurates.com.sa/industries/hrms"
+    canonical: "https://accurates.com.sa/industries/odoo-hrms"
   },
   "/industries/rental": {
     title: "Odoo Rental Management for Saudi Arabia | Screenshot Tour | Accurate Management System",
@@ -178,11 +178,11 @@ const arabicSeoData: { [key: string]: SEOData } = {
     keywords: "أودو التصنيع، تخطيط الإنتاج السعودية، إدارة مراكز العمل، مراقبة الجودة، تحليلات التصنيع، تحليل فعالية المعدات",
     canonical: "https://accurates.com.sa/ar/industries/odoo-manufacturing"
   },
-  "/ar/industries/hrms": {
+  "/ar/industries/odoo-hrms": {
     title: "أودو إدارة الموارد البشرية للمملكة العربية السعودية | جولة لقطات الشاشة | أكيوريت لأنظمة الإدارة",
     description: "تنفيذ كامل لأودو إدارة الموارد البشرية مع لقطات شاشة حقيقية: تتبع الحضور، خط توظيف، إدارة الموظفين، وتكامل كشوف المرتبات للشركات السعودية.",
     keywords: "أودو إدارة الموارد البشرية، الموارد البشرية السعودية، تتبع الحضور، برمجيات التوظيف، إدارة الموظفين، تكامل كشوف المرتبات",
-    canonical: "https://accurates.com.sa/ar/industries/hrms"
+    canonical: "https://accurates.com.sa/ar/industries/odoo-hrms"
   },
   "/ar/industries/rental": {
     title: "إدارة تأجير أودو للمملكة العربية السعودية | جولة لقطات الشاشة | أكيوريت لأنظمة الإدارة",

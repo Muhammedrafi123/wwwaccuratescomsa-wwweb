@@ -226,7 +226,7 @@ function Router() {
           {/* Industries Routes */}
           <Route path="/industries" component={Industries} />
           <Route path="/industries/odoo-manufacturing" component={ManufacturingIndustry} />
-          <Route path="/industries/hrms" component={HrmsIndustry} />
+          <Route path="/industries/odoo-hrms" component={HrmsIndustry} />
           <Route path="/industries/rental" component={RentalIndustry} />
           <Route path="/industries/general-trading" component={GeneralTradingIndustry} />
           <Route path="/industries/contracting" component={ContractingIndustry} />
@@ -349,7 +349,7 @@ function Router() {
           {/* Arabic Industries Routes */}
           <Route path="/ar/industries" component={Industries} />
           <Route path="/ar/industries/odoo-manufacturing" component={ManufacturingIndustry} />
-          <Route path="/ar/industries/hrms" component={HrmsIndustry} />
+          <Route path="/ar/industries/odoo-hrms" component={HrmsIndustry} />
           <Route path="/ar/industries/rental" component={RentalIndustry} />
           <Route path="/ar/industries/general-trading" component={GeneralTradingIndustry} />
           <Route path="/ar/industries/contracting" component={ContractingIndustry} />
