@@ -804,51 +804,6 @@ export default function HrmsIndustry() {
             </div>
           </div>
         </section>
-
-        {/* Closing Paragraph */}
-        <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <div className={`text-lg text-gray-700 leading-relaxed ${language === 'ar' ? 'text-right' : 'text-center'}`}>
-                <p className="mb-6">
-                  {language === 'ar'
-                    ? 'يساعد Odoo HRMS فرق الموارد البشرية على إدارة الموظفين والحضور والرواتب والأداء في نظام واحد متكامل. تقدم Accurates خبرة تزيد عن 12 عامًا في Odoo لتوفير حلول موارد بشرية محسّنة للشركات السعودية.'
-                    : 'Odoo HRMS helps HR teams manage employees, attendance, payroll, and performance in one integrated system. Accurates brings 12+ years of Odoo expertise to deliver optimized HR solutions for Saudi businesses.'
-                  }
-                </p>
-                <p className="font-semibold text-gray-900">
-                  {language === 'ar'
-                    ? 'اتصل بنا اليوم لمعرفة كيف يمكن لـ Odoo HRMS تبسيط عمليات الموارد البشرية الخاصة بك.'
-                    : 'Contact us today to see how Odoo HRMS can streamline your HR operations.'
-                  }
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Final CTA */}
-        <section id="book-demo" className="py-16 bg-gradient-to-br from-[#1ea18c] to-[#0d8d78] text-white">
-          <div className="container mx-auto px-4">
-            <div className={`max-w-4xl mx-auto text-center ${language === 'ar' ? 'text-right' : ''}`}>
-              <h2 className="text-3xl md:text-4xl font-black mb-8">
-                {language === 'ar'
-                  ? 'هل أنت مستعد لرؤية بيانات الموارد البشرية الخاصة بك على هذه الشاشات؟'
-                  : 'Ready to see your HR data on these screens?'
-                }
-              </h2>
-              
-              <div className={`flex ${language === 'ar' ? 'justify-end' : 'justify-center'}`}>
-                <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                  <Button size="lg" variant="secondary" className="rounded-full px-10 py-6 text-lg shadow-lg font-bold">
-                    <ExternalLink className={`h-6 w-6 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
-                    {language === 'ar' ? 'احجز عرض توضيحي الآن' : 'Request a Demo Now'}
-                  </Button>
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
       </main>
 
       {/* Lightbox */}
