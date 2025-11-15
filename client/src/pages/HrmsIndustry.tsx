@@ -518,18 +518,6 @@ export default function HrmsIndustry() {
                   </div>
                 ))}
               </div>
-
-              <div className={`bg-teal-50 border-l-4 border-primary p-6 rounded-lg ${language === 'ar' ? 'text-right border-r-4 border-l-0' : ''}`}>
-                <p className="text-lg text-gray-800 italic">
-                  {language === 'ar'
-                    ? '"قمنا بتنفيذ Odoo HRMS لتسهيل عمليات الانضمام والرواتب عبر مواقعنا المتعددة. النظام سهل الاستخدام ويتوافق تمامًا مع قوانين العمل السعودية. فريق Accurate قدم دعمًا استثنائيًا طوال الرحلة."'
-                    : '"We implemented Odoo HRMS to streamline onboarding and payroll across our multiple locations. The system is user-friendly and fully compliant with Saudi labor laws. The Accurate team provided exceptional support throughout the journey."'
-                  }
-                </p>
-                <p className={`text-sm text-gray-600 mt-3 font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? '— مدير الموارد البشرية، شركة رائدة في المملكة' : '— HR Manager, Leading Saudi Company'}
-                </p>
-              </div>
             </div>
           </div>
         </section>
