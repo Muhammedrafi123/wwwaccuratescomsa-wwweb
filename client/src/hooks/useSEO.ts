@@ -101,11 +101,11 @@ const seoData: { [key: string]: SEOData } = {
     keywords: "Odoo industries, manufacturing ERP, HRMS Saudi Arabia, rental management, general trading software, contracting project management, industry-specific Odoo",
     canonical: "https://accurates.com.sa/industries"
   },
-  "/industries/manufacturing": {
+  "/industries/odoo-manufacturing": {
     title: "Odoo Manufacturing for Saudi Arabia | Screenshot Tour | Accurate Management System",
     description: "Comprehensive Odoo Manufacturing implementation with real screenshots: production planning, work centers, quality control, and OEE analysis for Saudi manufacturing companies.",
     keywords: "Odoo Manufacturing, production planning Saudi Arabia, work centers management, quality control ERP, manufacturing analytics, OEE analysis",
-    canonical: "https://accurates.com.sa/industries/manufacturing"
+    canonical: "https://accurates.com.sa/industries/odoo-manufacturing"
   },
   "/industries/hrms": {
     title: "Odoo HRMS for Saudi Arabia | Screenshot Tour | Accurate Management System",
@@ -172,11 +172,11 @@ const arabicSeoData: { [key: string]: SEOData } = {
     keywords: "صناعات أودو، تخطيط موارد التصنيع، إدارة الموارد البشرية السعودية، إدارة التأجير، برمجيات التجارة العامة، إدارة مشاريع المقاولات",
     canonical: "https://accurates.com.sa/ar/industries"
   },
-  "/ar/industries/manufacturing": {
+  "/ar/industries/odoo-manufacturing": {
     title: "أودو التصنيع للمملكة العربية السعودية | جولة لقطات الشاشة | أكيوريت لأنظمة الإدارة",
     description: "تنفيذ شامل لأودو التصنيع مع لقطات شاشة حقيقية: تخطيط الإنتاج، مراكز العمل، مراقبة الجودة، وتحليل فعالية المعدات الإجمالية للشركات السعودية.",
     keywords: "أودو التصنيع، تخطيط الإنتاج السعودية، إدارة مراكز العمل، مراقبة الجودة، تحليلات التصنيع، تحليل فعالية المعدات",
-    canonical: "https://accurates.com.sa/ar/industries/manufacturing"
+    canonical: "https://accurates.com.sa/ar/industries/odoo-manufacturing"
   },
   "/ar/industries/hrms": {
     title: "أودو إدارة الموارد البشرية للمملكة العربية السعودية | جولة لقطات الشاشة | أكيوريت لأنظمة الإدارة",

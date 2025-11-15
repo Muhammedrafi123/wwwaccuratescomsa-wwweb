@@ -23,7 +23,7 @@ export default function Industries() {
       description: "Production planning, inventory control, and quality management for manufacturing operations.",
       icon: Factory,
       features: ["Production Planning", "Quality Control", "Inventory Management", "Shop Floor Control"],
-      link: "/industries/manufacturing",
+      link: "/industries/odoo-manufacturing",
       color: "bg-blue-500"
     },
     {
