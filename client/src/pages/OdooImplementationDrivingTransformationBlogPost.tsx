@@ -38,6 +38,8 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
   const { language } = useLanguage();
   const hreflangLinks = useHreflang();
   
+  console.log('Blog post language:', language);
+  
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = language === 'ar' 
     ? "خدمات تنفيذ Odoo في المملكة العربية السعودية - قيادة التحول الرقمي"
