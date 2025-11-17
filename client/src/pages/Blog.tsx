@@ -59,8 +59,22 @@ import odooVsOracleThumbnailPath from "@assets/Odoo vs Oracle – Finding the Ri
 import customWebAppThumbnailPath from "@assets/How Custom Web Application Development Solves Key Challenges for Saudi Businesses_1762730251623.png";
 import sapOracleToOdooThumbnailPath from "@assets/Why Saudi Companies Are Replacing SAP and Oracle with the Odoo ERP System Thumbnail_1762730631744.png";
 import customWebAppsThumbnailPath from "@assets/7 Custom Web Applications Transforming Saudi Businesses Thumbnail_1762732208290.png";
+import odooImplementationDrivingTransformationThumbnailPath from "@assets/Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation Thumbnail_1763243173494.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-implementation-driving-digital-transformation",
+    title: "Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation",
+    titleAr: "خدمات تنفيذ Odoo في المملكة العربية السعودية - قيادة التحول الرقمي",
+    excerpt: "Discover how Odoo ERP implementation services can drive digital transformation for your business in Saudi Arabia. Expert implementation, customization, and support from Accurates.",
+    excerptAr: "اكتشف كيف يمكن لخدمات تنفيذ Odoo ERP أن تقود التحول الرقمي لأعمالك في المملكة العربية السعودية. تنفيذ احترافي وتخصيص ودعم من أكيوريتس.",
+    date: "2025-11-15",
+    readTime: "8 min read",
+    readTimeAr: "8 دقائق قراءة",
+    category: "ERP Implementation",
+    categoryAr: "تنفيذ ERP",
+    thumbnail: <img src={odooImplementationDrivingTransformationThumbnailPath} alt="Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation" className="w-full h-full object-cover" />
+  },
   {
     id: "7-custom-web-applications-transforming-saudi-businesses",
     title: "7 Custom Web Applications Transforming Saudi Businesses",
