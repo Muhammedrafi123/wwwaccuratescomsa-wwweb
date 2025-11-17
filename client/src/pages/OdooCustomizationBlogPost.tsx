@@ -75,8 +75,8 @@ export default function OdooCustomizationBlogPost() {
         <title>{blogTitle} | Accurate Management Systems</title>
         <meta name="description" content={blogDescription} />
         <link rel="canonical" href={currentUrl} />
-        {hreflangLinks.map((link: { hrefLang: string; href: string }) => (
-          <link key={link.hrefLang} rel="alternate" hrefLang={link.hrefLang} href={link.href} />
+        {hreflangLinks.map((link) => (
+          <link key={link.lang} rel="alternate" hrefLang={link.lang} href={link.url} />
         ))}
         
         <meta property="og:title" content={blogTitle} />
