@@ -39,7 +39,9 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
   const hreflangLinks = useHreflang();
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
-  const blogTitle = "Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation";
+  const blogTitle = language === 'ar' 
+    ? "خدمات تنفيذ Odoo في المملكة العربية السعودية - قيادة التحول الرقمي"
+    : "Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation";
   
   const handleCopyLink = () => {
     navigator.clipboard.writeText(currentUrl).then(() => {
@@ -71,8 +73,14 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
   return (
     <>
       <SEO
-        title="Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation"
-        description="Discover how Odoo ERP implementation services can drive digital transformation for your business in Saudi Arabia. Expert implementation, customization, and support from Accurates."
+        title={language === 'ar' 
+          ? "خدمات تنفيذ Odoo في المملكة العربية السعودية - قيادة التحول الرقمي"
+          : "Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation"
+        }
+        description={language === 'ar'
+          ? "اكتشف كيف يمكن لخدمات تنفيذ Odoo ERP أن تقود التحول الرقمي لأعمالك في المملكة العربية السعودية. تنفيذ احترافي وتخصيص ودعم من أكيوريتس."
+          : "Discover how Odoo ERP implementation services can drive digital transformation for your business in Saudi Arabia. Expert implementation, customization, and support from Accurates."
+        }
         keywords={[
           "Odoo implementation Saudi Arabia",
           "Odoo ERP services",
@@ -93,16 +101,19 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
           <div className="w-full h-auto">
             <img 
               src={odooImplementationBannerPath} 
-              alt="Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation"
+              alt={language === 'ar'
+                ? "خدمات تنفيذ Odoo في المملكة العربية السعودية - قيادة التحول الرقمي"
+                : "Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation"
+              }
               className="w-full h-auto object-contain"
             />
           </div>
           <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
-              <Link href="/blog">
+              <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
                 <Button variant="secondary" className="mb-4 rounded-full" size="sm" data-testid="button-back-to-blog">
                   <ArrowLeft className="h-4 w-4 mr-2" /> 
-                  Back to Blog
+                  {language === 'ar' ? "العودة للمدونة" : "Back to Blog"}
                 </Button>
               </Link>
             </div>
@@ -115,28 +126,28 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
             <div className="max-w-5xl mx-auto">
               <div className="flex flex-wrap items-center gap-3 mb-3">
                 <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
-                  ERP Implementation
+                  {language === 'ar' ? "تنفيذ ERP" : "ERP Implementation"}
                 </span>
                 <div className="flex items-center text-gray-500 text-sm">
                   <Calendar className="h-4 w-4 mr-1" />
-                  <span>November 15, 2025</span>
+                  <span>{language === 'ar' ? "١٥ نوفمبر ٢٠٢٥" : "November 15, 2025"}</span>
                 </div>
                 <div className="flex items-center text-gray-500 text-sm">
                   <Clock className="h-4 w-4 mr-1" />
-                  <span>8 min read</span>
+                  <span>{language === 'ar' ? "٨ دقائق قراءة" : "8 min read"}</span>
                 </div>
                 <div className="flex items-center ml-auto">
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
                     <PopoverTrigger asChild>
                       <Button variant="outline" className="rounded-full" size="sm" data-testid="button-share">
                         <Share2 className="h-4 w-4 mr-2" /> 
-                        Share
+                        {language === 'ar' ? "مشاركة" : "Share"}
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-2" side="bottom" align="end">
                       <div className="grid gap-2">
                         <div className="flex items-center justify-between p-2">
-                          <h4 className="font-semibold text-sm">Share this article</h4>
+                          <h4 className="font-semibold text-sm">{language === 'ar' ? "مشاركة المقال" : "Share this article"}</h4>
                           <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
                             <X className="h-4 w-4" />
                           </Button>
@@ -178,11 +189,17 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
               </div>
               
               <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
-                Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation
+                {language === 'ar' 
+                  ? "خدمات تنفيذ Odoo في المملكة العربية السعودية - قيادة التحول الرقمي"
+                  : "Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation"
+                }
               </h1>
               
               <p className="text-xl text-gray-700 mb-6">
-                In Saudi Arabia's evolving business landscape, adopting modern systems is becoming a priority. Discover how Odoo ERP implementation can transform your business with expert services from Accurates.
+                {language === 'ar'
+                  ? "في المشهد التجاري المتطور في المملكة العربية السعودية، أصبح اعتماد الأنظمة الحديثة أولوية. اكتشف كيف يمكن لتنفيذ Odoo ERP تحويل أعمالك مع الخدمات الخبيرة من أكيوريتس."
+                  : "In Saudi Arabia's evolving business landscape, adopting modern systems is becoming a priority. Discover how Odoo ERP implementation can transform your business with expert services from Accurates."
+                }
               </p>
               
               {/* Author Info */}
@@ -191,9 +208,14 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
                 <div>
-                  <h3 className="font-black text-lg">Muhammed Roshan</h3>
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? "محمد روشان" : "Muhammed Roshan"}
+                  </h3>
                   <p className="text-gray-600 text-sm mb-1">
-                    Odoo Functional Consultant | Accurate Management Systems
+                    {language === 'ar'
+                      ? "مستشار Odoo الوظيفي | أنظمة الإدارة الدقيقة"
+                      : "Odoo Functional Consultant | Accurate Management Systems"
+                    }
                   </p>
                   <div className="flex items-center gap-3">
                     <a href="https://www.linkedin.com/company/accurate-management-systems/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
@@ -213,40 +235,64 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
               
               <div className="flex justify-start mb-4">
                 <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
-                  <span className="mr-1 font-black">Certified</span>
-                  <span className="font-black text-xl mx-1">Odoo</span>
-                  <span className="ml-1 font-black">Silver Partner</span>
+                  {language === 'ar' ? (
+                    <>
+                      <span className="ml-1 font-black">شريك</span>
+                      <span className="font-black text-xl mx-1">Odoo</span>
+                      <span className="mr-1 font-black">فضي معتمد</span>
+                    </>
+                  ) : (
+                    <>
+                      <span className="mr-1 font-black">Certified</span>
+                      <span className="font-black text-xl mx-1">Odoo</span>
+                      <span className="ml-1 font-black">Silver Partner</span>
+                    </>
+                  )}
                 </div>
               </div>
               
               {/* Table of Contents */}
               <Card className="mb-8">
                 <CardContent className="p-6">
-                  <h3 className="font-black text-lg mb-4">Table of Contents</h3>
+                  <h3 className="font-black text-lg mb-4">
+                    {language === 'ar' ? "جدول المحتويات" : "Table of Contents"}
+                  </h3>
                   <ul className="space-y-2 text-gray-700">
                     <li className="flex items-center">
                       <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#introduction" className="hover:text-primary transition-colors">Introduction</a>
+                      <a href="#introduction" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "المقدمة" : "Introduction"}
+                      </a>
                     </li>
                     <li className="flex items-center">
                       <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#why-choose-odoo" className="hover:text-primary transition-colors">Why Choose Odoo ERP in Saudi Arabia?</a>
+                      <a href="#why-choose-odoo" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "لماذا تختار Odoo ERP في المملكة العربية السعودية؟" : "Why Choose Odoo ERP in Saudi Arabia?"}
+                      </a>
                     </li>
                     <li className="flex items-center">
                       <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#implementation-services" className="hover:text-primary transition-colors">What Professional Odoo Implementation Services Include</a>
+                      <a href="#implementation-services" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "ما تتضمنه خدمات تنفيذ Odoo الاحترافية" : "What Professional Odoo Implementation Services Include"}
+                      </a>
                     </li>
                     <li className="flex items-center">
                       <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#challenges" className="hover:text-primary transition-colors">Addressing Common ERP Challenges</a>
+                      <a href="#challenges" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "معالجة تحديات ERP الشائعة" : "Addressing Common ERP Challenges"}
+                      </a>
                     </li>
                     <li className="flex items-center">
                       <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#accurates" className="hover:text-primary transition-colors">Accurates: 12+ Years of Odoo Implementation</a>
+                      <a href="#accurates" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "أكيوريتس: أكثر من ١٢ عامًا من تنفيذ Odoo" : "Accurates: 12+ Years of Odoo Implementation"}
+                      </a>
                     </li>
                     <li className="flex items-center">
                       <ChevronRight className="w-4 h-4 mr-2 text-primary" />
-                      <a href="#conclusion" className="hover:text-primary transition-colors">Conclusion</a>
+                      <a href="#conclusion" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "الخلاصة" : "Conclusion"}
+                      </a>
                     </li>
                   </ul>
                 </CardContent>
@@ -260,37 +306,75 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <div className="prose prose-lg prose-teal max-w-none">
-                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">Introduction</h2>
+                <h2 id="introduction" className="scroll-mt-20 font-black text-[#000000]">
+                  {language === 'ar' ? "المقدمة" : "Introduction"}
+                </h2>
                 <p>
-                  In Saudi Arabia's evolving business landscape, adopting modern systems is becoming a priority. More companies are turning to Enterprise Resource Planning (ERP) to simplify operations and stay ahead. The ERP market in Saudi Arabia is expected to hit $111 million by 2025 and reach nearly $469 million by 2030, supported by Vision 2030's push for innovation. Within this growth, Odoo ERP has gained attention for being flexible, cost-effective, and well-suited to local requirements.
+                  {language === 'ar'
+                    ? "في المشهد التجاري المتطور في المملكة العربية السعودية، أصبح اعتماد الأنظمة الحديثة أولوية. تتجه المزيد من الشركات إلى تخطيط موارد المؤسسات (ERP) لتبسيط العمليات والبقاء في المقدمة. من المتوقع أن يصل سوق ERP في المملكة العربية السعودية إلى 111 مليون دولار بحلول عام 2025 ويصل إلى ما يقرب من 469 مليون دولار بحلول عام 2030، بدعم من دفعة رؤية 2030 للابتكار. ضمن هذا النمو، اكتسب Odoo ERP اهتمامًا لكونه مرنًا وفعالاً من حيث التكلفة ومناسبًا تمامًا للمتطلبات المحلية."
+                    : "In Saudi Arabia's evolving business landscape, adopting modern systems is becoming a priority. More companies are turning to Enterprise Resource Planning (ERP) to simplify operations and stay ahead. The ERP market in Saudi Arabia is expected to hit $111 million by 2025 and reach nearly $469 million by 2030, supported by Vision 2030's push for innovation. Within this growth, Odoo ERP has gained attention for being flexible, cost-effective, and well-suited to local requirements."
+                  }
                 </p>
                 
-                <h2 id="why-choose-odoo" className="scroll-mt-20 font-black text-[#000000] mt-8">Why Choose Odoo ERP in Saudi Arabia?</h2>
-                <p>Odoo offers clear advantages for businesses in the Kingdom:</p>
-                
-                <h3 className="font-bold text-[#000000]">Comprehensive Yet Modular</h3>
+                <h2 id="why-choose-odoo" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? "لماذا تختار Odoo ERP في المملكة العربية السعودية؟" : "Why Choose Odoo ERP in Saudi Arabia?"}
+                </h2>
                 <p>
-                  Odoo provides over 30 apps (<Link href="/blog/odoo-accounting-complete-guide" className="text-primary hover:underline">accounting</Link>, inventory, <Link href="/blog/odoo-crm-complete-guide" className="text-primary hover:underline">CRM</Link>, <Link href="/blog/odoo-hrms-complete-guide" className="text-primary hover:underline">HR</Link>, etc.), and you only need to implement what suits your business. This keeps costs low and ensures you're not burdened by unused features. As your company grows, you can add more apps as needed.
+                  {language === 'ar' ? "يوفر Odoo مزايا واضحة للشركات في المملكة:" : "Odoo offers clear advantages for businesses in the Kingdom:"}
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Cost-Effective</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "شامل ومعياري" : "Comprehensive Yet Modular"}
+                </h3>
                 <p>
-                  Compared to systems like <Link href="/blog/odoo-vs-sap-2025" className="text-primary hover:underline">SAP</Link> or <Link href="/blog/odoo-vs-oracle-2025" className="text-primary hover:underline">Oracle</Link>, Odoo is much more affordable. It has a transparent pricing model, and the open-source version is even free. You pay for what you use, which makes it a smart choice for small and mid-sized businesses. Learn more about <Link href="/blog/odoo-erp-implementation-costs" className="text-primary hover:underline">Odoo ERP implementation costs</Link>.
+                  {language === 'ar' ? (
+                    <>يوفر Odoo أكثر من 30 تطبيقًا (<Link href={language === 'ar' ? "/ar/blog/odoo-accounting-complete-guide" : "/blog/odoo-accounting-complete-guide"} className="text-primary hover:underline">المحاسبة</Link>، المخزون، <Link href={language === 'ar' ? "/ar/blog/odoo-crm-complete-guide" : "/blog/odoo-crm-complete-guide"} className="text-primary hover:underline">إدارة علاقات العملاء</Link>، <Link href={language === 'ar' ? "/ar/blog/odoo-hrms-complete-guide" : "/blog/odoo-hrms-complete-guide"} className="text-primary hover:underline">الموارد البشرية</Link>، إلخ)، وتحتاج فقط إلى تنفيذ ما يناسب عملك. هذا يحافظ على انخفاض التكاليف ويضمن عدم إثقالك بميزات غير مستخدمة. مع نمو شركتك، يمكنك إضافة المزيد من التطبيقات حسب الحاجة.</>
+                  ) : (
+                    <>Odoo provides over 30 apps (<Link href="/blog/odoo-accounting-complete-guide" className="text-primary hover:underline">accounting</Link>, inventory, <Link href="/blog/odoo-crm-complete-guide" className="text-primary hover:underline">CRM</Link>, <Link href="/blog/odoo-hrms-complete-guide" className="text-primary hover:underline">HR</Link>, etc.), and you only need to implement what suits your business. This keeps costs low and ensures you're not burdened by unused features. As your company grows, you can add more apps as needed.</>
+                  )}
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Customizable and Easy to Integrate</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "فعال من حيث التكلفة" : "Cost-Effective"}
+                </h3>
                 <p>
-                  Saudi businesses often have specific needs – Arabic support, local e-invoicing, or <Link href="/blog/odoo-integrations-accurates" className="text-primary hover:underline">integration with platforms</Link> like Mada. Odoo's architecture makes it easy for developers to adapt the system without too much complexity. It can be customized to truly fit your processes.
+                  {language === 'ar' ? (
+                    <>مقارنة بأنظمة مثل <Link href={language === 'ar' ? "/ar/blog/odoo-vs-sap-2025" : "/blog/odoo-vs-sap-2025"} className="text-primary hover:underline">SAP</Link> أو <Link href={language === 'ar' ? "/ar/blog/odoo-vs-oracle-2025" : "/blog/odoo-vs-oracle-2025"} className="text-primary hover:underline">Oracle</Link>، يعد Odoo أكثر بأسعار معقولة بكثير. لديه نموذج تسعير شفاف، والإصدار مفتوح المصدر مجاني. تدفع مقابل ما تستخدمه، مما يجعله خيارًا ذكيًا للشركات الصغيرة والمتوسطة. اعرف المزيد عن <Link href={language === 'ar' ? "/ar/blog/odoo-erp-implementation-costs" : "/blog/odoo-erp-implementation-costs"} className="text-primary hover:underline">تكاليف تنفيذ Odoo ERP</Link>.</>
+                  ) : (
+                    <>Compared to systems like <Link href="/blog/odoo-vs-sap-2025" className="text-primary hover:underline">SAP</Link> or <Link href="/blog/odoo-vs-oracle-2025" className="text-primary hover:underline">Oracle</Link>, Odoo is much more affordable. It has a transparent pricing model, and the open-source version is even free. You pay for what you use, which makes it a smart choice for small and mid-sized businesses. Learn more about <Link href="/blog/odoo-erp-implementation-costs" className="text-primary hover:underline">Odoo ERP implementation costs</Link>.</>
+                  )}
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Localized and Compliant</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "قابل للتخصيص وسهل التكامل" : "Customizable and Easy to Integrate"}
+                </h3>
                 <p>
-                  Odoo supports Arabic, includes features for VAT, GOSI, and connects with platforms like SADAD. It helps you stay compliant with local regulations, such as <Link href="/blog/zatca-e-invoicing-fatoorah-guide-2025" className="text-primary hover:underline">ZATCA e-invoicing</Link>. It's ready to work within the Saudi business environment from day one.
+                  {language === 'ar' ? (
+                    <>غالبًا ما تكون لدى الشركات السعودية احتياجات محددة - دعم اللغة العربية، الفواتير الإلكترونية المحلية، أو <Link href={language === 'ar' ? "/ar/blog/odoo-integrations-accurates" : "/blog/odoo-integrations-accurates"} className="text-primary hover:underline">التكامل مع المنصات</Link> مثل مدى. تجعل بنية Odoo من السهل على المطورين تكييف النظام دون تعقيد كبير. يمكن تخصيصه ليناسب عملياتك حقًا.</>
+                  ) : (
+                    <>Saudi businesses often have specific needs – Arabic support, local e-invoicing, or <Link href="/blog/odoo-integrations-accurates" className="text-primary hover:underline">integration with platforms</Link> like Mada. Odoo's architecture makes it easy for developers to adapt the system without too much complexity. It can be customized to truly fit your processes.</>
+                  )}
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">User-Friendly</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "محلي ومتوافق" : "Localized and Compliant"}
+                </h3>
                 <p>
-                  A common reason ERP systems fail is that employees find them hard to use. Odoo has a clean, modern interface that staff can quickly learn. With proper training, your team can begin using the system with confidence.
+                  {language === 'ar' ? (
+                    <>يدعم Odoo اللغة العربية، ويتضمن ميزات لضريبة القيمة المضافة والتأمينات الاجتماعية، ويتصل بمنصات مثل سداد. يساعدك على الالتزام باللوائح المحلية، مثل <Link href={language === 'ar' ? "/ar/blog/zatca-e-invoicing-fatoorah-guide-2025" : "/blog/zatca-e-invoicing-fatoorah-guide-2025"} className="text-primary hover:underline">الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك</Link>. إنه جاهز للعمل ضمن بيئة الأعمال السعودية من اليوم الأول.</>
+                  ) : (
+                    <>Odoo supports Arabic, includes features for VAT, GOSI, and connects with platforms like SADAD. It helps you stay compliant with local regulations, such as <Link href="/blog/zatca-e-invoicing-fatoorah-guide-2025" className="text-primary hover:underline">ZATCA e-invoicing</Link>. It's ready to work within the Saudi business environment from day one.</>
+                  )}
+                </p>
+                
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "سهل الاستخدام" : "User-Friendly"}
+                </h3>
+                <p>
+                  {language === 'ar'
+                    ? "السبب الشائع لفشل أنظمة ERP هو أن الموظفين يجدونها صعبة الاستخدام. يحتوي Odoo على واجهة نظيفة وحديثة يمكن للموظفين تعلمها بسرعة. مع التدريب المناسب، يمكن لفريقك البدء في استخدام النظام بثقة."
+                    : "A common reason ERP systems fail is that employees find them hard to use. Odoo has a clean, modern interface that staff can quickly learn. With proper training, your team can begin using the system with confidence."
+                  }
                 </p>
                 
                 <h2 id="implementation-services" className="scroll-mt-20 font-black text-[#000000] mt-8">What Professional Odoo Implementation Services Include</h2>
