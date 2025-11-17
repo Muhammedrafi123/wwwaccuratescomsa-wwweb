@@ -38,8 +38,6 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
   const { language } = useLanguage();
   const hreflangLinks = useHreflang();
   
-  console.log('Blog post language:', language);
-  
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = language === 'ar' 
     ? "خدمات تنفيذ Odoo في المملكة العربية السعودية - قيادة التحول الرقمي"
@@ -379,119 +377,208 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
                   }
                 </p>
                 
-                <h2 id="implementation-services" className="scroll-mt-20 font-black text-[#000000] mt-8">What Professional Odoo Implementation Services Include</h2>
+                <h2 id="implementation-services" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? "ما تتضمنه خدمات تنفيذ Odoo الاحترافية" : "What Professional Odoo Implementation Services Include"}
+                </h2>
                 <p>
-                  A successful ERP rollout goes beyond just installing software. Here's what you can expect from <Link href="/blog/odoo-implementation-services-saudi-arabia" className="text-primary hover:underline">professional implementation services</Link> in Saudi Arabia:
+                  {language === 'ar' ? (
+                    <>يتجاوز نشر ERP الناجح مجرد تثبيت البرنامج. إليك ما يمكنك توقعه من <Link href={language === 'ar' ? "/ar/blog/odoo-implementation-services-saudi-arabia" : "/blog/odoo-implementation-services-saudi-arabia"} className="text-primary hover:underline">خدمات التنفيذ الاحترافية</Link> في المملكة العربية السعودية:</>
+                  ) : (
+                    <>A successful ERP rollout goes beyond just installing software. Here's what you can expect from <Link href="/blog/odoo-implementation-services-saudi-arabia" className="text-primary hover:underline">professional implementation services</Link> in Saudi Arabia:</>
+                  )}
                 </p>
                 
                 {/* Infographic 1: Your Odoo ERP Journey */}
                 <figure className="my-8">
                   <img 
                     src={odooJourneyPath} 
-                    alt="Your Odoo ERP Journey - Implementation Steps"
+                    alt={language === 'ar' ? "رحلة Odoo ERP الخاصة بك - خطوات التنفيذ" : "Your Odoo ERP Journey - Implementation Steps"}
                     className="w-full rounded-lg shadow-lg"
                   />
                   <figcaption className="text-center text-sm text-gray-600 mt-2">
-                    Your Odoo ERP Journey: From Assessment to Ongoing Support
+                    {language === 'ar' 
+                      ? "رحلة Odoo ERP الخاصة بك: من التقييم إلى الدعم المستمر"
+                      : "Your Odoo ERP Journey: From Assessment to Ongoing Support"
+                    }
                   </figcaption>
                 </figure>
                 
-                <h3 className="font-bold text-[#000000]">Business Process Review</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "مراجعة العمليات التجارية" : "Business Process Review"}
+                </h3>
                 <p>
-                  Specialists collaborate with your team to understand how each department operates. This ensures the system aligns with your workflows and supports any process changes you want to make. Local requirements like accounting standards or currency support are also factored in.
+                  {language === 'ar'
+                    ? "يتعاون المتخصصون مع فريقك لفهم كيفية عمل كل قسم. يضمن ذلك توافق النظام مع سير العمل الخاص بك ويدعم أي تغييرات في العملية تريد إجراءها. يتم أيضًا مراعاة المتطلبات المحلية مثل معايير المحاسبة أو دعم العملات."
+                    : "Specialists collaborate with your team to understand how each department operates. This ensures the system aligns with your workflows and supports any process changes you want to make. Local requirements like accounting standards or currency support are also factored in."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Custom Deployment Plan</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "خطة النشر المخصصة" : "Custom Deployment Plan"}
+                </h3>
                 <p>
-                  No two companies are alike. Your implementation team will build a plan tailored to your needs. A retail business might use POS and eCommerce apps, while a <Link href="/blog/odoo-manufacturing-complete-guide" className="text-primary hover:underline">manufacturer</Link> might focus on <Link href="/blog/inventory-valuation-odoo-14" className="text-primary hover:underline">inventory</Link> and quality control. The plan will include data migration, app selection, and necessary customizations. Check out our <Link href="/blog/odoo-implementation-steps-guide" className="text-primary hover:underline">step-by-step implementation guide</Link>.
+                  {language === 'ar' ? (
+                    <>لا توجد شركتان متشابهتان. سيبني فريق التنفيذ خطة مخصصة لاحتياجاتك. قد تستخدم شركة التجزئة تطبيقات نقاط البيع والتجارة الإلكترونية، بينما قد تركز <Link href={language === 'ar' ? "/ar/blog/odoo-manufacturing-complete-guide" : "/blog/odoo-manufacturing-complete-guide"} className="text-primary hover:underline">الشركة المصنعة</Link> على <Link href={language === 'ar' ? "/ar/blog/inventory-valuation-odoo-14" : "/blog/inventory-valuation-odoo-14"} className="text-primary hover:underline">المخزون</Link> ومراقبة الجودة. ستتضمن الخطة ترحيل البيانات واختيار التطبيق والتخصيصات الضرورية. تحقق من <Link href={language === 'ar' ? "/ar/blog/odoo-implementation-steps-guide" : "/blog/odoo-implementation-steps-guide"} className="text-primary hover:underline">دليل التنفيذ خطوة بخطوة</Link>.</>
+                  ) : (
+                    <>No two companies are alike. Your implementation team will build a plan tailored to your needs. A retail business might use POS and eCommerce apps, while a <Link href="/blog/odoo-manufacturing-complete-guide" className="text-primary hover:underline">manufacturer</Link> might focus on <Link href="/blog/inventory-valuation-odoo-14" className="text-primary hover:underline">inventory</Link> and quality control. The plan will include data migration, app selection, and necessary customizations. Check out our <Link href="/blog/odoo-implementation-steps-guide" className="text-primary hover:underline">step-by-step implementation guide</Link>.</>
+                  )}
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Data Migration and Integration</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "ترحيل البيانات والتكامل" : "Data Migration and Integration"}
+                </h3>
                 <p>
-                  Transferring data from older systems can be tricky. Implementation experts use tools to clean, migrate, and test your data before go-live. They can also connect Odoo to other systems you use so everything works together.
+                  {language === 'ar'
+                    ? "يمكن أن يكون نقل البيانات من الأنظمة القديمة أمرًا صعبًا. يستخدم خبراء التنفيذ أدوات لتنظيف بياناتك وترحيلها واختبارها قبل الإطلاق. يمكنهم أيضًا ربط Odoo بالأنظمة الأخرى التي تستخدمها حتى يعمل كل شيء معًا."
+                    : "Transferring data from older systems can be tricky. Implementation experts use tools to clean, migrate, and test your data before go-live. They can also connect Odoo to other systems you use so everything works together."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Training and Change Management</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "التدريب وإدارة التغيير" : "Training and Change Management"}
+                </h3>
                 <p>
-                  Training is a major part of successful ERP use. Implementation teams will guide your staff in both English and Arabic. They also help manage the change within your company, offering resources and support that reduce confusion and mistakes.
+                  {language === 'ar'
+                    ? "التدريب جزء رئيسي من الاستخدام الناجح لـ ERP. ستوجه فرق التنفيذ موظفيك باللغتين الإنجليزية والعربية. كما أنهم يساعدون في إدارة التغيير داخل شركتك، ويقدمون الموارد والدعم الذي يقلل من الارتباك والأخطاء."
+                    : "Training is a major part of successful ERP use. Implementation teams will guide your staff in both English and Arabic. They also help manage the change within your company, offering resources and support that reduce confusion and mistakes."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Go-Live and Ongoing Support</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "الإطلاق والدعم المستمر" : "Go-Live and Ongoing Support"}
+                </h3>
                 <p>
-                  During the launch, the team is there to make sure everything runs smoothly and to resolve any issues. Support continues after launch, helping with updates, improvements, or future changes. Since Odoo updates every year, they'll also help keep customizations working with new versions.
+                  {language === 'ar'
+                    ? "أثناء الإطلاق، يكون الفريق هناك للتأكد من أن كل شيء يعمل بسلاسة ولحل أي مشاكل. يستمر الدعم بعد الإطلاق، مما يساعد في التحديثات أو التحسينات أو التغييرات المستقبلية. نظرًا لأن Odoo يتم تحديثه كل عام، فسوف يساعدونك أيضًا في الحفاظ على عمل التخصيصات مع الإصدارات الجديدة."
+                    : "During the launch, the team is there to make sure everything runs smoothly and to resolve any issues. Support continues after launch, helping with updates, improvements, or future changes. Since Odoo updates every year, they'll also help keep customizations working with new versions."
+                  }
                 </p>
                 
-                <h2 id="challenges" className="scroll-mt-20 font-black text-[#000000] mt-8">Addressing Common ERP Challenges</h2>
+                <h2 id="challenges" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? "معالجة تحديات ERP الشائعة" : "Addressing Common ERP Challenges"}
+                </h2>
                 <p>
-                  <Link href="/blog/erp-implementation-approaches" className="text-primary hover:underline">ERP implementation</Link> comes with potential roadblocks. Here are a few, and how to handle them:
+                  {language === 'ar' ? (
+                    <><Link href={language === 'ar' ? "/ar/blog/erp-implementation-approaches" : "/blog/erp-implementation-approaches"} className="text-primary hover:underline">تنفيذ ERP</Link> يأتي مع عقبات محتملة. إليك بعضها، وكيفية التعامل معها:</>
+                  ) : (
+                    <><Link href="/blog/erp-implementation-approaches" className="text-primary hover:underline">ERP implementation</Link> comes with potential roadblocks. Here are a few, and how to handle them:</>
+                  )}
                 </p>
                 
                 {/* Infographic 2: ERP Implementation Challenges */}
                 <figure className="my-8">
                   <img 
                     src={erpChallengesPath} 
-                    alt="ERP Implementation Challenges in Saudi Arabia"
+                    alt={language === 'ar' ? "تحديات تنفيذ ERP في المملكة العربية السعودية" : "ERP Implementation Challenges in Saudi Arabia"}
                     className="w-full rounded-lg shadow-lg"
                   />
                   <figcaption className="text-center text-sm text-gray-600 mt-2">
-                    Common ERP Implementation Challenges and How to Overcome Them
+                    {language === 'ar'
+                      ? "تحديات تنفيذ ERP الشائعة وكيفية التغلب عليها"
+                      : "Common ERP Implementation Challenges and How to Overcome Them"
+                    }
                   </figcaption>
                 </figure>
                 
-                <h3 className="font-bold text-[#000000]">Data Issues</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "مشاكل البيانات" : "Data Issues"}
+                </h3>
                 <p>
-                  Combining data from spreadsheets or older systems can lead to errors. Cleaning and standardizing your data before migration helps ensure accurate reports and operations.
+                  {language === 'ar'
+                    ? "يمكن أن يؤدي دمج البيانات من جداول البيانات أو الأنظمة القديمة إلى حدوث أخطاء. يساعد تنظيف بياناتك وتوحيدها قبل الترحيل على ضمان التقارير والعمليات الدقيقة."
+                    : "Combining data from spreadsheets or older systems can lead to errors. Cleaning and standardizing your data before migration helps ensure accurate reports and operations."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Resistance to Change</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "مقاومة التغيير" : "Resistance to Change"}
+                </h3>
                 <p>
-                  People may hesitate to adopt new systems. Involving them early and showing how the new system helps their daily work can ease this. Share early wins and success stories to build support.
+                  {language === 'ar'
+                    ? "قد يتردد الناس في اعتماد أنظمة جديدة. إشراكهم مبكرًا وإظهار كيف يساعد النظام الجديد عملهم اليومي يمكن أن يخفف من ذلك. شارك المكاسب المبكرة وقصص النجاح لبناء الدعم."
+                    : "People may hesitate to adopt new systems. Involving them early and showing how the new system helps their daily work can ease this. Share early wins and success stories to build support."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Too Much or Too Little Customization</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "تخصيص كثير أو قليل جدًا" : "Too Much or Too Little Customization"}
+                </h3>
                 <p>
-                  Too many changes can cause future problems, while too few might not meet your needs. Work with experienced consultants to decide what customizations truly add value. Around 90% of companies tailor their ERP systems to some extent.
+                  {language === 'ar'
+                    ? "يمكن أن تسبب التغييرات الكثيرة مشاكل مستقبلية، بينما القليل جدًا قد لا يلبي احتياجاتك. اعمل مع مستشارين ذوي خبرة لتحديد التخصيصات التي تضيف قيمة حقيقية. حوالي 90٪ من الشركات تخصص أنظمة ERP الخاصة بها إلى حد ما."
+                    : "Too many changes can cause future problems, while too few might not meet your needs. Work with experienced consultants to decide what customizations truly add value. Around 90% of companies tailor their ERP systems to some extent."
+                  }
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">Scope and Budget Creep</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "زحف النطاق والميزانية" : "Scope and Budget Creep"}
+                </h3>
                 <p>
-                  Without clear goals, projects can grow beyond the original plan. A phased rollout helps manage this. Start with core modules like <Link href="/blog/odoo-accounting-complete-guide" className="text-primary hover:underline">Accounting</Link>, then expand to areas like <Link href="/blog/odoo-hrms-complete-guide" className="text-primary hover:underline">HR</Link> and <Link href="/blog/odoo-crm-complete-guide" className="text-primary hover:underline">CRM</Link> as the team gets comfortable.
+                  {language === 'ar' ? (
+                    <>بدون أهداف واضحة، يمكن أن تنمو المشاريع خارج الخطة الأصلية. يساعد الإطلاق المرحلي في إدارة هذا. ابدأ بالوحدات الأساسية مثل <Link href={language === 'ar' ? "/ar/blog/odoo-accounting-complete-guide" : "/blog/odoo-accounting-complete-guide"} className="text-primary hover:underline">المحاسبة</Link>، ثم قم بالتوسع إلى مجالات مثل <Link href={language === 'ar' ? "/ar/blog/odoo-hrms-complete-guide" : "/blog/odoo-hrms-complete-guide"} className="text-primary hover:underline">الموارد البشرية</Link> و<Link href={language === 'ar' ? "/ar/blog/odoo-crm-complete-guide" : "/blog/odoo-crm-complete-guide"} className="text-primary hover:underline">إدارة علاقات العملاء</Link> عندما يصبح الفريق مرتاحًا.</>
+                  ) : (
+                    <>Without clear goals, projects can grow beyond the original plan. A phased rollout helps manage this. Start with core modules like <Link href="/blog/odoo-accounting-complete-guide" className="text-primary hover:underline">Accounting</Link>, then expand to areas like <Link href="/blog/odoo-hrms-complete-guide" className="text-primary hover:underline">HR</Link> and <Link href="/blog/odoo-crm-complete-guide" className="text-primary hover:underline">CRM</Link> as the team gets comfortable.</>
+                  )}
                 </p>
                 
-                <h2 id="accurates" className="scroll-mt-20 font-black text-[#000000] mt-8">Accurates: 12+ Years of Odoo Implementation in Saudi Arabia</h2>
+                <h2 id="accurates" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? "أكيوريتس: أكثر من 12 عامًا من تنفيذ Odoo في المملكة العربية السعودية" : "Accurates: 12+ Years of Odoo Implementation in Saudi Arabia"}
+                </h2>
                 <p>
-                  <Link href="/blog/choosing-odoo-partner-saudi-arabia" className="text-primary hover:underline">Choosing a partner</Link> that knows the local market makes all the difference. Accurates has over 12 years of experience and has delivered 120+ Odoo projects in Saudi Arabia. With 130+ satisfied clients, we understand the unique needs of businesses across the Kingdom.
+                  {language === 'ar' ? (
+                    <><Link href={language === 'ar' ? "/ar/blog/choosing-odoo-partner-saudi-arabia" : "/blog/choosing-odoo-partner-saudi-arabia"} className="text-primary hover:underline">اختيار شريك</Link> يعرف السوق المحلي يحدث كل الفرق. تمتلك أكيوريتس أكثر من 12 عامًا من الخبرة وقدمت أكثر من 120 مشروع Odoo في المملكة العربية السعودية. مع أكثر من 130 عميلًا راضيًا، نفهم الاحتياجات الفريدة للشركات في جميع أنحاء المملكة.</>
+                  ) : (
+                    <><Link href="/blog/choosing-odoo-partner-saudi-arabia" className="text-primary hover:underline">Choosing a partner</Link> that knows the local market makes all the difference. Accurates has over 12 years of experience and has delivered 120+ Odoo projects in Saudi Arabia. With 130+ satisfied clients, we understand the unique needs of businesses across the Kingdom.</>
+                  )}
                 </p>
                 
-                <h3 className="font-bold text-[#000000]">What You Get with Accurates</h3>
+                <h3 className="font-bold text-[#000000]">
+                  {language === 'ar' ? "ما تحصل عليه مع أكيوريتس" : "What You Get with Accurates"}
+                </h3>
                 <ul>
                   <li>
-                    <strong>Local Understanding:</strong> We know Saudi tax laws, labor regulations, and training needs. We've worked in Riyadh, Jeddah, Dammam, and more.
+                    <strong>{language === 'ar' ? "الفهم المحلي:" : "Local Understanding:"}</strong> {language === 'ar' ? "نحن نعرف قوانين الضرائب السعودية ولوائح العمل واحتياجات التدريب. لقد عملنا في الرياض وجدة والدمام وغيرها." : "We know Saudi tax laws, labor regulations, and training needs. We've worked in Riyadh, Jeddah, Dammam, and more."}
                   </li>
                   <li>
-                    <strong>Proven Process:</strong> Our implementation method focuses on planning and testing to avoid delays and problems.
+                    <strong>{language === 'ar' ? "عملية مثبتة:" : "Proven Process:"}</strong> {language === 'ar' ? "تركز طريقة التنفيذ لدينا على التخطيط والاختبار لتجنب التأخير والمشاكل." : "Our implementation method focuses on planning and testing to avoid delays and problems."}
                   </li>
                   <li>
-                    <strong>Advanced Skills:</strong> Our in-house team can build custom modules, integrate with other systems, and ensure everything works well together.
+                    <strong>{language === 'ar' ? "مهارات متقدمة:" : "Advanced Skills:"}</strong> {language === 'ar' ? "يمكن لفريقنا الداخلي بناء وحدات مخصصة، والتكامل مع الأنظمة الأخرى، والتأكد من أن كل شيء يعمل بشكل جيد معًا." : "Our in-house team can build custom modules, integrate with other systems, and ensure everything works well together."}
                   </li>
                   <li>
-                    <strong>Ongoing Support:</strong> From training new employees to system updates, we're here to help long after the system goes live.
+                    <strong>{language === 'ar' ? "الدعم المستمر:" : "Ongoing Support:"}</strong> {language === 'ar' ? "من تدريب الموظفين الجدد إلى تحديثات النظام، نحن هنا للمساعدة بعد فترة طويلة من تشغيل النظام." : "From training new employees to system updates, we're here to help long after the system goes live."}
                   </li>
                 </ul>
                 
                 <p>
-                  We've helped businesses speed up order processing, track inventory in real time, and close financial reports faster – all by implementing Odoo correctly.
+                  {language === 'ar'
+                    ? "لقد ساعدنا الشركات على تسريع معالجة الطلبات وتتبع المخزون في الوقت الفعلي وإغلاق التقارير المالية بشكل أسرع - كل ذلك من خلال تنفيذ Odoo بشكل صحيح."
+                    : "We've helped businesses speed up order processing, track inventory in real time, and close financial reports faster – all by implementing Odoo correctly."
+                  }
                 </p>
                 
-                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">Conclusion</h2>
+                <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">
+                  {language === 'ar' ? "الخلاصة" : "Conclusion"}
+                </h2>
                 <p>
-                  Odoo ERP can bring <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className="text-primary hover:underline">major benefits</Link> to your business, especially in a fast-changing environment like Saudi Arabia. But how you implement it makes all the difference. A trusted local partner like Accurates ensures you get a solution that fits your goals, processes, and regulations.
+                  {language === 'ar' ? (
+                    <>يمكن أن يجلب Odoo ERP <Link href={language === 'ar' ? "/ar/blog/benefits-odoo-implementation-saudi-arabia" : "/blog/benefits-odoo-implementation-saudi-arabia"} className="text-primary hover:underline">فوائد كبيرة</Link> لعملك، خاصة في بيئة سريعة التغير مثل المملكة العربية السعودية. لكن كيفية تنفيذه تحدث كل الفرق. يضمن شريك محلي موثوق مثل أكيوريتس حصولك على حل يناسب أهدافك وعملياتك ولوائحك.</>
+                  ) : (
+                    <>Odoo ERP can bring <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className="text-primary hover:underline">major benefits</Link> to your business, especially in a fast-changing environment like Saudi Arabia. But how you implement it makes all the difference. A trusted local partner like Accurates ensures you get a solution that fits your goals, processes, and regulations.</>
+                  )}
                 </p>
                 <p>
-                  If you're thinking about ERP, let's talk. Accurates is ready to guide you from first steps to a smooth, successful rollout. We'll help you get real results from your Odoo investment.
+                  {language === 'ar'
+                    ? "إذا كنت تفكر في ERP، فلنتحدث. أكيوريتس مستعدة لإرشادك من الخطوات الأولى إلى الإطلاق السلس والناجح. سنساعدك في الحصول على نتائج حقيقية من استثمارك في Odoo."
+                    : "If you're thinking about ERP, let's talk. Accurates is ready to guide you from first steps to a smooth, successful rollout. We'll help you get real results from your Odoo investment."
+                  }
                 </p>
                 <p className="font-bold">
-                  Interested in Odoo for your business? <Link href="/contact" className="text-primary hover:underline">Contact Accurates</Link> for a consultation and see what we can build together.
+                  {language === 'ar' ? (
+                    <>هل أنت مهتم بـ Odoo لعملك؟ <Link href={language === 'ar' ? "/ar/contact" : "/contact"} className="text-primary hover:underline">اتصل بأكيوريتس</Link> للحصول على استشارة وشاهد ما يمكننا بناءه معًا.</>
+                  ) : (
+                    <>Interested in Odoo for your business? <Link href="/contact" className="text-primary hover:underline">Contact Accurates</Link> for a consultation and see what we can build together.</>
+                  )}
                 </p>
               </div>
             </div>
@@ -503,15 +590,21 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <h2 className="text-3xl md:text-4xl font-black text-white mb-4">
-                Ready to Transform Your Business with Odoo?
+                {language === 'ar'
+                  ? "هل أنت مستعد لتحويل عملك باستخدام Odoo؟"
+                  : "Ready to Transform Your Business with Odoo?"
+                }
               </h2>
               <p className="text-lg text-white/90 mb-8">
-                Get in touch with our Odoo implementation experts today and discover how we can help you achieve your business goals.
+                {language === 'ar'
+                  ? "تواصل مع خبراء تنفيذ Odoo لدينا اليوم واكتشف كيف يمكننا مساعدتك في تحقيق أهداف عملك."
+                  : "Get in touch with our Odoo implementation experts today and discover how we can help you achieve your business goals."
+                }
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="/contact">
+                <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
                   <Button size="lg" variant="secondary" className="rounded-full font-bold" data-testid="button-get-started">
-                    Get Started
+                    {language === 'ar' ? "ابدأ الآن" : "Get Started"}
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </Button>
                 </Link>
@@ -523,7 +616,7 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
                   data-testid="button-call-now"
                 >
                   <Phone className="mr-2 h-5 w-5" />
-                  Call Now
+                  {language === 'ar' ? "اتصل الآن" : "Call Now"}
                 </Button>
               </div>
             </div>
@@ -534,45 +627,62 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
         <section className="py-12 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
-              <h2 className="text-3xl font-black mb-8">Related Articles</h2>
+              <h2 className="text-3xl font-black mb-8">
+                {language === 'ar' ? "مقالات ذات صلة" : "Related Articles"}
+              </h2>
               <div className="grid md:grid-cols-3 gap-6">
-                <Link href="/blog/odoo-implementation-steps-guide">
+                <Link href={language === 'ar' ? "/ar/blog/odoo-implementation-steps-guide" : "/blog/odoo-implementation-steps-guide"}>
                   <Card className="hover:shadow-lg transition-shadow cursor-pointer h-full">
                     <CardContent className="p-6">
-                      <h3 className="font-bold text-lg mb-2">Odoo Implementation Steps Guide</h3>
+                      <h3 className="font-bold text-lg mb-2">
+                        {language === 'ar' ? "دليل خطوات تنفيذ Odoo" : "Odoo Implementation Steps Guide"}
+                      </h3>
                       <p className="text-gray-600 text-sm mb-4">
-                        A comprehensive guide to implementing Odoo ERP successfully in your organization.
+                        {language === 'ar'
+                          ? "دليل شامل لتنفيذ Odoo ERP بنجاح في مؤسستك."
+                          : "A comprehensive guide to implementing Odoo ERP successfully in your organization."
+                        }
                       </p>
                       <div className="flex items-center text-primary font-semibold text-sm">
-                        Read More <ArrowRight className="ml-1 h-4 w-4" />
+                        {language === 'ar' ? "اقرأ المزيد" : "Read More"} <ArrowRight className="ml-1 h-4 w-4" />
                       </div>
                     </CardContent>
                   </Card>
                 </Link>
                 
-                <Link href="/blog/choosing-odoo-partner-saudi-arabia">
+                <Link href={language === 'ar' ? "/ar/blog/choosing-odoo-partner-saudi-arabia" : "/blog/choosing-odoo-partner-saudi-arabia"}>
                   <Card className="hover:shadow-lg transition-shadow cursor-pointer h-full">
                     <CardContent className="p-6">
-                      <h3 className="font-bold text-lg mb-2">Choosing the Right Odoo Partner in Saudi Arabia</h3>
+                      <h3 className="font-bold text-lg mb-2">
+                        {language === 'ar' ? "اختيار شريك Odoo المناسب في المملكة العربية السعودية" : "Choosing the Right Odoo Partner in Saudi Arabia"}
+                      </h3>
                       <p className="text-gray-600 text-sm mb-4">
-                        Learn what to look for when selecting an Odoo implementation partner.
+                        {language === 'ar'
+                          ? "تعرف على ما تبحث عنه عند اختيار شريك تنفيذ Odoo."
+                          : "Learn what to look for when selecting an Odoo implementation partner."
+                        }
                       </p>
                       <div className="flex items-center text-primary font-semibold text-sm">
-                        Read More <ArrowRight className="ml-1 h-4 w-4" />
+                        {language === 'ar' ? "اقرأ المزيد" : "Read More"} <ArrowRight className="ml-1 h-4 w-4" />
                       </div>
                     </CardContent>
                   </Card>
                 </Link>
                 
-                <Link href="/blog/odoo-erp-implementation-costs">
+                <Link href={language === 'ar' ? "/ar/blog/odoo-erp-implementation-costs" : "/blog/odoo-erp-implementation-costs"}>
                   <Card className="hover:shadow-lg transition-shadow cursor-pointer h-full">
                     <CardContent className="p-6">
-                      <h3 className="font-bold text-lg mb-2">Odoo ERP Implementation Costs</h3>
+                      <h3 className="font-bold text-lg mb-2">
+                        {language === 'ar' ? "تكاليف تنفيذ Odoo ERP" : "Odoo ERP Implementation Costs"}
+                      </h3>
                       <p className="text-gray-600 text-sm mb-4">
-                        Understand the pricing and costs involved in implementing Odoo ERP.
+                        {language === 'ar'
+                          ? "افهم التسعير والتكاليف المتعلقة بتنفيذ Odoo ERP."
+                          : "Understand the pricing and costs involved in implementing Odoo ERP."
+                        }
                       </p>
                       <div className="flex items-center text-primary font-semibold text-sm">
-                        Read More <ArrowRight className="ml-1 h-4 w-4" />
+                        {language === 'ar' ? "اقرأ المزيد" : "Read More"} <ArrowRight className="ml-1 h-4 w-4" />
                       </div>
                     </CardContent>
                   </Card>
