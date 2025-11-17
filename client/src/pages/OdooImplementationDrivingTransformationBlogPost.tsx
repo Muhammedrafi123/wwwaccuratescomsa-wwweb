@@ -191,9 +191,9 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
                   <User className="w-8 h-8 text-gray-500" />
                 </div>
                 <div>
-                  <h3 className="font-black text-lg">Accurates Team</h3>
+                  <h3 className="font-black text-lg">Muhammed Roshan</h3>
                   <p className="text-gray-600 text-sm mb-1">
-                    Odoo Implementation Experts | Accurate Management Systems
+                    Odoo Functional Consultant | Accurate Management Systems
                   </p>
                   <div className="flex items-center gap-3">
                     <a href="https://www.linkedin.com/company/accurate-management-systems/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
@@ -270,22 +270,22 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
                 
                 <h3 className="font-bold text-[#000000]">Comprehensive Yet Modular</h3>
                 <p>
-                  Odoo provides over 30 apps (accounting, inventory, CRM, HR, etc.), and you only need to implement what suits your business. This keeps costs low and ensures you're not burdened by unused features. As your company grows, you can add more apps as needed.
+                  Odoo provides over 30 apps (<Link href="/blog/odoo-accounting-complete-guide" className="text-primary hover:underline">accounting</Link>, inventory, <Link href="/blog/odoo-crm-complete-guide" className="text-primary hover:underline">CRM</Link>, <Link href="/blog/odoo-hrms-complete-guide" className="text-primary hover:underline">HR</Link>, etc.), and you only need to implement what suits your business. This keeps costs low and ensures you're not burdened by unused features. As your company grows, you can add more apps as needed.
                 </p>
                 
                 <h3 className="font-bold text-[#000000]">Cost-Effective</h3>
                 <p>
-                  Compared to systems like SAP or Oracle, Odoo is much more affordable. It has a transparent pricing model, and the open-source version is even free. You pay for what you use, which makes it a smart choice for small and mid-sized businesses.
+                  Compared to systems like <Link href="/blog/odoo-vs-sap-2025" className="text-primary hover:underline">SAP</Link> or <Link href="/blog/odoo-vs-oracle-2025" className="text-primary hover:underline">Oracle</Link>, Odoo is much more affordable. It has a transparent pricing model, and the open-source version is even free. You pay for what you use, which makes it a smart choice for small and mid-sized businesses. Learn more about <Link href="/blog/odoo-erp-implementation-costs" className="text-primary hover:underline">Odoo ERP implementation costs</Link>.
                 </p>
                 
                 <h3 className="font-bold text-[#000000]">Customizable and Easy to Integrate</h3>
                 <p>
-                  Saudi businesses often have specific needs – Arabic support, local e-invoicing, or integration with platforms like Mada. Odoo's architecture makes it easy for developers to adapt the system without too much complexity. It can be customized to truly fit your processes.
+                  Saudi businesses often have specific needs – Arabic support, local e-invoicing, or <Link href="/blog/odoo-integrations-accurates" className="text-primary hover:underline">integration with platforms</Link> like Mada. Odoo's architecture makes it easy for developers to adapt the system without too much complexity. It can be customized to truly fit your processes.
                 </p>
                 
                 <h3 className="font-bold text-[#000000]">Localized and Compliant</h3>
                 <p>
-                  Odoo supports Arabic, includes features for VAT, GOSI, and connects with platforms like SADAD. It helps you stay compliant with local regulations, such as ZATCA e-invoicing. It's ready to work within the Saudi business environment from day one.
+                  Odoo supports Arabic, includes features for VAT, GOSI, and connects with platforms like SADAD. It helps you stay compliant with local regulations, such as <Link href="/blog/zatca-e-invoicing-fatoorah-guide-2025" className="text-primary hover:underline">ZATCA e-invoicing</Link>. It's ready to work within the Saudi business environment from day one.
                 </p>
                 
                 <h3 className="font-bold text-[#000000]">User-Friendly</h3>
@@ -295,7 +295,7 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
                 
                 <h2 id="implementation-services" className="scroll-mt-20 font-black text-[#000000] mt-8">What Professional Odoo Implementation Services Include</h2>
                 <p>
-                  A successful ERP rollout goes beyond just installing software. Here's what you can expect from professional implementation services in Saudi Arabia:
+                  A successful ERP rollout goes beyond just installing software. Here's what you can expect from <Link href="/blog/odoo-implementation-services-saudi-arabia" className="text-primary hover:underline">professional implementation services</Link> in Saudi Arabia:
                 </p>
                 
                 {/* Infographic 1: Your Odoo ERP Journey */}
@@ -317,7 +317,7 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
                 
                 <h3 className="font-bold text-[#000000]">Custom Deployment Plan</h3>
                 <p>
-                  No two companies are alike. Your implementation team will build a plan tailored to your needs. A retail business might use POS and eCommerce apps, while a manufacturer might focus on inventory and quality control. The plan will include data migration, app selection, and necessary customizations.
+                  No two companies are alike. Your implementation team will build a plan tailored to your needs. A retail business might use POS and eCommerce apps, while a <Link href="/blog/odoo-manufacturing-complete-guide" className="text-primary hover:underline">manufacturer</Link> might focus on <Link href="/blog/inventory-valuation-odoo-14" className="text-primary hover:underline">inventory</Link> and quality control. The plan will include data migration, app selection, and necessary customizations. Check out our <Link href="/blog/odoo-implementation-steps-guide" className="text-primary hover:underline">step-by-step implementation guide</Link>.
                 </p>
                 
                 <h3 className="font-bold text-[#000000]">Data Migration and Integration</h3>
@@ -337,7 +337,7 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
                 
                 <h2 id="challenges" className="scroll-mt-20 font-black text-[#000000] mt-8">Addressing Common ERP Challenges</h2>
                 <p>
-                  ERP implementation comes with potential roadblocks. Here are a few, and how to handle them:
+                  <Link href="/blog/erp-implementation-approaches" className="text-primary hover:underline">ERP implementation</Link> comes with potential roadblocks. Here are a few, and how to handle them:
                 </p>
                 
                 {/* Infographic 2: ERP Implementation Challenges */}
@@ -369,12 +369,12 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
                 
                 <h3 className="font-bold text-[#000000]">Scope and Budget Creep</h3>
                 <p>
-                  Without clear goals, projects can grow beyond the original plan. A phased rollout helps manage this. Start with core modules like Accounting, then expand to areas like HR and CRM as the team gets comfortable.
+                  Without clear goals, projects can grow beyond the original plan. A phased rollout helps manage this. Start with core modules like <Link href="/blog/odoo-accounting-complete-guide" className="text-primary hover:underline">Accounting</Link>, then expand to areas like <Link href="/blog/odoo-hrms-complete-guide" className="text-primary hover:underline">HR</Link> and <Link href="/blog/odoo-crm-complete-guide" className="text-primary hover:underline">CRM</Link> as the team gets comfortable.
                 </p>
                 
                 <h2 id="accurates" className="scroll-mt-20 font-black text-[#000000] mt-8">Accurates: 12+ Years of Odoo Implementation in Saudi Arabia</h2>
                 <p>
-                  Choosing a partner that knows the local market makes all the difference. Accurates has over 12 years of experience and has delivered 120+ Odoo projects in Saudi Arabia. With 130+ satisfied clients, we understand the unique needs of businesses across the Kingdom.
+                  <Link href="/blog/choosing-odoo-partner-saudi-arabia" className="text-primary hover:underline">Choosing a partner</Link> that knows the local market makes all the difference. Accurates has over 12 years of experience and has delivered 120+ Odoo projects in Saudi Arabia. With 130+ satisfied clients, we understand the unique needs of businesses across the Kingdom.
                 </p>
                 
                 <h3 className="font-bold text-[#000000]">What You Get with Accurates</h3>
@@ -399,13 +399,13 @@ export default function OdooImplementationDrivingTransformationBlogPost() {
                 
                 <h2 id="conclusion" className="scroll-mt-20 font-black text-[#000000] mt-8">Conclusion</h2>
                 <p>
-                  Odoo ERP can bring major benefits to your business, especially in a fast-changing environment like Saudi Arabia. But how you implement it makes all the difference. A trusted local partner like Accurates ensures you get a solution that fits your goals, processes, and regulations.
+                  Odoo ERP can bring <Link href="/blog/benefits-odoo-implementation-saudi-arabia" className="text-primary hover:underline">major benefits</Link> to your business, especially in a fast-changing environment like Saudi Arabia. But how you implement it makes all the difference. A trusted local partner like Accurates ensures you get a solution that fits your goals, processes, and regulations.
                 </p>
                 <p>
                   If you're thinking about ERP, let's talk. Accurates is ready to guide you from first steps to a smooth, successful rollout. We'll help you get real results from your Odoo investment.
                 </p>
                 <p className="font-bold">
-                  Interested in Odoo for your business? Contact Accurates for a consultation and see what we can build together.
+                  Interested in Odoo for your business? <Link href="/contact" className="text-primary hover:underline">Contact Accurates</Link> for a consultation and see what we can build together.
                 </p>
               </div>
             </div>
