@@ -69,7 +69,7 @@ const BLOG_POSTS: BlogPost[] = [
     titleAr: "خدمات تخصيص Odoo في المملكة العربية السعودية - تصميم نظام ERP لاحتياجات عملك",
     excerpt: "Discover how Odoo customization services in Saudi Arabia can transform your ERP system to perfectly fit your unique business processes, local compliance needs, and competitive advantages.",
     excerptAr: "اكتشف كيف يمكن لخدمات تخصيص Odoo في المملكة العربية السعودية تحويل نظام ERP الخاص بك ليتناسب تمامًا مع عملياتك التجارية الفريدة واحتياجات الامتثال المحلية والمزايا التنافسية.",
-    date: "2025-01-20",
+    date: "2025-11-17",
     readTime: "8 min read",
     readTimeAr: "٨ دقائق قراءة",
     category: "Odoo Customization",

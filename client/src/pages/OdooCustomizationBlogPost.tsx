@@ -109,8 +109,8 @@ export default function OdooCustomizationBlogPost() {
             "headline": blogTitle,
             "description": blogDescription,
             "image": customizationBannerPath,
-            "datePublished": "2025-01-20T00:00:00+03:00",
-            "dateModified": "2025-01-20T00:00:00+03:00",
+            "datePublished": "2025-11-17T00:00:00+03:00",
+            "dateModified": "2025-11-17T00:00:00+03:00",
             "author": {
               "@type": "Person",
               "name": "Muhammed Roshan",
@@ -163,7 +163,7 @@ export default function OdooCustomizationBlogPost() {
                 </span>
                 <div className="flex items-center text-gray-500 text-sm">
                   <Calendar className="h-4 w-4 mr-1" />
-                  <span>{language === 'ar' ? "٢٠ يناير ٢٠٢٥" : "January 20, 2025"}</span>
+                  <span>{language === 'ar' ? "١٧ نوفمبر ٢٠٢٥" : "November 17, 2025"}</span>
                 </div>
                 <div className="flex items-center text-gray-500 text-sm">
                   <Clock className="h-4 w-4 mr-1" />
