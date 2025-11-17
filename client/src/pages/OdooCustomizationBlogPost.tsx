@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "wouter";
 import { 
+  ArrowLeft,
   ArrowRight, 
   Share2, 
   Copy, 
@@ -8,17 +9,20 @@ import {
   Linkedin, 
   Twitter,
   Phone,
-  Check
+  Check,
+  Calendar,
+  Clock,
+  User,
+  Mail,
+  X
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import {
-  Dialog,
-  DialogContent,
-  DialogDescription,
-  DialogHeader,
-  DialogTitle,
-} from "@/components/ui/dialog";
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
 import { useToast } from "@/hooks/use-toast";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Helmet } from "react-helmet-async";
@@ -55,18 +59,26 @@ export default function OdooCustomizationBlogPost() {
     });
   };
 
-  const handleShare = (platform: string) => {
-    const shareUrls = {
-      facebook: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(currentUrl)}`,
-      twitter: `https://twitter.com/intent/tweet?url=${encodeURIComponent(currentUrl)}&text=${encodeURIComponent(blogTitle)}`,
-      linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(currentUrl)}`,
-    };
-    
-    window.open(shareUrls[platform as keyof typeof shareUrls], '_blank', 'width=600,height=400');
+  const shareViaTwitter = () => {
+    const text = encodeURIComponent(blogTitle);
+    const url = encodeURIComponent(currentUrl);
+    window.open(`https://twitter.com/intent/tweet?text=${text}&url=${url}`, '_blank');
   };
 
-  const handleCall = () => {
-    window.location.href = 'tel:+966114624979';
+  const shareViaLinkedIn = () => {
+    const url = encodeURIComponent(currentUrl);
+    window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${url}`, '_blank');
+  };
+
+  const shareViaEmail = () => {
+    const subject = encodeURIComponent(blogTitle);
+    const body = encodeURIComponent(`${blogTitle}\n\n${currentUrl}`);
+    window.location.href = `mailto:?subject=${subject}&body=${body}`;
+  };
+
+  const shareViaWhatsApp = () => {
+    const text = encodeURIComponent(`${blogTitle}\n\n${currentUrl}`);
+    window.open(`https://wa.me/?text=${text}`, '_blank');
   };
 
   return (
@@ -115,161 +127,182 @@ export default function OdooCustomizationBlogPost() {
           })}
         </script>
       </Helmet>
-
-      <div className="min-h-screen bg-white dark:bg-gray-900">
+      <main className="pb-8">
         {/* Hero Section */}
-        <section className="relative overflow-hidden bg-gradient-to-br from-primary/5 to-primary/10 py-12">
-          <div className="container mx-auto px-4">
+        {/* Banner */}
+        <section className="relative">
+          <div className="w-full h-auto">
+            <img 
+              src={customizationBannerPath} 
+              alt={language === 'ar'
+                ? "خدمات تخصيص Odoo في المملكة العربية السعودية - تصميم نظام ERP لاحتياجات عملك"
+                : "Odoo Customization Services in Saudi Arabia – Tailoring ERP to Your Business Needs"
+              }
+              className="w-full h-auto object-contain"
+            />
+          </div>
+          <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
-              {/* Breadcrumb */}
-              <nav className="mb-8 flex items-center gap-2 text-sm">
-                <Link href={language === 'ar' ? "/ar" : "/"} className="text-gray-600 hover:text-primary">
-                  {language === 'ar' ? "الرئيسية" : "Home"}
-                </Link>
-                <span className="text-gray-400">/</span>
-                <Link href={language === 'ar' ? "/ar/blog" : "/blog"} className="text-gray-600 hover:text-primary">
-                  {language === 'ar' ? "المدونة" : "Blog"}
-                </Link>
-                <span className="text-gray-400">/</span>
-                <span className="text-gray-900 dark:text-white">
-                  {language === 'ar' ? "خدمات تخصيص Odoo" : "Odoo Customization Services"}
+              <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
+                <Button variant="secondary" className="mb-4 rounded-full" size="sm" data-testid="button-back-to-blog">
+                  <ArrowLeft className="h-4 w-4 mr-2" /> 
+                  {language === 'ar' ? "العودة للمدونة" : "Back to Blog"}
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </section>
+        
+        {/* Blog Header */}
+        <section className="py-8 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <div className="flex flex-wrap items-center gap-3 mb-3">
+                <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
+                  {language === 'ar' ? "تخصيص Odoo" : "Odoo Customization"}
                 </span>
-              </nav>
-
-              {/* Banner Image */}
-              <div className="mb-8 rounded-2xl overflow-hidden shadow-2xl">
-                <img 
-                  src={customizationBannerPath} 
-                  alt={blogTitle}
-                  className="w-full h-auto"
-                />
-              </div>
-
-              {/* Title and Meta */}
-              <div className="mb-8">
-                <h1 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white mb-4">
-                  {blogTitle}
-                </h1>
-                
-                <div className="flex flex-wrap items-center gap-4 text-sm text-gray-600 dark:text-gray-400 mb-6">
-                  <div className="flex items-center gap-2">
-                    <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
-                      <span className="text-primary font-bold">MR</span>
-                    </div>
-                    <div>
-                      <div className="font-semibold text-gray-900 dark:text-white">
-                        {language === 'ar' ? "محمد روشان" : "Muhammed Roshan"}
-                      </div>
-                      <div className="text-xs">
-                        {language === 'ar' ? "مستشار وظيفي لأودو | أنظمة الإدارة الدقيقة" : "Odoo Functional Consultant | Accurate Management Systems"}
-                      </div>
-                    </div>
-                  </div>
-                  <span>•</span>
-                  <time dateTime="2025-01-20">
-                    {language === 'ar' ? "٢٠ يناير ٢٠٢٥" : "January 20, 2025"}
-                  </time>
-                  <span>•</span>
+                <div className="flex items-center text-gray-500 text-sm">
+                  <Calendar className="h-4 w-4 mr-1" />
+                  <span>{language === 'ar' ? "٢٠ يناير ٢٠٢٥" : "January 20, 2025"}</span>
+                </div>
+                <div className="flex items-center text-gray-500 text-sm">
+                  <Clock className="h-4 w-4 mr-1" />
                   <span>{language === 'ar' ? "٨ دقائق قراءة" : "8 min read"}</span>
                 </div>
-
-                {/* Share Button */}
-                <Button
-                  variant="outline"
-                  size="sm"
-                  onClick={() => setShareOpen(true)}
-                  className="gap-2"
-                  data-testid="button-share"
-                >
-                  <Share2 className="h-4 w-4" />
-                  {language === 'ar' ? "مشاركة" : "Share"}
-                </Button>
+                <div className="flex items-center ml-auto">
+                  <Popover open={shareOpen} onOpenChange={setShareOpen}>
+                    <PopoverTrigger asChild>
+                      <Button variant="outline" className="rounded-full" size="sm" data-testid="button-share">
+                        <Share2 className="h-4 w-4 mr-2" /> 
+                        {language === 'ar' ? "مشاركة" : "Share"}
+                      </Button>
+                    </PopoverTrigger>
+                    <PopoverContent className="w-auto p-2" side="bottom" align="end">
+                      <div className="grid gap-2">
+                        <div className="flex items-center justify-between p-2">
+                          <h4 className="font-semibold text-sm">{language === 'ar' ? "مشاركة المقال" : "Share this article"}</h4>
+                          <Button variant="ghost" size="icon" className="h-6 w-6" onClick={() => setShareOpen(false)}>
+                            <X className="h-4 w-4" />
+                          </Button>
+                        </div>
+                        <div className="flex gap-2 p-2">
+                          <Button onClick={shareViaTwitter} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#1DA1F2] hover:bg-[#1DA1F2]/90 text-white" data-testid="button-share-twitter">
+                            <Twitter className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaLinkedIn} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#0A66C2] hover:bg-[#0A66C2]/90 text-white" data-testid="button-share-linkedin">
+                            <Linkedin className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaEmail} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-gray-700 hover:bg-gray-700/90 text-white" data-testid="button-share-email">
+                            <Mail className="h-4 w-4" />
+                          </Button>
+                          <Button onClick={shareViaWhatsApp} variant="outline" size="icon" className="h-8 w-8 rounded-full bg-[#25D366] hover:bg-[#25D366]/90 text-white" data-testid="button-share-whatsapp">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                              <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                            </svg>
+                          </Button>
+                        </div>
+                        <div className="flex items-center rounded-md border p-2">
+                          <input
+                            className="w-full flex-1 bg-transparent text-sm outline-none"
+                            type="text"
+                            value={currentUrl}
+                            readOnly
+                          />
+                          <Button onClick={handleCopyLink} variant="ghost" size="icon" className="h-6 w-6" data-testid="button-copy-link">
+                            {copied ? 
+                              <span className="text-xs text-green-600">Copied!</span> 
+                              : <Copy className="h-3 w-3" />
+                            }
+                          </Button>
+                        </div>
+                      </div>
+                    </PopoverContent>
+                  </Popover>
+                </div>
               </div>
-
+              
+              <h1 className="text-4xl lg:text-5xl font-black text-[#000000] mb-4">
+                {language === 'ar' 
+                  ? "خدمات تخصيص Odoo في المملكة العربية السعودية - تصميم نظام ERP لاحتياجات عملك"
+                  : "Odoo Customization Services in Saudi Arabia – Tailoring ERP to Your Business Needs"
+                }
+              </h1>
+              
+              <p className="text-xl text-gray-700 mb-6">
+                {language === 'ar'
+                  ? "اكتشف كيف يمكن لخدمات تخصيص Odoo في المملكة العربية السعودية تحويل نظام ERP الخاص بك ليتناسب تمامًا مع عملياتك التجارية الفريدة واحتياجات الامتثال المحلية والمزايا التنافسية."
+                  : "Discover how Odoo customization services in Saudi Arabia can transform your ERP system to perfectly fit your unique business processes, local compliance needs, and competitive advantages."
+                }
+              </p>
+              
+              {/* Author Info */}
+              <div className="flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg">
+                <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center">
+                  <User className="w-8 h-8 text-gray-500" />
+                </div>
+                <div>
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? "محمد روشان" : "Muhammed Roshan"}
+                  </h3>
+                  <p className="text-gray-600 text-sm mb-1">
+                    {language === 'ar'
+                      ? "مستشار Odoo الوظيفي | أنظمة الإدارة الدقيقة"
+                      : "Odoo Functional Consultant | Accurate Management Systems"
+                    }
+                  </p>
+                  <div className="flex items-center gap-3">
+                    <a href="https://www.linkedin.com/company/accurate-management-systems/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                      <Linkedin className="w-4 h-4" />
+                    </a>
+                    <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
+                      <Mail className="w-4 h-4" />
+                    </a>
+                    <a href="https://wa.me/966536326303" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                      <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.6 6.31999C16.8669 5.58141 15.9943 4.99596 15.033 4.60351C14.0716 4.21106 13.0406 4.02053 12 4.03999C10.6089 4.03999 9.24248 4.38559 8.03279 5.04064C6.82311 5.69568 5.8086 6.63781 5.09912 7.77919C4.38965 8.92058 4.00843 10.2184 3.99232 11.5479C3.97621 12.8774 4.32582 14.1848 5.00001 15.34L4.00001 19.96L8.64001 19C9.73923 19.6408 10.9745 20.0133 12.24 20.0C14.0743 20.0289 15.8492 19.3418 17.2 18.08C18.5508 16.8181 19.3878 15.0768 19.5621 13.2243C19.7364 11.3718 19.2355 9.52079 18.1568 8.00192C17.0781 6.48304 15.4925 5.40958 13.7 5.00999" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="flex justify-start mb-4">
+                <div className="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
+                  {language === 'ar' ? (
+                    <>
+                      <span className="ml-1 font-black">شريك</span>
+                      <span className="font-black text-xl mx-1">Odoo</span>
+                      <span className="mr-1 font-black">فضي معتمد</span>
+                    </>
+                  ) : (
+                    <>
+                      <span className="mr-1 font-black">Certified</span>
+                      <span className="font-black text-xl mx-1">Odoo</span>
+                      <span className="ml-1 font-black">Silver Partner</span>
+                    </>
+                  )}
+                </div>
+              </div>
+              
               {/* Table of Contents */}
               <Card className="mb-8">
                 <CardContent className="p-6">
-                  <h2 className="text-xl font-bold mb-4">
-                    {language === 'ar' ? "محتويات المقال" : "Table of Contents"}
-                  </h2>
-                  <nav className="space-y-2">
-                    <a href="#introduction" className="block text-primary hover:underline">
-                      {language === 'ar' ? "المقدمة" : "Introduction"}
-                    </a>
-                    <a href="#why-customize" className="block text-primary hover:underline">
-                      {language === 'ar' ? "لماذا تخصيص Odoo؟" : "Why Customize Odoo?"}
-                    </a>
-                    <a href="#customization-options" className="block text-primary hover:underline">
-                      {language === 'ar' ? "ما الذي يمكن تخصيصه في Odoo؟" : "What Can Be Customized in Odoo?"}
-                    </a>
-                    <a href="#success-factors" className="block text-primary hover:underline">
-                      {language === 'ar' ? "ضمان نجاح التخصيصات" : "Ensuring Customizations are Successful"}
-                    </a>
-                    <a href="#accurates" className="block text-primary hover:underline">
-                      {language === 'ar' ? "أكيوريتس: شريكك في تخصيص Odoo" : "Accurates: Your Partner for Odoo Customization"}
-                    </a>
-                    <a href="#conclusion" className="block text-primary hover:underline">
-                      {language === 'ar' ? "الخلاصة" : "Conclusion"}
-                    </a>
-                  </nav>
+                  <h3 className="font-black text-lg mb-4">
+                    {language === 'ar' ? "جدول المحتويات" : "Table of Contents"}
+                  </h3>
+                  <ul className="space-y-2">
+                    <li><a href="#introduction" className="text-primary hover:underline">{language === 'ar' ? "المقدمة" : "Introduction"}</a></li>
+                    <li><a href="#why-customize" className="text-primary hover:underline">{language === 'ar' ? "لماذا تخصيص Odoo؟" : "Why Customize Odoo?"}</a></li>
+                    <li><a href="#customization-options" className="text-primary hover:underline">{language === 'ar' ? "ما الذي يمكن تخصيصه في Odoo؟" : "What Can Be Customized in Odoo?"}</a></li>
+                    <li><a href="#success-factors" className="text-primary hover:underline">{language === 'ar' ? "ضمان نجاح التخصيصات" : "Ensuring Customizations are Successful"}</a></li>
+                    <li><a href="#accurates" className="text-primary hover:underline">{language === 'ar' ? "أكيوريتس: شريكك في تخصيص Odoo" : "Accurates: Your Partner for Odoo Customization"}</a></li>
+                    <li><a href="#conclusion" className="text-primary hover:underline">{language === 'ar' ? "الخلاصة" : "Conclusion"}</a></li>
+                  </ul>
                 </CardContent>
               </Card>
             </div>
           </div>
         </section>
-
-        {/* Share Dialog */}
-        <Dialog open={shareOpen} onOpenChange={setShareOpen}>
-          <DialogContent>
-            <DialogHeader>
-              <DialogTitle>{language === 'ar' ? "مشاركة المقال" : "Share this article"}</DialogTitle>
-              <DialogDescription>
-                {language === 'ar' ? "اختر منصة لمشاركة المقال" : "Choose a platform to share this article"}
-              </DialogDescription>
-            </DialogHeader>
-            <div className="grid gap-4 py-4">
-              <Button
-                variant="outline"
-                className="justify-start gap-3"
-                onClick={() => handleShare('facebook')}
-                data-testid="button-share-facebook"
-              >
-                <Facebook className="h-5 w-5 text-blue-600" />
-                Facebook
-              </Button>
-              <Button
-                variant="outline"
-                className="justify-start gap-3"
-                onClick={() => handleShare('twitter')}
-                data-testid="button-share-twitter"
-              >
-                <Twitter className="h-5 w-5 text-sky-500" />
-                Twitter
-              </Button>
-              <Button
-                variant="outline"
-                className="justify-start gap-3"
-                onClick={() => handleShare('linkedin')}
-                data-testid="button-share-linkedin"
-              >
-                <Linkedin className="h-5 w-5 text-blue-700" />
-                LinkedIn
-              </Button>
-              <Button
-                variant="outline"
-                className="justify-start gap-3"
-                onClick={handleCopyLink}
-                data-testid="button-copy-link"
-              >
-                {copied ? <Check className="h-5 w-5 text-green-600" /> : <Copy className="h-5 w-5" />}
-                {copied 
-                  ? (language === 'ar' ? "تم النسخ!" : "Copied!") 
-                  : (language === 'ar' ? "نسخ الرابط" : "Copy Link")
-                }
-              </Button>
-            </div>
-          </DialogContent>
-        </Dialog>
 
         {/* Blog Content */}
         <section className="py-12">
@@ -653,16 +686,17 @@ export default function OdooCustomizationBlogPost() {
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </Button>
                 </Link>
-                <Button 
-                  size="lg" 
-                  variant="outline" 
-                  className="rounded-full font-bold bg-white text-primary hover:bg-white/90"
-                  onClick={handleCall}
-                  data-testid="button-call-now"
-                >
-                  <Phone className="mr-2 h-5 w-5" />
-                  {language === 'ar' ? "اتصل الآن" : "Call Now"}
-                </Button>
+                <a href="tel:+966114624979">
+                  <Button 
+                    size="lg" 
+                    variant="outline" 
+                    className="rounded-full font-bold bg-white text-primary hover:bg-white/90"
+                    data-testid="button-call-now"
+                  >
+                    <Phone className="mr-2 h-5 w-5" />
+                    {language === 'ar' ? "اتصل الآن" : "Call Now"}
+                  </Button>
+                </a>
               </div>
             </div>
           </div>
@@ -736,7 +770,7 @@ export default function OdooCustomizationBlogPost() {
             </div>
           </div>
         </section>
-      </div>
+      </main>
     </>
   );
 }
