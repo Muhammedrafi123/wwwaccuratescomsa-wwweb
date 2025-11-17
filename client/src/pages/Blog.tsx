@@ -60,8 +60,22 @@ import customWebAppThumbnailPath from "@assets/How Custom Web Application Develo
 import sapOracleToOdooThumbnailPath from "@assets/Why Saudi Companies Are Replacing SAP and Oracle with the Odoo ERP System Thumbnail_1762730631744.png";
 import customWebAppsThumbnailPath from "@assets/7 Custom Web Applications Transforming Saudi Businesses Thumbnail_1762732208290.png";
 import odooImplementationDrivingTransformationThumbnailPath from "@assets/Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation Thumbnail_1763243173494.png";
+import odooCustomizationThumbnailPath from "@assets/Odoo Customization Services in Saudi Arabia – Tailoring ERP to Your Business Needs Thumbnail_1763374353020.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-customization-services-saudi-arabia",
+    title: "Odoo Customization Services in Saudi Arabia – Tailoring ERP to Your Business Needs",
+    titleAr: "خدمات تخصيص Odoo في المملكة العربية السعودية - تصميم نظام ERP لاحتياجات عملك",
+    excerpt: "Discover how Odoo customization services in Saudi Arabia can transform your ERP system to perfectly fit your unique business processes, local compliance needs, and competitive advantages.",
+    excerptAr: "اكتشف كيف يمكن لخدمات تخصيص Odoo في المملكة العربية السعودية تحويل نظام ERP الخاص بك ليتناسب تمامًا مع عملياتك التجارية الفريدة واحتياجات الامتثال المحلية والمزايا التنافسية.",
+    date: "2025-01-20",
+    readTime: "8 min read",
+    readTimeAr: "٨ دقائق قراءة",
+    category: "Odoo Customization",
+    categoryAr: "تخصيص Odoo",
+    thumbnail: <img src={odooCustomizationThumbnailPath} alt="Odoo Customization Services in Saudi Arabia – Tailoring ERP to Your Business Needs" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-implementation-driving-digital-transformation",
     title: "Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation",
