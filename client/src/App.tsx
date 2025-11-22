@@ -59,6 +59,7 @@ const SAPOracleToOdooBlogPost = lazy(() => import("@/pages/SAPOracleToOdooBlogPo
 const CustomWebAppsBlogPost = lazy(() => import("@/pages/CustomWebAppsBlogPost"));
 const OdooImplementationDrivingTransformationBlogPost = lazy(() => import("@/pages/OdooImplementationDrivingTransformationBlogPost"));
 const OdooCustomizationBlogPost = lazy(() => import("@/pages/OdooCustomizationBlogPost"));
+const AISiteSafetyBlogPost = lazy(() => import("@/pages/AISiteSafetyBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -292,6 +293,7 @@ function Router() {
           <Route path="/blog/7-custom-web-applications-transforming-saudi-businesses" component={CustomWebAppsBlogPost} />
           <Route path="/blog/odoo-implementation-driving-digital-transformation" component={OdooImplementationDrivingTransformationBlogPost} />
           <Route path="/blog/odoo-customization-services-saudi-arabia" component={OdooCustomizationBlogPost} />
+          <Route path="/blog/how-ai-is-transforming-site-safety" component={AISiteSafetyBlogPost} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />
@@ -413,6 +415,7 @@ function Router() {
           <Route path="/ar/blog/7-custom-web-applications-transforming-saudi-businesses" component={CustomWebAppsBlogPost} />
           <Route path="/ar/blog/odoo-implementation-driving-digital-transformation" component={OdooImplementationDrivingTransformationBlogPost} />
           <Route path="/ar/blog/odoo-customization-services-saudi-arabia" component={OdooCustomizationBlogPost} />
+          <Route path="/ar/blog/how-ai-is-transforming-site-safety" component={AISiteSafetyBlogPost} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>
