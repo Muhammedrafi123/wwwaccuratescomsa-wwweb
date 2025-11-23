@@ -26,6 +26,12 @@ import {
 import bannerPath from "@assets/How AI Is Transforming Site-Safety A New Era of Proactive Protection Banners_1763927642028.png";
 import thumbnailPath from "@assets/How AI Is Transforming Site-Safety A New Era of Proactive Protection Thumbnails_1763927648289.png";
 import safetyEvolutionPath from "@assets/The Safety Evolution_1763927686039.png";
+import redZoneImg from "@assets/Ellipse 62_1749847686161-CDRZKT_W_1761249503444.png";
+import workHeightImg from "@assets/Ellipse 64_1749847686162-Da4SlngC_1761249509837.png";
+import ppeComplianceImg from "@assets/image_1749877432121-Dm1_HHMP_1761249515284.png";
+import dangerZoneImg from "@assets/Ellipse 68_1749847686163-CffqQlXR_1761249520926.png";
+import fleetManagementImg from "@assets/Ellipse 71_1749847686163-4tCs4NA3_1761249525154.png";
+import confinedSpaceImg from "@assets/Ellipse 72_1749847686163-D1SLgR-0_1761249530264.png";
 
 export default function AISiteSafetyBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -387,6 +393,69 @@ export default function AISiteSafetyBlogPost() {
                     </p>
                   </CardContent>
                 </Card>
+
+                {/* Safety Solutions Grid */}
+                <div className="mb-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                  <div className="flex flex-col items-center text-center">
+                    <img 
+                      src={redZoneImg} 
+                      alt={language === 'ar' ? "إدارة المنطقة الحمراء" : "Red Zone Management"}
+                      className="w-32 h-32 object-contain mb-3 rounded-full shadow-md"
+                    />
+                    <h4 className="font-bold text-gray-900">{language === 'ar' ? "إدارة المنطقة الحمراء" : "Red Zone Management"}</h4>
+                    <p className="text-sm text-gray-600 mt-1">{language === 'ar' ? "مراقبة المناطق المحظورة" : "Monitor restricted areas"}</p>
+                  </div>
+
+                  <div className="flex flex-col items-center text-center">
+                    <img 
+                      src={workHeightImg} 
+                      alt={language === 'ar' ? "السلامة في العمل على الارتفاعات" : "Work at Height Safety"}
+                      className="w-32 h-32 object-contain mb-3 rounded-full shadow-md"
+                    />
+                    <h4 className="font-bold text-gray-900">{language === 'ar' ? "السلامة على الارتفاعات" : "Work at Height Safety"}</h4>
+                    <p className="text-sm text-gray-600 mt-1">{language === 'ar' ? "كشف مخاطر السقوط" : "Fall risk detection"}</p>
+                  </div>
+
+                  <div className="flex flex-col items-center text-center">
+                    <img 
+                      src={ppeComplianceImg} 
+                      alt={language === 'ar' ? "الامتثال لمعدات الحماية الشخصية" : "PPE Compliance"}
+                      className="w-32 h-32 object-contain mb-3 rounded-full shadow-md"
+                    />
+                    <h4 className="font-bold text-gray-900">{language === 'ar' ? "الامتثال لمعدات الحماية" : "PPE Compliance"}</h4>
+                    <p className="text-sm text-gray-600 mt-1">{language === 'ar' ? "كشف معدات الحماية" : "Detect safety equipment"}</p>
+                  </div>
+
+                  <div className="flex flex-col items-center text-center">
+                    <img 
+                      src={dangerZoneImg} 
+                      alt={language === 'ar' ? "نقطة منطقة الخطر" : "Danger Zone Point"}
+                      className="w-32 h-32 object-contain mb-3 rounded-full shadow-md"
+                    />
+                    <h4 className="font-bold text-gray-900">{language === 'ar' ? "منطقة الخطر" : "Danger Zone Monitoring"}</h4>
+                    <p className="text-sm text-gray-600 mt-1">{language === 'ar' ? "تحديد المناطق عالية الخطورة" : "Identify high-risk areas"}</p>
+                  </div>
+
+                  <div className="flex flex-col items-center text-center">
+                    <img 
+                      src={fleetManagementImg} 
+                      alt={language === 'ar' ? "إدارة الأسطول" : "Fleet Management"}
+                      className="w-32 h-32 object-contain mb-3 rounded-full shadow-md"
+                    />
+                    <h4 className="font-bold text-gray-900">{language === 'ar' ? "إدارة الأسطول" : "Fleet Management"}</h4>
+                    <p className="text-sm text-gray-600 mt-1">{language === 'ar' ? "مراقبة سلامة المركبات" : "Monitor vehicle safety"}</p>
+                  </div>
+
+                  <div className="flex flex-col items-center text-center">
+                    <img 
+                      src={confinedSpaceImg} 
+                      alt={language === 'ar' ? "المساحات المحصورة" : "Confined Space"}
+                      className="w-32 h-32 object-contain mb-3 rounded-full shadow-md"
+                    />
+                    <h4 className="font-bold text-gray-900">{language === 'ar' ? "المساحات المحصورة" : "Confined Space Safety"}</h4>
+                    <p className="text-sm text-gray-600 mt-1">{language === 'ar' ? "مراقبة المناطق المحصورة" : "Monitor confined spaces"}</p>
+                  </div>
+                </div>
 
                 <div className="space-y-4">
                   <div className={`p-4 border-l-4 border-l-teal-600 bg-gray-50 rounded-lg ${language === 'ar' ? 'border-l-0 border-r-4 border-r-teal-600 text-right' : ''}`}>
