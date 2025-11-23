@@ -534,6 +534,28 @@ export default function AISiteSafetyBlogPost() {
                 </p>
               </div>
 
+              {/* Explore Our Solution Section */}
+              <div className="mb-12 p-8 bg-gradient-to-r from-teal-100 to-cyan-100 rounded-lg border border-teal-300">
+                <div className={`flex items-center justify-between gap-6 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <div className={language === 'ar' ? 'text-right' : ''}>
+                    <h3 className="text-2xl font-black text-gray-900 mb-3">
+                      {language === 'ar' ? 'استكشف حل السلامة الخاص بنا' : 'Explore Our Safety AI Solution'}
+                    </h3>
+                    <p className="text-gray-700 mb-4">
+                      {language === 'ar'
+                        ? 'تعرف على كيفية تطبيق منصة سلامة الذكاء الاصطناعي الخاصة بنا هذه المبادئ عملياً.'
+                        : 'See how our Safety AI platform puts these principles into practice.'
+                      }
+                    </p>
+                    <Link href={language === 'ar' ? "/ar/ai-solutions/safety-ai" : "/ai-solutions/safety-ai"}>
+                      <Button size="lg" variant="default" className="rounded-full bg-teal-600 hover:bg-teal-700">
+                        {language === 'ar' ? 'اكتشف المزيد' : 'Learn More'}
+                      </Button>
+                    </Link>
+                  </div>
+                </div>
+              </div>
+
               {/* CTA Section */}
               <div className="mt-12 p-8 bg-teal-600 text-white rounded-lg text-center">
                 <h3 className="text-2xl font-bold mb-3">
