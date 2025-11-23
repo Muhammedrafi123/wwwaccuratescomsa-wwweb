@@ -61,8 +61,22 @@ import sapOracleToOdooThumbnailPath from "@assets/Why Saudi Companies Are Replac
 import customWebAppsThumbnailPath from "@assets/7 Custom Web Applications Transforming Saudi Businesses Thumbnail_1762732208290.png";
 import odooImplementationDrivingTransformationThumbnailPath from "@assets/Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation Thumbnail_1763243173494.png";
 import odooCustomizationThumbnailPath from "@assets/Odoo Customization Services in Saudi Arabia – Tailoring ERP to Your Business Needs Thumbnail_1763374353020.png";
+import aiSiteSafetyThumbnailPath from "@assets/How AI Is Transforming Site-Safety A New Era of Proactive Protection Thumbnails_1763927648289.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "how-ai-is-transforming-site-safety",
+    title: "How AI Is Transforming Site-Safety: A New Era of Proactive Protection",
+    titleAr: "كيف يحول الذكاء الاصطناعي سلامة الموقع: عصر جديد من الحماية الاستباقية",
+    excerpt: "From reactive incident tracking to intelligent hazard prevention — how AI is redefining workplace safety. Discover core capabilities, business value, and implementation strategies.",
+    excerptAr: "من المراقبة التفاعلية إلى الحماية الاستباقية - كيف يعيد الذكاء الاصطناعي تعريف سلامة مكان العمل. إمكانيات أساسية وقيمة تجارية واستراتيجيات تطبيق.",
+    date: "2025-11-22",
+    readTime: "12 min read",
+    readTimeAr: "١٢ دقيقة قراءة",
+    category: "Site Safety",
+    categoryAr: "سلامة الموقع",
+    thumbnail: <img src={aiSiteSafetyThumbnailPath} alt="How AI Is Transforming Site-Safety: A New Era of Proactive Protection" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-customization-services-saudi-arabia",
     title: "Odoo Customization Services in Saudi Arabia – Tailoring ERP to Your Business Needs",
