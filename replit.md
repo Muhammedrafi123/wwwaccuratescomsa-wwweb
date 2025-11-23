@@ -59,11 +59,28 @@ import infographicPath from "@assets/[Infographic-Filename].png"; // if applicab
 
 ---
 
-## 👤 AUTHOR INFORMATION (STANDARD)
+## 👤 AUTHOR INFORMATION (CHOOSE ONE)
 
+When creating a blog, ask the user which author to use or they'll specify in their request.
+
+### Author Option 1: Abin C I
 **Author Name:** Abin C I (أبين سي آي)  
 **Title:** Odoo Techno-Functional Expert | Accurate Management Systems  
 **LinkedIn:** https://www.linkedin.com/in/abinc/  
+**Email:** info@accurates.com.sa  
+**WhatsApp:** https://wa.me/966536326303
+
+### Author Option 2: Muhammed Roshan  
+**Author Name:** Muhammed Roshan (محمد روشان)  
+**Title:** Odoo Functional Consultant | Accurate Management Systems  
+**LinkedIn:** https://www.linkedin.com/in/mohammed-roshan-056b2bb4/  
+**Email:** info@accurates.com.sa  
+**WhatsApp:** https://wa.me/966536326303
+
+### Author Option 3: Shihas Subairkutty
+**Author Name:** Shihas Subairkutty (شيهاس سوبيركوتي)  
+**Title:** Odoo Implementation Specialist | Accurate Management Systems  
+**LinkedIn:** https://www.linkedin.com/in/shihas-subairkutty-a86b2a7b/  
 **Email:** info@accurates.com.sa  
 **WhatsApp:** https://wa.me/966536326303
 
@@ -125,6 +142,34 @@ import infographicPath from "@assets/[Infographic-Filename].png"; // if applicab
   ```tsx
   className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}
   ```
+
+---
+
+## 🔍 SEO IMPLEMENTATION (IMPORTANT)
+
+### Blog SEO Architecture
+Blogs use **component-level SEO**, NOT database-driven SEO:
+
+#### How It Works:
+- ✅ Each blog component has embedded `<SEO>` component
+- ✅ Meta tags, titles, descriptions defined directly in React code
+- ✅ Structured data (BlogPosting schema) included in component
+- ✅ `useHreflang` hook automatically adds multilingual tags
+- ✅ Sitemap entries in `/server/sitemap.ts`
+
+#### What You Get:
+- ✅ **Full SEO benefits** (search engines, social media)
+- ✅ **Hreflang tags** for English/Arabic versions
+- ✅ **Open Graph tags** for social sharing
+- ✅ **Structured data** with author, publisher, dates
+- ✅ **Unique meta tags** per blog post
+
+#### Key Difference from Dynamic Pages:
+- **Dynamic Pages** (`/services/odoo-implementation`) use database table `pages` with server-side meta injection
+- **Blog Posts** (`/blog/how-ai-transforming-site-safety`) use component-level SEO
+- Both approaches achieve the same SEO results, just different implementation
+
+**Note:** Blogs are NOT stored in the database - they're hardcoded React components for performance.
 
 ---
 
