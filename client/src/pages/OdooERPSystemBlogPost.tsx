@@ -27,13 +27,18 @@ import {
   FileText,
   Shield,
   TrendingUp,
-  Layers
+  Layers,
+  User
 } from "lucide-react";
 import {
   Popover,
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
+import bannerPath from "@assets/What is the Odoo ERP System How Saudi Businesses Gain a Competitive Edge Banner_1764100333647.png";
+import thumbnailPath from "@assets/What is the Odoo ERP System How Saudi Businesses Gain a Competitive Edge Thumbnail_1764100331646.png";
+import odooAppsPath from "@assets/Odoo Apps_1764101578790.png";
+import erpComparisonPath from "@assets/Odoo vs Traditional ERPs_1764101578789.png";
 
 export default function OdooERPSystemBlogPost() {
   const { language } = useLanguage();
@@ -42,7 +47,9 @@ export default function OdooERPSystemBlogPost() {
   const [shareOpen, setShareOpen] = useState(false);
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
-  const blogTitle = "What is the Odoo ERP System? How Saudi Businesses Gain a Competitive Edge";
+  const blogTitle = language === 'ar'
+    ? "ما هو نظام أودو ERP؟ كيف تحصل الشركات السعودية على أفضلية تنافسية"
+    : "What is the Odoo ERP System? How Saudi Businesses Gain a Competitive Edge";
   
   const handleCopyLink = () => {
     navigator.clipboard.writeText(currentUrl).then(() => {
@@ -115,12 +122,19 @@ export default function OdooERPSystemBlogPost() {
         alternateLanguages={hreflangLinks.map(link => ({ hrefLang: link.lang, href: link.url }))}
       />
       <main className="pb-8">
-        {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-primary/5 to-transparent py-12">
-          <div className="container mx-auto px-4">
+        {/* Banner Section */}
+        <section className="relative">
+          <div className="w-full h-auto">
+            <img 
+              src={bannerPath} 
+              alt={blogTitle}
+              className="w-full h-auto object-contain"
+            />
+          </div>
+          <div className="container mx-auto px-4 absolute top-0 left-0 right-0 pt-4 z-10">
             <div className="max-w-6xl mx-auto">
-              <Link href="/blog">
-                <Button variant="secondary" className="mb-4 rounded-full" size="sm">
+              <Link href={language === 'ar' ? "/ar/blog" : "/blog"}>
+                <Button variant="secondary" className="rounded-full" size="sm">
                   <ArrowLeft className={`h-4 w-4 ${language === 'ar' ? 'ml-2 rotate-180' : 'mr-2'}`} /> 
                   {language === 'ar' ? 'العودة إلى المدونة' : 'Back to Blog'}
                 </Button>
@@ -128,7 +142,7 @@ export default function OdooERPSystemBlogPost() {
             </div>
           </div>
         </section>
-        
+
         {/* Blog Header */}
         <section className="py-8 bg-white">
           <div className="container mx-auto px-4">
@@ -143,7 +157,7 @@ export default function OdooERPSystemBlogPost() {
                 </div>
                 <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <Clock className={`h-4 w-4 ${language === 'ar' ? 'ml-1' : 'mr-1'}`} />
-                  <span>{language === 'ar' ? '10 دقائق قراءة' : '10 min read'}</span>
+                  <span>{language === 'ar' ? '12 دقيقة قراءة' : '12 min read'}</span>
                 </div>
                 <div className={`flex items-center ${language === 'ar' ? 'mr-auto' : 'ml-auto'}`}>
                   <Popover open={shareOpen} onOpenChange={setShareOpen}>
@@ -178,9 +192,6 @@ export default function OdooERPSystemBlogPost() {
                               <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488z"/>
                             </svg>
                           </Button>
-                          <Button onClick={handleCopyLink} variant="outline" size="icon" className="h-8 w-8 rounded-full">
-                            {copied ? <Check className="h-4 w-4 text-green-600" /> : <Copy className="h-4 w-4" />}
-                          </Button>
                         </div>
                       </div>
                     </PopoverContent>
@@ -189,18 +200,39 @@ export default function OdooERPSystemBlogPost() {
               </div>
               
               <h1 className={`text-3xl md:text-4xl lg:text-5xl font-black text-gray-900 mb-4 leading-tight ${language === 'ar' ? 'text-right' : ''}`}>
-                {language === 'ar' 
-                  ? 'ما هو نظام أودو ERP؟ كيف تحصل الشركات السعودية على أفضلية تنافسية'
-                  : 'What is the Odoo ERP System? How Saudi Businesses Gain a Competitive Edge'
-                }
+                {blogTitle}
               </h1>
               
-              <p className={`text-lg md:text-xl text-gray-600 mb-8 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
+              <p className={`text-lg md:text-xl text-gray-600 mb-6 leading-relaxed ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? 'استكشف كيف يمكن لنظام أودو ERP المرن والفعال من حيث التكلفة أن يحول عمليات عملك، ويقلل التكاليف، ويضمن الامتثال المحلي. دليل شامل لأنظمة إدارة الموارد المؤسسية في المملكة العربية السعودية.'
                   : 'Discover how Odoo ERP, a flexible and cost-effective system, can transform your business operations, reduce costs, and ensure local compliance. A comprehensive guide to enterprise resource planning in Saudi Arabia.'
                 }
               </p>
+
+              {/* Author Info */}
+              <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                  <User className="w-8 h-8 text-primary" />
+                </div>
+                <div>
+                  <h3 className="font-black text-lg">
+                    {language === 'ar' ? 'محمد روشان' : 'Muhammed Roshan'}
+                  </h3>
+                  <p className="text-gray-600 text-sm mb-1">
+                    {language === 'ar' 
+                      ? 'مستشار أودو الوظيفي | أنظمة الإدارة الدقيقة'
+                      : 'Odoo Functional Consultant | Accurate Management Systems'
+                    }
+                  </p>
+                  <p className="text-gray-500 text-xs">
+                    {language === 'ar'
+                      ? 'متخصص في تطبيق أودو ERP والحلول المخصصة للشركات السعودية'
+                      : 'Expert in Odoo ERP implementation and customized solutions for Saudi businesses'
+                    }
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -223,10 +255,36 @@ export default function OdooERPSystemBlogPost() {
                   }
                 </p>
 
+                <p className="text-lg leading-relaxed text-gray-700 mb-6">
+                  {language === 'ar'
+                    ? 'في السعودية، تواجه الشركات متطلبات فريدة من حيث الامتثال المحلي (ZATCA، ضريبة القيمة المضافة) وتوطين النظام. نظام أودو يأتي مع دعم كامل لهذه المتطلبات، مما يجعله الاختيار الأمثل للشركات السعودية التي تسعى إلى تحديث عملياتها وتحقيق أفضلية تنافسية. مع أودو، يمكنك الاستفادة من نظام ERP حديث ومرن بجزء من تكلفة الأنظمة التقليدية مثل SAP و Oracle.'
+                    : 'In Saudi Arabia, businesses face unique compliance requirements (ZATCA, VAT) and localization needs. Odoo comes with full support for these requirements, making it the ideal choice for Saudi companies seeking to modernize operations and gain a competitive edge. With Odoo, you can leverage a modern and flexible ERP system at a fraction of the cost of traditional systems like SAP and Oracle.'
+                  }
+                </p>
+
                 <p className="text-lg leading-relaxed text-gray-700">
                   {language === 'ar'
-                    ? 'في السعودية، تواجه الشركات متطلبات فريدة من حيث الامتثال المحلي (ZATCA، ضريبة القيمة المضافة) وتوطين النظام. نظام أودو يأتي مع دعم كامل لهذه المتطلبات، مما يجعله الاختيار الأمثل للشركات السعودية التي تسعى إلى تحديث عملياتها وتحقيق أفضلية تنافسية.'
-                    : 'In Saudi Arabia, businesses face unique compliance requirements (ZATCA, VAT) and localization needs. Odoo comes with full support for these requirements, making it the ideal choice for Saudi companies seeking to modernize operations and gain a competitive edge.'
+                    ? 'يتميز نظام أودو بسهولة التطبيق والتكامل السلس مع الأنظمة الأخرى، مما يجعله الخيار المثالي للشركات التي تبحث عن حل شامل وموثوق لإدارة جميع جوانب أعمالها.'
+                    : 'Odoo stands out for its ease of implementation and seamless integration with other systems, making it the ideal choice for companies seeking a comprehensive and reliable solution to manage all aspects of their business.'
+                  }
+                </p>
+              </div>
+
+              {/* Infographic: Odoo Apps */}
+              <div className="mb-12">
+                <Card className="bg-gradient-to-br from-primary/5 to-transparent border-primary/20 overflow-hidden">
+                  <CardContent className="p-0">
+                    <img 
+                      src={odooAppsPath}
+                      alt={language === 'ar' ? 'تطبيقات أودو المتكاملة' : 'Odoo Integrated Applications'}
+                      className="w-full h-auto object-contain"
+                    />
+                  </CardContent>
+                </Card>
+                <p className={`text-sm text-gray-600 mt-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'يوضح هذا الرسم البياني النظام البيئي الشامل لأودو، حيث تتكامل جميع الوحدات حول بيانات عملك المركزية، مما يضمن تدفق المعلومات الفعال والتنسيق الكامل بين جميع أقسام الشركة.'
+                    : 'This diagram illustrates the comprehensive Odoo ecosystem, where all modules integrate around your central business data, ensuring efficient information flow and complete coordination between all company departments.'
                   }
                 </p>
               </div>
@@ -248,8 +306,8 @@ export default function OdooERPSystemBlogPost() {
                           </h3>
                           <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
                             {language === 'ar'
-                              ? 'يقلل الرسوم الترخيصية بما يصل إلى 90% مقارنة بأنظمة ERP التقليدية مثل SAP و Oracle.'
-                              : 'Reduces licensing fees by up to 90% compared to traditional ERP systems like SAP and Oracle.'
+                              ? 'يقلل الرسوم الترخيصية بما يصل إلى 90% مقارنة بأنظمة ERP التقليدية مثل SAP و Oracle. بدلاً من دفع آلاف الدولارات شهرياً للرخص، يمكنك توفير مبالغ ضخمة مع الحصول على نفس المميزات.'
+                              : 'Reduces licensing fees by up to 90% compared to traditional ERP systems like SAP and Oracle. Instead of paying thousands monthly for licenses, save significant amounts while getting the same features.'
                             }
                           </p>
                         </div>
@@ -267,8 +325,8 @@ export default function OdooERPSystemBlogPost() {
                           </h3>
                           <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
                             {language === 'ar'
-                              ? 'يمكن تنفيذ النظام في غضون أسابيع بدلاً من أشهر، مما يسمح ببدء العمل بسرعة.'
-                              : 'Deploy the system within weeks instead of months, allowing for rapid business transformation.'
+                              ? 'يمكن تنفيذ النظام في غضون أسابيع بدلاً من أشهر، مما يسمح بدء العمل بسرعة. حيث أن تطبيق أودو أسهل وأسرع من الأنظمة التقليدية التي قد تستغرق 6 إلى 12 شهراً.'
+                              : 'Deploy the system within weeks instead of months, allowing for rapid business transformation. Odoo implementation is faster than traditional systems which may take 6-12 months.'
                             }
                           </p>
                         </div>
@@ -286,8 +344,8 @@ export default function OdooERPSystemBlogPost() {
                           </h3>
                           <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
                             {language === 'ar'
-                              ? 'دعم كامل لمتطلبات ZATCA، ضريبة القيمة المضافة، والمتطلبات المحلية الأخرى في السعودية.'
-                              : 'Full support for ZATCA, VAT, and other local compliance requirements in Saudi Arabia.'
+                              ? 'دعم كامل لمتطلبات ZATCA، ضريبة القيمة المضافة، والمتطلبات المحلية الأخرى في السعودية. يضمن أودو الالتزام التام بجميع اللوائح والقوانين السعودية.'
+                              : 'Full support for ZATCA, VAT, and other local compliance requirements in Saudi Arabia. Odoo ensures complete compliance with all Saudi regulations and laws.'
                             }
                           </p>
                         </div>
@@ -305,8 +363,8 @@ export default function OdooERPSystemBlogPost() {
                           </h3>
                           <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
                             {language === 'ar'
-                              ? 'نموذج معياري يتيح للشركات البدء بالوحدات الأساسية والتوسع حسب الحاجة.'
-                              : 'Modular design allows businesses to start with core modules and expand as needed.'
+                              ? 'نموذج معياري يتيح للشركات البدء بالوحدات الأساسية والتوسع حسب الحاجة. يمكنك إضافة وحدات جديدة في أي وقت دون الحاجة إلى استبدال النظام بالكامل.'
+                              : 'Modular design allows businesses to start with core modules and expand as needed. Add new modules anytime without replacing your entire system.'
                             }
                           </p>
                         </div>
@@ -324,8 +382,8 @@ export default function OdooERPSystemBlogPost() {
                           </h3>
                           <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
                             {language === 'ar'
-                              ? 'أتمتة العمليات وتبسيط سير العمل يزيد الإنتاجية بنسبة كبيرة.'
-                              : 'Process automation and workflow simplification increase productivity significantly.'
+                              ? 'أتمتة العمليات وتبسيط سير العمل يزيد الإنتاجية بنسبة كبيرة. يقضي موظفوك وقتاً أقل في المهام اليدوية والروتينية، ويركزون على العمل الاستراتيجي.'
+                              : 'Process automation and workflow simplification increase productivity significantly. Your employees spend less time on manual tasks and focus on strategic work.'
                             }
                           </p>
                         </div>
@@ -343,8 +401,8 @@ export default function OdooERPSystemBlogPost() {
                           </h3>
                           <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
                             {language === 'ar'
-                              ? 'لوحات معلومات قوية توفر رؤى فورية حول جميع جوانب عملك.'
-                              : 'Powerful dashboards provide real-time insights into all aspects of your business.'
+                              ? 'لوحات معلومات قوية توفر رؤى فورية حول جميع جوانب عملك. اتخذ قرارات مبنية على البيانات الفعلية وليس التخمينات.'
+                              : 'Powerful dashboards provide real-time insights into all aspects of your business. Make data-driven decisions instead of guesses.'
                             }
                           </p>
                         </div>
@@ -352,6 +410,25 @@ export default function OdooERPSystemBlogPost() {
                     </CardContent>
                   </Card>
                 </div>
+              </div>
+
+              {/* Comparison Infographic */}
+              <div className="mb-12">
+                <Card className="bg-gradient-to-br from-primary/5 to-transparent border-primary/20 overflow-hidden">
+                  <CardContent className="p-0">
+                    <img 
+                      src={erpComparisonPath}
+                      alt={language === 'ar' ? 'أودو مقابل أنظمة ERP التقليدية' : 'Odoo vs Traditional ERP Systems'}
+                      className="w-full h-auto object-contain"
+                    />
+                  </CardContent>
+                </Card>
+                <p className={`text-sm text-gray-600 mt-3 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'هذه المقارنة توضح الفروقات الرئيسية بين أودو والأنظمة التقليدية. أودو يتفوق في التكلفة والسرعة والمرونة، مما يجعله الخيار الأفضل للشركات السعودية المعاصرة.'
+                    : 'This comparison shows the key differences between Odoo and traditional systems. Odoo excels in cost, speed, and flexibility, making it the best choice for modern Saudi companies.'
+                  }
+                </p>
               </div>
 
               {/* Core Modules */}
@@ -383,69 +460,6 @@ export default function OdooERPSystemBlogPost() {
                 </div>
               </div>
 
-              {/* Infographic Placeholders */}
-              <div className="mb-12">
-                <h2 className="text-2xl font-bold text-gray-900 mb-6">
-                  {language === 'ar' ? 'المزايا التنافسية' : 'Competitive Advantages'}
-                </h2>
-                
-                <Card className="mb-6 bg-gradient-to-br from-primary/5 to-transparent border-primary/20">
-                  <CardContent className="p-8">
-                    <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar' ? 'البنية المعمارية المرنة لأودو' : 'Odoo Modular Architecture'}
-                    </h3>
-                    <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar'
-                        ? 'تصور جميع وحدات أودو مع دعم التوطين الكامل للمملكة العربية السعودية. تم تصميم كل وحدة للعمل بسلاسة مع الآخرين، مما يوفر حلاً متكاملاً حقيقياً.'
-                        : 'Visualize all Odoo modules with full KSA localization support. Each module is designed to work seamlessly with others, providing a truly integrated solution.'
-                      }
-                    </p>
-                    <div className="bg-white/50 rounded-lg p-6 text-center text-gray-500 min-h-[200px] flex items-center justify-center">
-                      <div>
-                        <Layers className="h-12 w-12 mx-auto mb-4 opacity-50" />
-                        <p>{language === 'ar' ? 'رسم توضيحي للبنية المعمارية المرنة' : 'Modular Architecture Visualization'}</p>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-
-                <Card className="bg-gradient-to-br from-primary/5 to-transparent border-primary/20">
-                  <CardContent className="p-8">
-                    <h3 className={`text-xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar' ? 'رادار الأفضلية التنافسية' : 'Competitive Edge Radar'}
-                    </h3>
-                    <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                      {language === 'ar'
-                        ? 'مقارنة شاملة بين أودو والأنظمة ERP التقليدية من حيث التكلفة والوقت والامتثال والمرونة. يوضح هذا الرسم البياني لماذا تختار المزيد من الشركات السعودية أودو كحل ERP موثوق.'
-                        : 'Comprehensive comparison between Odoo and traditional ERP systems in cost, time, and compliance. This radar chart shows why more Saudi companies are choosing Odoo as their trusted ERP solution.'
-                      }
-                    </p>
-                    <div className="grid grid-cols-2 gap-4 mt-4">
-                      <div className="bg-white/50 rounded-lg p-4 text-center">
-                        <DollarSign className="h-8 w-8 text-primary mx-auto mb-2" />
-                        <p className="text-sm font-semibold">{language === 'ar' ? 'التكلفة' : 'Cost'}</p>
-                        <p className="text-xs text-gray-600">{language === 'ar' ? 'توفير ٩٠٪' : '90% savings'}</p>
-                      </div>
-                      <div className="bg-white/50 rounded-lg p-4 text-center">
-                        <Clock className="h-8 w-8 text-primary mx-auto mb-2" />
-                        <p className="text-sm font-semibold">{language === 'ar' ? 'الوقت' : 'Time'}</p>
-                        <p className="text-xs text-gray-600">{language === 'ar' ? 'أسابيع بدلاً من أشهر' : 'Weeks, not months'}</p>
-                      </div>
-                      <div className="bg-white/50 rounded-lg p-4 text-center">
-                        <Shield className="h-8 w-8 text-primary mx-auto mb-2" />
-                        <p className="text-sm font-semibold">{language === 'ar' ? 'الامتثال' : 'Compliance'}</p>
-                        <p className="text-xs text-gray-600">{language === 'ar' ? 'ZATCA جاهز' : 'ZATCA ready'}</p>
-                      </div>
-                      <div className="bg-white/50 rounded-lg p-4 text-center">
-                        <Zap className="h-8 w-8 text-primary mx-auto mb-2" />
-                        <p className="text-sm font-semibold">{language === 'ar' ? 'المرونة' : 'Flexibility'}</p>
-                        <p className="text-xs text-gray-600">{language === 'ar' ? 'قابل للتخصيص بالكامل' : 'Fully customizable'}</p>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-              </div>
-
               {/* Use Cases */}
               <div className="mb-12">
                 <h2 className="text-2xl font-bold text-gray-900 mb-6">
@@ -458,10 +472,10 @@ export default function OdooERPSystemBlogPost() {
                       <h3 className={`font-bold text-gray-900 mb-2 text-lg ${language === 'ar' ? 'text-right' : ''}`}>
                         {language === 'ar' ? 'شركات التصنيع' : 'Manufacturing Companies'}
                       </h3>
-                      <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <p className={`text-gray-700 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
                         {language === 'ar'
-                          ? 'إدارة الإنتاج بكفاءة من التخطيط إلى التسليم، مع تتبع شامل للمواد والتكاليف والجودة.'
-                          : 'Efficiently manage production from planning to delivery with comprehensive material, cost, and quality tracking.'
+                          ? 'إدارة الإنتاج بكفاءة من التخطيط إلى التسليم، مع تتبع شامل للمواد والتكاليف والجودة. أودو يساعد على تقليل هدر الإنتاج وتحسين جودة المنتجات.'
+                          : 'Efficiently manage production from planning to delivery with comprehensive material, cost, and quality tracking. Odoo helps reduce production waste and improve product quality.'
                         }
                       </p>
                     </CardContent>
@@ -472,10 +486,10 @@ export default function OdooERPSystemBlogPost() {
                       <h3 className={`font-bold text-gray-900 mb-2 text-lg ${language === 'ar' ? 'text-right' : ''}`}>
                         {language === 'ar' ? 'الشركات التجارية' : 'Trading Companies'}
                       </h3>
-                      <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                      <p className={`text-gray-700 mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
                         {language === 'ar'
-                          ? 'إدارة المخزون والمبيعات والعملاء بسهولة مع تقارير مفصلة للمبيعات والأرباح.'
-                          : 'Easily manage inventory, sales, and customers with detailed sales and profitability reports.'
+                          ? 'إدارة المخزون والمبيعات والعملاء بسهولة مع تقارير مفصلة للمبيعات والأرباح. تتبع سلوك العملاء وتحسين إستراتيجية البيع.'
+                          : 'Easily manage inventory, sales, and customers with detailed sales and profitability reports. Track customer behavior and improve sales strategy.'
                         }
                       </p>
                     </CardContent>
@@ -488,8 +502,8 @@ export default function OdooERPSystemBlogPost() {
                       </h3>
                       <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
                         {language === 'ar'
-                          ? 'تتبع المشاريع والموارد البشرية والتكاليف، مع إدارة فعالة للفواتير والدفع.'
-                          : 'Track projects, human resources, and costs with efficient billing and payment management.'
+                          ? 'تتبع المشاريع والموارد البشرية والتكاليف، مع إدارة فعالة للفواتير والدفع. تحسين استخدام الموارد وزيادة الأرباح من خلال إدارة فعالة للمشاريع.'
+                          : 'Track projects, human resources, and costs with efficient billing and payment management. Improve resource utilization and increase profits through effective project management.'
                         }
                       </p>
                     </CardContent>
@@ -504,8 +518,8 @@ export default function OdooERPSystemBlogPost() {
                 </h2>
                 <p className={`text-lg text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
-                    ? 'اتصل بنا اليوم للحصول على استشارة مجانية وتعرف على كيف يمكن لأودو ERP أن يساعد عملك في تحقيق أهدافه.'
-                    : 'Contact us today for a free consultation and discover how Odoo ERP can help your business achieve its goals.'
+                    ? 'اتصل بنا اليوم للحصول على استشارة مجانية وتعرف على كيف يمكن لأودو ERP أن يساعد عملك في تحقيق أهدافه وتحسين كفاءته.'
+                    : 'Contact us today for a free consultation and discover how Odoo ERP can help your business achieve its goals and improve efficiency.'
                   }
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -513,7 +527,7 @@ export default function OdooERPSystemBlogPost() {
                     <Phone className={`h-4 w-4 ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     {language === 'ar' ? 'احجز استشارة مجانية' : 'Book Free Consultation'}
                   </Button>
-                  <Link href="/contact">
+                  <Link href={language === 'ar' ? "/ar/contact" : "/contact"}>
                     <Button variant="outline" className="font-semibold px-6 py-3 rounded-lg">
                       {language === 'ar' ? 'تواصل معنا' : 'Contact Us'}
                     </Button>
@@ -527,17 +541,24 @@ export default function OdooERPSystemBlogPost() {
                   {language === 'ar' ? 'الخلاصة' : 'Conclusion'}
                 </h2>
                 
-                <p className="text-lg leading-relaxed text-gray-700">
+                <p className="text-lg leading-relaxed text-gray-700 mb-4">
                   {language === 'ar'
                     ? 'نظام أودو ERP ليس مجرد برنامج إدارة آخر. إنه حل متكامل مصمم خصيصاً لتلبية احتياجات الشركات السعودية المعاصرة. بفضل المرونة والكفاءة من حيث التكلفة والامتثال المحلي الكامل، أودو يوفر الأفضلية التنافسية التي تبحث عنها شركتك.'
                     : 'Odoo ERP is not just another management system. It is a comprehensive solution specifically designed to meet the needs of modern Saudi businesses. With its flexibility, cost-efficiency, and complete local compliance support, Odoo provides the competitive edge your business is looking for.'
                   }
                 </p>
 
-                <p className="text-lg leading-relaxed text-gray-700 mt-4">
+                <p className="text-lg leading-relaxed text-gray-700 mb-4">
                   {language === 'ar'
-                    ? 'لا تؤجل التحول الرقمي. ابدأ رحلتك مع أودو ERP اليوم واشعر بالفرق في إنتاجيتك وأرباحك.'
-                    : 'Don\'t delay digital transformation. Start your Odoo ERP journey today and feel the difference in your productivity and profitability.'
+                    ? 'سواء كنت شركة تصنيع، تجارة عامة، أو خدمات، فإن أودو لديه الحل المناسب لك. مع دعم كامل لمتطلبات ZATCA والعملات المحلية والنماذج المالية السعودية، يمكنك البدء بثقة.'
+                    : 'Whether you are a manufacturing company, trading business, or service provider, Odoo has the right solution for you. With full support for ZATCA requirements, local currencies, and Saudi financial forms, you can start with confidence.'
+                  }
+                </p>
+
+                <p className="text-lg leading-relaxed text-gray-700">
+                  {language === 'ar'
+                    ? 'لا تؤجل التحول الرقمي. ابدأ رحلتك مع أودو ERP اليوم واشعر بالفرق في إنتاجيتك وأرباحك وكفاءة عملياتك.'
+                    : 'Don\'t delay digital transformation. Start your Odoo ERP journey today and feel the difference in your productivity, profitability, and operational efficiency.'
                   }
                 </p>
               </div>
