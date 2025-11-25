@@ -278,15 +278,15 @@ export default function OdooERPSystemBlogPost() {
                     ? (
                       <>
                         في السعودية، تواجه الشركات متطلبات فريدة من حيث الامتثال المحلي (
-                        <Link href="/ar/blog/zatca-e-invoicing-fatoorah-guide-2025-for-saudi-arabia" className="text-primary hover:underline font-semibold">
+                        <Link href="/ar/blog/zatca-e-invoicing-fatoorah-guide-2025" className="text-primary hover:underline font-semibold">
                           ZATCA
                         </Link>
-                        ، ضريبة القيمة المضافة) وتوطين النظام. نظام أودو يأتي مع دعم كامل لهذه المتطلبات، مما يجعله الاختيار الأمثل للشركات السعودية التي تسعى إلى تحديث عملياتها وتحقيق أفضلية تنافسية. مع أودو، يمكنك الاستفادة من نظام ERP حديث ومرن بجزء من تكلفة الأنظمة التقليدية مثل SAP و Oracle. تقدم <Link href="/ar/odoo-implementation" className="text-primary hover:underline font-semibold">أنظمة الإدارة الدقيقة</Link> خدمات متخصصة في تطبيق أودو.
+                        ، ضريبة القيمة المضافة) وتوطين النظام. نظام أودو يأتي مع دعم كامل لهذه المتطلبات، مما يجعله الاختيار الأمثل للشركات السعودية التي تسعى إلى تحديث عملياتها وتحقيق أفضلية تنافسية. مع أودو، يمكنك الاستفادة من نظام ERP حديث ومرن بجزء من تكلفة الأنظمة التقليدية مثل SAP و Oracle. تقدم <Link href="/ar/services/odoo-implementation" className="text-primary hover:underline font-semibold">أنظمة الإدارة الدقيقة</Link> خدمات متخصصة في تطبيق أودو.
                       </>
                     )
                     : (
                       <>
-                        In Saudi Arabia, businesses face unique compliance requirements (<a href="https://www.odoo.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">ZATCA</a>, VAT) and localization needs. Odoo comes with full support for these requirements, making it the ideal choice for Saudi companies seeking to modernize operations and gain a competitive edge. With Odoo, you can leverage a modern and flexible ERP system at a fraction of the cost of traditional systems like SAP and Oracle. <Link href="/odoo-implementation" className="text-primary hover:underline font-semibold">Accurate Management Systems</Link> offers specialized Odoo implementation services.
+                        In Saudi Arabia, businesses face unique compliance requirements (<Link href="/blog/zatca-e-invoicing-fatoorah-guide-2025" className="text-primary hover:underline font-semibold">ZATCA</Link>, VAT) and localization needs. Odoo comes with full support for these requirements, making it the ideal choice for Saudi companies seeking to modernize operations and gain a competitive edge. With Odoo, you can leverage a modern and flexible ERP system at a fraction of the cost of traditional systems like SAP and Oracle. Our <Link href="/services/odoo-implementation" className="text-primary hover:underline font-semibold">implementation services</Link> provide specialized support for Odoo deployment.
                       </>
                     )
                   }
@@ -357,12 +357,12 @@ export default function OdooERPSystemBlogPost() {
                             {language === 'ar'
                               ? (
                                 <>
-                                  يمكن <Link href="/ar/odoo-implementation" className="text-primary hover:underline font-semibold">تنفيذ النظام</Link> في غضون أسابيع بدلاً من أشهر، مما يسمح بدء العمل بسرعة. حيث أن تطبيق أودو أسهل وأسرع من الأنظمة التقليدية التي قد تستغرق 6 إلى 12 شهراً.
+                                  يمكن <Link href="/ar/services/odoo-implementation" className="text-primary hover:underline font-semibold">تنفيذ النظام</Link> في غضون أسابيع بدلاً من أشهر، مما يسمح بدء العمل بسرعة. حيث أن تطبيق أودو أسهل وأسرع من الأنظمة التقليدية التي قد تستغرق 6 إلى 12 شهراً.
                                 </>
                               )
                               : (
                                 <>
-                                  <Link href="/odoo-implementation" className="text-primary hover:underline font-semibold">Deploy the system</Link> within weeks instead of months, allowing for rapid business transformation. Odoo implementation is faster than traditional systems which may take 6-12 months.
+                                  <Link href="/services/odoo-implementation" className="text-primary hover:underline font-semibold">Deploy the system</Link> within weeks instead of months, allowing for rapid business transformation. Odoo implementation is faster than traditional systems which may take 6-12 months.
                                 </>
                               )
                             }
@@ -384,12 +384,12 @@ export default function OdooERPSystemBlogPost() {
                             {language === 'ar'
                               ? (
                                 <>
-                                  دعم كامل لمتطلبات <Link href="/ar/blog/zatca-e-invoicing-fatoorah-guide-2025-for-saudi-arabia" className="text-primary hover:underline font-semibold">ZATCA</Link>، ضريبة القيمة المضافة، والمتطلبات المحلية الأخرى في السعودية. يضمن أودو الالتزام التام بجميع اللوائح والقوانين السعودية. <Link href="/ar/odoo-customization" className="text-primary hover:underline font-semibold">خدمات التخصيص</Link> تساعد على التوافق التام مع متطلباتك المحلية.
+                                  دعم كامل لمتطلبات <Link href="/ar/blog/zatca-e-invoicing-fatoorah-guide-2025" className="text-primary hover:underline font-semibold">ZATCA</Link>، ضريبة القيمة المضافة، والمتطلبات المحلية الأخرى في السعودية. يضمن أودو الالتزام التام بجميع اللوائح والقوانين السعودية. <Link href="/ar/services/odoo-customization" className="text-primary hover:underline font-semibold">خدمات التخصيص</Link> تساعد على التوافق التام مع متطلباتك المحلية.
                                 </>
                               )
                               : (
                                 <>
-                                  Full support for <a href="https://www.odoo.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">ZATCA</a>, VAT, and other local compliance requirements in Saudi Arabia. Odoo ensures complete compliance with all Saudi regulations and laws. <Link href="/odoo-customization" className="text-primary hover:underline font-semibold">Customization services</Link> help ensure full compliance with your local requirements.
+                                  Full support for <Link href="/blog/zatca-e-invoicing-fatoorah-guide-2025" className="text-primary hover:underline font-semibold">ZATCA</Link>, VAT, and other local compliance requirements in Saudi Arabia. Odoo ensures complete compliance with all Saudi regulations and laws. <Link href="/services/odoo-customization" className="text-primary hover:underline font-semibold">Customization services</Link> help ensure full compliance with your local requirements.
                                 </>
                               )
                             }
@@ -566,12 +566,12 @@ export default function OdooERPSystemBlogPost() {
                   {language === 'ar'
                     ? (
                       <>
-                        اتصل بنا اليوم للحصول على <Link href="/ar/odoo-consultation" className="text-primary hover:underline font-semibold">استشارة مجانية</Link> وتعرف على كيف يمكن لأودو ERP أن يساعد عملك في تحقيق أهدافه وتحسين كفاءته. فريقنا في <Link href="/ar/about" className="text-primary hover:underline font-semibold">أنظمة الإدارة الدقيقة</Link> جاهز لمساعدتك.
+                        اتصل بنا اليوم للحصول على <Link href="/ar/services/odoo-consultation" className="text-primary hover:underline font-semibold">استشارة مجانية</Link> وتعرف على كيف يمكن لأودو ERP أن يساعد عملك في تحقيق أهدافه وتحسين كفاءته. فريقنا في <Link href="/ar/about" className="text-primary hover:underline font-semibold">أنظمة الإدارة الدقيقة</Link> جاهز لمساعدتك.
                       </>
                     )
                     : (
                       <>
-                        Contact us today for a <Link href="/odoo-consultation" className="text-primary hover:underline font-semibold">free consultation</Link> and discover how Odoo ERP can help your business achieve its goals and improve efficiency. Our team at <Link href="/about" className="text-primary hover:underline font-semibold">Accurate Management Systems</Link> is ready to help.
+                        Contact us today for a <Link href="/services/odoo-consultation" className="text-primary hover:underline font-semibold">free consultation</Link> and discover how Odoo ERP can help your business achieve its goals and improve efficiency. Our team at <Link href="/about" className="text-primary hover:underline font-semibold">Accurate Management Systems</Link> is ready to help.
                       </>
                     )
                   }
@@ -599,12 +599,12 @@ export default function OdooERPSystemBlogPost() {
                   {language === 'ar'
                     ? (
                       <>
-                        نظام أودو ERP ليس مجرد برنامج إدارة آخر. إنه حل متكامل مصمم خصيصاً لتلبية احتياجات الشركات السعودية المعاصرة. بفضل المرونة والكفاءة من حيث التكلفة والامتثال المحلي الكامل، أودو يوفر الأفضلية التنافسية التي تبحث عنها شركتك. تعرف على المزيد عن <Link href="/ar/odoo-customization" className="text-primary hover:underline font-semibold">خدمات التطبيق</Link> و<Link href="/ar/odoo-gap-analysis" className="text-primary hover:underline font-semibold">تحليل الفجوات</Link> المتاحة من أنظمة الإدارة الدقيقة.
+                        نظام أودو ERP ليس مجرد برنامج إدارة آخر. إنه حل متكامل مصمم خصيصاً لتلبية احتياجات الشركات السعودية المعاصرة. بفضل المرونة والكفاءة من حيث التكلفة والامتثال المحلي الكامل، أودو يوفر الأفضلية التنافسية التي تبحث عنها شركتك. تعرف على المزيد عن <Link href="/ar/services/odoo-implementation" className="text-primary hover:underline font-semibold">خدمات التطبيق</Link> و<Link href="/ar/services/odoo-gap-analysis" className="text-primary hover:underline font-semibold">تحليل الفجوات</Link> المتاحة من أنظمة الإدارة الدقيقة.
                       </>
                     )
                     : (
                       <>
-                        Odoo ERP is not just another management system. It is a comprehensive solution specifically designed to meet the needs of modern Saudi businesses. With its flexibility, cost-efficiency, and complete local compliance support, Odoo provides the competitive edge your business is looking for. Learn more about <Link href="/odoo-implementation" className="text-primary hover:underline font-semibold">our implementation services</Link> and <Link href="/odoo-gap-analysis" className="text-primary hover:underline font-semibold">gap analysis</Link> offered by Accurate Management Systems.
+                        Odoo ERP is not just another management system. It is a comprehensive solution specifically designed to meet the needs of modern Saudi businesses. With its flexibility, cost-efficiency, and complete local compliance support, Odoo provides the competitive edge your business is looking for. Learn more about <Link href="/services/odoo-implementation" className="text-primary hover:underline font-semibold">our implementation services</Link> and <Link href="/services/odoo-gap-analysis" className="text-primary hover:underline font-semibold">gap analysis</Link> offered by Accurate Management Systems.
                       </>
                     )
                   }
