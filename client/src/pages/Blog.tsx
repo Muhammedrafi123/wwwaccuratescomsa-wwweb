@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import BlobShape from "@/assets/svg/BlobShape";
-import { CalendarIcon, Clock, ArrowRight } from "lucide-react";
+import { CalendarIcon, Clock, ArrowRight, Layers } from "lucide-react";
 import { Link } from "wouter";
 import { SEO } from "@/components/shared/SEO";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -64,6 +64,19 @@ import odooCustomizationThumbnailPath from "@assets/Odoo Customization Services 
 import aiSiteSafetyThumbnailPath from "@assets/How AI Is Transforming Site-Safety A New Era of Proactive Protection Thumbnails_1763927648289.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "what-is-the-odoo-erp-system--how-saudi-businesses-gain-a-competitive-edge",
+    title: "What is the Odoo ERP System? How Saudi Businesses Gain a Competitive Edge",
+    titleAr: "ما هو نظام أودو ERP؟ كيف تحصل الشركات السعودية على أفضلية تنافسية",
+    excerpt: "Explore how Odoo ERP helps Saudi companies gain efficiency, reduce costs, and comply with ZATCA. Learn modules, use cases, and localization.",
+    excerptAr: "استكشف كيف يساعد نظام أودو ERP الشركات السعودية على تحقيق الكفاءة وتقليل التكاليف والامتثال لـ ZATCA. تعرف على الوحدات وحالات الاستخدام والتوطين.",
+    date: "2025-11-25",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "ERP System",
+    categoryAr: "نظام ERP",
+    thumbnail: <div className="w-full h-full bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center"><Layers className="h-12 w-12 text-primary" /></div>
+  },
   {
     id: "how-ai-is-transforming-site-safety",
     title: "How AI Is Transforming Site-Safety: A New Era of Proactive Protection",
