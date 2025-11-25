@@ -1,4 +1,4 @@
-import { users, pages, redirects, contactSubmissions, blogs, type User, type InsertUser, type Page, type InsertPage, type Redirect, type InsertRedirect, type ContactSubmission, type InsertContactSubmission, type Blog, type InsertBlog } from "@shared/schema";
+import { users, pages, redirects, contactSubmissions, type User, type InsertUser, type Page, type InsertPage, type Redirect, type InsertRedirect, type ContactSubmission, type InsertContactSubmission } from "@shared/schema";
 import { db } from "./db";
 import { eq, desc } from "drizzle-orm";
 
@@ -27,14 +27,6 @@ export interface IStorage {
   // Contact submission operations
   createContactSubmission(submission: InsertContactSubmission): Promise<ContactSubmission>;
   getAllContactSubmissions(): Promise<ContactSubmission[]>;
-
-  // Blog operations
-  getAllBlogs(): Promise<Blog[]>;
-  getBlogBySlug(slug: string): Promise<Blog | undefined>;
-  getBlogsByStatus(status: string): Promise<Blog[]>;
-  createBlog(blog: InsertBlog): Promise<Blog>;
-  updateBlog(id: number, blog: Partial<InsertBlog>): Promise<Blog>;
-  deleteBlog(id: number): Promise<void>;
 }
 
 export class DatabaseStorage implements IStorage {
@@ -157,48 +149,6 @@ export class DatabaseStorage implements IStorage {
 
   async getAllContactSubmissions(): Promise<ContactSubmission[]> {
     return await db.select().from(contactSubmissions).orderBy(desc(contactSubmissions.createdAt));
-  }
-
-  // Blog operations
-  async getAllBlogs(): Promise<Blog[]> {
-    return await db.select().from(blogs).orderBy(desc(blogs.createdAt));
-  }
-
-  async getBlogBySlug(slug: string): Promise<Blog | undefined> {
-    const normalizedSlug = slug === '/' ? '/' : ('/' + slug.replace(/^\/+|\/+$/g, '')).replace(/\/+/g, '/');
-    const [blog] = await db.select().from(blogs).where(eq(blogs.slug, normalizedSlug));
-    return blog || undefined;
-  }
-
-  async getBlogsByStatus(status: string): Promise<Blog[]> {
-    return await db.select().from(blogs).where(eq(blogs.status, status)).orderBy(desc(blogs.createdAt));
-  }
-
-  async createBlog(insertBlog: InsertBlog): Promise<Blog> {
-    const [blog] = await db
-      .insert(blogs)
-      .values({
-        ...insertBlog,
-        updatedAt: new Date(),
-      })
-      .returning();
-    return blog;
-  }
-
-  async updateBlog(id: number, updateData: Partial<InsertBlog>): Promise<Blog> {
-    const [blog] = await db
-      .update(blogs)
-      .set({
-        ...updateData,
-        updatedAt: new Date(),
-      })
-      .where(eq(blogs.id, id))
-      .returning();
-    return blog;
-  }
-
-  async deleteBlog(id: number): Promise<void> {
-    await db.delete(blogs).where(eq(blogs.id, id));
   }
 }
 

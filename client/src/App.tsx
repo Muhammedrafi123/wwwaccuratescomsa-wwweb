@@ -126,7 +126,6 @@ const Locations = lazy(() => import("@/pages/Locations"));
 
 // Admin pages - lazy loaded
 const Admin = lazy(() => import("@/pages/Admin"));
-const DraftBlogsManager = lazy(() => import("@/pages/DraftBlogsManager"));
 // DatabaseManager and SchemaValidation removed for security - they were publicly accessible
 
 // Landing pages - lazy loaded
@@ -258,7 +257,6 @@ function Router() {
           <Route path="/contact" component={Contact} />
           <Route path="/muneer-burhan-riyadh" component={MuneerBurhanProfile} />
           <Route path="/admin" component={Admin} />
-          <Route path="/admin/draft-blogs" component={DraftBlogsManager} />
           <Route path="/blog" component={Blog} />
           <Route path="/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
           <Route path="/blog/inventory-valuation-odoo-14" component={InventoryValuationBlogPost} />
@@ -383,7 +381,6 @@ function Router() {
           <Route path="/ar/odoo-implementation-in-dharan" component={OdooImplementationDharan} />
           <Route path="/ar/odoo-implementation-in-dammam" component={OdooImplementationDammam} />
           <Route path="/ar/contact" component={Contact} />
-          <Route path="/ar/admin/draft-blogs" component={DraftBlogsManager} />
           <Route path="/ar/blog" component={Blog} />
           <Route path="/ar/blog/odoo-implementation-steps-guide" component={ImplementationStepsBlogPost} />
           <Route path="/ar/blog/inventory-valuation-odoo-14" component={InventoryValuationBlogPost} />
