@@ -531,6 +531,66 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Get all draft blogs (admin)
+  app.get("/api/blogs/drafts", async (req, res) => {
+    try {
+      const blogs = await storage.getBlogsByStatus("draft");
+      res.json(blogs);
+    } catch (error) {
+      console.error("Error fetching draft blogs:", error);
+      res.status(500).json({ error: "Failed to fetch draft blogs" });
+    }
+  });
+
+  // Get all blogs
+  app.get("/api/blogs", async (req, res) => {
+    try {
+      const blogs = await storage.getAllBlogs();
+      res.json(blogs);
+    } catch (error) {
+      console.error("Error fetching blogs:", error);
+      res.status(500).json({ error: "Failed to fetch blogs" });
+    }
+  });
+
+  // Get single blog by slug
+  app.get("/api/blogs/:slug(*)", async (req, res) => {
+    try {
+      const slug = "/" + req.params.slug;
+      const blog = await storage.getBlogBySlug(slug);
+      if (!blog) {
+        return res.status(404).json({ error: "Blog not found" });
+      }
+      res.json(blog);
+    } catch (error) {
+      console.error("Error fetching blog:", error);
+      res.status(500).json({ error: "Failed to fetch blog" });
+    }
+  });
+
+  // Update blog
+  app.patch("/api/blogs/:id", async (req, res) => {
+    try {
+      const id = parseInt(req.params.id);
+      const { title, description, content, author, status, seoTitle, seoDescription, seoKeywords } = req.body;
+      
+      const updatedBlog = await storage.updateBlog(id, {
+        title,
+        description,
+        content,
+        author,
+        status,
+        seoTitle,
+        seoDescription,
+        seoKeywords
+      });
+      res.json(updatedBlog);
+    } catch (error) {
+      console.error("Error updating blog:", error);
+      res.status(500).json({ error: "Failed to update blog" });
+    }
+  });
+
   // Get hreflang links for a specific page
   app.get("/api/hreflang/:path(*)", async (req, res) => {
     try {
