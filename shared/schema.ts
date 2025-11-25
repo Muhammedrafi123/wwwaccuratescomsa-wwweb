@@ -56,6 +56,22 @@ export const contactSubmissions = pgTable("contact_submissions", {
   createdAt: timestamp("created_at").defaultNow(),
 });
 
+// Blog posts management table
+export const blogs = pgTable("blogs", {
+  id: serial("id").primaryKey(),
+  title: text("title").notNull(),
+  slug: text("slug").notNull().unique(),
+  description: text("description"),
+  content: text("content"),
+  author: text("author"),
+  status: varchar("status", { length: 20 }).default("draft"), // draft, published
+  seoTitle: text("seo_title"),
+  seoDescription: text("seo_description"),
+  seoKeywords: text("seo_keywords"),
+  createdAt: timestamp("created_at").defaultNow(),
+  updatedAt: timestamp("updated_at").defaultNow(),
+});
+
 export const insertUserSchema = createInsertSchema(users).pick({
   username: true,
   password: true,
@@ -97,6 +113,18 @@ export const insertContactSubmissionSchema = createInsertSchema(contactSubmissio
   gclid: true,
 });
 
+export const insertBlogSchema = createInsertSchema(blogs).pick({
+  title: true,
+  slug: true,
+  description: true,
+  content: true,
+  author: true,
+  status: true,
+  seoTitle: true,
+  seoDescription: true,
+  seoKeywords: true,
+});
+
 export type InsertUser = z.infer<typeof insertUserSchema>;
 export type User = typeof users.$inferSelect;
 export type InsertPage = z.infer<typeof insertPageSchema>;
@@ -105,3 +133,5 @@ export type InsertRedirect = z.infer<typeof insertRedirectSchema>;
 export type Redirect = typeof redirects.$inferSelect;
 export type InsertContactSubmission = z.infer<typeof insertContactSubmissionSchema>;
 export type ContactSubmission = typeof contactSubmissions.$inferSelect;
+export type InsertBlog = z.infer<typeof insertBlogSchema>;
+export type Blog = typeof blogs.$inferSelect;
