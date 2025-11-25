@@ -62,6 +62,7 @@ import customWebAppsThumbnailPath from "@assets/7 Custom Web Applications Transf
 import odooImplementationDrivingTransformationThumbnailPath from "@assets/Odoo Implementation Services in Saudi Arabia – Driving Digital Transformation Thumbnail_1763243173494.png";
 import odooCustomizationThumbnailPath from "@assets/Odoo Customization Services in Saudi Arabia – Tailoring ERP to Your Business Needs Thumbnail_1763374353020.png";
 import aiSiteSafetyThumbnailPath from "@assets/How AI Is Transforming Site-Safety A New Era of Proactive Protection Thumbnails_1763927648289.png";
+import odoERPSystemThumbnailPath from "@assets/What is the Odoo ERP System How Saudi Businesses Gain a Competitive Edge Thumbnail_1764100331646.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
@@ -75,7 +76,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "10 دقائق قراءة",
     category: "ERP System",
     categoryAr: "نظام ERP",
-    thumbnail: <div className="w-full h-full bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center"><Layers className="h-12 w-12 text-primary" /></div>
+    thumbnail: <img src={odoERPSystemThumbnailPath} alt="What is the Odoo ERP System? How Saudi Businesses Gain a Competitive Edge" className="w-full h-full object-cover" />
   },
   {
     id: "how-ai-is-transforming-site-safety",

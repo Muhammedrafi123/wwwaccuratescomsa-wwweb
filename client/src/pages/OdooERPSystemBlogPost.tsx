@@ -28,7 +28,9 @@ import {
   Shield,
   TrendingUp,
   Layers,
-  User
+  User,
+  ExternalLink,
+  ChevronRight
 } from "lucide-react";
 import {
   Popover,
@@ -212,8 +214,8 @@ export default function OdooERPSystemBlogPost() {
 
               {/* Author Info */}
               <div className={`flex items-center gap-4 mb-6 p-4 bg-gray-50 rounded-lg ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
-                  <User className="w-8 h-8 text-primary" />
+                <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center flex-shrink-0">
+                  <User className="w-8 h-8 text-gray-500" />
                 </div>
                 <div>
                   <h3 className="font-black text-lg">
@@ -225,12 +227,31 @@ export default function OdooERPSystemBlogPost() {
                       : 'Odoo Functional Consultant | Accurate Management Systems'
                     }
                   </p>
-                  <p className="text-gray-500 text-xs">
-                    {language === 'ar'
-                      ? 'متخصص في تطبيق أودو ERP والحلول المخصصة للشركات السعودية'
-                      : 'Expert in Odoo ERP implementation and customized solutions for Saudi businesses'
-                    }
-                  </p>
+                  <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <a href="https://www.linkedin.com/in/muhammed-roshan/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                      <Linkedin className="w-4 h-4" />
+                    </a>
+                    <a href="mailto:info@accurates.com.sa" className="text-gray-600 hover:text-primary">
+                      <Mail className="w-4 h-4" />
+                    </a>
+                    <a href="https://wa.me/966536326303" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary">
+                      <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488z"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div className={`flex mb-6 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
+                <div className="bg-gradient-to-r from-teal-600 to-teal-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
+                  <span className={`font-black ${language === 'ar' ? 'ml-1' : 'mr-1'}`}>
+                    {language === 'ar' ? "معتمد" : "Certified"}
+                  </span>
+                  <span className="font-black text-xl mx-1">Odoo</span>
+                  <span className={`font-black ${language === 'ar' ? 'mr-1' : 'ml-1'}`}>
+                    {language === 'ar' ? "شريك فضي" : "Silver Partner"}
+                  </span>
                 </div>
               </div>
             </div>
@@ -257,8 +278,20 @@ export default function OdooERPSystemBlogPost() {
 
                 <p className="text-lg leading-relaxed text-gray-700 mb-6">
                   {language === 'ar'
-                    ? 'في السعودية، تواجه الشركات متطلبات فريدة من حيث الامتثال المحلي (ZATCA، ضريبة القيمة المضافة) وتوطين النظام. نظام أودو يأتي مع دعم كامل لهذه المتطلبات، مما يجعله الاختيار الأمثل للشركات السعودية التي تسعى إلى تحديث عملياتها وتحقيق أفضلية تنافسية. مع أودو، يمكنك الاستفادة من نظام ERP حديث ومرن بجزء من تكلفة الأنظمة التقليدية مثل SAP و Oracle.'
-                    : 'In Saudi Arabia, businesses face unique compliance requirements (ZATCA, VAT) and localization needs. Odoo comes with full support for these requirements, making it the ideal choice for Saudi companies seeking to modernize operations and gain a competitive edge. With Odoo, you can leverage a modern and flexible ERP system at a fraction of the cost of traditional systems like SAP and Oracle.'
+                    ? (
+                      <>
+                        في السعودية، تواجه الشركات متطلبات فريدة من حيث الامتثال المحلي (
+                        <Link href="/ar/blog/zatca-e-invoicing-fatoorah-guide-2025-for-saudi-arabia" className="text-primary hover:underline font-semibold">
+                          ZATCA
+                        </Link>
+                        ، ضريبة القيمة المضافة) وتوطين النظام. نظام أودو يأتي مع دعم كامل لهذه المتطلبات، مما يجعله الاختيار الأمثل للشركات السعودية التي تسعى إلى تحديث عملياتها وتحقيق أفضلية تنافسية. مع أودو، يمكنك الاستفادة من نظام ERP حديث ومرن بجزء من تكلفة الأنظمة التقليدية مثل SAP و Oracle.
+                      </>
+                    )
+                    : (
+                      <>
+                        In Saudi Arabia, businesses face unique compliance requirements (<a href="https://www.odoo.com/en_US/blog" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">ZATCA</a>, VAT) and localization needs. Odoo comes with full support for these requirements, making it the ideal choice for Saudi companies seeking to modernize operations and gain a competitive edge. With Odoo, you can leverage a modern and flexible ERP system at a fraction of the cost of traditional systems like SAP and Oracle.
+                      </>
+                    )
                   }
                 </p>
 
@@ -325,8 +358,16 @@ export default function OdooERPSystemBlogPost() {
                           </h3>
                           <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
                             {language === 'ar'
-                              ? 'يمكن تنفيذ النظام في غضون أسابيع بدلاً من أشهر، مما يسمح بدء العمل بسرعة. حيث أن تطبيق أودو أسهل وأسرع من الأنظمة التقليدية التي قد تستغرق 6 إلى 12 شهراً.'
-                              : 'Deploy the system within weeks instead of months, allowing for rapid business transformation. Odoo implementation is faster than traditional systems which may take 6-12 months.'
+                              ? (
+                                <>
+                                  يمكن <Link href="/ar/blog/streamlined-odoo-erp-implementation" className="text-primary hover:underline font-semibold">تنفيذ النظام</Link> في غضون أسابيع بدلاً من أشهر، مما يسمح بدء العمل بسرعة. حيث أن تطبيق أودو أسهل وأسرع من الأنظمة التقليدية التي قد تستغرق 6 إلى 12 شهراً.
+                                </>
+                              )
+                              : (
+                                <>
+                                  <a href="https://www.odoo.com/en_US/guide" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">Deploy the system</a> within weeks instead of months, allowing for rapid business transformation. Odoo implementation is faster than traditional systems which may take 6-12 months.
+                                </>
+                              )
                             }
                           </p>
                         </div>
@@ -344,8 +385,16 @@ export default function OdooERPSystemBlogPost() {
                           </h3>
                           <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
                             {language === 'ar'
-                              ? 'دعم كامل لمتطلبات ZATCA، ضريبة القيمة المضافة، والمتطلبات المحلية الأخرى في السعودية. يضمن أودو الالتزام التام بجميع اللوائح والقوانين السعودية.'
-                              : 'Full support for ZATCA, VAT, and other local compliance requirements in Saudi Arabia. Odoo ensures complete compliance with all Saudi regulations and laws.'
+                              ? (
+                                <>
+                                  دعم كامل لمتطلبات <Link href="/ar/blog/zatca-e-invoicing-fatoorah-guide-2025-for-saudi-arabia" className="text-primary hover:underline font-semibold">ZATCA</Link>، ضريبة القيمة المضافة، والمتطلبات المحلية الأخرى في السعودية. يضمن أودو الالتزام التام بجميع اللوائح والقوانين السعودية.
+                                </>
+                              )
+                              : (
+                                <>
+                                  Full support for <a href="https://www.odoo.com/en_US/blog" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">ZATCA</a>, VAT, and other local compliance requirements in Saudi Arabia. Odoo ensures complete compliance with all Saudi regulations and laws.
+                                </>
+                              )
                             }
                           </p>
                         </div>
@@ -518,8 +567,16 @@ export default function OdooERPSystemBlogPost() {
                 </h2>
                 <p className={`text-lg text-gray-700 mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
-                    ? 'اتصل بنا اليوم للحصول على استشارة مجانية وتعرف على كيف يمكن لأودو ERP أن يساعد عملك في تحقيق أهدافه وتحسين كفاءته.'
-                    : 'Contact us today for a free consultation and discover how Odoo ERP can help your business achieve its goals and improve efficiency.'
+                    ? (
+                      <>
+                        اتصل بنا اليوم للحصول على <Link href="/ar/consultation" className="text-primary hover:underline font-semibold">استشارة مجانية</Link> وتعرف على كيف يمكن لأودو ERP أن يساعد عملك في تحقيق أهدافه وتحسين كفاءته.
+                      </>
+                    )
+                    : (
+                      <>
+                        Contact us today for a <a href="https://www.odoo.com/en_US/company/demo" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">free consultation</a> and discover how Odoo ERP can help your business achieve its goals and improve efficiency.
+                      </>
+                    )
                   }
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -543,8 +600,16 @@ export default function OdooERPSystemBlogPost() {
                 
                 <p className="text-lg leading-relaxed text-gray-700 mb-4">
                   {language === 'ar'
-                    ? 'نظام أودو ERP ليس مجرد برنامج إدارة آخر. إنه حل متكامل مصمم خصيصاً لتلبية احتياجات الشركات السعودية المعاصرة. بفضل المرونة والكفاءة من حيث التكلفة والامتثال المحلي الكامل، أودو يوفر الأفضلية التنافسية التي تبحث عنها شركتك.'
-                    : 'Odoo ERP is not just another management system. It is a comprehensive solution specifically designed to meet the needs of modern Saudi businesses. With its flexibility, cost-efficiency, and complete local compliance support, Odoo provides the competitive edge your business is looking for.'
+                    ? (
+                      <>
+                        نظام أودو ERP ليس مجرد برنامج إدارة آخر. إنه حل متكامل مصمم خصيصاً لتلبية احتياجات الشركات السعودية المعاصرة. بفضل المرونة والكفاءة من حيث التكلفة والامتثال المحلي الكامل، أودو يوفر الأفضلية التنافسية التي تبحث عنها شركتك. تعرف على المزيد عن <Link href="/ar/blog/complete-guide-successful-odoo-erp-implementation-saudi-arabia" className="text-primary hover:underline font-semibold">خدمات التطبيق</Link> والتخصيص المتاحة.
+                      </>
+                    )
+                    : (
+                      <>
+                        Odoo ERP is not just another management system. It is a comprehensive solution specifically designed to meet the needs of modern Saudi businesses. With its flexibility, cost-efficiency, and complete local compliance support, Odoo provides the competitive edge your business is looking for. Learn more about <a href="https://www.odoo.com/en_US/business-apps" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">Odoo's business apps</a>.
+                      </>
+                    )
                   }
                 </p>
 
