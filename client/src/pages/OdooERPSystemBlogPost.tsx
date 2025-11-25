@@ -289,7 +289,7 @@ export default function OdooERPSystemBlogPost() {
                     )
                     : (
                       <>
-                        In Saudi Arabia, businesses face unique compliance requirements (<a href="https://www.odoo.com/en_US/blog" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">ZATCA</a>, VAT) and localization needs. Odoo comes with full support for these requirements, making it the ideal choice for Saudi companies seeking to modernize operations and gain a competitive edge. With Odoo, you can leverage a modern and flexible ERP system at a fraction of the cost of traditional systems like SAP and Oracle.
+                        In Saudi Arabia, businesses face unique compliance requirements (<a href="https://www.odoo.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">ZATCA</a>, VAT) and localization needs. Odoo comes with full support for these requirements, making it the ideal choice for Saudi companies seeking to modernize operations and gain a competitive edge. With Odoo, you can leverage a modern and flexible ERP system at a fraction of the cost of traditional systems like SAP and Oracle.
                       </>
                     )
                   }
@@ -365,7 +365,7 @@ export default function OdooERPSystemBlogPost() {
                               )
                               : (
                                 <>
-                                  <a href="https://www.odoo.com/en_US/guide" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">Deploy the system</a> within weeks instead of months, allowing for rapid business transformation. Odoo implementation is faster than traditional systems which may take 6-12 months.
+                                  <a href="https://www.odoo.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">Deploy the system</a> within weeks instead of months, allowing for rapid business transformation. Odoo implementation is faster than traditional systems which may take 6-12 months.
                                 </>
                               )
                             }
@@ -392,7 +392,7 @@ export default function OdooERPSystemBlogPost() {
                               )
                               : (
                                 <>
-                                  Full support for <a href="https://www.odoo.com/en_US/blog" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">ZATCA</a>, VAT, and other local compliance requirements in Saudi Arabia. Odoo ensures complete compliance with all Saudi regulations and laws.
+                                  Full support for <a href="https://www.odoo.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">ZATCA</a>, VAT, and other local compliance requirements in Saudi Arabia. Odoo ensures complete compliance with all Saudi regulations and laws.
                                 </>
                               )
                             }
@@ -574,7 +574,7 @@ export default function OdooERPSystemBlogPost() {
                     )
                     : (
                       <>
-                        Contact us today for a <a href="https://www.odoo.com/en_US/company/demo" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">free consultation</a> and discover how Odoo ERP can help your business achieve its goals and improve efficiency.
+                        Contact us today for a <a href="https://www.odoo.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">free consultation</a> and discover how Odoo ERP can help your business achieve its goals and improve efficiency.
                       </>
                     )
                   }
@@ -607,7 +607,7 @@ export default function OdooERPSystemBlogPost() {
                     )
                     : (
                       <>
-                        Odoo ERP is not just another management system. It is a comprehensive solution specifically designed to meet the needs of modern Saudi businesses. With its flexibility, cost-efficiency, and complete local compliance support, Odoo provides the competitive edge your business is looking for. Learn more about <a href="https://www.odoo.com/en_US/business-apps" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">Odoo's business apps</a>.
+                        Odoo ERP is not just another management system. It is a comprehensive solution specifically designed to meet the needs of modern Saudi businesses. With its flexibility, cost-efficiency, and complete local compliance support, Odoo provides the competitive edge your business is looking for. Learn more about <a href="https://www.odoo.com/app/erp" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">Odoo's business apps</a>.
                       </>
                     )
                   }
