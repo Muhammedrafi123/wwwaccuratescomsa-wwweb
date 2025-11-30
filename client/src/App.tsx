@@ -61,6 +61,7 @@ const OdooImplementationDrivingTransformationBlogPost = lazy(() => import("@/pag
 const OdooCustomizationBlogPost = lazy(() => import("@/pages/OdooCustomizationBlogPost"));
 const AISiteSafetyBlogPost = lazy(() => import("@/pages/AISiteSafetyBlogPost"));
 const OdooERPSystemBlogPost = lazy(() => import("@/pages/OdooERPSystemBlogPost"));
+const FindingRightOdooPartnerBlogPost = lazy(() => import("@/pages/FindingRightOdooPartnerBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -296,6 +297,7 @@ function Router() {
           <Route path="/blog/odoo-customization-services-saudi-arabia" component={OdooCustomizationBlogPost} />
           <Route path="/blog/how-ai-is-transforming-site-safety" component={AISiteSafetyBlogPost} />
           <Route path="/blog/what-is-the-odoo-erp-system--how-saudi-businesses-gain-a-competitive-edge" component={OdooERPSystemBlogPost} />
+          <Route path="/blog/finding-the-right-odoo-erp-partner-in-saudi-arabia--key-factors-for-success" component={FindingRightOdooPartnerBlogPost} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />

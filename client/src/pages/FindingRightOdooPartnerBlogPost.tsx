@@ -41,7 +41,6 @@ export default function FindingRightOdooPartnerBlogPost() {
         description={language === 'ar'
           ? "تعرف على كيفية تقييم واختيار أفضل شريك Odoo ERP في المملكة العربية السعودية لنجاح التطبيق والدعم والامتثال المحلي."
           : "Learn how to evaluate and select the best Odoo ERP partner in KSA for successful implementation, support, and local compliance."}
-        url="https://accurates.com.sa/blog/finding-the-right-odoo-erp-partner-in-saudi-arabia--key-factors-for-success"
         ogImage={thumbnailPath}
         ogTitle={language === 'ar' 
           ? "أفضل شريك Odoo ERP في المملكة العربية السعودية - دليل الاختيار"
