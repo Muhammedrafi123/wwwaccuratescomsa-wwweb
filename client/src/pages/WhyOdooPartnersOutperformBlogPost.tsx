@@ -84,7 +84,8 @@ export default function WhyOdooPartnersOutperformBlogPost() {
             ]
         }
         ogImage={thumbnailPath}
-        hreflangLinks={hreflangLinks}
+        ogType="article"
+        alternateLanguages={hreflangLinks.map(link => ({ hrefLang: link.lang, href: link.url }))}
       />
 
       <main className="pb-8">
@@ -275,6 +276,16 @@ export default function WhyOdooPartnersOutperformBlogPost() {
                     : 'Odoo partners typically maintain ready-to-deploy KSA templates for industries like:'
                   }
                 </p>
+                
+                <p className="text-gray-700 mb-4">
+                  {language === 'ar'
+                    ? <Link href="/ar/services/odoo-implementation" className="text-primary hover:underline font-semibold">خدمات تطبيق Odoo</Link>
+                    : <Link href="/services/odoo-implementation" className="text-primary hover:underline font-semibold">Odoo implementation services</Link>
+                  } {language === 'ar'
+                    ? 'يمكنها تسريع دورة النشر بشكل كبير للشركات السعودية.'
+                    : 'can significantly accelerate the deployment cycle for Saudi companies.'
+                  }
+                </p>
 
                 <ul className="list-disc list-inside text-gray-700 space-y-2 ml-4">
                   <li>{language === 'ar' ? 'المقاولات' : 'Contracting'}</li>
@@ -352,6 +363,16 @@ export default function WhyOdooPartnersOutperformBlogPost() {
                 <p className="text-gray-700 mb-4">
                   {language === 'ar' ? 'يمكن لشركاء Odoo تخصيص بسهولة:' : 'Odoo partners can easily tailor:'}
                 </p>
+                
+                <p className="text-gray-700 mb-4">
+                  {language === 'ar'
+                    ? <Link href="/ar/services/odoo-customization" className="text-primary hover:underline font-semibold">خدمات تخصيص Odoo</Link>
+                    : <Link href="/services/odoo-customization" className="text-primary hover:underline font-semibold">Odoo customization services</Link>
+                  } {language === 'ar'
+                    ? 'توفر الحل الكامل لتكييف العمليات المعقدة مع متطلبات عملك الفريدة.'
+                    : 'provide the complete solution for adapting complex processes to your unique business requirements.'
+                  }
+                </p>
 
                 <ul className="list-disc list-inside text-gray-700 space-y-2 ml-4">
                   <li>{language === 'ar' ? 'هياكل الموافقة' : 'Approval hierarchies'}</li>
@@ -378,6 +399,19 @@ export default function WhyOdooPartnersOutperformBlogPost() {
                 
                 <p className="text-gray-700 mb-4">
                   {language === 'ar' ? 'يوفر أفضل شركاء Odoo في المملكة العربية السعودية:' : 'Top Odoo partners in KSA offer:'}
+                </p>
+                
+                <p className="text-gray-700 mb-4">
+                  {language === 'ar'
+                    ? 'برامج تدريب شاملة وإدارة مستمرة للعمليات. '
+                    : 'Comprehensive training programs and continuous operational management. '
+                  }
+                  <Link href={language === 'ar' ? "/ar/services/odoo-training-support" : "/services/odoo-training-support"} className="text-primary hover:underline font-semibold">
+                    {language === 'ar' ? 'خدمات التدريب والدعم' : 'Training and support services'}
+                  </Link> {language === 'ar'
+                    ? 'تضمن نجاح طويل الأجل ورضا مستخدمي Odoo.'
+                    : 'ensure long-term success and user satisfaction with Odoo.'
+                  }
                 </p>
 
                 <ul className="list-disc list-inside text-gray-700 space-y-2 ml-4">
@@ -462,10 +496,23 @@ export default function WhyOdooPartnersOutperformBlogPost() {
                   {language === 'ar' ? 'الخلاصة' : 'Conclusion'}
                 </h2>
                 
-                <p className="text-lg leading-relaxed text-gray-700">
+                <p className="text-lg leading-relaxed text-gray-700 mb-6">
                   {language === 'ar'
                     ? 'يتفوق شركاء Odoo في المملكة العربية السعودية على بائعي ERP العام نتيجة خبرتهم المحلية وقدرات التطبيق الأسرع والخيارات التخصيص الواسعة والدعم القوي بعد البدء. بالنسبة للشركات التي تسعى للتحول المتوافق مع رؤية 2030، يوفر شركاء Odoo خياراً أذكى وقابلاً للتوسع وثابتاً للمستقبل.'
                     : 'Odoo partners in Saudi Arabia outperform generic ERP vendors due to their local expertise, faster implementation capabilities, extensive customization options, and strong post-go-live support. For businesses seeking transformation aligned with Vision 2030, Odoo partners offer a smarter, scalable, and future-proof choice.'
+                  }
+                </p>
+                
+                <p className="text-lg leading-relaxed text-gray-700">
+                  {language === 'ar'
+                    ? 'ابدأ رحلتك نحو التحول الرقمي اليوم. '
+                    : 'Begin your digital transformation journey today. '
+                  }
+                  <Link href={language === 'ar' ? "/ar/services/odoo-consultation" : "/services/odoo-consultation"} className="text-primary hover:underline font-semibold">
+                    {language === 'ar' ? 'احصل على استشارة مجانية' : 'Get a free consultation'}
+                  </Link> {language === 'ar'
+                    ? 'مع شركاء Odoo المعتمدين في المملكة العربية السعودية.'
+                    : 'with certified Odoo partners in Saudi Arabia.'
                   }
                 </p>
               </div>
