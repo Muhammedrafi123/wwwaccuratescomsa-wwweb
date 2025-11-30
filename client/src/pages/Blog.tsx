@@ -63,7 +63,7 @@ import odooImplementationDrivingTransformationThumbnailPath from "@assets/Odoo I
 import odooCustomizationThumbnailPath from "@assets/Odoo Customization Services in Saudi Arabia – Tailoring ERP to Your Business Needs Thumbnail_1763374353020.png";
 import aiSiteSafetyThumbnailPath from "@assets/How AI Is Transforming Site-Safety A New Era of Proactive Protection Thumbnails_1763927648289.png";
 import odoERPSystemThumbnailPath from "@assets/What is the Odoo ERP System How Saudi Businesses Gain a Competitive Edge Thumbnail_1764100331646.png";
-import findingRightPartnerThumbnailPath from "@assets/Finding the Right Odoo ERP Partner in Saudi Arabia Key Factors for Success Thumbnail_1764529077707.png";
+import findingRightPartnerThumbnailPath from "@assets/Finding the Right Odoo ERP Partner in Saudi Arabia Key Factors for Success Thumbnail_1764530272323.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {

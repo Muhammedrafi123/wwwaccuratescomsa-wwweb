@@ -52,20 +52,22 @@ export default function FindingRightOdooPartnerBlogPost() {
       />
 
       <main className="min-h-screen bg-white">
-        {/* Hero Banner */}
+        {/* Hero Banner - Blog Banner Dimensions: 1200x400px | Thumbnail: 400x300px */}
         <section className="relative py-8 bg-gradient-to-b from-gray-50 to-white">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <div className="mb-6">
-                <img 
-                  src={bannerPath}
-                  alt={language === 'ar' 
-                    ? "اختيار شريك Odoo ERP المناسب في السعودية" 
-                    : "Finding the Right Odoo ERP Partner in Saudi Arabia"}
-                  className="w-full h-auto rounded-lg shadow-lg"
-                />
+          <div className="w-full px-4">
+            <div className="mb-6">
+              <img 
+                src={bannerPath}
+                alt={language === 'ar' 
+                  ? "اختيار شريك Odoo ERP المناسب في السعودية" 
+                  : "Finding the Right Odoo ERP Partner in Saudi Arabia"}
+                className="w-full h-auto rounded-lg shadow-lg"
+              />
               </div>
 
+            </div>
+
+            <div className="max-w-4xl mx-auto">
               <div className={`flex mb-6 ${language === 'ar' ? 'justify-end' : 'justify-start'}`}>
                 <div className="bg-gradient-to-r from-teal-600 to-teal-800 text-white px-4 py-2 rounded-lg inline-flex items-center">
                   <span className="font-black text-xl mx-1">Odoo</span>
