@@ -63,8 +63,22 @@ import odooImplementationDrivingTransformationThumbnailPath from "@assets/Odoo I
 import odooCustomizationThumbnailPath from "@assets/Odoo Customization Services in Saudi Arabia – Tailoring ERP to Your Business Needs Thumbnail_1763374353020.png";
 import aiSiteSafetyThumbnailPath from "@assets/How AI Is Transforming Site-Safety A New Era of Proactive Protection Thumbnails_1763927648289.png";
 import odoERPSystemThumbnailPath from "@assets/What is the Odoo ERP System How Saudi Businesses Gain a Competitive Edge Thumbnail_1764100331646.png";
+import findingRightPartnerThumbnailPath from "@assets/Finding the Right Odoo ERP Partner in Saudi Arabia Key Factors for Success Thumbnail_1764529077707.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "finding-the-right-odoo-erp-partner-in-saudi-arabia--key-factors-for-success",
+    title: "Finding the Right Odoo ERP Partner in Saudi Arabia: Key Factors for Success",
+    titleAr: "اختيار شريك Odoo ERP المناسب في المملكة العربية السعودية: العوامل الرئيسية للنجاح",
+    excerpt: "Learn how to evaluate and select the best Odoo ERP partner in KSA for successful implementation, support, and local compliance.",
+    excerptAr: "تعرف على كيفية تقييم واختيار أفضل شريك Odoo ERP في المملكة العربية السعودية لنجاح التطبيق والدعم والامتثال المحلي.",
+    date: "2025-11-30",
+    readTime: "11 min read",
+    readTimeAr: "11 دقيقة قراءة",
+    category: "Partner Selection",
+    categoryAr: "اختيار الشريك",
+    thumbnail: <img src={findingRightPartnerThumbnailPath} alt="Finding the Right Odoo ERP Partner in Saudi Arabia: Key Factors for Success" className="w-full h-full object-cover" />
+  },
   {
     id: "what-is-the-odoo-erp-system--how-saudi-businesses-gain-a-competitive-edge",
     title: "What is the Odoo ERP System? How Saudi Businesses Gain a Competitive Edge",
