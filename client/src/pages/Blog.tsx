@@ -64,8 +64,22 @@ import odooCustomizationThumbnailPath from "@assets/Odoo Customization Services 
 import aiSiteSafetyThumbnailPath from "@assets/How AI Is Transforming Site-Safety A New Era of Proactive Protection Thumbnails_1763927648289.png";
 import odoERPSystemThumbnailPath from "@assets/What is the Odoo ERP System How Saudi Businesses Gain a Competitive Edge Thumbnail_1764100331646.png";
 import findingRightPartnerThumbnailPath from "@assets/Finding the Right Odoo ERP Partner in Saudi Arabia Key Factors for Success Thumbnail_1764530272323.png";
+import odoooMythsThumbnailPath from "@assets/Top 5 Myths About Odoo ERP Services in Saudi Arabia (Debunked) Thumbnail_1764530694927.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "top-5-myths-about-odoo-erp-services-in-saudi-arabia-debunked",
+    title: "Top 5 Myths About Odoo ERP Services in Saudi Arabia (Debunked)",
+    titleAr: "أفضل 5 أساطير حول خدمات Odoo ERP في المملكة العربية السعودية - مفندة",
+    excerpt: "Debunk common myths about Odoo ERP in Saudi Arabia. Learn the truth about scalability, compliance, cost-effectiveness, and implementation speed.",
+    excerptAr: "فند الأساطير الشائعة حول Odoo ERP في المملكة العربية السعودية. تعرف على الحقيقة حول قابلية التوسع والامتثال والفعالية من حيث التكلفة.",
+    date: "2025-11-30",
+    readTime: "9 min read",
+    readTimeAr: "9 دقائق قراءة",
+    category: "ERP Knowledge",
+    categoryAr: "معلومات ERP",
+    thumbnail: <img src={odoooMythsThumbnailPath} alt="Top 5 Myths About Odoo ERP Services in Saudi Arabia (Debunked)" className="w-full h-full object-cover" />
+  },
   {
     id: "finding-the-right-odoo-erp-partner-in-saudi-arabia--key-factors-for-success",
     title: "Finding the Right Odoo ERP Partner in Saudi Arabia: Key Factors for Success",
