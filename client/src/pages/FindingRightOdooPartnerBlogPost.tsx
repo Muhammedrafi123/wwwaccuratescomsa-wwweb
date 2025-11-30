@@ -137,130 +137,80 @@ export default function FindingRightOdooPartnerBlogPost() {
               </div>
 
               {/* Key Factors */}
-              <div className="mb-12">
+              <div className={`prose prose-lg max-w-none mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
                 <h2 className="text-2xl font-bold text-gray-900 mb-6">
                   {language === 'ar' ? 'العوامل الرئيسية لاختيار شريك Odoo' : 'Key Factors to Evaluate an Odoo Partner'}
                 </h2>
                 
-                <div className="grid md:grid-cols-2 gap-6">
-                  <Card>
-                    <CardContent className="p-6">
-                      <div className="flex items-start gap-4">
-                        <Briefcase className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                        <div>
-                          <h3 className={`font-bold text-gray-900 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar' ? 'فهم المتطلبات المحلية السعودية' : 'Understanding Local Saudi Business Requirements'}
-                          </h3>
-                          <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar'
-                              ? 'يجب أن يفهم الشريك الهياكل التشغيلية الفريدة للشركات السعودية - العقود والمستودعات المتعددة والمحاسبة المحلية والمتطلبات التنظيمية.'
-                              : 'A capable partner must understand unique Saudi business structures, contracting workflows, multi-branch operations, and local accounting requirements.'
-                            }
-                          </p>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
+                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
+                  <Briefcase className="h-5 w-5 text-primary flex-shrink-0" />
+                  {language === 'ar' ? 'فهم المتطلبات المحلية السعودية' : 'Understanding Local Saudi Business Requirements'}
+                </h3>
+                <p className="text-gray-700 mb-6">
+                  {language === 'ar'
+                    ? 'يجب أن يفهم الشريك الهياكل التشغيلية الفريدة للشركات السعودية - العقود والمستودعات المتعددة والمحاسبة المحلية والمتطلبات التنظيمية. الشركات السعودية تعتمد بشكل كبير على BOQ والفواتير التدريجية والاحتفاظ بالمواد وتتبع المسلسلات والتكاليف حسب المشروع. يجب أن يفهم الشريك أيضاً المتطلبات الخاصة للبيع بالجملة والتتبع والمشتريات المستندة إلى العطاءات وقوائم الأسعار بالريال السعودي.'
+                    : 'A capable partner must understand unique Saudi business structures. This includes contracting workflows with BOQs and progressive billing, multi-branch warehousing operations, local accounting practices, and government compliance requirements. They must grasp the nuances of trading, retail POS systems, and local payment integrations that are critical for Saudi operations.'
+                  }
+                </p>
 
-                  <Card>
-                    <CardContent className="p-6">
-                      <div className="flex items-start gap-4">
-                        <Award className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                        <div>
-                          <h3 className={`font-bold text-gray-900 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar' ? 'سجل تطبيق مثبت في السعودية' : 'Proven KSA Implementation Track Record'}
-                          </h3>
-                          <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar'
-                              ? 'ابحث عن دراسات حالة حقيقية سعودية وعينات فواتير معتمدة من ZATCA وعمليات نشر متعددة الفروع وتصاميم POS المخصصة.'
-                              : 'Look for real Saudi case studies, ZATCA-approved invoice samples, multi-branch deployments, and custom POS setups they have built.'
-                            }
-                          </p>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
+                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
+                  <Award className="h-5 w-5 text-primary flex-shrink-0" />
+                  {language === 'ar' ? 'سجل تطبيق مثبت في السعودية' : 'Proven KSA Implementation Track Record'}
+                </h3>
+                <p className="text-gray-700 mb-6">
+                  {language === 'ar'
+                    ? 'الخبرة تخبرك بكل شيء. ابحث عن دراسات حالة حقيقية سعودية وعينات فواتير معتمدة من ZATCA ولوحات معلومات مخصصة بنيت بالفعل وعمليات نشر متعددة الفروع وتصاميم POS مخصصة وسير عمل التصنيع أو اللوجستيات. هذا يدل على أنهم حلوا مشاكل حقيقية وليس مجرد التجريب.'
+                    : 'Experience tells everything. A strong partner will showcase real Saudi case studies, ZATCA-approved invoice samples with QR codes, custom dashboards they have built, POS and retail setups for local payment systems, multi-branch deployments, and manufacturing or logistic workflows they have implemented. This demonstrates they have solved real problems in the Kingdom, not just experimented.'
+                  }
+                </p>
 
-                  <Card>
-                    <CardContent className="p-6">
-                      <div className="flex items-start gap-4">
-                        <Users className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                        <div>
-                          <h3 className={`font-bold text-gray-900 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar' ? 'فريق تقني وظيفي قوي' : 'Strong Technical–Functional Team'}
-                          </h3>
-                          <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar'
-                              ? 'يحتاج التطبيق الناجح إلى مستشارين وظيفيين وأيضاً مطورين تقنيين وفنيي ضمان الجودة ومهندسي الدعم والصيانة.'
-                              : 'Successful implementations need functional consultants AND technical developers, QA testers, and support engineers working together.'
-                            }
-                          </p>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
+                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
+                  <Users className="h-5 w-5 text-primary flex-shrink-0" />
+                  {language === 'ar' ? 'فريق تقني وظيفي قوي' : 'Strong Technical–Functional Team'}
+                </h3>
+                <p className="text-gray-700 mb-6">
+                  {language === 'ar'
+                    ? 'تطبيقات ERP الناجحة تحتاج إلى كل من الوضوح الوظيفي والعمق التقني. مستشارون وظيفيون يترجمون احتياجات عملك إلى سير عمل. مطورون تقنيون يبنون تطبيقات مخصصة وواجهات برمجية وأتمتة. فنيو ضمان الجودة يضمنون أن نظامك موثوق وخالي من الأخطاء. ومهندسو الدعم والصيانة يحافظون على تشغيل ERP بسلاسة بعد الانطلاق. الشريك الجيد يمتلك كل أربعة أعمدة.'
+                    : 'Successful ERP implementations require both functional clarity and technical depth. Functional consultants translate business needs into workflows. Technical developers code custom modules, APIs, and automation. QA testers ensure reliability and bug-free performance. Support & maintenance engineers keep your ERP running smoothly post-go-live. A good partner has all four pillars working in harmony to deliver excellence.'
+                  }
+                </p>
 
-                  <Card>
-                    <CardContent className="p-6">
-                      <div className="flex items-start gap-4">
-                        <Shield className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                        <div>
-                          <h3 className={`font-bold text-gray-900 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar' ? 'تخصص امتثال ZATCA' : 'Mastery of ZATCA Phase 2 Compliance'}
-                          </h3>
-                          <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar'
-                              ? 'يجب على الشريك الخبير في Odoo التعامل مع الختم التشفيري وتوليد الفواتير XML ودمج الـ QR وتكامل CSP والإبلاغ عن الأخطاء.'
-                              : (
-                                <>
-                                  <Link href="/blog/zatca-e-invoicing-fatoorah-guide-2025" className="text-primary hover:underline font-semibold">ZATCA Phase 2</Link> is complex. Partner must handle cryptographic sealing, XML generation, QR embedding, and compliance reporting.
-                                </>
-                              )
-                            }
-                          </p>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
+                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
+                  <Shield className="h-5 w-5 text-primary flex-shrink-0" />
+                  {language === 'ar' ? 'تخصص امتثال ZATCA' : 'Mastery of ZATCA Phase 2 Compliance'}
+                </h3>
+                <p className="text-gray-700 mb-6">
+                  {language === 'ar'
+                    ? 'ZATCA هي أكبر عملية رقمنة في المملكة العربية السعودية. يجب على شريك Odoo الخبير التعامل مع الختم التشفيري للأجهزة وتوليد فواتير XML وتضمين رموز QR ومكامل CSP وقواعد الأرشفة والإبلاغ عن الأخطاء بناءً على سجلات اختبار ZATCA. خطأ واحد يمكن أن يسبب عقوبات. وحده، هذا يزيل 80% من البائعين غير ذوي الخبرة.'
+                    : (
+                      <>
+                        ZATCA Phase 2 is the largest compliance initiative in KSA and among the most complex. An expert Odoo partner must handle device cryptographic sealing, XML invoice generation, QR code embedding, CSP integration, archiving rules, and error-handling based on ZATCA test logs. <Link href="/blog/zatca-e-invoicing-fatoorah-guide-2025" className="text-primary hover:underline font-semibold">ZATCA Phase 2</Link> complexity alone filters out 80% of inexperienced vendors. One mistake can trigger costly penalties—this expertise is non-negotiable.
+                      </>
+                    )
+                  }
+                </p>
 
-                  <Card>
-                    <CardContent className="p-6">
-                      <div className="flex items-start gap-4">
-                        <FileText className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                        <div>
-                          <h3 className={`font-bold text-gray-900 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar' ? 'منهجية واضحة وشفافة' : 'Clear & Transparent Methodology'}
-                          </h3>
-                          <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar'
-                              ? 'يتبع الشركاء الأفضل عملية منظمة ومتوقعة: التحليل والتصميم والتكوين والتطوير والتدريب واختبار المستخدمين والعرض والدعم.'
-                              : 'Top partners follow a predictable, structured process with clear stages from requirement analysis through go-live and ongoing support.'
-                            }
-                          </p>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
+                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
+                  <FileText className="h-5 w-5 text-primary flex-shrink-0" />
+                  {language === 'ar' ? 'منهجية واضحة وشفافة' : 'Clear & Transparent Methodology'}
+                </h3>
+                <p className="text-gray-700 mb-6">
+                  {language === 'ar'
+                    ? 'الشركاء الأفضل يتبعون عملية متوقعة ومنظمة. تبدأ برش عمل الاحتياجات مع جميع الأقسام. ثم وثيقة تصميم مفصلة توضح سير العمل بالضبط. ثم إعداد النظام والأذونات والخطة المحاسبية. ثم وحدات مخصصة وأتمتة ولوحات معلومات. ثم جلسات تدريب عملية. ثم اختبار المستخدمين الشامل. ثم الانطلاق والتبديل من اليدوي إلى الرقمي. وأخيراً الدعم المستمر وإصلاح الأخطاء والتحسينات الصغيرة. مع هذا الانضباط، ينطلق معظم الشركات الصغيرة والمتوسطة السعودية في 45-90 يوماً.'
+                    : 'Top partners follow a predictable, structured implementation process. It starts with requirement analysis workshops across all departments. Then detailed blueprint documentation showing exact workflows. System configuration sets up modules, permissions, and chart of accounts. Development & integrations builds custom modules and automation. Staff training provides hands-on sessions. UAT testing allows your business to verify every process. Go-live marks the switch from manual to digital. Finally, ongoing support handles bug fixes and enhancements. With this discipline, most Saudi SMEs go live in 45–90 days instead of 6+ months.'
+                  }
+                </p>
 
-                  <Card>
-                    <CardContent className="p-6">
-                      <div className="flex items-start gap-4">
-                        <Clock className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                        <div>
-                          <h3 className={`font-bold text-gray-900 mb-2 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar' ? 'الدعم والموثوقية طويلة الأمد' : 'Long-Term Support & Reliability'}
-                          </h3>
-                          <p className={`text-gray-600 ${language === 'ar' ? 'text-right' : ''}`}>
-                            {language === 'ar'
-                              ? 'نظام Odoo ليس مشروع أسبوع واحد. يجب أن يلتزم الشريك بـ SLAs ودعم مخصص واستجابة سريعة ومساعدة في الترقية.'
-                              : 'ERP is not a one-week job. Your partner must commit to SLAs, dedicated support, fast response times, and upgrade assistance.'
-                            }
-                          </p>
-                        </div>
-                      </div>
-                    </CardContent>
-                  </Card>
-                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
+                  <Clock className="h-5 w-5 text-primary flex-shrink-0" />
+                  {language === 'ar' ? 'الدعم والموثوقية طويلة الأمد' : 'Long-Term Support & Reliability'}
+                </h3>
+                <p className="text-gray-700 mb-6">
+                  {language === 'ar'
+                    ? 'نظام ERP ليس مشروع أسبوع واحد. يجب أن يلتزم شريكك بـ SLAs محددة واضحة ومورد دعم مخصص وWhatsApp وتذاكر الدعم مع أوقات استجابة سريعة ومساعدة في الترقية وإضافة ميزات جديدة أثناء نمو عملك. الشركاء الجيدون يصبحون مستشاري التحول الرقمي طويل الأمد.'
+                    : 'ERP is not a one-week project. Your partner must commit to clear SLAs, dedicated support resources, WhatsApp and ticketing channels, fast response times, upgrade assistance, and the ability to add new features as your business grows. Good partners become your long-term digital transformation advisors, evolving alongside your business needs.'
+                  }
+                </p>
               </div>
 
               {/* Implementation Journey Infographic */}
