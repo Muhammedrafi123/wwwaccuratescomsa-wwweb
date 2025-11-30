@@ -65,8 +65,22 @@ import aiSiteSafetyThumbnailPath from "@assets/How AI Is Transforming Site-Safet
 import odoERPSystemThumbnailPath from "@assets/What is the Odoo ERP System How Saudi Businesses Gain a Competitive Edge Thumbnail_1764100331646.png";
 import findingRightPartnerThumbnailPath from "@assets/Finding the Right Odoo ERP Partner in Saudi Arabia Key Factors for Success Thumbnail_1764530272323.png";
 import odoooMythsThumbnailPath from "@assets/Top 5 Myths About Odoo ERP Services in Saudi Arabia (Debunked) Thumbnail_1764530694927.png";
+import whyOdooPartnersThumbnailPath from "@assets/Why Odoo Partners in KSA Outperform Generic ERP Vendors Thumbnail_1764531883061.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "why-odoo-partners-in-ksa-outperform-generic-erp-vendors",
+    title: "Why Odoo Partners in KSA Outperform Generic ERP Vendors",
+    titleAr: "لماذا شركاء Odoo في المملكة العربية السعودية يتفوقون على بائعي ERP العام",
+    excerpt: "Discover why Saudi companies choose certified Odoo partners over generic ERP vendors. Learn about local expertise, faster implementation, enhanced support, and guaranteed compliance.",
+    excerptAr: "اكتشف السبب وراء اختيار الشركات السعودية لشركاء Odoo المعتمدين على بائعي ERP العام. تعرف على الخبرة المحلية والتطبيق الأسرع والدعم المحسّن والامتثال المضمون.",
+    date: "2025-11-30",
+    readTime: "9 min read",
+    readTimeAr: "9 دقائق قراءة",
+    category: "Odoo Partners",
+    categoryAr: "شركاء أودو",
+    thumbnail: <img src={whyOdooPartnersThumbnailPath} alt="Why Odoo Partners in KSA Outperform Generic ERP Vendors" className="w-full h-full object-cover" />
+  },
   {
     id: "top-5-myths-about-odoo-erp-services-in-saudi-arabia-debunked",
     title: "Top 5 Myths About Odoo ERP Services in Saudi Arabia (Debunked)",
