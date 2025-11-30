@@ -34,12 +34,6 @@ export default function FindingRightOdooPartnerBlogPost() {
           ? "تعرف على كيفية تقييم واختيار أفضل شريك Odoo ERP في المملكة العربية السعودية لنجاح التطبيق والدعم والامتثال المحلي."
           : "Learn how to evaluate and select the best Odoo ERP partner in KSA for successful implementation, support, and local compliance."}
         ogImage={thumbnailPath}
-        ogTitle={language === 'ar' 
-          ? "أفضل شريك Odoo ERP في المملكة العربية السعودية - دليل الاختيار"
-          : "Best Odoo ERP Partner in Saudi Arabia – Selection Guide"}
-        ogDescription={language === 'ar'
-          ? "تعرف على كيفية تقييم واختيار أفضل شريك Odoo ERP في المملكة العربية السعودية لنجاح التطبيق والدعم والامتثال المحلي."
-          : "Learn how to evaluate and select the best Odoo ERP partner in KSA for successful implementation, support, and local compliance."}
         hreflangLinks={hreflangLinks}
       />
 

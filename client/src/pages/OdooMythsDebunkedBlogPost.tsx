@@ -34,12 +34,6 @@ export default function OdooMythsDebunkedBlogPost() {
           ? "فند الأساطير الشائعة حول Odoo ERP في المملكة العربية السعودية. تعرف على الحقيقة حول قابلية التوسع والامتثال والتكاليف."
           : "Debunk common myths about Odoo ERP in Saudi Arabia. Learn the truth about scalability, Arabic support, compliance and more."}
         ogImage={thumbnailPath}
-        ogTitle={language === 'ar' 
-          ? "أفضل 5 أساطير حول خدمات Odoo ERP في المملكة العربية السعودية - مفندة"
-          : "Odoo ERP Services Myths vs. Reality in Saudi Arabia"}
-        ogDescription={language === 'ar'
-          ? "فند الأساطير الشائعة حول Odoo ERP في المملكة العربية السعودية. تعرف على الحقيقة حول قابلية التوسع والامتثال والتكاليف."
-          : "Debunk common myths about Odoo ERP in Saudi Arabia. Learn the truth about scalability, Arabic support, compliance and more."}
         hreflangLinks={hreflangLinks}
       />
 
