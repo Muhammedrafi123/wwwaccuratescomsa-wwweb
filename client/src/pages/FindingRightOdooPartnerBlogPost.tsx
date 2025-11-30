@@ -8,19 +8,11 @@ import { Link } from "wouter";
 import { 
   Phone,
   User,
-  CheckCircle2,
-  Briefcase,
-  Shield,
-  Clock,
-  Users,
-  FileText,
-  TrendingUp,
-  Award,
   Mail,
   Linkedin
 } from "lucide-react";
 import bannerPath from "@assets/Finding the Right Odoo ERP Partner in Saudi Arabia Key Factors for Success Banner_1764529079730.png";
-import thumbnailPath from "@assets/Finding the Right Odoo ERP Partner in Saudi Arabia Key Factors for Success Thumbnail_1764529077707.png";
+import thumbnailPath from "@assets/Finding the Right Odoo ERP Partner in Saudi Arabia Key Factors for Success Thumbnail_1764530272323.png";
 import implementationJourneyPath from "@assets/Odoo Implementation Journey_1764529739652.png";
 import partnerChecklistPath from "@assets/Odoo Partner Checklist_1764529782938.png";
 
@@ -52,7 +44,7 @@ export default function FindingRightOdooPartnerBlogPost() {
       />
 
       <main className="min-h-screen bg-white">
-        {/* Hero Banner - Blog Banner Dimensions: 1200x400px | Thumbnail: 400x300px */}
+        {/* Hero Banner - Blog Banner Dimensions: 1200x630px | Thumbnail: 600x400px */}
         <section className="relative py-8 bg-gradient-to-b from-gray-50 to-white">
           <div className="w-full px-4">
             <div className="mb-6">
@@ -114,14 +106,14 @@ export default function FindingRightOdooPartnerBlogPost() {
                   {language === 'ar' ? 'مقدمة' : 'Introduction'}
                 </h2>
                 
-                <p className="text-lg leading-relaxed text-gray-700 mb-6">
+                <p className="text-lg leading-relaxed text-gray-700 mb-4">
                   {language === 'ar'
                     ? 'يتسارع التحول الرقمي في المملكة العربية السعودية بوتيرة لم تشهدها من قبل. مع دفع رؤية 2030 للشركات الصغيرة والمتوسطة والمؤسسات الكبرى نحو تحديث العمليات وتقليل العمليات اليدوية وتطبيق أسلوب عمل أذكى، أصبح نظام Odoo أحد أكثر منصات ERP المفضلة في المملكة.'
                     : 'Digital transformation in Saudi Arabia is accelerating faster than ever before. With Vision 2030 pushing SMEs and large enterprises to modernize operations, reduce manual processes, and implement smarter workflows, Odoo has become one of the most preferred ERP platforms across the Kingdom.'
                   }
                 </p>
 
-                <p className="text-lg leading-relaxed text-gray-700 mb-6">
+                <p className="text-lg leading-relaxed text-gray-700 mb-4">
                   {language === 'ar'
                     ? 'لكن اختيار شريك Odoo ERP في المملكة العربية السعودية ليس مجرد قرار شراء - إنه اختيار حليف تكنولوجي طويل الأمد سيشكل طريقة عمل عملك لسنوات. الخيار الخاطئ يمكن أن يسبب انقطاعات في سير العمل وأخطاء في المحاسبة وعدم الامتثال والمشاريع المتأخرة والاستثمارات المهدرة.'
                     : 'But selecting an Odoo ERP partner in Saudi Arabia is not just a purchase decision—it\'s choosing a long-term technology ally who will shape how your business runs for years. A wrong choice can cause workflow breakdowns, accounting errors, non-compliance, delayed projects, and wasted investment.'
@@ -136,79 +128,325 @@ export default function FindingRightOdooPartnerBlogPost() {
                 </p>
               </div>
 
-              {/* Key Factors */}
+              {/* Section 1: Understanding Local Saudi Business Requirements */}
               <div className={`prose prose-lg max-w-none mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
-                <h2 className="text-2xl font-bold text-gray-900 mb-6">
-                  {language === 'ar' ? 'العوامل الرئيسية لاختيار شريك Odoo' : 'Key Factors to Evaluate an Odoo Partner'}
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                  {language === 'ar' ? '1. فهم متطلبات الأعمال المحلية السعودية' : '1. Understanding Local Saudi Business Requirements'}
                 </h2>
                 
-                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
-                  <Briefcase className="h-5 w-5 text-primary flex-shrink-0" />
-                  {language === 'ar' ? 'فهم المتطلبات المحلية السعودية' : 'Understanding Local Saudi Business Requirements'}
-                </h3>
-                <p className="text-gray-700 mb-6">
+                <p className="text-gray-700 mb-4">
                   {language === 'ar'
-                    ? 'يجب أن يفهم الشريك الهياكل التشغيلية الفريدة للشركات السعودية - العقود والمستودعات المتعددة والمحاسبة المحلية والمتطلبات التنظيمية. الشركات السعودية تعتمد بشكل كبير على BOQ والفواتير التدريجية والاحتفاظ بالمواد وتتبع المسلسلات والتكاليف حسب المشروع. يجب أن يفهم الشريك أيضاً المتطلبات الخاصة للبيع بالجملة والتتبع والمشتريات المستندة إلى العطاءات وقوائم الأسعار بالريال السعودي.'
-                    : 'A capable partner must understand unique Saudi business structures. This includes contracting workflows with BOQs and progressive billing, multi-branch warehousing operations, local accounting practices, and government compliance requirements. They must grasp the nuances of trading, retail POS systems, and local payment integrations that are critical for Saudi operations.'
+                    ? 'الشركات السعودية لها هياكل تشغيلية تختلف بشكل كبير عن المناطق الأخرى. يجب على شريك Odoo القادر أن يفهم:'
+                    : 'Saudi businesses have operational structures that differ significantly from other regions. A capable Odoo partner must understand:'
                   }
                 </p>
 
-                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
-                  <Award className="h-5 w-5 text-primary flex-shrink-0" />
-                  {language === 'ar' ? 'سجل تطبيق مثبت في السعودية' : 'Proven KSA Implementation Track Record'}
-                </h3>
-                <p className="text-gray-700 mb-6">
+                <div className="space-y-6">
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? '✔ سير عمل المقاولات' : '✔ Contracting workflows'}
+                    </h3>
+                    <p className="text-gray-700 mb-3">
+                      {language === 'ar'
+                        ? 'تعتمد شركات المقاولات السعودية بشكل كبير على:'
+                        : 'Saudi contracting companies rely heavily on:'
+                      }
+                    </p>
+                    <ul className="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                      <li>{language === 'ar' ? 'جداول الكميات والأسعار (BOQ)' : 'BOQs'}</li>
+                      <li>{language === 'ar' ? 'الفواتير التدريجية' : 'Progressive billing'}</li>
+                      <li>{language === 'ar' ? 'الاحتفاظ (الضمانات)' : 'Retention'}</li>
+                      <li>{language === 'ar' ? 'طلبات المواد' : 'Material requisitions'}</li>
+                      <li>{language === 'ar' ? 'تكاليف المشروع' : 'Project costing'}</li>
+                    </ul>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? '✔ التجارة والجملة' : '✔ Trading & wholesale'}
+                    </h3>
+                    <p className="text-gray-700 mb-3">
+                      {language === 'ar'
+                        ? 'يجب على الشركاء فهم:'
+                        : 'Partners must understand:'
+                      }
+                    </p>
+                    <ul className="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                      <li>{language === 'ar' ? 'المستودعات متعددة الفروع' : 'Multi-branch warehousing'}</li>
+                      <li>{language === 'ar' ? 'تتبع الدفعات والمسلسلات' : 'Serial/batch tracking'}</li>
+                      <li>{language === 'ar' ? 'المشتريات المستندة على العطاءات' : 'Tender-based procurement'}</li>
+                      <li>{language === 'ar' ? 'قوائم الأسعار بالريال السعودي' : 'Price lists in SAR'}</li>
+                    </ul>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? '✔ البيع بالتجزئة ونقاط البيع' : '✔ Retail & POS'}
+                    </h3>
+                    <p className="text-gray-700 mb-3">
+                      {language === 'ar'
+                        ? 'يجب أن يتكامل Odoo مع:'
+                        : 'Odoo must integrate with:'
+                      }
+                    </p>
+                    <ul className="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                      <li>{language === 'ar' ? 'بوابات الدفع المحلية' : 'Local payment gateways'}</li>
+                      <li>{language === 'ar' ? 'خيارات CAF/Knet' : 'CAF/Knet options'}</li>
+                      <li>{language === 'ar' ? 'الباركود و RFID' : 'Barcode/RFID'}</li>
+                      <li>{language === 'ar' ? 'سير عمل الكاشير' : 'Cashier workflows'}</li>
+                    </ul>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? '✔ المحاسبة المستندة على ZATCA' : '✔ ZATCA-based accounting'}
+                    </h3>
+                    <p className="text-gray-700 mb-3">
+                      {language === 'ar'
+                        ? 'قوانين المحاسبة السعودية صارمة. يجب أن يعرف الشريك:'
+                        : 'Saudi accounting rules are strict. The partner must know:'
+                      }
+                    </p>
+                    <ul className="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                      <li>{language === 'ar' ? 'الفواتير الإلكترونية المرحلة الثانية' : 'Phase 2 e-invoicing'}</li>
+                      <li>{language === 'ar' ? 'أختام QR/MR' : 'QR/MR stamps'}</li>
+                      <li>{language === 'ar' ? 'مخططات XML' : 'XML schemas'}</li>
+                      <li>{language === 'ar' ? 'سجلات التدقيق' : 'Audit logs'}</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <p className="text-gray-700 mt-6 font-semibold">
                   {language === 'ar'
-                    ? 'الخبرة تخبرك بكل شيء. ابحث عن دراسات حالة حقيقية سعودية وعينات فواتير معتمدة من ZATCA ولوحات معلومات مخصصة بنيت بالفعل وعمليات نشر متعددة الفروع وتصاميم POS مخصصة وسير عمل التصنيع أو اللوجستيات. هذا يدل على أنهم حلوا مشاكل حقيقية وليس مجرد التجريب.'
-                    : 'Experience tells everything. A strong partner will showcase real Saudi case studies, ZATCA-approved invoice samples with QR codes, custom dashboards they have built, POS and retail setups for local payment systems, multi-branch deployments, and manufacturing or logistic workflows they have implemented. This demonstrates they have solved real problems in the Kingdom, not just experimented.'
+                    ? 'إذا لم يفهم الشريك العمليات السعودية، سيفشل ERP - بغض النظر عن جودة Odoo.'
+                    : 'If the partner does not understand Saudi operations, the ERP will fail—no matter how good Odoo is.'
+                  }
+                </p>
+              </div>
+
+              {/* Section 2: Proven Track Record */}
+              <div className={`prose prose-lg max-w-none mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                  {language === 'ar' ? '2. سجل تطبيق مثبت في المملكة' : '2. Proven KSA Implementation Track Record'}
+                </h2>
+                
+                <p className="text-gray-700 mb-4 font-semibold">
+                  {language === 'ar'
+                    ? 'الخبرة تخبرك بكل شيء. يجب أن يُظهر الشريك القوي:'
+                    : 'Experience tells everything. A strong partner will show:'
                   }
                 </p>
 
-                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
-                  <Users className="h-5 w-5 text-primary flex-shrink-0" />
-                  {language === 'ar' ? 'فريق تقني وظيفي قوي' : 'Strong Technical–Functional Team'}
-                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-2 ml-4">
+                  <li>{language === 'ar' ? 'دراسات حالة سعودية حقيقية' : 'real Saudi case studies'}</li>
+                  <li>{language === 'ar' ? 'لوحات معلومات مخصصة بنيت بالفعل' : 'custom dashboards they have built'}</li>
+                  <li>{language === 'ar' ? 'عينات فواتير معتمدة من ZATCA' : 'ZATCA-approved invoice samples'}</li>
+                  <li>{language === 'ar' ? 'إعدادات POS والبيع بالتجزئة' : 'POS and retail setups'}</li>
+                  <li>{language === 'ar' ? 'نشر متعدد الفروع' : 'multi-branch deployments'}</li>
+                  <li>{language === 'ar' ? 'سير عمل التصنيع أو اللوجستيات' : 'manufacturing or logistic workflows'}</li>
+                </ul>
+
+                <p className="text-gray-700 mt-6">
+                  {language === 'ar'
+                    ? 'هذا يدل على أنهم حلوا مشاكل حقيقية، وليس مجرد التجريب.'
+                    : 'This shows they have solved real problems, not just experimented.'
+                  }
+                </p>
+              </div>
+
+              {/* Section 3: Technical Team */}
+              <div className={`prose prose-lg max-w-none mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                  {language === 'ar' ? '3. فريق تقني-وظيفي قوي' : '3. Strong Technical–Functional Team Composition'}
+                </h2>
+                
                 <p className="text-gray-700 mb-6">
                   {language === 'ar'
-                    ? 'تطبيقات ERP الناجحة تحتاج إلى كل من الوضوح الوظيفي والعمق التقني. مستشارون وظيفيون يترجمون احتياجات عملك إلى سير عمل. مطورون تقنيون يبنون تطبيقات مخصصة وواجهات برمجية وأتمتة. فنيو ضمان الجودة يضمنون أن نظامك موثوق وخالي من الأخطاء. ومهندسو الدعم والصيانة يحافظون على تشغيل ERP بسلاسة بعد الانطلاق. الشريك الجيد يمتلك كل أربعة أعمدة.'
-                    : 'Successful ERP implementations require both functional clarity and technical depth. Functional consultants translate business needs into workflows. Technical developers code custom modules, APIs, and automation. QA testers ensure reliability and bug-free performance. Support & maintenance engineers keep your ERP running smoothly post-go-live. A good partner has all four pillars working in harmony to deliver excellence.'
+                    ? 'تطبيقات ERP الناجحة تحتاج إلى الوضوح الوظيفي والعمق التقني معاً.'
+                    : 'Successful ERP implementations need both functional clarity and technical depth.'
                   }
                 </p>
 
-                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
-                  <Shield className="h-5 w-5 text-primary flex-shrink-0" />
-                  {language === 'ar' ? 'تخصص امتثال ZATCA' : 'Mastery of ZATCA Phase 2 Compliance'}
-                </h3>
-                <p className="text-gray-700 mb-6">
+                <div className="space-y-6">
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'المستشارون الوظيفيون' : 'Functional consultants'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar'
+                        ? 'يترجمون احتياجات عملك إلى سير عمل.'
+                        : 'They translate your business needs into workflows.'
+                      }
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'المطورون التقنيون' : 'Technical developers'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar'
+                        ? 'يصممون التطبيقات المخصصة والواجهات البرمجية والأتمتة.'
+                        : 'They code custom apps, APIs, and automation.'
+                      }
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'فنيو ضمان الجودة' : 'QA testers'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar'
+                        ? 'يضمنون أن نظامك موثوق وخالي من الأخطاء.'
+                        : 'They ensure your system is reliable and bug-free.'
+                      }
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'مهندسو الدعم والصيانة' : 'Support & maintenance engineers'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar'
+                        ? 'يحافظون على تشغيل ERP بسلاسة بعد الانطلاق.'
+                        : 'They keep your ERP running smoothly after go-live.'
+                      }
+                    </p>
+                  </div>
+                </div>
+
+                <p className="text-gray-700 mt-6 font-semibold">
                   {language === 'ar'
-                    ? 'ZATCA هي أكبر عملية رقمنة في المملكة العربية السعودية. يجب على شريك Odoo الخبير التعامل مع الختم التشفيري للأجهزة وتوليد فواتير XML وتضمين رموز QR ومكامل CSP وقواعد الأرشفة والإبلاغ عن الأخطاء بناءً على سجلات اختبار ZATCA. خطأ واحد يمكن أن يسبب عقوبات. وحده، هذا يزيل 80% من البائعين غير ذوي الخبرة.'
-                    : (
-                      <>
-                        ZATCA Phase 2 is the largest compliance initiative in KSA and among the most complex. An expert Odoo partner must handle device cryptographic sealing, XML invoice generation, QR code embedding, CSP integration, archiving rules, and error-handling based on ZATCA test logs. <Link href="/blog/zatca-e-invoicing-fatoorah-guide-2025" className="text-primary hover:underline font-semibold">ZATCA Phase 2</Link> complexity alone filters out 80% of inexperienced vendors. One mistake can trigger costly penalties—this expertise is non-negotiable.
-                      </>
-                    )
+                    ? 'الشريك الجيد يمتلك جميع الأعمدة الأربعة.'
+                    : 'A good partner has all four pillars.'
+                  }
+                </p>
+              </div>
+
+              {/* Section 4: ZATCA Mastery */}
+              <div className={`prose prose-lg max-w-none mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                  {language === 'ar' ? '4. إتقان امتثال ZATCA المرحلة الثانية' : '4. Mastery of ZATCA Phase 2 Compliance'}
+                </h2>
+                
+                <p className="text-gray-700 mb-4 font-semibold">
+                  {language === 'ar'
+                    ? 'ZATCA هي أكبر دفعة رقمنة في المملكة. يجب على شريك Odoo الخبير التعامل مع:'
+                    : 'ZATCA is the largest digitization push in KSA. An expert Odoo partner must handle:'
                   }
                 </p>
 
-                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
-                  <FileText className="h-5 w-5 text-primary flex-shrink-0" />
-                  {language === 'ar' ? 'منهجية واضحة وشفافة' : 'Clear & Transparent Methodology'}
-                </h3>
+                <ul className="list-disc list-inside text-gray-700 space-y-2 ml-4">
+                  <li>{language === 'ar' ? 'الختم التشفيري للأجهزة' : 'Device cryptographic sealing'}</li>
+                  <li>{language === 'ar' ? 'توليد فواتير XML' : 'XML invoice generation'}</li>
+                  <li>{language === 'ar' ? 'تضمين رموز QR' : 'QR code embedding'}</li>
+                  <li>{language === 'ar' ? 'واجهات برمجية التخليص والتقرير' : 'Clearance & reporting APIs'}</li>
+                  <li>{language === 'ar' ? 'تكامل CSP' : 'CSP integration'}</li>
+                  <li>{language === 'ar' ? 'قواعد الأرشفة' : 'Archiving rules'}</li>
+                  <li>{language === 'ar' ? 'معالجة الأخطاء بناءً على سجلات اختبار ZATCA' : 'Error-handling based on ZATCA test logs'}</li>
+                </ul>
+
+                <p className="text-gray-700 mt-6 font-semibold">
+                  {language === 'ar'
+                    ? 'خطأ واحد يمكن أن يسبب عقوبات. هذا وحده يزيل 80% من البائعين عديمي الخبرة.'
+                    : 'One mistake can cause penalties. This alone filters 80% of inexperienced vendors.'
+                  }
+                </p>
+              </div>
+
+              {/* Section 5: Implementation Methodology */}
+              <div className={`prose prose-lg max-w-none mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                  {language === 'ar' ? '5. منهجية منظمة وشفافة' : '5. Clear & Transparent Implementation Methodology'}
+                </h2>
+                
                 <p className="text-gray-700 mb-6">
                   {language === 'ar'
-                    ? 'الشركاء الأفضل يتبعون عملية متوقعة ومنظمة. تبدأ برش عمل الاحتياجات مع جميع الأقسام. ثم وثيقة تصميم مفصلة توضح سير العمل بالضبط. ثم إعداد النظام والأذونات والخطة المحاسبية. ثم وحدات مخصصة وأتمتة ولوحات معلومات. ثم جلسات تدريب عملية. ثم اختبار المستخدمين الشامل. ثم الانطلاق والتبديل من اليدوي إلى الرقمي. وأخيراً الدعم المستمر وإصلاح الأخطاء والتحسينات الصغيرة. مع هذا الانضباط، ينطلق معظم الشركات الصغيرة والمتوسطة السعودية في 45-90 يوماً.'
-                    : 'Top partners follow a predictable, structured implementation process. It starts with requirement analysis workshops across all departments. Then detailed blueprint documentation showing exact workflows. System configuration sets up modules, permissions, and chart of accounts. Development & integrations builds custom modules and automation. Staff training provides hands-on sessions. UAT testing allows your business to verify every process. Go-live marks the switch from manual to digital. Finally, ongoing support handles bug fixes and enhancements. With this discipline, most Saudi SMEs go live in 45–90 days instead of 6+ months.'
+                    ? 'الشركاء الأفضل يتبعون عملية متوقعة ومنظمة:'
+                    : 'Top partners follow a predictable, structured process:'
                   }
                 </p>
 
-                <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-3">
-                  <Clock className="h-5 w-5 text-primary flex-shrink-0" />
-                  {language === 'ar' ? 'الدعم والموثوقية طويلة الأمد' : 'Long-Term Support & Reliability'}
-                </h3>
-                <p className="text-gray-700 mb-6">
+                <div className="space-y-4">
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'الخطوة 1: تحليل المتطلبات' : 'Step 1: Requirement Analysis'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar' ? 'ورش عمل مع جميع الأقسام.' : 'Workshops with all departments.'}
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'الخطوة 2: وثيقة المخطط' : 'Step 2: Blueprint Documentation'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar' ? 'وثيقة مفصلة توضح سير العمل بالضبط.' : 'Detailed document showing exact workflows.'}
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'الخطوة 3: تكوين النظام' : 'Step 3: System Configuration'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar' ? 'إعداد الوحدات والأذونات والخطة المحاسبية.' : 'Setting up modules, permissions, and chart of accounts.'}
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'الخطوة 4: التطوير والتكاملات' : 'Step 4: Development & Integrations'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar' ? 'وحدات مخصصة وأتمتة ولوحات معلومات.' : 'Custom modules, automation, dashboards.'}
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'الخطوة 5: تدريب الموظفين' : 'Step 5: Staff Training'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar' ? 'جلسات عملية للمستخدمين.' : 'Hands-on sessions for users.'}
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'الخطوة 6: اختبار المستخدمين' : 'Step 6: UAT Testing'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar' ? 'تتحقق العمليات من كل عملية.' : 'Business verifies every process.'}
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'الخطوة 7: الانطلاق' : 'Step 7: Go-Live'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar' ? 'التبديل من سير العمل اليدوي إلى الرقمي.' : 'Switch from manual to digital workflow.'}
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">
+                      {language === 'ar' ? 'الخطوة 8: الدعم المستمر' : 'Step 8: Ongoing Support'}
+                    </h3>
+                    <p className="text-gray-700">
+                      {language === 'ar' ? 'إصلاح الأخطاء والتحسينات الصغيرة والتقارير الجديدة.' : 'Bug fixes, small enhancements, new reports.'}
+                    </p>
+                  </div>
+                </div>
+
+                <p className="text-gray-700 mt-6 font-semibold">
                   {language === 'ar'
-                    ? 'نظام ERP ليس مشروع أسبوع واحد. يجب أن يلتزم شريكك بـ SLAs محددة واضحة ومورد دعم مخصص وWhatsApp وتذاكر الدعم مع أوقات استجابة سريعة ومساعدة في الترقية وإضافة ميزات جديدة أثناء نمو عملك. الشركاء الجيدون يصبحون مستشاري التحول الرقمي طويل الأمد.'
-                    : 'ERP is not a one-week project. Your partner must commit to clear SLAs, dedicated support resources, WhatsApp and ticketing channels, fast response times, upgrade assistance, and the ability to add new features as your business grows. Good partners become your long-term digital transformation advisors, evolving alongside your business needs.'
+                    ? 'مع هذا الانضباط، ينطلق معظم الشركات الصغيرة والمتوسطة السعودية في 45-90 يوماً.'
+                    : 'With this discipline, most SMEs in Saudi go live in 45–90 days.'
                   }
                 </p>
               </div>
@@ -232,6 +470,36 @@ export default function FindingRightOdooPartnerBlogPost() {
                 </p>
               </div>
 
+              {/* Section 6: Long-Term Support */}
+              <div className={`prose prose-lg max-w-none mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                  {language === 'ar' ? '6. الدعم طويل الأمد والموثوقية' : '6. Long-Term Support & Reliability'}
+                </h2>
+                
+                <p className="text-gray-700 mb-4 font-semibold">
+                  {language === 'ar'
+                    ? 'ERP ليس مشروع أسبوع واحد. يجب على شريكك الالتزام بـ:'
+                    : 'ERP is not a one-week job. Your partner must commit to:'
+                  }
+                </p>
+
+                <ul className="list-disc list-inside text-gray-700 space-y-2 ml-4">
+                  <li>{language === 'ar' ? 'اتفاقيات مستويات الخدمة (SLAs)' : 'SLAs'}</li>
+                  <li>{language === 'ar' ? 'مورد دعم مخصص' : 'dedicated support resource'}</li>
+                  <li>{language === 'ar' ? 'WhatsApp + تذاكر الدعم' : 'WhatsApp + Ticketing'}</li>
+                  <li>{language === 'ar' ? 'أوقات استجابة سريعة' : 'fast response times'}</li>
+                  <li>{language === 'ar' ? 'مساعدة في الترقية' : 'upgrade assistance'}</li>
+                  <li>{language === 'ar' ? 'إضافة ميزات جديدة مع نمو عملك' : 'adding new features as you grow'}</li>
+                </ul>
+
+                <p className="text-gray-700 mt-6">
+                  {language === 'ar'
+                    ? 'الشركاء الجيدون يصبحون مستشاري التحول الرقمي طويل الأمد.'
+                    : 'Good partners become long-term digital transformation advisors.'
+                  }
+                </p>
+              </div>
+
               {/* Partner Checklist Infographic */}
               <div className="mb-12">
                 <Card className="bg-gradient-to-br from-primary/5 to-transparent border-primary/20 overflow-hidden">
@@ -251,50 +519,18 @@ export default function FindingRightOdooPartnerBlogPost() {
                 </p>
               </div>
 
-              {/* Why It Matters */}
-              <div className="bg-blue-50 rounded-lg p-8 mb-12">
-                <h2 className={`text-2xl font-bold text-gray-900 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? 'لماذا الاختيار الصحيح مهم؟' : 'Why the Right Choice Matters'}
+              {/* Conclusion */}
+              <div className={`prose prose-lg max-w-none mb-12 ${language === 'ar' ? 'text-right' : ''}`}>
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                  {language === 'ar' ? 'الخلاصة' : 'Conclusion'}
                 </h2>
                 
-                <div className="space-y-4">
-                  <div className={`flex items-start gap-4 ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <CheckCircle2 className="h-5 w-5 text-green-600 flex-shrink-0 mt-0.5" />
-                    <p className="text-gray-700">
-                      {language === 'ar'
-                        ? 'شريك قوي يسرع الوقت المستغرق للعرض (الهدف: 45-90 يوماً بدلاً من 6+ شهور)'
-                        : 'A strong partner accelerates time-to-live (target: 45-90 days instead of 6+ months)'
-                      }
-                    </p>
-                  </div>
-                  <div className={`flex items-start gap-4 ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <CheckCircle2 className="h-5 w-5 text-green-600 flex-shrink-0 mt-0.5" />
-                    <p className="text-gray-700">
-                      {language === 'ar'
-                        ? 'يضمن الامتثال التام لـ ZATCA والقوانين السعودية دون أخطاء مكلفة'
-                        : 'Ensures full ZATCA compliance without costly errors or penalties'
-                      }
-                    </p>
-                  </div>
-                  <div className={`flex items-start gap-4 ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <CheckCircle2 className="h-5 w-5 text-green-600 flex-shrink-0 mt-0.5" />
-                    <p className="text-gray-700">
-                      {language === 'ar'
-                        ? 'يقلل أخطاء التنفيذ والتكاليف الخفية والمفاجآت غير السارة'
-                        : 'Reduces implementation errors, hidden costs, and unpleasant surprises'
-                      }
-                    </p>
-                  </div>
-                  <div className={`flex items-start gap-4 ${language === 'ar' ? 'flex-row-reverse text-right' : ''}`}>
-                    <CheckCircle2 className="h-5 w-5 text-green-600 flex-shrink-0 mt-0.5" />
-                    <p className="text-gray-700">
-                      {language === 'ar'
-                        ? 'يوفر الدعم المستمر والتطوير المخصص مع نمو عملك'
-                        : 'Provides ongoing support and custom development as your business grows'
-                      }
-                    </p>
-                  </div>
-                </div>
+                <p className="text-lg leading-relaxed text-gray-700">
+                  {language === 'ar'
+                    ? 'اختيار شريك Odoo ERP المناسب في المملكة العربية السعودية هو أساس رحلتك الرقمية. عندما تختار شريكاً لديه خبرة سعودية، وإتقان ZATCA، وخبرة مثبتة، ومنهجية قوية، يصبح نظام Odoo الخاص بك أصلاً - وليس صداعاً. استثمر الوقت في تقييم الشركاء بعناية، وستحصد الفوائد لسنوات قادمة.'
+                    : 'Choosing the right Odoo ERP partner in KSA is the foundation of your digital journey. When you select a partner with Saudi expertise, ZATCA mastery, proven experience, and a strong methodology, your ERP becomes an asset—not a headache. Invest time in evaluating partners carefully, and you will reap the benefits for years to come.'
+                  }
+                </p>
               </div>
 
               {/* CTA Section */}
@@ -306,7 +542,7 @@ export default function FindingRightOdooPartnerBlogPost() {
                   {language === 'ar'
                     ? (
                       <>
-                        اتصل بنا اليوم للحصول على <Link href="/ar/services/odoo-consultation" className="text-primary hover:underline font-semibold">استشارة مجانية</Link> وتعرف على كيفية أن تصبح أنظمة الإدارة الدقيقة شريكك في التحول الرقمي.
+                        اتصل بنا اليوم للحصول على <Link href="/ar/services/odoo-consultation" className="text-primary hover:underline font-semibold">استشارة مجانية</Link> واكتشف كيف يمكن لأنظمة الإدارة الدقيقة أن تكون شريكك الموثوق به في Odoo.
                       </>
                     )
                     : (
@@ -327,20 +563,6 @@ export default function FindingRightOdooPartnerBlogPost() {
                     </Button>
                   </Link>
                 </div>
-              </div>
-
-              {/* Conclusion */}
-              <div className={`prose prose-lg max-w-none ${language === 'ar' ? 'text-right' : ''}`}>
-                <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                  {language === 'ar' ? 'الخلاصة' : 'Conclusion'}
-                </h2>
-                
-                <p className="text-lg leading-relaxed text-gray-700">
-                  {language === 'ar'
-                    ? 'اختيار شريك Odoo ERP المناسب في المملكة العربية السعودية هو أساس رحلتك الرقمية. عندما تختار شريكاً يمتلك الخبرة السعودية وإتقان ZATCA والخبرة المثبتة والمنهجية القوية، يصبح نظام Odoo أداة قيمة - وليس صداعاً. استثمر الوقت في تقييم الشركاء بعناية، وستجني الفوائد لسنوات قادمة.'
-                    : 'Choosing the right Odoo ERP partner in KSA is the foundation of your digital journey. When you select a partner with Saudi expertise, ZATCA mastery, proven experience, and a strong methodology, your ERP becomes an asset—not a headache. Invest time in evaluating partners carefully, and you\'ll reap the benefits for years to come.'
-                  }
-                </p>
               </div>
             </div>
           </div>
