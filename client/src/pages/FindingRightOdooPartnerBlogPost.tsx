@@ -63,8 +63,6 @@ export default function FindingRightOdooPartnerBlogPost() {
                   : "Finding the Right Odoo ERP Partner in Saudi Arabia"}
                 className="w-full h-auto rounded-lg shadow-lg"
               />
-              </div>
-
             </div>
 
             <div className="max-w-4xl mx-auto">
