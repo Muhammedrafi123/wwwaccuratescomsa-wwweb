@@ -422,6 +422,9 @@ function Router() {
           <Route path="/ar/blog/odoo-implementation-driving-digital-transformation" component={OdooImplementationDrivingTransformationBlogPost} />
           <Route path="/ar/blog/odoo-customization-services-saudi-arabia" component={OdooCustomizationBlogPost} />
           <Route path="/ar/blog/how-ai-is-transforming-site-safety" component={AISiteSafetyBlogPost} />
+          <Route path="/ar/blog/what-is-the-odoo-erp-system--how-saudi-businesses-gain-a-competitive-edge" component={OdooERPSystemBlogPost} />
+          <Route path="/ar/blog/finding-the-right-odoo-erp-partner-in-saudi-arabia--key-factors-for-success" component={FindingRightOdooPartnerBlogPost} />
+          <Route path="/ar/blog/top-5-myths-about-odoo-erp-services-in-saudi-arabia-debunked" component={OdooMythsDebunkedBlogPost} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>
