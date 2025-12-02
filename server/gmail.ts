@@ -108,7 +108,7 @@ accurates.com.sa | +966536326303
   `;
 
   return await sendEmail({
-    to: 'info@accurates.com.sa',
+    to: 'website@amzsys.com',
     cc: ['roshan@accurates.com.sa'],
     from: process.env.WEBMAIL_EMAIL!,
     subject: `New Contact Form Submission from ${name}`,
