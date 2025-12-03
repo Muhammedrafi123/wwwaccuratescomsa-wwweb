@@ -64,6 +64,7 @@ const OdooERPSystemBlogPost = lazy(() => import("@/pages/OdooERPSystemBlogPost")
 const FindingRightOdooPartnerBlogPost = lazy(() => import("@/pages/FindingRightOdooPartnerBlogPost"));
 const OdooMythsDebunkedBlogPost = lazy(() => import("@/pages/OdooMythsDebunkedBlogPost"));
 const WhyOdooPartnersOutperformBlogPost = lazy(() => import("@/pages/WhyOdooPartnersOutperformBlogPost"));
+const TransportationManagementBlogPost = lazy(() => import("@/pages/TransportationManagementBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -302,6 +303,7 @@ function Router() {
           <Route path="/blog/finding-the-right-odoo-erp-partner-in-saudi-arabia--key-factors-for-success" component={FindingRightOdooPartnerBlogPost} />
           <Route path="/blog/top-5-myths-about-odoo-erp-services-in-saudi-arabia-debunked" component={OdooMythsDebunkedBlogPost} />
           <Route path="/blog/why-odoo-partners-in-ksa-outperform-generic-erp-vendors" component={WhyOdooPartnersOutperformBlogPost} />
+          <Route path="/blog/why-transportation-management-systems-are-crucial-for-saudi-logistics-in-2025" component={TransportationManagementBlogPost} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />
@@ -428,6 +430,7 @@ function Router() {
           <Route path="/ar/blog/finding-the-right-odoo-erp-partner-in-saudi-arabia--key-factors-for-success" component={FindingRightOdooPartnerBlogPost} />
           <Route path="/ar/blog/top-5-myths-about-odoo-erp-services-in-saudi-arabia-debunked" component={OdooMythsDebunkedBlogPost} />
           <Route path="/ar/blog/why-odoo-partners-in-ksa-outperform-generic-erp-vendors" component={WhyOdooPartnersOutperformBlogPost} />
+          <Route path="/ar/blog/why-transportation-management-systems-are-crucial-for-saudi-logistics-in-2025" component={TransportationManagementBlogPost} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>

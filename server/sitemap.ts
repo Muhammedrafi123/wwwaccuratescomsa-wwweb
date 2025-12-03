@@ -2,6 +2,7 @@ import { storage } from "./storage";
 
 // Hardcoded blog posts that are not in the database
 const BLOG_POSTS = [
+  { slug: '/blog/why-transportation-management-systems-are-crucial-for-saudi-logistics-in-2025', date: '2025-12-03' },
   { slug: '/blog/how-ai-is-transforming-site-safety', date: '2025-11-22' },
   { slug: '/blog/odoo-customization-services-saudi-arabia', date: '2025-11-17' },
   { slug: '/blog/odoo-implementation-driving-digital-transformation', date: '2025-11-15' },
