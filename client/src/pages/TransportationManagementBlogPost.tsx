@@ -334,6 +334,15 @@ export default function TransportationManagementBlogPost() {
                     : "To survive and scale, Saudi businesses need more than just GPS; they need a comprehensive digital backbone. Here is why a custom Transportation Management System (TMS) is your most critical asset this year."
                   }
                 </p>
+                <p className={`text-lg text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar'
+                    ? 'تعرف على كيفية أن تطبيقات الويب المخصصة تحل التحديات الفريدة للشركات السعودية في مقالتنا الشاملة: '
+                    : 'Learn how custom web applications solve unique challenges for Saudi businesses in our comprehensive guide: '
+                  }
+                  <Link to={language === 'ar' ? '/ar/blog/custom-web-app-development-saudi-arabia' : '/blog/custom-web-app-development-saudi-arabia'} className="text-primary font-semibold hover:underline">
+                    {language === 'ar' ? 'كيف يحل تطوير تطبيقات الويب المخصصة التحديات الرئيسية' : 'How Custom Web App Development Solves Key Challenges'}
+                  </Link>
+                </p>
               </div>
 
               {/* Lifecycle Section */}
@@ -681,6 +690,13 @@ export default function TransportationManagementBlogPost() {
                   : 'The Benefit: The system acts as a 24/7 compliance officer, sending automated alerts to HR and Operations 30, 60, or 90 days before a document expires. You never pay a fine for a lapsed document again.'
                 }
               </p>
+              <Card className="mb-6 border-l-4 border-l-primary bg-primary/5">
+                <CardContent className="p-6">
+                  <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    <span className="font-semibold">{language === 'ar' ? 'ملاحظة مهمة:' : 'Important Note:'}</span> {language === 'ar' ? ' إذا كنت تستخدم Odoo ERP، فتأكد من أن نظام التطبيق الخاص بك يتكامل بسلاسة.' : ' If you\'re using Odoo ERP, ensure your system integrates seamlessly. '}<Link to={language === 'ar' ? '/ar/blog/odoo-customization-services-saudi-arabia' : '/blog/odoo-customization-services-saudi-arabia'} className="text-primary font-semibold hover:underline">{language === 'ar' ? 'اكتشف خدمات تخصيص Odoo' : 'Discover Odoo customization services'}</Link>
+                  </p>
+                </CardContent>
+              </Card>
 
               {/* Conclusion */}
               <h2 id="conclusion" className={`font-black text-3xl text-[#000000] mb-6 mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
@@ -692,12 +708,58 @@ export default function TransportationManagementBlogPost() {
                   : 'The challenges facing logistics companies in Saudi Arabia are unique. A standard SaaS product from Europe or the US won\'t understand ZATCA e-invoicing or the nuances of Hijri dates.'
                 }
               </p>
+              <p className={`text-lg text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? 'اقرأ عن '
+                  : 'Read about '
+                }
+                <Link to={language === 'ar' ? '/ar/blog/zatca-e-invoicing-fatoorah-guide-2025-for-saudi-arabia' : '/blog/zatca-e-invoicing-fatoorah-guide-2025-for-saudi-arabia'} className="text-primary font-semibold hover:underline">
+                  {language === 'ar' ? 'دليل ZATCA E-Invoicing الشامل' : 'ZATCA E-Invoicing compliance'}
+                </Link>
+                {language === 'ar'
+                  ? ' والمتطلبات المحددة للشركات السعودية.'
+                  : ' and specific requirements for Saudi companies.'
+                }
+              </p>
               <p className={`text-lg text-gray-700 leading-relaxed mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
                   ? 'للنجاح في عام 2025، تحتاج إلى نظام مبني لواقعك. يساعدك تطبيق ويب مخصص من Accurate Management System على تنفيذ خطة إدارة نقل بلا عيوب، مما يمنحك الرؤية والتحكم للنمو.'
                   : 'To succeed in 2025, you need a system built for your reality. A custom web application from Accurate Management System helps you execute a flawless transportation management plan, giving you the visibility and control to grow.'
                 }
               </p>
+
+              {/* Related Content */}
+              <div className="mb-12 p-8 bg-gray-50 rounded-lg">
+                <h3 className={`font-black text-2xl text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'اقرأ المقالات ذات الصلة' : 'Related Articles'}
+                </h3>
+                <div className={`grid md:grid-cols-2 gap-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                  <Link to={language === 'ar' ? '/ar/blog/7-custom-web-applications-transforming-saudi-businesses' : '/blog/7-custom-web-applications-transforming-saudi-businesses'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-primary">
+                    <h4 className="font-semibold text-primary mb-2">
+                      {language === 'ar' ? '7 تطبيقات ويب مخصصة تحول الشركات السعودية' : '7 Custom Web Apps Transforming Saudi Businesses'}
+                    </h4>
+                    <p className="text-gray-600 text-sm">{language === 'ar' ? 'اكتشف 7 حلول مخصصة متكاملة مع Odoo' : 'Discover 7 Odoo-integrated solutions'}</p>
+                  </Link>
+                  <Link to={language === 'ar' ? '/ar/blog/odoo-implementation-driving-digital-transformation' : '/blog/odoo-implementation-driving-digital-transformation'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-primary">
+                    <h4 className="font-semibold text-primary mb-2">
+                      {language === 'ar' ? 'خدمات تنفيذ Odoo في المملكة' : 'Odoo Implementation Services in KSA'}
+                    </h4>
+                    <p className="text-gray-600 text-sm">{language === 'ar' ? 'قيادة التحول الرقمي لأعمالك' : 'Drive digital transformation for your business'}</p>
+                  </Link>
+                  <Link to={language === 'ar' ? '/ar/blog/saudi-companies-migrating-sap-oracle-to-odoo' : '/blog/saudi-companies-migrating-sap-oracle-to-odoo'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-primary">
+                    <h4 className="font-semibold text-primary mb-2">
+                      {language === 'ar' ? 'الترحيل من SAP و Oracle إلى Odoo' : 'Migrate from SAP & Oracle to Odoo'}
+                    </h4>
+                    <p className="text-gray-600 text-sm">{language === 'ar' ? 'وفورات تصل إلى 90% مع نشر أسرع' : 'Up to 90% savings with faster deployment'}</p>
+                  </Link>
+                  <Link to={language === 'ar' ? '/ar/blog/zatca-e-invoicing-fatoorah-guide-2025-for-saudi-arabia' : '/blog/zatca-e-invoicing-fatoorah-guide-2025-for-saudi-arabia'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-primary">
+                    <h4 className="font-semibold text-primary mb-2">
+                      {language === 'ar' ? 'دليل ZATCA E-Invoicing 2025' : 'ZATCA E-Invoicing Guide 2025'}
+                    </h4>
+                    <p className="text-gray-600 text-sm">{language === 'ar' ? 'امتثال الفاتورة الإلكترونية الشامل' : 'Complete e-invoicing compliance'}</p>
+                  </Link>
+                </div>
+              </div>
 
               {/* CTA */}
               <div className={`p-8 bg-gradient-to-r from-primary/5 to-primary/10 rounded-lg mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
@@ -710,12 +772,19 @@ export default function TransportationManagementBlogPost() {
                     : 'Stop relying on guesswork. Build a system that fits your workflow.'
                   }
                 </p>
-                <Link href={language === 'ar' ? '/ar/custom-web-apps/transportation-management' : '/custom-web-apps/transportation-management'}>
-                  <Button className="bg-primary hover:bg-primary/90 text-white">
-                    {language === 'ar' ? 'استكشف حل إدارة النقل' : 'Explore Transportation Management Solution'}
-                    <ChevronRight className={`w-4 h-4 ${language === 'ar' ? 'mr-2' : 'ml-2'}`} />
-                  </Button>
-                </Link>
+                <div className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                  <Link to={language === 'ar' ? '/ar/custom-web-apps/transportation-management' : '/custom-web-apps/transportation-management'}>
+                    <Button className="bg-primary hover:bg-primary/90 text-white">
+                      {language === 'ar' ? 'استكشف الحل' : 'Explore Solution'}
+                      <ChevronRight className={`w-4 h-4 ${language === 'ar' ? 'mr-2' : 'ml-2'}`} />
+                    </Button>
+                  </Link>
+                  <Link to={language === 'ar' ? '/ar/contact' : '/contact'}>
+                    <Button variant="outline">
+                      {language === 'ar' ? 'تواصل معنا' : 'Contact Us'}
+                    </Button>
+                  </Link>
+                </div>
               </div>
             </div>
           </div>
