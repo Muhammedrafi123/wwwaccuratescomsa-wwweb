@@ -27,10 +27,23 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
+import {
+  Dialog,
+  DialogContent,
+  DialogTrigger,
+} from "@/components/ui/dialog";
 import bannerPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767198305.png";
 import thumbnailPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767195631.png";
 import lifecyclePath from "@assets/The_Lifecycle_of_a_Smart_Logistics_Trip_in_Saudi_Arabia_1764767200429.png";
 import manualVsDigitalPath from "@assets/Manual_vs_Digital_in_Transaportation_Management_System_Infogra_1764767202823.png";
+import dashboard1 from "@assets/Dashboard - 1_1761070730806.jpg";
+import aiTripPlanner from "@assets/AI Trip Planner_1761070730805.jpg";
+import liveFleetTracking from "@assets/Live Fleet Tracking_1761070730809.jpg";
+import driversManagement from "@assets/Drivers Management_1761070730807.jpg";
+import driverPerformance from "@assets/Driver Performance Report_1761070730807.jpg";
+import financeOverview from "@assets/Finance Overview_1761070730808.jpg";
+import revenueVsCost from "@assets/Revenue vs Cost Dashboard_1761070730811.jpg";
+import inventoryManagement from "@assets/Inventory Management_1761070730809.jpg";
 
 export default function TransportationManagementBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -285,6 +298,18 @@ export default function TransportationManagementBlogPost() {
                   </li>
                   <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                     <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <a href="#system-features" className="hover:text-primary transition-colors">
+                      {language === 'ar' ? "ميزات النظام الفعلية" : "System Features in Action"}
+                    </a>
+                  </li>
+                  <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                    <a href="#roi" className="hover:text-primary transition-colors">
+                      {language === 'ar' ? "العائد على الاستثمار" : "ROI & Benefits"}
+                    </a>
+                  </li>
+                  <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                    <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                     <a href="#conclusion" className="hover:text-primary transition-colors">
                       {language === 'ar' ? "الخاتمة" : "Conclusion"}
                     </a>
@@ -417,6 +442,212 @@ export default function TransportationManagementBlogPost() {
                     alt={language === 'ar' ? 'المقارنة بين العمليات اليدوية والرقمية في إدارة النقل' : 'Manual vs Digital Transportation Management'} 
                     className="w-full h-auto rounded-lg shadow-md"
                   />
+                </div>
+              </div>
+
+              {/* System Features in Action */}
+              <div id="system-features" className="mb-12 mt-12">
+                <h2 className={`font-black text-3xl text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'ميزات النظام الفعلية' : 'System Features in Action'}
+                </h2>
+
+                {/* Dashboard Overview */}
+                <div className="mb-8">
+                  <h3 className={`font-black text-2xl text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'لوحة المعلومات الرئيسية' : 'Command Center Dashboard'}
+                  </h3>
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={dashboard1} 
+                        alt="Transportation management dashboard" 
+                        className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity mb-4"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img src={dashboard1} alt="Dashboard" className="w-full h-auto" />
+                    </DialogContent>
+                  </Dialog>
+                  <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'مراقبة المركبات النشطة، معدلات التسليم في الوقت المحدد، الإيرادات الشهرية، وهوامش الربح في الوقت الفعلي'
+                      : 'Monitor active vehicles, on-time delivery rates, monthly revenue, and profit margins in real-time'}
+                  </p>
+                </div>
+
+                {/* AI Trip Planner */}
+                <div className="mb-8">
+                  <h3 className={`font-black text-2xl text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'مخطط الرحلات الذكي' : 'AI-Powered Trip Planner'}
+                  </h3>
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={aiTripPlanner} 
+                        alt="AI trip planner interface" 
+                        className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity mb-4"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img src={aiTripPlanner} alt="AI Trip Planner" className="w-full h-auto" />
+                    </DialogContent>
+                  </Dialog>
+                  <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'يحلل النظام حالة المركبة والتوفر والكفاءة وخبرة السائق ونوع الحمولة لتقديم خطط رحلة مثلى'
+                      : 'The system analyzes vehicle condition, availability, efficiency, driver experience, and cargo type to recommend optimal trip plans'}
+                  </p>
+                </div>
+
+                {/* Fleet Tracking */}
+                <div className="mb-8">
+                  <h3 className={`font-black text-2xl text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'تتبع الأسطول المباشر' : 'Live Fleet Tracking'}
+                  </h3>
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={liveFleetTracking} 
+                        alt="Live GPS tracking map" 
+                        className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity mb-4"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img src={liveFleetTracking} alt="Fleet Tracking" className="w-full h-auto" />
+                    </DialogContent>
+                  </Dialog>
+                  <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'تتبع GPS في الوقت الفعلي مع تفاصيل الرحلة، معلومات السائق، مستويات الوقود، السرعة والتقدم'
+                      : 'Real-time GPS tracking with trip details, driver information, fuel levels, speed, and progress'}
+                  </p>
+                </div>
+
+                {/* Driver Management */}
+                <div className="mb-8">
+                  <h3 className={`font-black text-2xl text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'إدارة السائقين والأداء' : 'Driver Management & Performance'}
+                  </h3>
+                  <div className="grid md:grid-cols-2 gap-4 mb-4">
+                    <Dialog>
+                      <DialogTrigger asChild>
+                        <img 
+                          src={driversManagement} 
+                          alt="Driver management dashboard" 
+                          className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity"
+                        />
+                      </DialogTrigger>
+                      <DialogContent className="max-w-5xl">
+                        <img src={driversManagement} alt="Driver Management" className="w-full h-auto" />
+                      </DialogContent>
+                    </Dialog>
+                    <Dialog>
+                      <DialogTrigger asChild>
+                        <img 
+                          src={driverPerformance} 
+                          alt="Driver performance report" 
+                          className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity"
+                        />
+                      </DialogTrigger>
+                      <DialogContent className="max-w-5xl">
+                        <img src={driverPerformance} alt="Driver Performance" className="w-full h-auto" />
+                      </DialogContent>
+                    </Dialog>
+                  </div>
+                  <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'مقاييس شاملة تشمل معدلات التسليم في الوقت المحدد، درجات السلامة، التقييمات وحجم الرحلات'
+                      : 'Comprehensive metrics including on-time rates, safety scores, ratings, and trip volumes'}
+                  </p>
+                </div>
+
+                {/* Financial Management */}
+                <div className="mb-8">
+                  <h3 className={`font-black text-2xl text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'الإدارة المالية الشاملة' : 'Comprehensive Financial Management'}
+                  </h3>
+                  <div className="grid md:grid-cols-2 gap-4 mb-4">
+                    <Dialog>
+                      <DialogTrigger asChild>
+                        <img 
+                          src={financeOverview} 
+                          alt="Finance overview" 
+                          className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity"
+                        />
+                      </DialogTrigger>
+                      <DialogContent className="max-w-5xl">
+                        <img src={financeOverview} alt="Finance Overview" className="w-full h-auto" />
+                      </DialogContent>
+                    </Dialog>
+                    <Dialog>
+                      <DialogTrigger asChild>
+                        <img 
+                          src={revenueVsCost} 
+                          alt="Revenue vs cost dashboard" 
+                          className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity"
+                        />
+                      </DialogTrigger>
+                      <DialogContent className="max-w-5xl">
+                        <img src={revenueVsCost} alt="Revenue vs Cost" className="w-full h-auto" />
+                      </DialogContent>
+                    </Dialog>
+                  </div>
+                  <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'تتبع الإيرادات والتكاليف والربحية مع تكامل SAP سلس'
+                      : 'Track revenue, costs, and profitability with seamless SAP integration'}
+                  </p>
+                </div>
+
+                {/* Inventory Management */}
+                <div className="mb-8">
+                  <h3 className={`font-black text-2xl text-[#000000] mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? 'إدارة المخزون وقطع الغيار' : 'Inventory & Spare Parts Management'}
+                  </h3>
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <img 
+                        src={inventoryManagement} 
+                        alt="Spare parts inventory management" 
+                        className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity mb-4"
+                      />
+                    </DialogTrigger>
+                    <DialogContent className="max-w-5xl">
+                      <img src={inventoryManagement} alt="Inventory Management" className="w-full h-auto" />
+                    </DialogContent>
+                  </Dialog>
+                  <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? 'إدارة مخزون قطع الغيار مع تنبيهات تلقائية للمخزون المنخفض والحرج وتتبع قيمة المخزون'
+                      : 'Manage spare parts inventory with automatic low and critical stock alerts and inventory value tracking'}
+                  </p>
+                </div>
+              </div>
+
+              {/* ROI Section */}
+              <div id="roi" className="mb-12 mt-12 bg-gradient-to-r from-primary/5 to-primary/10 p-8 rounded-lg">
+                <h2 className={`font-black text-3xl text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                  {language === 'ar' ? 'العائد على الاستثمار النموذجي' : 'Typical ROI Results'}
+                </h2>
+                <div className="grid md:grid-cols-3 gap-6">
+                  <div className={`text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                    <div className="text-4xl font-black text-primary mb-2">25%</div>
+                    <p className="text-gray-700">
+                      {language === 'ar' ? 'تقليل تكاليف الوقود' : 'Fuel Cost Reduction'}
+                    </p>
+                  </div>
+                  <div className={`text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                    <div className="text-4xl font-black text-primary mb-2">96.5%</div>
+                    <p className="text-gray-700">
+                      {language === 'ar' ? 'معدل التسليم في الوقت المحدد' : 'On-Time Delivery Rate'}
+                    </p>
+                  </div>
+                  <div className={`text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                    <div className="text-4xl font-black text-primary mb-2">33%</div>
+                    <p className="text-gray-700">
+                      {language === 'ar' ? 'هامش ربح محسّن' : 'Improved Profit Margin'}
+                    </p>
+                  </div>
                 </div>
               </div>
 
