@@ -27,8 +27,8 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-import bannerPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767195631.png";
-import thumbnailPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767198305.png";
+import bannerPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767198305.png";
+import thumbnailPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767195631.png";
 import lifecyclePath from "@assets/The_Lifecycle_of_a_Smart_Logistics_Trip_in_Saudi_Arabia_1764767200429.png";
 import manualVsDigitalPath from "@assets/Manual_vs_Digital_in_Transaportation_Management_System_Infogra_1764767202823.png";
 

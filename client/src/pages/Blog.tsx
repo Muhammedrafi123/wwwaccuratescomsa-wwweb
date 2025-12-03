@@ -66,7 +66,7 @@ import odoERPSystemThumbnailPath from "@assets/What is the Odoo ERP System How S
 import findingRightPartnerThumbnailPath from "@assets/Finding the Right Odoo ERP Partner in Saudi Arabia Key Factors for Success Thumbnail_1764530272323.png";
 import odoooMythsThumbnailPath from "@assets/Top 5 Myths About Odoo ERP Services in Saudi Arabia (Debunked) Thumbnail_1764530694927.png";
 import whyOdooPartnersThumbnailPath from "@assets/Why Odoo Partners in KSA Outperform Generic ERP Vendors Thumbnail_1764531883061.png";
-import transportationManagementThumbnailPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767198305.png";
+import transportationManagementThumbnailPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767195631.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
