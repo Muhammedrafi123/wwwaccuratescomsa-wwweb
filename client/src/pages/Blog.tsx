@@ -66,8 +66,22 @@ import odoERPSystemThumbnailPath from "@assets/What is the Odoo ERP System How S
 import findingRightPartnerThumbnailPath from "@assets/Finding the Right Odoo ERP Partner in Saudi Arabia Key Factors for Success Thumbnail_1764530272323.png";
 import odoooMythsThumbnailPath from "@assets/Top 5 Myths About Odoo ERP Services in Saudi Arabia (Debunked) Thumbnail_1764530694927.png";
 import whyOdooPartnersThumbnailPath from "@assets/Why Odoo Partners in KSA Outperform Generic ERP Vendors Thumbnail_1764531883061.png";
+import transportationManagementThumbnailPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767198305.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "why-transportation-management-systems-are-crucial-for-saudi-logistics-in-2025",
+    title: "Why Transportation Management Systems Are Crucial For Saudi Logistics in 2025",
+    titleAr: "لماذا أنظمة إدارة النقل حاسمة للخدمات اللوجستية السعودية في 2025",
+    excerpt: "Discover why custom Transportation Management Systems are crucial for Saudi logistics companies. From route optimization to ZATCA compliance, solutions designed for KSA.",
+    excerptAr: "اكتشف لماذا أنظمة إدارة النقل المخصصة حاسمة للشركات اللوجستية السعودية. من إدارة المسارات إلى الامتثال ZATCA، حلول مصممة للملكة.",
+    date: "2025-12-03",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "Transportation",
+    categoryAr: "النقل واللوجستيات",
+    thumbnail: <img src={transportationManagementThumbnailPath} alt="Why Transportation Management Systems Are Crucial For Saudi Logistics in 2025" className="w-full h-full object-cover" />
+  },
   {
     id: "why-odoo-partners-in-ksa-outperform-generic-erp-vendors",
     title: "Why Odoo Partners in KSA Outperform Generic ERP Vendors",
