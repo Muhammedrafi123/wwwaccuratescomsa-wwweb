@@ -67,8 +67,22 @@ import findingRightPartnerThumbnailPath from "@assets/Finding the Right Odoo ERP
 import odoooMythsThumbnailPath from "@assets/Top 5 Myths About Odoo ERP Services in Saudi Arabia (Debunked) Thumbnail_1764530694927.png";
 import whyOdooPartnersThumbnailPath from "@assets/Why Odoo Partners in KSA Outperform Generic ERP Vendors Thumbnail_1764531883061.png";
 import transportationManagementThumbnailPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767195631.png";
+import whatsAppTicketingThumbnailPath from "@assets/Accurates_Thumbnails_1765005491908.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "real-conversations-real-help-why-whatsapp-ticketing-just-makes-sense",
+    title: "Real Conversations, Real Help: Why WhatsApp Ticketing Just Makes Sense",
+    titleAr: "محادثات حقيقية، مساعدة حقيقية: لماذا تطبيق WhatsApp للتذاكر أمر منطقي",
+    excerpt: "Transform your customer support with WhatsApp Ticketing. Organize customer conversations into traceable, professional support tickets. The simple way to improve customer service efficiency.",
+    excerptAr: "حول محادثات العملاء إلى تذاكر دعم منظمة واحترافية. الطريقة البسيطة لتحسين كفاءة خدمة العملاء باستخدام WhatsApp.",
+    date: "2025-12-06",
+    readTime: "8 min read",
+    readTimeAr: "8 دقائق قراءة",
+    category: "Customer Support",
+    categoryAr: "دعم العملاء",
+    thumbnail: <img src={whatsAppTicketingThumbnailPath} alt="Real Conversations, Real Help: Why WhatsApp Ticketing Just Makes Sense" className="w-full h-full object-cover" />
+  },
   {
     id: "why-transportation-management-systems-are-crucial-for-saudi-logistics-in-2025",
     title: "Why Transportation Management Systems Are Crucial For Saudi Logistics in 2025",
