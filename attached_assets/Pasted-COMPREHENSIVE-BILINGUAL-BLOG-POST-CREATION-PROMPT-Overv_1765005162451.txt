@@ -1,0 +1,141 @@
+COMPREHENSIVE BILINGUAL BLOG POST CREATION PROMPT
+Overview
+Create a comprehensive, SEO-optimized blog post with the following structure. The blog must be fully bilingual (English/Arabic), include interactive screenshots, and follow the existing blog guidelines.
+Blog Structure Template
+1. File Setup
+Create: client/src/pages/[BlogPostName]BlogPost.tsx
+Import all assets from @assets/ directory
+Use Dialog components from shadcn/ui for clickable full-screen image viewing
+2. Essential Imports
+- useState from React
+- SEO component
+- Button, Card, CardContent
+- Link from wouter
+- Icons: Calendar, Clock, User, Linkedin, Mail, Share2, ChevronRight, Copy, X, Phone, Twitter, etc.
+- useLanguage hook
+- useHreflang hook
+- Popover components (for share functionality)
+- Dialog components (for image viewing)
+3. Blog Post Sections (In Order)
+Banner Section - Full-width hero image
+Header Section - Title, metadata, author info, certification badge, Table of Contents
+Introduction - Hook with link to related blog
+Main Content Sections (3-5 detailed sections with):
+H2 headings with section IDs
+Descriptive paragraphs (bilingual)
+Info cards (colored backgrounds: blue-50, amber-50, green-50)
+Bulleted lists with bold labels
+Lifecycle/Diagram Section - Large infographic image
+Manual vs Digital Section - Comparison infographic
+System Features in Action - 6-8 clickable screenshot sections with:
+H3 subheadings
+Dialog-wrapped images
+Descriptive text below each
+Grid layout (md:grid-cols-2 for pairs)
+ROI/Results Section - Gradient background with 3 metric cards
+Related Articles Section - 4-post grid with links to related blogs
+Conclusion - 2-3 paragraphs ending with ZATCA/compliance link
+Call-to-Action - Dual buttons: "Explore Solution" + "Contact Us"
+4. Bilingual Implementation
+Wrap ALL text in ternary: {language === 'ar' ? 'Arabic text' : 'English text'}
+Add RTL classes: ${language === 'ar' ? 'text-right' : ''}
+Add flex-reverse for Arabic: ${language === 'ar' ? 'flex-row-reverse' : ''}
+Adjust margin directions: ${language === 'ar' ? 'ml-2' : 'mr-2'}
+5. Share Functionality
+Include Popover with buttons for:
+Twitter
+LinkedIn
+Email
+WhatsApp
+Phone Call
+Copy Link (with "Copied!" feedback)
+6. Image Requirements
+Banner image (top hero)
+Thumbnail image (for blog listing)
+1-2 Infographic images (lifecycle, comparison, etc.)
+6-8 Application screenshot images (dashboard, features, etc.)
+All imported as: import imageName from "@assets/filename.jpg";
+7. Interactive Elements
+Use Dialog + DialogTrigger for all screenshots (click to enlarge)
+Add hover effects: cursor-pointer hover:opacity-90 transition-opacity
+Info cards with colored backgrounds and icon spacing
+8. Internal Linking Strategy
+Introduction: Link to related foundational blog
+Compliance/Odoo section: Link to "Odoo Customization Services"
+Conclusion: Link to ZATCA/relevant compliance blog
+Related Articles section: Link to 4 most relevant blogs
+CTA: Link to solution page + contact page
+9. Metadata & SEO
+Structured data (BlogPosting schema)
+hreflang tags for bilingual versions
+Meta description
+OG tags for social sharing
+Title pattern: "[Topic] [Key Benefit/Context]"
+10. Styling Classes
+Use Tailwind: text-4xl lg:text-5xl font-black
+Primary color references: text-primary, bg-primary/10, border-l-primary
+Gradient backgrounds: from-primary/5 to-primary/10
+Prose classes for content: prose prose-lg
+Shadow for images: rounded-lg shadow-md
+11. Component Patterns
+Card component for highlighted information
+Gradient sections for ROI/benefits
+Grid layouts for multi-column content (md:grid-cols-2, md:grid-cols-3)
+Button variants: primary, outline, secondary
+Icons from lucide-react for visual hierarchy
+12. Route Registration
+After creating the component:
+Add lazy import to App.tsx
+Register route: /blog/[slug] and /ar/blog/[slug]
+Add entry to Blog.tsx BLOG_POSTS array with metadata
+
+Typical Blog Post Structure Example
+Blog Post Name: "Why [Topic] Are Crucial For [Industry] in 2025"
+Sections:
+1. Introduction + Related link
+2. Problem/Challenge section (with icon list)
+3. Solution section (with icon list)
+4. Lifecycle/Process diagram
+5. Feature 1 (with screenshot)
+6. Feature 2 (with screenshot)
+7. Comparison infographic
+8. Feature 3 (with screenshot)
+9. Feature 4 (with screenshot)
+10. ROI metrics (3 stats)
+11. Why It Matters (2-3 paragraphs)
+12. Related Articles (4-post grid)
+13. Conclusion + Compliance link
+14. CTAs (Explore + Contact)
+
+Key Reusable Patterns
+Bilingual Text Block:
+<p className={`text-lg text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+ {language === 'ar' ? 'Arabic text here' : 'English text here'}
+</p>
+Clickable Screenshot with Dialog:
+<Dialog>
+ <DialogTrigger asChild>
+   <img src={imageVariable} alt="Description" className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity mb-4" />
+ </DialogTrigger>
+ <DialogContent className="max-w-5xl">
+   <img src={imageVariable} alt="Full view" className="w-full h-auto" />
+ </DialogContent>
+</Dialog>
+Info Card:
+<Card className="mb-6 bg-blue-50">
+ <CardContent className="p-6">
+   <h3 className={`font-black text-xl mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+     {language === 'ar' ? 'Arabic heading' : 'English heading'}
+   </h3>
+   <ul className={`space-y-2 text-gray-700 ${language === 'ar' ? 'text-right list-inside' : 'ml-6'}`}>
+     <li><span className="font-semibold">Label:</span> Description text</li>
+   </ul>
+ </CardContent>
+</Card>
+Related Articles Grid:
+<div className={`grid md:grid-cols-2 gap-4 ${language === 'ar' ? 'text-right' : ''}`}>
+ <Link to={language === 'ar' ? '/ar/blog/slug' : '/blog/slug'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-primary">
+   <h4 className="font-semibold text-primary mb-2">{language === 'ar' ? 'Title AR' : 'Title EN'}</h4>
+   <p className="text-gray-600 text-sm">{language === 'ar' ? 'Excerpt AR' : 'Excerpt EN'}</p>
+ </Link>
+</div>
