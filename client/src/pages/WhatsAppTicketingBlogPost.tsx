@@ -33,8 +33,8 @@ import {
 } from "@/components/ui/dialog";
 import bannerPath from "@assets/Accurates_Banners_1765005491907.png";
 import thumbnailPath from "@assets/Accurates_Thumbnails_1765005491908.png";
-import oldVsNewPath from "@assets/Accurates_Gemini_Infographic_(2)_1765005491910.png";
-import journeyPath from "@assets/Accurates_Gemini_Infographic_(1)_1765005491911.png";
+import traditionalVsWhatsAppPath from "@assets/Traditional_Channel_vs_Whatsapp_Ticketing_Infographic_1765131307150.png";
+import ingredientsPath from "@assets/Ingredients_for_a_Whatsapp_System_1765131307148.png";
 
 export default function WhatsAppTicketingBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -328,13 +328,13 @@ export default function WhatsAppTicketingBlogPost() {
                 <Dialog>
                   <DialogTrigger asChild>
                     <img 
-                      src={oldVsNewPath}
-                      alt={language === 'ar' ? "المقارنة بين الطريقة القديمة والجديدة" : "Old Way vs New Way Comparison"}
+                      src={traditionalVsWhatsAppPath}
+                      alt={language === 'ar' ? "المقارنة بين القنوات التقليدية وWhatsApp" : "Traditional Channels vs WhatsApp Ticketing"}
                       className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity mb-4"
                     />
                   </DialogTrigger>
                   <DialogContent className="max-w-5xl">
-                    <img src={oldVsNewPath} alt="Comparison" className="w-full h-auto" />
+                    <img src={traditionalVsWhatsAppPath} alt="Comparison" className="w-full h-auto" />
                   </DialogContent>
                 </Dialog>
               </div>
@@ -396,21 +396,18 @@ export default function WhatsAppTicketingBlogPost() {
                 </CardContent>
               </Card>
 
-              {/* Journey Section */}
+              {/* Ingredients Section */}
               <div className="mb-12">
-                <h2 className={`font-black text-3xl text-[#000000] mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
-                  {language === 'ar' ? "رحلة سلسة: 4 خطوات نحو الحل" : "The Smooth Journey: 4 Steps to Resolution"}
-                </h2>
                 <Dialog>
                   <DialogTrigger asChild>
                     <img 
-                      src={journeyPath}
-                      alt={language === 'ar' ? "رحلة حل التذكرة الخمسة" : "The 4-Step Resolution Journey"}
+                      src={ingredientsPath}
+                      alt={language === 'ar' ? "المكونات الأساسية لنظام WhatsApp الرائع" : "Key Ingredients for a Great WhatsApp System"}
                       className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity mb-4"
                     />
                   </DialogTrigger>
                   <DialogContent className="max-w-5xl">
-                    <img src={journeyPath} alt="Journey" className="w-full h-auto" />
+                    <img src={ingredientsPath} alt="Ingredients" className="w-full h-auto" />
                   </DialogContent>
                 </Dialog>
               </div>
