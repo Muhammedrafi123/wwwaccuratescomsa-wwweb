@@ -84,7 +84,7 @@ export default function WhatsAppTicketingBlogPost() {
     "image": bannerPath,
     "author": {
       "@type": "Person",
-      "name": language === 'ar' ? "فريق Accurates" : "Accurates Team",
+      "name": "Abin CI",
       "jobTitle": language === 'ar'
         ? "متخصصو حلول دعم العملاء"
         : "Customer Support Solutions Specialists",
@@ -159,7 +159,7 @@ export default function WhatsAppTicketingBlogPost() {
                 </div>
                 <div className="flex items-center gap-2">
                   <User className="w-4 h-4 text-primary" />
-                  <span className="text-sm">{language === 'ar' ? 'فريق Accurates' : 'Accurates Team'}</span>
+                  <span className="text-sm">Abin CI</span>
                 </div>
               </div>
 
