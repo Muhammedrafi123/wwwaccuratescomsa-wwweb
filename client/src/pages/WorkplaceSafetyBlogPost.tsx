@@ -544,26 +544,26 @@ export default function WorkplaceSafetyBlogPost() {
                   {language === 'ar' ? "اقرأ المقالات ذات الصلة" : "Related Articles"}
                 </h3>
                 <div className={`grid md:grid-cols-2 gap-4 ${language === 'ar' ? 'text-right' : ''}`}>
-                  <Link to={language === 'ar' ? '/ar/blog/how-ai-is-transforming-site-safety' : '/blog/how-ai-is-transforming-site-safety'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-orange-500">
-                    <h4 className="font-semibold text-orange-600 mb-2">
+                  <Link to={language === 'ar' ? '/ar/blog/how-ai-is-transforming-site-safety' : '/blog/how-ai-is-transforming-site-safety'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-primary">
+                    <h4 className="font-semibold text-primary mb-2">
                       {language === 'ar' ? 'كيف يحول الذكاء الاصطناعي سلامة الموقع' : 'How AI Is Transforming Site-Safety'}
                     </h4>
                     <p className="text-gray-600 text-sm">{language === 'ar' ? 'الحماية الاستباقية والكشف الذكي عن الأخطار' : 'Proactive protection and intelligent hazard detection'}</p>
                   </Link>
-                  <Link to={language === 'ar' ? '/ar/blog/7-custom-web-applications-transforming-saudi-businesses' : '/blog/7-custom-web-applications-transforming-saudi-businesses'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-orange-500">
-                    <h4 className="font-semibold text-orange-600 mb-2">
+                  <Link to={language === 'ar' ? '/ar/blog/7-custom-web-applications-transforming-saudi-businesses' : '/blog/7-custom-web-applications-transforming-saudi-businesses'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-primary">
+                    <h4 className="font-semibold text-primary mb-2">
                       {language === 'ar' ? '7 تطبيقات ويب مخصصة تحول الشركات السعودية' : '7 Custom Web Apps Transforming Saudi Businesses'}
                     </h4>
                     <p className="text-gray-600 text-sm">{language === 'ar' ? 'حلول مخصصة لتحديات الأعمال' : 'Tailored solutions for business challenges'}</p>
                   </Link>
-                  <Link to={language === 'ar' ? '/ar/custom-web-apps/workplace-safety' : '/custom-web-apps/workplace-safety'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-orange-500">
-                    <h4 className="font-semibold text-orange-600 mb-2">
+                  <Link to={language === 'ar' ? '/ar/custom-web-apps/workplace-safety' : '/custom-web-apps/workplace-safety'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-primary">
+                    <h4 className="font-semibold text-primary mb-2">
                       {language === 'ar' ? 'حل سلامة الموقع' : 'Workplace Safety Solution'}
                     </h4>
                     <p className="text-gray-600 text-sm">{language === 'ar' ? 'منصة رقمية متكاملة لإدارة السلامة' : 'Integrated digital platform for safety management'}</p>
                   </Link>
-                  <Link to={language === 'ar' ? '/ar/blog/custom-web-app-development-saudi-arabia' : '/blog/custom-web-app-development-saudi-arabia'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-orange-500">
-                    <h4 className="font-semibold text-orange-600 mb-2">
+                  <Link to={language === 'ar' ? '/ar/blog/custom-web-app-development-saudi-arabia' : '/blog/custom-web-app-development-saudi-arabia'} className="p-4 bg-white rounded-lg hover:shadow-md transition-shadow border-l-4 border-l-primary">
+                    <h4 className="font-semibold text-primary mb-2">
                       {language === 'ar' ? 'حل التحديات مع تطبيقات الويب المخصصة' : 'Custom Web App Development Solutions'}
                     </h4>
                     <p className="text-gray-600 text-sm">{language === 'ar' ? 'تجاوز حدود البرامج العامة' : 'Go beyond generic software limitations'}</p>
