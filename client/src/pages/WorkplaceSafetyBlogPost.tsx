@@ -37,6 +37,10 @@ import bannerPath from "@assets/Why_Your_Company_Needs_Workplace_Safety_Reportin
 import thumbnailPath from "@assets/Why_Your_Company_Needs_Workplace_Safety_Reporting_Software_Thu_1765132714560.png";
 import manualVsDigitalPath from "@assets/Manual_vs_Digital_Safety_Infographic_1765133702222.png";
 import incidentFlowPath from "@assets/Digital_Safety_Incident_Flow_Infographic_1765133702223.png";
+import dashboardOverview1 from "@assets/Dashboard Overview - 1_1761069876963.jpg";
+import dashboardOverview2 from "@assets/Dashboard Overview - 2_1761069876964.jpg";
+import liveViolationDetection from "@assets/Live Violation Detection_1761069876965.jpg";
+import safetyReports from "@assets/Safety Reports_1761069876966.jpg";
 
 export default function WorkplaceSafetyBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -274,6 +278,12 @@ export default function WorkplaceSafetyBlogPost() {
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <a href="#conclusion" className="hover:text-primary transition-colors">
                         {language === 'ar' ? "الخاتمة" : "Conclusion"}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#action" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? "الحل في الواقع" : "Solution in Action"}
                       </a>
                     </li>
                   </ul>
@@ -594,6 +604,119 @@ export default function WorkplaceSafetyBlogPost() {
                     </tr>
                   </tbody>
                 </table>
+              </div>
+
+              {/* Features in Action Section */}
+              <h2 id="action" className={`font-black text-3xl text-[#000000] mb-6 mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "الحل في الواقع: المنصة في العمل" : "The Solution in Action: Platform Showcase"}
+              </h2>
+              <p className={`text-lg text-gray-700 leading-relaxed mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "إليك كيف تعمل منصة السلامة الشاملة:"
+                  : "Here's how the comprehensive safety platform works:"
+                }
+              </p>
+
+              <div className="grid md:grid-cols-2 gap-6 mb-8">
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <div className="cursor-pointer group">
+                      <img 
+                        src={dashboardOverview1}
+                        alt={language === 'ar' ? 'لوحة المعلومات الشاملة' : 'Comprehensive Dashboard Overview'}
+                        className="w-full h-auto rounded-lg shadow-md group-hover:shadow-lg transition-shadow"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <p className={`text-sm text-gray-600 mt-2 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'اضغط للتكبير' : 'Click to enlarge'}
+                      </p>
+                    </div>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-4xl w-full max-h-[90vh] overflow-auto">
+                    <img 
+                      src={dashboardOverview1}
+                      alt={language === 'ar' ? 'لوحة المعلومات الشاملة' : 'Comprehensive Dashboard Overview'}
+                      className="w-full h-auto"
+                      decoding="async"
+                    />
+                  </DialogContent>
+                </Dialog>
+
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <div className="cursor-pointer group">
+                      <img 
+                        src={liveViolationDetection}
+                        alt={language === 'ar' ? 'كشف الانتهاكات المباشر' : 'Real-Time Violation Detection'}
+                        className="w-full h-auto rounded-lg shadow-md group-hover:shadow-lg transition-shadow"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <p className={`text-sm text-gray-600 mt-2 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'اضغط للتكبير' : 'Click to enlarge'}
+                      </p>
+                    </div>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-4xl w-full max-h-[90vh] overflow-auto">
+                    <img 
+                      src={liveViolationDetection}
+                      alt={language === 'ar' ? 'كشف الانتهاكات المباشر' : 'Real-Time Violation Detection'}
+                      className="w-full h-auto"
+                      decoding="async"
+                    />
+                  </DialogContent>
+                </Dialog>
+
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <div className="cursor-pointer group">
+                      <img 
+                        src={safetyReports}
+                        alt={language === 'ar' ? 'تقارير السلامة المتقدمة' : 'Advanced Safety Reports'}
+                        className="w-full h-auto rounded-lg shadow-md group-hover:shadow-lg transition-shadow"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <p className={`text-sm text-gray-600 mt-2 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'اضغط للتكبير' : 'Click to enlarge'}
+                      </p>
+                    </div>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-4xl w-full max-h-[90vh] overflow-auto">
+                    <img 
+                      src={safetyReports}
+                      alt={language === 'ar' ? 'تقارير السلامة المتقدمة' : 'Advanced Safety Reports'}
+                      className="w-full h-auto"
+                      decoding="async"
+                    />
+                  </DialogContent>
+                </Dialog>
+
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <div className="cursor-pointer group">
+                      <img 
+                        src={dashboardOverview2}
+                        alt={language === 'ar' ? 'التحليلات والرؤى' : 'Analytics & Insights'}
+                        className="w-full h-auto rounded-lg shadow-md group-hover:shadow-lg transition-shadow"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <p className={`text-sm text-gray-600 mt-2 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'اضغط للتكبير' : 'Click to enlarge'}
+                      </p>
+                    </div>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-4xl w-full max-h-[90vh] overflow-auto">
+                    <img 
+                      src={dashboardOverview2}
+                      alt={language === 'ar' ? 'التحليلات والرؤى' : 'Analytics & Insights'}
+                      className="w-full h-auto"
+                      decoding="async"
+                    />
+                  </DialogContent>
+                </Dialog>
               </div>
 
               {/* Related Articles */}
