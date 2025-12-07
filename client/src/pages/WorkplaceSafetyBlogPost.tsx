@@ -33,11 +33,8 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { initImageOptimizations } from "@/utils/imageOptimization";
-
-// Placeholder imports for banner, thumbnails and infographics - to be provided next iteration
-const bannerPath = "/placeholder-banner.png";
-const traditionalSafetyPath = "/placeholder-infographic-1.png";
-const benefitsPath = "/placeholder-infographic-2.png";
+import bannerPath from "@assets/Why_Your_Company_Needs_Workplace_Safety_Reporting_Software_Ban_1765132712476.png";
+import thumbnailPath from "@assets/Why_Your_Company_Needs_Workplace_Safety_Reporting_Software_Thu_1765132714560.png";
 
 export default function WorkplaceSafetyBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -130,20 +127,14 @@ export default function WorkplaceSafetyBlogPost() {
 
       <main className={language === 'ar' ? 'rtl' : 'ltr'}>
         {/* Banner Section */}
-        <section className="relative w-full h-[400px] md:h-[500px] overflow-hidden bg-gray-200">
-          {bannerPath !== "/placeholder-banner.png" ? (
-            <img 
-              src={bannerPath} 
-              alt={language === 'ar' ? "برنامج تقارير سلامة الموقع" : "Workplace Safety Reporting Software"}
-              className="w-full h-full object-cover"
-              loading="eager"
-              decoding="async"
-            />
-          ) : (
-            <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-orange-100 to-orange-50">
-              <p className="text-gray-500">{language === 'ar' ? "صورة البانر قادمة قريباً" : "Banner image coming soon"}</p>
-            </div>
-          )}
+        <section className="relative w-full h-[400px] md:h-[500px] overflow-hidden">
+          <img 
+            src={bannerPath} 
+            alt={language === 'ar' ? "برنامج تقارير سلامة الموقع" : "Workplace Safety Reporting Software"}
+            className="w-full h-full object-cover"
+            loading="eager"
+            decoding="async"
+          />
         </section>
 
         {/* Header Section */}
@@ -151,7 +142,7 @@ export default function WorkplaceSafetyBlogPost() {
           <div className="container mx-auto px-4">
             <div className="max-w-5xl mx-auto">
               <div className={`flex flex-wrap items-center gap-3 mb-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
-                <span className="inline-block bg-orange-100 text-orange-700 text-sm px-3 py-1 rounded-full font-black">
+                <span className="inline-block bg-primary/10 text-primary text-sm px-3 py-1 rounded-full font-black">
                   {language === 'ar' ? 'سلامة الموقع' : 'Workplace Safety'}
                 </span>
                 <div className={`flex items-center text-gray-500 text-sm ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
@@ -299,14 +290,14 @@ export default function WorkplaceSafetyBlogPost() {
               <div id="introduction" className="mb-12">
                 <p className={`text-lg text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
-                    ? "في عالم اليوم سريع الخطى، سلامة الموقع ليست خيارية — إنها ضرورية. ومع ذلك، تعتمد العديد من المنظمات على قوائم التحقق الورقية ودفاتر السجلات اليدوية والجداول الإلكترونية لتتبع الحوادث والمخاطر. هذه العملية بطيئة وعرضة للأخطاء ولا تسمح بالاستجابة السريعة."
-                    : "In today's fast-paced industrial, construction, and manufacturing environments, workplace safety is non-negotiable. Yet many organizations still rely on paper-based checklists, manual incident logs, and spreadsheets to track hazards — a cumbersome, error-prone, and slow-to-respond process."
+                    ? "في عالم اليوم سريع الخطى، سلامة الموقع ليست اختيارية. إنها ضرورية. ومع ذلك، تعتمد العديد من المنظمات على قوائم التحقق الورقية ودفاتر السجلات اليدوية والجداول الإلكترونية لتتبع الحوادث والمخاطر. هذه العملية بطيئة وعرضة للأخطاء ولا تسمح بالاستجابة السريعة."
+                    : "In today's industrial, construction, and manufacturing environments, workplace safety is essential. Yet many organizations still rely on paper checklists, manual incident logs, and spreadsheets to track hazards. This process is slow, error-prone, and prevents quick response."
                   }
                 </p>
                 <p className={`text-lg text-gray-700 leading-relaxed mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
-                    ? "هذا هو المكان الذي يأتي فيه برنامج تقارير سلامة الموقع. بدلاً من الأوراق والجداول، يمكنك رقمنة الإبلاغ عن الحوادث والمخاطر والفحوصات والعمليات التدقيقية — تحويل إدارة السلامة من نشاط سلبي إلى استباقي. تساعد منصات السلامة الحديثة الشركات على تحديد المخاطر مبكراً والاستجابة بسرعة للحوادث وبناء ثقافة سلامة قوية عبر الفرق والمواقع."
-                    : "That's where workplace safety reporting software makes a difference. By digitizing safety reporting, hazard logging, compliance documentation, audits, and inspections, it transforms safety management from reactive to proactive. Modern safety platforms help companies identify risks early, respond quickly to incidents, and maintain a robust safety culture across teams and sites."
+                    ? "هذا هو المكان الذي يأتي فيه برنامج تقارير سلامة الموقع. بدلاً من الأوراق والجداول، يمكنك رقمنة الإبلاغ عن الحوادث والمخاطر والفحوصات والعمليات التدقيقية. يحول هذا إدارة السلامة من رد الفعل إلى الوقاية. تساعد منصات السلامة الحديثة الشركات على تحديد المخاطر مبكراً والاستجابة بسرعة للحوادث وبناء ثقافة سلامة قوية عبر الفرق والمواقع."
+                    : "That's where workplace safety reporting software helps. By digitizing safety reporting, hazard logging, compliance documentation, audits, and inspections, it shifts safety management from reacting to incidents to preventing them. Modern safety platforms help companies identify risks early, respond quickly to incidents, and maintain a strong safety culture across teams and sites."
                   }
                 </p>
               </div>
@@ -346,7 +337,7 @@ export default function WorkplaceSafetyBlogPost() {
                     <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <AlertTriangle className={`w-5 h-5 text-red-500 flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
                       <div>
-                        <span className="font-semibold">{language === 'ar' ? 'فشل امتثالي:' : 'Compliance Failure:'}</span> {language === 'ar' ? 'عند التدقيق، لا يمكنك إثبات أنك تابعت الإجراءات الصحيحة — البيانات مشتتة أو مفقودة.' : 'During audits, you can\'t prove you followed proper procedures — data is scattered or lost.'}
+                        <span className="font-semibold">{language === 'ar' ? 'فشل امتثالي:' : 'Compliance Failure:'}</span> {language === 'ar' ? 'عند التدقيق، لا يمكنك إثبات أنك تابعت الإجراءات الصحيحة. البيانات مشتتة أو مفقودة.' : 'During audits, you can\'t prove you followed proper procedures. Data is scattered or lost.'}
                       </div>
                     </li>
                   </ul>
@@ -359,8 +350,8 @@ export default function WorkplaceSafetyBlogPost() {
               </h2>
               <p className={`text-lg text-gray-700 leading-relaxed mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
-                  ? "برنامج تقارير سلامة الموقع الشامل يتيح:"
-                  : "A comprehensive safety reporting software enables:"
+                  ? "برنامج تقارير سلامة الموقع الشامل يوفر:"
+                  : "Comprehensive safety reporting software provides:"
                 }
               </p>
 
@@ -602,7 +593,7 @@ export default function WorkplaceSafetyBlogPost() {
               </p>
 
               {/* CTA */}
-              <div className={`p-8 bg-gradient-to-r from-orange-50 to-orange-100 rounded-lg mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
+              <div className={`p-8 bg-gradient-to-r from-primary/5 to-primary/10 rounded-lg mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
                 <h3 className={`font-black text-2xl mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar' ? 'هل أنت مستعد لتحسين سلامة موقعك؟' : 'Ready to Improve Your Workplace Safety?'}
                 </h3>
@@ -614,7 +605,7 @@ export default function WorkplaceSafetyBlogPost() {
                 </p>
                 <div className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                   <Link to={language === 'ar' ? '/ar/custom-web-apps/workplace-safety' : '/custom-web-apps/workplace-safety'}>
-                    <Button className="bg-orange-600 hover:bg-orange-700 text-white">
+                    <Button className="bg-primary hover:bg-primary/90 text-white">
                       {language === 'ar' ? 'استكشف الحل' : 'Explore Solution'}
                       <ChevronRight className={`w-4 h-4 ${language === 'ar' ? 'mr-2' : 'ml-2'}`} />
                     </Button>

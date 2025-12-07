@@ -68,6 +68,7 @@ import odoooMythsThumbnailPath from "@assets/Top 5 Myths About Odoo ERP Services
 import whyOdooPartnersThumbnailPath from "@assets/Why Odoo Partners in KSA Outperform Generic ERP Vendors Thumbnail_1764531883061.png";
 import transportationManagementThumbnailPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767195631.png";
 import whatsAppTicketingThumbnailPath from "@assets/Accurates_Thumbnails_1765005491908.png";
+import workplaceSafetyThumbnailPath from "@assets/Why_Your_Company_Needs_Workplace_Safety_Reporting_Software_Thu_1765132714560.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
@@ -81,7 +82,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "10 دقائق قراءة",
     category: "Workplace Safety",
     categoryAr: "سلامة الموقع",
-    thumbnail: <div className="w-full h-full bg-gradient-to-br from-orange-100 to-orange-50 flex items-center justify-center"><span className="text-orange-700 font-black">Workplace Safety</span></div>
+    thumbnail: <img src={workplaceSafetyThumbnailPath} alt="Why Your Company Needs Workplace Safety Reporting Software" className="w-full h-full object-cover" />
   },
   {
     id: "real-conversations-real-help-why-whatsapp-ticketing-just-makes-sense",
