@@ -86,8 +86,8 @@ export default function WhatsAppTicketingBlogPost() {
       "@type": "Person",
       "name": "Abin CI",
       "jobTitle": language === 'ar'
-        ? "متخصصو حلول دعم العملاء"
-        : "Customer Support Solutions Specialists",
+        ? "متخصص تطبيقات الويب المخصصة / استشاري Odoo الوظيفي"
+        : "Custom Web App Specialist / Odoo Implementation Functional Consultant",
       "worksFor": {
         "@type": "Organization",
         "name": language === 'ar' ? "أنظمة الإدارة الدقيقة" : "Accurate Management Systems"
@@ -173,8 +173,8 @@ export default function WhatsAppTicketingBlogPost() {
                   </h3>
                   <p className="text-gray-600 text-sm mb-1">
                     {language === 'ar' 
-                      ? 'متخصص حلول دعم العملاء | أنظمة الإدارة الدقيقة'
-                      : 'Customer Support Solutions Specialist | Accurate Management Systems'
+                      ? 'متخصص تطبيقات الويب المخصصة / استشاري Odoo الوظيفي | أنظمة الإدارة الدقيقة'
+                      : 'Custom Web App Specialist / Odoo Implementation Functional Consultant | Accurate Management Systems'
                     }
                   </p>
                   <div className={`flex items-center gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
