@@ -35,6 +35,8 @@ import {
 import { initImageOptimizations } from "@/utils/imageOptimization";
 import bannerPath from "@assets/Why_Your_Company_Needs_Workplace_Safety_Reporting_Software_Ban_1765132712476.png";
 import thumbnailPath from "@assets/Why_Your_Company_Needs_Workplace_Safety_Reporting_Software_Thu_1765132714560.png";
+import manualVsDigitalPath from "@assets/Manual_vs_Digital_Safety_Infographic_1765133702222.png";
+import incidentFlowPath from "@assets/Digital_Safety_Incident_Flow_Infographic_1765133702223.png";
 
 export default function WorkplaceSafetyBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -344,6 +346,34 @@ export default function WorkplaceSafetyBlogPost() {
                 </CardContent>
               </Card>
 
+              {/* Manual vs Digital Comparison */}
+              <div className="my-8">
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <div className="cursor-pointer group">
+                      <img 
+                        src={manualVsDigitalPath}
+                        alt={language === 'ar' ? 'مقارنة إدارة السلامة اليدوية مقابل الرقمية' : 'Manual vs Digital Safety Management Comparison'}
+                        className="w-full h-auto rounded-lg shadow-md group-hover:shadow-lg transition-shadow"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <p className={`text-sm text-gray-600 mt-2 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'اضغط للتكبير' : 'Click to enlarge'}
+                      </p>
+                    </div>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-4xl w-full max-h-[90vh] overflow-auto">
+                    <img 
+                      src={manualVsDigitalPath}
+                      alt={language === 'ar' ? 'مقارنة إدارة السلامة اليدوية مقابل الرقمية' : 'Manual vs Digital Safety Management Comparison'}
+                      className="w-full h-auto"
+                      decoding="async"
+                    />
+                  </DialogContent>
+                </Dialog>
+              </div>
+
               {/* Solution Section */}
               <h2 id="solution" className={`font-black text-3xl text-[#000000] mb-6 mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar' ? "الحل الرقمي: برنامج تقارير سلامة الموقع" : "The Digital Solution: Safety Reporting Software"}
@@ -354,6 +384,34 @@ export default function WorkplaceSafetyBlogPost() {
                   : "Comprehensive safety reporting software provides:"
                 }
               </p>
+
+              {/* Incident Flow Infographic */}
+              <div className="my-8">
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <div className="cursor-pointer group">
+                      <img 
+                        src={incidentFlowPath}
+                        alt={language === 'ar' ? 'تدفق الحادث الرقمي: من الكشف إلى الوقاية' : 'Digital Safety Incident Flow: From Detection to Prevention'}
+                        className="w-full h-auto rounded-lg shadow-md group-hover:shadow-lg transition-shadow"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <p className={`text-sm text-gray-600 mt-2 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'اضغط للتكبير' : 'Click to enlarge'}
+                      </p>
+                    </div>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-4xl w-full max-h-[90vh] overflow-auto">
+                    <img 
+                      src={incidentFlowPath}
+                      alt={language === 'ar' ? 'تدفق الحادث الرقمي: من الكشف إلى الوقاية' : 'Digital Safety Incident Flow: From Detection to Prevention'}
+                      className="w-full h-auto"
+                      decoding="async"
+                    />
+                  </DialogContent>
+                </Dialog>
+              </div>
 
               <Card className="mb-6 bg-blue-50">
                 <CardContent className="p-6">
