@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { SEO } from "@/components/shared/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -31,6 +31,7 @@ import {
   DialogContent,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import { initImageOptimizations } from "@/utils/imageOptimization";
 import bannerPath from "@assets/Accurates_Banners_1765005491907.png";
 import thumbnailPath from "@assets/Accurates_Thumbnails_1765005491908.png";
 import traditionalVsWhatsAppPath from "@assets/Traditional_Channel_vs_Whatsapp_Ticketing_Infographic_1765131307150.png";
@@ -41,6 +42,11 @@ export default function WhatsAppTicketingBlogPost() {
   const [shareOpen, setShareOpen] = useState(false);
   const { language } = useLanguage();
   const hreflangLinks = useHreflang();
+  
+  useEffect(() => {
+    // Initialize image optimizations on component mount
+    initImageOptimizations();
+  }, []);
   
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   const blogTitle = language === 'ar' 
@@ -128,6 +134,8 @@ export default function WhatsAppTicketingBlogPost() {
             src={bannerPath} 
             alt={language === 'ar' ? "نظام تذاكر WhatsApp" : "WhatsApp Ticketing System"}
             className="w-full h-full object-cover"
+            loading="eager"
+            decoding="async"
           />
         </section>
 
@@ -331,10 +339,12 @@ export default function WhatsAppTicketingBlogPost() {
                       src={traditionalVsWhatsAppPath}
                       alt={language === 'ar' ? "المقارنة بين القنوات التقليدية وWhatsApp" : "Traditional Channels vs WhatsApp Ticketing"}
                       className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity mb-4"
+                      loading="lazy"
+                      decoding="async"
                     />
                   </DialogTrigger>
                   <DialogContent className="max-w-5xl">
-                    <img src={traditionalVsWhatsAppPath} alt="Comparison" className="w-full h-auto" />
+                    <img src={traditionalVsWhatsAppPath} alt="Comparison" className="w-full h-auto" loading="lazy" decoding="async" />
                   </DialogContent>
                 </Dialog>
               </div>
@@ -404,10 +414,12 @@ export default function WhatsAppTicketingBlogPost() {
                       src={ingredientsPath}
                       alt={language === 'ar' ? "المكونات الأساسية لنظام WhatsApp الرائع" : "Key Ingredients for a Great WhatsApp System"}
                       className="w-full h-auto rounded-lg shadow-md cursor-pointer hover:opacity-90 transition-opacity mb-4"
+                      loading="lazy"
+                      decoding="async"
                     />
                   </DialogTrigger>
                   <DialogContent className="max-w-5xl">
-                    <img src={ingredientsPath} alt="Ingredients" className="w-full h-auto" />
+                    <img src={ingredientsPath} alt="Ingredients" className="w-full h-auto" loading="lazy" decoding="async" />
                   </DialogContent>
                 </Dialog>
               </div>
