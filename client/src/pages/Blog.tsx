@@ -71,6 +71,19 @@ import whatsAppTicketingThumbnailPath from "@assets/Accurates_Thumbnails_1765005
 
 const BLOG_POSTS: BlogPost[] = [
   {
+    id: "why-your-company-needs-workplace-safety-reporting-software",
+    title: "Why Your Company Needs Workplace Safety Reporting Software",
+    titleAr: "لماذا تحتاج شركتك إلى برنامج تقارير سلامة الموقع",
+    excerpt: "Transform incident reporting from paper to digital. Reduce accidents, ensure compliance, and build strong safety culture with workplace safety reporting software.",
+    excerptAr: "تحويل الإبلاغ عن الحوادث من ورقي إلى رقمي. تقليل الحوادث وضمان الامتثال وبناء ثقافة سلامة قوية.",
+    date: "2025-12-07",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "Workplace Safety",
+    categoryAr: "سلامة الموقع",
+    thumbnail: <div className="w-full h-full bg-gradient-to-br from-orange-100 to-orange-50 flex items-center justify-center"><span className="text-orange-700 font-black">Workplace Safety</span></div>
+  },
+  {
     id: "real-conversations-real-help-why-whatsapp-ticketing-just-makes-sense",
     title: "Real Conversations, Real Help: Why WhatsApp Ticketing Just Makes Sense",
     titleAr: "محادثات حقيقية، مساعدة حقيقية: لماذا تطبيق WhatsApp للتذاكر أمر منطقي",
