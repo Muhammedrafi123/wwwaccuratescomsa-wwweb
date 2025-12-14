@@ -26,8 +26,12 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import { initImageOptimizations } from "@/utils/imageOptimization";
+import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import bannerPath from "@assets/Service_Desk_Management_System_for_Enterprises_Meaning,_Levels_1765730307409.png";
 import thumbnailPath from "@assets/Service_Desk_Management_System_for_Enterprises_Meaning,_Levels_1765730307427.png";
+import helpDeskVsServiceDeskPath from "@assets/Decoding_Support_Help_Desk_vs._Service_Desk_vs._ITSM_1765731318925.png";
+import escalationFlowPath from "@assets/The_5-Level_Support_Pyramid_1765731318927.png";
+import ecosystemPath from "@assets/The_Enterprise_Service_Desk_Ecosystem_1765731318928.png";
 
 export default function ServiceDeskManagementSystemBlogPost() {
   const [copied, setCopied] = useState(false);
@@ -237,8 +241,26 @@ export default function ServiceDeskManagementSystemBlogPost() {
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
                       <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#differences" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'الفروقات' : 'Differences'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#ecosystem" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'النظام الشامل' : 'Ecosystem'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
                       <a href="#use-cases" className="hover:text-primary transition-colors">
                         {language === 'ar' ? 'حالات الاستخدام' : 'Use Cases'}
+                      </a>
+                    </li>
+                    <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <ChevronRight className={`w-4 h-4 text-primary ${language === 'ar' ? 'ml-2' : 'mr-2'}`} />
+                      <a href="#accurates" className="hover:text-primary transition-colors">
+                        {language === 'ar' ? 'حل Accurates' : 'Accurates Solution'}
                       </a>
                     </li>
                     <li className={`flex items-center ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
@@ -316,16 +338,94 @@ export default function ServiceDeskManagementSystemBlogPost() {
                 </CardContent>
               </Card>
 
+              {/* Help Desk vs Service Desk vs ITSM */}
+              <h2 id="differences" className={`font-black text-3xl text-[#000000] mb-6 mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "الفروقات: مكتب الخدمات مقابل مكتب المساعدة مقابل ITSM" : "Service Desk vs Help Desk vs ITSM: Key Differences"}
+              </h2>
+              <p className={`text-lg text-gray-700 leading-relaxed mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "غالباً ما يتم الخلط بين هذه المصطلحات الثلاثة. إليك كيفية اختلافها والدور الذي تلعبه المنصات المخصصة مثل Accurates."
+                  : "These three terms are often confused. Here's how they differ and the role custom platforms like Accurates play in bridging them."
+                }
+              </p>
+
+              {/* Help Desk vs Service Desk Infographic */}
+              <div className="my-8">
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <div className="cursor-pointer group">
+                      <img 
+                        src={helpDeskVsServiceDeskPath}
+                        alt={language === 'ar' ? 'مقارنة مكتب المساعدة مقابل مكتب الخدمات مقابل ITSM' : 'Help Desk vs Service Desk vs ITSM Comparison'}
+                        className="w-full h-auto rounded-lg shadow-md group-hover:shadow-lg transition-shadow"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <p className={`text-sm text-gray-600 mt-2 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'اضغط للتكبير' : 'Click to enlarge'}
+                      </p>
+                    </div>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-4xl w-full max-h-[90vh] overflow-auto">
+                    <img 
+                      src={helpDeskVsServiceDeskPath}
+                      alt={language === 'ar' ? 'مقارنة مكتب المساعدة مقابل مكتب الخدمات مقابل ITSM' : 'Help Desk vs Service Desk vs ITSM Comparison'}
+                      className="w-full h-auto"
+                      decoding="async"
+                    />
+                  </DialogContent>
+                </Dialog>
+              </div>
+
+              <Card className="mb-6 bg-blue-50">
+                <CardContent className="p-6">
+                  <p className={`text-gray-700 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "مكتب المساعدة يركز على حل المشاكل الفردية. مكتب الخدمات يدير الخدمات والعمليات. ITSM هو الإطار الأوسع الذي يحكم كيفية تصميم وتسليم وتحسين خدمات تكنولوجيا المعلومات. للمؤسسات، يعمل نظام إدارة مكتب الخدمات كطبقة العمليات التي تربط استراتيجية ITSM بالتنفيذ اليومي."
+                      : "A help desk focuses on solving individual problems. A service desk manages services and processes across the organization. ITSM is the broader framework governing how services are designed, delivered, and improved. For enterprises, a service desk system acts as the operational layer connecting ITSM strategy with daily execution."
+                    }
+                  </p>
+                </CardContent>
+              </Card>
+
               {/* Service Desk Levels */}
               <h2 id="levels" className={`font-black text-3xl text-[#000000] mb-6 mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar' ? "مستويات خدمة مكتب الخدمات: نموذج الدعم من Level 0 إلى Level 4" : "Service Desk Levels Explained: Level 0 to Level 4 Support Model"}
               </h2>
               <p className={`text-lg text-gray-700 leading-relaxed mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
                 {language === 'ar'
-                  ? "فهم مستويات مكتب الخدمات أمر حاسم لبناء هيكل دعم قابل للتوسع بدرجة كبيرة. يمثل كل مستوى نطاق مسؤولية محدد."
-                  : "Understanding service desk levels is critical for building a scalable enterprise support structure. Each level represents a specific scope of responsibility."
+                  ? "فهم مستويات مكتب الخدمات أمر حاسم لبناء هيكل دعم قابل للتوسع بدرجة كبيرة. يمثل كل مستوى نطاق مسؤولية محدد. النموذج الهرمي أدناه يوضح كيفية تصعيد التذاكر."
+                  : "Understanding service desk levels is critical for building a scalable enterprise support structure. Each level represents a specific scope of responsibility. The escalation flow below shows how tickets move through the organization."
                 }
               </p>
+
+              {/* Escalation Flow Infographic */}
+              <div className="my-8">
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <div className="cursor-pointer group">
+                      <img 
+                        src={escalationFlowPath}
+                        alt={language === 'ar' ? 'تدفق التصعيد من Level 0 إلى Level 4' : 'Escalation Flow L0 to L4'}
+                        className="w-full h-auto rounded-lg shadow-md group-hover:shadow-lg transition-shadow"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <p className={`text-sm text-gray-600 mt-2 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'اضغط للتكبير' : 'Click to enlarge'}
+                      </p>
+                    </div>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-4xl w-full max-h-[90vh] overflow-auto">
+                    <img 
+                      src={escalationFlowPath}
+                      alt={language === 'ar' ? 'تدفق التصعيد من Level 0 إلى Level 4' : 'Escalation Flow L0 to L4'}
+                      className="w-full h-auto"
+                      decoding="async"
+                    />
+                  </DialogContent>
+                </Dialog>
+              </div>
 
               <div className="space-y-4 mb-8">
                 <Card>
@@ -397,6 +497,45 @@ export default function ServiceDeskManagementSystemBlogPost() {
                     </p>
                   </CardContent>
                 </Card>
+              </div>
+
+              {/* Enterprise Service Desk Ecosystem */}
+              <h2 id="ecosystem" className={`font-black text-3xl text-[#000000] mb-6 mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "نظام خدمة المؤسسة الشامل" : "The Enterprise Service Desk Ecosystem"}
+              </h2>
+              <p className={`text-lg text-gray-700 leading-relaxed mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "نظام خدمة مكتب الخدمات الحقيقي للمؤسسات لا يقتصر على تكنولوجيا المعلومات. يجب أن يدعم الموارد البشرية والمرافق والعمليات، ويتكامل مع أنظمتك الحالية."
+                  : "A true enterprise service desk system is not just about IT. It must support HR, facilities, and operations while integrating with your existing systems."
+                }
+              </p>
+
+              {/* Enterprise Ecosystem Infographic */}
+              <div className="my-8">
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <div className="cursor-pointer group">
+                      <img 
+                        src={ecosystemPath}
+                        alt={language === 'ar' ? 'نظام خدمة المؤسسة الشامل' : 'Enterprise Service Desk Ecosystem'}
+                        className="w-full h-auto rounded-lg shadow-md group-hover:shadow-lg transition-shadow"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <p className={`text-sm text-gray-600 mt-2 text-center ${language === 'ar' ? 'text-right' : ''}`}>
+                        {language === 'ar' ? 'اضغط للتكبير' : 'Click to enlarge'}
+                      </p>
+                    </div>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-4xl w-full max-h-[90vh] overflow-auto">
+                    <img 
+                      src={ecosystemPath}
+                      alt={language === 'ar' ? 'نظام خدمة المؤسسة الشامل' : 'Enterprise Service Desk Ecosystem'}
+                      className="w-full h-auto"
+                      decoding="async"
+                    />
+                  </DialogContent>
+                </Dialog>
               </div>
 
               {/* Key Features */}
@@ -536,6 +675,56 @@ export default function ServiceDeskManagementSystemBlogPost() {
                 </Link>
               </p>
 
+              {/* Accurates Custom Solutions Section */}
+              <h2 id="accurates" className={`font-black text-3xl text-[#000000] mb-6 mt-8 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar' ? "حل مكتب الخدمات المخصص من Accurates للمؤسسات" : "Accurates Enterprise Service Desk Web App"}
+              </h2>
+              <p className={`text-lg text-gray-700 leading-relaxed mb-6 ${language === 'ar' ? 'text-right' : ''}`}>
+                {language === 'ar'
+                  ? "تواجه الحلول الجاهزة القياسية قيود حقيقية: سير عمل صارمة وتكاملات محدودة وعدم المرونة. بالنسبة للمؤسسات ذات العمليات المعقدة، تصبح هذه القيود عائقاً سريعاً."
+                  : "Off-the-shelf service desk software has real limitations: rigid workflows, limited integrations, and inflexibility. For enterprises with complex operations, these constraints become blockers fast."
+                }
+              </p>
+
+              <Card className="mb-6 bg-green-50">
+                <CardContent className="p-6">
+                  <h4 className={`font-black text-xl mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "تطبيق مكتب الخدمات المخصص من Accurates" : "Accurates Custom-Built Service Desk Solutions"}
+                  </h4>
+                  <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar'
+                      ? "تطبيق مكتب الخدمات المخصص من Accurates هو نظام إدارة مكتب خدمات مصمم مخصصاً يتكيف مع مؤسستك، وليس العكس."
+                      : "The Accurates Enterprise Service Desk Web App is a custom-built service desk management system that adapts to your organization."
+                    }
+                  </p>
+                  <p className={`text-gray-700 font-semibold ${language === 'ar' ? 'text-right' : ''}`}>
+                    {language === 'ar' ? "يساعد حل مكتب الخدمات من Accurates المؤسسات على:" : "Our enterprise service desk solution helps organizations:"}
+                  </p>
+                  <ul className={`space-y-2 text-gray-700 mt-4 ${language === 'ar' ? 'text-right' : ''}`}>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckCircle className={`w-5 h-5 text-primary flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                      <span>{language === 'ar' ? 'تركيز جميع طلبات الخدمة الداخلية في منصة واحدة' : 'Centralise all internal service requests in one platform'}</span>
+                    </li>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckCircle className={`w-5 h-5 text-primary flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                      <span>{language === 'ar' ? 'التشغيل الآلي للتوجيه والموافقات والتصعيدات' : 'Automate routing, approvals, and escalations'}</span>
+                    </li>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckCircle className={`w-5 h-5 text-primary flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                      <span>{language === 'ar' ? 'تحديد ومراقبة مستويات الخدمة واتفاقيات مستوى الخدمة' : 'Define and monitor service desk levels and SLAs'}</span>
+                    </li>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckCircle className={`w-5 h-5 text-primary flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                      <span>{language === 'ar' ? 'الحصول على رؤية فورية من خلال لوحات المعلومات والتقارير' : 'Gain real-time visibility through dashboards and reports'}</span>
+                    </li>
+                    <li className={`flex items-start ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
+                      <CheckCircle className={`w-5 h-5 text-primary flex-shrink-0 ${language === 'ar' ? 'ml-3' : 'mr-3'}`} />
+                      <span>{language === 'ar' ? 'التكامل مع ERP وCRM والأنظمة المؤسسية الأخرى' : 'Integrate with ERP, CRM, and enterprise systems'}</span>
+                    </li>
+                  </ul>
+                </CardContent>
+              </Card>
+
               {/* CTA */}
               <div className={`p-8 bg-gradient-to-r from-primary/5 to-primary/10 rounded-lg mb-8 ${language === 'ar' ? 'text-right' : ''}`}>
                 <h3 className={`font-black text-2xl mb-3 ${language === 'ar' ? 'text-right' : ''}`}>
@@ -543,8 +732,8 @@ export default function ServiceDeskManagementSystemBlogPost() {
                 </h3>
                 <p className={`text-gray-700 mb-4 ${language === 'ar' ? 'text-right' : ''}`}>
                   {language === 'ar'
-                    ? 'اكتشف كيف يمكن لحل مكتب الخدمات المخصص من Accurates أن يحول عمليات الخدمة في مؤسستك.'
-                    : 'Discover how Accurates custom service desk solution can transform your organization\'s service operations.'
+                    ? 'اكتشف كيف يمكن لحل مكتب الخدمات المخصص من Accurates أن يحول عمليات الخدمة في مؤسستك. مصمم خصيصاً للمؤسسات في السعودية ودول مجلس التعاون الخليجي والأسواق الدولية.'
+                    : 'Discover how Accurates custom service desk solution can transform your organization\'s service operations. Built for enterprises in Saudi Arabia, the GCC, and international markets.'
                   }
                 </p>
                 <div className={`flex gap-3 ${language === 'ar' ? 'flex-row-reverse' : ''}`}>
