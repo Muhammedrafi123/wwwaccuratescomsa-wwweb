@@ -72,8 +72,22 @@ import workplaceSafetyThumbnailPath from "@assets/Why_Your_Company_Needs_Workpla
 import serviceDeskThumbnailPath from "@assets/Service_Desk_Management_System_for_Enterprises_Meaning,_Levels_1765730307427.png";
 import calibrationCertificateThumbnailPath from "@assets/Calibration_Certificate_Management_System_How_Enterprises_Trac_1765737209032.png";
 import rigManagementThumbnailPath from "@assets/Rig_Management_System_for_Oil_and_Gas_Operations_Features,_Ben_1765737938077.png";
+import freightForwardingThumbnailPath from "@assets/Freight_Forwarding_System_How_Logistics_Companies_Gain_Control_1765738209920.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "freight-forwarding-system-how-logistics-companies-gain-control-visibility-and-efficiency",
+    title: "Freight Forwarding System: How Logistics Companies Gain Control, Visibility and Efficiency",
+    titleAr: "نظام الشحن والخدمات اللوجستية: كيف تكتسب شركات الخدمات اللوجستية التحكم والرؤية والكفاءة",
+    excerpt: "Manage freight operations digitally. From shipment tracking to compliance and operational visibility.",
+    excerptAr: "إدارة عمليات الشحن بشكل رقمي. من تتبع الشحنات إلى الامتثال والرؤية التشغيلية.",
+    date: "2025-12-14",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "Logistics",
+    categoryAr: "الخدمات اللوجستية",
+    thumbnail: <img src={freightForwardingThumbnailPath} alt="Freight Forwarding System for Logistics" className="w-full h-full object-cover" />
+  },
   {
     id: "rig-management-system-for-oil-and-gas-operations-features-benefits-and-real-use-cases",
     title: "Rig Management System for Oil and Gas Operations: Features, Benefits and Real Use Cases",
