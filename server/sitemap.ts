@@ -2,6 +2,7 @@ import { storage } from "./storage";
 
 // Hardcoded blog posts that are not in the database
 const BLOG_POSTS = [
+  { slug: '/blog/service-desk-management-system-for-enterprises-meaning-levels-features-and-real-use-cases', date: '2025-12-14' },
   { slug: '/blog/why-your-company-needs-workplace-safety-reporting-software', date: '2025-12-07' },
   { slug: '/blog/real-conversations-real-help-why-whatsapp-ticketing-just-makes-sense', date: '2025-12-06' },
   { slug: '/blog/why-transportation-management-systems-are-crucial-for-saudi-logistics-in-2025', date: '2025-12-03' },

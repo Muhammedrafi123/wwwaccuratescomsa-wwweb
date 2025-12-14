@@ -67,6 +67,7 @@ const WhyOdooPartnersOutperformBlogPost = lazy(() => import("@/pages/WhyOdooPart
 const TransportationManagementBlogPost = lazy(() => import("@/pages/TransportationManagementBlogPost"));
 const WhatsAppTicketingBlogPost = lazy(() => import("@/pages/WhatsAppTicketingBlogPost"));
 const WorkplaceSafetyBlogPost = lazy(() => import("@/pages/WorkplaceSafetyBlogPost"));
+const ServiceDeskManagementSystemBlogPost = lazy(() => import("@/pages/ServiceDeskManagementSystemBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -308,6 +309,7 @@ function Router() {
           <Route path="/blog/why-transportation-management-systems-are-crucial-for-saudi-logistics-in-2025" component={TransportationManagementBlogPost} />
           <Route path="/blog/real-conversations-real-help-why-whatsapp-ticketing-just-makes-sense" component={WhatsAppTicketingBlogPost} />
           <Route path="/blog/why-your-company-needs-workplace-safety-reporting-software" component={WorkplaceSafetyBlogPost} />
+          <Route path="/blog/service-desk-management-system-for-enterprises-meaning-levels-features-and-real-use-cases" component={ServiceDeskManagementSystemBlogPost} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />

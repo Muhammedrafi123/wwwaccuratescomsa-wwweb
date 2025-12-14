@@ -69,8 +69,22 @@ import whyOdooPartnersThumbnailPath from "@assets/Why Odoo Partners in KSA Outpe
 import transportationManagementThumbnailPath from "@assets/Why_Transportation_Management_Systems_Are_Crucial_For_Saudi_Lo_1764767195631.png";
 import whatsAppTicketingThumbnailPath from "@assets/Accurates_Thumbnails_1765005491908.png";
 import workplaceSafetyThumbnailPath from "@assets/Why_Your_Company_Needs_Workplace_Safety_Reporting_Software_Thu_1765132714560.png";
+import serviceDeskThumbnailPath from "@assets/Service_Desk_Management_System_for_Enterprises_Meaning,_Levels_1765730307427.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "service-desk-management-system-for-enterprises-meaning-levels-features-and-real-use-cases",
+    title: "Service Desk Management System for Enterprises: Meaning, Levels, Features and Real Use Cases",
+    titleAr: "نظام إدارة مكتب الخدمات للمؤسسات: المعنى والمستويات والميزات وحالات الاستخدام الفعلية",
+    excerpt: "Comprehensive guide to enterprise service desk systems. Learn about levels, key features, and how modern organizations use service desk solutions to improve operations.",
+    excerptAr: "دليل شامل لأنظمة مكتب الخدمات للمؤسسات. تعرف على المستويات والميزات الأساسية وكيف تستخدمها المنظمات الحديثة.",
+    date: "2025-12-14",
+    readTime: "12 min read",
+    readTimeAr: "12 دقيقة قراءة",
+    category: "Service Management",
+    categoryAr: "إدارة الخدمات",
+    thumbnail: <img src={serviceDeskThumbnailPath} alt="Service Desk Management System for Enterprises" className="w-full h-full object-cover" />
+  },
   {
     id: "why-your-company-needs-workplace-safety-reporting-software",
     title: "Why Your Company Needs Workplace Safety Reporting Software",
