@@ -69,6 +69,7 @@ const WhatsAppTicketingBlogPost = lazy(() => import("@/pages/WhatsAppTicketingBl
 const WorkplaceSafetyBlogPost = lazy(() => import("@/pages/WorkplaceSafetyBlogPost"));
 const ServiceDeskManagementSystemBlogPost = lazy(() => import("@/pages/ServiceDeskManagementSystemBlogPost"));
 const CalibrationCertificateManagementBlogPost = lazy(() => import("@/pages/CalibrationCertificateManagementBlogPost"));
+const RigManagementSystemBlogPost = lazy(() => import("@/pages/RigManagementSystemBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -312,6 +313,7 @@ function Router() {
           <Route path="/blog/why-your-company-needs-workplace-safety-reporting-software" component={WorkplaceSafetyBlogPost} />
           <Route path="/blog/service-desk-management-system-for-enterprises-meaning-levels-features-and-real-use-cases" component={ServiceDeskManagementSystemBlogPost} />
           <Route path="/blog/calibration-certificate-management-system-how-enterprises-track-store-and-stay-audit-ready" component={CalibrationCertificateManagementBlogPost} />
+          <Route path="/blog/rig-management-system-for-oil-and-gas-operations-features-benefits-and-real-use-cases" component={RigManagementSystemBlogPost} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />
@@ -443,6 +445,7 @@ function Router() {
           <Route path="/ar/blog/why-your-company-needs-workplace-safety-reporting-software" component={WorkplaceSafetyBlogPost} />
           <Route path="/ar/blog/service-desk-management-system-for-enterprises-meaning-levels-features-and-real-use-cases" component={ServiceDeskManagementSystemBlogPost} />
           <Route path="/ar/blog/calibration-certificate-management-system-how-enterprises-track-store-and-stay-audit-ready" component={CalibrationCertificateManagementBlogPost} />
+          <Route path="/ar/blog/rig-management-system-for-oil-and-gas-operations-features-benefits-and-real-use-cases" component={RigManagementSystemBlogPost} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>

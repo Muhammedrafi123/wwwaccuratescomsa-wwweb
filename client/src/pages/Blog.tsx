@@ -71,8 +71,22 @@ import whatsAppTicketingThumbnailPath from "@assets/Accurates_Thumbnails_1765005
 import workplaceSafetyThumbnailPath from "@assets/Why_Your_Company_Needs_Workplace_Safety_Reporting_Software_Thu_1765132714560.png";
 import serviceDeskThumbnailPath from "@assets/Service_Desk_Management_System_for_Enterprises_Meaning,_Levels_1765730307427.png";
 import calibrationCertificateThumbnailPath from "@assets/Calibration_Certificate_Management_System_How_Enterprises_Trac_1765737209032.png";
+import rigManagementThumbnailPath from "@assets/Rig_Management_System_for_Oil_and_Gas_Operations_Features,_Ben_1765737938077.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "rig-management-system-for-oil-and-gas-operations-features-benefits-and-real-use-cases",
+    title: "Rig Management System for Oil and Gas Operations: Features, Benefits and Real Use Cases",
+    titleAr: "نظام إدارة الحفارات للنفط والغاز: الميزات والفوائد وحالات الاستخدام الفعلية",
+    excerpt: "Manage drilling rigs digitally. From asset tracking to safety compliance and operational visibility.",
+    excerptAr: "إدارة الحفارات بشكل رقمي. من تتبع الأصول إلى الامتثال للسلامة والرؤية التشغيلية.",
+    date: "2025-12-14",
+    readTime: "11 min read",
+    readTimeAr: "11 دقيقة قراءة",
+    category: "Operations Management",
+    categoryAr: "إدارة العمليات",
+    thumbnail: <img src={rigManagementThumbnailPath} alt="Rig Management System for Oil and Gas" className="w-full h-full object-cover" />
+  },
   {
     id: "calibration-certificate-management-system-how-enterprises-track-store-and-stay-audit-ready",
     title: "Calibration Certificate Management System: How Enterprises Track, Store, and Stay Audit-Ready",
