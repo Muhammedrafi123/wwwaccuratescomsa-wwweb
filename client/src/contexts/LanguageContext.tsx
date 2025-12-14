@@ -342,37 +342,16 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   
   // Detect language from URL path (URL takes precedence over localStorage)
   const [language, setLanguageState] = useState<Language>(() => {
-    return getLanguageFromPath(window.location.pathname);
+    return getLanguageFromPath(location);
   });
 
   // Monitor URL changes to update language automatically
   useEffect(() => {
-    const handleLocationChange = () => {
-      const urlLanguage = getLanguageFromPath(window.location.pathname);
-      if (urlLanguage !== language) {
-        setLanguageState(urlLanguage);
-      }
-    };
-
-    // Listen for popstate events (back/forward navigation)
-    window.addEventListener('popstate', handleLocationChange);
-    
-    // Also check on initial load and any programmatic navigation
-    const observer = new MutationObserver(() => {
-      handleLocationChange();
-    });
-    
-    observer.observe(document.body, { 
-      childList: true, 
-      subtree: true, 
-      attributes: false 
-    });
-
-    return () => {
-      window.removeEventListener('popstate', handleLocationChange);
-      observer.disconnect();
-    };
-  }, [language]);
+    const urlLanguage = getLanguageFromPath(location);
+    if (urlLanguage !== language) {
+      setLanguageState(urlLanguage);
+    }
+  }, [location]);
 
   // Update localStorage when language changes
   useEffect(() => {
