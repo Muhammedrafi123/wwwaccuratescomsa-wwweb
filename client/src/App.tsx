@@ -440,6 +440,9 @@ function Router() {
           <Route path="/ar/blog/why-odoo-partners-in-ksa-outperform-generic-erp-vendors" component={WhyOdooPartnersOutperformBlogPost} />
           <Route path="/ar/blog/why-transportation-management-systems-are-crucial-for-saudi-logistics-in-2025" component={TransportationManagementBlogPost} />
           <Route path="/ar/blog/real-conversations-real-help-why-whatsapp-ticketing-just-makes-sense" component={WhatsAppTicketingBlogPost} />
+          <Route path="/ar/blog/why-your-company-needs-workplace-safety-reporting-software" component={WorkplaceSafetyBlogPost} />
+          <Route path="/ar/blog/service-desk-management-system-for-enterprises-meaning-levels-features-and-real-use-cases" component={ServiceDeskManagementSystemBlogPost} />
+          <Route path="/ar/blog/calibration-certificate-management-system-how-enterprises-track-store-and-stay-audit-ready" component={CalibrationCertificateManagementBlogPost} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>
