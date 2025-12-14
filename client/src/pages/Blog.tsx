@@ -70,8 +70,22 @@ import transportationManagementThumbnailPath from "@assets/Why_Transportation_Ma
 import whatsAppTicketingThumbnailPath from "@assets/Accurates_Thumbnails_1765005491908.png";
 import workplaceSafetyThumbnailPath from "@assets/Why_Your_Company_Needs_Workplace_Safety_Reporting_Software_Thu_1765132714560.png";
 import serviceDeskThumbnailPath from "@assets/Service_Desk_Management_System_for_Enterprises_Meaning,_Levels_1765730307427.png";
+import calibrationCertificateThumbnailPath from "@assets/Calibration_Certificate_Management_System_How_Enterprises_Trac_1765737209032.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "calibration-certificate-management-system-how-enterprises-track-store-and-stay-audit-ready",
+    title: "Calibration Certificate Management System: How Enterprises Track, Store, and Stay Audit-Ready",
+    titleAr: "نظام إدارة شهادات المعايرة: كيف تتابع المؤسسات وتخزن وتبقى جاهزة للتدقيق",
+    excerpt: "Manage calibration certificates professionally and securely. From digital tracking to ISO compliance and audit readiness.",
+    excerptAr: "إدارة شهادات المعايرة بشكل احترافي وآمن. من التتبع الرقمي إلى الامتثال ISO والجاهزية للتدقيق.",
+    date: "2025-12-14",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "Compliance Management",
+    categoryAr: "إدارة الامتثال",
+    thumbnail: <img src={calibrationCertificateThumbnailPath} alt="Calibration Certificate Management System for Enterprises" className="w-full h-full object-cover" />
+  },
   {
     id: "service-desk-management-system-for-enterprises-meaning-levels-features-and-real-use-cases",
     title: "Service Desk Management System for Enterprises: Meaning, Levels, Features and Real Use Cases",
