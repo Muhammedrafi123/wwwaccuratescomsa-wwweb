@@ -71,6 +71,7 @@ const ServiceDeskManagementSystemBlogPost = lazy(() => import("@/pages/ServiceDe
 const CalibrationCertificateManagementBlogPost = lazy(() => import("@/pages/CalibrationCertificateManagementBlogPost"));
 const RigManagementSystemBlogPost = lazy(() => import("@/pages/RigManagementSystemBlogPost"));
 const FreightForwardingSystemBlogPost = lazy(() => import("@/pages/FreightForwardingSystemBlogPost"));
+const ERPSystemsDrivingDigitalTransformationBlogPost = lazy(() => import("@/pages/ERPSystemsDrivingDigitalTransformationBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -316,6 +317,7 @@ function Router() {
           <Route path="/blog/calibration-certificate-management-system-how-enterprises-track-store-and-stay-audit-ready" component={CalibrationCertificateManagementBlogPost} />
           <Route path="/blog/rig-management-system-for-oil-and-gas-operations-features-benefits-and-real-use-cases" component={RigManagementSystemBlogPost} />
           <Route path="/blog/freight-forwarding-system-how-logistics-companies-gain-control-visibility-and-efficiency" component={FreightForwardingSystemBlogPost} />
+          <Route path="/blog/how-erp-systems-drive-digital-transformation-for-modern-businesses" component={ERPSystemsDrivingDigitalTransformationBlogPost} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />
@@ -449,6 +451,7 @@ function Router() {
           <Route path="/ar/blog/calibration-certificate-management-system-how-enterprises-track-store-and-stay-audit-ready" component={CalibrationCertificateManagementBlogPost} />
           <Route path="/ar/blog/rig-management-system-for-oil-and-gas-operations-features-benefits-and-real-use-cases" component={RigManagementSystemBlogPost} />
           <Route path="/ar/blog/freight-forwarding-system-how-logistics-companies-gain-control-visibility-and-efficiency" component={FreightForwardingSystemBlogPost} />
+          <Route path="/ar/blog/how-erp-systems-drive-digital-transformation-for-modern-businesses" component={ERPSystemsDrivingDigitalTransformationBlogPost} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>

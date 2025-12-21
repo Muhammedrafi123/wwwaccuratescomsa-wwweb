@@ -73,8 +73,22 @@ import serviceDeskThumbnailPath from "@assets/Service_Desk_Management_System_for
 import calibrationCertificateThumbnailPath from "@assets/Calibration_Certificate_Management_System_How_Enterprises_Trac_1765737209032.png";
 import rigManagementThumbnailPath from "@assets/Rig_Management_System_for_Oil_and_Gas_Operations_Features,_Ben_1765737938077.png";
 import freightForwardingThumbnailPath from "@assets/Freight_Forwarding_System_How_Logistics_Companies_Gain_Control_1765738209920.png";
+import erpSystemsThumbnailPath from "@assets/How_ERP_Systems_Drive_Digital_Transformation_1766344931428.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "how-erp-systems-drive-digital-transformation-for-modern-businesses",
+    title: "How ERP Systems Drive Digital Transformation for Modern Businesses",
+    titleAr: "كيف تدفع أنظمة ERP التحول الرقمي للشركات الحديثة",
+    excerpt: "Digital transformation is no longer optional. Learn how ERP systems centralize data, automate processes, and drive business growth for Saudi enterprises.",
+    excerptAr: "التحول الرقمي لم يعد اختيارياً. تعرف على كيف تدفع أنظمة ERP مركزة البيانات وأتمتة العمليات ونمو الأعمال للمؤسسات السعودية.",
+    date: "2025-12-21",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "ERP System",
+    categoryAr: "نظام ERP",
+    thumbnail: <img src={erpSystemsThumbnailPath} alt="How ERP Systems Drive Digital Transformation for Modern Businesses" className="w-full h-full object-cover" />
+  },
   {
     id: "freight-forwarding-system-how-logistics-companies-gain-control-visibility-and-efficiency",
     title: "Freight Forwarding System: How Logistics Companies Gain Control, Visibility and Efficiency",
