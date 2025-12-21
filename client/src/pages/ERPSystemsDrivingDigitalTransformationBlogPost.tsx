@@ -24,9 +24,9 @@ import {
 } from "@/components/ui/popover";
 import { initImageOptimizations } from "@/utils/imageOptimization";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
-import bannerPath from "@assets/How_ERP_Systems_Drive_Digital_Transformation_1766344931428.png";
-import digitalTransformationPath from "@assets/Digital_Transformation_The_ERP_Difference_1766345113849.png";
-import erpGrowthPath from "@assets/How_ERP_drives_Growth_in_Saudi_Arabia_1766345113850.png";
+import bannerPath from "../assets/How_ERP_Systems_Drive_Digital_Transformation_1766344931428.png";
+import digitalTransformationPath from "../assets/Digital_Transformation_The_ERP_Difference_1766345113849.png";
+import erpGrowthPath from "../assets/How_ERP_drives_Growth_in_Saudi_Arabia_1766345113850.png";
 
 export default function ERPSystemsDrivingDigitalTransformationBlogPost() {
   const [copied, setCopied] = useState(false);
