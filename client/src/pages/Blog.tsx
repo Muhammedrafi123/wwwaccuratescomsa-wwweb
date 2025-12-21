@@ -75,8 +75,22 @@ import rigManagementThumbnailPath from "@assets/Rig_Management_System_for_Oil_an
 import freightForwardingThumbnailPath from "@assets/Freight_Forwarding_System_How_Logistics_Companies_Gain_Control_1765738209920.png";
 import erpSystemsThumbnailPath from "../assets/How_ERP_Systems_Drive_Digital_Transformation_1766344931428.png";
 import fiveThingsERPThumbnailPath from "../assets/5_Things_ERP_System_Banner_1766346028971.png";
+import erpChallengesThumbnailPath from "../assets/ERP_Implementation_Challenges_Banner_1766346553660.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "erp-implementation-challenges-and-how-to-solve-them",
+    title: "ERP Implementation Challenges and How to Solve Them",
+    titleAr: "تحديات تطبيق ERP وكيفية حلها",
+    excerpt: "Navigate the 5 key ERP implementation challenges. Learn proven solutions for unclear requirements, change resistance, data migration, integration issues, and unrealistic timelines.",
+    excerptAr: "تنقل عبر 5 تحديات رئيسية لتطبيق ERP. تعرف على الحلول المثبتة للمتطلبات غير الواضحة والمقاومة والترحيل والتكامل والمواعيد.",
+    date: "2025-12-21",
+    readTime: "7 min read",
+    readTimeAr: "7 دقائق قراءة",
+    category: "ERP System",
+    categoryAr: "نظام ERP",
+    thumbnail: <img src={erpChallengesThumbnailPath} alt="ERP Implementation Challenges and How to Solve Them" className="w-full h-full object-cover" />
+  },
   {
     id: "5-things-you-need-to-know-before-using-an-erp-system",
     title: "5 Things You Need to Know Before Using an ERP System",
