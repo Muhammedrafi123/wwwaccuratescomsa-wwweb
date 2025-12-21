@@ -73,8 +73,8 @@ import serviceDeskThumbnailPath from "@assets/Service_Desk_Management_System_for
 import calibrationCertificateThumbnailPath from "@assets/Calibration_Certificate_Management_System_How_Enterprises_Trac_1765737209032.png";
 import rigManagementThumbnailPath from "@assets/Rig_Management_System_for_Oil_and_Gas_Operations_Features,_Ben_1765737938077.png";
 import freightForwardingThumbnailPath from "@assets/Freight_Forwarding_System_How_Logistics_Companies_Gain_Control_1765738209920.png";
-import erpSystemsThumbnailPath from "@assets/How_ERP_Systems_Drive_Digital_Transformation_1766344931428.png";
-import fiveThingsERPThumbnailPath from "@assets/5_Things_ERP_System_Banner_1766346028971.png";
+import erpSystemsThumbnailPath from "../assets/How_ERP_Systems_Drive_Digital_Transformation_1766344931428.png";
+import fiveThingsERPThumbnailPath from "../assets/5_Things_ERP_System_Banner_1766346028971.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
