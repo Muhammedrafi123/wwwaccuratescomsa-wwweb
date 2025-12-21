@@ -2,6 +2,7 @@ import { storage } from "./storage";
 
 // Hardcoded blog posts that are not in the database
 const BLOG_POSTS = [
+  { slug: '/blog/5-things-you-need-to-know-before-using-an-erp-system', date: '2025-12-21' },
   { slug: '/blog/how-erp-systems-drive-digital-transformation-for-modern-businesses', date: '2025-12-21' },
   { slug: '/blog/freight-forwarding-system-how-logistics-companies-gain-control-visibility-and-efficiency', date: '2025-12-14' },
   { slug: '/blog/rig-management-system-for-oil-and-gas-operations-features-benefits-and-real-use-cases', date: '2025-12-14' },

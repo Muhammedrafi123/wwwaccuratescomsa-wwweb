@@ -72,6 +72,7 @@ const CalibrationCertificateManagementBlogPost = lazy(() => import("@/pages/Cali
 const RigManagementSystemBlogPost = lazy(() => import("@/pages/RigManagementSystemBlogPost"));
 const FreightForwardingSystemBlogPost = lazy(() => import("@/pages/FreightForwardingSystemBlogPost"));
 const ERPSystemsDrivingDigitalTransformationBlogPost = lazy(() => import("@/pages/ERPSystemsDrivingDigitalTransformationBlogPost"));
+const FiveThingsERP = lazy(() => import("@/pages/FiveThingsERP"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -318,6 +319,7 @@ function Router() {
           <Route path="/blog/rig-management-system-for-oil-and-gas-operations-features-benefits-and-real-use-cases" component={RigManagementSystemBlogPost} />
           <Route path="/blog/freight-forwarding-system-how-logistics-companies-gain-control-visibility-and-efficiency" component={FreightForwardingSystemBlogPost} />
           <Route path="/blog/how-erp-systems-drive-digital-transformation-for-modern-businesses" component={ERPSystemsDrivingDigitalTransformationBlogPost} />
+          <Route path="/blog/5-things-you-need-to-know-before-using-an-erp-system" component={FiveThingsERP} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />
@@ -452,6 +454,7 @@ function Router() {
           <Route path="/ar/blog/rig-management-system-for-oil-and-gas-operations-features-benefits-and-real-use-cases" component={RigManagementSystemBlogPost} />
           <Route path="/ar/blog/freight-forwarding-system-how-logistics-companies-gain-control-visibility-and-efficiency" component={FreightForwardingSystemBlogPost} />
           <Route path="/ar/blog/how-erp-systems-drive-digital-transformation-for-modern-businesses" component={ERPSystemsDrivingDigitalTransformationBlogPost} />
+          <Route path="/ar/blog/5-things-you-need-to-know-before-using-an-erp-system" component={FiveThingsERP} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>

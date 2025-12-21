@@ -74,8 +74,22 @@ import calibrationCertificateThumbnailPath from "@assets/Calibration_Certificate
 import rigManagementThumbnailPath from "@assets/Rig_Management_System_for_Oil_and_Gas_Operations_Features,_Ben_1765737938077.png";
 import freightForwardingThumbnailPath from "@assets/Freight_Forwarding_System_How_Logistics_Companies_Gain_Control_1765738209920.png";
 import erpSystemsThumbnailPath from "@assets/How_ERP_Systems_Drive_Digital_Transformation_1766344931428.png";
+import fiveThingsERPThumbnailPath from "@assets/5_Things_ERP_System_Banner_1766346028971.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "5-things-you-need-to-know-before-using-an-erp-system",
+    title: "5 Things You Need to Know Before Using an ERP System",
+    titleAr: "5 أشياء يجب أن تعرفها قبل استخدام نظام ERP",
+    excerpt: "Before investing in ERP, understand these essentials: defining objectives, choosing the right modules, planning customization, preparing data, and training users.",
+    excerptAr: "قبل الاستثمار في ERP، افهم هذه الأساسيات: تحديد الأهداف واختيار الوحدات الصحيحة وتخطيط التخصيص وتحضير البيانات وتدريب المستخدمين.",
+    date: "2025-12-21",
+    readTime: "8 min read",
+    readTimeAr: "8 دقائق قراءة",
+    category: "ERP System",
+    categoryAr: "نظام ERP",
+    thumbnail: <img src={fiveThingsERPThumbnailPath} alt="5 Things You Need to Know Before Using an ERP System" className="w-full h-full object-cover" />
+  },
   {
     id: "how-erp-systems-drive-digital-transformation-for-modern-businesses",
     title: "How ERP Systems Drive Digital Transformation for Modern Businesses",
