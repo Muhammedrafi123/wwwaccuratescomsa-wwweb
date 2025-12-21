@@ -78,8 +78,22 @@ import fiveThingsERPThumbnailPath from "../assets/5_Things_ERP_System_Banner_176
 import erpChallengesThumbnailPath from "../assets/ERP_Implementation_Challenges_Banner_1766346553660.png";
 import latestERPFeaturesThumbnailPath from "../assets/Latest_ERP_Features_Banner_1766346894289.png";
 import nitiCaseStudyThumbnailPath from "../assets/NITI_Case_Study_Banner_1766347969058.png";
+import gccCaseStudyThumbnailPath from "../assets/GCC_Case_Study_Banner_1766348564768.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "case-study-how-a-saudi-construction-firm-improved-project-visibility-by-migrating-from-sap-to-odoo",
+    title: "Case Study: How a Saudi Construction Firm Improved Project Visibility by Migrating from SAP to Odoo",
+    titleAr: "دراسة حالة: كيف حسنت شركة بناء سعودية رؤية المشاريع بالهجرة من SAP إلى Odoo",
+    excerpt: "Discover how Gulf Consolidated Contractors improved project visibility, user adoption, and reporting by migrating from SAP Business One to Odoo with Accurates.",
+    excerptAr: "اكتشف كيف حسنت GCC رؤية المشاريع والتبني والإبلاغ بالهجرة من SAP إلى Odoo مع Accurates.",
+    date: "2025-12-21",
+    readTime: "8 min read",
+    readTimeAr: "8 دقائق قراءة",
+    category: "Case Study",
+    categoryAr: "دراسة حالة",
+    thumbnail: <img src={gccCaseStudyThumbnailPath} alt="Case Study: How a Saudi Construction Firm Improved Project Visibility" className="w-full h-full object-cover" />
+  },
   {
     id: "case-study-how-niti-reduced-erp-costs-by-90-percent-by-migrating-from-oracle-to-odoo",
     title: "Case Study: How NITI Reduced ERP Costs by 90% by Migrating from Oracle to Odoo",

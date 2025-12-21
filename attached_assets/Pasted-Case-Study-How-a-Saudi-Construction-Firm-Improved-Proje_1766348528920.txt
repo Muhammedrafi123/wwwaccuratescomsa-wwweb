@@ -1,0 +1,94 @@
+Case Study: How a Saudi Construction Firm Improved Project Visibility by Migrating from SAP to Odoo
+Client Overview
+Organisation: Gulf Consolidated Contractors (GCC)
+ Industry: Construction and Contracting
+ Location: Saudi Arabia
+ Legacy System: SAP Business One
+Gulf Consolidated Contractors is a large construction firm handling complex projects across Saudi Arabia. Project control, cost tracking, and real time visibility are critical for operational success.
+
+The Challenge: Low Adoption and Slow Reporting with SAP Business One
+GCC was using SAP Business One to manage operations. Over time, the system became a barrier rather than an enabler.
+Key challenges included:
+Complex user interface leading to low user adoption
+
+
+Limited real time visibility into project data
+
+
+Reports taking days to generate
+
+
+Dependence on IT teams for basic insights
+
+
+Field engineers and operational staff struggled to use the system effectively, resulting in delayed and incomplete data.
+
+Why GCC Chose to Move Away from SAP
+GCC required an ERP system that could:
+Provide real time dashboards for projects and finance
+
+
+Improve adoption among field engineers and staff
+
+
+Deliver faster reporting for management decisions
+
+
+Act as a single source of truth across departments
+
+
+After reviewing a detailed Odoo vs SAP comparison, GCC selected Odoo with Accurates to modernise its ERP environment.
+
+The Solution: Odoo ERP Implementation with Accurates
+Accurates implemented Odoo with a strong focus on usability and real time control.
+The solution included:
+Project management dashboards
+
+
+Integrated finance and supply chain visibility
+
+
+Web and mobile access for field teams
+
+
+Simplified workflows designed for daily use
+
+
+The implementation prioritised user experience to ensure consistent data entry and adoption.
+
+The Results: Faster Decisions and Better Data Quality
+Real Time Reporting
+Reports that previously took days in SAP were now generated instantly
+
+
+Management gained live visibility into project performance
+
+
+Improved User Adoption
+Field engineers actively used the system via web and mobile
+
+
+Data accuracy improved due to real time updates
+
+
+Single Source of Truth
+Unified data across projects, finance, and supply chain
+
+
+Reduced reliance on spreadsheets and manual follow ups
+
+
+This allowed GCC to make faster, more informed decisions and maintain tighter control over construction projects.
+
+Conclusion
+ERP success in construction depends on visibility, usability, and real time data.
+GCC’s migration from SAP Business One to Odoo shows how Saudi construction firms can improve project control, user adoption, and decision making by choosing a flexible ERP platform.
+With Accurates as the implementation partner, GCC achieved operational clarity without added complexity.
+
+FAQ: SAP to Odoo Migration
+Why do construction companies move away from SAP Business One?
+ Common reasons include complexity, low adoption, and slow reporting.
+How does Odoo improve project visibility?
+ Odoo provides real time dashboards and integrated project, finance, and supply chain data.
+Is Odoo suitable for large construction firms?
+ Yes. Odoo supports multi project operations and real time reporting at scale.
