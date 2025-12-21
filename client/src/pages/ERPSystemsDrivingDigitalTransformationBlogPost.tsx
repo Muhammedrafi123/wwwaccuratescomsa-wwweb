@@ -72,10 +72,10 @@ export default function ERPSystemsDrivingDigitalTransformationBlogPost() {
     "image": bannerPath,
     "author": {
       "@type": "Person",
-      "name": "Abin CI",
+      "name": "Muhammed Roshan",
       "jobTitle": language === 'ar'
-        ? "متخصص تطبيقات الويب المخصصة / استشاري Odoo الوظيفي"
-        : "Custom Web App Specialist / Odoo Implementation Functional Consultant",
+        ? "استشاري Odoo ERP الوظيفي"
+        : "Odoo ERP Techno Functional Consultant",
       "worksFor": {
         "@type": "Organization",
         "name": language === 'ar' ? "أنظمة الإدارة الدقيقة" : "Accurate Management Systems"
@@ -150,11 +150,11 @@ export default function ERPSystemsDrivingDigitalTransformationBlogPost() {
                   <User className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <p className="font-semibold text-neutral-900">Abin CI</p>
+                  <p className="font-semibold text-neutral-900">Muhammed Roshan</p>
                   <p className="text-sm text-neutral-600">
                     {language === 'ar'
-                      ? "متخصص تطبيقات الويب المخصصة"
-                      : "Custom Web App Specialist"}
+                      ? "استشاري Odoo ERP الوظيفي"
+                      : "Odoo ERP Techno Functional Consultant"}
                   </p>
                 </div>
               </div>
