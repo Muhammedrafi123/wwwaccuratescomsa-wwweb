@@ -2,6 +2,7 @@ import { storage } from "./storage";
 
 // Hardcoded blog posts that are not in the database
 const BLOG_POSTS = [
+  { slug: '/blog/case-study-how-niti-reduced-erp-costs-by-90-percent-by-migrating-from-oracle-to-odoo', date: '2025-12-21' },
   { slug: '/blog/latest-erp-software-features-that-improve-business-automation', date: '2025-12-21' },
   { slug: '/blog/erp-implementation-challenges-and-how-to-solve-them', date: '2025-12-21' },
   { slug: '/blog/5-things-you-need-to-know-before-using-an-erp-system', date: '2025-12-21' },

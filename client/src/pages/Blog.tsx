@@ -77,8 +77,22 @@ import erpSystemsThumbnailPath from "../assets/How_ERP_Systems_Drive_Digital_Tra
 import fiveThingsERPThumbnailPath from "../assets/5_Things_ERP_System_Banner_1766346028971.png";
 import erpChallengesThumbnailPath from "../assets/ERP_Implementation_Challenges_Banner_1766346553660.png";
 import latestERPFeaturesThumbnailPath from "../assets/Latest_ERP_Features_Banner_1766346894289.png";
+import nitiCaseStudyThumbnailPath from "../assets/NITI_Case_Study_Banner_1766347969058.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "case-study-how-niti-reduced-erp-costs-by-90-percent-by-migrating-from-oracle-to-odoo",
+    title: "Case Study: How NITI Reduced ERP Costs by 90% by Migrating from Oracle to Odoo",
+    titleAr: "دراسة حالة: كيف قللت NITI تكاليف ERP بنسبة 90% بالهجرة من Oracle إلى Odoo",
+    excerpt: "Discover how NITI, a leading industrial training institute in Saudi Arabia, reduced ERP costs from 1M SAR to 100K SAR with a successful Oracle to Odoo migration with Accurates.",
+    excerptAr: "اكتشف كيف قللت NITI، معهد التدريب الصناعي الرائد في المملكة العربية السعودية، تكاليف ERP من 1 مليون ريال إلى 100 ألف ريال مع هجرة ناجحة من Oracle إلى Odoo.",
+    date: "2025-12-21",
+    readTime: "8 min read",
+    readTimeAr: "8 دقائق قراءة",
+    category: "Case Study",
+    categoryAr: "دراسة حالة",
+    thumbnail: <img src={nitiCaseStudyThumbnailPath} alt="Case Study: How NITI Reduced ERP Costs by 90%" className="w-full h-full object-cover" />
+  },
   {
     id: "latest-erp-software-features-that-improve-business-automation",
     title: "Latest ERP Software Features That Improve Business Automation",

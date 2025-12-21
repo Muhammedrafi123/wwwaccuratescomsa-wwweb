@@ -1,0 +1,96 @@
+Case Study: How NITI Reduced ERP Costs by 90% by Migrating from Oracle to Odoo
+Client Overview
+Organisation: National Industrial Training Institute (NITI)
+ Industry: Education and Industrial Training
+ Location: Saudi Arabia
+ Legacy System: Oracle ERP
+NITI plays a critical role in workforce development and industrial training in Saudi Arabia. As the organisation grew, its existing ERP system became increasingly difficult to manage and justify from a cost and operational perspective.
+
+The Challenge: High Cost and Limited Visibility with Oracle ERP
+NITI was operating on an Oracle based ERP system that had become a long term financial and operational burden.
+The key challenges included:
+Extremely high annual license and maintenance costs
+
+
+Slow system updates and limited flexibility
+
+
+Fragmented data across departments
+
+
+Poor visibility for management and decision makers
+
+
+The total annual ERP cost was close to 1 million SAR, which was no longer sustainable for an organisation focused on efficiency and scalability.
+In addition, Oracle’s rigid structure made it difficult to adapt workflows across training operations, finance, and HR without expensive custom development.
+
+Why NITI Considered ERP Migration
+NITI needed an ERP system that could:
+Reduce operational costs significantly
+
+
+Integrate training, finance, and HR into one platform
+
+
+Offer better reporting and visibility
+
+
+Scale with future institutional growth
+
+
+After evaluating alternatives and a detailed comparison of Odoo vs Oracle, NITI chose to migrate to Odoo with Accurates, a trusted Odoo Partner in Saudi Arabia.
+
+The Solution: Migration from Oracle to Odoo with Accurates
+Accurates led the complete ERP migration process, focusing on both cost optimisation and long term sustainability.
+The Odoo implementation included:
+Centralised ERP platform replacing Oracle
+
+
+Unified data for training operations, finance, and HR
+
+
+Simplified workflows aligned with real operational needs
+
+
+Configurable reporting for management and compliance
+
+
+The migration was executed with minimal disruption while ensuring data accuracy and process continuity.
+
+The Results: Measurable Cost and Operational Impact
+The impact of migrating from Oracle to Odoo was immediate and measurable.
+ERP Cost Reduction
+Before: ~1,000,000 SAR annually
+
+
+After: ~100,000 SAR annually
+
+
+This resulted in a nearly 90 percent reduction in ERP costs, freeing up budget for core training initiatives.
+Operational Improvements
+End to end process integration across departments
+
+
+Improved visibility for management
+
+
+Faster access to accurate reports
+
+
+Scalable system without heavy licensing constraints
+
+
+NITI now operates on a sustainable ERP platform that supports both current operations and future expansion.
+
+Conclusion
+For organisations running high cost legacy ERP systems, migration is not just a technical decision but a strategic one.
+NITI’s move from Oracle to Odoo demonstrates how Saudi organisations can significantly reduce ERP costs while improving visibility, efficiency, and scalability.
+Accurates delivered a practical, cost effective ERP solution aligned with NITI’s long term goals.
+
+FAQ: Oracle to Odoo Migration
+Why migrate from Oracle ERP to Odoo?
+ Odoo offers lower costs, greater flexibility, and easier customisation compared to Oracle.
+How much cost reduction is possible with Odoo?
+ In NITI’s case, ERP costs were reduced by nearly 90 percent.
+Is Odoo suitable for large institutions?
+ Yes. Odoo supports complex operations across finance, HR, and operational workflows.
