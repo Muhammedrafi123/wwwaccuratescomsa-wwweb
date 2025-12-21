@@ -74,6 +74,7 @@ const FreightForwardingSystemBlogPost = lazy(() => import("@/pages/FreightForwar
 const ERPSystemsDrivingDigitalTransformationBlogPost = lazy(() => import("@/pages/ERPSystemsDrivingDigitalTransformationBlogPost"));
 const FiveThingsERP = lazy(() => import("@/pages/FiveThingsERP"));
 const ERPImplementationChallenges = lazy(() => import("@/pages/ERPImplementationChallenges"));
+const LatestERPFeatures = lazy(() => import("@/pages/LatestERPFeatures"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -322,6 +323,7 @@ function Router() {
           <Route path="/blog/how-erp-systems-drive-digital-transformation-for-modern-businesses" component={ERPSystemsDrivingDigitalTransformationBlogPost} />
           <Route path="/blog/5-things-you-need-to-know-before-using-an-erp-system" component={FiveThingsERP} />
           <Route path="/blog/erp-implementation-challenges-and-how-to-solve-them" component={ERPImplementationChallenges} />
+          <Route path="/blog/latest-erp-software-features-that-improve-business-automation" component={LatestERPFeatures} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />
@@ -458,6 +460,7 @@ function Router() {
           <Route path="/ar/blog/how-erp-systems-drive-digital-transformation-for-modern-businesses" component={ERPSystemsDrivingDigitalTransformationBlogPost} />
           <Route path="/ar/blog/5-things-you-need-to-know-before-using-an-erp-system" component={FiveThingsERP} />
           <Route path="/ar/blog/erp-implementation-challenges-and-how-to-solve-them" component={ERPImplementationChallenges} />
+          <Route path="/ar/blog/latest-erp-software-features-that-improve-business-automation" component={LatestERPFeatures} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>

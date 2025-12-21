@@ -76,8 +76,22 @@ import freightForwardingThumbnailPath from "@assets/Freight_Forwarding_System_Ho
 import erpSystemsThumbnailPath from "../assets/How_ERP_Systems_Drive_Digital_Transformation_1766344931428.png";
 import fiveThingsERPThumbnailPath from "../assets/5_Things_ERP_System_Banner_1766346028971.png";
 import erpChallengesThumbnailPath from "../assets/ERP_Implementation_Challenges_Banner_1766346553660.png";
+import latestERPFeaturesThumbnailPath from "../assets/Latest_ERP_Features_Banner_1766346894289.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "latest-erp-software-features-that-improve-business-automation",
+    title: "Latest ERP Software Features That Improve Business Automation",
+    titleAr: "أحدث ميزات برامج ERP التي تحسن أتمتة الأعمال",
+    excerpt: "Discover the latest ERP features including automation, cloud access, advanced analytics, mobile access, and customization. Learn how modern ERP improves efficiency and drives growth.",
+    excerptAr: "اكتشف أحدث ميزات ERP بما في ذلك الأتمتة والوصول السحابي والتحليلات المتقدمة والوصول عبر الجوال والتخصيص.",
+    date: "2025-12-21",
+    readTime: "6 min read",
+    readTimeAr: "6 دقائق قراءة",
+    category: "ERP System",
+    categoryAr: "نظام ERP",
+    thumbnail: <img src={latestERPFeaturesThumbnailPath} alt="Latest ERP Software Features That Improve Business Automation" className="w-full h-full object-cover" />
+  },
   {
     id: "erp-implementation-challenges-and-how-to-solve-them",
     title: "ERP Implementation Challenges and How to Solve Them",
