@@ -80,7 +80,7 @@ const GCCCaseStudy = lazy(() => import("@/pages/GCCCaseStudy"));
 const WhyOdooProjectsFail = lazy(() => import("@/pages/WhyOdooProjectsFailBlogPost"));
 const OdooTechVsFunc = lazy(() => import("@/pages/OdooTechVsFuncBlogPost"));
 const OdooImplementationChallenges = lazy(() => import("@/pages/OdooImplementationChallengesBlogPost"));
-const OdooCustomization = lazy(() => import("@/pages/OdooCustomizationBlogPost"));
+const OdooCustomizationBlog = lazy(() => import("@/pages/OdooCustomizationBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -335,7 +335,7 @@ function Router() {
           <Route path="/blog/why-odoo-projects-fail-without-a-functional-consultant-in-saudi-arabia" component={WhyOdooProjectsFail} />
           <Route path="/blog/odoo-technical-vs-functional-consultant-who-do-saudi-businesses-really-need" component={OdooTechVsFunc} />
           <Route path="/blog/top-odoo-implementation-challenges-in-saudi-arabia-and-how-to-solve-them" component={OdooImplementationChallenges} />
-          <Route path="/blog/odoo-customization-when-standard-odoo-is-not-enough-for-saudi-businesses" component={OdooCustomization} />
+          <Route path="/blog/odoo-customization-when-standard-odoo-is-not-enough-for-saudi-businesses" component={OdooCustomizationBlog} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />
