@@ -83,8 +83,22 @@ import whyOdooFailThumbnailPath from "../assets/Odoo_Functional_Consultant_Banne
 import odooTechVsFuncThumbnailPath from "../assets/Odoo_Tech_vs_Func_Banner.png";
 import odooChallengesThumbnailPath from "../assets/Odoo_Challenges_Banner.png";
 import odooCustomizationThumbnailImg from "../assets/Odoo_Customization_Banner.png";
+import odooAPIIntegrationThumbnailPath from "../assets/Odoo_API_Integration_Banner.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-api-integration-explained-connecting-odoo-with-other-systems",
+    title: "Odoo API Integration Explained: Connecting Odoo with Other Systems",
+    titleAr: "شرح تكامل Odoo API: ربط Odoo مع الأنظمة الأخرى",
+    excerpt: "Learn what Odoo API integration is, why Saudi businesses need it, common integration scenarios, and how to approach it the right way.",
+    excerptAr: "تعرف على ماهية تكامل Odoo API، ولماذا تحتاجه الشركات السعودية، وسيناريوهات التكامل الشائعة، وكيفية التعامل معه بالطريقة الصحيحة.",
+    date: "2026-01-03",
+    readTime: "12 min read",
+    readTimeAr: "12 دقيقة قراءة",
+    category: "Integration",
+    categoryAr: "التكامل",
+    thumbnail: <img src={odooAPIIntegrationThumbnailPath} alt="Odoo API Integration Explained" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-customization-when-standard-odoo-is-not-enough-for-saudi-businesses",
     title: "Odoo Customization: When Standard Odoo Is Not Enough for Saudi Businesses",

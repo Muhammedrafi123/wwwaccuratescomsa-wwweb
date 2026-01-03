@@ -204,6 +204,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "Rig Management System | Oil & Gas Equipment Management",
       description: "Comprehensive rig management system for oil and gas operations with equipment monitoring, maintenance scheduling, performance analytics, and operational oversight.",
       keywords: "rig management system, oil and gas software, equipment management, maintenance scheduling, rig monitoring"
+    },
+    "/blog/odoo-api-integration-explained-connecting-odoo-with-other-systems": {
+      title: "Odoo API Integration Explained: Connecting Odoo with Other Systems | Accurates",
+      description: "Learn how to connect Odoo with e-commerce, logistics, banking, and compliance systems. Comprehensive API integration guide for Saudi businesses.",
+      keywords: "Odoo API integration, Odoo integration Saudi Arabia, e-commerce integration, ZATCA integration, logistics integration, ERP API"
     }
   };
 

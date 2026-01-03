@@ -81,6 +81,7 @@ const WhyOdooProjectsFail = lazy(() => import("@/pages/WhyOdooProjectsFailBlogPo
 const OdooTechVsFunc = lazy(() => import("@/pages/OdooTechVsFuncBlogPost"));
 const OdooImplementationChallenges = lazy(() => import("@/pages/OdooImplementationChallengesBlogPost"));
 const OdooCustomizationBlog = lazy(() => import("@/pages/OdooCustomizationBlogPost"));
+const OdooAPIIntegrationBlogPost = lazy(() => import("@/pages/OdooAPIIntegrationBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -336,6 +337,7 @@ function Router() {
           <Route path="/blog/odoo-technical-vs-functional-consultant-who-do-saudi-businesses-really-need" component={OdooTechVsFunc} />
           <Route path="/blog/top-odoo-implementation-challenges-in-saudi-arabia-and-how-to-solve-them" component={OdooImplementationChallenges} />
           <Route path="/blog/odoo-customization-when-standard-odoo-is-not-enough-for-saudi-businesses" component={OdooCustomizationBlog} />
+          <Route path="/blog/odoo-api-integration-explained-connecting-odoo-with-other-systems" component={OdooAPIIntegrationBlogPost} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />
