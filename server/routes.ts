@@ -283,6 +283,21 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "نظام إدارة المنصات | إدارة معدات النفط والغاز",
       description: "نظام شامل لإدارة المنصات لعمليات النفط والغاز مع مراقبة المعدات وجدولة الصيانة وتحليلات الأداء والإشراف التشغيلي.",
       keywords: "نظام إدارة المنصات, برمجيات النفط والغاز, إدارة المعدات, جدولة الصيانة, مراقبة المنصات"
+    },
+    "/ar/blog/odoo-api-integration-explained-connecting-odoo-with-other-systems": {
+      title: "شرح تكامل Odoo API: ربط Odoo مع الأنظمة الأخرى | Accurates",
+      description: "تعرف على كيفية ربط Odoo بأنظمة التجارة الإلكترونية والخدمات اللوجستية والبنوك وبوابات الامتثال. دليل شامل لتكامل API للشركات السعودية.",
+      keywords: "تكامل Odoo API, ربط أودو السعودية, تكامل التجارة الإلكترونية, تكامل زاتكا, تكامل الخدمات اللوجستية"
+    },
+    "/ar/blog/erp-to-odoo-migration-step-by-step-guide-saudi-companies": {
+      title: "الهجرة من ERP إلى Odoo: دليل خطوة بخطوة للشركات السعودية | Accurates",
+      description: "خارطة طريق منظمة للهجرة من أنظمة ERP القديمة إلى Odoo. تجهيز البيانات، التحقق من الامتثال، وأفضل الممارسات للمؤسسات السعودية.",
+      keywords: "الهجرة إلى أودو, انتقال ERP السعودية, هجرة ساب إلى أودو, هجرة أوراكل إلى أودو, تحول رقمي"
+    },
+    "/ar/blog/odoo-customization-when-standard-odoo-is-not-enough-for-saudi-businesses": {
+      title: "تخصيص Odoo للشركات السعودية | متى لا يكفي Odoo القياسي | Accurates",
+      description: "دليل حول متى يكون تخصيص Odoo ضرورياً وكيفية القيام به بشكل صحيح لتجنب الديون التقنية في الشركات السعودية.",
+      keywords: "تخصيص أودو السعودية, تطوير أودو, استشارات أودو, حلول مخصصة"
     }
   };
 

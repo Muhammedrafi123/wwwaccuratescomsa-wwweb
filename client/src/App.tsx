@@ -462,7 +462,9 @@ function Router() {
           <Route path="/ar/blog/odoo-implementation-driving-digital-transformation" component={OdooImplementationDrivingTransformationBlogPost} />
           <Route path="/ar/blog/odoo-customization-services-saudi-arabia" component={OdooCustomizationBlogPost} />
           <Route path="/ar/blog/how-ai-is-transforming-site-safety" component={AISiteSafetyBlogPost} />
-          <Route path="/ar/blog/what-is-the-odoo-erp-system--how-saudi-businesses-gain-a-competitive-edge" component={OdooERPSystemBlogPost} />
+          <Route path="/ar/blog/odoo-api-integration-explained-connecting-odoo-with-other-systems" component={OdooAPIIntegrationBlogPost} />
+          <Route path="/ar/blog/erp-to-odoo-migration-step-by-step-guide-saudi-companies" component={ErpToOdooMigrationBlogPost} />
+          <Route path="/ar/blog/odoo-customization-when-standard-odoo-is-not-enough-for-saudi-businesses" component={OdooCustomizationBlog} />
           <Route path="/ar/blog/finding-the-right-odoo-erp-partner-in-saudi-arabia--key-factors-for-success" component={FindingRightOdooPartnerBlogPost} />
           <Route path="/ar/blog/top-5-myths-about-odoo-erp-services-in-saudi-arabia-debunked" component={OdooMythsDebunkedBlogPost} />
           <Route path="/ar/blog/why-odoo-partners-in-ksa-outperform-generic-erp-vendors" component={WhyOdooPartnersOutperformBlogPost} />
