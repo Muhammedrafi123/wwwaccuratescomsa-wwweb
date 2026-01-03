@@ -336,14 +336,35 @@ export default function WhyOdooProjectsFailBlogPost() {
                 </h2>
                 <div className="grid md:grid-cols-3 gap-8">
                   {[
-                    { name: "Abin C.I", role: language === 'ar' ? "قائد الاستشارات الوظيفية" : "Functional Lead" },
-                    { name: "Mohammed Roshan", role: language === 'ar' ? "استشاري عمليات سعودي" : "KSA Process Consultant" },
-                    { name: "Shihas Subairkutty", role: language === 'ar' ? "خبير تقني-وظيفي" : "Techno-Functional Expert" }
+                    { 
+                      name: "Abin C.I", 
+                      role: language === 'ar' ? "قائد الاستشارات الوظيفية" : "Functional Lead",
+                      link: "https://www.linkedin.com/in/abinc/"
+                    },
+                    { 
+                      name: "Mohammed Roshan", 
+                      role: language === 'ar' ? "استشاري عمليات سعودي" : "KSA Process Consultant",
+                      link: "https://www.linkedin.com/in/mohammed-roshan-056b2bb4/"
+                    },
+                    { 
+                      name: "Shihas Subairkutty", 
+                      role: language === 'ar' ? "خبير تقني-وظيفي" : "Techno-Functional Expert",
+                      link: "https://www.linkedin.com/in/shihas-subairkutty-a86b2a7b/"
+                    }
                   ].map((member, idx) => (
-                    <div key={idx} className="bg-white/10 p-4 rounded-xl border border-white/20">
-                      <p className="font-bold text-lg">{member.name}</p>
+                    <a 
+                      key={idx} 
+                      href={member.link} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="bg-white/10 p-4 rounded-xl border border-white/20 hover:bg-white/20 transition-colors block"
+                    >
+                      <p className="font-bold text-lg flex items-center justify-between">
+                        {member.name}
+                        <Linkedin className="w-4 h-4 text-primary" />
+                      </p>
                       <p className="text-primary text-sm">{member.role}</p>
-                    </div>
+                    </a>
                   ))}
                 </div>
               </div>
