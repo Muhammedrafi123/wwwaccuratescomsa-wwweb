@@ -82,7 +82,7 @@ import gccCaseStudyThumbnailPath from "../assets/GCC_Case_Study_Banner_176634856
 import whyOdooFailThumbnailPath from "../assets/Odoo_Functional_Consultant_Banner.png";
 import odooTechVsFuncThumbnailPath from "../assets/Odoo_Tech_vs_Func_Banner.png";
 import odooChallengesThumbnailPath from "../assets/Odoo_Challenges_Banner.png";
-import odooCustomizationThumbnailPath from "../assets/Odoo_Customization_Banner.png";
+import odooCustomizationThumbnailImg from "../assets/Odoo_Customization_Banner.png";
 
 const BLOG_POSTS: BlogPost[] = [
   {
@@ -96,7 +96,7 @@ const BLOG_POSTS: BlogPost[] = [
     readTimeAr: "15 دقيقة قراءة",
     category: "Development",
     categoryAr: "التطوير",
-    thumbnail: <img src={odooCustomizationThumbnailPath} alt="Odoo Customization" className="w-full h-full object-cover" />
+    thumbnail: <img src={odooCustomizationThumbnailImg} alt="Odoo Customization" className="w-full h-full object-cover" />
   },
   {
     id: "top-odoo-implementation-challenges-in-saudi-arabia-and-how-to-solve-them",
