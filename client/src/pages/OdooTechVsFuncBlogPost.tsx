@@ -15,8 +15,7 @@ import {
   MessageCircle,
   Cpu,
   Settings2,
-  CheckCircle2,
-  Users
+  CheckCircle2
 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useHreflang } from "@/hooks/useHreflang";
@@ -35,7 +34,6 @@ export default function OdooTechVsFuncBlogPost() {
   const [copied, setCopied] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
   const { language } = useLanguage();
-  const hreflangLinks = useHreflang();
   
   useEffect(() => {
     initImageOptimizations();
@@ -112,7 +110,7 @@ export default function OdooTechVsFuncBlogPost() {
         {JSON.stringify(structuredData)}
       </script>
 
-      <main className={language === 'ar' ? 'rtl' : 'ltr'}>
+      <main className={language === 'ar' ? 'rtl text-right' : 'ltr text-left'}>
         {/* Banner Section */}
         <section className="relative w-full h-[400px] md:h-[500px] overflow-hidden">
           <img 
@@ -205,48 +203,94 @@ export default function OdooTechVsFuncBlogPost() {
                 }
               </p>
 
-              {/* Roles Section */}
-              <div className="grid md:grid-cols-2 gap-8 mb-12">
-                <Card className="border-primary/20 bg-primary/5">
-                  <CardContent className="p-8">
-                    <div className="flex items-center gap-3 mb-4">
-                      <Settings2 className="w-8 h-8 text-primary" />
-                      <h2 className="text-2xl font-bold text-neutral-900 m-0">
-                        {language === 'ar' ? "المستشار الوظيفي" : "Functional Consultant"}
-                      </h2>
-                    </div>
-                    <p className="text-neutral-700">
-                      {language === 'ar'
-                        ? "يركز على كيفية عمل الشركة وكيفية عكس ذلك في Odoo. يعمل مع الإدارة، الفرق المالية، والعمليات لضمان مواءمة النظام مع الواقع السعودي."
-                        : "Focuses on how the business operates and how those operations should be reflected in Odoo. Works with management, finance, and ops to ensure alignment."
-                      }
-                    </p>
-                  </CardContent>
-                </Card>
+              <div className="space-y-12 mb-12">
+                <section>
+                  <h2 className="text-2xl font-bold text-neutral-900 mb-6">{language === 'ar' ? "فهم الدورين بكلمات بسيطة" : "Understanding the Two Roles in Simple Terms"}</h2>
+                  <div className="grid md:grid-cols-2 gap-8">
+                    <Card className="border-primary/20 bg-primary/5">
+                      <CardContent className="p-8">
+                        <div className="flex items-center gap-3 mb-4">
+                          <Settings2 className="w-8 h-8 text-primary" />
+                          <h3 className="text-2xl font-bold text-neutral-900 m-0">
+                            {language === 'ar' ? "ما هو مستشار Odoo الوظيفي؟" : "What Is an Odoo Functional Consultant?"}
+                          </h3>
+                        </div>
+                        <p className="text-neutral-700 mb-4">
+                          {language === 'ar'
+                            ? "يركز المستشار الوظيفي على كيفية عمل الشركة وكيفية عكس هذه العمليات في Odoo."
+                            : "A functional consultant focuses on how the business operates and how those operations should be reflected in Odoo."
+                          }
+                        </p>
+                        <p className="font-semibold mb-2">{language === 'ar' ? "يعملون بشكل وثيق مع:" : "They work closely with:"}</p>
+                        <ul className={`grid grid-cols-2 gap-2 text-sm text-neutral-600 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                          <li>• {language === 'ar' ? "أصحاب الأعمال" : "Business owners"}</li>
+                          <li>• {language === 'ar' ? "الفرق المالية" : "Finance teams"}</li>
+                          <li>• {language === 'ar' ? "مديري العمليات" : "Operations managers"}</li>
+                          <li>• {language === 'ar' ? "المستخدمين النهائيين" : "End users"}</li>
+                        </ul>
+                        <p className="mt-4 text-sm italic">
+                          {language === 'ar'
+                            ? "مسؤوليتهم هي التأكد من تكوين Odoo بطريقة تدعم سير العمل الحقيقي، الموافقات، احتياجات التقارير، ومتطلبات الامتثال في المملكة العربية السعودية."
+                            : "Their responsibility is to make sure Odoo is configured in a way that supports real workflows, approvals, reporting needs, and compliance requirements in Saudi Arabia."
+                          }
+                        </p>
+                      </CardContent>
+                    </Card>
 
-                <Card className="border-blue-200 bg-blue-50">
-                  <CardContent className="p-8">
-                    <div className="flex items-center gap-3 mb-4">
-                      <Cpu className="w-8 h-8 text-blue-600" />
-                      <h2 className="text-2xl font-bold text-neutral-900 m-0">
-                        {language === 'ar' ? "المستشار التقني" : "Technical Consultant"}
-                      </h2>
+                    <Card className="border-blue-200 bg-blue-50">
+                      <CardContent className="p-8">
+                        <div className="flex items-center gap-3 mb-4">
+                          <Cpu className="w-8 h-8 text-blue-600" />
+                          <h3 className="text-2xl font-bold text-neutral-900 m-0">
+                            {language === 'ar' ? "ما هو مستشار Odoo التقني؟" : "What Is an Odoo Technical Consultant?"}
+                          </h3>
+                        </div>
+                        <p className="text-neutral-700 mb-4">
+                          {language === 'ar'
+                            ? "يركز المستشار التقني على كيفية عمل النظام داخلياً."
+                            : "A technical consultant focuses on how the system works internally."
+                          }
+                        </p>
+                        <p className="font-semibold mb-2">{language === 'ar' ? "يتعاملون مع:" : "They handle:"}</p>
+                        <ul className={`grid grid-cols-1 gap-1 text-sm text-neutral-600 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                          <li>• {language === 'ar' ? "تطوير الوحدات المخصصة" : "Custom module development"}</li>
+                          <li>• {language === 'ar' ? "التكامل مع أنظمة الطرف الثالث" : "Integrations with third-party systems"}</li>
+                          <li>• {language === 'ar' ? "تحسين الأداء" : "Performance optimisation"}</li>
+                          <li>• {language === 'ar' ? "نصوص ترحيل البيانات" : "Data migration scripts"}</li>
+                          <li>• {language === 'ar' ? "منطق الأمان والوصول" : "Security and access logic"}</li>
+                        </ul>
+                        <p className="mt-4 text-sm italic">
+                          {language === 'ar'
+                            ? "يعمل المستشارون التقنيون بشكل أساسي مع الكود وبنية النظام بدلاً من تصميم العمليات التجارية."
+                            : "Technical consultants work primarily with code and system architecture rather than business process design."
+                          }
+                        </p>
+                      </CardContent>
+                    </Card>
+                  </div>
+                </section>
+
+                <section>
+                  <h2 className="text-2xl font-bold text-neutral-900 mb-6">{language === 'ar' ? "الفرق الجوهري الذي يهم" : "The Core Difference That Matters"}</h2>
+                  <p className="text-lg text-neutral-800 mb-6">
+                    {language === 'ar'
+                      ? "أبسط طريقة لفهم الفرق هي كالتالي:"
+                      : "The simplest way to understand the difference is this:"
+                    }
+                  </p>
+                  <div className="bg-neutral-900 text-white p-8 rounded-2xl shadow-xl flex flex-col md:flex-row gap-8 items-center justify-around text-center">
+                    <div className="flex-1">
+                      <p className="text-primary font-bold text-xl mb-2">{language === 'ar' ? "المستشارون الوظيفيون يقررون ما يجب أن يفعله النظام" : "Functional consultants decide what the system should do"}</p>
                     </div>
-                    <p className="text-neutral-700">
-                      {language === 'ar'
-                        ? "يركز على كيفية عمل النظام داخلياً. يتعامل مع تطوير الوحدات المخصصة، التكاملات، تحسين الأداء، وهيكل النظام البرمجي."
-                        : "Focuses on how the system works internally. Handles custom module development, integrations, performance, and system architecture."
-                      }
-                    </p>
-                  </CardContent>
-                </Card>
+                    <div className="h-px w-12 bg-white/20 md:h-12 md:w-px"></div>
+                    <div className="flex-1">
+                      <p className="text-blue-400 font-bold text-xl mb-2">{language === 'ar' ? "المستشارون التقنيون يقررون كيف يجب أن يفعل النظام ذلك" : "Technical consultants decide how the system should do it"}</p>
+                    </div>
+                  </div>
+                </section>
               </div>
 
-              {/* Architect vs Builder Infographic */}
               <div className="mb-12">
-                <h2 className="text-2xl font-bold text-neutral-900 mb-6 text-center">
-                  {language === 'ar' ? "المهندس المعماري مقابل البناء" : "The Architect vs. The Builder"}
-                </h2>
                 <Dialog>
                   <DialogTrigger asChild>
                     <div className="cursor-pointer rounded-lg overflow-hidden border-2 border-primary/20 hover:border-primary/50 transition-all shadow-lg">
@@ -257,24 +301,9 @@ export default function OdooTechVsFuncBlogPost() {
                     <img src={architectPath} alt="Odoo Architect vs Builder" className="w-full h-auto" />
                   </DialogContent>
                 </Dialog>
-                <div className="mt-6 flex flex-col md:flex-row gap-8 justify-center items-center text-center">
-                  <div className="flex-1">
-                    <p className="font-bold text-primary text-lg mb-1">{language === 'ar' ? "المستشار الوظيفي يقرر:" : "Functional consultants decide:"}</p>
-                    <p className="text-neutral-700">{language === 'ar' ? "ما الذي يجب أن يفعله النظام" : "What the system should do"}</p>
-                  </div>
-                  <div className="text-3xl text-neutral-300 hidden md:block">|</div>
-                  <div className="flex-1">
-                    <p className="font-bold text-blue-600 text-lg mb-1">{language === 'ar' ? "المستشار التقني يقرر:" : "Technical consultants decide:"}</p>
-                    <p className="text-neutral-700">{language === 'ar' ? "كيف يجب أن يفعل النظام ذلك" : "How the system should do it"}</p>
-                  </div>
-                </div>
               </div>
 
-              {/* Comparison Chart Infographic */}
               <div className="mb-12">
-                <h2 className="text-2xl font-bold text-neutral-900 mb-6 text-center">
-                  {language === 'ar' ? "مقارنة تفصيلية للأدوار" : "Detailed Role Comparison"}
-                </h2>
                 <Dialog>
                   <DialogTrigger asChild>
                     <div className="cursor-pointer rounded-lg overflow-hidden border-2 border-primary/20 hover:border-primary/50 transition-all shadow-lg">
@@ -288,23 +317,31 @@ export default function OdooTechVsFuncBlogPost() {
               </div>
 
               <h2 className="text-2xl font-bold text-neutral-900 mb-6">
-                {language === 'ar' ? "لماذا هذا القرار حاسم في السعودية؟" : "Why This Decision Is Critical in Saudi Arabia"}
+                {language === 'ar' ? "لماذا هذا القرار حاسم في المملكة العربية السعودية" : "Why This Decision Is Critical in Saudi Arabia"}
               </h2>
-              <p className="text-lg text-neutral-800 mb-6">
-                {language === 'ar'
-                  ? "تعمل الشركات السعودية تحت ظروف محددة تزيد من التعقيد مثل ZATCA ورؤية 2030. هذه ليست مشاكل برمجية أولاً؛ إنها مشاكل عمليات وامتثال أولاً."
-                  : "Saudi businesses operate under specific conditions like ZATCA and Vision 2030. These are not coding problems first; they are process and compliance problems first."
-                }
-              </p>
+              <ul className={`grid md:grid-cols-2 gap-4 mb-8 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
+                {[
+                  { en: "VAT compliance and reporting", ar: "الامتثال لضريبة القيمة المضافة والتقارير" },
+                  { en: "ZATCA e-invoicing Phase 1 and Phase 2", ar: "الفاتورة الإلكترونية (ZATCA) المرحلة الأولى والثانية" },
+                  { en: "Multi-branch operations", ar: "عمليات الفروع المتعددة" },
+                  { en: "Arabic and bilingual usage", ar: "الاستخدام باللغة العربية وثنائية اللغة" },
+                  { en: "Rapid scaling tied to Vision 2030 projects", ar: "التوسع السريع المرتبط بمشاريع رؤية 2030" }
+                ].map((item, idx) => (
+                  <li key={idx} className="bg-neutral-50 p-3 rounded-lg border border-neutral-100 flex items-center gap-3">
+                    <CheckCircle2 className="w-5 h-5 text-primary" />
+                    <span className="text-sm font-medium">{language === 'ar' ? item.ar : item.en}</span>
+                  </li>
+                ))}
+              </ul>
 
               <div className="grid md:grid-cols-2 gap-12 my-12">
-                <div>
-                  <h3 className="text-xl font-bold text-primary mb-4">{language === 'ar' ? "متى تحتاج لوظيفي أولاً؟" : "When You Need Functional First"}</h3>
-                  <ul className="space-y-3">
+                <section>
+                  <h3 className="text-xl font-bold text-primary mb-4">{language === 'ar' ? "متى تحتاج الشركات السعودية لمستشار وظيفي أولاً" : "When Saudi Businesses Need a Functional Consultant First"}</h3>
+                  <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
                     {[
-                      { en: "Workflows are complex or undocumented", ar: "سير العمل معقد أو غير موثق" },
+                      { en: "Business workflows are complex or undocumented", ar: "سير عمل الأعمال معقد أو غير موثق" },
                       { en: "Multiple departments are involved", ar: "مشاركة أقسام متعددة" },
-                      { en: "Compliance is a core concern (ZATCA)", ar: "الامتثال مصدر قلق أساسي (ZATCA)" }
+                      { en: "Compliance is a concern", ar: "الامتثال يمثل مصدر قلق" }
                     ].map((item, idx) => (
                       <li key={idx} className="flex items-start gap-3 text-neutral-700">
                         <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0 mt-1" />
@@ -312,14 +349,14 @@ export default function OdooTechVsFuncBlogPost() {
                       </li>
                     ))}
                   </ul>
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-blue-600 mb-4">{language === 'ar' ? "متى يصبح التقني ضرورياً؟" : "When Technical Becomes Essential"}</h3>
-                  <ul className="space-y-3">
+                </section>
+                <section>
+                  <h3 className="text-xl font-bold text-blue-600 mb-4">{language === 'ar' ? "متى يصبح المستشار التقني ضرورياً" : "When a Technical Consultant Becomes Essential"}</h3>
+                  <ul className={`space-y-3 ${language === 'ar' ? 'text-right' : 'text-left'}`}>
                     {[
-                      { en: "Custom modules are unavoidable", ar: "لا يمكن تجنب الوحدات المخصصة" },
+                      { en: "Custom workflows are unavoidable", ar: "سير العمل المخصص لا مفر منه" },
                       { en: "Integrations with government portals", ar: "التكامل مع البوابات الحكومية" },
-                      { en: "Large-scale data migration", ar: "هجرة بيانات واسعة النطاق" }
+                      { en: "Large data migration is involved", ar: "ترحيل كميات كبيرة من البيانات" }
                     ].map((item, idx) => (
                       <li key={idx} className="flex items-start gap-3 text-neutral-700">
                         <CheckCircle2 className="w-5 h-5 text-blue-600 flex-shrink-0 mt-1" />
@@ -327,7 +364,7 @@ export default function OdooTechVsFuncBlogPost() {
                       </li>
                     ))}
                   </ul>
-                </div>
+                </section>
               </div>
 
               {/* Consultants Section */}
@@ -343,25 +380,25 @@ export default function OdooTechVsFuncBlogPost() {
                   {[
                     { 
                       name: "Abin C.I", 
-                      role: language === 'ar' ? "قائد الاستشارات الوظيفية" : "Functional Lead",
+                      role: language === 'ar' ? "يقود الاستشارات الوظيفية" : "Functional Lead",
                       link: "https://www.linkedin.com/in/abinc/",
-                      desc: language === 'ar' ? "يركز على فهم متطلبات العمل وضمان أن قرارات التكوين تدعم العمليات الحقيقية." : "Focuses on understanding business requirements and ensuring configuration supports real operations."
+                      desc: language === 'ar' ? "يركز على فهم متطلبات العمل وضمان أن قرارات التكوين تدعم العمليات الحقيقية." : "He focuses on understanding business requirements and ensuring configuration decisions support real operations."
                     },
                     { 
                       name: "Mohammed Roshan", 
                       role: language === 'ar' ? "استشاري عمليات سعودي" : "KSA Process Consultant",
                       link: "https://www.linkedin.com/in/mohammed-roshan-056b2bb4/",
-                      desc: language === 'ar' ? "يعمل عن كثب مع الفرق المحلية للتحقق من المتطلبات وتكوين Odoo بدقة." : "Works closely with local teams to validate requirements and configure Odoo accurately."
+                      desc: language === 'ar' ? "يعمل بشكل وثيق مع الفرق المحلية للتحقق من المتطلبات وتكوين Odoo بدقة." : "Roshan works closely with local teams to validate requirements and configure Odoo accurately."
                     },
                     { 
                       name: "Shihas Subairkutty", 
                       role: language === 'ar' ? "خبير تقني-وظيفي" : "Techno-Functional Expert",
                       link: "https://www.linkedin.com/in/shihas-subairkutty-a86b2a7b/",
-                      desc: language === 'ar' ? "يربط التخطيط الوظيفي بالتنفيذ التقني، خاصة في مجالات ZATCA والتكاملات." : "Bridges functional planning with technical execution, especially for ZATCA and integrations."
+                      desc: language === 'ar' ? "يربط بين التخطيط الوظيفي والتنفيذ التقني، خاصة في مجالات التكامل." : "Shihas bridges functional planning with technical execution, especially for integrations."
                     }
                   ].map((member, idx) => (
                     <Card key={idx} className="border-neutral-200 hover:border-primary/50 hover:shadow-xl transition-all duration-300 group overflow-hidden flex flex-col h-full bg-white">
-                      <CardContent className="p-8 flex flex-col h-full">
+                      <CardContent className={`p-8 flex flex-col h-full ${language === 'ar' ? 'text-right' : 'text-left'}`}>
                         <div className="mb-6">
                           <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:scale-110 transition-all duration-300">
                             <User className="w-8 h-8 text-primary group-hover:text-white transition-colors" />
@@ -374,7 +411,7 @@ export default function OdooTechVsFuncBlogPost() {
                           </p>
                         </div>
                         
-                        <p className="text-neutral-600 leading-relaxed mb-8 flex-grow">
+                        <p className="text-neutral-600 leading-relaxed mb-8 flex-grow text-sm">
                           {member.desc}
                         </p>
 
@@ -388,9 +425,7 @@ export default function OdooTechVsFuncBlogPost() {
                             <Linkedin className="w-5 h-5" />
                             <span>LinkedIn Profile</span>
                           </a>
-                          <div className="w-8 h-8 rounded-full bg-neutral-50 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
-                            <ChevronRight className="w-4 h-4 text-neutral-400 group-hover:text-primary" />
-                          </div>
+                          <ChevronRight className={`w-4 h-4 text-neutral-400 group-hover:text-primary ${language === 'ar' ? 'rotate-180' : ''}`} />
                         </div>
                       </CardContent>
                     </Card>
@@ -399,28 +434,12 @@ export default function OdooTechVsFuncBlogPost() {
               </div>
 
               <div className="bg-primary/5 p-8 rounded-2xl border-2 border-primary/20 mb-12 text-center">
-                <h2 className="text-2xl font-bold text-neutral-900 mb-6">
-                  {language === 'ar' ? "من الذي تحتاجه حقاً؟" : "Who Do You Really Need?"}
-                </h2>
-                <p className="text-neutral-700 mb-8 max-w-2xl mx-auto">
-                  {language === 'ar'
-                    ? "بالنسبة لمعظم الشركات السعودية، الإجابة هي كلاهما، ولكن ليس في نفس الوقت. ابدأ بالوظيفي لتحديد المتطلبات، ثم قدم التقني عندما يكون التطوير مبرراً."
-                    : "For most Saudi businesses, the answer is both, but not at the same time. Start with functional to define requirements, then introduce technical when development is justified."
-                  }
-                </p>
-                <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
-                    <Button className="w-full sm:w-auto bg-primary hover:bg-primary/90 text-white h-12 px-8">
-                      {language === 'ar' ? 'ناقش احتياجات فريقك' : 'Discuss Your Team Needs'}
-                      <ChevronRight className="ml-2 w-4 h-4" />
-                    </Button>
-                  </Link>
-                  <Link href={language === 'ar' ? '/ar/services' : '/services'}>
-                    <Button variant="outline" className="w-full sm:w-auto h-12 px-8">
-                      {language === 'ar' ? 'خدمات الاستشارات لدينا' : 'Our Consulting Services'}
-                    </Button>
-                  </Link>
-                </div>
+                <Link href={language === 'ar' ? '/ar/contact' : '/contact'}>
+                  <Button className="w-full sm:w-auto bg-primary hover:bg-primary/90 text-white h-12 px-8">
+                    {language === 'ar' ? 'تواصل مع خبراء Odoo' : 'Connect with Odoo Experts'}
+                    <ChevronRight className={`ml-2 w-4 h-4 ${language === 'ar' ? 'rotate-180' : ''}`} />
+                  </Button>
+                </Link>
               </div>
             </div>
           </div>
