@@ -79,8 +79,22 @@ import erpChallengesThumbnailPath from "../assets/ERP_Implementation_Challenges_
 import latestERPFeaturesThumbnailPath from "../assets/Latest_ERP_Features_Banner_1766346894289.png";
 import nitiCaseStudyThumbnailPath from "../assets/NITI_Case_Study_Banner_1766347969058.png";
 import gccCaseStudyThumbnailPath from "../assets/GCC_Case_Study_Banner_1766348564768.png";
+import whyOdooFailThumbnailPath from "../assets/Odoo_Functional_Consultant_Banner.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "why-odoo-projects-fail-without-a-functional-consultant-in-saudi-arabia",
+    title: "Why Odoo Projects Fail Without a Functional Consultant in Saudi Arabia",
+    titleAr: "لماذا تفشل مشاريع Odoo بدون استشاري وظيفي في المملكة العربية السعودية",
+    excerpt: "Discover why Odoo implementations in Saudi Arabia often fail without proper functional guidance and how the right consultant ensures ROI and compliance.",
+    excerptAr: "اكتشف لماذا تفشل تطبيقات Odoo في السعودية غالباً بدون توجيه وظيفي مناسب وكيف يضمن الاستشاري الصحيح العائد على الاستثمار والامتثال.",
+    date: "2025-12-21",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "Strategic Guide",
+    categoryAr: "دليل استراتيجي",
+    thumbnail: <img src={whyOdooFailThumbnailPath} alt="Why Odoo Projects Fail Without a Functional Consultant" className="w-full h-full object-cover" />
+  },
   {
     id: "case-study-how-a-saudi-construction-firm-improved-project-visibility-by-migrating-from-sap-to-odoo",
     title: "Case Study: How a Saudi Construction Firm Improved Project Visibility by Migrating from SAP to Odoo",
