@@ -209,6 +209,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "Odoo API Integration Explained: Connecting Odoo with Other Systems | Accurates",
       description: "Learn how to connect Odoo with e-commerce, logistics, banking, and compliance systems. Comprehensive API integration guide for Saudi businesses.",
       keywords: "Odoo API integration, Odoo integration Saudi Arabia, e-commerce integration, ZATCA integration, logistics integration, ERP API"
+    },
+    "/blog/erp-to-odoo-migration-step-by-step-guide-saudi-companies": {
+      title: "ERP to Odoo Migration: Step-by-Step Guide for Saudi Companies | Accurates",
+      description: "Structured roadmap for migrating from legacy ERP to Odoo. Data preparation, compliance validation, and best practices for Saudi enterprises.",
+      keywords: "ERP migration to Odoo, Odoo migration Saudi Arabia, legacy ERP transition, SAP to Odoo migration, Oracle to Odoo migration, ERP transformation"
     }
   };
 

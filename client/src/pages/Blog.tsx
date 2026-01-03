@@ -84,8 +84,22 @@ import odooTechVsFuncThumbnailPath from "../assets/Odoo_Tech_vs_Func_Banner.png"
 import odooChallengesThumbnailPath from "../assets/Odoo_Challenges_Banner.png";
 import odooCustomizationThumbnailImg from "../assets/Odoo_Customization_Banner.png";
 import odooAPIIntegrationThumbnailPath from "../assets/Odoo_API_Integration_Banner.png";
+import erpToOdooMigrationThumbnailPath from "../assets/ERP_to_Odoo_Migration_Banner.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "erp-to-odoo-migration-step-by-step-guide-saudi-companies",
+    title: "ERP to Odoo Migration: A Step by Step Guide for Saudi Companies",
+    titleAr: "الهجرة من ERP إلى Odoo: دليل خطوة بخطوة للشركات السعودية",
+    excerpt: "Learn how Saudi companies should approach ERP to Odoo migration in a structured and realistic way to ensure business transformation success.",
+    excerptAr: "تعرف على كيفية تعامل الشركات السعودية مع الهجرة من ERP إلى Odoo بطريقة منظمة وواقعية لضمان نجاح تحول الأعمال.",
+    date: "2026-01-03",
+    readTime: "15 min read",
+    readTimeAr: "15 دقيقة قراءة",
+    category: "Migration",
+    categoryAr: "الهجرة",
+    thumbnail: <img src={erpToOdooMigrationThumbnailPath} alt="ERP to Odoo Migration Guide" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-api-integration-explained-connecting-odoo-with-other-systems",
     title: "Odoo API Integration Explained: Connecting Odoo with Other Systems",
