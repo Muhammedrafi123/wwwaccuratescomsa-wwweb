@@ -371,8 +371,14 @@ export default function WhyOdooProjectsFailBlogPost() {
               </p>
 
               {/* Consultants Section */}
-              <div id="consultants" className="bg-neutral-900 text-white p-8 rounded-2xl mb-12 shadow-xl">
-                <h3 className="text-2xl font-bold mb-8 text-center">{language === 'ar' ? "مستشارو Odoo لدينا" : "Our Odoo Consultants"}</h3>
+              <div id="consultants" className="my-16">
+                <div className="flex flex-col items-center mb-10 text-center">
+                  <h3 className="text-3xl font-bold text-neutral-900 mb-4">
+                    {language === 'ar' ? "مستشارو Odoo لدينا" : "Our Odoo Consultants"}
+                  </h3>
+                  <div className="w-20 h-1.5 bg-primary rounded-full"></div>
+                </div>
+
                 <div className="grid md:grid-cols-3 gap-8">
                   {[
                     { 
@@ -394,20 +400,40 @@ export default function WhyOdooProjectsFailBlogPost() {
                       desc: language === 'ar' ? "يجلب خبرة في مجالات مثل امتثال ZATCA وبيئات ERP المعقدة." : "Brings expertise in areas like ZATCA compliance and complex ERP environments."
                     }
                   ].map((member, idx) => (
-                    <a 
-                      key={idx} 
-                      href={member.link} 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="bg-white/10 p-6 rounded-xl border border-white/20 hover:bg-white/20 transition-all group flex flex-col h-full"
-                    >
-                      <div className="flex items-center justify-between mb-4">
-                        <p className="font-bold text-xl group-hover:text-primary transition-colors">{member.name}</p>
-                        <Linkedin className="w-5 h-5 text-primary opacity-50 group-hover:opacity-100 transition-opacity" />
-                      </div>
-                      <p className="text-primary text-sm font-semibold mb-3">{member.role}</p>
-                      <p className="text-neutral-400 text-sm leading-relaxed flex-grow">{member.desc}</p>
-                    </a>
+                    <Card key={idx} className="border-neutral-200 hover:border-primary/50 hover:shadow-xl transition-all duration-300 group overflow-hidden flex flex-col h-full bg-white">
+                      <CardContent className="p-8 flex flex-col h-full">
+                        <div className="mb-6">
+                          <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:scale-110 transition-all duration-300">
+                            <User className="w-8 h-8 text-primary group-hover:text-white transition-colors" />
+                          </div>
+                          <h4 className="text-2xl font-bold text-neutral-900 mb-2 group-hover:text-primary transition-colors">
+                            {member.name}
+                          </h4>
+                          <p className="text-primary font-semibold text-sm uppercase tracking-wider">
+                            {member.role}
+                          </p>
+                        </div>
+                        
+                        <p className="text-neutral-600 leading-relaxed mb-8 flex-grow">
+                          {member.desc}
+                        </p>
+
+                        <div className="pt-6 border-t border-neutral-100 flex items-center justify-between">
+                          <a 
+                            href={member.link} 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            className="flex items-center gap-2 text-neutral-500 hover:text-primary transition-colors font-medium text-sm"
+                          >
+                            <Linkedin className="w-5 h-5" />
+                            <span>LinkedIn Profile</span>
+                          </a>
+                          <div className="w-8 h-8 rounded-full bg-neutral-50 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+                            <ChevronRight className="w-4 h-4 text-neutral-400 group-hover:text-primary" />
+                          </div>
+                        </div>
+                      </CardContent>
+                    </Card>
                   ))}
                 </div>
               </div>
