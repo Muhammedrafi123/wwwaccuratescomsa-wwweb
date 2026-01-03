@@ -82,8 +82,22 @@ import gccCaseStudyThumbnailPath from "../assets/GCC_Case_Study_Banner_176634856
 import whyOdooFailThumbnailPath from "../assets/Odoo_Functional_Consultant_Banner.png";
 import odooTechVsFuncThumbnailPath from "../assets/Odoo_Tech_vs_Func_Banner.png";
 import odooChallengesThumbnailPath from "../assets/Odoo_Challenges_Banner.png";
+import odooCustomizationThumbnailPath from "../assets/Odoo_Customization_Banner.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-customization-when-standard-odoo-is-not-enough-for-saudi-businesses",
+    title: "Odoo Customization: When Standard Odoo Is Not Enough for Saudi Businesses",
+    titleAr: "تخصيص Odoo: عندما لا يكون Odoo القياسي كافياً للشركات السعودية",
+    excerpt: "Learn when Odoo customization makes sense, how to avoid technical debt, and best practices for Saudi companies facing complex requirements.",
+    excerptAr: "تعرف على متى يكون تخصيص Odoo منطقياً، وكيفية تجنب الديون التقنية، وأفضل الممارسات للشركات السعودية التي تواجه متطلبات معقدة.",
+    date: "2025-12-21",
+    readTime: "15 min read",
+    readTimeAr: "15 دقيقة قراءة",
+    category: "Development",
+    categoryAr: "التطوير",
+    thumbnail: <img src={odooCustomizationThumbnailPath} alt="Odoo Customization" className="w-full h-full object-cover" />
+  },
   {
     id: "top-odoo-implementation-challenges-in-saudi-arabia-and-how-to-solve-them",
     title: "Top Odoo Implementation Challenges in Saudi Arabia and How to Solve Them",
