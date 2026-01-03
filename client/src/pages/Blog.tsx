@@ -81,8 +81,22 @@ import nitiCaseStudyThumbnailPath from "../assets/NITI_Case_Study_Banner_1766347
 import gccCaseStudyThumbnailPath from "../assets/GCC_Case_Study_Banner_1766348564768.png";
 import whyOdooFailThumbnailPath from "../assets/Odoo_Functional_Consultant_Banner.png";
 import odooTechVsFuncThumbnailPath from "../assets/Odoo_Tech_vs_Func_Banner.png";
+import odooChallengesThumbnailPath from "../assets/Odoo_Challenges_Banner.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "top-odoo-implementation-challenges-in-saudi-arabia-and-how-to-solve-them",
+    title: "Top Odoo Implementation Challenges in Saudi Arabia and How to Solve Them",
+    titleAr: "أبرز تحديات تطبيق Odoo في السعودية وكيفية حلها",
+    excerpt: "Discover the most common challenges Saudi companies face when implementing Odoo and how to address them realistically for long-term success.",
+    excerptAr: "اكتشف التحديات الأكثر شيوعاً التي تواجه الشركات السعودية عند تطبيق Odoo وكيفية معالجتها لضمان نجاح واستقرار النظام على المدى الطويل.",
+    date: "2025-12-21",
+    readTime: "12 min read",
+    readTimeAr: "12 دقيقة قراءة",
+    category: "Implementation",
+    categoryAr: "تطبيق النظام",
+    thumbnail: <img src={odooChallengesThumbnailPath} alt="Top Odoo Implementation Challenges" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-technical-vs-functional-consultant-who-do-saudi-businesses-really-need",
     title: "Odoo Technical vs Functional Consultant: Who Do Saudi Businesses Really Need?",

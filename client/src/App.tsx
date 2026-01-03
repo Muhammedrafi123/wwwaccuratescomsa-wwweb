@@ -79,6 +79,7 @@ const NITICaseStudy = lazy(() => import("@/pages/NITICaseStudy"));
 const GCCCaseStudy = lazy(() => import("@/pages/GCCCaseStudy"));
 const WhyOdooProjectsFail = lazy(() => import("@/pages/WhyOdooProjectsFailBlogPost"));
 const OdooTechVsFunc = lazy(() => import("@/pages/OdooTechVsFuncBlogPost"));
+const OdooImplementationChallenges = lazy(() => import("@/pages/OdooImplementationChallengesBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -332,6 +333,7 @@ function Router() {
           <Route path="/blog/case-study-how-a-saudi-construction-firm-improved-project-visibility-by-migrating-from-sap-to-odoo" component={GCCCaseStudy} />
           <Route path="/blog/why-odoo-projects-fail-without-a-functional-consultant-in-saudi-arabia" component={WhyOdooProjectsFail} />
           <Route path="/blog/odoo-technical-vs-functional-consultant-who-do-saudi-businesses-really-need" component={OdooTechVsFunc} />
+          <Route path="/blog/top-odoo-implementation-challenges-in-saudi-arabia-and-how-to-solve-them" component={OdooImplementationChallenges} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />
@@ -473,6 +475,7 @@ function Router() {
           <Route path="/ar/blog/case-study-how-a-saudi-construction-firm-improved-project-visibility-by-migrating-from-sap-to-odoo" component={GCCCaseStudy} />
           <Route path="/ar/blog/why-odoo-projects-fail-without-a-functional-consultant-in-saudi-arabia" component={WhyOdooProjectsFail} />
           <Route path="/ar/blog/odoo-technical-vs-functional-consultant-who-do-saudi-businesses-really-need" component={OdooTechVsFunc} />
+          <Route path="/ar/blog/top-odoo-implementation-challenges-in-saudi-arabia-and-how-to-solve-them" component={OdooImplementationChallenges} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>
