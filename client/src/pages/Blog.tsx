@@ -80,8 +80,22 @@ import latestERPFeaturesThumbnailPath from "../assets/Latest_ERP_Features_Banner
 import nitiCaseStudyThumbnailPath from "../assets/NITI_Case_Study_Banner_1766347969058.png";
 import gccCaseStudyThumbnailPath from "../assets/GCC_Case_Study_Banner_1766348564768.png";
 import whyOdooFailThumbnailPath from "../assets/Odoo_Functional_Consultant_Banner.png";
+import odooTechVsFuncThumbnailPath from "../assets/Odoo_Tech_vs_Func_Banner.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-technical-vs-functional-consultant-who-do-saudi-businesses-really-need",
+    title: "Odoo Technical vs Functional Consultant: Who Do Saudi Businesses Really Need?",
+    titleAr: "مستشار Odoo التقني مقابل الوظيفي: من الذي تحتاجه الشركات السعودية حقاً؟",
+    excerpt: "Understand the critical differences between Odoo technical and functional consultants and how to build the right team for your Saudi implementation.",
+    excerptAr: "تعرف على الفروق الجوهرية بين المستشارين التقنيين والوظيفيين في Odoo وكيفية بناء الفريق المناسب لتطبيق نظامك في السعودية.",
+    date: "2025-12-21",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "Role Comparison",
+    categoryAr: "مقارنة الأدوار",
+    thumbnail: <img src={odooTechVsFuncThumbnailPath} alt="Odoo Technical vs Functional Consultant" className="w-full h-full object-cover" />
+  },
   {
     id: "why-odoo-projects-fail-without-a-functional-consultant-in-saudi-arabia",
     title: "Why Odoo Projects Fail Without a Functional Consultant in Saudi Arabia",

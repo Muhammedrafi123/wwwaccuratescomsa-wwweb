@@ -78,6 +78,7 @@ const LatestERPFeatures = lazy(() => import("@/pages/LatestERPFeatures"));
 const NITICaseStudy = lazy(() => import("@/pages/NITICaseStudy"));
 const GCCCaseStudy = lazy(() => import("@/pages/GCCCaseStudy"));
 const WhyOdooProjectsFail = lazy(() => import("@/pages/WhyOdooProjectsFailBlogPost"));
+const OdooTechVsFunc = lazy(() => import("@/pages/OdooTechVsFuncBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -330,6 +331,7 @@ function Router() {
           <Route path="/blog/case-study-how-niti-reduced-erp-costs-by-90-percent-by-migrating-from-oracle-to-odoo" component={NITICaseStudy} />
           <Route path="/blog/case-study-how-a-saudi-construction-firm-improved-project-visibility-by-migrating-from-sap-to-odoo" component={GCCCaseStudy} />
           <Route path="/blog/why-odoo-projects-fail-without-a-functional-consultant-in-saudi-arabia" component={WhyOdooProjectsFail} />
+          <Route path="/blog/odoo-technical-vs-functional-consultant-who-do-saudi-businesses-really-need" component={OdooTechVsFunc} />
           {/* Security: Block dangerous admin routes */}
           <Route path="/database" component={() => <NotFound />} />
           <Route path="/schema-validation" component={() => <NotFound />} />
@@ -470,6 +472,7 @@ function Router() {
           <Route path="/ar/blog/case-study-how-niti-reduced-erp-costs-by-90-percent-by-migrating-from-oracle-to-odoo" component={NITICaseStudy} />
           <Route path="/ar/blog/case-study-how-a-saudi-construction-firm-improved-project-visibility-by-migrating-from-sap-to-odoo" component={GCCCaseStudy} />
           <Route path="/ar/blog/why-odoo-projects-fail-without-a-functional-consultant-in-saudi-arabia" component={WhyOdooProjectsFail} />
+          <Route path="/ar/blog/odoo-technical-vs-functional-consultant-who-do-saudi-businesses-really-need" component={OdooTechVsFunc} />
           <Route component={NotFound} />
         </Switch>
         </Suspense>

@@ -2,6 +2,7 @@ import { storage } from "./storage";
 
 // Hardcoded blog posts that are not in the database
 const BLOG_POSTS = [
+  { slug: '/blog/odoo-technical-vs-functional-consultant-who-do-saudi-businesses-really-need', date: '2025-12-21' },
   { slug: '/blog/why-odoo-projects-fail-without-a-functional-consultant-in-saudi-arabia', date: '2025-12-21' },
   { slug: '/blog/case-study-how-a-saudi-construction-firm-improved-project-visibility-by-migrating-from-sap-to-odoo', date: '2025-12-21' },
   { slug: '/blog/case-study-how-niti-reduced-erp-costs-by-90-percent-by-migrating-from-oracle-to-odoo', date: '2025-12-21' },
