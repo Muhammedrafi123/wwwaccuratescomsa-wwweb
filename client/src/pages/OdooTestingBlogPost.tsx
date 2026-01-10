@@ -185,8 +185,8 @@ export default function OdooTestingBlogPost() {
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-neutral-700 leading-relaxed mb-8">
                 {language === 'ar' 
-                  ? "الاختبار الشامل ضروري لأي مشروع Odoo لضمان النجاح عند الانطلاق. بدون ذلك، يمكن للأخطاء المخفية أو مشكلات التكوين أن تعطل تدفقات العمل."
-                  : "Thorough testing is essential for any Odoo deployment to succeed at go-live. Without it, hidden bugs or configuration issues can disrupt business workflows."}
+                  ? "الاختبار الشامل ضروري لأي مشروع Odoo لضمان النجاح عند الانطلاق. بدون ذلك، يمكن للأخطاء المخفية أو مشكلات التكوين أن تعطل تدفقات العمل. في الواقع، \"يشكل الاختبار وضمان الجودة العمود الفقري لتنفيذ Odoo ERP الناجح. بدون التحقق المناسب، حتى أكثر عمليات النشر سلامة من الناحية التقنية يمكن أن تواجه أخطاء تعطل العمليات التجارية\". يضمن الاختبار قبل الإطلاق أن الميزات تعمل على النحو المنشود، ويصمد الأداء تحت الضغط، ويشعر المستخدمون بالراحة مع الأدوات الجديدة."
+                  : "Thorough testing is essential for any Odoo deployment to succeed at go-live. Without it, hidden bugs or configuration issues can disrupt business workflows. In fact, “testing and quality assurance form the backbone of a successful Odoo ERP implementation. Without proper validation, even the most technically sound deployment can encounter errors that disrupt business operations”. Testing before launch ensures features work as intended, performance holds up under load, and users feel comfortable with new tools."}
               </p>
 
               <Dialog>
@@ -201,7 +201,7 @@ export default function OdooTestingBlogPost() {
                 </DialogContent>
               </Dialog>
 
-              <h2 className="text-2xl font-bold text-neutral-900 mt-12 mb-6">{language === 'ar' ? "أنواع الاختبارات الرئيسية" : "Key Testing Types"}</h2>
+              <h2 className="text-2xl font-bold text-neutral-900 mt-12 mb-6">{language === 'ar' ? "أنواع الاختبارات الرئيسية تشمل:" : "Key testing types include:"}</h2>
               
               <div className="space-y-6">
                 <div className="flex gap-4">
@@ -210,7 +210,7 @@ export default function OdooTestingBlogPost() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "اختبار الوحدات والتكامل" : "Unit and Integration Testing"}</h3>
-                    <p className="text-neutral-700">{language === 'ar' ? "يجب على المطورين كتابة اختبارات مؤتمتة للوحدات البرمجية الجديدة باستخدام أطر عمل اختبار Odoo المدمجة." : "Developers should write automated tests for new code modules using Odoo's built-in Python test frameworks."}</p>
+                    <p className="text-neutral-700">{language === 'ar' ? "يجب على المطورين كتابة اختبارات مؤتمتة للوحدات البرمجية الجديدة. يمتلك Odoo أطر عمل اختبار Python مدمجة؛ استخدم TransactionCase وحالات الاختبار الأخرى للتحقق من منطق النموذج وتدفقات العمل. هذا يكتشف أخطاء البرمجة مبكراً." : "Developers should write automated tests for new code modules. Odoo has built-in Python test frameworks; use TransactionCase and other test cases to verify model logic and workflows. This catches coding bugs early."}</p>
                   </div>
                 </div>
 
@@ -220,7 +220,7 @@ export default function OdooTestingBlogPost() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "اختبار النظام" : "System Testing"}</h3>
-                    <p className="text-neutral-700">{language === 'ar' ? "في بيئة تجريبية تحاكي الإنتاج، قم بتشغيل عمليات العمل الكاملة من البداية إلى النهاية." : "In a staging environment that mirrors production, run through complete business processes end-to-end."}</p>
+                    <p className="text-neutral-700">{language === 'ar' ? "في بيئة تجريبية أو اختبار تحاكي الإنتاج، قم بتشغيل عمليات العمل الكاملة. اختبر كل وحدة من البداية إلى النهاية (أوامر البيع، الفواتير، تحركات المخزون، إلخ) بما في ذلك أي تخصيصات. تأكد من أن جميع أجزاء النظام تعمل معاً." : "In a staging or test environment that mirrors production, run through complete business processes. Test each module end-to-end (sales orders, invoices, inventory moves, etc.) including any customizations. Make sure all parts of the system work together."}</p>
                   </div>
                 </div>
 
@@ -230,7 +230,7 @@ export default function OdooTestingBlogPost() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "اختبار قبول المستخدم (UAT)" : "User Acceptance Testing (UAT)"}</h3>
-                    <p className="text-neutral-700">{language === 'ar' ? "امنح المستخدمين النهائيين الحقيقيين حق الوصول إلى نظام الاختبار لمحاكاة المهام اليومية وضمان تلبية المتطلبات التشغيلية." : "Give real end-users access to the test system to simulate daily tasks and ensure operational requirements are met."}</p>
+                    <p className="text-neutral-700">{language === 'ar' ? "امنح المستخدمين النهائيين الحقيقيين وأصحاب المصلحة حق الوصول إلى نظام الاختبار. اطلب منهم محاكاة المهام اليومية في النظام للعثور على الفجوات أو الخطوات المربكة. \"قم بإجراء اختبار قبول المستخدم (UAT) مع مستخدمين نهائيين حقيقيين للتأكد من أن النظام الجديد يلبي المتطلبات التشغيلية\". غالباً ما يكشف إشراك قادة الأقسام (المبيعات، المحاسبة، المستودعات، إلخ) عن مشكلات يفتقدها المطورون." : "Give real end-users and stakeholders access to the test system. Have them simulate daily tasks in the system to find gaps or confusing steps. “Conduct User Acceptance Testing (UAT) with real end users to ensure that the new system meets operational requirements”. Involving department leads (sales, accounting, warehouse, etc.) often uncovers issues developers miss."}</p>
                   </div>
                 </div>
 
@@ -240,7 +240,7 @@ export default function OdooTestingBlogPost() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "اختبار الأداء" : "Performance Testing"}</h3>
-                    <p className="text-neutral-700">{language === 'ar' ? "محاكاة أعباء العمل المتوقعة للتحقق من سرعة الاستجابة وقدرة النظام على التعامل مع المستخدمين المتزامنين." : "Simulate expected workloads to check responsiveness and the system's ability to handle concurrent users."}</p>
+                    <p className="text-neutral-700">{language === 'ar' ? "قم بمحاكاة أعباء العمل المتوقعة (العديد من المستخدمين أو التقارير الكبيرة) للتحقق من استجابة النظام. وفقاً للخبراء، \"قم بتنفيذ اختبار الأداء لمحاكاة أعباء العمل الفعلية وتقييم أداء النظام تحت الضغط. يضمن هذا أن Odoo يمكنه التعامل مع العدد المطلوب من المستخدمين المتزامنين والمعاملات المعقدة دون تأخير أو أخطاء\". إذا توقفت الصفحات أو انتهت مهلة الاستعلامات، فقم بإصلاحها الآن." : "Simulate expected workloads (many users or large reports) to check responsiveness. According to experts, “implement performance testing to simulate actual workloads and assess system performance under stress. This ensures that Odoo can handle the required number of concurrent users and complex transactions without delays or errors”. If pages stall or queries time out, fix those now."}</p>
                   </div>
                 </div>
 
@@ -250,14 +250,14 @@ export default function OdooTestingBlogPost() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "اختبار الأمان" : "Security Testing"}</h3>
-                    <p className="text-neutral-700">{language === 'ar' ? "التحقق من ضوابط الوصول وحماية البيانات والتحقق من سياسات كلمة المرور والمصادقة الثنائية." : "Verify access controls, data protection, and check password policies and two-factor authentication."}</p>
+                    <p className="text-neutral-700">{language === 'ar' ? "اختبار ضوابط الوصول وحماية البيانات. تحقق من أن الأدوار المصرح لها فقط يمكنها رؤية البيانات الحساسة، وأن سياسات كلمة المرور والمصادقة الثنائية تعمل، وأن عمليات النسخ الاحتياطي/الاستعادة تنجح." : "Test access controls and data protection. Verify that only authorized roles can see sensitive data, that password policies and two-factor authentication work, and that backups/restores succeed."}</p>
                   </div>
                 </div>
               </div>
 
               <h2 className="text-2xl font-bold text-neutral-900 mt-12 mb-6 flex items-center gap-3">
                 <ClipboardList className="w-6 h-6 text-primary" />
-                {language === 'ar' ? "خطة الاختبار المنظمة" : "A Structured Test Plan"}
+                {language === 'ar' ? "لاختبار بالطريقة الصحيحة، اتبع خطة منظمة:" : "To test the right way, follow a structured plan:"}
               </h2>
 
               <Dialog>
@@ -273,21 +273,25 @@ export default function OdooTestingBlogPost() {
               </Dialog>
 
               <ol className="list-decimal list-inside space-y-4 mb-12 text-neutral-700">
-                <li><strong>{language === 'ar' ? "تحديد خطة الاختبار" : "Define a Test Plan"}:</strong> {language === 'ar' ? "توثيق ما يجب اختباره وكيفية ذلك." : "Document what to test and how."}</li>
-                <li><strong>{language === 'ar' ? "إعداد بيئة الاختبار" : "Prepare a Test Environment"}:</strong> {language === 'ar' ? "استخدم خادماً منفصلاً مطابقاً تماماً للإنتاج." : "Use a separate server identical to production."}</li>
-                <li><strong>{language === 'ar' ? "تنفيذ حالات الاختبار" : "Execute Test Cases"}:</strong> {language === 'ar' ? "قم بتشغيل حالات الاختبار المحددة مسبقاً وتسجيل النتائج." : "Run through predefined test cases and record results."}</li>
-                <li><strong>{language === 'ar' ? "التكرار وإشراك أصحاب المصلحة" : "Iterate and Include Stakeholders"}:</strong> {language === 'ar' ? "دع المستخدمين يجربون المهام النموذجية واجمع تعليقاتهم." : "Let users try typical tasks and gather feedback."}</li>
-                <li><strong>{language === 'ar' ? "إجراء اختبار التراجع" : "Perform Regression Testing"}:</strong> {language === 'ar' ? "أعد اختبار الوظائف ذات الصلة لضمان عدم تعطل أي شيء آخر بعد الإصلاحات." : "Re-test related functions to ensure nothing else broke after fixes."}</li>
+                <li><strong>{language === 'ar' ? "تحديد خطة الاختبار" : "Define a Test Plan"}:</strong> {language === 'ar' ? "قم بتوثيق ما يجب اختباره وكيفية ذلك. قم بتضمين كل وحدة وسير عمل، والنتائج المرجوة، ومعايير القبول." : "Document what to test and how. Include each module and workflow, desired outcomes, and acceptance criteria."}</li>
+                <li><strong>{language === 'ar' ? "إعداد بيئة الاختبار" : "Prepare a Test Environment"}:</strong> {language === 'ar' ? "استخدم خادماً منفصلاً أو نسخة اختبار Odoo مطابقة للإنتاج (نفس البيانات، نفس الوحدات). قم بنسخ بيانات الإنتاج احتياطياً واستعادتها إلى نسخة الاختبار هذه." : "Use a separate server or Odoo testing instance identical to production (same data, same modules). Backup production data and restore it to this test instance."}</li>
+                <li><strong>{language === 'ar' ? "تنفيذ حالات الاختبار" : "Execute Test Cases"}:</strong> {language === 'ar' ? "قم بتشغيل حالات أو نصوص الاختبار المحددة مسبقاً لكل ميزة. لكل اختبار، سجل النتيجة. إذا فشل شيء ما، فقم بتسجيل خطأ مع التفاصيل (الخطوات، لقطات الشاشة، الأخطاء). قم بإصلاح المشكلة في الكود أو التكوين، ثم أعد الاختبار." : "Run through predefined test cases or scripts for each feature. For each test, record the result. If something fails, log a bug with details (steps, screenshots, errors). Fix the issue in the code or configuration, then retest."}</li>
+                <li><strong>{language === 'ar' ? "التكرار وإشراك أصحاب المصلحة" : "Iterate and Include Stakeholders"}:</strong> {language === 'ar' ? "بعد الاختبار الداخلي، قم بإشراك المستخدمين النهائيين في UAT. اسمح للمستخدمين بتجربة المهام النموذجية واجمع تعليقاتهم. هذا يضمن أن النظام يناسب احتياجات العمل حقاً." : "After internal testing, involve end users in UAT. Let users try typical tasks and gather their feedback. This ensures the system truly fits business needs."}</li>
+                <li><strong>{language === 'ar' ? "إجراء اختبار التراجع" : "Perform Regression Testing"}:</strong> {language === 'ar' ? "إذا قمت بإجراء تغييرات (إصلاح أخطاء أو تعديلات في التكوين)، فأعد اختبار الوظائف ذات الصلة لضمان عدم تعطل أي شيء آخر. حتى عملية ترقية Odoo الخاصة توصي باختبار متكرر بعد كل تغيير." : "If you make changes (bug fixes or config tweaks), re-test related functions to ensure nothing else broke. Odoo’s own upgrade process even recommends repeatedly testing after each change."}</li>
               </ol>
+
+              <p className="font-bold text-neutral-900">
+                {language === 'ar' ? "بمجرد اجتياز جميع الاختبارات وتوقيع المستخدمين، يمكنك التخطيط لهجرة الانطلاق المباشر الفعلية بثقة." : "Once all tests pass and users sign off, you can plan the actual go-live migration confidently."}
+              </p>
 
               <div className="bg-primary text-white p-8 rounded-2xl shadow-xl mt-16">
                 <div className="flex items-center gap-4 mb-4">
                   <Rocket className="w-8 h-8" />
-                  <h3 className="text-2xl font-bold">{language === 'ar' ? "الخلاصة" : "Final Thought"}</h3>
+                  <h3 className="text-2xl font-bold">{language === 'ar' ? "باختصار" : "In short"}</h3>
                 </div>
                 <p className="text-lg opacity-90 leading-relaxed">
                   {language === 'ar'
-                    ? "لا تتسرع أبداً في الإنتاج بدون ضمان الجودة. نظام Odoo المختبر جيداً يقلل من المفاجآت، ويتجنب فترات التوقف المكلفة، ويمنح الجميع الثقة في نظام ERP الجديد من اليوم الأول."
+                    ? "لا تتسرع أبداً في الإنتاج بدون ضمان الجودة. نظام Odoo المختبر جيداً يقلل من المفاجآت، ويتجنب فترات التوقف المكلفة، ويمنح الجميع الثقة في نظام ERP من اليوم الأول."
                     : "Never rush to production without QA. A well-tested Odoo system minimizes surprises, avoids costly downtime, and gives everyone confidence in the ERP from day one."}
                 </p>
               </div>
