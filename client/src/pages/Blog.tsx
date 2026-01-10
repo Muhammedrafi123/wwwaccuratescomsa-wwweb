@@ -87,8 +87,22 @@ import odooAPIIntegrationThumbnailPath from "../assets/Odoo_API_Integration_Bann
 import erpToOdooMigrationThumbnailPath from "../assets/ERP_to_Odoo_Migration_Banner.png";
 
 import odooPerformanceThumbnailPath from "../assets/Odoo_Performance_Thumbnail.png";
+import odooTestingThumbnailPath from "../assets/Odoo_Testing_Thumbnail.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "why-odoo-testing-matters-before-go-live",
+    title: "Why Odoo Testing Matters Before Go-Live (And How to Do It Right)",
+    titleAr: "لماذا يعد اختبار Odoo أمراً بالغ الأهمية قبل الانطلاق (وكيف تفعله بشكل صحيح)",
+    excerpt: "Learn why thorough testing is the backbone of a successful Odoo implementation and how to execute a structured test plan.",
+    excerptAr: "تعرف على سبب كون الاختبار الشامل هو العمود الفقري لتنفيذ Odoo الناجح وكيفية تنفيذ خطة اختبار منظمة.",
+    date: "2026-01-10",
+    readTime: "12 min read",
+    readTimeAr: "12 دقيقة قراءة",
+    category: "Implementation",
+    categoryAr: "التنفيذ",
+    thumbnail: <img src={odooTestingThumbnailPath} alt="Odoo Testing Before Go-Live" className="w-full h-full object-cover" />
+  },
   {
     id: "how-to-improve-odoo-performance-for-large-databases",
     title: "How to Improve Odoo Performance for Large Databases",

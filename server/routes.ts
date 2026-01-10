@@ -205,6 +205,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       description: "Comprehensive rig management system for oil and gas operations with equipment monitoring, maintenance scheduling, performance analytics, and operational oversight.",
       keywords: "rig management system, oil and gas software, equipment management, maintenance scheduling, rig monitoring"
     },
+    "/blog/why-odoo-testing-matters-before-go-live": {
+      title: "Why Odoo Testing Matters Before Go-Live | Accurates",
+      description: "Thorough guide on Odoo testing strategies including UAT, performance testing, and system validation to ensure a successful ERP launch.",
+      keywords: "Odoo testing, ERP go-live testing, UAT Odoo, Odoo performance testing, system validation"
+    },
     "/blog/how-to-improve-odoo-performance-for-large-databases": {
       title: "How to Improve Odoo Performance for Large Databases | Accurates",
       description: "Expert guide on Odoo performance optimization. Learn about indexing, worker settings, lazy loading, and PostgreSQL tuning for large datasets.",
@@ -288,6 +293,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "نظام إدارة المنصات | إدارة معدات النفط والغاز",
       description: "نظام شامل لإدارة المنصات لعمليات النفط والغاز مع مراقبة المعدات وجدولة الصيانة وتحليلات الأداء والإشراف التشغيلي.",
       keywords: "نظام إدارة المنصات, برمجيات النفط والغاز, إدارة المعدات, جدولة الصيانة, مراقبة المنصات"
+    },
+    "/ar/blog/why-odoo-testing-matters-before-go-live": {
+      title: "أهمية اختبار Odoo قبل الانطلاق | أكيوريت",
+      description: "دليل شامل حول استراتيجيات اختبار Odoo بما في ذلك اختبار قبول المستخدم، واختبار الأداء، والتحقق من النظام لضمان انطلاق ناجح.",
+      keywords: "اختبار أودو, اختبار انطلاق ERP, UAT أودو, اختبار أداء أودو, التحقق من النظام"
     },
     "/ar/blog/how-to-improve-odoo-performance-for-large-databases": {
       title: "تحسين أداء Odoo لقواعد البيانات الضخمة | أكيوريت",
