@@ -205,6 +205,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       description: "Comprehensive rig management system for oil and gas operations with equipment monitoring, maintenance scheduling, performance analytics, and operational oversight.",
       keywords: "rig management system, oil and gas software, equipment management, maintenance scheduling, rig monitoring"
     },
+    "/blog/how-to-improve-odoo-performance-for-large-databases": {
+      title: "How to Improve Odoo Performance for Large Databases | Accurates",
+      description: "Expert guide on Odoo performance optimization. Learn about indexing, worker settings, lazy loading, and PostgreSQL tuning for large datasets.",
+      keywords: "Odoo performance, Odoo optimization, large database ERP, Odoo workers, PostgreSQL tuning Saudi Arabia"
+    },
     "/blog/odoo-api-integration-explained-connecting-odoo-with-other-systems": {
       title: "Odoo API Integration Explained: Connecting Odoo with Other Systems | Accurates",
       description: "Learn how to connect Odoo with e-commerce, logistics, banking, and compliance systems. Comprehensive API integration guide for Saudi businesses.",
@@ -283,6 +288,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "نظام إدارة المنصات | إدارة معدات النفط والغاز",
       description: "نظام شامل لإدارة المنصات لعمليات النفط والغاز مع مراقبة المعدات وجدولة الصيانة وتحليلات الأداء والإشراف التشغيلي.",
       keywords: "نظام إدارة المنصات, برمجيات النفط والغاز, إدارة المعدات, جدولة الصيانة, مراقبة المنصات"
+    },
+    "/ar/blog/how-to-improve-odoo-performance-for-large-databases": {
+      title: "تحسين أداء Odoo لقواعد البيانات الضخمة | أكيوريت",
+      description: "دليل الخبراء حول تحسين أداء Odoo. تعرف على الفهرسة، إعدادات العمال، التحميل الكسول، وضبط PostgreSQL للبيانات الضخمة.",
+      keywords: "أداء أودو, تحسين أودو, قاعدة بيانات ضخمة, عمال أودو, ضبط PostgreSQL السعودية"
     },
     "/ar/blog/odoo-api-integration-explained-connecting-odoo-with-other-systems": {
       title: "شرح تكامل Odoo API: ربط Odoo مع الأنظمة الأخرى | Accurates",

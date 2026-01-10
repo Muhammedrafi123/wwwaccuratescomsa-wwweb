@@ -86,7 +86,22 @@ import odooCustomizationThumbnailImg from "../assets/Odoo_Customization_Banner.p
 import odooAPIIntegrationThumbnailPath from "../assets/Odoo_API_Integration_Banner.png";
 import erpToOdooMigrationThumbnailPath from "../assets/ERP_to_Odoo_Migration_Banner.png";
 
+import odooPerformanceThumbnailPath from "../assets/Odoo_Performance_Thumbnail.png";
+
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "how-to-improve-odoo-performance-for-large-databases",
+    title: "How to Improve Odoo Performance for Large Databases",
+    titleAr: "كيفية تحسين أداء Odoo لقواعد البيانات الضخمة",
+    excerpt: "Learn the essential strategies for keeping Odoo responsive as your data grows, from database indexing to worker tuning.",
+    excerptAr: "تعرف على الاستراتيجيات الأساسية للحفاظ على استجابة Odoo مع نمو بياناتك، من فهرسة قاعدة البيانات إلى ضبط العمال.",
+    date: "2026-01-10",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "Technical",
+    categoryAr: "تقني",
+    thumbnail: <img src={odooPerformanceThumbnailPath} alt="Odoo Performance Optimization" className="w-full h-full object-cover" />
+  },
   {
     id: "erp-to-odoo-migration-step-by-step-guide-saudi-companies",
     title: "ERP to Odoo Migration: A Step by Step Guide for Saudi Companies",

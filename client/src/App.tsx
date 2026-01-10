@@ -83,6 +83,7 @@ const OdooImplementationChallenges = lazy(() => import("@/pages/OdooImplementati
 const OdooCustomizationBlog = lazy(() => import("@/pages/OdooCustomizationBlogPost"));
 const OdooAPIIntegrationBlogPost = lazy(() => import("@/pages/OdooAPIIntegrationBlogPost"));
 const ErpToOdooMigrationBlogPost = lazy(() => import("@/pages/ErpToOdooMigrationBlogPost"));
+const OdooPerformanceBlogPost = lazy(() => import("@/pages/OdooPerformanceBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -334,6 +335,8 @@ function Router() {
           <Route path="/blog/latest-erp-software-features-that-improve-business-automation" component={LatestERPFeatures} />
           <Route path="/blog/case-study-how-niti-reduced-erp-costs-by-90-percent-by-migrating-from-oracle-to-odoo" component={NITICaseStudy} />
           <Route path="/blog/case-study-how-a-saudi-construction-firm-improved-project-visibility-by-migrating-from-sap-to-odoo" component={GCCCaseStudy} />
+          <Route path="/blog/how-to-improve-odoo-performance-for-large-databases" component={OdooPerformanceBlogPost} />
+          <Route path="/ar/blog/how-to-improve-odoo-performance-for-large-databases" component={OdooPerformanceBlogPost} />
           <Route path="/blog/why-odoo-projects-fail-without-a-functional-consultant-in-saudi-arabia" component={WhyOdooProjectsFail} />
           <Route path="/blog/odoo-technical-vs-functional-consultant-who-do-saudi-businesses-really-need" component={OdooTechVsFunc} />
           <Route path="/blog/top-odoo-implementation-challenges-in-saudi-arabia-and-how-to-solve-them" component={OdooImplementationChallenges} />
