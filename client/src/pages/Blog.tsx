@@ -89,8 +89,22 @@ import erpToOdooMigrationThumbnailPath from "../assets/ERP_to_Odoo_Migration_Ban
 import odooPerformanceThumbnailPath from "../assets/Odoo_Performance_Thumbnail.png";
 import odooTestingThumbnailPath from "../assets/Odoo_Testing_Thumbnail.png";
 import odooUpgradeThumbnailPath from "../assets/Odoo_Upgrade_Thumbnail.png";
+import odooSecurityThumbnailPath from "../assets/Odoo_Security_Thumbnail.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-security-best-practices-for-enterprise-and-sme-users",
+    title: "Odoo Security Best Practices for Enterprise & SME Users",
+    titleAr: "أفضل ممارسات أمان Odoo لمستخدمي الشركات والمؤسسات الصغيرة والمتوسطة",
+    excerpt: "Protect your sensitive business data with our comprehensive guide to Odoo security, from 2FA to advanced access controls.",
+    excerptAr: "احمِ بيانات عملك الحساسة من خلال دليلنا الشامل لأمان Odoo، من المصادقة الثنائية إلى ضوابط الوصول المتقدمة.",
+    date: "2026-01-13",
+    readTime: "12 min read",
+    readTimeAr: "12 دقيقة قراءة",
+    category: "Security",
+    categoryAr: "أمن",
+    thumbnail: <img src={odooSecurityThumbnailPath} alt="Odoo Security Best Practices" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-upgrade-guide-when-why-and-how-to-upgrade-safely",
     title: "Odoo Upgrade Guide: When, Why & How to Upgrade Safely",

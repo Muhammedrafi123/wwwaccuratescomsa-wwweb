@@ -205,6 +205,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       description: "Comprehensive rig management system for oil and gas operations with equipment monitoring, maintenance scheduling, performance analytics, and operational oversight.",
       keywords: "rig management system, oil and gas software, equipment management, maintenance scheduling, rig monitoring"
     },
+    "/blog/odoo-security-best-practices-for-enterprise-and-sme-users": {
+      title: "Odoo Security Best Practices for Enterprise & SME Users | Accurates",
+      description: "Ensure your Odoo data is safe with our security best practices. Covers RBAC, 2FA, encryption, and regular security audits.",
+      keywords: "Odoo security, ERP data protection, 2FA Odoo, RBAC, cybersecurity Saudi Arabia"
+    },
     "/blog/odoo-upgrade-guide-when-why-and-how-to-upgrade-safely": {
       title: "Odoo Upgrade Guide: When, Why & How to Upgrade Safely | Accurates",
       description: "Complete guide on Odoo upgrades. Learn when to upgrade, the benefits of staying current, and our 7-step safe upgrade roadmap.",
@@ -298,6 +303,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "نظام إدارة المنصات | إدارة معدات النفط والغاز",
       description: "نظام شامل لإدارة المنصات لعمليات النفط والغاز مع مراقبة المعدات وجدولة الصيانة وتحليلات الأداء والإشراف التشغيلي.",
       keywords: "نظام إدارة المنصات, برمجيات النفط والغاز, إدارة المعدات, جدولة الصيانة, مراقبة المنصات"
+    },
+    "/ar/blog/odoo-security-best-practices-for-enterprise-and-sme-users": {
+      title: "أفضل ممارسات أمان Odoo | أكيوريت",
+      description: "تأكد من سلامة بيانات Odoo الخاصة بك من خلال أفضل ممارسات الأمان لدينا. تغطي RBAC و 2FA والتشفير والمراجعات الأمنية المنتظمة.",
+      keywords: "أمان أودو, حماية بيانات ERP, المصادقة الثنائية أودو, التحكم في الوصول, الأمن السيبراني السعودية"
     },
     "/ar/blog/odoo-upgrade-guide-when-why-and-how-to-upgrade-safely": {
       title: "دليل ترقية Odoo | أكيوريت",
