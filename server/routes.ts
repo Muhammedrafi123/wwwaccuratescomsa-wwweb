@@ -205,6 +205,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       description: "Comprehensive rig management system for oil and gas operations with equipment monitoring, maintenance scheduling, performance analytics, and operational oversight.",
       keywords: "rig management system, oil and gas software, equipment management, maintenance scheduling, rig monitoring"
     },
+    "/blog/odoo-support-services-explained-what-to-expect-after-go-live": {
+      title: "Odoo Support Services Explained: What to Expect After Go-Live | Accurates",
+      description: "Understand the importance of post-go-live Odoo support. Learn about helpdesk resolution, maintenance, training, and continuous improvements.",
+      keywords: "Odoo support, ERP maintenance, post-implementation support, Odoo SLAs, helpdesk services"
+    },
     "/blog/odoo-security-best-practices-for-enterprise-and-sme-users": {
       title: "Odoo Security Best Practices for Enterprise & SME Users | Accurates",
       description: "Ensure your Odoo data is safe with our security best practices. Covers RBAC, 2FA, encryption, and regular security audits.",
@@ -303,6 +308,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "نظام إدارة المنصات | إدارة معدات النفط والغاز",
       description: "نظام شامل لإدارة المنصات لعمليات النفط والغاز مع مراقبة المعدات وجدولة الصيانة وتحليلات الأداء والإشراف التشغيلي.",
       keywords: "نظام إدارة المنصات, برمجيات النفط والغاز, إدارة المعدات, جدولة الصيانة, مراقبة المنصات"
+    },
+    "/ar/blog/odoo-support-services-explained-what-to-expect-after-go-live": {
+      title: "شرح خدمات دعم Odoo بعد الانطلاق | أكيوريت",
+      description: "تعرف على أهمية دعم Odoo بعد الانطلاق المباشر. اكتشف خدمات مكتب المساعدة، والصيانة، والتدريب، والتحسينات المستمرة.",
+      keywords: "دعم أودو, صيانة ERP, دعم ما بعد التنفيذ, اتفاقيات مستوى الخدمة أودو, خدمات مكتب المساعدة"
     },
     "/ar/blog/odoo-security-best-practices-for-enterprise-and-sme-users": {
       title: "أفضل ممارسات أمان Odoo | أكيوريت",

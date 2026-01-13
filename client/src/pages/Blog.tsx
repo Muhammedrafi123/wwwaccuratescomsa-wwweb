@@ -90,8 +90,22 @@ import odooPerformanceThumbnailPath from "../assets/Odoo_Performance_Thumbnail.p
 import odooTestingThumbnailPath from "../assets/Odoo_Testing_Thumbnail.png";
 import odooUpgradeThumbnailPath from "../assets/Odoo_Upgrade_Thumbnail.png";
 import odooSecurityThumbnailPath from "../assets/Odoo_Security_Thumbnail.png";
+import odooSupportThumbnailPath from "../assets/Odoo_Support_Thumbnail.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-support-services-explained-what-to-expect-after-go-live",
+    title: "Odoo Support Services Explained: What to Expect After Go-Live",
+    titleAr: "شرح خدمات دعم Odoo: ماذا تتوقع بعد الانطلاق المباشر",
+    excerpt: "Go-live is just the beginning. Discover the essential support services that ensure long-term stability and growth for your Odoo system.",
+    excerptAr: "الانطلاق المباشر هو مجرد البداية. اكتشف خدمات الدعم الأساسية التي تضمن الاستقرار والنمو على المدى الطويل لنظام Odoo الخاص بك.",
+    date: "2026-01-13",
+    readTime: "10 min read",
+    readTimeAr: "10 دقائق قراءة",
+    category: "Support",
+    categoryAr: "دعم",
+    thumbnail: <img src={odooSupportThumbnailPath} alt="Odoo Support Services" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-security-best-practices-for-enterprise-and-sme-users",
     title: "Odoo Security Best Practices for Enterprise & SME Users",
