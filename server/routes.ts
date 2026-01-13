@@ -205,6 +205,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       description: "Comprehensive rig management system for oil and gas operations with equipment monitoring, maintenance scheduling, performance analytics, and operational oversight.",
       keywords: "rig management system, oil and gas software, equipment management, maintenance scheduling, rig monitoring"
     },
+    "/blog/odoo-hosting-options-explained-on-premise-vs-cloud-vs-odoo-sh": {
+      title: "Odoo Hosting Options Explained: On-Premise vs Cloud vs Odoo.sh | Accurates",
+      description: "Compare Odoo hosting options: Online, On-Premise, and Odoo.sh. Understand the trade-offs in control, maintenance, and scalability for your business.",
+      keywords: "Odoo hosting, Odoo Online vs Odoo.sh, self-hosted Odoo, ERP scalability, cloud vs on-premise Saudi Arabia"
+    },
     "/blog/odoo-implementation-methodology-agile-vs-traditional-erp-approaches": {
       title: "Odoo Implementation Methodology: Agile vs Traditional ERP Approaches | Accurates",
       description: "Compare Waterfall and Agile methodologies for Odoo implementation. Learn which approach fits your business requirements and compliance needs.",
@@ -318,6 +323,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "نظام إدارة المنصات | إدارة معدات النفط والغاز",
       description: "نظام شامل لإدارة المنصات لعمليات النفط والغاز مع مراقبة المعدات وجدولة الصيانة وتحليلات الأداء والإشراف التشغيلي.",
       keywords: "نظام إدارة المنصات, برمجيات النفط والغاز, إدارة المعدات, جدولة الصيانة, مراقبة المنصات"
+    },
+    "/ar/blog/odoo-hosting-options-explained-on-premise-vs-cloud-vs-odoo-sh": {
+      title: "شرح خيارات استضافة أودو | أكيوريت",
+      description: "قارن بين خيارات استضافة أودو: أونلاين، في الموقع، و Odoo.sh. تعرف على المقايضات في التحكم والصيانة وقابلية التوسع لعملك.",
+      keywords: "استضافة أودو, أودو أونلاين مقابل Odoo.sh, استضافة ذاتية أودو, توسيع ERP, سحابي مقابل محلي السعودية"
     },
     "/ar/blog/odoo-implementation-methodology-agile-vs-traditional-erp-approaches": {
       title: "منهجية تنفيذ أودو | أكيوريت",

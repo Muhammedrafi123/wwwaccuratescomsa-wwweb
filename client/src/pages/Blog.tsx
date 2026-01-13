@@ -93,8 +93,22 @@ import odooSecurityThumbnailPath from "../assets/Odoo_Security_Thumbnail.png";
 import odooSupportThumbnailPath from "../assets/Odoo_Support_Thumbnail.png";
 import odooAMCThumbnailPath from "../assets/Odoo_AMC_Thumbnail.png";
 import odooMethodologyThumbnailPath from "../assets/Odoo_Methodology_Thumbnail.png";
+import odooHostingThumbnailPath from "../assets/Odoo_Hosting_Thumbnail.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-hosting-options-explained-on-premise-vs-cloud-vs-odoo-sh",
+    title: "Odoo Hosting Options Explained: On-Premise vs Cloud vs Odoo.sh",
+    titleAr: "شرح خيارات استضافة أودو: مقارنة بين الاستضافة المحلية والسحابية و Odoo.sh",
+    excerpt: "Choose the right hosting environment for your Odoo ERP. Compare the features, control, and maintenance requirements of Online, On-Premise, and Odoo.sh.",
+    excerptAr: "اختر بيئة الاستضافة المناسبة لنظام Odoo ERP الخاص بك. قارن بين الميزات والتحكم ومتطلبات الصيانة لكل من Online و On-Premise و Odoo.sh.",
+    date: "2026-01-13",
+    readTime: "15 min read",
+    readTimeAr: "15 دقيقة قراءة",
+    category: "Technical",
+    categoryAr: "تقني",
+    thumbnail: <img src={odooHostingThumbnailPath} alt="Odoo Hosting Options" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-implementation-methodology-agile-vs-traditional-erp-approaches",
     title: "Odoo Implementation Methodology: Agile vs Traditional ERP Approaches",
