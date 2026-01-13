@@ -88,8 +88,22 @@ import erpToOdooMigrationThumbnailPath from "../assets/ERP_to_Odoo_Migration_Ban
 
 import odooPerformanceThumbnailPath from "../assets/Odoo_Performance_Thumbnail.png";
 import odooTestingThumbnailPath from "../assets/Odoo_Testing_Thumbnail.png";
+import odooUpgradeThumbnailPath from "../assets/Odoo_Upgrade_Thumbnail.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-upgrade-guide-when-why-and-how-to-upgrade-safely",
+    title: "Odoo Upgrade Guide: When, Why & How to Upgrade Safely",
+    titleAr: "دليل ترقية Odoo: متى ولماذا وكيف يتم الترقية بأمان",
+    excerpt: "Learn why regular upgrades are critical for Odoo and follow our structured roadmap for a safe, zero-data-loss transition.",
+    excerptAr: "تعرف على سبب أهمية الترقيات المنتظمة لـ Odoo واتبع خارطة الطريق المنظمة الخاصة بنا من أجل انتقال آمن وبدون فقدان للبيانات.",
+    date: "2026-01-13",
+    readTime: "15 min read",
+    readTimeAr: "15 دقيقة قراءة",
+    category: "Maintenance",
+    categoryAr: "صيانة",
+    thumbnail: <img src={odooUpgradeThumbnailPath} alt="Odoo Upgrade Guide" className="w-full h-full object-cover" />
+  },
   {
     id: "why-odoo-testing-matters-before-go-live",
     title: "Why Odoo Testing Matters Before Go-Live (And How to Do It Right)",

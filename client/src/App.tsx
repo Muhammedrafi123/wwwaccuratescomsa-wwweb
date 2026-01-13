@@ -85,6 +85,7 @@ const OdooAPIIntegrationBlogPost = lazy(() => import("@/pages/OdooAPIIntegration
 const ErpToOdooMigrationBlogPost = lazy(() => import("@/pages/ErpToOdooMigrationBlogPost"));
 const OdooPerformanceBlogPost = lazy(() => import("@/pages/OdooPerformanceBlogPost"));
 const OdooTestingBlogPost = lazy(() => import("@/pages/OdooTestingBlogPost"));
+const OdooUpgradeBlogPost = lazy(() => import("@/pages/OdooUpgradeBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -336,6 +337,8 @@ function Router() {
           <Route path="/blog/latest-erp-software-features-that-improve-business-automation" component={LatestERPFeatures} />
           <Route path="/blog/case-study-how-niti-reduced-erp-costs-by-90-percent-by-migrating-from-oracle-to-odoo" component={NITICaseStudy} />
           <Route path="/blog/case-study-how-a-saudi-construction-firm-improved-project-visibility-by-migrating-from-sap-to-odoo" component={GCCCaseStudy} />
+          <Route path="/blog/odoo-upgrade-guide-when-why-and-how-to-upgrade-safely" component={OdooUpgradeBlogPost} />
+          <Route path="/ar/blog/odoo-upgrade-guide-when-why-and-how-to-upgrade-safely" component={OdooUpgradeBlogPost} />
           <Route path="/blog/why-odoo-testing-matters-before-go-live" component={OdooTestingBlogPost} />
           <Route path="/ar/blog/why-odoo-testing-matters-before-go-live" component={OdooTestingBlogPost} />
           <Route path="/blog/how-to-improve-odoo-performance-for-large-databases" component={OdooPerformanceBlogPost} />

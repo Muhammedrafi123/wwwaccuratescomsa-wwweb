@@ -205,6 +205,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       description: "Comprehensive rig management system for oil and gas operations with equipment monitoring, maintenance scheduling, performance analytics, and operational oversight.",
       keywords: "rig management system, oil and gas software, equipment management, maintenance scheduling, rig monitoring"
     },
+    "/blog/odoo-upgrade-guide-when-why-and-how-to-upgrade-safely": {
+      title: "Odoo Upgrade Guide: When, Why & How to Upgrade Safely | Accurates",
+      description: "Complete guide on Odoo upgrades. Learn when to upgrade, the benefits of staying current, and our 7-step safe upgrade roadmap.",
+      keywords: "Odoo upgrade, Odoo 18 migration, ERP update, database backup, custom module compatibility"
+    },
     "/blog/why-odoo-testing-matters-before-go-live": {
       title: "Why Odoo Testing Matters Before Go-Live | Accurates",
       description: "Thorough guide on Odoo testing strategies including UAT, performance testing, and system validation to ensure a successful ERP launch.",
@@ -293,6 +298,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "نظام إدارة المنصات | إدارة معدات النفط والغاز",
       description: "نظام شامل لإدارة المنصات لعمليات النفط والغاز مع مراقبة المعدات وجدولة الصيانة وتحليلات الأداء والإشراف التشغيلي.",
       keywords: "نظام إدارة المنصات, برمجيات النفط والغاز, إدارة المعدات, جدولة الصيانة, مراقبة المنصات"
+    },
+    "/ar/blog/odoo-upgrade-guide-when-why-and-how-to-upgrade-safely": {
+      title: "دليل ترقية Odoo | أكيوريت",
+      description: "دليل كامل حول ترقيات Odoo. تعرف على متى يجب الترقية، وفوائد البقاء على اطلاع، وخارطة طريق الترقية الآمنة المكونة من 7 خطوات.",
+      keywords: "ترقية أودو, هجرة أودو 18, تحديث ERP, نسخ احتياطي لقاعدة البيانات, توافق الوحدات المخصصة"
     },
     "/ar/blog/why-odoo-testing-matters-before-go-live": {
       title: "أهمية اختبار Odoo قبل الانطلاق | أكيوريت",
