@@ -22,7 +22,8 @@ import {
   Eye,
   Database,
   FileCheck,
-  ShieldAlert
+  ShieldAlert,
+  Rocket
 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { initImageOptimizations } from "@/utils/imageOptimization";
@@ -184,7 +185,7 @@ export default function OdooSecurityBlogPost() {
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-neutral-700 leading-relaxed mb-8">
                 {language === 'ar' 
-                  ? "يعد الأمان مصدر قلق رئيسي لأي شركة تستخدم Odoo. نظرًا لأن أنظمة ERP تحتوي على بيانات مالية وتفاصيل العملاء وسجلات الموارد البشرية والمزيد ، فإن حماية هذه المعلومات أمر بالغ الأهمية."
+                  ? "يعد الأمان مصدر قلق رئيسي لأي شركة تستخدم Odoo. نظرًا لأن أنظمة ERP تحتوي على بيانات مالية وتفاصيل العملاء وسجلات الموارد البشرية والمزيد ، فإن حماية هذه المعلومات أمر بالغ الأهمية. يمتلك Odoo العديد من الميزات المدمجة للمساعدة ، ولكن يجب على المؤسسات أيضاً تطبيق أفضل الممارسات."
                   : "Security is a top concern for any business using Odoo. Because ERP systems hold financial data, customer details, HR records, and more, protecting that information is critical. Odoo has several built-in features to help, but organizations must also apply best practices."}
               </p>
 
@@ -200,11 +201,11 @@ export default function OdooSecurityBlogPost() {
                 </DialogContent>
               </Dialog>
 
-              <h2 className="text-2xl font-bold text-neutral-900 mt-12 mb-6">{language === 'ar' ? "أمان Odoo المدمج" : "Built-in Odoo security"}</h2>
+              <h2 className="text-2xl font-bold text-neutral-900 mt-12 mb-6">{language === 'ar' ? "أمان Odoo المدمج:" : "Built-in Odoo security:"}</h2>
               <p>
                 {language === 'ar'
-                  ? "بشكل افتراضي، يستخدم Odoo التحكم في الوصول القائم على الأدوار (RBAC). يتم تعيين دور لكل مستخدم (مثل المسؤول، المدير، الموظف) مع أذونات محددة، مما يضمن أن الأفراد المصرح لهم فقط هم من يرون البيانات الحساسة. يدعم Odoo أيضاً المصادقة الثنائية (2FA): إضافة طبقة تسجيل دخول إضافية تمنع سرقة كلمات المرور. تستخدم جميع عمليات نقل البيانات في Odoo تشفير SSL/TLS."
-                  : "By default, Odoo employs role-based access control (RBAC). Each user is assigned a role (e.g. Administrator, Manager, Employee) with specific permissions, ensuring only authorized personnel see sensitive data. Odoo also supports two-factor authentication (2FA): enabling 2FA adds an extra login layer to thwart password theft. All data transmissions in Odoo use SSL/TLS encryption."}
+                  ? "بشكل افتراضي، يستخدم Odoo التحكم في الوصول القائم على الأدوار (RBAC). يتم تعيين دور لكل مستخدم (مثل المسؤول، المدير، الموظف) مع أذونات محددة، مما يضمن أن الأفراد المصرح لهم فقط هم من يرون البيانات الحساسة. يدعم Odoo أيضاً المصادقة الثنائية (2FA): يؤدي تمكين 2FA إلى إضافة طبقة تسجيل دخول إضافية (مثل الأكواد التي تستخدم لمرة واحدة عبر الهاتف أو البريد الإلكتروني) لإحباط سرقة كلمات المرور. تستخدم جميع عمليات نقل البيانات في Odoo تشفير SSL/TLS، وبالتالي فإن المعلومات بين المتصفح والخادم مشفرة."
+                  : "By default, Odoo employs role-based access control (RBAC). Each user is assigned a role (e.g. Administrator, Manager, Employee) with specific permissions, ensuring only authorized personnel see sensitive data. Odoo also supports two-factor authentication (2FA): enabling 2FA adds an extra login layer (e.g. one-time codes via phone or email) to thwart password theft. All data transmissions in Odoo use SSL/TLS encryption, so information between the browser and the server is encrypted."}
               </p>
 
               <Dialog>
@@ -219,78 +220,109 @@ export default function OdooSecurityBlogPost() {
                 </DialogContent>
               </Dialog>
 
-              <h2 className="text-2xl font-bold text-neutral-900 mt-12 mb-6">{language === 'ar' ? "أفضل الممارسات الموصى بها:" : "Recommended Best Practices:"}</h2>
+              <h2 className="text-2xl font-bold text-neutral-900 mt-12 mb-6">{language === 'ar' ? "بالإضافة إلى الضمانات المدمجة، اتبع أفضل الممارسات التالية:" : "In addition to built-in safeguards, follow these best practices:"}</h2>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
-                <Card className="bg-white border-t-4 border-t-primary">
-                  <CardContent className="p-6">
-                    <Key className="w-8 h-8 text-primary mb-4" />
-                    <h3 className="font-bold text-lg mb-2">{language === 'ar' ? "كلمات مرور قوية" : "Strong Passwords"}</h3>
-                    <p className="text-sm text-neutral-600">{language === 'ar' ? "فرض كلمات مرور معقدة (أكثر من 8 أحرف) واستخدام مديري كلمات المرور." : "Enforce complex passwords (8+ chars) and use password managers."}</p>
-                  </CardContent>
-                </Card>
-
-                <Card className="bg-white border-t-4 border-t-primary">
-                  <CardContent className="p-6">
-                    <ShieldCheck className="w-8 h-8 text-primary mb-4" />
-                    <h3 className="font-bold text-lg mb-2">{language === 'ar' ? "المصادقة الثنائية (2FA)" : "Two-Factor Auth"}</h3>
-                    <p className="text-sm text-neutral-600">{language === 'ar' ? "تفعيل 2FA لجميع الحسابات، وخاصة المسؤولين والحسابات المالية." : "Enable 2FA for all accounts, especially admins and finance."}</p>
-                  </CardContent>
-                </Card>
-
-                <Card className="bg-white border-t-4 border-t-primary">
-                  <CardContent className="p-6">
-                    <RefreshCw className="w-8 h-8 text-primary mb-4" />
-                    <h3 className="font-bold text-lg mb-2">{language === 'ar' ? "تحديثات النظام" : "System Updates"}</h3>
-                    <p className="text-sm text-neutral-600">{language === 'ar' ? "تطبيق تصحيحات الأمان والتحديثات فور صدورها من Odoo." : "Apply security patches and updates promptly as they are released."}</p>
-                  </CardContent>
-                </Card>
-
-                <Card className="bg-white border-t-4 border-t-primary">
-                  <CardContent className="p-6">
-                    <Users className="w-8 h-8 text-primary mb-4" />
-                    <h3 className="font-bold text-lg mb-2">{language === 'ar' ? "الحد من الوصول" : "Limit Access"}</h3>
-                    <p className="text-sm text-neutral-600">{language === 'ar' ? "تطبيق مبدأ 'الحد الأدنى من الصلاحيات' لكل موظف." : "Apply the principle of 'least privilege' for every employee."}</p>
-                  </CardContent>
-                </Card>
-              </div>
-
-              <div className="space-y-6 text-neutral-700">
-                <p>
-                  <strong>{language === 'ar' ? "التشفير:" : "Encryption:"}</strong> {language === 'ar' ? "تأكد من تمكين SSL/TLS دائماً. قم بتشفير البيانات الحساسة عند السكون إذا كان ذلك ممكناً." : "Ensure SSL/TLS is always enabled. Encrypt sensitive data at rest if possible."}
-                </p>
-                <p>
-                  <strong>{language === 'ar' ? "النسخ الاحتياطي المنتظم:" : "Regular Backups:"}</strong> {language === 'ar' ? "قم بعمل نسخ احتياطية مؤتمتة وتخزينها خارج الموقع واختبار استعادتها بانتظام." : "Make automated backups, store them offsite, and regularly test restoration."}
-                </p>
-                <p>
-                  <strong>{language === 'ar' ? "المراقبة والتدقيق:" : "Monitor and Audit:"}</strong> {language === 'ar' ? "راجع سجلات تدقيق Odoo لتتبع الأنشطة المشبوهة مثل محاولات تسجيل الدخول الفاشلة." : "Review Odoo’s audit logs to track suspicious activities like failed login attempts."}
-                </p>
-                <p>
-                  <strong>{language === 'ar' ? "تدريب الموظفين:" : "Train Staff:"}</strong> {language === 'ar' ? "توعية الموظفين بالتعرف على التصيد الاحتيالي والمخاطر الأمنية." : "Educate employees on recognizing phishing and security risks."}
-                </p>
-              </div>
-
-              <div className="bg-primary/5 p-8 rounded-2xl border border-primary/10 mt-12">
-                <div className="flex items-center gap-4 mb-4">
-                  <FileCheck className="w-8 h-8 text-primary" />
-                  <h3 className="text-2xl font-bold">{language === 'ar' ? "المراجعات الأمنية الدورية" : "Periodic Security Reviews"}</h3>
+              <div className="space-y-8">
+                <div className="flex gap-4">
+                  <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Key className="w-6 h-6 text-blue-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "استخدم كلمات مرور قوية وفريدة" : "Use strong, unique passwords"}</h3>
+                    <p className="text-neutral-700">{language === 'ar' ? "اطلب كلمات مرور معقدة (أحرف مختلطة، طول ≥ 8) لجميع الحسابات، وخاصة المسؤولين. فكر في فرض سياسات تقادم كلمات المرور أو تعقيدها. استخدم مدير كلمات مرور حتى لا يعيد المستخدمون استخدام كلمات المرور أو يكتبونها. وكما يشير أحد الأدلة، \"استخدم كلمات مرور قوية وفريدة لجميع حسابات نظام Odoo، وقم بتحديثها بانتظام\"." : "Require complex passwords (mixed characters, length ≥ 8) for all accounts, especially admins. Consider enforcing password aging or complexity policies. Use a password manager so users don’t reuse or write down passwords. As one guide notes, “Use strong, unique passwords for all Odoo system accounts, and regularly update them”."}</p>
+                  </div>
                 </div>
-                <p className="text-lg leading-relaxed">
-                  {language === 'ar'
-                    ? "اطلب من أخصائي تكنولوجيا المعلومات أو مدقق خارجي تقييم إعداد Odoo الخاص بك. تحقق من التكوين والكود المخصص والبنية التحتية للبحث عن الثغرات. يُنصح بإجراء تقييمات أمنية منتظمة لمعالجة أي نقاط ضعف في نظام Odoo."
-                    : "Have an IT specialist or external auditor assess your Odoo setup. Check configuration, custom code, and infrastructure for vulnerabilities. Regular security assessments are recommended to address weaknesses in the Odoo system."}
-                </p>
+
+                <div className="flex gap-4">
+                  <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <ShieldCheck className="w-6 h-6 text-green-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "تمكين المصادقة الثنائية" : "Enable two-factor authentication"}</h3>
+                    <p className="text-neutral-700">{language === 'ar' ? "هذه الخطوة البسيطة تقلل بشكل كبير من خطر الحسابات المخترقة. اطلب 2FA لمستخدمي الإدارة والشؤون المالية كحد أدنى." : "This simple step greatly reduces the risk of breached accounts. Require 2FA for administrator and financial users at minimum."}</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <RefreshCw className="w-6 h-6 text-purple-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "حافظ على تحديث البرنامج" : "Keep software updated"}</h3>
+                    <p className="text-neutral-700">{language === 'ar' ? "قم دائماً بتطبيق تصحيحات وتحديثات Odoo على الفور. سواء كنت على Odoo.sh أو Odoo Online أو في الموقع، استخدم أحدث إصدار مدعوم. ينصح خبراء الأمن بـ \"الحفاظ على جميع برامج Odoo وبروتوكولات الأمان محدثة بأحدث التصحيحات والتحديثات لإصلاح الثغرات والحماية من التهديدات الجديدة\"." : "Always apply Odoo patches and updates promptly. Whether on Odoo.sh, Odoo Online, or on-premise, use the latest supported version. “Keep all Odoo software and security protocols up to date with the latest patches and updates to fix vulnerabilities and protect against new threats,” advises security experts."}</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Users className="w-6 h-6 text-orange-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "تحديد وصول المستخدم (مبدأ الحد الأدنى من الصلاحيات)" : "Limit user access (principle of least privilege)"}</h3>
+                    <p className="text-neutral-700">{language === 'ar' ? "امنح كل موظف فقط الحد الأدنى من الوصول الذي يحتاجه. قم بمراجعة وتدقيق حقوق الوصول وقواعد السجلات بانتظام. قم بتنفيذ سياسات إضافية مثل قيود IP أو SSO إذا كانت متاحة. يُنصح بعقلية \"الثقة الصفرية\" - حيث يحصل المستخدمون فقط على الوصول إلى ما يحتاجون إليه بدقة." : "Only give each employee the minimum access they need. Review and refine access rights and record rules regularly. Implement additional policies like IP restrictions or SSO if available. A “zero trust” mindset – where users only get access to what they strictly need – is recommended."}</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Lock className="w-6 h-6 text-red-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "استخدام التشفير" : "Use encryption"}</h3>
+                    <p className="text-neutral-700">{language === 'ar' ? "تأكد من تمكين SSL/TLS دائماً (هذا هو الافتراضي في سحابة Odoo). قم بتشفير البيانات الحساسة عند السكون إذا كان ذلك ممكناً (مثل تشفير قرص قاعدة البيانات). الهدف هو جعل البيانات المسروقة غير قابلة للاستخدام. يغطي SSL المدمج في Odoo والترميز معظم الحالات." : "Ensure SSL/TLS is always enabled (this is default in Odoo cloud). Encrypt sensitive data at rest if possible (e.g. database disk encryption). The goal is to make stolen data unusable. Odoo’s built-in SSL and hashing cover most cases."}</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Database className="w-6 h-6 text-yellow-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "نسخ احتياطي منتظم" : "Regular backups"}</h3>
+                    <p className="text-neutral-700">{language === 'ar' ? "قم بعمل نسخ احتياطية مؤتمتة متكررة لقاعدة البيانات ومخزن الملفات (لاحظ أيضاً أن Odoo Online يفعل ذلك يومياً). قم بتخزين النسخ الاحتياطية خارج الموقع (سحابة أو خادم منفصل). قم باختبار استعادة نسخة احتياطية بانتظام للتأكد من أنها تعمل." : "Make frequent automated backups of the database and filestore (see also Odoo Online does this daily). Store backups offsite (cloud or separate server). Regularly test restoring a backup to ensure it works."}</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Eye className="w-6 h-6 text-indigo-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "المراقبة والتدقيق" : "Monitor and audit"}</h3>
+                    <p className="text-neutral-700">{language === 'ar' ? "قم بتمكين ومراجعة سجلات تدقيق Odoo أو استخدام أدوات المراقبة لتتبع الأنشطة المشبوهة (محاولات تسجيل الدخول الفاشلة ، عمليات تصدير البيانات الضخمة ، إلخ). قم بتنفيذ ضوابط أمنية خارجية مثل جدران الحماية أو IDS/IPS إذا كان ذلك ممكناً. يؤكد أحد الأدلة على: \"مراقبة وتسجيل نشاط النظام للكشف عن النشاط المشبوه والاستجابة له\"." : "Enable and review Odoo’s audit logs or use monitoring tools to track suspicious activities (failed login attempts, mass data exports, etc.). Implement external security controls like firewalls or IDS/IPS if possible. One guide emphasizes: “Monitor and log system activity to detect and respond to suspicious activity”."}</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Users className="w-6 h-6 text-teal-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "تدريب الموظفين" : "Train staff"}</h3>
+                    <p className="text-neutral-700">{language === 'ar' ? "الكثير من الانتهاكات تحدث عبر الهندسة الاجتماعية أو خطأ المستخدم. قم بتوعية الموظفين بالتعرف على التصيد الاحتيالي، واستخدام الشبكات الآمنة، وعدم مشاركة بيانات الاعتماد. تعزيز ثقافة الوعي الأمني." : "A lot of breaches happen via social engineering or user error. Educate employees on recognizing phishing, using secure networks, and not sharing credentials. Promote a security-aware culture."}</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="w-12 h-12 bg-pink-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <FileCheck className="w-6 h-6 text-pink-600" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">{language === 'ar' ? "إجراء مراجعات أمنية دورية" : "Conduct periodic security reviews"}</h3>
+                    <p className="text-neutral-700">{language === 'ar' ? "اطلب من أخصائي تكنولوجيا المعلومات أو مدقق خارجي تقييم إعداد Odoo الخاص بك. تحقق من التكوين والكود المخصص والبنية التحتية بحثاً عن نقاط الضعف. إحدى التوصيات هي \"إجراء تقييمات أمنية منتظمة لتحديد ومعالجة نقاط الضعف في نظام Odoo\"." : "Have an IT specialist or external auditor assess your Odoo setup. Check configuration, custom code, and infrastructure for vulnerabilities. One recommendation is to “Conduct regular security assessments to identify and address vulnerabilities in the Odoo system”."}</p>
+                  </div>
+                </div>
               </div>
 
               <div className="bg-primary text-white p-8 rounded-2xl shadow-xl mt-16">
                 <div className="flex items-center gap-4 mb-4">
                   <ShieldAlert className="w-8 h-8" />
-                  <h3 className="text-2xl font-bold">{language === 'ar' ? "الخلاصة" : "The Bottom Line"}</h3>
+                  <h3 className="text-2xl font-bold">{language === 'ar' ? "الخلاصة" : "Final Thought"}</h3>
                 </div>
                 <p className="text-lg opacity-90 leading-relaxed">
                   {language === 'ar'
-                    ? "بالنسبة لعملاء Enterprise على سحابة Odoo، يتم التعامل مع العديد من هذه الممارسات من قبل فريق Odoo. ولكن الشركات الأصغر التي تستضيف Odoo ذاتياً تحتاج إلى تحمل المسؤولية عن هذه الخطوات. في كلتا الحالتين، سيؤدي الجمع بين افتراضيات Odoo القوية ونظافة تكنولوجيا المعلومات الجيدة إلى تقليل المخاطر الأمنية بشكل كبير."
-                    : "For Enterprise customers on Odoo’s cloud, many of these practices are handled by Odoo’s team. But smaller businesses on self-hosted Odoo need to take responsibility for these steps. In either case, combining Odoo’s strong defaults with good IT hygiene will greatly reduce security risks."}
+                    ? "بالنسبة لعملاء Enterprise على سحابة Odoo، يتم التعامل مع العديد من هذه الممارسات (التصحيح، وقت التشغيل، النسخ الاحتياطي) من قبل فريق Odoo. ولكن الشركات الأصغر التي تستضيف Odoo ذاتياً تحتاج إلى تحمل المسؤولية عن هذه الخطوات. في كلتا الحالتين، فإن الجمع بين افتراضيات Odoo القوية (RBAC، 2FA، التشفير) مع نظافة تكنولوجيا المعلومات الجيدة (التحديثات، المراقبة، التدريب) سيقلل بشكل كبير من المخاطر الأمنية."
+                    : "For Enterprise customers on Odoo’s cloud, many of these practices (patching, uptime, backups) are handled by Odoo’s team. But smaller businesses on self-hosted Odoo need to take responsibility for these steps. In either case, combining Odoo’s strong defaults (RBAC, 2FA, encryption) with good IT hygiene (updates, monitoring, training) will greatly reduce security risks."}
                 </p>
               </div>
             </div>
