@@ -92,8 +92,22 @@ import odooUpgradeThumbnailPath from "../assets/Odoo_Upgrade_Thumbnail.png";
 import odooSecurityThumbnailPath from "../assets/Odoo_Security_Thumbnail.png";
 import odooSupportThumbnailPath from "../assets/Odoo_Support_Thumbnail.png";
 import odooAMCThumbnailPath from "../assets/Odoo_AMC_Thumbnail.png";
+import odooMethodologyThumbnailPath from "../assets/Odoo_Methodology_Thumbnail.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "odoo-implementation-methodology-agile-vs-traditional-erp-approaches",
+    title: "Odoo Implementation Methodology: Agile vs Traditional ERP Approaches",
+    titleAr: "منهجية تنفيذ أودو: المقارنة بين منهجية أجايل ومنهجيات ERP التقليدية",
+    excerpt: "Discover the pros and cons of Waterfall and Agile methodologies for your Odoo implementation and learn why a hybrid model might be the secret to success.",
+    excerptAr: "اكتشف إيجابيات وسلبيات منهجيات Waterfall و Agile لتنفيذ Odoo الخاص بك وتعرف على سبب كون النموذج الهجين هو سر النجاح.",
+    date: "2026-01-13",
+    readTime: "12 min read",
+    readTimeAr: "12 دقيقة قراءة",
+    category: "Implementation",
+    categoryAr: "التنفيذ",
+    thumbnail: <img src={odooMethodologyThumbnailPath} alt="Odoo Implementation Methodology" className="w-full h-full object-cover" />
+  },
   {
     id: "what-is-odoo-amc-support-maintenance-and-sla-explained",
     title: "What Is Odoo AMC? Support, Maintenance & SLA Explained",

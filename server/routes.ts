@@ -205,6 +205,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       description: "Comprehensive rig management system for oil and gas operations with equipment monitoring, maintenance scheduling, performance analytics, and operational oversight.",
       keywords: "rig management system, oil and gas software, equipment management, maintenance scheduling, rig monitoring"
     },
+    "/blog/odoo-implementation-methodology-agile-vs-traditional-erp-approaches": {
+      title: "Odoo Implementation Methodology: Agile vs Traditional ERP Approaches | Accurates",
+      description: "Compare Waterfall and Agile methodologies for Odoo implementation. Learn which approach fits your business requirements and compliance needs.",
+      keywords: "Odoo implementation methodology, Agile ERP, Waterfall vs Agile, Odoo project management, Saudi ERP implementation"
+    },
     "/blog/what-is-odoo-amc-support-maintenance-and-sla-explained": {
       title: "What Is Odoo AMC? Support, Maintenance & SLA Explained | Accurates",
       description: "Learn about Odoo Annual Maintenance Contracts. Discover the benefits of dedicated support teams, regular updates, and guaranteed response times.",
@@ -313,6 +318,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "نظام إدارة المنصات | إدارة معدات النفط والغاز",
       description: "نظام شامل لإدارة المنصات لعمليات النفط والغاز مع مراقبة المعدات وجدولة الصيانة وتحليلات الأداء والإشراف التشغيلي.",
       keywords: "نظام إدارة المنصات, برمجيات النفط والغاز, إدارة المعدات, جدولة الصيانة, مراقبة المنصات"
+    },
+    "/ar/blog/odoo-implementation-methodology-agile-vs-traditional-erp-approaches": {
+      title: "منهجية تنفيذ أودو | أكيوريت",
+      description: "قارن بين منهجيات Waterfall و Agile لتنفيذ أودو. تعرف على النهج الذي يناسب متطلبات عملك واحتياجات الامتثال.",
+      keywords: "منهجية تنفيذ أودو, أجايل ERP, ووترفول مقابل أجايل, إدارة مشاريع أودو, تنفيذ ERP السعودية"
     },
     "/ar/blog/what-is-odoo-amc-support-maintenance-and-sla-explained": {
       title: "ما هو Odoo AMC؟ شرح الدعم والصيانة | أكيوريت",
