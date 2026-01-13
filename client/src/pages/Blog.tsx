@@ -91,8 +91,22 @@ import odooTestingThumbnailPath from "../assets/Odoo_Testing_Thumbnail.png";
 import odooUpgradeThumbnailPath from "../assets/Odoo_Upgrade_Thumbnail.png";
 import odooSecurityThumbnailPath from "../assets/Odoo_Security_Thumbnail.png";
 import odooSupportThumbnailPath from "../assets/Odoo_Support_Thumbnail.png";
+import odooAMCThumbnailPath from "../assets/Odoo_AMC_Thumbnail.png";
 
 const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "what-is-odoo-amc-support-maintenance-and-sla-explained",
+    title: "What Is Odoo AMC? Support, Maintenance & SLA Explained",
+    titleAr: "ما هو Odoo AMC؟ شرح الدعم والصيانة واتفاقية مستوى الخدمة",
+    excerpt: "Understand the value of an Annual Maintenance Contract for Odoo and how it protects your ERP investment through dedicated support and guaranteed response times.",
+    excerptAr: "تعرف على قيمة عقد الصيانة السنوي لـ Odoo وكيف يحمي استثمارك في نظام ERP من خلال الدعم المخصص وأوقات الاستجابة المضمونة.",
+    date: "2026-01-13",
+    readTime: "8 min read",
+    readTimeAr: "8 دقائق قراءة",
+    category: "Support",
+    categoryAr: "دعم",
+    thumbnail: <img src={odooAMCThumbnailPath} alt="Odoo AMC Explained" className="w-full h-full object-cover" />
+  },
   {
     id: "odoo-support-services-explained-what-to-expect-after-go-live",
     title: "Odoo Support Services Explained: What to Expect After Go-Live",

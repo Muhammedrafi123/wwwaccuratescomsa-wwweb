@@ -205,6 +205,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       description: "Comprehensive rig management system for oil and gas operations with equipment monitoring, maintenance scheduling, performance analytics, and operational oversight.",
       keywords: "rig management system, oil and gas software, equipment management, maintenance scheduling, rig monitoring"
     },
+    "/blog/what-is-odoo-amc-support-maintenance-and-sla-explained": {
+      title: "What Is Odoo AMC? Support, Maintenance & SLA Explained | Accurates",
+      description: "Learn about Odoo Annual Maintenance Contracts. Discover the benefits of dedicated support teams, regular updates, and guaranteed response times.",
+      keywords: "Odoo AMC, Annual Maintenance Contract, Odoo support Saudi Arabia, ERP maintenance, Odoo SLA"
+    },
     "/blog/odoo-support-services-explained-what-to-expect-after-go-live": {
       title: "Odoo Support Services Explained: What to Expect After Go-Live | Accurates",
       description: "Understand the importance of post-go-live Odoo support. Learn about helpdesk resolution, maintenance, training, and continuous improvements.",
@@ -308,6 +313,11 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
       title: "نظام إدارة المنصات | إدارة معدات النفط والغاز",
       description: "نظام شامل لإدارة المنصات لعمليات النفط والغاز مع مراقبة المعدات وجدولة الصيانة وتحليلات الأداء والإشراف التشغيلي.",
       keywords: "نظام إدارة المنصات, برمجيات النفط والغاز, إدارة المعدات, جدولة الصيانة, مراقبة المنصات"
+    },
+    "/ar/blog/what-is-odoo-amc-support-maintenance-and-sla-explained": {
+      title: "ما هو Odoo AMC؟ شرح الدعم والصيانة | أكيوريت",
+      description: "تعرف على عقود الصيانة السنوية لـ Odoo. اكتشف فوائد فرق الدعم المخصصة والتحديثات المنتظمة وأوقات الاستجابة المضمونة.",
+      keywords: "أودو AMC, عقد صيانة سنوي, دعم أودو السعودية, صيانة ERP, اتفاقية مستوى الخدمة أودو"
     },
     "/ar/blog/odoo-support-services-explained-what-to-expect-after-go-live": {
       title: "شرح خدمات دعم Odoo بعد الانطلاق | أكيوريت",

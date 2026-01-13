@@ -88,6 +88,7 @@ const OdooTestingBlogPost = lazy(() => import("@/pages/OdooTestingBlogPost"));
 const OdooUpgradeBlogPost = lazy(() => import("@/pages/OdooUpgradeBlogPost"));
 const OdooSecurityBlogPost = lazy(() => import("@/pages/OdooSecurityBlogPost"));
 const OdooSupportBlogPost = lazy(() => import("@/pages/OdooSupportBlogPost"));
+const OdooAMCBlogPost = lazy(() => import("@/pages/OdooAMCBlogPost"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -339,6 +340,8 @@ function Router() {
           <Route path="/blog/latest-erp-software-features-that-improve-business-automation" component={LatestERPFeatures} />
           <Route path="/blog/case-study-how-niti-reduced-erp-costs-by-90-percent-by-migrating-from-oracle-to-odoo" component={NITICaseStudy} />
           <Route path="/blog/case-study-how-a-saudi-construction-firm-improved-project-visibility-by-migrating-from-sap-to-odoo" component={GCCCaseStudy} />
+          <Route path="/blog/what-is-odoo-amc-support-maintenance-and-sla-explained" component={OdooAMCBlogPost} />
+          <Route path="/ar/blog/what-is-odoo-amc-support-maintenance-and-sla-explained" component={OdooAMCBlogPost} />
           <Route path="/blog/odoo-support-services-explained-what-to-expect-after-go-live" component={OdooSupportBlogPost} />
           <Route path="/ar/blog/odoo-support-services-explained-what-to-expect-after-go-live" component={OdooSupportBlogPost} />
           <Route path="/blog/odoo-security-best-practices-for-enterprise-and-sme-users" component={OdooSecurityBlogPost} />
