@@ -418,6 +418,15 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
     };
   }
 
+  // Handle Privacy Policy for TMS Drivers App
+  if (urlPath.includes("/privacy-policy-tms-drivers-app")) {
+    return {
+      title: "Privacy Policy - TMS Drivers App | Accurate Management Systems",
+      description: "Google Play compliant privacy policy for Accurate TMS Drivers App. Learn how we collect, use, and protect driver data.",
+      keywords: "TMS Drivers app privacy policy, Google Play compliant, data protection, transport management"
+    };
+  }
+
   // Default fallback
   return {
     title: "Accurate Management Systems | Official Odoo Partner in Saudi Arabia",

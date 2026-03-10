@@ -1,0 +1,145 @@
+Below is a **Google-Play–compliant Privacy Policy** based on the information you provided. It follows the main requirements from the Google Play policy: data collection disclosure, purpose, sharing, security, and contact information. You will just need to **replace the placeholders**.
+
+---
+
+# Privacy Policy
+
+**Accurate TMS Drivers**
+
+Effective Date: [Insert Date]
+
+Accurate TMS Drivers ("the App") is developed to support drivers using the Accurate Transport Management System (TMS). This Privacy Policy explains how the application collects, uses, and protects information when drivers use the mobile application.
+
+By using this application, you agree to the collection and use of information in accordance with this Privacy Policy.
+
+---
+
+# 1. Information We Collect
+
+The application may collect the following types of information in order to perform transport and delivery operations.
+
+## Account Information
+
+To access the application, drivers must log in using credentials provided by their organization.
+
+Collected information may include:
+
+* Driver Iqama number (used as login ID)
+* Password (used for authentication)
+
+This information is used only for secure access to the Accurate TMS system.
+
+---
+
+## Location Information
+
+The application collects **device location (GPS)** only during active trips.
+
+Location data is collected:
+
+* When a trip starts
+* During the trip operation
+* When the trip ends
+
+This information is used to:
+
+* Track trip progress
+* Support logistics operations
+* Verify delivery activities
+
+The application does **not collect location data when no trip is active**.
+
+---
+
+## Camera and Photo Access
+
+The application uses the device **camera and photo storage** to capture operational documents required for transport tasks.
+
+This may include:
+
+* Odometer readings
+* Proof of Delivery (POD) documents
+* Trip-related images
+
+Captured images are uploaded to the Accurate TMS server for operational record keeping.
+
+---
+
+# 2. How We Use the Information
+
+The collected information is used only for operational purposes related to transport management, including:
+
+* Driver authentication
+* Trip management
+* Waybill handling
+* Delivery verification
+* Operational tracking
+* Transport record management
+
+The application **does not use collected information for advertising or marketing purposes**.
+
+---
+
+# 3. Data Sharing and Third Parties
+
+The application **does not sell, rent, or share personal information with third parties**.
+
+All collected data is transmitted securely to the **Accurate TMS server** used by the organization operating the transport management system.
+
+The application does **not use third-party analytics, advertising, or tracking services**.
+
+---
+
+# 4. Data Security
+
+We take appropriate security measures to protect collected information, including:
+
+* Secure authentication mechanisms
+* Encrypted data transmission
+* Restricted access to operational data
+
+However, no system can guarantee absolute security, and users should ensure their login credentials remain confidential.
+
+---
+
+# 5. Data Retention
+
+Operational data such as trip records, location logs, and uploaded documents may be stored on the Accurate TMS servers as required for transport operations and regulatory compliance.
+
+---
+
+# 6. User Access and Control
+
+The application is intended only for authorized drivers assigned by the organization operating the Accurate TMS platform.
+
+Drivers should contact their organization administrator if they need to:
+
+* Update account information
+* Request access changes
+* Report account issues
+
+---
+
+# 7. Children's Privacy
+
+This application is intended for professional use by authorized drivers and is **not designed for children under the age of 13**.
+
+---
+
+# 8. Changes to This Privacy Policy
+
+This Privacy Policy may be updated from time to time. Updates will be reflected by revising the "Effective Date" above.
+
+---
+
+# 9. Contact Information
+
+If you have questions about this Privacy Policy, please contact:
+
+Company: [Your Company Name]
+Email: [Support Email]
+Address: [Company Address]
+
+---
+
+If you want, I can also show you **3 things most developers miss that cause Google Play to reject the privacy policy**.
