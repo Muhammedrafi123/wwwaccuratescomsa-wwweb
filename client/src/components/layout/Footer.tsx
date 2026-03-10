@@ -118,6 +118,20 @@ export default function Footer() {
           
           <div className={language === 'ar' ? 'text-right' : ''}>
             <h3 className="text-xl font-black text-white mb-4">
+              {language === 'en' ? 'Legal & Policies' : 'سياسات قانونية'}
+            </h3>
+            <ul className="space-y-2">
+              <li><Link href={language === 'ar' ? '/ar/privacy-policy-tms-drivers-app' : '/privacy-policy-tms-drivers-app'} className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'TMS Drivers App Privacy Policy' : 'سياسة خصوصية تطبيق السائقين'}
+              </Link></li>
+              <li><a href="https://accurates.com.sa/terms" className="text-neutral-300 hover:text-white transition">
+                {language === 'en' ? 'Terms of Service' : 'شروط الخدمة'}
+              </a></li>
+            </ul>
+          </div>
+
+          <div className={language === 'ar' ? 'text-right' : ''}>
+            <h3 className="text-xl font-black text-white mb-4">
               {language === 'en' ? 'Contact Us' : 'اتصل بنا'}
             </h3>
             <ul className="space-y-3">
