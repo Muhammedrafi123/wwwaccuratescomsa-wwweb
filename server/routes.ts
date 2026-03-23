@@ -427,15 +427,6 @@ export async function generatePageMetaTags(urlPath: string): Promise<{ title: st
     };
   }
 
-  // Handle Investor Document
-  if (urlPath.includes("/investor-document")) {
-    return {
-      title: "AI-Driven Managed Transportation Platform | Investor Document",
-      description: "Comprehensive investor document for AI-driven managed transportation coordination platform. 4PL model, asset-light, scalable logistics solution.",
-      keywords: "managed transportation platform, 4PL, investment opportunity, logistics, Saudi Arabia"
-    };
-  }
-
   // Default fallback
   return {
     title: "Accurate Management Systems | Official Odoo Partner in Saudi Arabia",
