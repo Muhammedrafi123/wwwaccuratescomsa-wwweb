@@ -92,6 +92,7 @@ const OdooAMCBlogPost = lazy(() => import("@/pages/OdooAMCBlogPost"));
 const OdooMethodologyBlogPost = lazy(() => import("@/pages/OdooMethodologyBlogPost"));
 const OdooHostingBlogPost = lazy(() => import("@/pages/OdooHostingBlogPost"));
 const TMSPrivacyPolicyPage = lazy(() => import("@/pages/TMSPrivacyPolicyPage"));
+const InvestorDocument = lazy(() => import("@/pages/InvestorDocument"));
 const OdooConsultation = lazy(() => import("@/pages/OdooConsultation"));
 const OdooGapAnalysis = lazy(() => import("@/pages/OdooGapAnalysis"));
 const OdooCustomization = lazy(() => import("@/pages/OdooCustomization"));
@@ -350,6 +351,8 @@ function Router() {
           <Route path="/blog/what-is-odoo-amc-support-maintenance-and-sla-explained" component={OdooAMCBlogPost} />
           <Route path="/privacy-policy-tms-drivers-app" component={TMSPrivacyPolicyPage} />
           <Route path="/ar/privacy-policy-tms-drivers-app" component={TMSPrivacyPolicyPage} />
+          <Route path="/investor-document" component={InvestorDocument} />
+          <Route path="/ar/investor-document" component={InvestorDocument} />
           <Route path="/ar/blog/what-is-odoo-amc-support-maintenance-and-sla-explained" component={OdooAMCBlogPost} />
           <Route path="/blog/odoo-support-services-explained-what-to-expect-after-go-live" component={OdooSupportBlogPost} />
           <Route path="/ar/blog/odoo-support-services-explained-what-to-expect-after-go-live" component={OdooSupportBlogPost} />
